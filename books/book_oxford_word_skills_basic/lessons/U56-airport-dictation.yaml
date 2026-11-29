@@ -1,0 +1,300 @@
+# Video nghe – viết (dictation) Unit 56 · At the airport — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U56-airport-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U56 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 56 có 41 mục: luggage, baggage và departure, departures và get on, get off ghép một dòng; check-in desk
+# phủ check-in, boarding card phủ card, flight closed phủ closed, fasten your seat belt phủ fasten, seat belt, belt; have (= do
+# something) đọc trong Have a good flight!, call trong last call, reclaim trong baggage reclaim; thêm take off trên trang sách.
+id: U56-airport-dictation
+activity: U56-words
+title: "Unit 56 · At the airport"
+subtitle: "Dictation · listen and write: at the airport"
+title_vi: "Nghe – viết 10 phút: ở sân bay — từ trong sách, từ thêm, câu giao tiếp"
+tag: "HOLIDAYS · UNIT 56"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 56: At the airport. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit fifty-six: At the airport. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 56: ở sân bay. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 33 words from the book. You hear each word twice, and then an example sentence twice. Then 13 more useful words, and 28 useful sentences for conversation.", "say": "There are three parts. First, thirty-three words from the book. You hear each word twice, and then an example sentence twice. Then thirteen more useful words, and twenty-eight useful sentences for conversation.", "vi": "Ba phần: 33 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 13 từ thêm, 28 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "airport", "vi": "sân bay", "ex": "We got to the airport at six o'clock.", "w": ["airport"]}
+      - {"n": 2, "answer": "passenger", "vi": "hành khách", "ex": "The plane has two hundred passengers.", "w": ["passenger"]}
+      - {"n": 3, "answer": "plane", "vi": "máy bay", "ex": "The plane was very full.", "w": ["plane"]}
+      - {"n": 4, "answer": "flight", "vi": "chuyến bay", "ex": "The flight to Bangkok takes two hours.", "w": ["flight"]}
+      - {"n": 5, "answer": "luggage, baggage", "vi": "hành lý", "ex": "How much luggage have you got?", "w": ["luggage", "baggage"]}
+      - {"n": 6, "answer": "suitcase", "vi": "va li", "ex": "My suitcase is very heavy.", "w": ["suitcase"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. airport. airport. We got to the airport at six o'clock. We got to the airport at six o'clock.", "focus": 0}
+      - {"emma": "Two. passenger. passenger. The plane has two hundred passengers. The plane has two hundred passengers.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. plane. plane. The plane was very full. The plane was very full.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. flight. flight. The flight to Bangkok takes two hours. The flight to Bangkok takes two hours.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. luggage, baggage. luggage, baggage. How much luggage have you got? How much luggage have you got?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. suitcase. suitcase. My suitcase is very heavy. My suitcase is very heavy.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "bag", "vi": "túi", "ex": "I've only got one bag.", "w": ["bag"]}
+      - {"n": 8, "answer": "trolley", "vi": "xe đẩy hành lý", "ex": "Put your bags on a trolley.", "w": ["trolley"]}
+      - {"n": 9, "answer": "check-in desk", "vi": "quầy làm thủ tục", "ex": "Please go to check-in desk 22.", "w": ["check-in desk", "check-in"]}
+      - {"n": 10, "answer": "ticket", "vi": "vé", "ex": "Can I see your ticket, please?", "w": ["ticket"]}
+      - {"n": 11, "answer": "scales", "vi": "cái cân", "ex": "Put your suitcase on the scales.", "w": ["scales"]}
+      - {"n": 12, "answer": "hand luggage", "vi": "hành lý xách tay", "ex": "You can take one bag as hand luggage.", "w": ["hand luggage"]}
+    lines:
+      - {"emma": "Seven. bag. bag. I've only got one bag. I've only got one bag.", "focus": 0}
+      - {"emma": "Eight. trolley. trolley. Put your bags on a trolley. Put your bags on a trolley.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. check-in desk. check-in desk. Please go to check-in desk 22. Please go to check-in desk 22.", "say": "Nine. check-in desk. check-in desk. Please go to check-in desk twenty-two. Please go to check-in desk twenty-two.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. ticket. ticket. Can I see your ticket, please? Can I see your ticket, please?", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. scales. scales. Put your suitcase on the scales. Put your suitcase on the scales.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. hand luggage. hand luggage. You can take one bag as hand luggage. You can take one bag as hand luggage.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "window seat", "vi": "ghế cạnh cửa sổ", "ex": "I'd like a window seat, please.", "w": ["window seat"]}
+      - {"n": 14, "answer": "aisle seat", "vi": "ghế cạnh lối đi", "ex": "An aisle seat is better on a long flight.", "w": ["aisle seat"]}
+      - {"n": 15, "answer": "boarding card", "vi": "thẻ lên máy bay", "ex": "Here's your boarding card.", "w": ["boarding card", "card"]}
+      - {"n": 16, "answer": "Have a good flight!", "vi": "Chúc chuyến bay tốt đẹp!", "ex": "Goodbye, and have a good flight!", "w": ["have"]}
+      - {"n": 17, "answer": "departure, departures", "vi": "sự khởi hành; khu, bảng các chuyến bay đi", "ex": "Look at the departure times on the departures board.", "w": ["departure", "departures"]}
+      - {"n": 18, "answer": "departed", "vi": "đã cất cánh", "ex": "The plane to Barcelona has departed.", "w": ["departed"]}
+    lines:
+      - {"emma": "Thirteen. window seat. window seat. I'd like a window seat, please. I'd like a window seat, please.", "focus": 0}
+      - {"emma": "Fourteen. aisle seat. aisle seat. An aisle seat is better on a long flight. An aisle seat is better on a long flight.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. boarding card. boarding card. Here's your boarding card. Here's your boarding card.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. Have a good flight!. Have a good flight!. Goodbye, and have a good flight! Goodbye, and have a good flight!", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. departure, departures. departure, departures. Look at the departure times on the departures board. Look at the departure times on the departures board.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. departed. departed. The plane to Barcelona has departed. The plane to Barcelona has departed.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "notes", "vi": "ghi chú", "ex": "The notes on the board say: delayed.", "w": ["notes"]}
+      - {"n": 20, "answer": "flight closed", "vi": "đã đóng cửa lên máy bay", "ex": "It says flight closed. We're too late!", "w": ["flight closed", "closed"]}
+      - {"n": 21, "answer": "last call", "vi": "gọi lần cuối", "ex": "This is the last call for flight BA 4021.", "w": ["call"]}
+      - {"n": 22, "answer": "gate", "vi": "cửa ra máy bay", "ex": "Please go to gate 5 immediately.", "w": ["gate"]}
+      - {"n": 23, "answer": "boarding", "vi": "đang cho lên máy bay", "ex": "The flight to Dublin is now boarding.", "w": ["boarding"]}
+      - {"n": 24, "answer": "delayed", "vi": "bị hoãn, trễ", "ex": "Our flight is delayed by an hour.", "w": ["delayed"]}
+    lines:
+      - {"emma": "Nineteen. notes. notes. The notes on the board say: delayed. The notes on the board say: delayed.", "focus": 0}
+      - {"emma": "Twenty. flight closed. flight closed. It says flight closed. We're too late! It says flight closed. We're too late!", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. last call. last call. This is the last call for flight BA 4021. This is the last call for flight BA 4021.", "say": "Twenty-one. last call. last call. This is the last call for flight bee eigh four oh two one. This is the last call for flight bee eigh four oh two one.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. gate. gate. Please go to gate 5 immediately. Please go to gate 5 immediately.", "say": "Twenty-two. gate. gate. Please go to gate five immediately. Please go to gate five immediately.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. boarding. boarding. The flight to Dublin is now boarding. The flight to Dublin is now boarding.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. delayed. delayed. Our flight is delayed by an hour. Our flight is delayed by an hour.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–30)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "on time", "vi": "đúng giờ", "ex": "Is the flight on time?", "w": ["on time"]}
+      - {"n": 26, "answer": "get on, get off", "vi": "lên, xuống (máy bay)", "ex": "Passengers get on and get off the plane.", "w": ["get on", "get off"]}
+      - {"n": 27, "answer": "fasten your seat belt", "vi": "thắt dây an toàn", "ex": "Please fasten your seat belt.", "w": ["fasten", "seat belt", "belt"]}
+      - {"n": 28, "answer": "take off, land", "vi": "cất cánh, hạ cánh", "ex": "The plane takes off at ten and lands at twelve.", "w": ["land"]}
+      - {"n": 29, "answer": "passport control", "vi": "kiểm soát hộ chiếu", "ex": "There was a long queue at passport control.", "w": ["passport control"]}
+      - {"n": 30, "answer": "collect", "vi": "lấy (hành lý)", "ex": "I collected my luggage and left.", "w": ["collect"]}
+    lines:
+      - {"emma": "Twenty-five. on time. on time. Is the flight on time? Is the flight on time?", "focus": 0}
+      - {"emma": "Twenty-six. get on, get off. get on, get off. Passengers get on and get off the plane. Passengers get on and get off the plane.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. fasten your seat belt. fasten your seat belt. Please fasten your seat belt. Please fasten your seat belt.", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. take off, land. take off, land. The plane takes off at ten and lands at twelve. The plane takes off at ten and lands at twelve.", "focus": 3, "reveal": [27]}
+      - {"emma": "Twenty-nine. passport control. passport control. There was a long queue at passport control. There was a long queue at passport control.", "focus": 4, "reveal": [28]}
+      - {"emma": "Thirty. collect. collect. I collected my luggage and left. I collected my luggage and left.", "focus": 5, "reveal": [29]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (31–33)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 31, "answer": "baggage reclaim", "vi": "nơi nhận hành lý", "ex": "Our bags were at baggage reclaim.", "w": ["reclaim"]}
+      - {"n": 32, "answer": "customs", "vi": "hải quan", "ex": "Then we went through customs.", "w": ["customs"]}
+      - {"n": 33, "answer": "terminal", "vi": "nhà ga sân bay", "ex": "Which terminal does your flight leave from?", "w": ["terminal"]}
+    lines:
+      - {"emma": "Thirty-one. baggage reclaim. baggage reclaim. Our bags were at baggage reclaim. Our bags were at baggage reclaim.", "focus": 0}
+      - {"emma": "Thirty-two. customs. customs. Then we went through customs. Then we went through customs.", "focus": 1, "reveal": [31]}
+      - {"emma": "Thirty-three. terminal. terminal. Which terminal does your flight leave from? Which terminal does your flight leave from?", "focus": 2, "reveal": [32]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [33]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (34–39)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 34, "answer": "pilot", "vi": "phi công", "ex": "The pilot spoke to the passengers."}
+      - {"n": 35, "answer": "flight attendant", "vi": "tiếp viên hàng không", "ex": "The flight attendant brought us some water."}
+      - {"n": 36, "answer": "runway", "vi": "đường băng", "ex": "The plane is waiting on the runway."}
+      - {"n": 37, "answer": "security check", "vi": "khu kiểm tra an ninh", "ex": "There was a long queue at the security check."}
+      - {"n": 38, "answer": "arrivals", "vi": "khu đón khách, các chuyến bay đến", "ex": "I'll meet you in arrivals."}
+      - {"n": 39, "answer": "domestic flight", "vi": "chuyến bay nội địa", "ex": "Domestic flights leave from Terminal 1."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty-four. pilot. pilot. The pilot spoke to the passengers. The pilot spoke to the passengers.", "focus": 0}
+      - {"tom": "Thirty-five. flight attendant. flight attendant. The flight attendant brought us some water. The flight attendant brought us some water.", "focus": 1, "reveal": [34]}
+      - {"tom": "Thirty-six. runway. runway. The plane is waiting on the runway. The plane is waiting on the runway.", "focus": 2, "reveal": [35]}
+      - {"tom": "Thirty-seven. security check. security check. There was a long queue at the security check. There was a long queue at the security check.", "focus": 3, "reveal": [36]}
+      - {"tom": "Thirty-eight. arrivals. arrivals. I'll meet you in arrivals. I'll meet you in arrivals.", "focus": 4, "reveal": [37]}
+      - {"tom": "Thirty-nine. domestic flight. domestic flight. Domestic flights leave from Terminal 1. Domestic flights leave from Terminal 1.", "say": "Thirty-nine. domestic flight. domestic flight. Domestic flights leave from Terminal one. Domestic flights leave from Terminal one.", "focus": 5, "reveal": [38]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [39]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (40–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 40, "answer": "international flight", "vi": "chuyến bay quốc tế", "ex": "International flights leave from Terminal 2."}
+      - {"n": 41, "answer": "connecting flight", "vi": "chuyến bay nối chuyến", "ex": "We have a connecting flight in Singapore."}
+      - {"n": 42, "answer": "cancelled", "vi": "bị hủy", "ex": "Our flight was cancelled because of the storm."}
+      - {"n": 43, "answer": "overhead locker", "vi": "ngăn hành lý trên đầu", "ex": "Put your bag in the overhead locker."}
+    lines:
+      - {"tom": "Forty. international flight. international flight. International flights leave from Terminal 2. International flights leave from Terminal 2.", "say": "Forty. international flight. international flight. International flights leave from Terminal two. International flights leave from Terminal two.", "focus": 0}
+      - {"tom": "Forty-one. connecting flight. connecting flight. We have a connecting flight in Singapore. We have a connecting flight in Singapore.", "focus": 1, "reveal": [40]}
+      - {"tom": "Forty-two. cancelled. cancelled. Our flight was cancelled because of the storm. Our flight was cancelled because of the storm.", "focus": 2, "reveal": [41]}
+      - {"tom": "Forty-three. overhead locker. overhead locker. Put your bag in the overhead locker. Put your bag in the overhead locker.", "focus": 3, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [43]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (44–46)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 44, "answer": "life jacket", "vi": "áo phao", "ex": "Your life jacket is under your seat."}
+      - {"n": 45, "answer": "jet lag", "vi": "mệt do lệch múi giờ", "ex": "I always get jet lag after a long flight."}
+      - {"n": 46, "answer": "duty-free shop", "vi": "cửa hàng miễn thuế", "ex": "We bought some chocolate in the duty-free shop."}
+    lines:
+      - {"tom": "Forty-four. life jacket. life jacket. Your life jacket is under your seat. Your life jacket is under your seat.", "focus": 0}
+      - {"tom": "Forty-five. jet lag. jet lag. I always get jet lag after a long flight. I always get jet lag after a long flight.", "focus": 1, "reveal": [44]}
+      - {"tom": "Forty-six. duty-free shop. duty-free shop. We bought some chocolate in the duty-free shop. We bought some chocolate in the duty-free shop.", "focus": 2, "reveal": [45]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [46]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (47–52)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 47, "answer": "Can I see your passport, please?", "vi": "Cho tôi xem hộ chiếu."}
+      - {"n": 48, "answer": "Here you are.", "vi": "Đây ạ."}
+      - {"n": 49, "answer": "How many bags are you checking in?", "vi": "Anh chị gửi mấy túi?"}
+      - {"n": 50, "answer": "Just one suitcase.", "vi": "Chỉ một va li."}
+      - {"n": 51, "answer": "Would you like a window seat or an aisle seat?", "vi": "Anh chị muốn ghế cạnh cửa sổ hay cạnh lối đi?"}
+      - {"n": 52, "answer": "A window seat, please.", "vi": "Cho tôi ghế cạnh cửa sổ."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-seven. Can I see your passport, please? Can I see your passport, please?", "focus": 0}
+      - {"emma": "Forty-eight. Here you are. Here you are.", "focus": 1, "reveal": [47]}
+      - {"tom": "Forty-nine. How many bags are you checking in? How many bags are you checking in?", "focus": 2, "reveal": [48]}
+      - {"emma": "Fifty. Just one suitcase. Just one suitcase.", "focus": 3, "reveal": [49]}
+      - {"tom": "Fifty-one. Would you like a window seat or an aisle seat? Would you like a window seat or an aisle seat?", "focus": 4, "reveal": [50]}
+      - {"emma": "Fifty-two. A window seat, please. A window seat, please.", "focus": 5, "reveal": [51]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [52]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (53–58)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 53, "answer": "What time does boarding start?", "vi": "Mấy giờ bắt đầu lên máy bay?"}
+      - {"n": 54, "answer": "At half past ten, from gate twelve.", "vi": "Mười giờ rưỡi, ở cửa số mười hai."}
+      - {"n": 55, "answer": "Is the flight on time?", "vi": "Chuyến bay có đúng giờ không?"}
+      - {"n": 56, "answer": "No, it's delayed by an hour.", "vi": "Không, trễ một tiếng."}
+      - {"n": 57, "answer": "Excuse me, where's gate twelve?", "vi": "Xin lỗi, cửa số mười hai ở đâu?"}
+      - {"n": 58, "answer": "Go straight on. It's on the left.", "vi": "Cứ đi thẳng. Nó ở bên trái."}
+    lines:
+      - {"emma": "Fifty-three. What time does boarding start? What time does boarding start?", "focus": 0}
+      - {"tom": "Fifty-four. At half past ten, from gate twelve. At half past ten, from gate twelve.", "focus": 1, "reveal": [53]}
+      - {"tom": "Fifty-five. Is the flight on time? Is the flight on time?", "focus": 2, "reveal": [54]}
+      - {"emma": "Fifty-six. No, it's delayed by an hour. No, it's delayed by an hour.", "focus": 3, "reveal": [55]}
+      - {"emma": "Fifty-seven. Excuse me, where's gate twelve? Excuse me, where's gate twelve?", "focus": 4, "reveal": [56]}
+      - {"tom": "Fifty-eight. Go straight on. It's on the left. Go straight on. It's on the left.", "focus": 5, "reveal": [57]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [58]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (59–64)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 59, "answer": "Can I take this bag on the plane?", "vi": "Tôi mang túi này lên máy bay được không?"}
+      - {"n": 60, "answer": "Yes, it's small enough.", "vi": "Được, nó đủ nhỏ."}
+      - {"n": 61, "answer": "Do I need to take my laptop out?", "vi": "Tôi có cần lấy máy tính xách tay ra không?"}
+      - {"n": 62, "answer": "Yes, please put it in a tray.", "vi": "Vâng, xin đặt vào khay."}
+      - {"n": 63, "answer": "Please fasten your seat belt.", "vi": "Xin thắt dây an toàn."}
+      - {"n": 64, "answer": "We're landing in twenty minutes.", "vi": "Hai mươi phút nữa chúng ta hạ cánh."}
+    lines:
+      - {"tom": "Fifty-nine. Can I take this bag on the plane? Can I take this bag on the plane?", "focus": 0}
+      - {"emma": "Sixty. Yes, it's small enough. Yes, it's small enough.", "focus": 1, "reveal": [59]}
+      - {"tom": "Sixty-one. Do I need to take my laptop out? Do I need to take my laptop out?", "focus": 2, "reveal": [60]}
+      - {"emma": "Sixty-two. Yes, please put it in a tray. Yes, please put it in a tray.", "focus": 3, "reveal": [61]}
+      - {"emma": "Sixty-three. Please fasten your seat belt. Please fasten your seat belt.", "focus": 4, "reveal": [62]}
+      - {"tom": "Sixty-four. We're landing in twenty minutes. We're landing in twenty minutes.", "focus": 5, "reveal": [63]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [64]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (65–70)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 65, "answer": "Where's baggage reclaim?", "vi": "Chỗ nhận hành lý ở đâu?"}
+      - {"n": 66, "answer": "Follow the signs and go downstairs.", "vi": "Đi theo biển chỉ dẫn rồi xuống tầng dưới."}
+      - {"n": 67, "answer": "My suitcase didn't arrive.", "vi": "Va li của tôi không đến."}
+      - {"n": 68, "answer": "Let's go to the information desk.", "vi": "Ta ra quầy thông tin đi."}
+      - {"n": 69, "answer": "Have you got anything to declare?", "vi": "Anh có gì cần khai báo không?"}
+      - {"n": 70, "answer": "No, nothing.", "vi": "Không, không có gì."}
+    lines:
+      - {"emma": "Sixty-five. Where's baggage reclaim? Where's baggage reclaim?", "focus": 0}
+      - {"tom": "Sixty-six. Follow the signs and go downstairs. Follow the signs and go downstairs.", "focus": 1, "reveal": [65]}
+      - {"tom": "Sixty-seven. My suitcase didn't arrive. My suitcase didn't arrive.", "focus": 2, "reveal": [66]}
+      - {"emma": "Sixty-eight. Let's go to the information desk. Let's go to the information desk.", "focus": 3, "reveal": [67]}
+      - {"emma": "Sixty-nine. Have you got anything to declare? Have you got anything to declare?", "focus": 4, "reveal": [68]}
+      - {"tom": "Seventy. No, nothing. No, nothing.", "focus": 5, "reveal": [69]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [70]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (71–74)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 71, "answer": "How was your flight?", "vi": "Chuyến bay thế nào?"}
+      - {"n": 72, "answer": "Great, thanks. It was very smooth.", "vi": "Tuyệt, cảm ơn. Bay rất êm."}
+      - {"n": 73, "answer": "Have a good flight!", "vi": "Chúc chuyến bay tốt đẹp!"}
+      - {"n": 74, "answer": "Thanks. I'll call you when I land.", "vi": "Cảm ơn. Khi nào hạ cánh mình gọi nhé."}
+    lines:
+      - {"emma": "Seventy-one. How was your flight? How was your flight?", "focus": 0}
+      - {"tom": "Seventy-two. Great, thanks. It was very smooth. Great, thanks. It was very smooth.", "focus": 1, "reveal": [71]}
+      - {"tom": "Seventy-three. Have a good flight! Have a good flight!", "focus": 2, "reveal": [72]}
+      - {"emma": "Seventy-four. Thanks. I'll call you when I land. Thanks. I'll call you when I land.", "focus": 3, "reveal": [73]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [74]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 57.", "say": "Well done! See you in Unit fifty-seven.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 57."}
+
