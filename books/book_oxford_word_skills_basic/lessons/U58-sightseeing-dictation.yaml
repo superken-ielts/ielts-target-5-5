@@ -1,0 +1,301 @@
+# Video nghe – viết (dictation) Unit 58 · Sightseeing holidays — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U58-sightseeing-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U58 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 58 chỉ có 17 mục: go sightseeing phủ sightseeing, art gallery phủ gallery, take photos phủ photos;
+# phần 1 thêm từ và cụm từ trên trang sách (Tourist Information, interesting buildings, paintings, the old town, ask for help, a
+# short visit, camera, look at paintings, for a short time, a good example) cho đủ 20 dòng trở lên.
+id: U58-sightseeing-dictation
+activity: U58-words
+title: "Unit 58 · Sightseeing holidays"
+subtitle: "Dictation · listen and write: sightseeing holidays"
+title_vi: "Nghe – viết 10 phút: kỳ nghỉ tham quan — từ trong sách, từ thêm, câu giao tiếp"
+tag: "HOLIDAYS · UNIT 58"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 58: Sightseeing holidays. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit fifty-eight: Sightseeing holidays. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 58: kỳ nghỉ tham quan. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 24 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 36 useful sentences for conversation.", "say": "There are three parts. First, twenty-four words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-six useful sentences for conversation.", "vi": "Ba phần: 24 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 36 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "map", "vi": "bản đồ", "ex": "You can get a map in Tourist Information.", "w": ["map"]}
+      - {"n": 2, "answer": "guide", "vi": "hướng dẫn viên", "ex": "Our guide was very good.", "w": ["guide"]}
+      - {"n": 3, "answer": "guidebook", "vi": "sách hướng dẫn du lịch", "ex": "A guidebook is useful.", "w": ["guidebook"]}
+      - {"n": 4, "answer": "typical", "vi": "tiêu biểu, điển hình", "ex": "Look, a typical tourist, with a guidebook and camera.", "w": ["typical"]}
+      - {"n": 5, "answer": "go sightseeing", "vi": "đi tham quan", "ex": "We went sightseeing yesterday.", "w": ["go sightseeing", "sightseeing"]}
+      - {"n": 6, "answer": "art gallery", "vi": "phòng tranh", "ex": "I'm going to an art gallery this afternoon.", "w": ["art gallery", "gallery"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. map. map. You can get a map in Tourist Information. You can get a map in Tourist Information.", "focus": 0}
+      - {"emma": "Two. guide. guide. Our guide was very good. Our guide was very good.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. guidebook. guidebook. A guidebook is useful. A guidebook is useful.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. typical. typical. Look, a typical tourist, with a guidebook and camera. Look, a typical tourist, with a guidebook and camera.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. go sightseeing. go sightseeing. We went sightseeing yesterday. We went sightseeing yesterday.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. art gallery. art gallery. I'm going to an art gallery this afternoon. I'm going to an art gallery this afternoon.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "museum", "vi": "bảo tàng", "ex": "The museum opens at nine o'clock.", "w": ["museum"]}
+      - {"n": 8, "answer": "visit", "vi": "tham quan, thăm", "ex": "You should visit the British Museum in London.", "w": ["visit"]}
+      - {"n": 9, "answer": "look round", "vi": "đi một vòng xem", "ex": "I want to look round the town.", "w": ["look round"]}
+      - {"n": 10, "answer": "tour", "vi": "chuyến tham quan", "ex": "The tour takes two hours.", "w": ["tour"]}
+      - {"n": 11, "answer": "go on a guided tour", "vi": "đi tour có hướng dẫn viên", "ex": "We went on a guided tour of the old town.", "w": ["go on a (guided) tour"]}
+      - {"n": 12, "answer": "get lost", "vi": "bị lạc", "ex": "I got lost, so I asked for help.", "w": ["get lost"]}
+    lines:
+      - {"emma": "Seven. museum. museum. The museum opens at nine o'clock. The museum opens at nine o'clock.", "focus": 0}
+      - {"emma": "Eight. visit. visit. You should visit the British Museum in London. You should visit the British Museum in London.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. look round. look round. I want to look round the town. I want to look round the town.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. tour. tour. The tour takes two hours. The tour takes two hours.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. go on a guided tour. go on a guided tour. We went on a guided tour of the old town. We went on a guided tour of the old town.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. get lost. get lost. I got lost, so I asked for help. I got lost, so I asked for help.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "take photos", "vi": "chụp ảnh", "ex": "I took lots of photos.", "w": ["take photos", "photos"]}
+      - {"n": 14, "answer": "should", "vi": "nên", "ex": "You should go to that museum.", "w": ["should"]}
+      - {"n": 15, "answer": "Tourist Information", "vi": "quầy thông tin du lịch", "ex": "Ask at Tourist Information."}
+      - {"n": 16, "answer": "interesting buildings", "vi": "các tòa nhà thú vị", "ex": "The old town has lots of interesting buildings."}
+      - {"n": 17, "answer": "paintings", "vi": "các bức tranh", "ex": "We saw some Picasso paintings."}
+      - {"n": 18, "answer": "the old town", "vi": "phố cổ", "ex": "We walked round the old town."}
+    lines:
+      - {"emma": "Thirteen. take photos. take photos. I took lots of photos. I took lots of photos.", "focus": 0}
+      - {"emma": "Fourteen. should. should. You should go to that museum. You should go to that museum.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. Tourist Information. Tourist Information. Ask at Tourist Information. Ask at Tourist Information.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. interesting buildings. interesting buildings. The old town has lots of interesting buildings. The old town has lots of interesting buildings.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. paintings. paintings. We saw some Picasso paintings. We saw some Picasso paintings.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. the old town. the old town. We walked round the old town. We walked round the old town.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "ask for help", "vi": "nhờ giúp đỡ", "ex": "When I got lost, I asked for help."}
+      - {"n": 20, "answer": "a short visit", "vi": "chuyến thăm ngắn", "ex": "It was a short visit, only two days."}
+      - {"n": 21, "answer": "camera", "vi": "máy ảnh", "ex": "Don't forget your camera."}
+      - {"n": 22, "answer": "look at paintings", "vi": "xem tranh", "ex": "People go to galleries to look at paintings."}
+      - {"n": 23, "answer": "for a short time", "vi": "trong thời gian ngắn", "ex": "We only visited the town for a short time."}
+      - {"n": 24, "answer": "a good example", "vi": "một ví dụ tiêu biểu", "ex": "This house is a good example of old Hoi An."}
+    lines:
+      - {"emma": "Nineteen. ask for help. ask for help. When I got lost, I asked for help. When I got lost, I asked for help.", "focus": 0}
+      - {"emma": "Twenty. a short visit. a short visit. It was a short visit, only two days. It was a short visit, only two days.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. camera. camera. Don't forget your camera. Don't forget your camera.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. look at paintings. look at paintings. People go to galleries to look at paintings. People go to galleries to look at paintings.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. for a short time. for a short time. We only visited the town for a short time. We only visited the town for a short time.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. a good example. a good example. This house is a good example of old Hoi An. This house is a good example of old Hoi An.", "say": "Twenty-four. a good example. a good example. This house is a good example of old Hoy Ahn. This house is a good example of old Hoy Ahn.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (25–30)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 25, "answer": "tourist attraction", "vi": "điểm du lịch", "ex": "The Old Quarter is a popular tourist attraction."}
+      - {"n": 26, "answer": "palace", "vi": "cung điện", "ex": "We visited an old palace."}
+      - {"n": 27, "answer": "temple", "vi": "đền, chùa", "ex": "There's a beautiful temple on the hill."}
+      - {"n": 28, "answer": "pagoda", "vi": "chùa", "ex": "The pagoda is over five hundred years old."}
+      - {"n": 29, "answer": "statue", "vi": "bức tượng", "ex": "There's a big statue in the square."}
+      - {"n": 30, "answer": "monument", "vi": "đài tưởng niệm", "ex": "We took a photo in front of the monument."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-five. tourist attraction. tourist attraction. The Old Quarter is a popular tourist attraction. The Old Quarter is a popular tourist attraction.", "focus": 0}
+      - {"tom": "Twenty-six. palace. palace. We visited an old palace. We visited an old palace.", "focus": 1, "reveal": [25]}
+      - {"tom": "Twenty-seven. temple. temple. There's a beautiful temple on the hill. There's a beautiful temple on the hill.", "focus": 2, "reveal": [26]}
+      - {"tom": "Twenty-eight. pagoda. pagoda. The pagoda is over five hundred years old. The pagoda is over five hundred years old.", "focus": 3, "reveal": [27]}
+      - {"tom": "Twenty-nine. statue. statue. There's a big statue in the square. There's a big statue in the square.", "focus": 4, "reveal": [28]}
+      - {"tom": "Thirty. monument. monument. We took a photo in front of the monument. We took a photo in front of the monument.", "focus": 5, "reveal": [29]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (31–36)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 31, "answer": "ticket office", "vi": "phòng bán vé", "ex": "Buy your tickets at the ticket office."}
+      - {"n": 32, "answer": "opening hours", "vi": "giờ mở cửa", "ex": "What are the opening hours?"}
+      - {"n": 33, "answer": "entrance fee", "vi": "phí vào cửa", "ex": "The entrance fee is fifty thousand dong."}
+      - {"n": 34, "answer": "audio guide", "vi": "thiết bị thuyết minh", "ex": "You can hire an audio guide."}
+      - {"n": 35, "answer": "crowded", "vi": "đông đúc", "ex": "The market was very crowded."}
+      - {"n": 36, "answer": "historic", "vi": "có tính lịch sử", "ex": "Hoi An is a historic town."}
+    lines:
+      - {"tom": "Thirty-one. ticket office. ticket office. Buy your tickets at the ticket office. Buy your tickets at the ticket office.", "focus": 0}
+      - {"tom": "Thirty-two. opening hours. opening hours. What are the opening hours? What are the opening hours?", "focus": 1, "reveal": [31]}
+      - {"tom": "Thirty-three. entrance fee. entrance fee. The entrance fee is fifty thousand dong. The entrance fee is fifty thousand dong.", "focus": 2, "reveal": [32]}
+      - {"tom": "Thirty-four. audio guide. audio guide. You can hire an audio guide. You can hire an audio guide.", "focus": 3, "reveal": [33]}
+      - {"tom": "Thirty-five. crowded. crowded. The market was very crowded. The market was very crowded.", "focus": 4, "reveal": [34]}
+      - {"tom": "Thirty-six. historic. historic. Hoi An is a historic town. Hoi An is a historic town.", "say": "Thirty-six. historic. historic. Hoy Ahn is a historic town. Hoy Ahn is a historic town.", "focus": 5, "reveal": [35]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [36]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (37–42)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 37, "answer": "street food", "vi": "đồ ăn đường phố", "ex": "You should try the street food."}
+      - {"n": 38, "answer": "night market", "vi": "chợ đêm", "ex": "We looked round the night market."}
+      - {"n": 39, "answer": "selfie", "vi": "ảnh tự chụp", "ex": "Let's take a selfie!"}
+      - {"n": 40, "answer": "tour group", "vi": "đoàn khách du lịch", "ex": "Our tour group had twenty people."}
+      - {"n": 41, "answer": "brochure", "vi": "tờ giới thiệu", "ex": "Take a brochure about the tours."}
+      - {"n": 42, "answer": "viewpoint", "vi": "điểm ngắm cảnh", "ex": "There's a great viewpoint at the top of the hill."}
+    lines:
+      - {"tom": "Thirty-seven. street food. street food. You should try the street food. You should try the street food.", "focus": 0}
+      - {"tom": "Thirty-eight. night market. night market. We looked round the night market. We looked round the night market.", "focus": 1, "reveal": [37]}
+      - {"tom": "Thirty-nine. selfie. selfie. Let's take a selfie! Let's take a selfie!", "focus": 2, "reveal": [38]}
+      - {"tom": "Forty. tour group. tour group. Our tour group had twenty people. Our tour group had twenty people.", "focus": 3, "reveal": [39]}
+      - {"tom": "Forty-one. brochure. brochure. Take a brochure about the tours. Take a brochure about the tours.", "focus": 4, "reveal": [40]}
+      - {"tom": "Forty-two. viewpoint. viewpoint. There's a great viewpoint at the top of the hill. There's a great viewpoint at the top of the hill.", "focus": 5, "reveal": [41]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [42]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (43–48)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 43, "answer": "What should we see today?", "vi": "Hôm nay mình nên xem gì?"}
+      - {"n": 44, "answer": "You should visit the old town.", "vi": "Bạn nên đi phố cổ."}
+      - {"n": 45, "answer": "Can I have a map, please?", "vi": "Cho tôi xin bản đồ."}
+      - {"n": 46, "answer": "Here you are. It's free.", "vi": "Đây ạ. Miễn phí."}
+      - {"n": 47, "answer": "What time does the museum open?", "vi": "Bảo tàng mấy giờ mở cửa?"}
+      - {"n": 48, "answer": "At nine, and it closes at five.", "vi": "Chín giờ, và đóng cửa lúc năm giờ."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-three. What should we see today? What should we see today?", "focus": 0}
+      - {"tom": "Forty-four. You should visit the old town. You should visit the old town.", "focus": 1, "reveal": [43]}
+      - {"tom": "Forty-five. Can I have a map, please? Can I have a map, please?", "focus": 2, "reveal": [44]}
+      - {"emma": "Forty-six. Here you are. It's free. Here you are. It's free.", "focus": 3, "reveal": [45]}
+      - {"emma": "Forty-seven. What time does the museum open? What time does the museum open?", "focus": 4, "reveal": [46]}
+      - {"tom": "Forty-eight. At nine, and it closes at five. At nine, and it closes at five.", "focus": 5, "reveal": [47]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [48]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (49–54)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 49, "answer": "How much is a ticket?", "vi": "Vé bao nhiêu tiền?"}
+      - {"n": 50, "answer": "It's free on Sundays.", "vi": "Chủ nhật được miễn phí."}
+      - {"n": 51, "answer": "Is there a guided tour in English?", "vi": "Có tour hướng dẫn bằng tiếng Anh không?"}
+      - {"n": 52, "answer": "Yes, at eleven o'clock.", "vi": "Có, lúc mười một giờ."}
+      - {"n": 53, "answer": "Can I take photos inside?", "vi": "Tôi chụp ảnh bên trong được không?"}
+      - {"n": 54, "answer": "Yes, but no flash, please.", "vi": "Được, nhưng xin đừng dùng đèn flash."}
+    lines:
+      - {"tom": "Forty-nine. How much is a ticket? How much is a ticket?", "focus": 0}
+      - {"emma": "Fifty. It's free on Sundays. It's free on Sundays.", "focus": 1, "reveal": [49]}
+      - {"emma": "Fifty-one. Is there a guided tour in English? Is there a guided tour in English?", "focus": 2, "reveal": [50]}
+      - {"tom": "Fifty-two. Yes, at eleven o'clock. Yes, at eleven o'clock.", "focus": 3, "reveal": [51]}
+      - {"tom": "Fifty-three. Can I take photos inside? Can I take photos inside?", "focus": 4, "reveal": [52]}
+      - {"emma": "Fifty-four. Yes, but no flash, please. Yes, but no flash, please.", "focus": 5, "reveal": [53]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [54]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (55–60)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 55, "answer": "Excuse me, I think I'm lost.", "vi": "Xin lỗi, hình như tôi bị lạc."}
+      - {"n": 56, "answer": "Where do you want to go?", "vi": "Bạn muốn đi đâu?"}
+      - {"n": 57, "answer": "Could you take our photo, please?", "vi": "Chụp giúp chúng tôi một tấm ảnh được không?"}
+      - {"n": 58, "answer": "Sure. Say cheese!", "vi": "Được. Cười lên nào!"}
+      - {"n": 59, "answer": "Is it far from here?", "vi": "Có xa đây không?"}
+      - {"n": 60, "answer": "No, it's a ten-minute walk.", "vi": "Không, đi bộ mười phút."}
+    lines:
+      - {"emma": "Fifty-five. Excuse me, I think I'm lost. Excuse me, I think I'm lost.", "focus": 0}
+      - {"tom": "Fifty-six. Where do you want to go? Where do you want to go?", "focus": 1, "reveal": [55]}
+      - {"tom": "Fifty-seven. Could you take our photo, please? Could you take our photo, please?", "focus": 2, "reveal": [56]}
+      - {"emma": "Fifty-eight. Sure. Say cheese! Sure. Say cheese!", "focus": 3, "reveal": [57]}
+      - {"emma": "Fifty-nine. Is it far from here? Is it far from here?", "focus": 4, "reveal": [58]}
+      - {"tom": "Sixty. No, it's a ten-minute walk. No, it's a ten-minute walk.", "focus": 5, "reveal": [59]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [60]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (61–66)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 61, "answer": "Let's look round the market.", "vi": "Đi dạo chợ đi."}
+      - {"n": 62, "answer": "Good idea. I want to buy some presents.", "vi": "Ý hay. Mình muốn mua ít quà."}
+      - {"n": 63, "answer": "The guide was really funny.", "vi": "Hướng dẫn viên vui tính thật."}
+      - {"n": 64, "answer": "I took over a hundred photos!", "vi": "Mình chụp hơn trăm tấm ảnh!"}
+      - {"n": 65, "answer": "Which museum should I visit?", "vi": "Tôi nên đi bảo tàng nào?"}
+      - {"n": 66, "answer": "The history museum is the best.", "vi": "Bảo tàng lịch sử là hay nhất."}
+    lines:
+      - {"tom": "Sixty-one. Let's look round the market. Let's look round the market.", "focus": 0}
+      - {"emma": "Sixty-two. Good idea. I want to buy some presents. Good idea. I want to buy some presents.", "focus": 1, "reveal": [61]}
+      - {"emma": "Sixty-three. The guide was really funny. The guide was really funny.", "focus": 2, "reveal": [62]}
+      - {"tom": "Sixty-four. I took over a hundred photos! I took over a hundred photos!", "focus": 3, "reveal": [63]}
+      - {"tom": "Sixty-five. Which museum should I visit? Which museum should I visit?", "focus": 4, "reveal": [64]}
+      - {"emma": "Sixty-six. The history museum is the best. The history museum is the best.", "focus": 5, "reveal": [65]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [66]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (67–72)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 67, "answer": "We got lost twice today!", "vi": "Hôm nay tụi mình lạc hai lần!"}
+      - {"n": 68, "answer": "Let's use the map on my phone.", "vi": "Dùng bản đồ trên điện thoại mình đi."}
+      - {"n": 69, "answer": "How long does the tour take?", "vi": "Tour mất bao lâu?"}
+      - {"n": 70, "answer": "About two hours.", "vi": "Khoảng hai tiếng."}
+      - {"n": 71, "answer": "Is there a café in the museum?", "vi": "Trong bảo tàng có quán cà phê không?"}
+      - {"n": 72, "answer": "Yes, on the second floor.", "vi": "Có, ở tầng hai."}
+    lines:
+      - {"emma": "Sixty-seven. We got lost twice today! We got lost twice today!", "focus": 0}
+      - {"tom": "Sixty-eight. Let's use the map on my phone. Let's use the map on my phone.", "say": "Sixty-eight. Let's yooz the map on my phone. Let's yooz the map on my phone.", "focus": 1, "reveal": [67]}
+      - {"emma": "Sixty-nine. How long does the tour take? How long does the tour take?", "focus": 2, "reveal": [68]}
+      - {"tom": "Seventy. About two hours. About two hours.", "focus": 3, "reveal": [69]}
+      - {"tom": "Seventy-one. Is there a café in the museum? Is there a café in the museum?", "focus": 4, "reveal": [70]}
+      - {"emma": "Seventy-two. Yes, on the second floor. Yes, on the second floor.", "focus": 5, "reveal": [71]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [72]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (73–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 73, "answer": "You shouldn't miss the night market.", "vi": "Bạn không nên bỏ lỡ chợ đêm."}
+      - {"n": 74, "answer": "Thanks for the tip!", "vi": "Cảm ơn lời khuyên nhé!"}
+      - {"n": 75, "answer": "Have you got a guidebook?", "vi": "Bạn có sách hướng dẫn không?"}
+      - {"n": 76, "answer": "No, I read about it online.", "vi": "Không, mình đọc trên mạng."}
+      - {"n": 77, "answer": "What a beautiful building!", "vi": "Tòa nhà đẹp quá!"}
+      - {"n": 78, "answer": "It's over two hundred years old.", "vi": "Nó hơn hai trăm năm tuổi rồi."}
+    lines:
+      - {"emma": "Seventy-three. You shouldn't miss the night market. You shouldn't miss the night market.", "focus": 0}
+      - {"tom": "Seventy-four. Thanks for the tip! Thanks for the tip!", "focus": 1, "reveal": [73]}
+      - {"emma": "Seventy-five. Have you got a guidebook? Have you got a guidebook?", "focus": 2, "reveal": [74]}
+      - {"tom": "Seventy-six. No, I read about it online. No, I read about it online.", "say": "Seventy-six. No, I red about it online. No, I red about it online.", "focus": 3, "reveal": [75]}
+      - {"tom": "Seventy-seven. What a beautiful building! What a beautiful building!", "focus": 4, "reveal": [76]}
+      - {"emma": "Seventy-eight. It's over two hundred years old. It's over two hundred years old.", "focus": 5, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 59.", "say": "Well done! See you in Unit fifty-nine.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 59."}
+

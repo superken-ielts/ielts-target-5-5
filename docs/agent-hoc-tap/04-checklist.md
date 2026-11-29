@@ -450,7 +450,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 40:* xong module Places, Unit 34–41 — 16 video (P2-75). Còn Unit 42 trở đi; module Study and work ở cuối file 09 mục 5.8.
   - *Đợt 41:* xong module Study and work, Unit 42–47 — 12 video (P2-76). Còn Unit 48 trở đi; module Hobbies and interests ở cuối file 09 mục 5.8.
   - *Đợt 42:* module Hobbies and interests, đưa lên `main` từng unit — xong Unit 48–53 (12 video, P2-77). Còn Unit 54 trở đi; module Holidays ở cuối file 09 mục 5.8.
-  - *Đợt 43:* module Holidays, đưa lên `main` từng unit — xong Unit 54–57 (8 video, P2-78). Còn Unit 58 trở đi.
+  - *Đợt 43:* module Holidays, đưa lên `main` từng unit — xong Unit 54–58 (10 video, P2-78). Còn Unit 59 trở đi.
 - [x] **P2-60** **GENKI Unit 0: gom thành bảy video 7–10 phút, bỏ đếm ngược** (đợt 27, 7 video, 1:00:10), theo yêu cầu người học. Chi tiết: file 07 mục 4.1, 4.4.
   - 19 video 2,5–5 phút của đợt 23 gom thành 7 video theo thứ tự học: Hiragana 1 (Unit 0 học gì, cách xem video, ba loại chữ, nguyên âm, hàng か さ), Hiragana 2 (hàng た → ん, cả bảng), Hiragana 3 (luyện tập, ゛゜, ゃゅょ), Hiragana 4 & Katakana 1 (っ, trường âm, bảng katakana), Katakana 2 (chữ dễ nhầm, dấu và ー, từ mượn, chữ Hán), Greetings, Numbers.
   - Không còn `wait` / `echo`: nhắc lại trong khoảng nghỉ sau mỗi chữ hoặc đọc cùng Yuki; câu đố nghỉ 3 giây (nghe – viết 2,5 giây) rồi tới đáp án, Emma nhắc "Pause the video if you need more time"; viết tay, tự giới thiệu, đếm 1–20 thì tự tạm dừng video.
@@ -558,11 +558,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Không khoảng lặng từ 3 giây: câu cuối cảnh tự trả lời `pause` 1,0. Đo bản dựng: bài giảng dài nhất 2,39–2,43 giây, nghe – viết 2,03–2,08 giây.
   - Word list Unit 48–53 (191 mục) thêm vào `work/wordlist.json` (nay 1687 mục), không sót mục nào; video nghe – viết đủ mọi mục ("chưa hiện: 0").
   - Test: unit khó U48, U49, U50, U52, U53; e2e: thẻ sách 106 video, Unit 1–53 mỗi unit hai nút.
-- [ ] **P2-78** **Oxford Word Skills Basic module Holidays: bài giảng và nghe – viết Unit 54–59, đưa lên `main` từng unit** (đợt 43; xong Unit 54–57: bài giảng 40:34, nghe – viết 38:37), theo yêu cầu người học: "tiếp tục, xong tới đâu push tới đó". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
-  - Bài giảng theo khuôn file 09 mục 5, đủ mọi bài tập trong sách, hình trong sách ở mọi video: Unit 54 Arranging a holiday (8:12); Unit 55 Booking a hotel room (unit khó, 12:23); Unit 56 At the airport (unit khó, 12:02); Unit 57 Beach holidays (7:57).
+- [ ] **P2-78** **Oxford Word Skills Basic module Holidays: bài giảng và nghe – viết Unit 54–59, đưa lên `main` từng unit** (đợt 43; xong Unit 54–58: bài giảng 48:45, nghe – viết 48:24), theo yêu cầu người học: "tiếp tục, xong tới đâu push tới đó". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
+  - Bài giảng theo khuôn file 09 mục 5, đủ mọi bài tập trong sách, hình trong sách ở mọi video: Unit 54 Arranging a holiday (8:12); Unit 55 Booking a hotel room (unit khó, 12:23); Unit 56 At the airport (unit khó, 12:02); Unit 57 Beach holidays (7:57); Unit 58 Sightseeing holidays (8:11).
   - Không khoảng lặng từ 3 giây: câu cuối cảnh tự trả lời `pause` 1,0. Đo bản dựng: bài giảng dài nhất 2,39–2,50 giây, nghe – viết 2,03–2,08 giây.
   - Word list Unit 54–59 (172 mục) thêm vào `work/wordlist.json` (nay 1859 mục), không sót mục nào; video nghe – viết đủ mọi mục ("chưa hiện: 0").
-  - Test: unit khó U55, U56; e2e: thẻ sách 114 video, Unit 1–57 mỗi unit hai nút.
+  - Test: unit khó U55, U56; e2e: thẻ sách 116 video, Unit 1–58 mỗi unit hai nút.
 
 ### Cổng G2
 
