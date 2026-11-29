@@ -1,0 +1,310 @@
+# Video nghe – viết (dictation) Unit 57 · Beach holidays — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U57-beach-holiday-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U57 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 57 chỉ có 17 mục: an hour or so phủ or so và so, go for a walk phủ walk; get, take (= đi bằng xe) đọc
+# trong get a bus, take a bus; phần 1 thêm từ và cụm từ trên trang sách (swimming costume, go swimming, spend, have lunch, go
+# for a swim, an hour or two, T-shirt, lovely and warm, in the late afternoon, have dinner) cho đủ 20 dòng trở lên.
+id: U57-beach-holiday-dictation
+activity: U57-words
+title: "Unit 57 · Beach holidays"
+subtitle: "Dictation · listen and write: beach holidays"
+title_vi: "Nghe – viết 10 phút: kỳ nghỉ ở biển — từ trong sách, từ thêm, câu giao tiếp"
+tag: "HOLIDAYS · UNIT 57"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 57: Beach holidays. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit fifty-seven: Beach holidays. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 57: kỳ nghỉ ở biển. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 25 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 36 useful sentences for conversation.", "say": "There are three parts. First, twenty-five words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-six useful sentences for conversation.", "vi": "Ba phần: 25 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 36 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "resort", "vi": "khu nghỉ dưỡng", "ex": "We stayed in a big holiday resort.", "w": ["resort"]}
+      - {"n": 2, "answer": "fly", "vi": "đi máy bay", "ex": "We flew to Bangkok on Friday.", "w": ["fly"]}
+      - {"n": 3, "answer": "get a bus", "vi": "đi xe buýt", "ex": "Then we got a bus to the beach.", "w": ["get"]}
+      - {"n": 4, "answer": "take a bus", "vi": "đi xe buýt", "ex": "You can take a bus from the airport.", "w": ["take"]}
+      - {"n": 5, "answer": "rent", "vi": "thuê (nhà, căn hộ)", "ex": "We rented a house near the sea.", "w": ["rent"]}
+      - {"n": 6, "answer": "apartment", "vi": "căn hộ", "ex": "The apartment had two bedrooms.", "w": ["apartment"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. resort. resort. We stayed in a big holiday resort. We stayed in a big holiday resort.", "focus": 0}
+      - {"emma": "Two. fly. fly. We flew to Bangkok on Friday. We flew to Bangkok on Friday.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. get a bus. get a bus. Then we got a bus to the beach. Then we got a bus to the beach.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. take a bus. take a bus. You can take a bus from the airport. You can take a bus from the airport.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. rent. rent. We rented a house near the sea. We rented a house near the sea.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. apartment. apartment. The apartment had two bedrooms. The apartment had two bedrooms.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "beach", "vi": "bãi biển", "ex": "We spent most mornings on the beach.", "w": ["beach"]}
+      - {"n": 8, "answer": "sea", "vi": "biển", "ex": "The sea was lovely and warm.", "w": ["sea"]}
+      - {"n": 9, "answer": "lie", "vi": "nằm", "ex": "I lay on the beach all afternoon.", "w": ["lie"]}
+      - {"n": 10, "answer": "sunbathe", "vi": "tắm nắng", "ex": "She likes to sunbathe by the pool.", "w": ["sunbathe"]}
+      - {"n": 11, "answer": "swimming costume", "vi": "đồ bơi", "ex": "I bought a new swimming costume."}
+      - {"n": 12, "answer": "shorts", "vi": "quần soóc", "ex": "He wore a T-shirt and shorts.", "w": ["shorts"]}
+    lines:
+      - {"emma": "Seven. beach. beach. We spent most mornings on the beach. We spent most mornings on the beach.", "focus": 0}
+      - {"emma": "Eight. sea. sea. The sea was lovely and warm. The sea was lovely and warm.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. lie. lie. I lay on the beach all afternoon. I lay on the beach all afternoon.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. sunbathe. sunbathe. She likes to sunbathe by the pool. She likes to sunbathe by the pool.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. swimming costume. swimming costume. I bought a new swimming costume. I bought a new swimming costume.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. shorts. shorts. He wore a T-shirt and shorts. He wore a T-shirt and shorts.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "relax", "vi": "nghỉ ngơi, thư giãn", "ex": "After lunch we relaxed in the shade.", "w": ["relax"]}
+      - {"n": 14, "answer": "an hour or so", "vi": "khoảng một tiếng", "ex": "We relaxed for an hour or so.", "w": ["or so", "so"]}
+      - {"n": 15, "answer": "go for a walk", "vi": "đi dạo", "ex": "Let's go for a walk on the beach.", "w": ["go for a walk", "walk"]}
+      - {"n": 16, "answer": "perfect", "vi": "hoàn hảo", "ex": "It was a perfect holiday.", "w": ["perfect"]}
+      - {"n": 17, "answer": "go swimming", "vi": "đi bơi", "ex": "He went swimming every morning."}
+      - {"n": 18, "answer": "spend", "vi": "ở, dành (thời gian)", "ex": "We spent ten days in France."}
+    lines:
+      - {"emma": "Thirteen. relax. relax. After lunch we relaxed in the shade. After lunch we relaxed in the shade.", "focus": 0}
+      - {"emma": "Fourteen. an hour or so. an hour or so. We relaxed for an hour or so. We relaxed for an hour or so.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. go for a walk. go for a walk. Let's go for a walk on the beach. Let's go for a walk on the beach.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. perfect. perfect. It was a perfect holiday. It was a perfect holiday.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. go swimming. go swimming. He went swimming every morning. He went swimming every morning.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. spend. spend. We spent ten days in France. We spent ten days in France.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "have lunch", "vi": "ăn trưa", "ex": "We had lunch in the apartment."}
+      - {"n": 20, "answer": "go for a swim", "vi": "đi bơi một lát", "ex": "I went for a swim in the sea."}
+      - {"n": 21, "answer": "an hour or two", "vi": "một hai tiếng", "ex": "It takes an hour or two to get there."}
+      - {"n": 22, "answer": "T-shirt", "vi": "áo phông", "ex": "He preferred a T-shirt and long shorts."}
+    lines:
+      - {"emma": "Nineteen. have lunch. have lunch. We had lunch in the apartment. We had lunch in the apartment.", "focus": 0}
+      - {"emma": "Twenty. go for a swim. go for a swim. I went for a swim in the sea. I went for a swim in the sea.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. an hour or two. an hour or two. It takes an hour or two to get there. It takes an hour or two to get there.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. T-shirt. T-shirt. He preferred a T-shirt and long shorts. He preferred a T-shirt and long shorts.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–25)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "lovely and warm", "vi": "dễ chịu và ấm áp", "ex": "The water was lovely and warm."}
+      - {"n": 24, "answer": "in the late afternoon", "vi": "vào cuối buổi chiều", "ex": "In the late afternoon we went for a walk."}
+      - {"n": 25, "answer": "have dinner", "vi": "ăn tối", "ex": "We had dinner in a restaurant near the beach."}
+    lines:
+      - {"emma": "Twenty-three. lovely and warm. lovely and warm. The water was lovely and warm. The water was lovely and warm.", "focus": 0}
+      - {"emma": "Twenty-four. in the late afternoon. in the late afternoon. In the late afternoon we went for a walk. In the late afternoon we went for a walk.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. have dinner. have dinner. We had dinner in a restaurant near the beach. We had dinner in a restaurant near the beach.", "focus": 2, "reveal": [24]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [25]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (26–31)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 26, "answer": "sunburn", "vi": "cháy nắng", "ex": "I got sunburn on the first day."}
+      - {"n": 27, "answer": "wave", "vi": "sóng", "ex": "The waves were very big today."}
+      - {"n": 28, "answer": "sand", "vi": "cát", "ex": "The sand was very hot."}
+      - {"n": 29, "answer": "shell", "vi": "vỏ sò", "ex": "The children collected shells on the beach."}
+      - {"n": 30, "answer": "beach umbrella", "vi": "ô che nắng ở bãi biển", "ex": "We sat under a beach umbrella."}
+      - {"n": 31, "answer": "lifeguard", "vi": "nhân viên cứu hộ", "ex": "Always swim near the lifeguard."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-six. sunburn. sunburn. I got sunburn on the first day. I got sunburn on the first day.", "focus": 0}
+      - {"tom": "Twenty-seven. wave. wave. The waves were very big today. The waves were very big today.", "focus": 1, "reveal": [26]}
+      - {"tom": "Twenty-eight. sand. sand. The sand was very hot. The sand was very hot.", "focus": 2, "reveal": [27]}
+      - {"tom": "Twenty-nine. shell. shell. The children collected shells on the beach. The children collected shells on the beach.", "focus": 3, "reveal": [28]}
+      - {"tom": "Thirty. beach umbrella. beach umbrella. We sat under a beach umbrella. We sat under a beach umbrella.", "focus": 4, "reveal": [29]}
+      - {"tom": "Thirty-one. lifeguard. lifeguard. Always swim near the lifeguard. Always swim near the lifeguard.", "focus": 5, "reveal": [30]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [31]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "snorkelling", "vi": "lặn với ống thở", "ex": "We went snorkelling near the island."}
+      - {"n": 33, "answer": "island", "vi": "hòn đảo", "ex": "We took a boat to a small island."}
+      - {"n": 34, "answer": "seafood", "vi": "hải sản", "ex": "We had seafood every evening."}
+      - {"n": 35, "answer": "coconut", "vi": "quả dừa", "ex": "I drank a fresh coconut on the beach."}
+      - {"n": 36, "answer": "sandcastle", "vi": "lâu đài cát", "ex": "The kids built a big sandcastle."}
+      - {"n": 37, "answer": "boat trip", "vi": "chuyến đi thuyền", "ex": "We went on a boat trip around the bay."}
+    lines:
+      - {"tom": "Thirty-two. snorkelling. snorkelling. We went snorkelling near the island. We went snorkelling near the island.", "focus": 0}
+      - {"tom": "Thirty-three. island. island. We took a boat to a small island. We took a boat to a small island.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. seafood. seafood. We had seafood every evening. We had seafood every evening.", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. coconut. coconut. I drank a fresh coconut on the beach. I drank a fresh coconut on the beach.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. sandcastle. sandcastle. The kids built a big sandcastle. The kids built a big sandcastle.", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. boat trip. boat trip. We went on a boat trip around the bay. We went on a boat trip around the bay.", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "tan", "vi": "làn da rám nắng", "ex": "She came back with a lovely tan."}
+      - {"n": 39, "answer": "sunset", "vi": "hoàng hôn", "ex": "We watched the sunset from the beach."}
+      - {"n": 40, "answer": "bay", "vi": "vịnh", "ex": "Ha Long Bay is very famous."}
+      - {"n": 41, "answer": "fishing village", "vi": "làng chài", "ex": "We visited a small fishing village."}
+      - {"n": 42, "answer": "deckchair", "vi": "ghế xếp nằm phơi nắng", "ex": "He fell asleep in a deckchair."}
+      - {"n": 43, "answer": "flip-flops", "vi": "dép tông", "ex": "Take your flip-flops; the sand is hot."}
+    lines:
+      - {"tom": "Thirty-eight. tan. tan. She came back with a lovely tan. She came back with a lovely tan.", "focus": 0}
+      - {"tom": "Thirty-nine. sunset. sunset. We watched the sunset from the beach. We watched the sunset from the beach.", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. bay. bay. Ha Long Bay is very famous. Ha Long Bay is very famous.", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. fishing village. fishing village. We visited a small fishing village. We visited a small fishing village.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. deckchair. deckchair. He fell asleep in a deckchair. He fell asleep in a deckchair.", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. flip-flops. flip-flops. Take your flip-flops; the sand is hot. Take your flip-flops; the sand is hot.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (44–49)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 44, "answer": "How was your holiday?", "vi": "Kỳ nghỉ của bạn thế nào?"}
+      - {"n": 45, "answer": "It was perfect, thanks.", "vi": "Tuyệt vời, cảm ơn."}
+      - {"n": 46, "answer": "Where did you stay?", "vi": "Bạn ở đâu?"}
+      - {"n": 47, "answer": "We rented an apartment near the beach.", "vi": "Tụi mình thuê một căn hộ gần biển."}
+      - {"n": 48, "answer": "What was the weather like?", "vi": "Thời tiết thế nào?"}
+      - {"n": 49, "answer": "Hot and sunny every day.", "vi": "Ngày nào cũng nắng nóng."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-four. How was your holiday? How was your holiday?", "focus": 0}
+      - {"tom": "Forty-five. It was perfect, thanks. It was perfect, thanks.", "focus": 1, "reveal": [44]}
+      - {"tom": "Forty-six. Where did you stay? Where did you stay?", "focus": 2, "reveal": [45]}
+      - {"emma": "Forty-seven. We rented an apartment near the beach. We rented an apartment near the beach.", "focus": 3, "reveal": [46]}
+      - {"emma": "Forty-eight. What was the weather like? What was the weather like?", "focus": 4, "reveal": [47]}
+      - {"tom": "Forty-nine. Hot and sunny every day. Hot and sunny every day.", "focus": 5, "reveal": [48]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [49]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (50–55)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 50, "answer": "Is the sea warm?", "vi": "Nước biển có ấm không?"}
+      - {"n": 51, "answer": "Yes, it's lovely. Come in!", "vi": "Có, dễ chịu lắm. Xuống đi!"}
+      - {"n": 52, "answer": "Shall we go for a walk?", "vi": "Mình đi dạo nhé?"}
+      - {"n": 53, "answer": "Good idea. Let's walk along the beach.", "vi": "Ý hay. Đi dọc bãi biển đi."}
+      - {"n": 54, "answer": "Don't forget your sun cream!", "vi": "Đừng quên kem chống nắng!"}
+      - {"n": 55, "answer": "I'm going to lie on the beach all day.", "vi": "Mình sẽ nằm trên bãi biển cả ngày."}
+    lines:
+      - {"tom": "Fifty. Is the sea warm? Is the sea warm?", "focus": 0}
+      - {"emma": "Fifty-one. Yes, it's lovely. Come in! Yes, it's lovely. Come in!", "focus": 1, "reveal": [50]}
+      - {"emma": "Fifty-two. Shall we go for a walk? Shall we go for a walk?", "focus": 2, "reveal": [51]}
+      - {"tom": "Fifty-three. Good idea. Let's walk along the beach. Good idea. Let's walk along the beach.", "focus": 3, "reveal": [52]}
+      - {"emma": "Fifty-four. Don't forget your sun cream! Don't forget your sun cream!", "focus": 4, "reveal": [53]}
+      - {"tom": "Fifty-five. I'm going to lie on the beach all day. I'm going to lie on the beach all day.", "focus": 5, "reveal": [54]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [55]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (56–61)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 56, "answer": "Is it safe to swim here?", "vi": "Bơi ở đây có an toàn không?"}
+      - {"n": 57, "answer": "Yes, but stay near the lifeguard.", "vi": "Có, nhưng ở gần nhân viên cứu hộ nhé."}
+      - {"n": 58, "answer": "Where can we hire a boat?", "vi": "Thuê thuyền ở đâu được?"}
+      - {"n": 59, "answer": "There's a place at the end of the beach.", "vi": "Có một chỗ ở cuối bãi biển."}
+      - {"n": 60, "answer": "How long did you stay?", "vi": "Bạn ở bao lâu?"}
+      - {"n": 61, "answer": "Ten days. It wasn't long enough!", "vi": "Mười ngày. Chưa đủ lâu!"}
+    lines:
+      - {"tom": "Fifty-six. Is it safe to swim here? Is it safe to swim here?", "focus": 0}
+      - {"emma": "Fifty-seven. Yes, but stay near the lifeguard. Yes, but stay near the lifeguard.", "focus": 1, "reveal": [56]}
+      - {"emma": "Fifty-eight. Where can we hire a boat? Where can we hire a boat?", "focus": 2, "reveal": [57]}
+      - {"tom": "Fifty-nine. There's a place at the end of the beach. There's a place at the end of the beach.", "focus": 3, "reveal": [58]}
+      - {"tom": "Sixty. How long did you stay? How long did you stay?", "focus": 4, "reveal": [59]}
+      - {"emma": "Sixty-one. Ten days. It wasn't long enough! Ten days. It wasn't long enough!", "focus": 5, "reveal": [60]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [61]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (62–67)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 62, "answer": "Let's have lunch in the shade.", "vi": "Ăn trưa trong bóng râm đi."}
+      - {"n": 63, "answer": "I got sunburnt on the first day.", "vi": "Ngày đầu mình bị cháy nắng."}
+      - {"n": 64, "answer": "Did you go swimming?", "vi": "Bạn có đi bơi không?"}
+      - {"n": 65, "answer": "Every morning, before breakfast.", "vi": "Sáng nào cũng bơi, trước bữa sáng."}
+      - {"n": 66, "answer": "The beach is five minutes from here.", "vi": "Bãi biển cách đây năm phút."}
+      - {"n": 67, "answer": "I'd love to go back next year.", "vi": "Mình muốn năm sau quay lại."}
+    lines:
+      - {"emma": "Sixty-two. Let's have lunch in the shade. Let's have lunch in the shade.", "focus": 0}
+      - {"tom": "Sixty-three. I got sunburnt on the first day. I got sunburnt on the first day.", "focus": 1, "reveal": [62]}
+      - {"emma": "Sixty-four. Did you go swimming? Did you go swimming?", "focus": 2, "reveal": [63]}
+      - {"tom": "Sixty-five. Every morning, before breakfast. Every morning, before breakfast.", "focus": 3, "reveal": [64]}
+      - {"tom": "Sixty-six. The beach is five minutes from here. The beach is five minutes from here.", "focus": 4, "reveal": [65]}
+      - {"emma": "Sixty-seven. I'd love to go back next year. I'd love to go back next year.", "focus": 5, "reveal": [66]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [67]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (68–73)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 68, "answer": "We took lots of photos.", "vi": "Tụi mình chụp nhiều ảnh lắm."}
+      - {"n": 69, "answer": "Can I see them?", "vi": "Cho mình xem với?"}
+      - {"n": 70, "answer": "Let's watch the sunset.", "vi": "Ngắm hoàng hôn đi."}
+      - {"n": 71, "answer": "What a beautiful view!", "vi": "Cảnh đẹp quá!"}
+      - {"n": 72, "answer": "I need a holiday!", "vi": "Mình cần một kỳ nghỉ!"}
+      - {"n": 73, "answer": "Me too. Let's go to the beach.", "vi": "Mình cũng vậy. Đi biển thôi."}
+    lines:
+      - {"emma": "Sixty-eight. We took lots of photos. We took lots of photos.", "focus": 0}
+      - {"tom": "Sixty-nine. Can I see them? Can I see them?", "focus": 1, "reveal": [68]}
+      - {"emma": "Seventy. Let's watch the sunset. Let's watch the sunset.", "focus": 2, "reveal": [69]}
+      - {"tom": "Seventy-one. What a beautiful view! What a beautiful view!", "focus": 3, "reveal": [70]}
+      - {"tom": "Seventy-two. I need a holiday! I need a holiday!", "focus": 4, "reveal": [71]}
+      - {"emma": "Seventy-three. Me too. Let's go to the beach. Me too. Let's go to the beach.", "focus": 5, "reveal": [72]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [73]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (74–79)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 74, "answer": "How did you get there?", "vi": "Bạn đến đó bằng gì?"}
+      - {"n": 75, "answer": "We flew to Da Nang, then got a taxi.", "vi": "Tụi mình bay ra Đà Nẵng rồi đi taxi."}
+      - {"n": 76, "answer": "Did you relax?", "vi": "Bạn có được nghỉ ngơi không?"}
+      - {"n": 77, "answer": "Yes, I read three books!", "vi": "Có, mình đọc hết ba cuốn sách!"}
+      - {"n": 78, "answer": "Can you take a photo of us?", "vi": "Chụp giúp tụi mình một tấm ảnh được không?"}
+      - {"n": 79, "answer": "Sure. Smile!", "vi": "Được. Cười lên nào!"}
+    lines:
+      - {"emma": "Seventy-four. How did you get there? How did you get there?", "focus": 0}
+      - {"tom": "Seventy-five. We flew to Da Nang, then got a taxi. We flew to Da Nang, then got a taxi.", "say": "Seventy-five. We flew to Dah Nang, then got a taxi. We flew to Dah Nang, then got a taxi.", "focus": 1, "reveal": [74]}
+      - {"tom": "Seventy-six. Did you relax? Did you relax?", "focus": 2, "reveal": [75]}
+      - {"emma": "Seventy-seven. Yes, I read three books! Yes, I read three books!", "say": "Seventy-seven. Yes, I red three books! Yes, I red three books!", "focus": 3, "reveal": [76]}
+      - {"tom": "Seventy-eight. Can you take a photo of us? Can you take a photo of us?", "focus": 4, "reveal": [77]}
+      - {"emma": "Seventy-nine. Sure. Smile! Sure. Smile!", "focus": 5, "reveal": [78]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [79]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 58.", "say": "Well done! See you in Unit fifty-eight.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 58."}
+
