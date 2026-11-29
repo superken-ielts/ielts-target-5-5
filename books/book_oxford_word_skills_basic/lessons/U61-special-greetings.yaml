@@ -1,0 +1,367 @@
+# Video Oxford Word Skills Basic · Unit 61 — I can use special greetings (sách in tr. 155, Answer key tr. 219).
+# Khuôn: file 09 mục 5.2 (unit thường, 7–10 phút). Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời
+# `pause: 1.0`).
+# Bài trong sách: đủ 1–3 theo Answer key tr. 219 (bài 1: nối 1–9 với a–j, cột a–j là hình trong sách; bài 2: mỗi câu một dòng đáp án
+# gồm mọi từ; bài 3 Test yourself: cột một của bảng, ba cảnh, Tom và Emma nói lời chúc và câu đáp). Unit một trang (bảng, Spotlight,
+# ba bài) nên thêm: lời chúc khi viết thiệp (kiểu thư General Training Task 1), nói gì trong bốn tình huống mới, Nói 1 (Tết, Giáng
+# sinh, sinh nhật), đến lượt bạn đáp lời chúc, ôn lỗi hay gặp, Nói 2: Part 1 "Celebrations" (Tom trả lời mẫu, rồi đến lượt bạn).
+# Bản đầu ước 6:35 nên thêm hai cảnh tình huống và Part 1 mẫu.
+# Hình trong sách: bảng lời chúc (ba cảnh, khung theo hàng), Spotlight cheers, cột a–j của bài 1, cột một của bảng (bài 3) — đo bằng
+# máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom về Đà Lạt ăn Tết mỗi năm (đi máy bay, Unit 56), ông sống cùng nhà, em
+# Bao 15 tuổi; Tom làm thêm ở quán cà phê; sinh nhật năm ngoái của Emma học viên làm bánh có tên Emma bằng tiếng Việt; bà của Emma đan
+# áo cho cả nhà; Emma về Anh dịp Giáng sinh năm nay (Unit 54). Mới: Tết vừa rồi lần đầu Tom lì xì cho em Bao vì đã đi làm thêm; ở Anh
+# nhà Emma gửi thiệp Giáng sinh, Giáng sinh nào bà cũng đan cho mỗi người một áo len; sinh nhật Tom nấu một bữa lớn với hai bạn cùng
+# phòng, gia đình gọi từ Đà Lạt.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U61-special-greetings.yaml
+id: U61-special-greetings
+activity: U61-words
+title: "Unit 61 · Special greetings"
+subtitle: "I can use special greetings"
+title_vi: "Lời chúc dịp đặc biệt: have a nice day, goodnight – sleep well, happy / merry Christmas, happy New Year, happy birthday, well done, congratulations, good luck, have a good journey, welcome home, cheers; thanks, you too, the same to you"
+tag: "SOCIAL ENGLISH · UNIT 61"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 61: special greetings. Today: what to say on birthdays, at Christmas and New Year, before an exam, and when someone goes on holiday."
+        say: "Welcome to Unit sixty-one: special greetings. Today: what to say on birthdays, at Christmas and New Year, before an exam, and when someone goes on holiday."
+        vi: "Unit 61: lời chúc dịp đặc biệt — sinh nhật, Giáng sinh, năm mới, trước kỳ thi, trước chuyến đi."
+      - tom: "And what to say back! No countdown: pause the video whenever you want to answer."
+        vi: "Và cách đáp lại! Không đếm ngược — tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Bảng lời chúc"
+    heading: "Special greetings (1) · goodbye · bed · Christmas, New Year, Easter"
+    heading_vi: "tr. 155 — cột 1: nói khi…, cột 2: lời chúc, cột 3: câu đáp"
+    image: {pdf: course-book, page: 156, clip: [26, 70, 479, 172]}
+    items:
+      - {box: [28, 87, 477, 114.5]}
+      - {box: [28, 114, 477, 130.5]}
+      - {box: [28, 130, 477, 170.5]}
+    lines:
+      - {emma: "Look at page one hundred and fifty-five. When you say goodbye, you can say: have a nice day, have a nice evening, or have a good weekend.", focus: 0, vi: "Chúc một ngày / buổi tối / cuối tuần vui vẻ."}
+      - {tom: "And the answer is: thanks, you too. Or: and you.", focus: 0, vi: "Cảm ơn, bạn cũng vậy."}
+      - {emma: "When someone is going to bed: goodnight, sleep well.", focus: 1, vi: "Chúc ngủ ngon."}
+      - {tom: "At Christmas, New Year and Easter: happy Christmas, or merry Christmas; happy New Year; happy Easter. Easter is a Christian festival in March or April.", focus: 2, vi: "Easter: lễ Phục sinh"}
+      - {emma: "The answer is the same greeting: happy Christmas! Or: the same to you.", focus: 2, vi: "the same to you: bạn cũng vậy nhé"}
+
+  - kind: figure
+    heading: "Special greetings (2) · birthday · well done · congratulations · good luck"
+    heading_vi: "tr. 155 — đáp lại: thank you, thanks"
+    image: {pdf: course-book, page: 156, clip: [26, 168, 479, 271]}
+    items:
+      - {box: [28, 169.5, 477, 185.5]}
+      - {box: [28, 185, 477, 213]}
+      - {box: [28, 212.5, 477, 241.5]}
+      - {box: [28, 241, 477, 269.5]}
+    lines:
+      - {tom: "On someone's birthday: happy birthday! The answer is: thank you, or thanks.", focus: 0}
+      - {emma: "When someone has done something well, or passed an exam: well done! Or: congratulations!", focus: 1, vi: "well done: giỏi lắm · congratulations: chúc mừng"}
+      - {tom: "When they are getting married, or having a baby: congratulations! Not well done.", focus: 2}
+      - {emma: "When they are going to do something difficult, for example an exam: good luck! Not good lucky.", focus: 3, vi: "good luck: chúc may mắn"}
+
+  - kind: figure
+    heading: "Special greetings (3) · holiday, journey · welcome · cheers"
+    heading_vi: "tr. 155 — chúc đi chơi vui, chào mừng trở về, nâng ly"
+    image: {pdf: course-book, page: 156, clip: [26, 267, 479, 379]}
+    items:
+      - {box: [28, 268.5, 477, 298.5]}
+      - {box: [28, 298, 477, 325.5]}
+      - {box: [28, 325, 477, 378]}
+    lines:
+      - {tom: "When someone is going away, for example on holiday: have a good holiday, have a nice time, or have a good journey.", focus: 0, vi: "journey: chuyến đi"}
+      - {emma: "When someone has arrived recently, or returned home after a long time: welcome to London, or welcome home, welcome back.", focus: 1, vi: "welcome home / back: mừng bạn đã về"}
+      - {tom: "And when you have a drink with friends, you say: cheers! The answer is also: cheers!", focus: 2, vi: "cheers: nâng ly, dzô"}
+
+  - kind: figure
+    chapter: "Spotlight: cheers"
+    heading: "Spotlight · cheers"
+    heading_vi: "tr. 155 — trong tiếng Anh nói, thân mật: cheers = cảm ơn; cheers = tạm biệt"
+    image: {pdf: course-book, page: 156, clip: [355, 395, 482, 524]}
+    items:
+      - {box: [357, 417, 480, 457.5]}
+      - {box: [357, 457, 480, 492.5]}
+      - {box: [357, 492, 480, 519]}
+    lines:
+      - {emma: "Look at the spotlight. Cheers has two other meanings in informal, spoken English.", focus: 0}
+      - {tom: "One: thank you. Here's the money you lent me. Oh, cheers.", focus: 1, vi: "cheers = cảm ơn"}
+      - {emma: "Two: goodbye. See you later. Cheers!", focus: 2, vi: "cheers = chào nhé"}
+
+  - kind: blanks
+    chapter: "Bài 1: nối câu và câu đáp"
+    heading: "Exercise 1 · Match 1–9 with a–j"
+    heading_vi: "Cột a–j bên trái — ví dụ: Merry Christmas! → b The same to you. (Answer key tr. 219)"
+    image: {pdf: course-book, page: 156, clip: [238, 400, 346, 557]}
+    items:
+      - {n: 1, q: "I'm going to New York.  →  ___", answer: "i — Have a good journey."}
+      - {n: 2, q: "Cheers!  →  ___", answer: "h — Cheers!"}
+      - {n: 3, q: "Goodnight.  →  ___", answer: "g — Sleep well."}
+      - {n: 4, q: "Hello! I'm back!  →  ___", answer: "d — Welcome home!"}
+      - {n: 5, q: "I'm 21 today.  →  ___", answer: "j — Happy birthday!"}
+      - {n: 6, q: "It's my driving test today.  →  ___", answer: "c — Good luck."}
+      - {n: 7, q: "Bob and I are getting married.  →  ___", answer: "f — Congratulations."}
+      - {n: 8, q: "I've passed my driving test.  →  ___", answer: "e — Well done!"}
+      - {n: 9, q: "Have a nice evening.  →  ___", answer: "a — You too."}
+    lines:
+      - emma: "Exercise 1. Match one to nine with a to j. The example is: merry Christmas! The same to you. Pause the video and try."
+        say: "Exercise one. Match one to nine with eigh to jay. The example is: merry Christmas! The same to you. Pause the video and try."
+        vi: "Bài 1: nối câu 1–9 với câu đáp a–j."
+      - {tom: "One, i: have a good journey. Two, h: cheers! Three, g: sleep well.", say: "One, eye: have a good journey. Two, aitch: cheers! Three, jee: sleep well.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four, d: welcome home! Five, j: happy birthday! Six, c: good luck.", say: "Four, dee: welcome home! Five, jay: happy birthday! Six, see: good luck.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven, f: congratulations. Eight, e: well done! Nine, a: you too.", say: "Seven, ef: congratulations. Eight, ee: well done! Nine, eigh: you too.", reveal: [7, 8, 9], focus: 8}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành cụm từ"
+    heading: "Exercise 2 · Complete the phrases"
+    heading_vi: "Mỗi câu một dòng đáp án (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "Have a nice / good d… / e… / w… / h… / j… / t…  →  ___", answer: "day, evening, weekend, holiday, journey, time"}
+      - {n: 2, q: "Happy C… / E… / N… Y… / b…  →  ___", answer: "Christmas, Easter, New Year, birthday"}
+      - {n: 3, q: "Goodn…! / Good l…! / Well d…! / W… home!  →  ___", answer: "Goodnight! Good luck! Well done! Welcome home!"}
+    lines:
+      - emma: "Exercise 2. Complete the phrases. Pause the video and try."
+        say: "Exercise two. Complete the phrases. Pause the video and try."
+        vi: "Bài 2: hoàn thành cụm từ."
+      - {tom: "One. Have a nice day, evening, weekend, holiday, journey, or time.", reveal: [1], focus: 0}
+      - {tom: "Two. Happy Christmas, Easter, New Year, birthday. Three. Goodnight! Good luck! Well done! Welcome home!", reveal: [2, 3], focus: 2}
+
+  - kind: figure
+    chapter: "Bài 3: Test yourself"
+    heading: "Exercise 3 · Test yourself: cover columns two and three (1)"
+    heading_vi: "tr. 155 — chỉ nhìn cột một: nhớ lời chúc và câu đáp; tạm dừng video rồi nghe Tom, Emma"
+    image: {pdf: course-book, page: 156, clip: [26, 86, 199, 213]}
+    items:
+      - {box: [28, 87.5, 197, 114]}
+      - {box: [28, 114, 197, 130]}
+      - {box: [28, 130, 197, 170]}
+      - {box: [28, 170, 197, 185]}
+      - {box: [28, 185, 197, 212.5]}
+    lines:
+      - {emma: "Exercise 3. Test yourself. Look at column one in the table, and cover columns two and three. Can you remember the phrases and responses? Pause the video and try.", say: "Exercise three. Test yourself. Look at column one in the table, and cover columns two and three. Can you remember the phrases and responses? Pause the video and try.", vi: "Bài 3: che cột hai, cột ba; nhớ lời chúc và câu đáp."}
+      - {tom: "You say goodbye: have a nice day! And the answer: thanks, you too.", focus: 0}
+      - {emma: "Someone is going to bed: goodnight, sleep well.", focus: 1}
+      - {tom: "It's Christmas: happy Christmas! And the answer: the same to you.", focus: 2}
+      - {emma: "It's their birthday: happy birthday! And the answer: thank you.", focus: 3}
+      - {tom: "They've passed an exam: well done! Or: congratulations!", focus: 4}
+
+  - kind: figure
+    heading: "Exercise 3 · Test yourself: cover columns two and three (2)"
+    heading_vi: "tr. 155 — ba hàng tiếp theo"
+    image: {pdf: course-book, page: 156, clip: [26, 211, 199, 299.5]}
+    items:
+      - {box: [28, 212.5, 197, 241]}
+      - {box: [28, 241, 197, 269]}
+      - {box: [28, 269, 197, 298]}
+    lines:
+      - {emma: "They're getting married: congratulations! And the answer: thank you.", focus: 0}
+      - {tom: "They're going to do something difficult: good luck!", focus: 1}
+      - {emma: "They're going on holiday: have a good holiday, or have a good journey!", focus: 2}
+
+  - kind: figure
+    heading: "Exercise 3 · Test yourself: cover columns two and three (3)"
+    heading_vi: "tr. 155 — hai hàng cuối"
+    image: {pdf: course-book, page: 156, clip: [26, 296.5, 199, 379]}
+    items:
+      - {box: [28, 298, 197, 325]}
+      - {box: [28, 325, 197, 378]}
+    lines:
+      - {tom: "Someone has returned home: welcome home! Or: welcome back!", focus: 0}
+      - {emma: "And with a drink: cheers! Cheers!", focus: 1}
+
+  - kind: bullets
+    chapter: "Viết lời chúc"
+    heading: "Writing a card or a message"
+    heading_vi: "Thêm ngoài sách — lời chúc trong thiệp, tin nhắn, thư (kiểu thư General Training Task 1)"
+    items:
+      - {en: "Congratulations on your new job! · Congratulations on passing your exam!", vi: "congratulations on + danh từ / -ing"}
+      - {en: "Good luck with your exam! · Good luck in your new job!", vi: "good luck with / in"}
+      - {en: "Get well soon! · Have a lovely holiday! · Welcome back!", vi: "mau khỏe nhé · đi chơi vui · mừng bạn trở lại"}
+      - {en: "Happy birthday! I hope you have a lovely day.", vi: "chúc sinh nhật"}
+      - {en: "Best wishes, · Love, (to family and close friends)", vi: "câu ký cuối thiệp"}
+    lines:
+      - {emma: "When you write a card, or a message, you often add more words. Congratulations on your new job! Congratulations on passing your exam!", focus: 0}
+      - {tom: "Good luck with your exam! Good luck in your new job!", focus: 1}
+      - {emma: "When someone is ill: get well soon! Before a holiday: have a lovely holiday! And when they come back: welcome back!", focus: 2, vi: "Get well soon: mau khỏe nhé"}
+      - {tom: "On a birthday card: happy birthday! I hope you have a lovely day.", focus: 3}
+      - {emma: "At the end, write: best wishes, or love, for family and close friends. You need these phrases for letters in the General Training writing test, too.", focus: 4}
+
+  - kind: qa
+    chapter: "Nói gì trong tình huống này?"
+    heading: "What do you say? · New situations"
+    heading_vi: "Dùng lời chúc khi viết thiệp — tạm dừng sau mỗi tình huống, nói trước rồi nghe Tom"
+    items:
+      - q: "Your friend has got a new job."
+        a: "Congratulations on your new job!"
+        ask: emma
+        by: tom
+        phrases: ["Congratulations on…"]
+      - q: "Your flatmate is ill in bed."
+        a: "Get well soon!"
+        ask: emma
+        by: tom
+        phrases: ["Get well soon!"]
+      - q: "Your friend is going to Japan tomorrow."
+        a: "Have a lovely holiday!"
+        ask: emma
+        by: tom
+        phrases: ["Have a lovely…"]
+      - q: "Your classmate has an exam tomorrow."
+        a: "Good luck with your exam!"
+        ask: emma
+        by: tom
+        phrases: ["Good luck with…"]
+    lines:
+      - {emma: "Now, what do you say? Listen to the situation, pause the video, and answer. Your friend has got a new job.", focus: 0}
+      - {tom: "Congratulations on your new job!", reveal: 0}
+      - {emma: "Your flatmate is ill in bed.", focus: 1}
+      - {tom: "Get well soon!", reveal: 1}
+      - {emma: "Your friend is going to Japan tomorrow.", focus: 2}
+      - {tom: "Have a lovely holiday!", reveal: 2}
+      - {emma: "Your classmate has an exam tomorrow.", focus: 3}
+      - {tom: "Good luck with your exam!", reveal: 3}
+
+  - kind: qa
+    chapter: "Nói 1: những ngày đặc biệt"
+    heading: "Speaking 1 · Special days"
+    heading_vi: "Tom kể Tết, Emma kể sinh nhật và Giáng sinh — tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, what do people say at Tet?"
+        a: "We say: chúc mừng năm mới. It means happy New Year. We also wish people health and luck."
+        ask: emma
+        by: tom
+        phrases: ["We say…", "It means…", "We also wish people…"]
+      - q: "What did you do last Tet?"
+        a: "I flew home to Da Lat. For the first time, I gave my little brother some lucky money, because now I have a job!"
+        ask: emma
+        by: tom
+        phrases: ["For the first time,…", "because now I…"]
+      - q: "And you, Emma? What happened on your last birthday?"
+        a: "My students made me a cake, with my name in Vietnamese. They all sang happy birthday. It was lovely!"
+        ask: tom
+        by: emma
+        phrases: ["My students made me…", "It was lovely!"]
+      - q: "What do people do at Christmas in England?"
+        a: "We say merry Christmas, and we send cards. And every Christmas, my grandmother knits a jumper for everyone!"
+        ask: tom
+        by: emma
+        phrases: ["We say…, and we…", "every Christmas,…"]
+    lines:
+      - {emma: "Now let's talk about special days. Tom, what do people say at Tet?", say: "Now let's talk about special days. Tom, what do people say at Tet?", focus: 0}
+      - {tom: "We say: chúc mừng năm mới. It means happy New Year. We also wish people health and luck.", say: "We say: chook mung nam moy. It means happy New Year. We also wish people health and luck.", reveal: 0, vi: "Chúc mừng năm mới; chúc sức khỏe, may mắn."}
+      - {emma: "What did you do last Tet?", focus: 1}
+      - {tom: "I flew home to Da Lat. For the first time, I gave my little brother some lucky money, because now I have a job!", say: "I flew home to Dah Lot. For the first time, I gave my little brother some lucky money, because now I have a job!", reveal: 1, vi: "Bay về Đà Lạt; lần đầu lì xì em trai vì giờ đã đi làm thêm!"}
+      - {tom: "And you, Emma? What happened on your last birthday?", focus: 2}
+      - {emma: "My students made me a cake, with my name in Vietnamese. They all sang happy birthday. It was lovely!", reveal: 2, vi: "Học viên làm bánh có tên Emma bằng tiếng Việt, cả lớp hát mừng sinh nhật."}
+      - {tom: "What do people do at Christmas in England?", focus: 3}
+      - {emma: "We say merry Christmas, and we send cards. And every Christmas, my grandmother knits a jumper for everyone!", reveal: 3, vi: "Nói merry Christmas, gửi thiệp; Giáng sinh nào bà cũng đan cho mỗi người một áo len!"}
+
+  - kind: practice
+    chapter: "Đến lượt bạn: đáp lời"
+    heading: "Your turn · What do you say?"
+    heading_vi: "Tạm dừng video sau mỗi câu và đáp lại; gợi ý ở dưới mỗi câu"
+    items:
+      - {q: "I'm going to Thailand tomorrow!", hint: "Have a good holiday! · Have a good journey!"}
+      - {q: "I passed my driving test!", hint: "Well done! · Congratulations!"}
+      - {q: "It's my birthday today.", hint: "Happy birthday!"}
+      - {q: "Happy New Year!", hint: "Happy New Year! · The same to you!"}
+      - {q: "I've got a job interview tomorrow.", hint: "Good luck!"}
+      - {q: "Hi! I'm back from England!", hint: "Welcome back! · Welcome home!"}
+    lines:
+      - {emma: "Your turn. I'll tell you some news. Pause the video after each sentence, and answer.", focus: 0, vi: "Đến lượt bạn: nghe tin rồi đáp lại."}
+      - {emma: "I'm going to Thailand tomorrow!", focus: 0, pause: 0.5}
+      - {emma: "I passed my driving test!", focus: 1, pause: 0.5}
+      - {emma: "It's my birthday today.", focus: 2, pause: 0.5}
+      - {emma: "Happy New Year!", focus: 3, pause: 0.5}
+      - {emma: "I've got a job interview tomorrow.", focus: 4, pause: 0.5}
+      - {emma: "Hi! I'm back from England!", focus: 5, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc với lời chúc — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Good lucky with your exam!  →  ___", answer: "Good luck with your exam!"}
+      - {n: 2, q: "Congratulation on your new job!  →  ___", answer: "Congratulations on your new job!"}
+      - {n: 3, q: "(a wedding) Well done!  →  ___", answer: "Congratulations!"}
+      - {n: 4, q: "Welcome to home!  →  ___", answer: "Welcome home!"}
+      - {n: 5, q: "Happy birthday! – You too!  →  ___", answer: "Thank you! / Thanks!"}
+      - {n: 6, q: "Happy Christmas! – Same for you!  →  ___", answer: "The same to you!"}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Good luck, not good lucky. Two. Congratulations, always with S.", say: "One. Good luck, not good lucky. Two. Congratulations, always with ess.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. For a wedding, say congratulations. Well done is for something you did well. Four. Welcome home: no to.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. On your birthday, the answer is thank you. It isn't my birthday too! Six. The same to you.", reveal: [5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Nói 2: Part 1"
+    heading: "IELTS Part 1 · Celebrations: Tom's answers"
+    heading_vi: "Câu hỏi Part 1 — trả lời 2–3 câu, có lý do; tạm dừng để tự trả lời trước"
+    items:
+      - q: "How do you usually celebrate your birthday?"
+        a: "Quite simply. My flatmates and I cook a big dinner, and my family call me from Da Lat."
+        ask: emma
+        by: tom
+        phrases: ["Quite simply.", "… and my family call me"]
+      - q: "What's the most important festival in your country?"
+        a: "Tet, the Lunar New Year. Everyone goes home to see their family."
+        ask: emma
+        by: tom
+        phrases: ["Tet, the Lunar New Year.", "Everyone goes home to…"]
+      - q: "Do people send cards in your country?"
+        a: "Not often. Now we usually send messages on our phones."
+        ask: emma
+        by: tom
+        phrases: ["Not often.", "Now we usually…"]
+    lines:
+      - {emma: "Now some IELTS part one questions about celebrations. Tom, how do you usually celebrate your birthday?", say: "Now some eye-elts part one questions about celebrations. Tom, how do you usually celebrate your birthday?", focus: 0}
+      - {tom: "Quite simply. My flatmates and I cook a big dinner, and my family call me from Da Lat.", say: "Quite simply. My flatmates and I cook a big dinner, and my family call me from Dah Lot.", reveal: 0, vi: "Đơn giản thôi: nấu một bữa lớn với bạn cùng phòng, gia đình gọi từ Đà Lạt."}
+      - {emma: "What's the most important festival in your country?", focus: 1}
+      - {tom: "Tet, the Lunar New Year. Everyone goes home to see their family.", reveal: 1, vi: "Tết Nguyên đán: ai cũng về nhà với gia đình."}
+      - {emma: "Do people send cards in your country?", focus: 2}
+      - {tom: "Not often. Now we usually send messages on our phones.", reveal: 2, vi: "Không nhiều; giờ thường nhắn tin trên điện thoại."}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · IELTS Part 1: Celebrations"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời 2–3 câu"
+    items:
+      - {q: "How do you usually celebrate your birthday?", hint: "I usually … with my family / friends · Last year I …"}
+      - {q: "What's the most important festival in your country?", hint: "Tet is the most important, because … · People …"}
+      - {q: "What do people say to each other at New Year?", hint: "We say … · It means …"}
+      - {q: "Do people send cards in your country?", hint: "Not really, we send messages · Yes, at …"}
+      - {q: "Do you prefer big parties or small celebrations?", hint: "I prefer … because …"}
+    lines:
+      - emma: "Now it's your turn. These are IELTS part one questions about celebrations. Pause the video after each question, and answer it."
+        say: "Now it's your turn. These are eye-elts part one questions about celebrations. Pause the video after each question, and answer it."
+        vi: "Đến lượt bạn: câu hỏi Part 1 về lễ, tiệc."
+      - {emma: "How do you usually celebrate your birthday?", focus: 0, pause: 0.5}
+      - {emma: "What's the most important festival in your country?", focus: 1, pause: 0.5}
+      - {emma: "What do people say to each other at New Year?", focus: 2, pause: 0.5}
+      - {emma: "Do people send cards in your country?", focus: 3, pause: 0.5}
+      - {emma: "Do you prefer big parties or small celebrations?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che cột hai, cột ba của bảng, nói lại từng lời chúc"
+    items:
+      - {en: "Have a nice day / evening / weekend / holiday / journey / time! – Thanks, you too. / And you.", vi: "chúc khi chia tay"}
+      - {en: "Goodnight, sleep well! · Happy / Merry Christmas! Happy New Year! Happy Easter! – The same to you!", vi: "đi ngủ, lễ Tết"}
+      - {en: "Happy birthday! · Well done! · Congratulations! · Good luck! – Thank you. / Thanks.", vi: "sinh nhật, thành công, may mắn"}
+      - {en: "Welcome home / back! · Welcome to London! · Cheers! (= thank you / goodbye)", vi: "chào mừng, nâng ly"}
+      - {en: "Next: Unit 62 · Asking for information", vi: "Tiếp theo: Unit 62 · Hỏi thông tin"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Have a nice day, evening, weekend, holiday, journey, or time! Thanks, you too.", focus: 0}
+      - {tom: "Goodnight, sleep well. Happy Christmas! Happy New Year! Happy Easter! The same to you!", focus: 1}
+      - {emma: "Happy birthday! Well done! Congratulations! Good luck! Thank you.", focus: 2}
+      - {tom: "Welcome home! Welcome back! Welcome to London! And cheers!", focus: 3}
+      - {emma: "Next time, Unit 62: asking for information. See you then!", say: "Next time, Unit sixty-two: asking for information. See you then!", focus: 4}

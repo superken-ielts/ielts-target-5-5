@@ -1,0 +1,308 @@
+# Video nghe – viết (dictation) Unit 61 · Special greetings — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U61-special-greetings-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U61 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 61 có 30 mục: have, nice, day đọc trong have a nice day; and trong and you; too trong you too; well (= in
+# a good way) trong sleep well; good luck phủ luck, the same to you phủ same, happy New Year phủ New Year. Mục many (as in how
+# many) sách in 26, 61 xếp vào Unit 62 theo trang thật (file 09 mục 3.3). Phần 1 thêm sáu cụm trên trang sách.
+id: U61-special-greetings-dictation
+activity: U61-words
+title: "Unit 61 · Special greetings"
+subtitle: "Dictation · listen and write: special greetings"
+title_vi: "Nghe – viết 10 phút: lời chúc dịp đặc biệt — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 61"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 61: Special greetings. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-one: Special greetings. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 61: lời chúc dịp đặc biệt. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 28 words from the book. You hear each word twice, and then an example sentence twice. Then 16 more useful words, and 34 useful sentences for conversation.", "say": "There are three parts. First, twenty-eight words from the book. You hear each word twice, and then an example sentence twice. Then sixteen more useful words, and thirty-four useful sentences for conversation.", "vi": "Ba phần: 28 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 16 từ thêm, 34 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "have a nice day", "vi": "chúc một ngày vui vẻ", "ex": "Bye! Have a nice day.", "w": ["have", "nice", "day"]}
+      - {"n": 2, "answer": "have a good weekend", "vi": "chúc cuối tuần vui vẻ", "ex": "See you on Monday. Have a good weekend!", "w": ["weekend"]}
+      - {"n": 3, "answer": "lovely", "vi": "tuyệt, đáng yêu", "ex": "Have a lovely evening!", "w": ["lovely"]}
+      - {"n": 4, "answer": "thanks, you too", "vi": "cảm ơn, bạn cũng vậy", "ex": "Have a nice day! – Thanks, you too.", "w": ["thanks", "you too", "too"]}
+      - {"n": 5, "answer": "and you", "vi": "còn bạn", "ex": "Have a good evening. – Thanks, and you.", "w": ["and"]}
+      - {"n": 6, "answer": "goodnight", "vi": "chúc ngủ ngon", "ex": "Goodnight, everyone.", "w": ["goodnight"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. have a nice day. have a nice day. Bye! Have a nice day. Bye! Have a nice day.", "focus": 0}
+      - {"emma": "Two. have a good weekend. have a good weekend. See you on Monday. Have a good weekend! See you on Monday. Have a good weekend!", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. lovely. lovely. Have a lovely evening! Have a lovely evening!", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. thanks, you too. thanks, you too. Have a nice day! – Thanks, you too. Have a nice day! – Thanks, you too.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. and you. and you. Have a good evening. – Thanks, and you. Have a good evening. – Thanks, and you.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. goodnight. goodnight. Goodnight, everyone. Goodnight, everyone.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "sleep well", "vi": "ngủ ngon nhé", "ex": "Goodnight. Sleep well.", "w": ["sleep", "well"]}
+      - {"n": 8, "answer": "happy Christmas, merry Christmas", "vi": "Giáng sinh vui vẻ", "ex": "Merry Christmas and a happy New Year!", "w": ["happy Christmas", "merry Christmas"]}
+      - {"n": 9, "answer": "happy New Year", "vi": "chúc mừng năm mới", "ex": "Happy New Year, everyone!", "w": ["happy New Year", "New Year"]}
+      - {"n": 10, "answer": "Easter", "vi": "lễ Phục sinh", "ex": "Easter is in March or April.", "w": ["Easter"]}
+      - {"n": 11, "answer": "the same to you", "vi": "bạn cũng vậy nhé", "ex": "Happy Christmas! – The same to you.", "w": ["the same to you", "same"]}
+      - {"n": 12, "answer": "birthday", "vi": "sinh nhật", "ex": "It's my birthday today.", "w": ["birthday"]}
+    lines:
+      - {"emma": "Seven. sleep well. sleep well. Goodnight. Sleep well. Goodnight. Sleep well.", "focus": 0}
+      - {"emma": "Eight. happy Christmas, merry Christmas. happy Christmas, merry Christmas. Merry Christmas and a happy New Year! Merry Christmas and a happy New Year!", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. happy New Year. happy New Year. Happy New Year, everyone! Happy New Year, everyone!", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. Easter. Easter. Easter is in March or April. Easter is in March or April.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. the same to you. the same to you. Happy Christmas! – The same to you. Happy Christmas! – The same to you.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. birthday. birthday. It's my birthday today. It's my birthday today.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "happy birthday", "vi": "chúc mừng sinh nhật", "ex": "Happy birthday! How old are you?", "w": ["happy birthday"]}
+      - {"n": 14, "answer": "well done", "vi": "giỏi lắm", "ex": "You passed? Well done!", "w": ["well done"]}
+      - {"n": 15, "answer": "congratulations", "vi": "chúc mừng", "ex": "Congratulations on your new baby!", "w": ["congratulations"]}
+      - {"n": 16, "answer": "good luck", "vi": "chúc may mắn", "ex": "Good luck in your exam!", "w": ["good luck", "luck"]}
+      - {"n": 17, "answer": "holiday", "vi": "kỳ nghỉ", "ex": "Have a good holiday!", "w": ["holiday"]}
+      - {"n": 18, "answer": "journey", "vi": "chuyến đi", "ex": "Have a good journey!", "w": ["journey"]}
+    lines:
+      - {"emma": "Thirteen. happy birthday. happy birthday. Happy birthday! How old are you? Happy birthday! How old are you?", "focus": 0}
+      - {"emma": "Fourteen. well done. well done. You passed? Well done! You passed? Well done!", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. congratulations. congratulations. Congratulations on your new baby! Congratulations on your new baby!", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. good luck. good luck. Good luck in your exam! Good luck in your exam!", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. holiday. holiday. Have a good holiday! Have a good holiday!", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. journey. journey. Have a good journey! Have a good journey!", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "time", "vi": "khoảng thời gian (vui)", "ex": "Have a nice time at the party!", "w": ["time"]}
+      - {"n": 20, "answer": "welcome", "vi": "chào mừng", "ex": "Welcome to London!", "w": ["welcome"]}
+      - {"n": 21, "answer": "welcome home, welcome back", "vi": "mừng bạn đã về", "ex": "Hi, Dad! Welcome home!"}
+      - {"n": 22, "answer": "cheers", "vi": "nâng ly; cảm ơn; chào nhé", "ex": "Cheers! Here's to the weekend!", "w": ["cheers"]}
+      - {"n": 23, "answer": "have a good journey", "vi": "chúc đi đường bình an", "ex": "You're going to Paris? Have a good journey!"}
+      - {"n": 24, "answer": "have a nice time", "vi": "chúc đi chơi vui", "ex": "Have a nice time in Bangkok!"}
+    lines:
+      - {"emma": "Nineteen. time. time. Have a nice time at the party! Have a nice time at the party!", "focus": 0}
+      - {"emma": "Twenty. welcome. welcome. Welcome to London! Welcome to London!", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. welcome home, welcome back. welcome home, welcome back. Hi, Dad! Welcome home! Hi, Dad! Welcome home!", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. cheers. cheers. Cheers! Here's to the weekend! Cheers! Here's to the weekend!", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. have a good journey. have a good journey. You're going to Paris? Have a good journey! You're going to Paris? Have a good journey!", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. have a nice time. have a nice time. Have a nice time in Bangkok! Have a nice time in Bangkok!", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–28)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "welcome to London", "vi": "chào mừng đến London", "ex": "Welcome to London! Is this your first visit?"}
+      - {"n": 26, "answer": "pass an exam", "vi": "thi đỗ", "ex": "She passed all her exams."}
+      - {"n": 27, "answer": "get married", "vi": "kết hôn", "ex": "They got married last year."}
+      - {"n": 28, "answer": "have a baby", "vi": "sinh em bé", "ex": "My sister is going to have a baby."}
+    lines:
+      - {"emma": "Twenty-five. welcome to London. welcome to London. Welcome to London! Is this your first visit? Welcome to London! Is this your first visit?", "focus": 0}
+      - {"emma": "Twenty-six. pass an exam. pass an exam. She passed all her exams. She passed all her exams.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. get married. get married. They got married last year. They got married last year.", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. have a baby. have a baby. My sister is going to have a baby. My sister is going to have a baby.", "focus": 3, "reveal": [27]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [28]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (29–34)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 29, "answer": "festival", "vi": "lễ hội", "ex": "Tet is the biggest festival in Vietnam."}
+      - {"n": 30, "answer": "celebrate", "vi": "ăn mừng, kỷ niệm", "ex": "How do you celebrate New Year?"}
+      - {"n": 31, "answer": "celebration", "vi": "lễ kỷ niệm", "ex": "We had a big celebration for Grandma's birthday."}
+      - {"n": 32, "answer": "anniversary", "vi": "ngày kỷ niệm", "ex": "Happy anniversary!"}
+      - {"n": 33, "answer": "wedding", "vi": "đám cưới", "ex": "The wedding is in June."}
+      - {"n": 34, "answer": "present", "vi": "quà", "ex": "Thank you for the lovely present!"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-nine. festival. festival. Tet is the biggest festival in Vietnam. Tet is the biggest festival in Vietnam.", "focus": 0}
+      - {"tom": "Thirty. celebrate. celebrate. How do you celebrate New Year? How do you celebrate New Year?", "focus": 1, "reveal": [29]}
+      - {"tom": "Thirty-one. celebration. celebration. We had a big celebration for Grandma's birthday. We had a big celebration for Grandma's birthday.", "focus": 2, "reveal": [30]}
+      - {"tom": "Thirty-two. anniversary. anniversary. Happy anniversary! Happy anniversary!", "focus": 3, "reveal": [31]}
+      - {"tom": "Thirty-three. wedding. wedding. The wedding is in June. The wedding is in June.", "focus": 4, "reveal": [32]}
+      - {"tom": "Thirty-four. present. present. Thank you for the lovely present! Thank you for the lovely present!", "focus": 5, "reveal": [33]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [34]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (35–40)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 35, "answer": "card", "vi": "thiệp", "ex": "I sent her a birthday card."}
+      - {"n": 36, "answer": "lucky money", "vi": "tiền lì xì", "ex": "Children get lucky money at Tet."}
+      - {"n": 37, "answer": "Lunar New Year", "vi": "Tết Nguyên đán", "ex": "Lunar New Year is in January or February."}
+      - {"n": 38, "answer": "fireworks", "vi": "pháo hoa", "ex": "We watched the fireworks at midnight."}
+      - {"n": 39, "answer": "get well soon", "vi": "mau khỏe nhé", "ex": "Get well soon!"}
+      - {"n": 40, "answer": "best wishes", "vi": "lời chúc tốt đẹp nhất", "ex": "Best wishes, Emma."}
+    lines:
+      - {"tom": "Thirty-five. card. card. I sent her a birthday card. I sent her a birthday card.", "focus": 0}
+      - {"tom": "Thirty-six. lucky money. lucky money. Children get lucky money at Tet. Children get lucky money at Tet.", "focus": 1, "reveal": [35]}
+      - {"tom": "Thirty-seven. Lunar New Year. Lunar New Year. Lunar New Year is in January or February. Lunar New Year is in January or February.", "focus": 2, "reveal": [36]}
+      - {"tom": "Thirty-eight. fireworks. fireworks. We watched the fireworks at midnight. We watched the fireworks at midnight.", "focus": 3, "reveal": [37]}
+      - {"tom": "Thirty-nine. get well soon. get well soon. Get well soon! Get well soon!", "focus": 4, "reveal": [38]}
+      - {"tom": "Forty. best wishes. best wishes. Best wishes, Emma. Best wishes, Emma.", "focus": 5, "reveal": [39]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [40]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (41–44)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 41, "answer": "candles", "vi": "nến", "ex": "She blew out the candles on her cake."}
+      - {"n": 42, "answer": "toast", "vi": "nâng ly chúc mừng", "ex": "Let's make a toast to the happy couple!"}
+      - {"n": 43, "answer": "decorations", "vi": "đồ trang trí", "ex": "We put up the Christmas decorations."}
+      - {"n": 44, "answer": "Christmas Eve", "vi": "đêm Giáng sinh", "ex": "We open one present on Christmas Eve."}
+    lines:
+      - {"tom": "Forty-one. candles. candles. She blew out the candles on her cake. She blew out the candles on her cake.", "focus": 0}
+      - {"tom": "Forty-two. toast. toast. Let's make a toast to the happy couple! Let's make a toast to the happy couple!", "focus": 1, "reveal": [41]}
+      - {"tom": "Forty-three. decorations. decorations. We put up the Christmas decorations. We put up the Christmas decorations.", "focus": 2, "reveal": [42]}
+      - {"tom": "Forty-four. Christmas Eve. Christmas Eve. We open one present on Christmas Eve. We open one present on Christmas Eve.", "focus": 3, "reveal": [43]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [44]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (45–50)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 45, "answer": "Have a nice weekend!", "vi": "Cuối tuần vui vẻ nhé!"}
+      - {"n": 46, "answer": "Thanks, you too.", "vi": "Cảm ơn, bạn cũng vậy."}
+      - {"n": 47, "answer": "Happy birthday! Here's a present for you.", "vi": "Chúc mừng sinh nhật! Quà cho bạn đây."}
+      - {"n": 48, "answer": "Thank you! Can I open it now?", "vi": "Cảm ơn! Mình mở bây giờ được không?"}
+      - {"n": 49, "answer": "I passed my exam!", "vi": "Mình thi đỗ rồi!"}
+      - {"n": 50, "answer": "Well done! I knew you could do it.", "vi": "Giỏi lắm! Mình biết bạn làm được mà."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-five. Have a nice weekend! Have a nice weekend!", "focus": 0}
+      - {"tom": "Forty-six. Thanks, you too. Thanks, you too.", "focus": 1, "reveal": [45]}
+      - {"emma": "Forty-seven. Happy birthday! Here's a present for you. Happy birthday! Here's a present for you.", "focus": 2, "reveal": [46]}
+      - {"tom": "Forty-eight. Thank you! Can I open it now? Thank you! Can I open it now?", "focus": 3, "reveal": [47]}
+      - {"tom": "Forty-nine. I passed my exam! I passed my exam!", "focus": 4, "reveal": [48]}
+      - {"emma": "Fifty. Well done! I knew you could do it. Well done! I knew you could do it.", "focus": 5, "reveal": [49]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [50]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (51–56)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 51, "answer": "We're getting married in June.", "vi": "Bọn mình sẽ cưới vào tháng Sáu."}
+      - {"n": 52, "answer": "Congratulations! That's wonderful news.", "vi": "Chúc mừng! Tin tuyệt vời quá."}
+      - {"n": 53, "answer": "My exam is tomorrow morning.", "vi": "Sáng mai mình thi."}
+      - {"n": 54, "answer": "Good luck! You'll be fine.", "vi": "Chúc may mắn! Bạn sẽ ổn thôi."}
+      - {"n": 55, "answer": "I'm flying to London tonight.", "vi": "Tối nay mình bay đi London."}
+      - {"n": 56, "answer": "Have a good journey! Call me when you arrive.", "vi": "Đi đường bình an! Đến nơi thì gọi mình nhé."}
+    lines:
+      - {"emma": "Fifty-one. We're getting married in June. We're getting married in June.", "focus": 0}
+      - {"tom": "Fifty-two. Congratulations! That's wonderful news. Congratulations! That's wonderful news.", "focus": 1, "reveal": [51]}
+      - {"tom": "Fifty-three. My exam is tomorrow morning. My exam is tomorrow morning.", "focus": 2, "reveal": [52]}
+      - {"emma": "Fifty-four. Good luck! You'll be fine. Good luck! You'll be fine.", "focus": 3, "reveal": [53]}
+      - {"emma": "Fifty-five. I'm flying to London tonight. I'm flying to London tonight.", "focus": 4, "reveal": [54]}
+      - {"tom": "Fifty-six. Have a good journey! Call me when you arrive. Have a good journey! Call me when you arrive.", "focus": 5, "reveal": [55]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [56]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (57–62)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 57, "answer": "Happy New Year!", "vi": "Chúc mừng năm mới!"}
+      - {"n": 58, "answer": "The same to you!", "vi": "Bạn cũng vậy nhé!"}
+      - {"n": 59, "answer": "I'm going to bed now.", "vi": "Mình đi ngủ đây."}
+      - {"n": 60, "answer": "Goodnight. Sleep well.", "vi": "Chúc ngủ ngon."}
+      - {"n": 61, "answer": "Hi! I'm back from Da Lat.", "vi": "Chào! Mình ở Đà Lạt về rồi."}
+      - {"n": 62, "answer": "Welcome back! How was it?", "vi": "Mừng bạn đã về! Thế nào?"}
+    lines:
+      - {"tom": "Fifty-seven. Happy New Year! Happy New Year!", "focus": 0}
+      - {"emma": "Fifty-eight. The same to you! The same to you!", "focus": 1, "reveal": [57]}
+      - {"emma": "Fifty-nine. I'm going to bed now. I'm going to bed now.", "focus": 2, "reveal": [58]}
+      - {"tom": "Sixty. Goodnight. Sleep well. Goodnight. Sleep well.", "focus": 3, "reveal": [59]}
+      - {"tom": "Sixty-one. Hi! I'm back from Da Lat. Hi! I'm back from Da Lat.", "say": "Sixty-one. Hi! I'm back from Dah Lot. Hi! I'm back from Dah Lot.", "focus": 4, "reveal": [60]}
+      - {"emma": "Sixty-two. Welcome back! How was it? Welcome back! How was it?", "focus": 5, "reveal": [61]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [62]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (63–68)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 63, "answer": "Here's the money I borrowed.", "vi": "Tiền mình mượn đây."}
+      - {"n": 64, "answer": "Oh, cheers!", "vi": "Ồ, cảm ơn nhé!"}
+      - {"n": 65, "answer": "I've got a new job!", "vi": "Mình có việc mới rồi!"}
+      - {"n": 66, "answer": "Congratulations on your new job!", "vi": "Chúc mừng bạn có việc mới!"}
+      - {"n": 67, "answer": "I've got a bad cold.", "vi": "Mình bị cảm nặng."}
+      - {"n": 68, "answer": "Oh dear. Get well soon!", "vi": "Ôi. Mau khỏe nhé!"}
+    lines:
+      - {"tom": "Sixty-three. Here's the money I borrowed. Here's the money I borrowed.", "focus": 0}
+      - {"emma": "Sixty-four. Oh, cheers! Oh, cheers!", "focus": 1, "reveal": [63]}
+      - {"emma": "Sixty-five. I've got a new job! I've got a new job!", "focus": 2, "reveal": [64]}
+      - {"tom": "Sixty-six. Congratulations on your new job! Congratulations on your new job!", "focus": 3, "reveal": [65]}
+      - {"tom": "Sixty-seven. I've got a bad cold. I've got a bad cold.", "focus": 4, "reveal": [66]}
+      - {"emma": "Sixty-eight. Oh dear. Get well soon! Oh dear. Get well soon!", "focus": 5, "reveal": [67]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [68]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (69–74)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 69, "answer": "Have a lovely Christmas in England!", "vi": "Giáng sinh ở Anh vui vẻ nhé!"}
+      - {"n": 70, "answer": "Thanks! Have a lovely Tet with your family.", "vi": "Cảm ơn! Ăn Tết vui với gia đình nhé."}
+      - {"n": 71, "answer": "What do you say at Tet?", "vi": "Ngày Tết người ta nói gì?"}
+      - {"n": 72, "answer": "We say: happy New Year!", "vi": "Mình nói: chúc mừng năm mới!"}
+      - {"n": 73, "answer": "Let's make a toast. Cheers!", "vi": "Nâng ly nào. Dzô!"}
+      - {"n": 74, "answer": "Cheers! To our friendship!", "vi": "Dzô! Vì tình bạn của chúng ta!"}
+    lines:
+      - {"tom": "Sixty-nine. Have a lovely Christmas in England! Have a lovely Christmas in England!", "focus": 0}
+      - {"emma": "Seventy. Thanks! Have a lovely Tet with your family. Thanks! Have a lovely Tet with your family.", "focus": 1, "reveal": [69]}
+      - {"emma": "Seventy-one. What do you say at Tet? What do you say at Tet?", "focus": 2, "reveal": [70]}
+      - {"tom": "Seventy-two. We say: happy New Year! We say: happy New Year!", "focus": 3, "reveal": [71]}
+      - {"emma": "Seventy-three. Let's make a toast. Cheers! Let's make a toast. Cheers!", "focus": 4, "reveal": [72]}
+      - {"tom": "Seventy-four. Cheers! To our friendship! Cheers! To our friendship!", "focus": 5, "reveal": [73]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [74]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (75–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 75, "answer": "It's my driving test today.", "vi": "Hôm nay mình thi lái xe."}
+      - {"n": 76, "answer": "Good luck! Drive carefully.", "vi": "Chúc may mắn! Lái cẩn thận nhé."}
+      - {"n": 77, "answer": "Thank you for the lovely card.", "vi": "Cảm ơn tấm thiệp dễ thương."}
+      - {"n": 78, "answer": "You're welcome. Happy birthday!", "vi": "Không có gì. Chúc mừng sinh nhật!"}
+    lines:
+      - {"tom": "Seventy-five. It's my driving test today. It's my driving test today.", "focus": 0}
+      - {"emma": "Seventy-six. Good luck! Drive carefully. Good luck! Drive carefully.", "focus": 1, "reveal": [75]}
+      - {"emma": "Seventy-seven. Thank you for the lovely card. Thank you for the lovely card.", "focus": 2, "reveal": [76]}
+      - {"tom": "Seventy-eight. You're welcome. Happy birthday! You're welcome. Happy birthday!", "focus": 3, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 62.", "say": "Well done! See you in Unit sixty-two.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 62."}
+
