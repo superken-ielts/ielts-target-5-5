@@ -1,0 +1,517 @@
+# Video Oxford Word Skills Basic · Unit 62 — I can ask for information (sách in tr. 156–157, Answer key tr. 219).
+# UNIT KHÓ (đợt 44): từ để hỏi và cụm hỏi (who, whose, which, why, how long / far / often / many, what kind of, what … like?, what's
+# wrong with, how about you?, worth seeing, the nearest), sáu bài — người Việt hay nhầm how long time, whose … belong to, which /
+# what, what does he like / what's he like. Câu hỏi là phần 1 bài nghe General Training và cả bài thi Nói. Video khoảng 11 phút:
+# phần sách, rồi từ để hỏi và loại câu trả lời (đoán trước đáp án bài nghe), đặt câu hỏi từ thông tin cần biết, làm quen một người
+# (Tom hỏi Emma, rồi đến lượt bạn), ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (Part 2 "a place in your city that you would recommend
+# to visitors": bài mẫu của Tom và Emma, rồi đến lượt bạn; ba câu thảo luận kiểu Part 3). Bản đầu ước 8:40 nên thêm cảnh đặt câu
+# hỏi, bài nói của Emma và phần thảo luận. Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối
+# cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–6 theo Answer key tr. 219 (bài 2: đáp án a–g là số câu hỏi ở bài 1; bài 6 ABOUT YOUR TOWN: Tom trả lời — Answer
+# key chỉ có câu trả lời mẫu của một người Thổ Nhĩ Kỳ).
+# Hình trong sách: hội thoại phần A (hai cảnh, khung theo cặp hỏi – đáp), Glossary và Spotlight whose / belong to, tranh quầy thông tin
+# du lịch có tám câu hỏi (hai cảnh rộng hết trang, khung theo bong bóng), Spotlight which or what? — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom ở chung căn hộ nhỏ gần trường đại học ở TP. Hồ Chí Minh từ hai năm
+# trước; Emma sống một mình ở căn hộ tầng tám (Unit 38), dạy ở TP. Hồ Chí Minh ba năm, về Anh dịp Giáng sinh, mê hải sản, trường có 12
+# giáo viên từ 5 nước. Mới: Tom giới thiệu Bưu điện Thành phố và Đường sách bên cạnh (đi xe buýt khoảng hai mươi phút), quán phở gần
+# căn hộ; Emma tự quyết định sang Việt Nam vì muốn dạy ở châu Á, mỗi năm về Anh một lần; Emma giới thiệu Bảo tàng Mỹ thuật (đi bộ
+# khoảng mười lăm phút từ căn hộ), thường dùng ứng dụng bản đồ.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U62-asking-information.yaml
+id: U62-asking-information
+activity: U62-words
+title: "Unit 62 · Asking for information"
+subtitle: "I can ask for information"
+title_vi: "Hỏi thông tin: who, whose, which, why, how long / far / often / many, what kind of, what … like?, what's wrong with?, how about you?, belong to, worth seeing, the nearest, recommend, open / close / shut"
+tag: "SOCIAL ENGLISH · UNIT 62"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 62: asking for information. Today: questions about people, and questions about places."
+        say: "Welcome to Unit sixty-two: asking for information. Today: questions about people, and questions about places."
+        vi: "Unit 62: hỏi thông tin — về người và về nơi chốn."
+      - tom: "In the IELTS listening test, you hear lots of these questions. No countdown: pause the video whenever you want to answer."
+        say: "In the eye-elts listening test, you hear lots of these questions. No countdown: pause the video whenever you want to answer."
+        vi: "Bài nghe IELTS có rất nhiều câu hỏi kiểu này; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Hỏi về người"
+    heading: "A · About people (1)"
+    heading_vi: "tr. 156 — who, what … like?, what does he do?, how long, how often, why"
+    image: {pdf: course-book, page: 157, clip: [24, 88, 482, 180]}
+    items:
+      - {box: [52, 97.5, 476, 111]}
+      - {box: [52, 111, 476, 124.5]}
+      - {box: [52, 124.5, 476, 138]}
+      - {box: [52, 138, 476, 151.5]}
+      - {box: [52, 151.5, 476, 165]}
+      - {box: [52, 165, 476, 178]}
+    lines:
+      - {emma: "Look at page one hundred and fifty-six. Someone is asking Tracey questions. Who do you live with, Tracey?", focus: 0}
+      - {emma: "My parents, and my younger brother.", focus: 0}
+      - {tom: "And what's your brother like? He's stupid, and a bit fat.", focus: 1, vi: "What's he like?: anh ấy là người thế nào?"}
+      - {emma: "And your boyfriend: what does he do? He works for an airline company.", focus: 2, vi: "What does he do?: anh ấy làm nghề gì?"}
+      - {tom: "How long have you known him? About two years.", focus: 3, vi: "how long: bao lâu"}
+      - {emma: "I understand you're learning Spanish. Yes, that's right.", focus: 4}
+      - {tom: "How often are the classes? Twice a week.", focus: 5, vi: "how often: bao lâu một lần"}
+
+  - kind: figure
+    heading: "A · About people (2)"
+    heading_vi: "tr. 156 — why, whose, what's wrong with…?, how about you?, what kind of"
+    image: {pdf: course-book, page: 157, clip: [24, 176, 482, 263]}
+    items:
+      - {box: [52, 178.5, 476, 192]}
+      - {box: [52, 192, 476, 205.5]}
+      - {box: [52, 205.5, 476, 219]}
+      - {box: [52, 219, 476, 232.5]}
+      - {box: [52, 232.5, 476, 259.5]}
+    lines:
+      - {emma: "And why Spanish? Because we want to live in Spain.", focus: 0, vi: "why: tại sao"}
+      - {tom: "Whose idea was it to live in Spain? My boyfriend's.", focus: 1, vi: "whose: của ai"}
+      - {emma: "What's wrong with England? He doesn't like the weather.", focus: 2, vi: "What's wrong with…?: … có vấn đề gì?"}
+      - {tom: "How about you? What do you think? Yeah, I think it's a good idea.", focus: 3, vi: "How about you?: còn bạn thì sao?"}
+      - {emma: "What kind of work can you do in Spain? My boyfriend can still work for his company, and I can get a job in a bar.", focus: 4, vi: "what kind of: loại … nào"}
+
+  - kind: figure
+    heading: "Glossary · Spotlight: whose and belong to"
+    heading_vi: "tr. 156 — Whose money is that? – It's mine. · Who does this bag belong to? – It's Ben's."
+    image: {pdf: course-book, page: 157, clip: [43, 272, 481, 342]}
+    items:
+      - {box: [45, 292.5, 201, 319.5]}
+      - {box: [212, 297, 478, 311]}
+      - {box: [212, 311, 478, 336]}
+    lines:
+      - {tom: "Look at the glossary. What's wrong with England? means: what's the problem with England?", focus: 0}
+      - {emma: "Look at the spotlight. Whose money is that? It's mine: it's my money.", focus: 1, vi: "mine: của tôi"}
+      - {tom: "Who does this bag belong to? It's Ben's: the bag belongs to Ben. We don't say: whose does this bag belong to?", focus: 2, vi: "belong to: thuộc về"}
+
+  - kind: blanks
+    chapter: "Bài 1: đặt câu hỏi"
+    heading: "Exercise 1 · Make questions from the words"
+    heading_vi: "Ví dụ: for / do / work / who / you / ? → Who do you work for? (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "you / often / there / go / how / do / ?  →  ___", answer: "How often do you go there?"}
+      - {n: 2, q: "like / what / music / do / kind of / you / ?  →  ___", answer: "What kind of music do you like?"}
+      - {n: 3, q: "he / does / what / do / ?  →  ___", answer: "What does he do?"}
+      - {n: 4, q: "have / lived / how long / there / you / ?  →  ___", answer: "How long have you lived there?"}
+      - {n: 5, q: "wrong / Peter / with / what's / ?  →  ___", answer: "What's wrong with Peter?"}
+      - {n: 6, q: "this / to / belong / does / who / ?  →  ___", answer: "Who does this belong to?"}
+      - {n: 7, q: "his / like / what's / flat / ?  →  ___", answer: "What's his flat like?"}
+      - {n: 8, q: "like / you / why / her / don't / ?  →  ___", answer: "Why don't you like her?"}
+    lines:
+      - emma: "Exercise 1. Make questions from the words. The example is: who do you work for? Pause the video and try."
+        say: "Exercise one. Make questions from the words. The example is: who do you work for? Pause the video and try."
+        vi: "Bài 1: sắp xếp từ thành câu hỏi."
+      - {tom: "One. How often do you go there? Two. What kind of music do you like? Three. What does he do? Four. How long have you lived there?", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. What's wrong with Peter? Six. Who does this belong to? Seven. What's his flat like? Eight. Why don't you like her?", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 2: tìm câu hỏi"
+    heading: "Exercise 2 · Find the right question in Exercise 1 for these answers"
+    heading_vi: "Ví dụ: Because she's horrible to me. → 8 (Why don't you like her?) (Answer key tr. 219)"
+    items:
+      - {n: a, q: "Ten years.  →  ___", answer: "4 — How long have you lived there?"}
+      - {n: b, q: "He's very angry with me.  →  ___", answer: "5 — What's wrong with Peter?"}
+      - {n: c, q: "It's small but very nice.  →  ___", answer: "7 — What's his flat like?"}
+      - {n: d, q: "Twice a year.  →  ___", answer: "1 — How often do you go there?"}
+      - {n: e, q: "It's mine.  →  ___", answer: "6 — Who does this belong to?"}
+      - {n: f, q: "He's a doctor.  →  ___", answer: "3 — What does he do?"}
+      - {n: g, q: "Rock and pop.  →  ___", answer: "2 — What kind of music do you like?"}
+    lines:
+      - emma: "Exercise 2. Find the right question in exercise 1 for these answers. The example is: because she's horrible to me. That's question eight: why don't you like her? Pause the video and try."
+        say: "Exercise two. Find the right question in exercise one for these answers. The example is: because she's horrible to me. That's question eight: why don't you like her? Pause the video and try."
+        vi: "Bài 2: tìm câu hỏi ở bài 1 cho mỗi câu trả lời."
+      - {tom: "a, four: ten years answers how long have you lived there? b, five: what's wrong with Peter? c, seven: what's his flat like? d, one: how often do you go there?", say: "eigh, four: ten years answers how long have you lived there? bee, five: what's wrong with Peter? see, seven: what's his flat like? dee, one: how often do you go there?", reveal: [a, b, c, d], focus: 3}
+      - {tom: "e, six: who does this belong to? f, three: what does he do? And g, two: what kind of music do you like?", say: "ee, six: who does this belong to? ef, three: what does he do? And jee, two: what kind of music do you like?", reveal: [e, f, g], focus: 6}
+
+  - kind: blanks
+    chapter: "Bài 3: hoàn thành hội thoại"
+    heading: "Exercise 3 · Complete the dialogues"
+    heading_vi: "Ví dụ: What kind of animal is it? – I think it's a horse. (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "How ___ do you go? – Every week.", answer: "often"}
+      - {n: 2, q: "___ jacket is this? – It's mine.", answer: "Whose"}
+      - {n: 3, q: "___'s she like? – She's very nice.", answer: "What"}
+      - {n: 4, q: "I don't speak German. ___ about you? – Yes, I speak a bit of German.", answer: "How / What"}
+      - {n: 5, q: "How ___ have you worked there? – Six months.", answer: "long"}
+      - {n: 6, q: "___ does this belong to? – I'm not sure. I think it's Mark's.", answer: "Who"}
+    lines:
+      - emma: "Exercise 3. Complete the dialogues. The example is: what kind of animal is it? I think it's a horse. Pause the video and try."
+        say: "Exercise three. Complete the dialogues. The example is: what kind of animal is it? I think it's a horse. Pause the video and try."
+        vi: "Bài 3: hoàn thành hội thoại."
+      - {tom: "One. How often do you go? Two. Whose jacket is this? Three. What's she like?", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. How about you? Or: what about you? Five. How long have you worked there? Six. Who does this belong to?", reveal: [4, 5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "Hỏi về nơi chốn"
+    heading: "B · About places (1): at Tourist Information"
+    heading_vi: "tr. 157 — What do you recommend? · How long is it open? · How far…? · Where's the nearest…?"
+    image: {pdf: course-book, page: 158, clip: [22, 28, 488, 154]}
+    items:
+      - {box: [29, 50, 186, 81]}
+      - {box: [36, 85.5, 156, 116]}
+      - {box: [27, 121.5, 163, 151]}
+      - {box: [296, 33, 484, 63.5]}
+    lines:
+      - {emma: "Part B: about places. A tourist is asking questions at Tourist Information. What do you recommend? That means: what do you think is good?", focus: 0, vi: "recommend: giới thiệu, khuyên"}
+      - {tom: "How long is it open? How many hours?", focus: 1}
+      - {emma: "How far is it to the river? How many metres?", focus: 2, vi: "how far: bao xa"}
+      - {tom: "Where's the nearest bank? That means: where's the first bank from here?", focus: 3, vi: "the nearest: gần nhất"}
+
+  - kind: figure
+    heading: "B · About places (2)"
+    heading_vi: "tr. 157 — How many…? · Is it worth seeing? · What time / When does it close / shut? (opp open) · Which…?"
+    image: {pdf: course-book, page: 158, clip: [22, 152, 488, 268]}
+    items:
+      - {box: [29, 156.5, 158, 187]}
+      - {box: [29, 191.5, 201, 221]}
+      - {box: [26, 228, 186, 258.5]}
+      - {box: [314, 231.5, 434, 263.5]}
+    lines:
+      - {emma: "How many places can we visit with this ticket?", focus: 0}
+      - {tom: "Is the castle worth seeing? That means: do you recommend the castle?", focus: 1, vi: "worth seeing: đáng xem"}
+      - {emma: "What time does the palace close? Or: when does it shut? The opposite is open.", say: "What time does the palace cloze? Or: when does it shut? The opposite is open.", focus: 2, vi: "close / shut: đóng cửa · open: mở cửa"}
+      - {tom: "Which restaurant do you recommend?", focus: 3, vi: "which: … nào (trong vài lựa chọn)"}
+
+  - kind: figure
+    chapter: "Spotlight: which or what?"
+    heading: "Spotlight · which or what?"
+    heading_vi: "tr. 157 — which: ít lựa chọn; what: các trường hợp khác"
+    image: {pdf: course-book, page: 158, clip: [233, 303, 482, 388]}
+    items:
+      - {box: [236, 329.5, 480, 353.5]}
+      - {box: [236, 353.5, 480, 380]}
+    lines:
+      - {emma: "Look at the spotlight. Use which when there is a small number of possibilities. We have a double room or a twin. Which do you prefer?", say: "Look at the spotlight. Yooz which when there is a small number of possibilities. We have a double room or a twin. Which do you prefer?", focus: 0}
+      - {tom: "In other situations, use what. What's the address of the hotel? Not: which is the address?", say: "In other situations, yooz what. What's the address of the hotel? Not: which is the address?", focus: 1}
+
+  - kind: blanks
+    chapter: "Bài 4: chọn đáp án đúng"
+    heading: "Exercise 4 · Circle the correct answers"
+    heading_vi: "Ví dụ: How far / long is it to the museum? → far (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "Which / what is your address?  →  ___", answer: "What"}
+      - {n: 2, q: "How long / long time do you need?  →  ___", answer: "long"}
+      - {n: 3, q: "What hour / time does it open?  →  ___", answer: "time"}
+      - {n: 4, q: "How much / many places did you visit?  →  ___", answer: "many"}
+      - {n: 5, q: "Where's the nearest / next café?  →  ___", answer: "nearest"}
+      - {n: 6, q: "Is the museum worth to see / seeing?  →  ___", answer: "seeing"}
+    lines:
+      - emma: "Exercise 4. Circle the correct answers. The example is: how far is it to the museum? Pause the video and try."
+        say: "Exercise four. Circle the correct answers. The example is: how far is it to the museum? Pause the video and try."
+        vi: "Bài 4: khoanh đáp án đúng."
+      - {tom: "One. What is your address? Two. How long do you need? Three. What time does it open?", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. How many places did you visit? Five. Where's the nearest café? Six. Is the museum worth seeing?", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 5: hoàn thành câu hỏi"
+    heading: "Exercise 5 · Complete the questions"
+    heading_vi: "Ví dụ: When does the post office open? (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "How ___ is it to the station?", answer: "far"}
+      - {n: 2, q: "How ___ places did you go to?", answer: "many"}
+      - {n: 3, q: "There are two. ___ do you want?", answer: "Which"}
+      - {n: 4, q: "___'s the phone number of the bank?", answer: "What"}
+      - {n: 5, q: "It opens at 8.00, but when does it ___?", answer: "close / shut"}
+      - {n: 6, q: "Is it ___ going to see Notre Dame?", answer: "worth"}
+      - {n: 7, q: "Where's the ___ underground station?", answer: "nearest"}
+      - {n: 8, q: "There's a lot to see. What do you ___?", answer: "recommend"}
+    lines:
+      - emma: "Exercise 5. Complete the questions. The example is: when does the post office open? Pause the video and try."
+        say: "Exercise five. Complete the questions. The example is: when does the post office open? Pause the video and try."
+        vi: "Bài 5: hoàn thành câu hỏi."
+      - {tom: "One. How far is it to the station? Two. How many places did you go to? Three. There are two. Which do you want? Four. What's the phone number of the bank?", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. When does it close? Or: shut. Six. Is it worth going to see Notre Dame? Seven. Where's the nearest underground station? Eight. What do you recommend?", say: "Five. When does it cloze? Or: shut. Six. Is it worth going to see Notr Dahm? Seven. Where's the nearest underground station? Eight. What do you recommend?", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: qa
+    chapter: "Bài 6: về thành phố của bạn"
+    heading: "Exercise 6 · About your town"
+    heading_vi: "Bài 6 (ABOUT YOUR TOWN) — Tom trả lời; tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, where do you live?"
+        a: "In Ho Chi Minh City, in a small flat near my university."
+        ask: emma
+        by: tom
+        phrases: ["In…, in a small flat near…"]
+      - q: "How long have you lived there?"
+        a: "About two years. Before that, I lived in Da Lat."
+        ask: emma
+        by: tom
+        phrases: ["About two years.", "Before that,…"]
+      - q: "Which places are worth visiting?"
+        a: "The old post office, and Book Street next to it. And Ben Thanh Market, of course."
+        ask: emma
+        by: tom
+        phrases: ["…, and … next to it.", "of course"]
+      - q: "How far are they from your home?"
+        a: "About twenty minutes by bus."
+        ask: emma
+        by: tom
+        phrases: ["About … minutes by…"]
+      - q: "Can you recommend any restaurants?"
+        a: "Yes. There's a great noodle restaurant near my flat. It's cheap, and the pho is delicious."
+        ask: emma
+        by: tom
+        phrases: ["There's a great…", "It's cheap, and…"]
+    lines:
+      - {emma: "Exercise 6 is about your town. Tom, where do you live?", say: "Exercise six is about your town. Tom, where do you live?", focus: 0}
+      - {tom: "In Ho Chi Minh City, in a small flat near my university.", say: "In Ho Chee Min City, in a small flat near my university.", reveal: 0, vi: "Ở TP. Hồ Chí Minh, căn hộ nhỏ gần trường đại học."}
+      - {emma: "How long have you lived there?", focus: 1}
+      - {tom: "About two years. Before that, I lived in Da Lat.", say: "About two years. Before that, I lived in Dah Lot.", reveal: 1, vi: "Khoảng hai năm; trước đó ở Đà Lạt."}
+      - {emma: "Which places are worth visiting?", focus: 2}
+      - {tom: "The old post office, and Book Street next to it. And Ben Thanh Market, of course.", say: "The old post office, and Book Street next to it. And Ben Tan Market, of course.", reveal: 2, vi: "Bưu điện Thành phố, Đường sách bên cạnh; và chợ Bến Thành."}
+      - {emma: "How far are they from your home?", focus: 3}
+      - {tom: "About twenty minutes by bus.", reveal: 3, vi: "Khoảng hai mươi phút đi xe buýt."}
+      - {emma: "Can you recommend any restaurants?", focus: 4}
+      - {tom: "Yes. There's a great noodle restaurant near my flat. It's cheap, and the pho is delicious.", say: "Yes. There's a great noodle restaurant near my flat. It's cheap, and the fuh is delicious.", reveal: 4, vi: "Có quán phở gần căn hộ: rẻ, phở ngon."}
+
+  - kind: bullets
+    chapter: "Từ để hỏi và câu trả lời"
+    heading: "Question words and the answers you hear"
+    heading_vi: "Thêm ngoài sách — bài nghe IELTS phần 1: nghe từ để hỏi, đoán trước loại đáp án"
+    items:
+      - {en: "How far? → 2 kilometres · How long? → 3 hours / two years", vi: "khoảng cách · thời gian"}
+      - {en: "How often? → twice a week · How many? → 12", vi: "tần suất · số lượng"}
+      - {en: "What time / When? → at 9.30 · on Monday", vi: "giờ, ngày"}
+      - {en: "Whose? → Mark's / mine · Who? → my sister", vi: "của ai · ai"}
+      - {en: "Which? → the double room · What kind of? → rock and pop", vi: "cái nào · loại gì"}
+    lines:
+      - {emma: "In the listening test, the question word tells you the kind of answer. How far? A distance: two kilometres. How long? A time: three hours, or two years.", focus: 0}
+      - {tom: "How often? Twice a week. How many? A number: twelve.", focus: 1}
+      - {emma: "What time, or when? At nine thirty, or on Monday.", focus: 2}
+      - {tom: "Whose? Mark's, or mine. Who? A person: my sister.", focus: 3}
+      - {emma: "Which? One of a small number: the double room. What kind of? Rock and pop.", focus: 4}
+
+  - kind: qa
+    chapter: "Đặt câu hỏi: đến lượt bạn"
+    heading: "Make the question · What do you want to know?"
+    heading_vi: "Nghe thông tin cần biết, tạm dừng video và đặt câu hỏi; rồi nghe Tom hỏi và Emma trả lời"
+    items:
+      - q: "You want to know the time the museum opens."
+        a: "What time does the museum open? – At nine o'clock."
+        ask: emma
+        by: tom
+        phrases: ["What time does … open?"]
+      - q: "You want to know the distance to the beach."
+        a: "How far is it to the beach? – About two kilometres."
+        ask: emma
+        by: tom
+        phrases: ["How far is it to…?"]
+      - q: "You want to know if the old town is a good place to visit."
+        a: "Is the old town worth seeing? – Yes, it's beautiful."
+        ask: emma
+        by: tom
+        phrases: ["Is … worth seeing?"]
+      - q: "You find a phone on the table."
+        a: "Who does this phone belong to? – I think it's Mai's."
+        ask: emma
+        by: tom
+        phrases: ["Who does … belong to?"]
+      - q: "Your friend goes to the gym. You want to know: every day? once a week?"
+        a: "How often do you go to the gym? – Three times a week."
+        ask: emma
+        by: tom
+        phrases: ["How often do you…?"]
+    lines:
+      - {emma: "Now let's make questions. I tell you what you want to know. Pause the video and make the question. You want to know the time the museum opens.", focus: 0}
+      - {tom: "What time does the museum open?", reveal: 0}
+      - {emma: "At nine o'clock. Next: you want to know the distance to the beach.", focus: 1}
+      - {tom: "How far is it to the beach?", reveal: 1}
+      - {emma: "About two kilometres. You want to know if the old town is a good place to visit.", focus: 2}
+      - {tom: "Is the old town worth seeing?", reveal: 2}
+      - {emma: "Yes, it's beautiful. You find a phone on the table.", focus: 3}
+      - {tom: "Who does this phone belong to?", reveal: 3}
+      - {emma: "I think it's Mai's. And your friend goes to the gym. You want to know: every day? Once a week?", say: "I think it's My's. And your friend goes to the gym. You want to know: every day? Once a week?", focus: 4}
+      - {tom: "How often do you go to the gym?", reveal: 4}
+      - {emma: "Three times a week.", focus: 4}
+
+  - kind: qa
+    chapter: "Làm quen: Tom hỏi Emma"
+    heading: "Getting to know someone · Tom asks Emma"
+    heading_vi: "Hỏi về người — tạm dừng sau mỗi câu hỏi, tự trả lời trước rồi nghe Emma"
+    items:
+      - q: "Emma, who do you live with?"
+        a: "Nobody! I live on my own, in a small flat on the eighth floor."
+        ask: tom
+        by: emma
+        phrases: ["I live on my own,…"]
+      - q: "How long have you lived in Vietnam?"
+        a: "Three years."
+        ask: tom
+        by: emma
+        phrases: ["Three years."]
+      - q: "Whose idea was it to come here?"
+        a: "Mine! I wanted to teach in Asia."
+        ask: tom
+        by: emma
+        phrases: ["Mine!", "I wanted to…"]
+      - q: "How often do you go back to England?"
+        a: "Once a year, at Christmas."
+        ask: tom
+        by: emma
+        phrases: ["Once a year, at…"]
+      - q: "What kind of food do you like?"
+        a: "Vietnamese food, of course! Especially seafood."
+        ask: tom
+        by: emma
+        phrases: ["…, of course!", "Especially…"]
+    lines:
+      - {tom: "Now I'm going to ask Emma some questions. Emma, who do you live with?", focus: 0}
+      - {emma: "Nobody! I live on my own, in a small flat on the eighth floor.", say: "Nobody! I liv on my own, in a small flat on the eighth floor.", reveal: 0, vi: "Không ai cả: sống một mình, căn hộ nhỏ tầng tám."}
+      - {tom: "How long have you lived in Vietnam?", focus: 1}
+      - {emma: "Three years.", reveal: 1}
+      - {tom: "Whose idea was it to come here?", focus: 2}
+      - {emma: "Mine! I wanted to teach in Asia.", reveal: 2, vi: "Của chị! Chị muốn dạy học ở châu Á."}
+      - {tom: "How often do you go back to England?", focus: 3}
+      - {emma: "Once a year, at Christmas.", reveal: 3, vi: "Mỗi năm một lần, dịp Giáng sinh."}
+      - {tom: "What kind of food do you like?", focus: 4}
+      - {emma: "Vietnamese food, of course! Especially seafood.", reveal: 4, vi: "Đồ ăn Việt Nam, tất nhiên! Nhất là hải sản."}
+
+  - kind: practice
+    chapter: "Làm quen: đến lượt bạn"
+    heading: "Your turn · Answer the questions about you"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời"
+    items:
+      - {q: "Who do you live with?", hint: "I live with my … · I share a flat with … · I live on my own."}
+      - {q: "What do you do?", hint: "I'm a student / a … · I work for …"}
+      - {q: "How long have you lived in your town?", hint: "For … years · All my life."}
+      - {q: "How often do you see your best friend?", hint: "Every day · once a week · twice a month"}
+      - {q: "What's your best friend like?", hint: "She's / He's very friendly / funny / kind …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "Who do you live with?", focus: 0, pause: 0.5}
+      - {emma: "What do you do?", focus: 1, pause: 0.5}
+      - {emma: "How long have you lived in your town?", focus: 2, pause: 0.5}
+      - {emma: "How often do you see your best friend?", focus: 3, pause: 0.5}
+      - {emma: "What's your best friend like?", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the questions"
+    heading_vi: "Lỗi người Việt hay mắc khi đặt câu hỏi — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "How long time do you need?  →  ___", answer: "How long do you need?"}
+      - {n: 2, q: "Whose does this bag belong to?  →  ___", answer: "Who does this bag belong to?"}
+      - {n: 3, q: "How many money did you spend?  →  ___", answer: "How much money did you spend?"}
+      - {n: 4, q: "Which is your phone number?  →  ___", answer: "What's your phone number?"}
+      - {n: 5, q: "Is the castle worth to see?  →  ___", answer: "Is the castle worth seeing?"}
+      - {n: 6, q: "(describe him) What does your brother like?  →  ___", answer: "What's your brother like?"}
+    lines:
+      - emma: "Let's review. These questions all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu hỏi có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. How long do you need? No time. Two. Who does this bag belong to?", reveal: [1, 2], focus: 1}
+      - {tom: "Three. How much money: money is uncountable. Four. What's your phone number: there are lots of possibilities.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. Worth seeing, with i n g. Six. To describe a person, say: what's your brother like? What does he like means: what are his hobbies?", say: "Five. Worth seeing, with eye en jee. Six. To describe a person, say: what's your brother like? What does he like means: what are his hobbies?", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a place in your city that you would recommend to visitors"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Tom (Bưu điện Thành phố và Đường sách)"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about the old post office in Ho Chi Minh City. It's a beautiful building, and it's more than a hundred years old."
+        say: "I'd like to talk about the old post office in Ho Chee Min City. It's a beautiful building, and it's more than a hundred years old."
+        note: "what and where"
+      - text: "It's about twenty minutes from my flat by bus. It's open every day, and it's free, so it's worth visiting."
+        note: "how far, when it's open"
+      - text: "Next to it, there's Book Street. You can look round the bookshops, and have a coffee under the trees."
+        note: "what you can do there"
+      - text: "I'd recommend it because it's quiet and interesting. You should go in the morning, when it isn't so hot."
+        note: "why you recommend it"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe a place in your city that you would recommend to visitors. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe a place in your city that you would recommend to visitors. Tom, can you start speaking now, please?", focus: 0, vi: "Luyện nói chung kiểu Part 2: một nơi trong thành phố bạn giới thiệu cho khách."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma giới thiệu Bảo tàng Mỹ thuật, Tom làm giám khảo"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about the Fine Arts Museum in Ho Chi Minh City. It's in a beautiful old yellow building, not far from Ben Thanh Market."
+        say: "I'd like to talk about the Fine Arts Museum in Ho Chee Min City. It's in a beautiful old yellow building, not far from Ben Tan Market."
+        note: "what and where"
+      - text: "It's about fifteen minutes from my flat on foot. It isn't expensive, and it's quiet inside, so it's a good place on a very hot day."
+        note: "how far, when to go"
+      - text: "You can see old and modern Vietnamese paintings, and you can learn a lot about the history of the country."
+        note: "what you can do there"
+      - text: "I'd recommend it because visitors often only see the markets. The museum shows you a different side of the city."
+        note: "why you recommend it"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a place in your city that you would recommend to visitors.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn"
+    heading: "Your turn · Part 2: a place in your city that you would recommend to visitors"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý"
+    items:
+      - {q: "What is the place, and where is it?", hint: "I'd like to talk about … · It's in / near …"}
+      - {q: "How far is it from your home, and when is it open?", hint: "It's about … minutes by … · It's open from … to …"}
+      - {q: "What can visitors do there?", hint: "You can look round … · You can see / eat / buy …"}
+      - {q: "Why would you recommend it?", hint: "I'd recommend it because … · It's worth visiting because …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use how far, worth visiting, and recommend."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz how far, worth visiting, and recommend."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "What is the place, and where is it?", focus: 0, pause: 0.5}
+      - {emma: "How far is it from your home, and when is it open?", focus: 1, pause: 0.5}
+      - {emma: "What can visitors do there?", focus: 2, pause: 0.5}
+      - {emma: "Why would you recommend it?", focus: 3, pause: 1.0}
+
+  - kind: qa
+    chapter: "Luyện nói chung: thảo luận"
+    heading: "Discussion · visitors and information"
+    heading_vi: "Câu hỏi kiểu Part 3: ý kiến + lý do + ví dụ"
+    items:
+      - q: "Is it better to ask people for directions, or to use a map app?"
+        a: "I usually use an app, because it's quick. But local people can tell you which places are really worth seeing."
+        ask: emma
+        by: tom
+        phrases: ["I usually…, because…", "But local people can…"]
+      - q: "What questions do tourists often ask in your city?"
+        a: "They often ask: how far is it to the market? And: what do you recommend to eat?"
+        ask: tom
+        by: emma
+        phrases: ["They often ask:…"]
+      - q: "Why is it important to ask good questions when you travel?"
+        a: "Because you learn more, and you can find great places that aren't in the guidebook."
+        ask: emma
+        by: tom
+        phrases: ["Because you…", "and you can…"]
+    lines:
+      - {emma: "Let's finish with some discussion questions. Is it better to ask people for directions, or to use a map app?", say: "Let's finish with some discussion questions. Is it better to ask people for directions, or to yooz a map app?", focus: 0}
+      - {tom: "I usually use an app, because it's quick. But local people can tell you which places are really worth seeing.", say: "I usually yooz an app, because it's quick. But local people can tell you which places are really worth seeing.", reveal: 0, vi: "Thường dùng ứng dụng cho nhanh; nhưng người địa phương chỉ được chỗ nào thật sự đáng xem."}
+      - {tom: "What questions do tourists often ask in your city?", focus: 1}
+      - {emma: "They often ask: how far is it to the market? And: what do you recommend to eat?", reveal: 1, vi: "Hay hỏi: ra chợ bao xa? Nên ăn gì?"}
+      - {emma: "Why is it important to ask good questions when you travel?", focus: 2}
+      - {tom: "Because you learn more, and you can find great places that aren't in the guidebook.", reveal: 2, vi: "Vì biết thêm nhiều, tìm được chỗ hay không có trong sách hướng dẫn."}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che đáp án, tự hỏi Tom về thành phố của Tom"
+    items:
+      - {en: "Who…? · What does he do? · What's he like? · Why…? · What's wrong with…? · How about you?", vi: "hỏi về người"}
+      - {en: "Whose money is that? – It's mine. · Who does this bag belong to? – It's Ben's.", vi: "của ai"}
+      - {en: "How long…? · How far…? · How often…? · How many…? · What kind of…?", vi: "how + …"}
+      - {en: "What do you recommend? · Is it worth seeing? · Where's the nearest…? · When does it open / close / shut? · Which…?", vi: "hỏi về nơi chốn"}
+      - {en: "Next: Unit 63 · Asking for things", vi: "Tiếp theo: Unit 63 · Nhờ và xin phép"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Who? What does he do? What's he like? Why? What's wrong with? How about you?", focus: 0}
+      - {tom: "Whose money is that? It's mine. Who does this bag belong to? It's Ben's.", focus: 1}
+      - {emma: "How long, how far, how often, how many, and what kind of.", focus: 2}
+      - {tom: "What do you recommend? Is it worth seeing? Where's the nearest bank? When does it open? And which?", focus: 3}
+      - {emma: "Next time, Unit 63: asking for things. See you then!", say: "Next time, Unit sixty-three: asking for things. See you then!", focus: 4}
