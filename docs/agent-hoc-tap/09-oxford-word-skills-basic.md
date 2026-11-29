@@ -35,7 +35,7 @@ unit hai video như đợt 37–38.
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–58 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–59 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 
 ---
@@ -195,7 +195,7 @@ lại ra y hệt).
   vẫn trong cùng một video (mục 5.2, hàng 9–10). Unit khó là unit nhiều từ, từ trừu tượng, nhiều cặp dễ nhầm, hay chủ đề
   hay gặp ở IELTS Part 2. Module People có 4 unit khó: 10 My family, 13 Describing people, 14 Character, 16 Feelings;
   Everyday life có 3 (17, 19, 22 — đợt 37); Food and drink có 2 (26, 28 — đợt 38); Getting around có 2 (30, 32 — đợt 39);
-  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 2 (55, 56 — đợt 43).
+  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43).
   Đầu kịch bản ghi `# UNIT KHÓ (đợt …)`; test dùng dấu này để cho phép tới 15 phút.
 - **Hình trong sách** (đợt 29, theo góp ý người học): tranh, bảng, đoạn văn của trang sách hiện ngay trong video, kèm
   khung đỏ chỉ đúng chỗ đang nói tới (mục 5.3a). Mọi unit đều có ít nhất một cảnh có hình (test kiểm): module People
@@ -520,12 +520,15 @@ khi dựng (trong `agents/`):
 - **Bảng rộng chia theo hàng** (đợt 43, Unit 58): bảng ba cột rộng cả trang (Word – Example – Meaning) cắt thành ba cảnh theo nhóm
   hàng, khung đỏ theo hàng; chữ bị giới hạn theo chiều ngang nên không cắt nhỏ hơn. Unit 58 một trang, bản đầu ước 6:32: thêm bài
   nghe kiểu phần 2 (hướng dẫn viên) và bài nói mẫu thứ hai — còn ước 7:58.
+- **Unit khó ước dưới 10 phút** (đợt 43, Unit 59): bản đầu ước 9:22, dưới mức 10 phút của unit khó; thêm hỏi lịch sự (Can I have…?
+  / Can you…?), bài nghe kiểu phần 1 (gọi ngân hàng báo mất thẻ, điền phiếu) và ba câu thảo luận — còn ước 11:17. Bài nối a–f thì
+  đặt cột a–f của sách làm hình bên cạnh, chữ to hơn ghi a–f vào dòng phụ.
 
 ### 5.7 Độ phủ video và chi tiết nhân vật
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays có 5/6 unit, tổng 48:45 (đợt 43). Cả sách: 58 video bài giảng, 9:15:43, 384 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:00:22 (đợt 43). Cả sách: 59 video bài giảng, 9:27:19, 393 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -846,6 +849,7 @@ Module Holidays (đợt 43, đưa lên `main` từng unit) — **unit khó** in 
 | **56 At the airport** | `U56-airport` | 12:02 | 20 | 13 | 1–8 (bài 2, 8 Test yourself: tranh quầy làm thủ tục, sáu tranh cắt bỏ chú thích; bài 3, 4 kèm bảng giờ bay; bài 7: Tom và Emma trả lời) | Bài 7: đi máy bay (8); đóng vai ở quầy làm thủ tục (6) | Part 2 "a time when you travelled by plane" (Tom, Emma, đến lượt bạn) | đoạn văn Check-in hai cảnh, tranh quầy làm thủ tục hai nửa, bảng giờ bay, Glossary hai cảnh, tranh Take-off and landing hai cảnh; luggage / baggage, đóng vai ở quầy làm thủ tục (mẫu, rồi người học làm hành khách), lỗi hay gặp |
 | 57 Beach holidays | `U57-beach-holiday` | 7:57 | 15 | 7 | 1–3 (bài 2: câu hai chỗ trống tách a / b; bài 3 Test yourself: tranh 1–4) | Kỳ nghỉ ở biển gần nhất (8) | Part 2 "a holiday by the sea that you enjoyed" (Emma: Vũng Tàu; đến lượt bạn) | đoạn văn hai cảnh, Glossary ba cảnh, tranh bãi biển hai cảnh (bài 3, tả tranh); quá khứ của động từ đi nghỉ, go for a walk ≠ go swimming, rent ≠ hire, lỗi hay gặp, thư cho bạn kiểu General Training |
 | 58 Sightseeing holidays | `U58-sightseeing` | 8:11 | 13 | 4 | 1–3 (bài 2: câu hai chỗ trống tách a / b; bài 3 ABOUT YOU: Tom và Emma trả lời tám câu) | Bài 3: khi đến thành phố mới (8); đóng vai ở quầy thông tin du lịch (6) | Part 2 "a city or town you visited as a tourist" (Tom: Hội An, Emma: Hà Nội; đến lượt bạn) | bảng Word – Example – Meaning ba cảnh, Spotlight should; should để khuyên khách du lịch, đóng vai ở quầy thông tin du lịch, Nghe và viết (hướng dẫn viên tour xe đạp), lỗi hay gặp |
+| **59 The bank and post office** | `U59-bank-post-office` | 11:36 | 19 | 9 | 1–6 (bài 1: nối 1–5 với a–f, khung a–f là hình trong sách; bài 4 kèm khung đáp án; bài 5: thêm một từ; bài 6 Test yourself: tám tranh cắt bỏ chú thích) | Bài 3: tiền ở nước bạn (8); đóng vai đổi tiền ở ngân hàng (6) | Part 1 "Money and post" (Tom, Emma, đến lượt bạn); thảo luận (3) | bảng Questions – Answers – Meaning ba cảnh, tranh gửi thư và gửi bưu kiện hai cảnh; từ về tiền, hỏi lịch sự, đóng vai đổi tiền, Nghe và viết (gọi ngân hàng báo mất thẻ), đến lượt người học ở bưu điện, lỗi hay gặp; tổng kết module |
 
 Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay, nghỉ biển, tham quan, ngân hàng và bưu điện:
 - **Tom:**
@@ -860,7 +864,9 @@ Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay,
     (Unit 57);
   - đến thành phố mới thì đi bộ quanh phố cổ, xem bản đồ trên điện thoại, đọc về các nơi trên mạng thay vì mua sách hướng dẫn,
     chụp nhiều ảnh món ăn; hè năm ngoái từ Đà Nẵng đi một ngày ra Hội An với gia đình: tour có hướng dẫn viên ở phố cổ, một ngôi
-    nhà cổ, chợ đêm, đèn lồng trên sông, lạc một lần (Unit 58).
+    nhà cổ, chợ đêm, đèn lồng trên sông, lạc một lần (Unit 58);
+  - chưa đổi tiền bao giờ, sang Úc sẽ cần đô la; trường có cây ATM; thường trả tiền bằng điện thoại (quét mã QR), ra chợ trả tiền
+    mặt; ông nội vẫn thích tiền mặt (Unit 59).
 - **Emma:**
   - về Anh dịp Giáng sinh năm nay, đặt vé sớm vì tháng 12 vé đắt; không cần visa vào Anh nhưng phải kiểm tra visa Việt Nam trước
     khi quay lại; mang quần áo ấm và cà phê Đà Lạt làm quà cho bố (Unit 54);
@@ -874,7 +880,9 @@ Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay,
     (Unit 57);
   - thích bảo tàng và phòng tranh, thích dạo chợ hơn cửa hàng lớn, thỉnh thoảng lạc đường, thích tour đi bộ; mùa xuân năm ngoái đi
     Hà Nội một mình một kỳ nghỉ cuối tuần dài: tour đi bộ phố cổ, Văn Miếu, phòng tranh, cà phê trứng, lạc trong các phố nhỏ (Unit
-    58).
+    58);
+  - thường rút tiền ở cây ATM ở sân bay; tháng trước gửi thiệp sinh nhật cho bà ở Anh — bà thích nhận thư thật, giữ mọi lá thư của
+    Emma trong một cái hộp (Unit 59).
 
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
@@ -935,10 +943,15 @@ thường. Module tiếp theo: **Holidays** (Unit 54–59, Review tr. 150–152)
 (148–149); Answer key tr. 218–219; chưa xem trang; đặt phòng, sân bay, ngân hàng là tình huống General Training, kỳ nghỉ là đề
 Part 2 hay gặp.
 
-Đợt 43 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 54–58. Unit khó: 55 Booking a hotel room (40 mục Word list, nhiều cụm
+Đợt 43 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 54–59. Unit khó: 55 Booking a hotel room (40 mục Word list, nhiều cụm
 cố định: I'd like to, I'm afraid not, never mind, what a shame; đặt phòng là tình huống General Training, "a hotel you stayed in"
 là đề Part 2 hay gặp); 56 At the airport (41 mục Word list, tám bài; bảng giờ bay và thông báo ở sân bay là kiểu bài nghe General
-Training, thứ tự các bước từ lúc lên máy bay đến khi ra khỏi nhà ga). Còn Unit 59–59.
+Training, thứ tự các bước từ lúc lên máy bay đến khi ra khỏi nhà ga); 59 The bank and post office (38 mục Word list, sáu bài; đổi
+tiền và gửi bưu phẩm là tình huống General Training). Module đủ 6/6 unit. Module tiếp theo: **Social English** (Unit 60–69, Review
+tr. 168–171): 60 Meeting people (tr. 153–154), 61 Special greetings (155), 62 Asking for information (156–157), 63 Asking for
+things (158–159), 64 Invitations (160), 65 Suggestions (161), 66 Offers (162–163), 67 Saying sorry (164), 68 Opinions (165), 69
+Using the phone (166–167); Answer key tr. 219–221; chưa xem trang; câu giao tiếp hằng ngày, gọi điện là tình huống General
+Training.
 
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
@@ -1029,7 +1042,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**58 video, 9:33:55** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**59 video, 9:43:34** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1091,10 +1104,11 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 56 · At the airport | `U56-airport-dictation` | 9:52 | 33 · 41 | 13 | 28 |
 | 57 · Beach holidays | `U57-beach-holiday-dictation` | 9:31 | 25 · 17 | 18 | 36 |
 | 58 · Sightseeing holidays | `U58-sightseeing-dictation` | 9:47 | 24 · 17 | 18 | 36 |
+| 59 · The bank and post office | `U59-bank-post-office-dictation` | 9:40 | 31 · 38 | 16 | 32 |
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 59 trở đi theo mục 5 (checklist P2-59, P2-78), module Holidays (cuối mục 5.8): xong unit nào thì đưa
-   lên `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9).
+1. Video Unit 60 trở đi theo mục 5 (checklist P2-59), module Social English (cuối mục 5.8). Mỗi unit hai video: bài giảng
+   (mục 5) và nghe – viết (mục 5.9).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.

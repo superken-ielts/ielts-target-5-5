@@ -5,10 +5,10 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
-## Đợt 43 — 29/11/2026: Oxford Word Skills Basic — module Holidays (Unit 54–58), 10 video
+## Đợt 43 — 29/11/2026: Oxford Word Skills Basic — module Holidays (Unit 54–59), 12 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 42 (`7986d4d`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit; đã
-lên: Unit 54 (`1015498`), Unit 55 (`9c2d23e`), Unit 56 (`641e3f2`), Unit 57 (`69724df`).
+lên: Unit 54 (`1015498`), Unit 55 (`9c2d23e`), Unit 56 (`641e3f2`), Unit 57 (`69724df`), Unit 58 (`bc77701`).
 
 ### Yêu cầu
 
@@ -53,6 +53,13 @@ trước mỗi lần).
   Chí Minh, Đà Lạt), đóng vai ở quầy thông tin du lịch Đà Lạt (Emma đánh vần họ Clarke), Nghe và viết kiểu bài nghe phần 2 (hướng
   dẫn viên tour xe đạp; đáp án hiện sau khi nghe), ôn lỗi hay gặp, Part 2 "a city or town you visited as a tourist" (Tom: Hội An,
   Emma: Hà Nội). Nghe – viết: Word list có 17 mục nên phần 1 thêm cụm từ trên trang sách.
+- **Unit 59 The bank and post office** (unit khó, hai trang, tr. 148–149, Answer key tr. 219): ở ngân hàng (*cash machine / ATM*,
+  *change … into*, *bureau de change*, *currency*, *exchange rate*, *sign*, *commission*, *charge*, *per cent*) và ở bưu điện
+  (*send a letter / a parcel*, *envelope*, *address*, *postcode*, *stamp*, *post*, *postbox*, *the postman delivers*, *scales*).
+  Unit khó: 38 mục Word list, sáu bài, hai tình huống General Training. Ngoài sách: từ về tiền (*cash*, *PIN*, *receipt*), hỏi
+  lịch sự (*Can I have…? / Can you…?*), đóng vai đổi tiền (Emma đổi bảng Anh), Nghe và viết kiểu bài nghe phần 1 (Emma gọi ngân
+  hàng báo mất thẻ, điền phiếu), đến lượt người học ở bưu điện, ôn lỗi hay gặp, câu hỏi Part 1 về tiền và thư từ, ba câu thảo
+  luận; tổng kết module nhắc làm Review tr. 150–152. Nghe – viết hẹn gặp ở module tiếp theo.
 
 | Unit | Video | Dài | Cảnh có hình | Bài trong sách |
 |---|---|---|---|---|
@@ -61,8 +68,9 @@ trước mỗi lần).
 | **56 At the airport** | `U56-airport` | 12:02 | 13 | 1–8 (bài 2, 8: Test yourself theo tranh; bài 7: Tom và Emma trả lời) |
 | 57 Beach holidays | `U57-beach-holiday` | 7:57 | 7 | 1–3 (bài 3: tranh 1–4) |
 | 58 Sightseeing holidays | `U58-sightseeing` | 8:11 | 4 | 1–3 (bài 3: Tom và Emma trả lời) |
+| **59 The bank and post office** | `U59-bank-post-office` | 11:36 | 9 | 1–6 (bài 6: Test yourself theo tranh) |
 
-- **5 video nghe – viết** (48:24), sinh từ `work/dictation/units_54_59.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề,
+- **6 video nghe – viết** (58:04), sinh từ `work/dictation/units_54_59.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề,
   câu giao tiếp khớp hồ sơ nhân vật; không `pause`.
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
@@ -72,6 +80,7 @@ trước mỗi lần).
 | 56 · At the airport | `U56-airport-dictation` | 9:52 | 33 · 41 | 13 | 28 |
 | 57 · Beach holidays | `U57-beach-holiday-dictation` | 9:31 | 25 · 17 | 18 | 36 |
 | 58 · Sightseeing holidays | `U58-sightseeing-dictation` | 9:47 | 24 · 17 | 18 | 36 |
+| 59 · The bank and post office | `U59-bank-post-office-dictation` | 9:40 | 31 · 38 | 16 | 32 |
 
 Thử và sửa trong lúc làm:
 - **Unit một trang quá ngắn** (đợt 43, Unit 54): trang sách chỉ có danh sách, Spotlight, Glossary và ba bài; bản đầu ước 6:19.
@@ -84,9 +93,12 @@ Thử và sửa trong lúc làm:
 - **Unit một trang: thêm thư, Part 2, tả tranh** (đợt 43, Unit 57): bản đầu ước 6:00 dù đã thêm Nói 1, quá khứ của động từ, cụm từ
   hay dùng và ôn lỗi; thêm thư thân mật kiểu General Training Task 1, Part 2 với bài mẫu của Emma và tả tranh bằng hiện tại tiếp
   diễn (dùng lại tranh của bài 3) — còn ước 7:50.
-- **Bảng rộng chia theo hàng** (đợt 43, Unit 58): bảng ba cột rộng cả trang (Word – Example – Meaning) cắt thành ba cảnh theo nhóm
-  hàng, khung đỏ theo hàng; chữ bị giới hạn theo chiều ngang nên không cắt nhỏ hơn. Unit 58 một trang, bản đầu ước 6:32: thêm bài
-  nghe kiểu phần 2 (hướng dẫn viên) và bài nói mẫu thứ hai — còn ước 7:58.
+- **Bảng rộng chia theo hàng** (đợt 43, Unit 58, 59): bảng ba cột rộng cả trang (Word – Example – Meaning, Questions – Answers –
+  Meaning) cắt thành ba cảnh theo nhóm hàng, khung đỏ theo hàng; chữ bị giới hạn theo chiều ngang nên không cắt nhỏ hơn. Unit 58
+  một trang, bản đầu ước 6:32: thêm bài nghe kiểu phần 2 (hướng dẫn viên) và bài nói mẫu thứ hai — còn ước 7:58.
+- **Unit khó ước dưới 10 phút** (đợt 43, Unit 59): bản đầu ước 9:22, dưới mức 10 phút của unit khó; thêm hỏi lịch sự (Can I have…?
+  / Can you…?), bài nghe kiểu phần 1 (gọi ngân hàng báo mất thẻ, điền phiếu) và ba câu thảo luận — còn ước 11:17. Bài nối a–f thì
+  đặt cột a–f của sách làm hình bên cạnh, chữ to hơn ghi a–f vào dòng phụ.
 - **Worker khởi động lại** (Unit 55): tiến trình dựng video nghe – viết bị dừng giữa chừng, không để lại file nào; dựng lại từ
   đầu, bộ nhớ tiếng đã đọc còn nên xong sau 4 phút.
 
@@ -99,15 +111,17 @@ Thử và sửa trong lúc làm:
 | `books/book_oxford_word_skills_basic/lessons/U56-airport.yaml` (+ `.mp4`) | Video bài giảng Unit 56 |
 | `books/book_oxford_word_skills_basic/lessons/U57-beach-holiday.yaml` (+ `.mp4`) | Video bài giảng Unit 57 |
 | `books/book_oxford_word_skills_basic/lessons/U58-sightseeing.yaml` (+ `.mp4`) | Video bài giảng Unit 58 |
+| `books/book_oxford_word_skills_basic/lessons/U59-bank-post-office.yaml` (+ `.mp4`) | Video bài giảng Unit 59 |
 | `books/book_oxford_word_skills_basic/lessons/U54-arranging-holiday-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 54 |
 | `books/book_oxford_word_skills_basic/lessons/U55-hotel-room-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 55 |
 | `books/book_oxford_word_skills_basic/lessons/U56-airport-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 56 |
 | `books/book_oxford_word_skills_basic/lessons/U57-beach-holiday-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 57 |
 | `books/book_oxford_word_skills_basic/lessons/U58-sightseeing-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 58 |
-| `books/book_oxford_word_skills_basic/work/dictation/units_54_59.py` | Dữ liệu nghe – viết Unit 54–58 |
+| `books/book_oxford_word_skills_basic/lessons/U59-bank-post-office-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 59 |
+| `books/book_oxford_word_skills_basic/work/dictation/units_54_59.py` | Dữ liệu nghe – viết Unit 54–59 |
 | `books/book_oxford_word_skills_basic/work/wordlist.json` | Word list Unit 54–59 (172 mục) |
-| `agents/tests/test_lesson_video.py` | Đợt 43 trong mô tả test; unit khó U55, U56 |
-| `tests/web/book.e2e.mjs` | Thẻ sách 116 video; Unit 1–58 mỗi unit hai nút; unit khó 55, 56 |
+| `agents/tests/test_lesson_video.py` | Đợt 43 trong mô tả test; unit khó U55, U56, U59 |
+| `tests/web/book.e2e.mjs` | Thẻ sách 118 video; Unit 1–59 mỗi unit hai nút; unit khó 55, 56, 59 |
 | `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 5.1, 5.6, 5.7, 5.8, 5.9, 6 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-78; đợt 43 ở P2-59 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 43 |
@@ -117,18 +131,18 @@ Thử và sửa trong lúc làm:
 
 | Lệnh | Kết quả |
 |---|---|
-| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 116 video (58 bài giảng, 58 nghe – viết) |
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 118 video (59 bài giảng, 59 nghe – viết) |
 | `cd agents && python -m pytest -q` | 150 passed, 5 skipped (5 test video tiếng Nhật cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 16 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 116 video, Unit 1–58 mỗi unit hai nút (bài giảng 7–10 phút, unit khó từ 10 phút; nghe – viết 9–10 phút) |
-| `python -m lesson_video check` / `phonemes` (10 kịch bản) | Hợp lệ, không còn ⚠ |
-| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U54…U58 --level all` | Cả 5 unit "chưa hiện: 0" |
-| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (10 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,39–2,50 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,03–2,08 giây (cuối video) |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 118 video, Unit 1–59 mỗi unit hai nút (bài giảng 7–10 phút, unit khó từ 10 phút; nghe – viết 9–10 phút) |
+| `python -m lesson_video check` / `phonemes` (12 kịch bản) | Hợp lệ, không còn ⚠ |
+| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U54…U59 --level all` | Cả 6 unit "chưa hiện: 0" |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (12 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,39–2,50 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,03–2,08 giây (cuối video) |
 | Xem trước khung hình (`scenepick.py`, thư mục xem thử ngoài repo) và khung hình bản dựng | Khung đỏ đúng dòng, đúng ô; chữ trên hình đủ to; đáp án hiện đúng lúc; mỗi câu một chỗ trống |
 
 ### Còn treo
 
-- Unit 59–59 chưa có video (P2-78): làm tiếp, xong unit nào đưa lên `main` unit đó.
+- Unit 60 trở đi chưa có video (P2-59): module Social English ở cuối file 09 mục 5.8.
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
 
 ## Đợt 42 — 25–26/11/2026: Oxford Word Skills Basic — module Hobbies and interests (Unit 48–53), 12 video
