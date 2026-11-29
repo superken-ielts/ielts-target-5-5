@@ -454,13 +454,13 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Oxford Word Skills Basic: 92 phiên 30 phút; Unit 1–56 mỗi unit một video (7–10 phút, unit khó tới 15 phút) và một video nghe – viết 10 phút; phiên Unit 6 mở trang sách và Answer key", async () => {
+  await step("Oxford Word Skills Basic: 92 phiên 30 phút; Unit 1–57 mỗi unit một video (7–10 phút, unit khó tới 15 phút) và một video nghe – viết 10 phút; phiên Unit 6 mở trang sách và Answer key", async () => {
     await page.click('nav button[data-go="book"]');
     await page.waitForSelector("#p-book .bk-lib");
     const card = page.locator("#p-book .bk-lib", { hasText: "Oxford Word Skills Basic" });
     const text = await card.textContent();
     assert.match(text, /Elementary – Pre-intermediate · CEFR A1 → A2/);
-    assert.match(text, /81 unit · 11 test · 112 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM)
+    assert.match(text, /81 unit · 11 test · 114 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM)
     assert.match(text, /92 phiên × 30 phút/);
     await card.locator(".btn-primary").click();
     await page.waitForSelector("#p-book .bk-next");
@@ -486,7 +486,7 @@ try{
                    "Unit 48 · Likes and dislikes", "Unit 49 · Sport", "Unit 50 · Free time",       // đợt 42: Hobbies and interests
                    "Unit 51 · Music", "Unit 52 · Films", "Unit 53 · The media",
                    "Unit 54 · Arranging a holiday", "Unit 55 · Booking a hotel room",              // đợt 43: Holidays
-                   "Unit 56 · At the airport"];
+                   "Unit 56 · At the airport", "Unit 57 · Beach holidays"];
     const hard = ["Unit 10 · My family", "Unit 13 · Describing people", "Unit 14 · Character", "Unit 16 · Feelings",
                   "Unit 17 · My routine", "Unit 19 · Buying clothes", "Unit 22 · Illness", "Unit 26 · Buying food",
                   "Unit 28 · In a restaurant", "Unit 30 · Trains", "Unit 32 · Roads and traffic", "Unit 35 · My town",

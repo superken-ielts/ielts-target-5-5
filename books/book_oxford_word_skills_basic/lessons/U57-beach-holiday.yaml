@@ -1,0 +1,379 @@
+# Video Oxford Word Skills Basic · Unit 57 — I can describe a beach holiday (sách in tr. 146, Answer key tr. 219).
+# Khuôn: file 09 mục 5.2 (unit thường, 7–10 phút). Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời
+# `pause: 1.0`).
+# Bài trong sách: đủ 1–3 theo Answer key tr. 219 (bài 2: câu hai chỗ trống tách a / b; câu 2 nhận got / took, câu 4 nhận so / two;
+# bài 3 Test yourself: tranh 1–4, cảnh riêng sau bài 2). Unit một trang (đoạn văn, tranh, Glossary, ba bài) nên thêm như Unit 54:
+# tả tranh bằng hiện tại tiếp diễn, quá khứ của các động từ đi nghỉ (fly → flew, lie → lay…), go for a walk ≠ go swimming,
+# rent ≠ hire, Nói 1, ôn lỗi hay gặp, thư thân mật kiểu General Training Task 1 (Emma viết cho Lucy từ Mũi Né), Nói 2: Part 2
+# "a holiday by the sea that you enjoyed". Bản đầu ước 6:00 nên thêm thư, Part 2 và tả tranh — còn ước 7:50.
+# Hình trong sách: đoạn văn trong khung lời thoại (hai cảnh, khung theo câu), tranh bãi biển (bốn số), Glossary ba cảnh — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7, kịch bản U30, U55): hè năm ngoái Tom đi tàu ra Nha Trang với hai bạn cùng
+# phòng (khoảng tám tiếng), ở khách sạn nhỏ ba đêm, ăn hải sản; tháng Tư Emma đi tàu một mình ra Phan Thiết (khoảng bốn tiếng), ở
+# khách sạn nhỏ cạnh biển ở Mũi Né; Emma lớn lên ở thị trấn nhỏ ven biển, bơi giỏi. Mới: ở Nha Trang sáng nào ba bạn cũng bơi, chiều
+# nằm trên bãi biển, tối đi dạo; ngày đầu Tom bị cháy nắng. Emma ở Mũi Né đọc sách trên bãi biển, sáng nào cũng bơi, tối ăn hải sản;
+# Mũi Né làm Emma nhớ thị trấn quê; Emma viết thư cho bạn thân Lucy, hẹn gặp dịp Giáng sinh. Part 2 của Emma: cuối tuần ở Vũng Tàu
+# hè năm ngoái với ba giáo viên cùng trường (khớp U28): đi xe buýt khoảng hai tiếng, thuê một căn hộ nhỏ gần biển, Emma bơi, các bạn
+# tắm nắng, tối ăn hải sản cạnh biển — nhớ quê.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U57-beach-holiday.yaml
+id: U57-beach-holiday
+activity: U57-words
+title: "Unit 57 · Beach holidays"
+subtitle: "I can describe a beach holiday"
+title_vi: "Kỳ nghỉ ở biển: resort, fly / flew, get a bus, rent an apartment, beach, sea, lie / lay, sunbathe, relax, an hour or so, go for a walk, perfect"
+tag: "HOLIDAYS · UNIT 57"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 57: beach holidays. Today: how to describe a holiday by the sea, and the past tense of holiday verbs, like flew and lay."
+        say: "Welcome to Unit fifty-seven: beach holidays. Today: how to describe a holiday by the sea, and the past tense of holiday verbs, like flew and lay."
+        vi: "Unit 57: kỳ nghỉ ở biển — kể về kỳ nghỉ, quá khứ của các động từ đi nghỉ."
+      - tom: "No countdown in this video: pause it whenever you want to answer."
+        vi: "Không đếm ngược: tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Kỳ nghỉ ở Hyères"
+    heading: "A beach holiday in Hyères (1)"
+    heading_vi: "tr. 146 — resort, fly / flew, get a bus, rent an apartment, beach, lie, sunbathe, swimming costume, shorts"
+    image: {pdf: course-book, page: 147, clip: [28, 78, 304, 161]}
+    items:
+      - {box: [30, 80, 300, 103.8]}
+      - {box: [30, 92, 300, 114.8]}
+      - {box: [30, 104, 300, 126.2]}
+      - {box: [30, 114.8, 300, 160.6]}
+    lines:
+      - {emma: "Look at page one hundred and forty-six. A woman is describing her holiday. We spent ten days in Hyères, a holiday resort in the south of France.", say: "Look at page one hundred and forty-six. A woman is describing her holiday. We spent ten days in ee-yair, a holiday resort in the south of France.", focus: 0, vi: "resort: khu nghỉ dưỡng"}
+      - {tom: "We flew to Nice, then got a bus to Hyères.", say: "We flew to Neess, then got a bus to ee-yair.", focus: 1, vi: "flew: quá khứ của fly (đi máy bay) · got a bus: đi xe buýt"}
+      - {emma: "We rented an apartment near the beach, and that's where we spent most mornings.", focus: 2, vi: "rent: thuê · apartment: căn hộ · beach: bãi biển"}
+      - {tom: "I was happy to lie on the beach and sunbathe in my new swimming costume. My husband preferred a T-shirt and long shorts.", focus: 3, vi: "lie: nằm · sunbathe: tắm nắng · swimming costume: đồ bơi · shorts: quần soóc"}
+
+  - kind: figure
+    heading: "A beach holiday in Hyères (2)"
+    heading_vi: "tr. 146 — sea, relax, an hour or so, go for a walk, perfect"
+    image: {pdf: course-book, page: 147, clip: [28, 148, 304, 209]}
+    items:
+      - {box: [30, 149, 300, 172.5]}
+      - {box: [30, 160.8, 300, 184]}
+      - {box: [30, 172.5, 300, 207.5]}
+      - {box: [30, 195.8, 300, 207.5]}
+    lines:
+      - {emma: "He went swimming a lot. The sea was lovely and warm.", focus: 0, vi: "sea: biển"}
+      - {tom: "We had lunch in the apartment, then relaxed for an hour or so.", focus: 1, vi: "relax: nghỉ ngơi · an hour or so: khoảng một tiếng"}
+      - {emma: "In the late afternoon we usually went for a walk, and in the evening, had dinner in one of the restaurants near the beach.", focus: 2, vi: "go for a walk: đi dạo"}
+      - {tom: "It was a perfect holiday.", focus: 3, vi: "perfect: hoàn hảo"}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · resort · fly · get a bus · rent"
+    heading_vi: "tr. 146 — nghĩa của các từ in đậm"
+    image: {pdf: course-book, page: 147, clip: [338, 72, 488, 190]}
+    items:
+      - {box: [341, 94.5, 486, 118]}
+      - {box: [341, 118, 486, 130]}
+      - {box: [341, 130.5, 486, 153.5]}
+      - {box: [341, 155, 486, 188.5]}
+    lines:
+      - {emma: "Look at the glossary. A resort: a place where a lot of people go for a holiday.", focus: 0}
+      - {tom: "Fly, past tense flew: travel by plane.", focus: 1}
+      - {emma: "Get a bus: travel by bus. You can also say: take a bus.", focus: 2}
+      - {tom: "Rent an apartment, or a house: pay to use it.", focus: 3, vi: "rent: thuê (nhà, căn hộ)"}
+
+  - kind: figure
+    heading: "Glossary (2) · apartment · lie · sunbathe · relax"
+    heading_vi: "tr. 146 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 147, clip: [338, 189, 488, 287]}
+    items:
+      - {box: [341, 191, 486, 213.5]}
+      - {box: [341, 214.5, 486, 238]}
+      - {box: [341, 238.5, 486, 260.5]}
+      - {box: [341, 262.5, 486, 285.5]}
+    lines:
+      - {emma: "An apartment: rooms you rent for a holiday. You can also say: a flat.", focus: 0}
+      - {tom: "Lie, past tense lay. The woman in the picture is lying on the beach.", focus: 1, vi: "lie (lay, lying): nằm"}
+      - {emma: "Sunbathe: take off your clothes, and sit or lie in the sun.", focus: 2}
+      - {tom: "Relax: do nothing, and enjoy yourself.", focus: 3}
+
+  - kind: figure
+    heading: "Glossary (3) · an hour or so · go for a walk · perfect"
+    heading_vi: "tr. 146 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 147, clip: [338, 285, 488, 347]}
+    items:
+      - {box: [341, 286.5, 486, 296.5]}
+      - {box: [341, 298.5, 486, 322]}
+      - {box: [341, 322.5, 486, 345.5]}
+    lines:
+      - {emma: "An hour or so means about an hour.", focus: 0}
+      - {tom: "Go for a walk: have a short walk to enjoy yourself.", focus: 1}
+      - {emma: "Perfect: if something is perfect, it can't be better.", focus: 2}
+
+  - kind: blanks
+    chapter: "Bài 1: viết từ theo nghĩa"
+    heading: "Exercise 1 · Write the words for the meanings"
+    heading_vi: "Ví dụ: A place where people go for a holiday. → resort (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "Pay money to use a house for a period of time. (r…)  →  ___", answer: "rent"}
+      - {n: 2, q: "Women often wear one on the beach. (s… c…)  →  ___", answer: "swimming costume"}
+      - {n: 3, q: "Men often wear these on the beach. (s…)  →  ___", answer: "shorts"}
+      - {n: 4, q: "Rooms you rent for a holiday. (a…)  →  ___", answer: "apartment"}
+      - {n: 5, q: "You can swim in this, and it's not a pool. (s…)  →  ___", answer: "sea"}
+      - {n: 6, q: "Very good; cannot be better. (p…)  →  ___", answer: "perfect"}
+      - {n: 7, q: "Do nothing and enjoy yourself. (r…)  →  ___", answer: "relax"}
+      - {n: 8, q: "Lie in the sun in a swimming costume or shorts. (s…)  →  ___", answer: "sunbathe"}
+    lines:
+      - emma: "Exercise 1. Write the words for the meanings. The example is: a place where people go for a holiday. A resort. Pause the video and try."
+        say: "Exercise one. Write the words for the meanings. The example is: a place where people go for a holiday. A resort. Pause the video and try."
+        vi: "Bài 1: viết từ theo nghĩa."
+      - {tom: "One, rent. Two, a swimming costume. Three, shorts. Four, an apartment.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five, the sea. Six, perfect. Seven, relax. Eight, sunbathe.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành câu"
+    heading: "Exercise 2 · Complete the sentences"
+    heading_vi: "Ví dụ: I went for a swim in the sea. (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "We sat on the ___ and looked at the sea.", answer: "beach"}
+      - {n: "2a", q: "We ___ a bus to the mountains, and then …", answer: "got / took"}
+      - {n: "2b", q: "… and then ___ for a walk.", answer: "went"}
+      - {n: "3a", q: "We ___ an apartment in a small holiday … near Malaga.", answer: "rented"}
+      - {n: "3b", q: "… in a small holiday ___ near Malaga.", answer: "resort"}
+      - {n: 4, q: "It takes an hour or ___ to get to the beach.", answer: "so / two"}
+      - {n: 5, q: "We spent two days near Paris, then ___ from Charles de Gaulle Airport to New York.", answer: "flew"}
+      - {n: 6, q: "I want to relax, so I'm just going to ___ on the beach and sunbathe.", answer: "lie"}
+    lines:
+      - emma: "Exercise 2. Complete the sentences. The example is: I went for a swim in the sea. Pause the video and try."
+        say: "Exercise two. Complete the sentences. The example is: I went for a swim in the sea. Pause the video and try."
+        vi: "Bài 2: hoàn thành câu."
+      - {tom: "One. We sat on the beach. Two. We got a bus to the mountains, or took a bus, and then went for a walk.", reveal: [1, "2a", "2b"], focus: 2}
+      - {tom: "Three. We rented an apartment in a small holiday resort near Malaga. Four. An hour or so. Or: an hour or two.", say: "Three. We rented an apartment in a small holiday resort near Malaga. Four. An hour or so. Or: an hour or two.", reveal: ["3a", "3b", 4], focus: 5}
+      - {tom: "Five. We flew from Charles de Gaulle Airport to New York. Six. I'm just going to lie on the beach.", say: "Five. We flew from Sharl de Goll Airport to New York. Six. I'm just going to lie on the beach.", reveal: [5, 6], focus: 7}
+
+  - kind: figure
+    chapter: "Bài 3: gọi tên trong tranh"
+    heading: "Exercise 3 · Test yourself: name 1–4 in the picture"
+    heading_vi: "tr. 146 — che đoạn văn, gọi tên 1–4; tạm dừng video rồi nghe Tom"
+    image: {pdf: course-book, page: 147, clip: [30, 216, 330, 347]}
+    items:
+      - {box: [78, 266, 162, 306]}
+      - {box: [47, 281, 86, 327]}
+      - {box: [182, 282, 236, 313]}
+      - {box: [234, 235, 327, 285]}
+    lines:
+      - {emma: "Exercise 3. Test yourself. Cover the text, and name one to four in the picture. Pause the video and try.", say: "Exercise three. Test yourself. Cover the text, and name one to four in the picture. Pause the video and try.", vi: "Bài 3: che đoạn văn, gọi tên 1–4 trong tranh."}
+      - {tom: "One: the beach.", focus: 0}
+      - {tom: "Two: a swimming costume.", focus: 1}
+      - {tom: "Three: shorts.", focus: 2}
+      - {tom: "Four: the sea.", focus: 3}
+
+  - kind: figure
+    chapter: "Tả tranh"
+    heading: "Describe the picture: what are they doing?"
+    heading_vi: "Thêm ngoài sách — tả tranh bằng thì hiện tại tiếp diễn (is lying, is sitting, are playing)"
+    image: {pdf: course-book, page: 147, clip: [30, 216, 330, 347]}
+    items:
+      - {box: [31, 252, 139, 346]}
+      - {box: [174, 226, 242, 341]}
+      - {box: [90, 237, 128, 268]}
+    lines:
+      - {emma: "Now let's describe the picture. What's the woman doing?", focus: 0, vi: "Người phụ nữ đang làm gì?"}
+      - {tom: "She's lying on the beach. She's sunbathing in her swimming costume.", focus: 0, vi: "Cô ấy đang nằm trên bãi biển, tắm nắng."}
+      - {emma: "And the man?", focus: 1}
+      - {tom: "He's sitting on a towel, in a T-shirt and shorts.", focus: 1, vi: "Anh ấy đang ngồi trên khăn, mặc áo phông và quần soóc."}
+      - {emma: "And at the back of the picture?", focus: 2}
+      - {tom: "A woman is playing with a child in the sea.", focus: 2, vi: "Một người phụ nữ đang chơi với đứa trẻ dưới biển."}
+
+  - kind: bullets
+    chapter: "Quá khứ của động từ"
+    heading: "Holiday verbs in the past"
+    heading_vi: "Thêm ngoài sách — kể về kỳ nghỉ dùng quá khứ; nhiều động từ bất quy tắc"
+    items:
+      - {en: "spend → spent · fly → flew · get → got · take → took", vi: "bất quy tắc"}
+      - {en: "go → went · have → had · swim → swam", vi: "bất quy tắc"}
+      - {en: "lie → lay: I lay on the beach.", vi: "nằm — khác lie → lied (nói dối)"}
+      - {en: "rent → rented · relax → relaxed · sunbathe → sunbathed", vi: "có quy tắc: thêm -ed"}
+    lines:
+      - {emma: "When you describe a holiday, you use the past tense, and many holiday verbs are irregular. Spend, spent. Fly, flew. Get, got. Take, took.", focus: 0}
+      - {tom: "Go, went. Have, had. Swim, swam.", focus: 1}
+      - {emma: "Be careful with lie. I lie on the beach; yesterday I lay on the beach. Lied, with E D, means: didn't tell the truth.", say: "Be careful with lie. I lie on the beach; yesterday I lay on the beach. Lied, with ee dee, means: didn't tell the truth.", focus: 2}
+      - {tom: "And some are regular: rented, relaxed, sunbathed.", focus: 3}
+
+  - kind: bullets
+    chapter: "go for a walk, go swimming"
+    heading: "Holiday phrases: go for a…, go …ing, rent or hire?"
+    heading_vi: "Thêm ngoài sách — cụm từ hay dùng khi kể kỳ nghỉ"
+    items:
+      - {en: "go for a walk · go for a swim · go for a run", vi: "đi một lần ngắn: go for + danh từ"}
+      - {en: "go swimming · go shopping · go sightseeing", vi: "hoạt động: go + -ing"}
+      - {en: "get / take a bus, a taxi, a train", vi: "đi xe buýt, taxi, tàu"}
+      - {en: "rent an apartment / a house · hire a car / a bike", vi: "thuê nhà: rent · thuê xe: hire"}
+      - {en: "swim in the sea · lie on the beach", vi: "in the sea, on the beach"}
+    lines:
+      - {emma: "Here are some useful phrases. Go for a walk, go for a swim, go for a run: a short time, for fun.", focus: 0}
+      - {tom: "But: go swimming, go shopping, go sightseeing.", focus: 1}
+      - {emma: "For transport, we say get a bus, or take a bus. Get a taxi, take a train.", focus: 2}
+      - {tom: "You rent an apartment or a house, but you hire a car or a bike.", focus: 3}
+      - {emma: "And: you swim in the sea, and you lie on the beach.", focus: 4}
+
+  - kind: qa
+    chapter: "Nói 1: kỳ nghỉ ở biển"
+    heading: "Speaking 1 · Your last beach holiday"
+    heading_vi: "Tom và Emma kể kỳ nghỉ ở biển gần nhất — tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, where did you go for your last beach holiday?"
+        a: "Nha Trang, last summer, with my two flatmates."
+        ask: emma
+        by: tom
+        phrases: ["…, last summer, with…"]
+      - q: "How did you get there?"
+        a: "We got the train. It took about eight hours, but it was cheap."
+        ask: emma
+        by: tom
+        phrases: ["We got the train.", "It took about…"]
+      - q: "What did you do every day?"
+        a: "We went swimming in the morning, lay on the beach after lunch, and went for a walk in the evening."
+        ask: emma
+        by: tom
+        phrases: ["We went swimming…", "lay on the beach", "went for a walk"]
+      - q: "Was it a perfect holiday?"
+        a: "Almost! But I didn't use sun cream on the first day, and I got very red."
+        ask: emma
+        by: tom
+        phrases: ["Almost!", "But I didn't…"]
+      - q: "And you, Emma? Where did you go?"
+        a: "Mui Ne, near Phan Thiet, in April. I went on my own."
+        ask: tom
+        by: emma
+        phrases: ["I went on my own."]
+      - q: "How did you get there?"
+        a: "I took the train from Ho Chi Minh City. It took about four hours."
+        ask: tom
+        by: emma
+        phrases: ["I took the train from…"]
+      - q: "What did you do there?"
+        a: "I relaxed! I read on the beach, swam in the sea every morning, and had seafood every evening."
+        ask: tom
+        by: emma
+        phrases: ["I relaxed!", "swam in the sea", "had seafood"]
+      - q: "Was it perfect?"
+        a: "Yes. It reminded me of my home town by the sea."
+        ask: tom
+        by: emma
+        phrases: ["It reminded me of…"]
+    lines:
+      - {emma: "Now let's talk about our last beach holiday. Tom, where did you go?", focus: 0}
+      - {tom: "Nha Trang, last summer, with my two flatmates.", say: "Nah Trang, last summer, with my two flatmates.", reveal: 0, vi: "Nha Trang, hè năm ngoái, với hai bạn cùng phòng."}
+      - {emma: "How did you get there?", focus: 1}
+      - {tom: "We got the train. It took about eight hours, but it was cheap.", reveal: 1, vi: "Đi tàu, khoảng tám tiếng, nhưng rẻ."}
+      - {emma: "What did you do every day?", focus: 2}
+      - {tom: "We went swimming in the morning, lay on the beach after lunch, and went for a walk in the evening.", reveal: 2, vi: "Sáng đi bơi, trưa nằm trên bãi biển, tối đi dạo."}
+      - {emma: "Was it a perfect holiday?", focus: 3}
+      - {tom: "Almost! But I didn't use sun cream on the first day, and I got very red.", reveal: 3, vi: "Gần như! Nhưng ngày đầu không bôi kem chống nắng, bị cháy đỏ."}
+      - {tom: "And you, Emma? Where did you go?", focus: 4}
+      - {emma: "Mui Ne, near Phan Thiet, in April. I went on my own.", say: "Moo-ee Neh, near Fan Tee-et, in April. I went on my own.", reveal: 4, vi: "Mũi Né, gần Phan Thiết, hồi tháng Tư; đi một mình."}
+      - {tom: "How did you get there?", focus: 5}
+      - {emma: "I took the train from Ho Chi Minh City. It took about four hours.", say: "I took the train from Ho Chee Min City. It took about four hours.", reveal: 5, vi: "Đi tàu từ TP. Hồ Chí Minh, khoảng bốn tiếng."}
+      - {tom: "What did you do there?", focus: 6}
+      - {emma: "I relaxed! I read on the beach, swam in the sea every morning, and had seafood every evening.", say: "I relaxed! I red on the beach, swam in the sea every morning, and had seafood every evening.", reveal: 6, vi: "Nghỉ ngơi! Đọc sách trên bãi biển, sáng nào cũng bơi, tối nào cũng ăn hải sản."}
+      - {tom: "Was it perfect?", focus: 7}
+      - {emma: "Yes. It reminded me of my home town by the sea.", reveal: 7, vi: "Có. Nó làm mình nhớ thị trấn quê ven biển."}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi kể kỳ nghỉ — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "We flied to Nha Trang.  →  ___", answer: "We flew to Nha Trang."}
+      - {n: 2, q: "I lied on the beach all morning.  →  ___", answer: "I lay on the beach all morning."}
+      - {n: 3, q: "After dinner we went to walk.  →  ___", answer: "After dinner we went for a walk."}
+      - {n: 4, q: "We hired an apartment near the beach.  →  ___", answer: "We rented an apartment near the beach."}
+      - {n: 5, q: "The sea was warm, so we swimmed a lot.  →  ___", answer: "The sea was warm, so we swam a lot."}
+      - {n: 6, q: "I sunbathed on the sea.  →  ___", answer: "I sunbathed on the beach."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. We flew to Nha Trang. Two. I lay on the beach all morning.", say: "One. We flew to Nah Trang. Two. I lay on the beach all morning.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. We went for a walk. Four. We rented an apartment: we hire a car, but rent an apartment.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. We swam a lot. Six. I sunbathed on the beach: you swim in the sea.", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Viết thư: kể kỳ nghỉ"
+    heading: "Writing · An email to a friend from your holiday"
+    heading_vi: "Thêm ngoài sách — thư thân mật kiểu General Training Task 1: Emma viết cho bạn thân Lucy từ Mũi Né"
+    items:
+      - text: "Dear Lucy, I'm writing to you from Mui Ne, a small beach resort in the south of Vietnam. I got the train here from Ho Chi Minh City on Friday, and I'm staying in a lovely little hotel by the sea."
+        say: "Dear Lucy, I'm writing to you from Moo-ee Neh, a small beach resort in the south of Vietnam. I got the train here from Ho Chee Min City on Friday, and I'm staying in a lovely little hotel by the sea."
+        note: "where you are, how you got there"
+      - text: "Every morning I swim in the sea. It's lovely and warm! After lunch I lie on the beach and read for an hour or so, and in the evening I go for a walk and have dinner in a seafood restaurant."
+        note: "what you do every day"
+      - text: "It's a perfect holiday, and it reminds me of our summers at home when we were children. See you at Christmas! Love, Emma"
+        note: "how you feel, ending"
+    lines:
+      - {emma: "In the General Training writing test, you sometimes write a letter to a friend. Here's an email I wrote to my friend Lucy from Mui Ne.", say: "In the General Training writing test, you sometimes write a letter to a friend. Here's an email I wrote to my friend Lucy from Moo-ee Neh.", focus: 0, vi: "Thư cho bạn: kể mình đang ở đâu, làm gì, cảm thấy thế nào."}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {tom: "Notice the tenses. The present for now: I'm staying, I swim every morning. The past for the journey: I got the train on Friday.", focus: 1, vi: "Hiện tại cho việc đang diễn ra; quá khứ cho chuyến đi đã xong."}
+
+  - kind: letter
+    chapter: "Nói 2: Part 2"
+    heading: "IELTS Part 2 · Describe a holiday by the sea that you enjoyed"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Emma (Vũng Tàu, hè năm ngoái)"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about a weekend in Vung Tau last summer. I went with three teachers from my school."
+        say: "I'd like to talk about a weekend in Voong Tau last summer. I went with three teachers from my school."
+        note: "where and who with"
+      - text: "We got a bus from Ho Chi Minh City early on Saturday morning. It took about two hours, and we rented a small apartment near the beach."
+        say: "We got a bus from Ho Chee Min City early on Saturday morning. It took about two hours, and we rented a small apartment near the beach."
+        note: "how you got there, where you stayed"
+      - text: "In the morning I swam in the sea, and my friends sunbathed. After lunch we relaxed for an hour or so, and in the evening we went for a walk and had seafood by the beach."
+        note: "what you did"
+      - text: "I enjoyed it because the seafood was really fresh, and the sea reminded me of my home town in England."
+        note: "why you enjoyed it"
+    lines:
+      - {tom: "Now part two of the IELTS speaking test. Emma, please describe a holiday by the sea that you enjoyed.", say: "Now part two of the eye-elts speaking test. Emma, please describe a holiday by the sea that you enjoyed.", focus: 0, vi: "Part 2: một kỳ nghỉ ở biển mà bạn thích."}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · Part 2: a holiday by the sea that you enjoyed"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý (dùng thì quá khứ)"
+    items:
+      - {q: "Where did you go, and who with?", hint: "I'd like to talk about … · I went with …"}
+      - {q: "How did you get there, and where did you stay?", hint: "We got / took a bus · We flew · We rented / stayed in …"}
+      - {q: "What did you do?", hint: "I swam in the sea · lay on the beach · went for a walk · relaxed"}
+      - {q: "Why did you enjoy it?", hint: "I enjoyed it because … · It was a perfect holiday"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use the past tense: went, got, swam, lay."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz the past tense: went, got, swam, lay."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "Where did you go, and who with?", focus: 0, pause: 0.5}
+      - {emma: "How did you get there, and where did you stay?", focus: 1, pause: 0.5}
+      - {emma: "What did you do?", focus: 2, pause: 0.5}
+      - {emma: "Why did you enjoy it?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi kể lại kỳ nghỉ ở biển của bạn bằng thì quá khứ"
+    items:
+      - {en: "a resort · fly (flew) · get / take a bus · rent an apartment", vi: "đi đâu, đi bằng gì, ở đâu"}
+      - {en: "the beach · the sea · a swimming costume · shorts", vi: "ở bãi biển"}
+      - {en: "lie (lay) on the beach · sunbathe · relax for an hour or so · go for a walk", vi: "làm gì"}
+      - {en: "It was a perfect holiday.", vi: "kỳ nghỉ hoàn hảo"}
+      - {en: "Next: Unit 58 · Sightseeing holidays", vi: "Tiếp theo: Unit 58 · Kỳ nghỉ tham quan"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "A resort, fly and flew, get a bus or take a bus, and rent an apartment.", focus: 0}
+      - {tom: "The beach, the sea, a swimming costume, and shorts.", focus: 1}
+      - {emma: "Lie on the beach, past tense lay; sunbathe; relax for an hour or so; and go for a walk.", focus: 2}
+      - {tom: "It was a perfect holiday!", focus: 3}
+      - {emma: "Next time, Unit 58: sightseeing holidays. See you then!", say: "Next time, Unit fifty-eight: sightseeing holidays. See you then!", focus: 4}

@@ -660,7 +660,7 @@ def test_word_skills_videos_are_7_to_10_minutes_without_countdown():
     đợt 40: Places (Unit 34–41), unit khó 35, 38, 39;
     đợt 41: Study and work (Unit 42–47), unit khó 42, 43, 45;
     đợt 42: Hobbies and interests (Unit 48–53), unit khó 48, 49, 50, 52, 53;
-    đợt 43: Holidays (Unit 54–56), unit khó 55, 56;
+    đợt 43: Holidays (Unit 54–57), unit khó 55, 56;
     câu cuối cảnh `practice` nghỉ tối đa 1 giây để khoảng lặng (pause + gap + scene_gap) dưới 3 giây — người học: "video ko
     nên có pause quá 3 giây"."""
     built = {x["id"]: x for x in json.loads((OWS / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
