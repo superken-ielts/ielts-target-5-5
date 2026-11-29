@@ -1,0 +1,330 @@
+# Video nghe – viết (dictation) Unit 60 · Meeting people — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U60-meeting-people-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U60 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 60 có 41 mục: cụm từ phủ từ lẻ (shake hands phủ hands, How do you do? phủ do, not bad phủ bad, See
+# you later phủ later); hai mục meet (= lần đầu; as in nice to meet you) và hai mục fine (= OK; = khỏe) chung một khóa; good
+# morning, morning… ghép một dòng; then đọc trong See you then. Phần 1 thêm ba cụm trên trang sách (for the first time, And
+# you?, That's fine).
+id: U60-meeting-people-dictation
+activity: U60-words
+title: "Unit 60 · Meeting people"
+subtitle: "Dictation · listen and write: meeting people"
+title_vi: "Nghe – viết 10 phút: gặp gỡ, chào hỏi — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 60"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 60: Meeting people. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty: Meeting people. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 60: gặp gỡ, chào hỏi. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 30 words from the book. You hear each word twice, and then an example sentence twice. Then 16 more useful words, and 39 useful sentences for conversation.", "say": "There are three parts. First, thirty words from the book. You hear each word twice, and then an example sentence twice. Then sixteen more useful words, and thirty-nine useful sentences for conversation.", "vi": "Ba phần: 30 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 16 từ thêm, 39 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "hello", "vi": "xin chào", "ex": "Hello, nice to meet you.", "w": ["hello"]}
+      - {"n": 2, "answer": "hi, hi there", "vi": "chào (thân mật)", "ex": "Hi there! How are you?", "w": ["hi", "hi there"]}
+      - {"n": 3, "answer": "this is", "vi": "đây là (khi giới thiệu)", "ex": "Sam, this is Mary.", "w": ["this is"]}
+      - {"n": 4, "answer": "meet", "vi": "gặp (lần đầu)", "ex": "We met for the first time last year.", "w": ["meet"]}
+      - {"n": 5, "answer": "nice to meet you", "vi": "rất vui được gặp bạn", "ex": "Hi, Max. Nice to meet you.", "w": ["nice to meet you"]}
+      - {"n": 6, "answer": "good to meet you", "vi": "rất vui được gặp bạn", "ex": "Goodbye, Sam. Good to meet you.", "w": ["good to meet you"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. hello. hello. Hello, nice to meet you. Hello, nice to meet you.", "focus": 0}
+      - {"emma": "Two. hi, hi there. hi, hi there. Hi there! How are you? Hi there! How are you?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. this is. this is. Sam, this is Mary. Sam, this is Mary.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. meet. meet. We met for the first time last year. We met for the first time last year.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. nice to meet you. nice to meet you. Hi, Max. Nice to meet you. Hi, Max. Nice to meet you.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. good to meet you. good to meet you. Goodbye, Sam. Good to meet you. Goodbye, Sam. Good to meet you.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "How do you do?", "vi": "hân hạnh được gặp (rất trang trọng)", "ex": "How do you do? – How do you do?", "w": ["How do you do?", "do"]}
+      - {"n": 8, "answer": "shake hands", "vi": "bắt tay", "ex": "They shook hands and sat down.", "w": ["shake hands", "hands"]}
+      - {"n": 9, "answer": "hope", "vi": "hy vọng, mong", "ex": "I hope to see you again.", "w": ["hope"]}
+      - {"n": 10, "answer": "again", "vi": "lại, lần nữa", "ex": "Nice to see you again!", "w": ["again"]}
+      - {"n": 11, "answer": "see", "vi": "gặp, thăm", "ex": "Come and see us next week.", "w": ["see"]}
+      - {"n": 12, "answer": "goodbye", "vi": "tạm biệt", "ex": "Goodbye, and thanks for everything.", "w": ["goodbye"]}
+    lines:
+      - {"emma": "Seven. How do you do?. How do you do?. How do you do? – How do you do? How do you do? – How do you do?", "focus": 0}
+      - {"emma": "Eight. shake hands. shake hands. They shook hands and sat down. They shook hands and sat down.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. hope. hope. I hope to see you again. I hope to see you again.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. again. again. Nice to see you again! Nice to see you again!", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. see. see. Come and see us next week. Come and see us next week.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. goodbye. goodbye. Goodbye, and thanks for everything. Goodbye, and thanks for everything.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "bye, bye bye", "vi": "chào nhé (thân mật)", "ex": "OK. Bye bye!", "w": ["bye", "bye bye"]}
+      - {"n": 14, "answer": "How are you?", "vi": "bạn khỏe không?", "ex": "Hi, Matt. How are you?", "w": ["How are you?"]}
+      - {"n": 15, "answer": "How are things?", "vi": "dạo này thế nào?", "ex": "Hi, Tess! How are things?", "w": ["How are things?"]}
+      - {"n": 16, "answer": "fine, thanks", "vi": "khỏe, cảm ơn", "ex": "Fine, thanks. And you?", "w": ["fine", "thanks"]}
+      - {"n": 17, "answer": "very well", "vi": "rất khỏe", "ex": "She's very well, thank you.", "w": ["very", "well"]}
+      - {"n": 18, "answer": "not bad", "vi": "cũng ổn", "ex": "Not bad, thanks.", "w": ["not bad", "bad"]}
+    lines:
+      - {"emma": "Thirteen. bye, bye bye. bye, bye bye. OK. Bye bye! OK. Bye bye!", "focus": 0}
+      - {"emma": "Fourteen. How are you?. How are you?. Hi, Matt. How are you? Hi, Matt. How are you?", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. How are things?. How are things?. Hi, Tess! How are things? Hi, Tess! How are things?", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. fine, thanks. fine, thanks. Fine, thanks. And you? Fine, thanks. And you?", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. very well. very well. She's very well, thank you. She's very well, thank you.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. not bad. not bad. Not bad, thanks. Not bad, thanks.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "have got to", "vi": "phải", "ex": "I've got to go now.", "w": ["have got to"]}
+      - {"n": 20, "answer": "must", "vi": "phải", "ex": "I must go now. It's late.", "w": ["must"]}
+      - {"n": 21, "answer": "See you later.", "vi": "lát gặp lại", "ex": "OK, see you later.", "w": ["See you later", "later"]}
+      - {"n": 22, "answer": "See you then.", "vi": "hẹn gặp lúc đó", "ex": "Seven o'clock? Good. See you then.", "w": ["then"]}
+      - {"n": 23, "answer": "soon", "vi": "sớm, chẳng bao lâu nữa", "ex": "Bye! See you soon.", "w": ["soon"]}
+      - {"n": 24, "answer": "good morning, morning", "vi": "chào buổi sáng", "ex": "Good morning, everyone!", "w": ["good morning", "morning"]}
+    lines:
+      - {"emma": "Nineteen. have got to. have got to. I've got to go now. I've got to go now.", "focus": 0}
+      - {"emma": "Twenty. must. must. I must go now. It's late. I must go now. It's late.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. See you later.. See you later.. OK, see you later. OK, see you later.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. See you then.. See you then.. Seven o'clock? Good. See you then. Seven o'clock? Good. See you then.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. soon. soon. Bye! See you soon. Bye! See you soon.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. good morning, morning. good morning, morning. Good morning, everyone! Good morning, everyone!", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–30)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "good afternoon, afternoon", "vi": "chào buổi chiều", "ex": "Good afternoon. Can I help you?", "w": ["good afternoon", "afternoon"]}
+      - {"n": 26, "answer": "good evening, evening", "vi": "chào buổi tối (khi gặp)", "ex": "Good evening, and welcome to the show.", "w": ["good evening", "evening"]}
+      - {"n": 27, "answer": "goodnight, night", "vi": "chúc ngủ ngon, chào cuối buổi tối", "ex": "Goodnight! Sleep well.", "w": ["goodnight", "night"]}
+      - {"n": 28, "answer": "for the first time", "vi": "lần đầu tiên", "ex": "Sam and Mary meet for the first time."}
+      - {"n": 29, "answer": "And you?", "vi": "còn bạn?", "ex": "Fine, thanks. And you?"}
+      - {"n": 30, "answer": "That's fine.", "vi": "được đấy", "ex": "Seven o'clock? Yeah, that's fine."}
+    lines:
+      - {"emma": "Twenty-five. good afternoon, afternoon. good afternoon, afternoon. Good afternoon. Can I help you? Good afternoon. Can I help you?", "focus": 0}
+      - {"emma": "Twenty-six. good evening, evening. good evening, evening. Good evening, and welcome to the show. Good evening, and welcome to the show.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. goodnight, night. goodnight, night. Goodnight! Sleep well. Goodnight! Sleep well.", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. for the first time. for the first time. Sam and Mary meet for the first time. Sam and Mary meet for the first time.", "focus": 3, "reveal": [27]}
+      - {"emma": "Twenty-nine. And you?. And you?. Fine, thanks. And you? Fine, thanks. And you?", "focus": 4, "reveal": [28]}
+      - {"emma": "Thirty. That's fine.. That's fine.. Seven o'clock? Yeah, that's fine. Seven o'clock? Yeah, that's fine.", "focus": 5, "reveal": [29]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (31–36)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 31, "answer": "introduce", "vi": "giới thiệu", "ex": "Let me introduce my friend Lucy."}
+      - {"n": 32, "answer": "greet", "vi": "chào hỏi", "ex": "She greeted us with a big smile."}
+      - {"n": 33, "answer": "greeting", "vi": "lời chào", "ex": "Hi is an informal greeting."}
+      - {"n": 34, "answer": "hug", "vi": "ôm", "ex": "Good friends often hug when they meet."}
+      - {"n": 35, "answer": "wave", "vi": "vẫy tay", "ex": "He waved and said goodbye."}
+      - {"n": 36, "answer": "smile", "vi": "mỉm cười", "ex": "Smile and say hello!"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty-one. introduce. introduce. Let me introduce my friend Lucy. Let me introduce my friend Lucy.", "focus": 0}
+      - {"tom": "Thirty-two. greet. greet. She greeted us with a big smile. She greeted us with a big smile.", "focus": 1, "reveal": [31]}
+      - {"tom": "Thirty-three. greeting. greeting. Hi is an informal greeting. Hi is an informal greeting.", "focus": 2, "reveal": [32]}
+      - {"tom": "Thirty-four. hug. hug. Good friends often hug when they meet. Good friends often hug when they meet.", "focus": 3, "reveal": [33]}
+      - {"tom": "Thirty-five. wave. wave. He waved and said goodbye. He waved and said goodbye.", "focus": 4, "reveal": [34]}
+      - {"tom": "Thirty-six. smile. smile. Smile and say hello! Smile and say hello!", "focus": 5, "reveal": [35]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [36]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (37–42)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 37, "answer": "friendly", "vi": "thân thiện", "ex": "The people here are very friendly."}
+      - {"n": 38, "answer": "stranger", "vi": "người lạ", "ex": "Don't talk to strangers."}
+      - {"n": 39, "answer": "nickname", "vi": "biệt danh", "ex": "What's your nickname?"}
+      - {"n": 40, "answer": "business card", "vi": "danh thiếp", "ex": "He gave me his business card."}
+      - {"n": 41, "answer": "formal", "vi": "trang trọng", "ex": "How do you do? is very formal."}
+      - {"n": 42, "answer": "informal", "vi": "thân mật", "ex": "Hiya is very informal."}
+    lines:
+      - {"tom": "Thirty-seven. friendly. friendly. The people here are very friendly. The people here are very friendly.", "focus": 0}
+      - {"tom": "Thirty-eight. stranger. stranger. Don't talk to strangers. Don't talk to strangers.", "focus": 1, "reveal": [37]}
+      - {"tom": "Thirty-nine. nickname. nickname. What's your nickname? What's your nickname?", "focus": 2, "reveal": [38]}
+      - {"tom": "Forty. business card. business card. He gave me his business card. He gave me his business card.", "focus": 3, "reveal": [39]}
+      - {"tom": "Forty-one. formal. formal. How do you do? is very formal. How do you do? is very formal.", "focus": 4, "reveal": [40]}
+      - {"tom": "Forty-two. informal. informal. Hiya is very informal. Hiya is very informal.", "say": "Forty-two. informal. informal. Hi-yuh is very informal. Hi-yuh is very informal.", "focus": 5, "reveal": [41]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [42]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (43–46)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 43, "answer": "colleague", "vi": "đồng nghiệp", "ex": "This is my colleague, Mr Ellis."}
+      - {"n": 44, "answer": "first name", "vi": "tên", "ex": "Please call me by my first name."}
+      - {"n": 45, "answer": "bow", "vi": "cúi chào", "ex": "In Japan, people often bow when they meet."}
+      - {"n": 46, "answer": "classmate", "vi": "bạn cùng lớp", "ex": "This is my classmate, Linh."}
+    lines:
+      - {"tom": "Forty-three. colleague. colleague. This is my colleague, Mr Ellis. This is my colleague, Mr Ellis.", "focus": 0}
+      - {"tom": "Forty-four. first name. first name. Please call me by my first name. Please call me by my first name.", "focus": 1, "reveal": [43]}
+      - {"tom": "Forty-five. bow. bow. In Japan, people often bow when they meet. In Japan, people often bow when they meet.", "focus": 2, "reveal": [44]}
+      - {"tom": "Forty-six. classmate. classmate. This is my classmate, Linh. This is my classmate, Linh.", "focus": 3, "reveal": [45]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [46]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (47–52)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 47, "answer": "Hi, I'm Tom. What's your name?", "vi": "Chào, mình là Tom. Bạn tên gì?"}
+      - {"n": 48, "answer": "I'm Emma. Nice to meet you.", "vi": "Mình là Emma. Rất vui được gặp bạn."}
+      - {"n": 49, "answer": "Nice to meet you too.", "vi": "Mình cũng rất vui được gặp bạn."}
+      - {"n": 50, "answer": "Where are you from?", "vi": "Bạn từ đâu đến?"}
+      - {"n": 51, "answer": "I'm from Da Lat, in Vietnam.", "vi": "Mình ở Đà Lạt, Việt Nam."}
+      - {"n": 52, "answer": "This is my friend, Lucy.", "vi": "Đây là bạn mình, Lucy."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-seven. Hi, I'm Tom. What's your name? Hi, I'm Tom. What's your name?", "focus": 0}
+      - {"emma": "Forty-eight. I'm Emma. Nice to meet you. I'm Emma. Nice to meet you.", "focus": 1, "reveal": [47]}
+      - {"tom": "Forty-nine. Nice to meet you too. Nice to meet you too.", "focus": 2, "reveal": [48]}
+      - {"emma": "Fifty. Where are you from? Where are you from?", "focus": 3, "reveal": [49]}
+      - {"tom": "Fifty-one. I'm from Da Lat, in Vietnam. I'm from Da Lat, in Vietnam.", "say": "Fifty-one. I'm from Dah Lot, in Vietnam. I'm from Dah Lot, in Vietnam.", "focus": 4, "reveal": [50]}
+      - {"emma": "Fifty-two. This is my friend, Lucy. This is my friend, Lucy.", "focus": 5, "reveal": [51]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [52]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (53–58)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 53, "answer": "Hi, Lucy. Good to meet you.", "vi": "Chào Lucy. Rất vui được gặp bạn."}
+      - {"n": 54, "answer": "How are you today?", "vi": "Hôm nay bạn khỏe không?"}
+      - {"n": 55, "answer": "Very well, thanks. And you?", "vi": "Rất khỏe, cảm ơn. Còn bạn?"}
+      - {"n": 56, "answer": "Long time no see!", "vi": "Lâu quá không gặp!"}
+      - {"n": 57, "answer": "Yes, it's been ages!", "vi": "Ừ, lâu lắm rồi!"}
+      - {"n": 58, "answer": "How's your family?", "vi": "Gia đình bạn thế nào?"}
+    lines:
+      - {"tom": "Fifty-three. Hi, Lucy. Good to meet you. Hi, Lucy. Good to meet you.", "focus": 0}
+      - {"emma": "Fifty-four. How are you today? How are you today?", "focus": 1, "reveal": [53]}
+      - {"tom": "Fifty-five. Very well, thanks. And you? Very well, thanks. And you?", "focus": 2, "reveal": [54]}
+      - {"tom": "Fifty-six. Long time no see! Long time no see!", "focus": 3, "reveal": [55]}
+      - {"emma": "Fifty-seven. Yes, it's been ages! Yes, it's been ages!", "focus": 4, "reveal": [56]}
+      - {"tom": "Fifty-eight. How's your family? How's your family?", "focus": 5, "reveal": [57]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [58]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (59–64)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 59, "answer": "They're all fine, thanks.", "vi": "Mọi người đều khỏe, cảm ơn."}
+      - {"n": 60, "answer": "Sorry, I've got to go now.", "vi": "Xin lỗi, mình phải đi rồi."}
+      - {"n": 61, "answer": "No problem. See you soon!", "vi": "Không sao. Sớm gặp lại nhé!"}
+      - {"n": 62, "answer": "See you on Monday.", "vi": "Hẹn gặp thứ Hai."}
+      - {"n": 63, "answer": "Yes, see you then.", "vi": "Ừ, hẹn gặp lúc đó."}
+      - {"n": 64, "answer": "Say hello to your parents for me.", "vi": "Gửi lời chào bố mẹ bạn giúp mình."}
+    lines:
+      - {"emma": "Fifty-nine. They're all fine, thanks. They're all fine, thanks.", "focus": 0}
+      - {"tom": "Sixty. Sorry, I've got to go now. Sorry, I've got to go now.", "focus": 1, "reveal": [59]}
+      - {"emma": "Sixty-one. No problem. See you soon! No problem. See you soon!", "focus": 2, "reveal": [60]}
+      - {"emma": "Sixty-two. See you on Monday. See you on Monday.", "focus": 3, "reveal": [61]}
+      - {"tom": "Sixty-three. Yes, see you then. Yes, see you then.", "focus": 4, "reveal": [62]}
+      - {"emma": "Sixty-four. Say hello to your parents for me. Say hello to your parents for me.", "focus": 5, "reveal": [63]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [64]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (65–70)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 65, "answer": "I will. Bye!", "vi": "Ừ. Chào nhé!"}
+      - {"n": 66, "answer": "It was nice meeting you.", "vi": "Rất vui vì đã gặp bạn."}
+      - {"n": 67, "answer": "You too. I hope we meet again.", "vi": "Mình cũng vậy. Mong là sẽ gặp lại."}
+      - {"n": 68, "answer": "Good morning, everyone.", "vi": "Chào buổi sáng mọi người."}
+      - {"n": 69, "answer": "Good morning, Emma!", "vi": "Chào buổi sáng chị Emma!"}
+      - {"n": 70, "answer": "Goodnight. Sleep well.", "vi": "Chúc ngủ ngon."}
+    lines:
+      - {"tom": "Sixty-five. I will. Bye! I will. Bye!", "focus": 0}
+      - {"emma": "Sixty-six. It was nice meeting you. It was nice meeting you.", "focus": 1, "reveal": [65]}
+      - {"tom": "Sixty-seven. You too. I hope we meet again. You too. I hope we meet again.", "focus": 2, "reveal": [66]}
+      - {"emma": "Sixty-eight. Good morning, everyone. Good morning, everyone.", "focus": 3, "reveal": [67]}
+      - {"tom": "Sixty-nine. Good morning, Emma! Good morning, Emma!", "focus": 4, "reveal": [68]}
+      - {"emma": "Seventy. Goodnight. Sleep well. Goodnight. Sleep well.", "focus": 5, "reveal": [69]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [70]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (71–76)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 71, "answer": "Night! See you tomorrow.", "vi": "Ngủ ngon! Mai gặp nhé."}
+      - {"n": 72, "answer": "What do people call you?", "vi": "Mọi người gọi bạn là gì?"}
+      - {"n": 73, "answer": "Everyone calls me Tom.", "vi": "Ai cũng gọi mình là Tom."}
+      - {"n": 74, "answer": "Let me introduce my colleague.", "vi": "Để tôi giới thiệu đồng nghiệp của tôi."}
+      - {"n": 75, "answer": "Pleased to meet you.", "vi": "Hân hạnh được gặp anh."}
+      - {"n": 76, "answer": "How do you know each other?", "vi": "Hai người quen nhau thế nào?"}
+    lines:
+      - {"tom": "Seventy-one. Night! See you tomorrow. Night! See you tomorrow.", "focus": 0}
+      - {"emma": "Seventy-two. What do people call you? What do people call you?", "focus": 1, "reveal": [71]}
+      - {"tom": "Seventy-three. Everyone calls me Tom. Everyone calls me Tom.", "focus": 2, "reveal": [72]}
+      - {"emma": "Seventy-four. Let me introduce my colleague. Let me introduce my colleague.", "focus": 3, "reveal": [73]}
+      - {"tom": "Seventy-five. Pleased to meet you. Pleased to meet you.", "focus": 4, "reveal": [74]}
+      - {"tom": "Seventy-six. How do you know each other? How do you know each other?", "focus": 5, "reveal": [75]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [76]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (77–82)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 77, "answer": "We work together.", "vi": "Chúng tôi làm cùng nhau."}
+      - {"n": 78, "answer": "Let's meet again soon.", "vi": "Mình sớm gặp lại nhé."}
+      - {"n": 79, "answer": "Good idea. Here's my number.", "vi": "Ý hay. Đây là số của mình."}
+      - {"n": 80, "answer": "Excuse me, are you Emma?", "vi": "Xin lỗi, chị có phải chị Emma không?"}
+      - {"n": 81, "answer": "Yes, that's right. Are you Tom?", "vi": "Đúng rồi. Em là Tom à?"}
+      - {"n": 82, "answer": "Good to see you again.", "vi": "Rất vui được gặp lại bạn."}
+    lines:
+      - {"emma": "Seventy-seven. We work together. We work together.", "focus": 0}
+      - {"tom": "Seventy-eight. Let's meet again soon. Let's meet again soon.", "focus": 1, "reveal": [77]}
+      - {"emma": "Seventy-nine. Good idea. Here's my number. Good idea. Here's my number.", "focus": 2, "reveal": [78]}
+      - {"tom": "Eighty. Excuse me, are you Emma? Excuse me, are you Emma?", "focus": 3, "reveal": [79]}
+      - {"emma": "Eighty-one. Yes, that's right. Are you Tom? Yes, that's right. Are you Tom?", "focus": 4, "reveal": [80]}
+      - {"tom": "Eighty-two. Good to see you again. Good to see you again.", "focus": 5, "reveal": [81]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [82]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (83–85)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 83, "answer": "You too. You look well!", "vi": "Bạn cũng vậy. Trông bạn khỏe đấy!"}
+      - {"n": 84, "answer": "Do you two know each other?", "vi": "Hai người biết nhau chưa?"}
+      - {"n": 85, "answer": "No, we don't. Hi, I'm Tom.", "vi": "Chưa. Chào, mình là Tom."}
+    lines:
+      - {"emma": "Eighty-three. You too. You look well! You too. You look well!", "focus": 0}
+      - {"emma": "Eighty-four. Do you two know each other? Do you two know each other?", "focus": 1, "reveal": [83]}
+      - {"tom": "Eighty-five. No, we don't. Hi, I'm Tom. No, we don't. Hi, I'm Tom.", "focus": 2, "reveal": [84]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [85]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 61.", "say": "Well done! See you in Unit sixty-one.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 61."}
+

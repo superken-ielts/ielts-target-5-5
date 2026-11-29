@@ -5,6 +5,83 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 44 — 29/11/2026: Oxford Word Skills Basic — module Social English (Unit 60), 2 video
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 43 (`6e959a9`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit.
+
+### Yêu cầu
+
+Người học: "tiếp tục xong tới đâu commit push main tới đó". Module tiếp theo là Social English (Unit 60–69, tr. 153–167). Như đợt
+43, mỗi unit có hai video: bài giảng (file 09 mục 5) và nghe – viết (mục 5.9); xong unit nào thì đưa lên `main` unit đó (chạy đủ
+bốn bước kiểm thử trước mỗi lần).
+
+### Đã làm
+
+- **Word list Unit 60–69** (225 mục, 116 từ chưa có ở Unit 1–59) thêm vào `work/wordlist.json` (nay 2084 mục) ngay từ đầu đợt.
+  Soát từng dòng bằng ảnh cắt dòng và khoảng hở giữa các dòng OCR: OCR sót *disagree* (68), thêm tay. Bốn mục in số bản thảo cũ:
+  *many* 61, *could* (= suggestion) 64, *line* 68 xếp theo trang thật (Unit 62, 65, 69); *camera* (as in speed camera) 69 để Unit
+  69 như sách in vì video Unit 32 đã có (file 09 mục 3.3, 5.9).
+- **Unit 60 Meeting people** (unit khó, hai trang, tr. 153–154, Answer key tr. 219): giới thiệu (*this is…*, *nice / good to meet
+  you*, *How do you do?*, *shake hands*), hỏi thăm bạn (*How are you? – fine / very well / not bad*, *I've got to go*, *see you
+  then / later / soon / again*) và bảng chào theo giờ trong ngày. Unit khó: 41 mục Word list toàn cụm cố định, người Việt hay dùng
+  sai (*very fine*, *good night* lúc gặp). Bảng phần C in chữ goodbye trên cột "after 6 p.m.", nhưng Answer key bài 5 coi *good
+  evening* là lời chào khi gặp: video nói rõ. Ngoài sách: *meet* hay *see*, chào hỏi ở Việt Nam và ở Anh, đóng vai gặp bạn (rồi
+  đến lượt người học), ôn lỗi hay gặp, phút đầu bài thi Nói (chào giám khảo, nói họ tên) và Part 1 "Meeting people", Part 2 "a
+  time when you met someone for the first time" (Tom: hai bạn cùng phòng, Emma: ngày đầu ở trường). Nghe – viết: phần 1 thêm ba
+  cụm trên trang sách.
+
+| Unit | Video | Dài | Cảnh có hình | Bài trong sách |
+|---|---|---|---|---|
+| **60 Meeting people** | `U60-meeting-people` | 11:10 | 7 | 1–5 (bài 5: Test yourself, che bảng) |
+
+- **1 video nghe – viết** (9:18), sinh từ `work/dictation/units_60_69.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề, câu
+  giao tiếp khớp hồ sơ nhân vật; không `pause`.
+
+| Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
+|---|---|---|---|---|---|
+| 60 · Meeting people | `U60-meeting-people-dictation` | 9:18 | 30 · 41 | 16 | 39 |
+
+Thử và sửa trong lúc làm:
+- **Đọc tọa độ trên lưới** (đợt 44, Unit 60): đọc nhầm số pixel trên ảnh lưới (Z = 2) thành điểm PDF, khung cắt hội thoại phần B
+  dính sang cột Glossary bên phải; xem trước bằng `scenepick.py` mới thấy. Đổi pixel ra điểm: gốc + pixel / Z, rồi đo lại bằng
+  `textlines.py` trong đúng cột.
+- **Cột hẹp và cao** (đợt 44, Unit 61): cột một của bảng (rộng 173 điểm, cao 168 điểm) để chung một cảnh thì hình bị giới hạn theo
+  chiều cao, chữ nhỏ; tách cảnh sao cho mỗi khung cắt cao khoảng nửa chiều rộng thì chữ to gần gấp đôi. Bản đầu ước 6:35 (một
+  trang, ba bài) nên thêm tình huống mới và Part 1 mẫu — còn ước 7:31.
+
+### File thêm, sửa
+
+| File | Thay đổi |
+|---|---|
+| `books/book_oxford_word_skills_basic/lessons/U60-meeting-people.yaml` (+ `.mp4`) | Video bài giảng Unit 60 |
+| `books/book_oxford_word_skills_basic/lessons/U60-meeting-people-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 60 |
+| `books/book_oxford_word_skills_basic/work/dictation/units_60_69.py` | Dữ liệu nghe – viết Unit 60 |
+| `books/book_oxford_word_skills_basic/work/wordlist.json` | Word list Unit 60–69 (225 mục) |
+| `agents/tests/test_lesson_video.py` | Đợt 44 trong mô tả test; unit khó U60 |
+| `tests/web/book.e2e.mjs` | Thẻ sách 120 video; Unit 1–60 mỗi unit hai nút; unit khó 60 |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 3.3, 5.1, 5.6, 5.7, 5.8, 5.9, 6 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-79; đợt 44 ở P2-59 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 44 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 120 video (60 bài giảng, 60 nghe – viết) |
+| `cd agents && python -m pytest -q` | 150 passed, 5 skipped (5 test video tiếng Nhật cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 16 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 120 video, Unit 1–60 mỗi unit hai nút (bài giảng 7–10 phút, unit khó từ 10 phút; nghe – viết 9–10 phút) |
+| `python -m lesson_video check` / `phonemes` (2 kịch bản) | Hợp lệ; ⚠ còn lại là báo nhầm (*lives* danh từ số nhiều) |
+| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U60 --level all` | Unit 60 "chưa hiện: 0" |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (2 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,48 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,07 giây (cuối video) |
+| Xem trước khung hình (`scenepick.py`, thư mục xem thử ngoài repo) và khung hình bản dựng | Khung đỏ đúng dòng, đúng ô; chữ trên hình đủ to; đáp án hiện đúng lúc; mỗi câu một chỗ trống |
+
+### Còn treo
+
+- Unit 61–69 chưa có video (P2-79): làm tiếp, xong unit nào đưa lên `main` unit đó.
+- Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
+
 ## Đợt 43 — 29/11/2026: Oxford Word Skills Basic — module Holidays (Unit 54–59), 12 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 42 (`7986d4d`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit; đã

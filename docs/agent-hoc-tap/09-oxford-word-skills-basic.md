@@ -29,13 +29,16 @@ unit hai video như đợt 37–38.
 Đợt 43, người học: "tiếp tục, xong tới đâu push tới đó" — module Holidays (Unit 54–59), mỗi unit hai video như đợt
 37–42; xong unit nào thì đưa lên `main` unit đó.
 
+Đợt 44, người học: "tiếp tục xong tới đâu commit push main tới đó" — module Social English (Unit 60–69), mỗi unit hai
+video như đợt 37–43; xong unit nào thì đưa lên `main` unit đó.
+
 | Thành phần | Ở đâu |
 |---|---|
 | Sách, hồ sơ lộ trình | `books/book_oxford_word_skills_basic/`: `Oxford_Word_Skills_Bas.pdf` (bản quét, 254 trang), `book.yaml` (mẫu `lessons-v1`), `book.json`, `plan.json`, `report.md`, `web/` (122 đoạn PDF, 83 MB) |
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–59 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–60 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 
 ---
@@ -166,6 +169,7 @@ irregular verbs (tr. 202).
 | 22 | 1 | (đề in trùng) câu 10 giống hệt câu 8: *Is / Has she got a temperature?* | Đáp án cả hai câu là Has (video nói rõ) |
 | 36 | 1 | 2 T (*The farmer's in the boat*) | F: trong tranh người nông dân đứng cạnh hàng rào, thuyền trống (video nói rõ — đợt 40) |
 | Word list | — | like *as in* What's he/she/it like? 14, **23**, 62 · have got 10, 13, **21**, … · what's the matter? 16, **21** | Unit 21 (What's the weather like?), Unit 22, Unit 22 — có vẻ số unit của bản thảo cũ; `work/wordlist.json` xếp theo trang thật (mục 5.9) |
+| Word list (đợt 44) | — | many *as in* how many 26, **61** · could (= suggestion) **64** · line **68** · camera *as in* speed camera **69** | Unit 62 (how many, tr. 157), Unit 65 (we could…, tr. 161), Unit 69 (the line is engaged, tr. 166) — `work/wordlist.json` xếp theo trang thật; camera là từ của Unit 32 nhưng video Unit 32 đã có nên để Unit 69 như sách in (mục 5.9) |
 
 Gặp lỗi mới thì thêm vào bảng này. Video phải nói rõ chỗ in nhầm, vì người học chữa bài bằng Answer key.
 
@@ -195,7 +199,7 @@ lại ra y hệt).
   vẫn trong cùng một video (mục 5.2, hàng 9–10). Unit khó là unit nhiều từ, từ trừu tượng, nhiều cặp dễ nhầm, hay chủ đề
   hay gặp ở IELTS Part 2. Module People có 4 unit khó: 10 My family, 13 Describing people, 14 Character, 16 Feelings;
   Everyday life có 3 (17, 19, 22 — đợt 37); Food and drink có 2 (26, 28 — đợt 38); Getting around có 2 (30, 32 — đợt 39);
-  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43).
+  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43); Social English có 1 (60 — đợt 44).
   Đầu kịch bản ghi `# UNIT KHÓ (đợt …)`; test dùng dấu này để cho phép tới 15 phút.
 - **Hình trong sách** (đợt 29, theo góp ý người học): tranh, bảng, đoạn văn của trang sách hiện ngay trong video, kèm
   khung đỏ chỉ đúng chỗ đang nói tới (mục 5.3a). Mọi unit đều có ít nhất một cảnh có hình (test kiểm): module People
@@ -523,12 +527,18 @@ khi dựng (trong `agents/`):
 - **Unit khó ước dưới 10 phút** (đợt 43, Unit 59): bản đầu ước 9:22, dưới mức 10 phút của unit khó; thêm hỏi lịch sự (Can I have…?
   / Can you…?), bài nghe kiểu phần 1 (gọi ngân hàng báo mất thẻ, điền phiếu) và ba câu thảo luận — còn ước 11:17. Bài nối a–f thì
   đặt cột a–f của sách làm hình bên cạnh, chữ to hơn ghi a–f vào dòng phụ.
+- **Đọc tọa độ trên lưới** (đợt 44, Unit 60): đọc nhầm số pixel trên ảnh lưới (Z = 2) thành điểm PDF, khung cắt hội thoại phần B
+  dính sang cột Glossary bên phải; xem trước bằng `scenepick.py` mới thấy. Đổi pixel ra điểm: gốc + pixel / Z, rồi đo lại bằng
+  `textlines.py` trong đúng cột.
+- **Cột hẹp và cao** (đợt 44, Unit 61): cột một của bảng (rộng 173 điểm, cao 168 điểm) để chung một cảnh thì hình bị giới hạn theo
+  chiều cao, chữ nhỏ; tách cảnh sao cho mỗi khung cắt cao khoảng nửa chiều rộng thì chữ to gần gấp đôi. Bản đầu ước 6:35 (một
+  trang, ba bài) nên thêm tình huống mới và Part 1 mẫu — còn ước 7:31.
 
 ### 5.7 Độ phủ video và chi tiết nhân vật
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Cả sách: 59 video bài giảng, 9:28:23, 393 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English có 1/10 unit, tổng 11:10 (đợt 44). Cả sách: 60 video bài giảng, 9:39:33, 400 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -885,6 +895,21 @@ Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay,
     Emma trong một cái hộp; năm ngoái bà gửi thiệp sinh nhật sang, viết về ông (người dạy Emma bơi năm 10 tuổi), Emma để thiệp
     trên bàn (Unit 59).
 
+Module Social English (đợt 44, đưa lên `main` từng unit) — **unit khó** in đậm; mọi unit đủ bài tập trong sách:
+
+| Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Luyện nói chung / Nói 2 | Thêm ngoài sách |
+|---|---|---|---|---|---|---|---|---|
+| **60 Meeting people** | `U60-meeting-people` | 11:10 | 20 | 7 | 1–5 (bài 2, 4: hội thoại, mỗi chỗ trống một dòng; bài 5 Test yourself: che bảng, trả lời cả hai cột) | Chào hỏi ở Việt Nam và ở Anh (5); đóng vai gặp bạn (4) | Phút đầu bài thi Nói và Part 1 "Meeting people" (Tom, đến lượt bạn); Part 2 "a time when you met someone for the first time" (Tom, Emma, đến lượt bạn) | hai tranh và hội thoại phần A, Glossary và Spotlight Introductions, hội thoại Tess – Matt hai cảnh, Glossary B, Spotlight See you…, bảng phần C (khung theo cột); meet hay see, lỗi hay gặp |
+
+Module Social English (đợt 44) — chào hỏi, chúc mừng, hỏi thông tin, nhờ và xin phép, mời, gợi ý, đề nghị giúp, xin lỗi, nêu ý kiến, gọi điện:
+- **Tom:**
+  - chào bạn bè bằng hi hay chào, đôi khi hỏi "ăn cơm chưa?"; ít bắt tay với bạn; Part 2: ngày đầu ở TP. Hồ Chí Minh (tháng 8, hai
+    năm trước) gặp hai bạn cùng phòng đang nấu cơm, được mời ăn cùng, nay nấu ăn chung và đi chợ sáng thứ Bảy (Unit 60).
+- **Emma:**
+  - ở Anh bạn bè chào nhau hi, hiya, bạn thân hay ôm; Part 2: ngày đầu ở trường ba năm trước, giám đốc trường đón ở cửa, giới
+    thiệu ở phòng giáo viên (12 giáo viên từ 5 nước), một người mời cà phê; nay vài người là bạn thân nhất của Emma ở Việt Nam
+    (Unit 60).
+
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
 | Unit | Trang | Có thể khó (tới 15 phút) | Gợi ý phần nói | Hình trong sách (đã xem trang) |
@@ -954,6 +979,9 @@ things (158–159), 64 Invitations (160), 65 Suggestions (161), 66 Offers (162�
 Using the phone (166–167); Answer key tr. 219–221; chưa xem trang; câu giao tiếp hằng ngày, gọi điện là tình huống General
 Training.
 
+Đợt 44 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 60. Unit khó: 60 Meeting people (41 mục Word list toàn cụm cố định;
+trang trọng hay thân mật, gặp hay chia tay — người Việt hay dùng sai; chào hỏi là phút đầu bài thi Nói). Còn Unit 61–69.
+
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
 Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu theo chủ đề
@@ -992,7 +1020,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 - **Word list của sách** (tr. 237–254, tức PDF 236–253; hai cột, mỗi từ kèm số unit):
   - Bản quét không có lớp chữ, nên OCR bằng rapidocr hai lần. Lần đầu lề trên 30 điểm làm mất dòng đầu mỗi cột; lần hai lề
     8 điểm thì đọc "11" thành "1l". Lấy hợp của hai lần rồi soát tay theo ảnh trang.
-  - Kết quả ở `work/wordlist.json`: 1859 mục của Unit 1–59 (1541 từ khác nhau); `level` để trống vì sách không chia cấp độ.
+  - Kết quả ở `work/wordlist.json`: 2084 mục của Unit 1–69 (1657 từ khác nhau); `level` để trống vì sách không chia cấp độ.
   - Đợt 37 thêm 246 mục Unit 17–23 từ cùng hai lần OCR. Soát khoảng hở giữa các dòng OCR (dòng bị bỏ) rồi xem ảnh: sót *get dressed*
     (17); bộ tách bỏ qua dòng *red* (18). Ba mục in số unit của bản thảo cũ (mục 3.3) xếp theo trang thật: *like* vào Unit 21, *have
     got* và *what's the matter?* vào Unit 22; câu chú thích ở `make_wordlist.py` và đầu kịch bản nghe – viết.
@@ -1018,6 +1046,12 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
     (`gap_ocr.py`): sáu chỗ hở đều là mục đã có (gym, like, on time, reclaim, recommend, typical), không sót mục nào; các dòng khó
     đọc (letter box, per cent, en suite, stay, check-in, or so…) soát bằng ảnh cắt dòng. *check-in, check-in desk* là một dòng,
     tách hai khóa.
+  - Đợt 44 thêm 225 mục Unit 60–69 (116 từ chưa có ở Unit 1–59) ngay từ đầu đợt. Soát từng dòng có số unit 60–69 bằng tờ ảnh cắt
+    dòng và khoảng hở giữa các dòng OCR: OCR sót *disagree* 68, thêm tay. Sách in số của bản thảo cũ cho bốn mục (mục 3.3): *many*
+    (as in how many) 26, 61 vào Unit 62, *could* (= suggestion) 64 vào Unit 65, *line* 68 vào Unit 69 — xếp theo trang thật;
+    *camera* (as in speed camera) 69 là từ của Unit 32, nhưng video nghe – viết Unit 32 chỉ phủ khóa *speed camera* và video cũ
+    không sửa, nên để Unit 69 như sách in, video Unit 69 phủ kèm chú thích. *bye bye, bye*, *hi, hi there*, *agree, agree with
+    someone* mỗi dòng tách hai khóa; *text* (v, n) thêm loại từ `v, n` vào `make_wordlist.py`.
   - Soát đủ từ: `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U04 --level all` phải ra
     "chưa hiện: 0" (test kiểm mọi unit có video).
 - **Sinh kịch bản:** dữ liệu từng unit (từ, nghĩa, câu ví dụ, mục Word list, cách đọc `s` / `se`) ở `work/dictation/units_*.py`.
@@ -1043,7 +1077,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**59 video, 9:43:34** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**60 video, 9:52:52** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1106,10 +1140,11 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 57 · Beach holidays | `U57-beach-holiday-dictation` | 9:31 | 25 · 17 | 18 | 36 |
 | 58 · Sightseeing holidays | `U58-sightseeing-dictation` | 9:47 | 24 · 17 | 18 | 36 |
 | 59 · The bank and post office | `U59-bank-post-office-dictation` | 9:40 | 31 · 38 | 16 | 32 |
+| 60 · Meeting people | `U60-meeting-people-dictation` | 9:18 | 30 · 41 | 16 | 39 |
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 60 trở đi theo mục 5 (checklist P2-59), module Social English (cuối mục 5.8). Mỗi unit hai video: bài giảng
-   (mục 5) và nghe – viết (mục 5.9).
+1. Video Unit 61 trở đi theo mục 5 (checklist P2-59, P2-79), module Social English (cuối mục 5.8): xong unit nào thì
+   đưa lên `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.
