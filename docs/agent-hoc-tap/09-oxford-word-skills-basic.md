@@ -528,7 +528,7 @@ khi dựng (trong `agents/`):
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:00:22 (đợt 43). Cả sách: 59 video bài giảng, 9:27:19, 393 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Cả sách: 59 video bài giảng, 9:28:23, 393 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -849,7 +849,7 @@ Module Holidays (đợt 43, đưa lên `main` từng unit) — **unit khó** in 
 | **56 At the airport** | `U56-airport` | 12:02 | 20 | 13 | 1–8 (bài 2, 8 Test yourself: tranh quầy làm thủ tục, sáu tranh cắt bỏ chú thích; bài 3, 4 kèm bảng giờ bay; bài 7: Tom và Emma trả lời) | Bài 7: đi máy bay (8); đóng vai ở quầy làm thủ tục (6) | Part 2 "a time when you travelled by plane" (Tom, Emma, đến lượt bạn) | đoạn văn Check-in hai cảnh, tranh quầy làm thủ tục hai nửa, bảng giờ bay, Glossary hai cảnh, tranh Take-off and landing hai cảnh; luggage / baggage, đóng vai ở quầy làm thủ tục (mẫu, rồi người học làm hành khách), lỗi hay gặp |
 | 57 Beach holidays | `U57-beach-holiday` | 7:57 | 15 | 7 | 1–3 (bài 2: câu hai chỗ trống tách a / b; bài 3 Test yourself: tranh 1–4) | Kỳ nghỉ ở biển gần nhất (8) | Part 2 "a holiday by the sea that you enjoyed" (Emma: Vũng Tàu; đến lượt bạn) | đoạn văn hai cảnh, Glossary ba cảnh, tranh bãi biển hai cảnh (bài 3, tả tranh); quá khứ của động từ đi nghỉ, go for a walk ≠ go swimming, rent ≠ hire, lỗi hay gặp, thư cho bạn kiểu General Training |
 | 58 Sightseeing holidays | `U58-sightseeing` | 8:11 | 13 | 4 | 1–3 (bài 2: câu hai chỗ trống tách a / b; bài 3 ABOUT YOU: Tom và Emma trả lời tám câu) | Bài 3: khi đến thành phố mới (8); đóng vai ở quầy thông tin du lịch (6) | Part 2 "a city or town you visited as a tourist" (Tom: Hội An, Emma: Hà Nội; đến lượt bạn) | bảng Word – Example – Meaning ba cảnh, Spotlight should; should để khuyên khách du lịch, đóng vai ở quầy thông tin du lịch, Nghe và viết (hướng dẫn viên tour xe đạp), lỗi hay gặp |
-| **59 The bank and post office** | `U59-bank-post-office` | 11:36 | 19 | 9 | 1–6 (bài 1: nối 1–5 với a–f, khung a–f là hình trong sách; bài 4 kèm khung đáp án; bài 5: thêm một từ; bài 6 Test yourself: tám tranh cắt bỏ chú thích) | Bài 3: tiền ở nước bạn (8); đóng vai đổi tiền ở ngân hàng (6) | Part 1 "Money and post" (Tom, Emma, đến lượt bạn); thảo luận (3) | bảng Questions – Answers – Meaning ba cảnh, tranh gửi thư và gửi bưu kiện hai cảnh; từ về tiền, hỏi lịch sự, đóng vai đổi tiền, Nghe và viết (gọi ngân hàng báo mất thẻ), đến lượt người học ở bưu điện, lỗi hay gặp; tổng kết module |
+| **59 The bank and post office** | `U59-bank-post-office` | 12:40 | 21 | 9 | 1–6 (bài 1: nối 1–5 với a–f, khung a–f là hình trong sách; bài 4 kèm khung đáp án; bài 5: thêm một từ; bài 6 Test yourself: tám tranh cắt bỏ chú thích) | Bài 3: tiền ở nước bạn (8); đóng vai đổi tiền ở ngân hàng (6) | Part 1 "Money and post" (Tom, Emma, đến lượt bạn); Part 2 "a letter or card that you received" (Emma, đến lượt bạn); thảo luận (3) | bảng Questions – Answers – Meaning ba cảnh, tranh gửi thư và gửi bưu kiện hai cảnh; từ về tiền, hỏi lịch sự, đóng vai đổi tiền, Nghe và viết (gọi ngân hàng báo mất thẻ), đến lượt người học ở bưu điện, lỗi hay gặp; tổng kết module |
 
 Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay, nghỉ biển, tham quan, ngân hàng và bưu điện:
 - **Tom:**
@@ -882,7 +882,8 @@ Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay,
     Hà Nội một mình một kỳ nghỉ cuối tuần dài: tour đi bộ phố cổ, Văn Miếu, phòng tranh, cà phê trứng, lạc trong các phố nhỏ (Unit
     58);
   - thường rút tiền ở cây ATM ở sân bay; tháng trước gửi thiệp sinh nhật cho bà ở Anh — bà thích nhận thư thật, giữ mọi lá thư của
-    Emma trong một cái hộp (Unit 59).
+    Emma trong một cái hộp; năm ngoái bà gửi thiệp sinh nhật sang, viết về ông (người dạy Emma bơi năm 10 tuổi), Emma để thiệp
+    trên bàn (Unit 59).
 
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 

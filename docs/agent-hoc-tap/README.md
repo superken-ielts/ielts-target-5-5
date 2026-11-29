@@ -158,7 +158,7 @@ unit: xong Unit 48–53 — mỗi unit một video bài giảng (1:06:52 cả 6 
 giây. Word list thêm 191 mục (cả module). Sách nay có 106 video (file 09 mục 5.7).
 
 **Đợt 43 (29/11/2026):** Oxford Word Skills Basic module **Holidays** (Unit 54–59), đưa lên `main` từng unit: xong Unit
-54–59 — mỗi unit một video bài giảng (1:00:22 cả 6 video; unit khó 55, 56, 59 có ôn tập và luyện nói chung) và một video
+54–59 — mỗi unit một video bài giảng (1:01:25 cả 6 video; unit khó 55, 56, 59 có ôn tập và luyện nói chung) và một video
 nghe – viết (58:04); đủ mọi bài tập trong sách, hình trong sách ở mọi video, không có khoảng lặng từ 3 giây. Word list
 thêm 172 mục (cả module). Sách nay có 118 video (file 09 mục 5.7).
 

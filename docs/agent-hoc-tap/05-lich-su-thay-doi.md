@@ -58,8 +58,9 @@ trước mỗi lần).
   (*send a letter / a parcel*, *envelope*, *address*, *postcode*, *stamp*, *post*, *postbox*, *the postman delivers*, *scales*).
   Unit khó: 38 mục Word list, sáu bài, hai tình huống General Training. Ngoài sách: từ về tiền (*cash*, *PIN*, *receipt*), hỏi
   lịch sự (*Can I have…? / Can you…?*), đóng vai đổi tiền (Emma đổi bảng Anh), Nghe và viết kiểu bài nghe phần 1 (Emma gọi ngân
-  hàng báo mất thẻ, điền phiếu), đến lượt người học ở bưu điện, ôn lỗi hay gặp, câu hỏi Part 1 về tiền và thư từ, ba câu thảo
-  luận; tổng kết module nhắc làm Review tr. 150–152. Nghe – viết hẹn gặp ở module tiếp theo.
+  hàng báo mất thẻ, điền phiếu), đến lượt người học ở bưu điện, ôn lỗi hay gặp, câu hỏi Part 1 về tiền và thư từ, Part 2 "a letter
+  or card that you received" (Emma: thiệp sinh nhật của bà từ Anh), ba câu thảo luận; tổng kết module nhắc làm Review tr. 150–152.
+  Nghe – viết hẹn gặp ở module tiếp theo.
 
 | Unit | Video | Dài | Cảnh có hình | Bài trong sách |
 |---|---|---|---|---|
@@ -68,7 +69,7 @@ trước mỗi lần).
 | **56 At the airport** | `U56-airport` | 12:02 | 13 | 1–8 (bài 2, 8: Test yourself theo tranh; bài 7: Tom và Emma trả lời) |
 | 57 Beach holidays | `U57-beach-holiday` | 7:57 | 7 | 1–3 (bài 3: tranh 1–4) |
 | 58 Sightseeing holidays | `U58-sightseeing` | 8:11 | 4 | 1–3 (bài 3: Tom và Emma trả lời) |
-| **59 The bank and post office** | `U59-bank-post-office` | 11:36 | 9 | 1–6 (bài 6: Test yourself theo tranh) |
+| **59 The bank and post office** | `U59-bank-post-office` | 12:40 | 9 | 1–6 (bài 6: Test yourself theo tranh) |
 
 - **6 video nghe – viết** (58:04), sinh từ `work/dictation/units_54_59.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề,
   câu giao tiếp khớp hồ sơ nhân vật; không `pause`.
@@ -97,8 +98,9 @@ Thử và sửa trong lúc làm:
   Meaning) cắt thành ba cảnh theo nhóm hàng, khung đỏ theo hàng; chữ bị giới hạn theo chiều ngang nên không cắt nhỏ hơn. Unit 58
   một trang, bản đầu ước 6:32: thêm bài nghe kiểu phần 2 (hướng dẫn viên) và bài nói mẫu thứ hai — còn ước 7:58.
 - **Unit khó ước dưới 10 phút** (đợt 43, Unit 59): bản đầu ước 9:22, dưới mức 10 phút của unit khó; thêm hỏi lịch sự (Can I have…?
-  / Can you…?), bài nghe kiểu phần 1 (gọi ngân hàng báo mất thẻ, điền phiếu) và ba câu thảo luận — còn ước 11:17. Bài nối a–f thì
-  đặt cột a–f của sách làm hình bên cạnh, chữ to hơn ghi a–f vào dòng phụ.
+  / Can you…?), bài nghe kiểu phần 1 (gọi ngân hàng báo mất thẻ, điền phiếu) và ba câu thảo luận — còn ước 11:17. Dựng xong
+  (11:36) thì test báo thiếu Part 2 mẫu: unit khó phải có cảnh `letter` (bài nói Part 2 mẫu); thêm Part 2 của Emma và đến lượt bạn
+  rồi dựng lại bài giảng. Bài nối a–f thì đặt cột a–f của sách làm hình bên cạnh, chữ to hơn ghi a–f vào dòng phụ.
 - **Worker khởi động lại** (Unit 55): tiến trình dựng video nghe – viết bị dừng giữa chừng, không để lại file nào; dựng lại từ
   đầu, bộ nhớ tiếng đã đọc còn nên xong sau 4 phút.
 
