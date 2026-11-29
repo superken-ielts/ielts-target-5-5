@@ -1,0 +1,310 @@
+# Video nghe – viết (dictation) Unit 55 · Booking a hotel room — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U55-hotel-room-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U55 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 55 có 40 mục: cụm từ phủ từ lẻ (air conditioning phủ conditioning, central heating phủ heating,
+# room service phủ service, I'd like to phủ like, I'm afraid not phủ afraid, never mind phủ mind); book (v) đọc trong
+# cụm book a room, night trong a night, shame trong what a shame, single trong single room.
+id: U55-hotel-room-dictation
+activity: U55-words
+title: "Unit 55 · Booking a hotel room"
+subtitle: "Dictation · listen and write: booking a hotel room"
+title_vi: "Nghe – viết 10 phút: đặt phòng khách sạn — từ trong sách, từ thêm, câu giao tiếp"
+tag: "HOLIDAYS · UNIT 55"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 55: Booking a hotel room. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit fifty-five: Booking a hotel room. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 55: đặt phòng khách sạn. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 34 words from the book. You hear each word twice, and then an example sentence twice. Then 12 more useful words, and 33 useful sentences for conversation.", "say": "There are three parts. First, thirty-four words from the book. You hear each word twice, and then an example sentence twice. Then twelve more useful words, and thirty-three useful sentences for conversation.", "vi": "Ba phần: 34 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 12 từ thêm, 33 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "stay", "vi": "ở (khách sạn); kỳ lưu trú", "ex": "We stayed in a small hotel near the beach.", "w": ["stay"]}
+      - {"n": 2, "answer": "facilities", "vi": "tiện nghi", "ex": "The hotel has very good facilities.", "w": ["facilities"]}
+      - {"n": 3, "answer": "minibar", "vi": "tủ lạnh nhỏ có đồ uống trong phòng", "ex": "You can get drinks from the minibar.", "w": ["minibar"]}
+      - {"n": 4, "answer": "internet access", "vi": "kết nối internet", "ex": "Is there internet access in the rooms?", "w": ["internet access"]}
+      - {"n": 5, "answer": "satellite TV", "vi": "truyền hình vệ tinh", "ex": "All the rooms have satellite TV.", "w": ["satellite TV"]}
+      - {"n": 6, "answer": "air conditioning", "vi": "điều hòa", "ex": "Does the room have air conditioning?", "w": ["air conditioning", "conditioning"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. stay. stay. We stayed in a small hotel near the beach. We stayed in a small hotel near the beach.", "focus": 0}
+      - {"emma": "Two. facilities. facilities. The hotel has very good facilities. The hotel has very good facilities.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. minibar. minibar. You can get drinks from the minibar. You can get drinks from the minibar.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. internet access. internet access. Is there internet access in the rooms? Is there internet access in the rooms?", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. satellite TV. satellite TV. All the rooms have satellite TV. All the rooms have satellite TV.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. air conditioning. air conditioning. Does the room have air conditioning? Does the room have air conditioning?", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "central heating", "vi": "hệ thống sưởi", "ex": "Our house in England has central heating.", "w": ["central heating", "heating"]}
+      - {"n": 8, "answer": "gym", "vi": "phòng tập", "ex": "The hotel has a great gym.", "w": ["gym"]}
+      - {"n": 9, "answer": "room service", "vi": "phục vụ tại phòng", "ex": "There's 24-hour room service.", "w": ["room service", "service"]}
+      - {"n": 10, "answer": "staff", "vi": "nhân viên", "ex": "The staff were very friendly.", "w": ["staff"]}
+      - {"n": 11, "answer": "helpful", "vi": "nhiệt tình giúp đỡ", "ex": "The receptionist was very helpful.", "w": ["helpful"]}
+      - {"n": 12, "answer": "tourist", "vi": "khách du lịch", "ex": "There are lots of tourists in the city centre.", "w": ["tourist"]}
+    lines:
+      - {"emma": "Seven. central heating. central heating. Our house in England has central heating. Our house in England has central heating.", "focus": 0}
+      - {"emma": "Eight. gym. gym. The hotel has a great gym. The hotel has a great gym.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. room service. room service. There's 24-hour room service. There's 24-hour room service.", "say": "Nine. room service. room service. There's twenty-four-hour room service. There's twenty-four-hour room service.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. staff. staff. The staff were very friendly. The staff were very friendly.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. helpful. helpful. The receptionist was very helpful. The receptionist was very helpful.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. tourist. tourist. There are lots of tourists in the city centre. There are lots of tourists in the city centre.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "guests", "vi": "khách (ở khách sạn)", "ex": "The café is only for hotel guests.", "w": ["guests"]}
+      - {"n": 14, "answer": "delicious", "vi": "ngon", "ex": "We had a delicious breakfast.", "w": ["delicious"]}
+      - {"n": 15, "answer": "recommend", "vi": "giới thiệu, khuyên dùng", "ex": "Can you recommend a good hotel?", "w": ["recommend"]}
+      - {"n": 16, "answer": "book a room", "vi": "đặt phòng", "ex": "I booked a room for two nights.", "w": ["book"]}
+      - {"n": 17, "answer": "I'd like to", "vi": "tôi muốn", "ex": "I'd like to book a room, please.", "w": ["I'd like to", "like"]}
+      - {"n": 18, "answer": "double room", "vi": "phòng giường đôi", "ex": "A double room has one big bed.", "w": ["double room"]}
+    lines:
+      - {"emma": "Thirteen. guests. guests. The café is only for hotel guests. The café is only for hotel guests.", "focus": 0}
+      - {"emma": "Fourteen. delicious. delicious. We had a delicious breakfast. We had a delicious breakfast.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. recommend. recommend. Can you recommend a good hotel? Can you recommend a good hotel?", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. book a room. book a room. I booked a room for two nights. I booked a room for two nights.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. I'd like to. I'd like to. I'd like to book a room, please. I'd like to book a room, please.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. double room. double room. A double room has one big bed. A double room has one big bed.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "single room", "vi": "phòng đơn", "ex": "A single room is for one person.", "w": ["single"]}
+      - {"n": 20, "answer": "twin room", "vi": "phòng hai giường đơn", "ex": "A twin room has two single beds.", "w": ["twin room"]}
+      - {"n": 21, "answer": "shower", "vi": "vòi sen", "ex": "The bathroom has a shower, but no bath.", "w": ["shower"]}
+      - {"n": 22, "answer": "en suite", "vi": "có phòng tắm riêng", "ex": "All our bedrooms are en suite.", "w": ["en suite"]}
+      - {"n": 23, "answer": "a night", "vi": "một đêm", "ex": "It's €60 a night.", "w": ["night"]}
+      - {"n": 24, "answer": "week", "vi": "tuần", "ex": "We're staying for a week.", "w": ["week"]}
+    lines:
+      - {"emma": "Nineteen. single room. single room. A single room is for one person. A single room is for one person.", "focus": 0}
+      - {"emma": "Twenty. twin room. twin room. A twin room has two single beds. A twin room has two single beds.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. shower. shower. The bathroom has a shower, but no bath. The bathroom has a shower, but no bath.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. en suite. en suite. All our bedrooms are en suite. All our bedrooms are en suite.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. a night. a night. It's €60 a night. It's €60 a night.", "say": "Twenty-three. a night. a night. It's sixty euros a night. It's sixty euros a night.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. week. week. We're staying for a week. We're staying for a week.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–30)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "price", "vi": "giá", "ex": "The price is very good.", "w": ["price"]}
+      - {"n": 26, "answer": "included", "vi": "đã bao gồm", "ex": "Breakfast is included in the price.", "w": ["included"]}
+      - {"n": 27, "answer": "parking", "vi": "chỗ đỗ xe", "ex": "Has the hotel got parking?", "w": ["parking"]}
+      - {"n": 28, "answer": "great", "vi": "tuyệt", "ex": "That's great, thank you.", "w": ["great"]}
+      - {"n": 29, "answer": "right", "vi": "được rồi (= OK)", "ex": "Right, can I have your name, please?", "w": ["right"]}
+      - {"n": 30, "answer": "I'm afraid", "vi": "tôi e là, rất tiếc là", "ex": "I'm afraid the hotel is full.", "w": ["I'm afraid"]}
+    lines:
+      - {"emma": "Twenty-five. price. price. The price is very good. The price is very good.", "focus": 0}
+      - {"emma": "Twenty-six. included. included. Breakfast is included in the price. Breakfast is included in the price.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. parking. parking. Has the hotel got parking? Has the hotel got parking?", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. great. great. That's great, thank you. That's great, thank you.", "focus": 3, "reveal": [27]}
+      - {"emma": "Twenty-nine. right. right. Right, can I have your name, please? Right, can I have your name, please?", "focus": 4, "reveal": [28]}
+      - {"emma": "Thirty. I'm afraid. I'm afraid. I'm afraid the hotel is full. I'm afraid the hotel is full.", "focus": 5, "reveal": [29]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (31–34)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 31, "answer": "I'm afraid not", "vi": "rất tiếc là không", "ex": "Is there a pool? No, I'm afraid not.", "w": ["I'm afraid not", "afraid"]}
+      - {"n": 32, "answer": "what a shame", "vi": "tiếc quá", "ex": "I can't come tonight. Oh, what a shame!", "w": ["shame"]}
+      - {"n": 33, "answer": "never mind", "vi": "không sao", "ex": "Never mind. I'll take the room.", "w": ["never mind", "mind"]}
+      - {"n": 34, "answer": "details", "vi": "thông tin chi tiết", "ex": "Can I have your credit card details, please?", "w": ["details"]}
+    lines:
+      - {"emma": "Thirty-one. I'm afraid not. I'm afraid not. Is there a pool? No, I'm afraid not. Is there a pool? No, I'm afraid not.", "focus": 0}
+      - {"emma": "Thirty-two. what a shame. what a shame. I can't come tonight. Oh, what a shame! I can't come tonight. Oh, what a shame!", "focus": 1, "reveal": [31]}
+      - {"emma": "Thirty-three. never mind. never mind. Never mind. I'll take the room. Never mind. I'll take the room.", "focus": 2, "reveal": [32]}
+      - {"emma": "Thirty-four. details. details. Can I have your credit card details, please? Can I have your credit card details, please?", "focus": 3, "reveal": [33]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [34]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (35–40)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 35, "answer": "reception", "vi": "quầy lễ tân", "ex": "Please leave your key at reception."}
+      - {"n": 36, "answer": "receptionist", "vi": "nhân viên lễ tân", "ex": "The receptionist gave us a map."}
+      - {"n": 37, "answer": "check in", "vi": "nhận phòng", "ex": "You can check in after two o'clock."}
+      - {"n": 38, "answer": "check out", "vi": "trả phòng", "ex": "We have to check out before twelve."}
+      - {"n": 39, "answer": "key card", "vi": "thẻ khóa phòng", "ex": "I've lost my key card!"}
+      - {"n": 40, "answer": "lift", "vi": "thang máy", "ex": "The lift is on your left."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty-five. reception. reception. Please leave your key at reception. Please leave your key at reception.", "focus": 0}
+      - {"tom": "Thirty-six. receptionist. receptionist. The receptionist gave us a map. The receptionist gave us a map.", "focus": 1, "reveal": [35]}
+      - {"tom": "Thirty-seven. check in. check in. You can check in after two o'clock. You can check in after two o'clock.", "focus": 2, "reveal": [36]}
+      - {"tom": "Thirty-eight. check out. check out. We have to check out before twelve. We have to check out before twelve.", "focus": 3, "reveal": [37]}
+      - {"tom": "Thirty-nine. key card. key card. I've lost my key card! I've lost my key card!", "focus": 4, "reveal": [38]}
+      - {"tom": "Forty. lift. lift. The lift is on your left. The lift is on your left.", "focus": 5, "reveal": [39]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [40]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (41–46)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 41, "answer": "swimming pool", "vi": "hồ bơi", "ex": "There's a swimming pool on the roof."}
+      - {"n": 42, "answer": "sea view", "vi": "cảnh nhìn ra biển", "ex": "I'd like a room with a sea view."}
+      - {"n": 43, "answer": "towel", "vi": "khăn tắm", "ex": "Could I have an extra towel, please?"}
+      - {"n": 44, "answer": "fully booked", "vi": "kín phòng", "ex": "I'm sorry, we're fully booked."}
+      - {"n": 45, "answer": "homestay", "vi": "nhà dân cho khách ở", "ex": "A homestay is cheaper than a hotel."}
+      - {"n": 46, "answer": "noisy", "vi": "ồn ào", "ex": "Our room was very noisy."}
+    lines:
+      - {"tom": "Forty-one. swimming pool. swimming pool. There's a swimming pool on the roof. There's a swimming pool on the roof.", "focus": 0}
+      - {"tom": "Forty-two. sea view. sea view. I'd like a room with a sea view. I'd like a room with a sea view.", "focus": 1, "reveal": [41]}
+      - {"tom": "Forty-three. towel. towel. Could I have an extra towel, please? Could I have an extra towel, please?", "focus": 2, "reveal": [42]}
+      - {"tom": "Forty-four. fully booked. fully booked. I'm sorry, we're fully booked. I'm sorry, we're fully booked.", "focus": 3, "reveal": [43]}
+      - {"tom": "Forty-five. homestay. homestay. A homestay is cheaper than a hotel. A homestay is cheaper than a hotel.", "focus": 4, "reveal": [44]}
+      - {"tom": "Forty-six. noisy. noisy. Our room was very noisy. Our room was very noisy.", "focus": 5, "reveal": [45]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [46]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (47–52)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 47, "answer": "Have you got any rooms for tonight?", "vi": "Còn phòng cho tối nay không?"}
+      - {"n": 48, "answer": "Sorry, we're fully booked.", "vi": "Xin lỗi, chúng tôi kín phòng rồi."}
+      - {"n": 49, "answer": "How much is a double room?", "vi": "Phòng đôi giá bao nhiêu?"}
+      - {"n": 50, "answer": "It's fifty dollars a night.", "vi": "Năm mươi đô một đêm."}
+      - {"n": 51, "answer": "Is breakfast included?", "vi": "Có gồm bữa sáng không?"}
+      - {"n": 52, "answer": "Yes, it's included in the price.", "vi": "Có, đã gồm trong giá."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-seven. Have you got any rooms for tonight? Have you got any rooms for tonight?", "focus": 0}
+      - {"emma": "Forty-eight. Sorry, we're fully booked. Sorry, we're fully booked.", "focus": 1, "reveal": [47]}
+      - {"emma": "Forty-nine. How much is a double room? How much is a double room?", "focus": 2, "reveal": [48]}
+      - {"tom": "Fifty. It's fifty dollars a night. It's fifty dollars a night.", "focus": 3, "reveal": [49]}
+      - {"tom": "Fifty-one. Is breakfast included? Is breakfast included?", "focus": 4, "reveal": [50]}
+      - {"emma": "Fifty-two. Yes, it's included in the price. Yes, it's included in the price.", "focus": 5, "reveal": [51]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [52]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (53–58)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 53, "answer": "What time is breakfast?", "vi": "Bữa sáng mấy giờ?"}
+      - {"n": 54, "answer": "From seven to ten.", "vi": "Từ bảy đến mười giờ."}
+      - {"n": 55, "answer": "What time do we have to check out?", "vi": "Mấy giờ chúng tôi phải trả phòng?"}
+      - {"n": 56, "answer": "Before twelve o'clock.", "vi": "Trước mười hai giờ."}
+      - {"n": 57, "answer": "Could I have another towel, please?", "vi": "Cho tôi thêm một khăn tắm được không?"}
+      - {"n": 58, "answer": "Of course. I'll bring one up.", "vi": "Dĩ nhiên. Tôi sẽ mang lên ngay."}
+    lines:
+      - {"emma": "Fifty-three. What time is breakfast? What time is breakfast?", "focus": 0}
+      - {"tom": "Fifty-four. From seven to ten. From seven to ten.", "focus": 1, "reveal": [53]}
+      - {"tom": "Fifty-five. What time do we have to check out? What time do we have to check out?", "focus": 2, "reveal": [54]}
+      - {"emma": "Fifty-six. Before twelve o'clock. Before twelve o'clock.", "focus": 3, "reveal": [55]}
+      - {"emma": "Fifty-seven. Could I have another towel, please? Could I have another towel, please?", "focus": 4, "reveal": [56]}
+      - {"tom": "Fifty-eight. Of course. I'll bring one up. Of course. I'll bring one up.", "focus": 5, "reveal": [57]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [58]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (59–64)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 59, "answer": "The air conditioning doesn't work.", "vi": "Điều hòa không chạy."}
+      - {"n": 60, "answer": "I'm sorry. I'll send someone up.", "vi": "Xin lỗi. Tôi sẽ cho người lên ngay."}
+      - {"n": 61, "answer": "What's the Wi-Fi password?", "vi": "Mật khẩu wifi là gì?"}
+      - {"n": 62, "answer": "It's on the back of your key card.", "vi": "Ở mặt sau thẻ phòng."}
+      - {"n": 63, "answer": "Can you recommend a good restaurant?", "vi": "Anh giới thiệu giúp một nhà hàng ngon được không?"}
+      - {"n": 64, "answer": "Try the seafood place next door.", "vi": "Thử quán hải sản bên cạnh xem."}
+    lines:
+      - {"tom": "Fifty-nine. The air conditioning doesn't work. The air conditioning doesn't work.", "focus": 0}
+      - {"emma": "Sixty. I'm sorry. I'll send someone up. I'm sorry. I'll send someone up.", "focus": 1, "reveal": [59]}
+      - {"emma": "Sixty-one. What's the Wi-Fi password? What's the Wi-Fi password?", "focus": 2, "reveal": [60]}
+      - {"tom": "Sixty-two. It's on the back of your key card. It's on the back of your key card.", "focus": 3, "reveal": [61]}
+      - {"tom": "Sixty-three. Can you recommend a good restaurant? Can you recommend a good restaurant?", "focus": 4, "reveal": [62]}
+      - {"emma": "Sixty-four. Try the seafood place next door. Try the seafood place next door.", "focus": 5, "reveal": [63]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [64]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (65–70)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 65, "answer": "I'd like a room with a sea view.", "vi": "Tôi muốn phòng nhìn ra biển."}
+      - {"n": 66, "answer": "I'm afraid they're all booked.", "vi": "Rất tiếc, đã có người đặt hết rồi."}
+      - {"n": 67, "answer": "Oh, what a shame! Never mind.", "vi": "Ôi, tiếc quá! Không sao."}
+      - {"n": 68, "answer": "Is there a lift?", "vi": "Có thang máy không?"}
+      - {"n": 69, "answer": "Yes, it's just on your right.", "vi": "Có, ngay bên phải anh."}
+      - {"n": 70, "answer": "Can I leave my bag here?", "vi": "Tôi gửi túi ở đây được không?"}
+    lines:
+      - {"emma": "Sixty-five. I'd like a room with a sea view. I'd like a room with a sea view.", "focus": 0}
+      - {"tom": "Sixty-six. I'm afraid they're all booked. I'm afraid they're all booked.", "focus": 1, "reveal": [65]}
+      - {"emma": "Sixty-seven. Oh, what a shame! Never mind. Oh, what a shame! Never mind.", "focus": 2, "reveal": [66]}
+      - {"tom": "Sixty-eight. Is there a lift? Is there a lift?", "focus": 3, "reveal": [67]}
+      - {"emma": "Sixty-nine. Yes, it's just on your right. Yes, it's just on your right.", "focus": 4, "reveal": [68]}
+      - {"emma": "Seventy. Can I leave my bag here? Can I leave my bag here?", "focus": 5, "reveal": [69]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [70]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (71–76)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 71, "answer": "Sure. We'll keep it at reception.", "vi": "Được. Chúng tôi giữ ở quầy lễ tân."}
+      - {"n": 72, "answer": "Can I pay by card?", "vi": "Tôi trả bằng thẻ được không?"}
+      - {"n": 73, "answer": "Yes, we take all cards.", "vi": "Được, chúng tôi nhận mọi loại thẻ."}
+      - {"n": 74, "answer": "Could you spell your surname, please?", "vi": "Anh đánh vần họ giúp tôi."}
+      - {"n": 75, "answer": "It's T-R-A-N.", "vi": "Là T-R-A-N."}
+      - {"n": 76, "answer": "Did you enjoy your stay?", "vi": "Anh ở có vui không?"}
+    lines:
+      - {"tom": "Seventy-one. Sure. We'll keep it at reception. Sure. We'll keep it at reception.", "focus": 0}
+      - {"tom": "Seventy-two. Can I pay by card? Can I pay by card?", "focus": 1, "reveal": [71]}
+      - {"emma": "Seventy-three. Yes, we take all cards. Yes, we take all cards.", "focus": 2, "reveal": [72]}
+      - {"emma": "Seventy-four. Could you spell your surname, please? Could you spell your surname, please?", "focus": 3, "reveal": [73]}
+      - {"tom": "Seventy-five. It's T-R-A-N. It's T-R-A-N.", "say": "Seventy-five. It's tee, ar, eigh, en. It's tee, ar, eigh, en.", "focus": 4, "reveal": [74]}
+      - {"emma": "Seventy-six. Did you enjoy your stay? Did you enjoy your stay?", "focus": 5, "reveal": [75]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [76]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (77–79)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 77, "answer": "Yes, the staff were very helpful.", "vi": "Có, nhân viên rất nhiệt tình."}
+      - {"n": 78, "answer": "We'd like to stay one more night.", "vi": "Chúng tôi muốn ở thêm một đêm."}
+      - {"n": 79, "answer": "No problem. I'll change your booking.", "vi": "Không sao. Tôi sẽ đổi đặt phòng cho anh."}
+    lines:
+      - {"tom": "Seventy-seven. Yes, the staff were very helpful. Yes, the staff were very helpful.", "focus": 0}
+      - {"tom": "Seventy-eight. We'd like to stay one more night. We'd like to stay one more night.", "focus": 1, "reveal": [77]}
+      - {"emma": "Seventy-nine. No problem. I'll change your booking. No problem. I'll change your booking.", "focus": 2, "reveal": [78]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [79]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 56.", "say": "Well done! See you in Unit fifty-six.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 56."}
+

@@ -1,0 +1,576 @@
+# Video Oxford Word Skills Basic · Unit 55 — I can book a hotel room (sách in tr. 142–143, Answer key tr. 218).
+# UNIT KHÓ (đợt 43): 40 mục Word list (nhiều cụm cố định: I'd like to, I'm afraid not, never mind, what a shame, en suite, included in
+# the price), hai phần (tả khách sạn; đặt phòng qua điện thoại) — đặt phòng là tình huống General Training (Listening phần 1, thư Task
+# 1), "a hotel you stayed in" là đề Part 2 hay gặp — video khoảng 12 phút: phần sách, rồi câu hỏi khi gọi khách sạn, ĐÓNG VAI đặt
+# phòng qua điện thoại (mẫu Emma – Tom, rồi người học làm khách), ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (Part 2 "a hotel you
+# stayed in", hai bài mẫu; ba câu thảo luận kiểu Part 3). Khuôn: file 09 mục 5.2. Không
+# `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`). Không có cảnh "Nghe và viết": unit có video
+# nghe – viết riêng.
+# Bài trong sách: đủ 1–5 theo Answer key tr. 218 (bài 4: câu trả lời ngắn; bài 5: hội thoại 15 chỗ trống, mỗi chỗ một dòng). Bài 3
+# (ABOUT YOU): Tom và Emma trả lời các câu hỏi ở bài 2 (cảnh Nói 1) — Answer key chỉ có câu trả lời mẫu của một người Nhật.
+# Hình trong sách: bài đánh giá khách sạn trên travelog.com (hai cảnh, khung theo câu), tranh 1–4 (minibar, internet, truyền hình vệ
+# tinh, phòng tập), Glossary A hai cảnh, tranh bốn loại phòng, hội thoại đặt phòng (hai cảnh, khung theo lượt nói), Glossary B hai cảnh,
+# Spotlight That's a shame / What a shame — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): hè năm ngoái Tom đi tàu ra Nha Trang với hai bạn cùng phòng (khoảng tám
+# tiếng); tháng Tư năm nay Emma đi tàu một mình ra Phan Thiết; Emma lớn lên ở thị trấn ven biển, mê hải sản. Mới: ở Nha Trang ba bạn ở
+# một khách sạn nhỏ ba đêm, chung một phòng ba giường, có wifi miễn phí, không có minibar, nhân viên chỉ quán hải sản ngon; Emma ở
+# một khách sạn nhỏ cạnh biển ở Mũi Né (Phan Thiết) hai đêm, phòng đôi có phòng tắm riêng và điều hòa, ăn sáng cùng hai cô người Úc.
+# Đóng vai (không phải chuyện thật): Tom gọi khách sạn Sea Breeze ở Vũng Tàu đặt phòng hai giường đơn hai đêm, đánh vần họ Trần
+# (T-R-A-N); khách sạn không có hồ bơi — "không sao", Tom bơi kém (khớp hồ sơ).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U55-hotel-room.yaml
+id: U55-hotel-room
+activity: U55-words
+title: "Unit 55 · Booking a hotel room"
+subtitle: "I can book a hotel room"
+title_vi: "Đặt phòng khách sạn: facilities, minibar, air conditioning, room service, staff, guest; double / single / twin room, en suite, included, I'm afraid not, never mind, what a shame"
+tag: "HOLIDAYS · UNIT 55"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 55: booking a hotel room. Today: how to describe a hotel, and how to book a room on the phone. This is a very common situation in the IELTS General Training test."
+        say: "Welcome to Unit fifty-five: booking a hotel room. Today: how to describe a hotel, and how to book a room on the phone. This is a very common situation in the eye-elts General Training test."
+        vi: "Unit 55: đặt phòng khách sạn — tả khách sạn và đặt phòng qua điện thoại."
+      - tom: "It's a long unit, with lots of speaking practice. No countdown: pause the video whenever you want to answer."
+        vi: "Unit dài, nhiều phần luyện nói; không đếm ngược — tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Tả một khách sạn"
+    heading: "A · Describing a hotel: a review on travelog.com (1)"
+    heading_vi: "tr. 142 — bài đánh giá khách sạn Atlanta ở Vilnius, Lithuania"
+    image: {pdf: course-book, page: 143, clip: [30, 88, 255, 221]}
+    items:
+      - {box: [32, 90, 252, 143]}
+      - {box: [36, 148.5, 250, 208.5]}
+      - {box: [36, 196.5, 250, 220.5]}
+    lines:
+      - {emma: "Look at page one hundred and forty-two. This is a review of a hotel, on a travel website: the Atlanta Hotel, in Vilnius, Lithuania.", say: "Look at page one hundred and forty-two. This is a review of a hotel, on a travel website: the Atlanta Hotel, in Vilnius, Lithuania.", focus: 0, vi: "review: bài đánh giá"}
+      - {tom: "We stayed in this hotel near the Old Town, where we had a beautiful bedroom with good facilities: minibar, internet access, satellite TV and air conditioning.", focus: 1, vi: "stay: ở (khách sạn) · facilities: tiện nghi"}
+      - {emma: "The hotel has a great gym.", focus: 2, vi: "gym: phòng tập"}
+
+  - kind: figure
+    heading: "A · Describing a hotel: a review on travelog.com (2)"
+    heading_vi: "tr. 142 — room service, staff, helpful, tourist information, guests, delicious, recommend, a short stay"
+    image: {pdf: course-book, page: 143, clip: [30, 207, 255, 294]}
+    items:
+      - {box: [36, 208.5, 250, 244.5]}
+      - {box: [36, 232.5, 250, 280.5]}
+      - {box: [36, 268.5, 250, 292.5]}
+    lines:
+      - {tom: "There was twenty-four-hour room service, and the staff were very helpful with tourist information.", focus: 0, vi: "room service: phục vụ tại phòng · staff: nhân viên · helpful: nhiệt tình giúp đỡ"}
+      - {emma: "The café bar was a very pleasant place to meet other guests, and we had a delicious breakfast there too.", focus: 1, vi: "guest: khách · delicious: ngon"}
+      - {tom: "We recommend both Vilnius and the Atlanta for a short stay.", focus: 2, vi: "recommend: giới thiệu, khuyên dùng · a short stay: ở ngắn ngày"}
+
+  - kind: figure
+    heading: "A · Facilities: pictures 1–4"
+    heading_vi: "tr. 142 — 1 minibar · 2 internet access · 3 satellite TV · 4 gym"
+    image: {pdf: course-book, page: 143, clip: [256, 66, 486, 202]}
+    items:
+      - {box: [258, 73, 345, 142]}
+      - {box: [366, 69, 449, 142]}
+      - {box: [320, 123, 381, 201]}
+      - {box: [381, 142, 483, 201]}
+    lines:
+      - {emma: "Look at the pictures. Number one is a minibar: a small fridge with drinks in your room.", focus: 0, vi: "minibar: tủ lạnh nhỏ có đồ uống trong phòng"}
+      - {tom: "Number two: internet access.", focus: 1, vi: "internet access: kết nối internet"}
+      - {emma: "Number three: satellite TV.", focus: 2, vi: "satellite TV: truyền hình vệ tinh"}
+      - {tom: "And number four: a gym.", focus: 3}
+
+  - kind: figure
+    chapter: "Glossary A"
+    heading: "Glossary (1) · stay · facilities · air conditioning · room service · staff"
+    heading_vi: "tr. 142 — nghĩa của các từ in đậm"
+    image: {pdf: course-book, page: 143, clip: [258, 201, 488, 320]}
+    items:
+      - {box: [262, 223.5, 486, 247.5]}
+      - {box: [262, 247.5, 486, 260]}
+      - {box: [262, 260, 486, 284]}
+      - {box: [262, 284, 486, 307.5]}
+      - {box: [262, 307.5, 486, 320]}
+    lines:
+      - {emma: "Look at the glossary. Stay in a hotel: live for a short time in a hotel. It's also a noun: a stay.", say: "Look at the glossary. Stay in a hotel: liv for a short time in a hotel. It's also a noun: a stay.", focus: 0, vi: "stay (động từ, danh từ): ở lại"}
+      - {tom: "Facilities: things you can use, for example the internet, or a gym.", focus: 1}
+      - {emma: "Air conditioning makes a room colder. Central heating makes a room warmer.", focus: 2, vi: "air conditioning: điều hòa · central heating: hệ thống sưởi"}
+      - {tom: "Room service: when a waiter brings food or drinks to your room.", focus: 3}
+      - {emma: "Staff: people who work for a company. Staff is uncountable: the staff are very helpful.", focus: 4, vi: "staff: nhân viên (danh từ tập hợp)"}
+
+  - kind: figure
+    heading: "Glossary (2) · helpful · tourist · guest · delicious · recommend"
+    heading_vi: "tr. 142 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 143, clip: [258, 319.5, 488, 381]}
+    items:
+      - {box: [262, 320, 486, 332]}
+      - {box: [262, 332, 486, 344]}
+      - {box: [262, 344, 486, 356]}
+      - {box: [262, 356, 486, 368]}
+      - {box: [262, 368, 486, 380.5]}
+    lines:
+      - {tom: "Helpful: wanting to help.", focus: 0}
+      - {emma: "A tourist: someone who goes to a place on holiday.", focus: 1, vi: "tourist: khách du lịch"}
+      - {tom: "A guest: a person staying in a hotel, or in your home.", focus: 2, vi: "guest: khách (ở khách sạn, ở nhà)"}
+      - {emma: "Delicious: very good to eat.", focus: 3}
+      - {tom: "And recommend: say something is good.", focus: 4}
+
+  - kind: blanks
+    chapter: "Bài 1: chọn từ đúng"
+    heading: "Exercise 1 · Circle the right answer"
+    heading_vi: "Ví dụ: The bar was pleasant / delicious. → pleasant (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "The staff / guests work in the hotel.  →  ___", answer: "staff"}
+      - {n: 2, q: "It was a lovely hotel so I recommended / didn't recommend it to my sister.  →  ___", answer: "recommended"}
+      - {n: 3, q: "The dinner was delicious / helpful.  →  ___", answer: "delicious"}
+      - {n: 4, q: "A lot of tourists / guests visit our city.  →  ___", answer: "tourists"}
+      - {n: 5, q: "Internet access and satellite TV are room service / facilities.  →  ___", answer: "facilities"}
+      - {n: 6, q: "You can get drinks from the gym / minibar.  →  ___", answer: "minibar"}
+    lines:
+      - emma: "Exercise 1. Circle the right answer. The example is: the bar was pleasant. Pause the video and try."
+        say: "Exercise one. Circle the right answer. The example is: the bar was pleasant. Pause the video and try."
+        vi: "Bài 1: khoanh đáp án đúng."
+      - {tom: "One. The staff work in the hotel; the guests stay there. Two. It was a lovely hotel, so I recommended it. Three. The dinner was delicious.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. A lot of tourists visit our city. Five. Internet access and satellite TV are facilities. Six. You can get drinks from the minibar.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành câu hỏi"
+    heading: "Exercise 2 · Complete the questions"
+    heading_vi: "Ví dụ: What was the last hotel you stayed in? (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "How long did you ___ there?", answer: "stay"}
+      - {n: 2, q: "Were the ___ helpful?", answer: "staff"}
+      - {n: 3, q: "Did the room have good ___, e.g. internet access?", answer: "facilities"}
+      - {n: 4, q: "Did it have a ___ with drinks in your room?", answer: "minibar"}
+      - {n: 5, q: "Did it have ___ TV?", answer: "satellite"}
+      - {n: "6a", q: "Did it have air ___ and central …?", answer: "conditioning"}
+      - {n: "6b", q: "Did it have air conditioning and central ___?", answer: "heating"}
+      - {n: 7, q: "Did you talk to other ___ in the hotel?", answer: "guests"}
+      - {n: 8, q: "Would you ___ this hotel to other people?", answer: "recommend"}
+    lines:
+      - emma: "Exercise 2. Complete the questions. The example is: what was the last hotel you stayed in? Pause the video and try."
+        say: "Exercise two. Complete the questions. The example is: what was the last hotel you stayed in? Pause the video and try."
+        vi: "Bài 2: hoàn thành câu hỏi."
+      - {tom: "One. How long did you stay there? Two. Were the staff helpful? Three. Did the room have good facilities? Four. Did it have a minibar?", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. Did it have satellite TV? Six. Air conditioning, and central heating. Seven. Did you talk to other guests? Eight. Would you recommend this hotel?", reveal: [5, "6a", "6b", 7, 8], focus: 8}
+
+  - kind: qa
+    chapter: "Nói 1: khách sạn bạn đã ở"
+    heading: "Speaking 1 · Exercise 3: about you"
+    heading_vi: "Bài 3 (ABOUT YOU) — trả lời các câu hỏi ở bài 2; tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, what was the last hotel you stayed in?"
+        a: "A small hotel in Nha Trang. I stayed there last summer with my two flatmates."
+        ask: emma
+        by: tom
+        phrases: ["A small hotel in…", "I stayed there…"]
+      - q: "How long did you stay there?"
+        a: "Three nights. We shared a room with three beds."
+        ask: emma
+        by: tom
+        phrases: ["Three nights.", "We shared…"]
+      - q: "Were the staff helpful?"
+        a: "Yes, very. They told us about the best seafood restaurants."
+        ask: emma
+        by: tom
+        phrases: ["Yes, very."]
+      - q: "Did the room have good facilities?"
+        a: "Not really. It had free Wi-Fi, but no minibar."
+        ask: emma
+        by: tom
+        phrases: ["Not really.", "It had…, but no…"]
+      - q: "And you, Emma? What was the last hotel you stayed in?"
+        a: "A small hotel by the beach in Mui Ne, near Phan Thiet. I went there in April."
+        ask: tom
+        by: emma
+        phrases: ["A small hotel by…", "I went there in…"]
+      - q: "Did it have air conditioning?"
+        a: "Yes, thank goodness! It was very hot. My room was en suite, too."
+        ask: tom
+        by: emma
+        phrases: ["thank goodness!", "… was en suite"]
+      - q: "Did you talk to other guests?"
+        a: "Yes, two women from Australia. We had breakfast together every morning."
+        ask: tom
+        by: emma
+        phrases: ["We had … together"]
+      - q: "Would you recommend it?"
+        a: "Definitely. It was cheap, the staff were lovely, and the beach was beautiful."
+        ask: tom
+        by: emma
+        phrases: ["Definitely.", "It was…, the … were…"]
+    lines:
+      - {emma: "Exercise 3 is about you. Answer the questions in exercise 2. Tom, what was the last hotel you stayed in?", say: "Exercise three is about you. Answer the questions in exercise two. Tom, what was the last hotel you stayed in?", focus: 0}
+      - {tom: "A small hotel in Nha Trang. I stayed there last summer with my two flatmates.", say: "A small hotel in Nah Trang. I stayed there last summer with my two flatmates.", reveal: 0, vi: "Một khách sạn nhỏ ở Nha Trang, hè năm ngoái, với hai bạn cùng phòng."}
+      - {emma: "How long did you stay there?", focus: 1}
+      - {tom: "Three nights. We shared a room with three beds.", reveal: 1, vi: "Ba đêm; ba bạn ở chung một phòng ba giường."}
+      - {emma: "Were the staff helpful?", focus: 2}
+      - {tom: "Yes, very. They told us about the best seafood restaurants.", reveal: 2, vi: "Rất nhiệt tình: chỉ cho các quán hải sản ngon nhất."}
+      - {emma: "Did the room have good facilities?", focus: 3}
+      - {tom: "Not really. It had free Wi-Fi, but no minibar.", reveal: 3, vi: "Không hẳn: có wifi miễn phí, nhưng không có minibar."}
+      - {tom: "And you, Emma? What was the last hotel you stayed in?", focus: 4}
+      - {emma: "A small hotel by the beach in Mui Ne, near Phan Thiet. I went there in April.", say: "A small hotel by the beach in Moo-ee Neh, near Fan Tee-et. I went there in April.", reveal: 4, vi: "Một khách sạn nhỏ cạnh biển ở Mũi Né, gần Phan Thiết, hồi tháng Tư."}
+      - {tom: "Did it have air conditioning?", focus: 5}
+      - {emma: "Yes, thank goodness! It was very hot. My room was en suite, too.", reveal: 5, vi: "Có, may quá! Trời rất nóng. Phòng có cả phòng tắm riêng."}
+      - {tom: "Did you talk to other guests?", focus: 6}
+      - {emma: "Yes, two women from Australia. We had breakfast together every morning.", reveal: 6, vi: "Có, hai cô người Úc; sáng nào cũng ăn sáng cùng nhau."}
+      - {tom: "Would you recommend it?", focus: 7}
+      - {emma: "Definitely. It was cheap, the staff were lovely, and the beach was beautiful.", reveal: 7, vi: "Chắc chắn: rẻ, nhân viên dễ thương, biển đẹp."}
+
+  - kind: figure
+    chapter: "Đặt phòng"
+    heading: "B · Booking a room: kinds of room"
+    heading_vi: "tr. 143 — double room · single room · twin room · shower"
+    image: {pdf: course-book, page: 144, clip: [25, 52, 334, 143]}
+    items:
+      - {box: [27, 55, 96, 141]}
+      - {box: [99, 55, 161, 141]}
+      - {box: [166, 55, 247, 141]}
+      - {box: [261, 55, 331, 141]}
+    lines:
+      - {emma: "Now page one hundred and forty-three: booking a room. A double room has one big bed, for two people.", focus: 0, vi: "double room: phòng giường đôi"}
+      - {tom: "A single room is for one person.", focus: 1, vi: "single room: phòng đơn"}
+      - {emma: "A twin room has two single beds.", focus: 2, vi: "twin room: phòng hai giường đơn"}
+      - {tom: "And a shower.", focus: 3, vi: "shower: vòi sen"}
+
+  - kind: figure
+    heading: "B · Katja is talking to the receptionist (1)"
+    heading_vi: "tr. 143 — Can I help you? · I'd like to book … · en suite · How much is that?"
+    image: {pdf: course-book, page: 144, clip: [26, 150, 322, 224]}
+    items:
+      - {box: [28, 151, 320, 164.5]}
+      - {box: [28, 165.5, 320, 178]}
+      - {box: [28, 178, 320, 200.8]}
+      - {box: [28, 200.8, 320, 212]}
+      - {box: [28, 212, 320, 223.5]}
+    lines:
+      - {emma: "Katja is talking to the receptionist at a hotel. Listen.", focus: 0, vi: "receptionist: lễ tân"}
+      - {tom: "Hotel Metropole. Can I help you?", focus: 1}
+      - {emma: "Oh, good morning. I'd like to book a double room with a bathroom for May 24th, please.", say: "Oh, good morning. I'd like to book a double room with a bathroom for May the twenty-fourth, please.", focus: 2, vi: "I'd like to book…: tôi muốn đặt…"}
+      - {tom: "That's fine. All our bedrooms are en suite.", focus: 3, vi: "en suite: có phòng tắm riêng"}
+      - {emma: "Right, and how much is that?", focus: 4}
+
+  - kind: figure
+    heading: "B · Katja is talking to the receptionist (2)"
+    heading_vi: "tr. 143 — a night · included in the price · I'm afraid not · what a shame · never mind · details"
+    image: {pdf: course-book, page: 144, clip: [26, 223, 322, 283]}
+    items:
+      - {box: [28, 223.8, 320, 235.6]}
+      - {box: [28, 235.6, 320, 247.2]}
+      - {box: [28, 247.2, 320, 257.2]}
+      - {box: [28, 257.2, 320, 269.4]}
+      - {box: [28, 269.4, 320, 282.5]}
+    lines:
+      - {tom: "It's €60 a night, and breakfast is included in the price.", say: "It's sixty euros a night, and breakfast is included in the price.", focus: 0, vi: "a night: một đêm · included: đã bao gồm"}
+      - {emma: "That's great. And has the hotel got parking?", focus: 1, vi: "parking: chỗ đỗ xe"}
+      - {tom: "No, I'm afraid not.", focus: 2, vi: "I'm afraid not: rất tiếc là không"}
+      - {emma: "Oh, what a shame. OK, well, never mind. I'll take it.", focus: 3, vi: "what a shame: tiếc quá · never mind: không sao"}
+      - {tom: "Right, can I have your credit card details, please?", focus: 4, vi: "details: thông tin chi tiết"}
+
+  - kind: figure
+    chapter: "Glossary B"
+    heading: "Glossary (3) · book a room · en suite · right · €60 a night · included"
+    heading_vi: "tr. 143 — nghĩa của các từ in đậm"
+    image: {pdf: course-book, page: 144, clip: [337, 55, 488, 174]}
+    items:
+      - {box: [340, 77, 486, 101]}
+      - {box: [340, 101, 486, 123.5]}
+      - {box: [340, 123.5, 486, 137]}
+      - {box: [340, 137, 486, 149.5]}
+      - {box: [340, 149.5, 486, 173]}
+    lines:
+      - {emma: "Look at the glossary. Book a room: ask a hotel to keep a room for you, for a future date.", focus: 0}
+      - {tom: "En suite: a bedroom with a bathroom.", focus: 1}
+      - {emma: "Right means OK.", focus: 2}
+      - {tom: "Sixty euros a night means sixty euros for one night.", focus: 3}
+      - {emma: "Included: if breakfast is included, you don't pay any more for it.", focus: 4}
+
+  - kind: figure
+    heading: "Glossary (4) · (that's) great · parking · I'm afraid not · never mind · details"
+    heading_vi: "tr. 143 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 144, clip: [337, 172.5, 488, 245]}
+    items:
+      - {box: [340, 173, 486, 185.5]}
+      - {box: [340, 185.5, 486, 197]}
+      - {box: [340, 197, 486, 209.5]}
+      - {box: [340, 209.5, 486, 221.5]}
+      - {box: [340, 221.5, 486, 243.5]}
+    lines:
+      - {tom: "That's great: fine, very good.", focus: 0}
+      - {emma: "Parking: a place to leave a car.", focus: 1}
+      - {tom: "I'm afraid not means: I'm sorry, but no. It's a polite way to say no.", focus: 2, vi: "cách nói không lịch sự"}
+      - {emma: "Never mind means: it isn't important.", focus: 3}
+      - {tom: "And details: information, for example the card number.", focus: 4}
+
+  - kind: figure
+    chapter: "Spotlight: what a shame"
+    heading: "Spotlight · That's a shame / What a shame"
+    heading_vi: "tr. 143 — nói khi nghe tin hơi buồn hoặc không muốn nghe"
+    image: {pdf: course-book, page: 144, clip: [337, 255, 488, 360]}
+    items:
+      - {box: [340, 288, 486, 324]}
+      - {box: [340, 324.5, 486, 359]}
+    lines:
+      - {emma: "Look at the spotlight. You say that's a shame, or what a shame, when someone tells you something which is a little sad, or you don't want to hear.", focus: 0, vi: "tiếc quá"}
+      - {tom: "I can't come this evening.", focus: 1, vi: "Tối nay mình không đến được."}
+      - {emma: "Oh, what a shame. Or: oh, that's a shame.", focus: 1, vi: "Ôi, tiếc quá."}
+
+  - kind: blanks
+    chapter: "Bài 4: trả lời câu hỏi"
+    heading: "Exercise 4 · Answer the questions about the dialogue"
+    heading_vi: "Ví dụ: Is Katja staying for two nights? → No (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "Does she want a room for one person?  →  ___", answer: "no"}
+      - {n: 2, q: "Has the room got a bathroom?  →  ___", answer: "yes"}
+      - {n: 3, q: "Is she happy about the price?  →  ___", answer: "yes"}
+      - {n: 4, q: "Will she pay more for breakfast?  →  ___", answer: "no"}
+      - {n: 5, q: "How much is the room for one night?  →  ___", answer: "€60"}
+      - {n: 6, q: "Can she leave her car at the hotel?  →  ___", answer: "no"}
+      - {n: 7, q: "Is she angry about the parking?  →  ___", answer: "no"}
+      - {n: 8, q: "Do they want her credit card number?  →  ___", answer: "yes"}
+    lines:
+      - emma: "Exercise 4. Answer the questions about the dialogue. The example is: is Katja staying for two nights? No. Pause the video and try."
+        say: "Exercise four. Answer the questions about the dialogue. The example is: is Katja staying for two nights? No. Pause the video and try."
+        vi: "Bài 4: trả lời câu hỏi về hội thoại."
+      - {tom: "One. No: a double room is for two people. Two. Yes: it's en suite. Three. Yes: she says that's great. Four. No: breakfast is included.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. Sixty euros. Six. No: the hotel hasn't got parking. Seven. No: she says never mind. Eight. Yes: they want her credit card details.", say: "Five. Sixty euros. Six. No: the hotel hasn't got parking. Seven. No: she says never mind. Eight. Yes: they want her credit card details.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 5: hoàn thành hội thoại"
+    heading: "Exercise 5 · Complete the dialogue"
+    heading_vi: "Ví dụ: A Regent Hotel, can I help you? — mỗi chỗ trống một dòng (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "B: Oh, hello, I'd ___ to …", answer: "like"}
+      - {n: 2, q: "… to ___ a room for two next Tuesday, please.", answer: "book"}
+      - {n: 3, q: "A: Is that a ___ room or a …?", answer: "double"}
+      - {n: 4, q: "… or a ___?  B: A double, please.", answer: "twin"}
+      - {n: 5, q: "A: All our rooms are ___, with bath or …", answer: "en suite"}
+      - {n: 6, q: "… with bath or ___.", answer: "shower"}
+      - {n: 7, q: "B: That's ___. How much is the room?", answer: "fine / great"}
+      - {n: 8, q: "A: It's €45 ___ night, and breakfast is …", answer: "a"}
+      - {n: 9, q: "… and breakfast is ___.", answer: "included"}
+      - {n: 10, q: "B: OK, and does the room have ___ conditioning?", answer: "air"}
+      - {n: 11, q: "A: I'm ___ not.", answer: "afraid"}
+      - {n: 12, q: "B: That's a ___. Oh, well, never …", answer: "shame"}
+      - {n: 13, q: "… never ___. I'll take the room.", answer: "mind"}
+      - {n: 14, q: "A: ___. Could you give me your credit card …", answer: "Right / OK / Fine / Great / Good"}
+      - {n: 15, q: "… your credit card ___, please?", answer: "details"}
+    lines:
+      - emma: "Exercise 5. Complete the dialogue. The example is: Regent Hotel, can I help you? Pause the video and try."
+        say: "Exercise five. Complete the dialogue. The example is: Regent Hotel, can I help you? Pause the video and try."
+        vi: "Bài 5: hoàn thành hội thoại."
+      - {tom: "One and two. I'd like to book a room for two. Three and four. Is that a double room, or a twin? Five and six. All our rooms are en suite, with bath or shower.", reveal: [1, 2, 3, 4, 5, 6], focus: 5}
+      - {tom: "Seven. That's fine, or great. Eight and nine. It's forty-five euros a night, and breakfast is included. Ten. Air conditioning. Eleven. I'm afraid not.", say: "Seven. That's fine, or great. Eight and nine. It's forty-five euros a night, and breakfast is included. Ten. Air conditioning. Eleven. I'm afraid not.", reveal: [7, 8, 9, 10, 11], focus: 10}
+      - {tom: "Twelve and thirteen. That's a shame. Oh, well, never mind. Fourteen. Right, or OK, fine, great, good. Fifteen. Your credit card details.", reveal: [12, 13, 14, 15], focus: 14}
+
+  - kind: bullets
+    chapter: "Gọi điện cho khách sạn"
+    heading: "Calling a hotel: useful questions"
+    heading_vi: "Thêm ngoài sách — câu hỏi khi gọi đặt phòng (General Training: Listening phần 1, thư Task 1)"
+    items:
+      - {en: "Have you got a double room for two nights, from 3rd to 5th June?", vi: "còn phòng không · từ ngày … đến ngày …"}
+      - {en: "How much is it a night? · Is breakfast included?", vi: "giá một đêm · có gồm bữa sáng không"}
+      - {en: "Is there free Wi-Fi? · Has the hotel got parking?", vi: "hỏi tiện nghi"}
+      - {en: "What time is check-in / check-out?", vi: "giờ nhận phòng / trả phòng"}
+      - {en: "Could you spell that, please? · Can I pay by card?", vi: "nhờ đánh vần · trả bằng thẻ"}
+    lines:
+      - {emma: "Here are some useful questions when you call a hotel. Have you got a double room for two nights, from the third to the fifth of June?", focus: 0}
+      - {tom: "How much is it a night? Is breakfast included?", focus: 1}
+      - {emma: "Is there free Wi-Fi? Has the hotel got parking?", focus: 2}
+      - {tom: "What time is check-in? And what time is check-out?", focus: 3, vi: "check-in: nhận phòng · check-out: trả phòng"}
+      - {emma: "And in the listening test, you often hear: could you spell that, please? Can I pay by card?", focus: 4}
+
+  - kind: qa
+    chapter: "Đóng vai: gọi đặt phòng"
+    heading: "Role play · Booking a room on the phone"
+    heading_vi: "Emma đóng vai lễ tân khách sạn Sea Breeze ở Vũng Tàu, Tom gọi đặt phòng — kiểu bài nghe phần 1 của General Training"
+    items:
+      - q: "Good afternoon, Sea Breeze Hotel. Can I help you?"
+        a: "Hello. I'd like to book a twin room for two nights: next Friday and Saturday."
+        ask: emma
+        by: tom
+        phrases: ["I'd like to book…", "for two nights"]
+      - q: "Let me check… Yes, that's fine. It's 800,000 dong a night."
+        a: "Is breakfast included in the price?"
+        ask: emma
+        by: tom
+        phrases: ["Is … included?"]
+      - q: "Yes, it is. And all our rooms are en suite."
+        a: "Great. Has the hotel got a swimming pool?"
+        ask: emma
+        by: tom
+        phrases: ["Has the hotel got…?"]
+      - q: "I'm afraid not, but the beach is only two minutes away."
+        a: "Never mind. I'm not a very good swimmer anyway!"
+        ask: emma
+        by: tom
+        phrases: ["Never mind.", "anyway"]
+      - q: "Can I have your name, please?"
+        a: "Tran Minh Tuan. That's T-R-A-N."
+        ask: emma
+        by: tom
+        phrases: ["That's…"]
+      - q: "Thank you. And what time will you arrive?"
+        a: "About seven o'clock on Friday evening."
+        ask: emma
+        by: tom
+        phrases: ["About … o'clock"]
+    lines:
+      - {emma: "Now a role play. I'm a receptionist at a hotel in Vung Tau, and Tom calls to book a room. Listen, then answer like Tom.", say: "Now a role play. I'm a receptionist at a hotel in Voong Tau, and Tom calls to book a room. Listen, then answer like Tom.", focus: 0, vi: "receptionist: lễ tân"}
+      - {emma: "Good afternoon, Sea Breeze Hotel. Can I help you?", focus: 0}
+      - {tom: "Hello. I'd like to book a twin room for two nights: next Friday and Saturday.", reveal: 0, vi: "Tôi muốn đặt một phòng hai giường đơn, hai đêm: thứ Sáu và thứ Bảy tuần sau."}
+      - {emma: "Let me check… Yes, that's fine. It's 800,000 dong a night.", say: "Let me check. Yes, that's fine. It's eight hundred thousand dong a night.", focus: 1, vi: "800.000 đồng một đêm"}
+      - {tom: "Is breakfast included in the price?", reveal: 1, vi: "Giá đã gồm bữa sáng chưa?"}
+      - {emma: "Yes, it is. And all our rooms are en suite.", focus: 2}
+      - {tom: "Great. Has the hotel got a swimming pool?", reveal: 2, vi: "Khách sạn có hồ bơi không?"}
+      - {emma: "I'm afraid not, but the beach is only two minutes away.", focus: 3, vi: "Rất tiếc là không, nhưng ra biển chỉ hai phút."}
+      - {tom: "Never mind. I'm not a very good swimmer anyway!", reveal: 3, vi: "Không sao. Đằng nào tôi bơi cũng không giỏi!"}
+      - {emma: "Can I have your name, please?", focus: 4}
+      - {tom: "Tran Minh Tuan. That's T-R-A-N.", say: "Chan Min Twan. That's tee, ar, eigh, en.", reveal: 4, vi: "Trần Minh Tuấn — đánh vần họ: T-R-A-N."}
+      - {emma: "Thank you. And what time will you arrive?", focus: 5}
+      - {tom: "About seven o'clock on Friday evening.", reveal: 5, vi: "Khoảng bảy giờ tối thứ Sáu."}
+
+  - kind: practice
+    chapter: "Đóng vai: đến lượt bạn"
+    heading: "Your turn · You are the guest"
+    heading_vi: "Emma là lễ tân — tạm dừng video sau mỗi câu và trả lời; gợi ý ở dưới mỗi câu"
+    items:
+      - {q: "Good morning, Sea Breeze Hotel. Can I help you?", hint: "I'd like to book a single / double / twin room for … nights, from … to …"}
+      - {q: "It's 900,000 dong a night.", hint: "Is breakfast included? · Has the hotel got parking / a gym / air conditioning?"}
+      - {q: "I'm afraid the hotel hasn't got parking.", hint: "Oh, what a shame. · Never mind. I'll take it."}
+      - {q: "Can I have your name, please?", hint: "It's … That's … (spell your surname)"}
+      - {q: "And what time will you arrive?", hint: "About … o'clock on … morning / afternoon / evening."}
+    lines:
+      - {emma: "Now it's your turn. You are the guest, and I'm the receptionist. Pause the video after each sentence, and answer.", focus: 0, vi: "Đến lượt bạn làm khách: tạm dừng video sau mỗi câu và trả lời."}
+      - {emma: "Good morning, Sea Breeze Hotel. Can I help you?", focus: 0, pause: 0.5}
+      - {emma: "It's 900,000 dong a night.", say: "It's nine hundred thousand dong a night.", focus: 1, pause: 0.5}
+      - {emma: "I'm afraid the hotel hasn't got parking.", focus: 2, pause: 0.5}
+      - {emma: "Can I have your name, please?", focus: 3, pause: 0.5}
+      - {emma: "And what time will you arrive?", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi đặt phòng, tả khách sạn — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I want book a room for two nights.  →  ___", answer: "I'd like to book a room for two nights."}
+      - {n: 2, q: "The staffs were very friendly.  →  ___", answer: "The staff were very friendly."}
+      - {n: 3, q: "Breakfast is include in the price.  →  ___", answer: "Breakfast is included in the price."}
+      - {n: 4, q: "The room was 60 dollars one night.  →  ___", answer: "The room was 60 dollars a night."}
+      - {n: 5, q: "I recommend you this hotel.  →  ___", answer: "I recommend this hotel to you."}
+      - {n: 6, q: "Our room had an air condition.  →  ___", answer: "Our room had air conditioning."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. I'd like to book a room. Don't forget to, and I'd like is more polite than I want. Two. The staff were friendly: staff has no S.", say: "One. I'd like to book a room. Don't forget to, and I'd like is more polite than I want. Two. The staff were friendly: staff has no ess.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Breakfast is included. Four. Sixty dollars a night, not one night.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. I recommend this hotel to you. Six. Our room had air conditioning: not an air condition.", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a hotel you stayed in"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Tom"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about a small hotel in Nha Trang. I stayed there last summer with my two flatmates, for three nights."
+        say: "I'd like to talk about a small hotel in Nah Trang. I stayed there last summer with my two flatmates, for three nights."
+        note: "where and when"
+      - text: "We booked it online, because it was cheap and near the beach. We shared a room with three beds, so it wasn't expensive."
+        note: "how you booked it"
+      - text: "The room was simple: there was free Wi-Fi and air conditioning, but no minibar. The staff were very helpful, and they told us about the best seafood restaurants."
+        note: "what it was like"
+      - text: "I'd recommend it to students, because it was cheap and friendly. But next time, I'd like a room with a sea view!"
+        note: "would you recommend it"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe a hotel you stayed in. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe a hotel you stayed in. Tom, can you start speaking now, please?", focus: 0, vi: "Luyện nói chung kiểu Part 2: một khách sạn bạn đã ở."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma trả lời, Tom làm giám khảo"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about a small hotel by the beach in Mui Ne. I stayed there for two nights in April."
+        say: "I'd like to talk about a small hotel by the beach in Moo-ee Neh. I stayed there for two nights in April."
+        note: "where and when"
+      - text: "I booked it on an app, the day before I went. I chose it because the reviews said the breakfast was delicious."
+        note: "how you booked it"
+      - text: "I had a double room, en suite, with air conditioning. Breakfast was included in the price, and I met two women from Australia there."
+        note: "what it was like"
+      - text: "I'd definitely recommend it. It was cheap, the staff were lovely, and I could hear the sea from my room."
+        note: "would you recommend it"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a hotel you stayed in.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn"
+    heading: "Your turn · Part 2: a hotel you stayed in"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý"
+    items:
+      - {q: "Where was it, and when did you stay there?", hint: "I'd like to talk about … · I stayed there in … for … nights"}
+      - {q: "How did you book it?", hint: "I booked it online / on an app / by phone, because …"}
+      - {q: "What was it like?", hint: "The room was … · It had … · The staff were …"}
+      - {q: "Would you recommend it?", hint: "I'd recommend it to … because … · But …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use facilities, staff, included, and recommend."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz facilities, staff, included, and recommend."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "Where was it, and when did you stay there?", focus: 0, pause: 0.5}
+      - {emma: "How did you book it?", focus: 1, pause: 0.5}
+      - {emma: "What was it like?", focus: 2, pause: 0.5}
+      - {emma: "Would you recommend it?", focus: 3, pause: 1.0}
+
+  - kind: qa
+    chapter: "Luyện nói chung: thảo luận"
+    heading: "Discussion · hotels and travel"
+    heading_vi: "Câu hỏi kiểu Part 3: ý kiến + lý do + ví dụ"
+    items:
+      - q: "Is it better to stay in a hotel or with a family?"
+        a: "It depends. A hotel is more comfortable, but with a family you can practise the language and learn about the culture."
+        ask: emma
+        by: tom
+        phrases: ["It depends.", "… is more comfortable, but…"]
+      - q: "Do people read online reviews before they book?"
+        a: "Almost everyone does. But I think some reviews aren't true, so I always read several."
+        ask: tom
+        by: emma
+        phrases: ["Almost everyone does.", "so I always…"]
+      - q: "What makes a good hotel?"
+        a: "Helpful staff, a clean room and a good location. Free Wi-Fi is important for young people too!"
+        ask: emma
+        by: tom
+        phrases: ["…, … and …", "… is important for…"]
+    lines:
+      - {emma: "Let's finish with some discussion questions. Is it better to stay in a hotel, or with a family?", focus: 0}
+      - {tom: "It depends. A hotel is more comfortable, but with a family you can practise the language and learn about the culture.", reveal: 0, vi: "Tùy: khách sạn thoải mái hơn, nhưng ở với gia đình thì luyện được ngôn ngữ, hiểu văn hóa."}
+      - {tom: "Do people read online reviews before they book?", focus: 1}
+      - {emma: "Almost everyone does. But I think some reviews aren't true, so I always read several.", reveal: 1, vi: "Hầu như ai cũng đọc; nhưng có bài không thật, nên Emma luôn đọc nhiều bài."}
+      - {emma: "What makes a good hotel?", focus: 2}
+      - {tom: "Helpful staff, a clean room and a good location. Free Wi-Fi is important for young people too!", reveal: 2, vi: "Nhân viên nhiệt tình, phòng sạch, vị trí tốt; với người trẻ thì wifi miễn phí cũng quan trọng!"}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi đóng vai lại hội thoại bài 5 không nhìn đáp án"
+    items:
+      - {en: "stay · facilities · minibar · internet access · satellite TV · air conditioning · central heating · gym", vi: "tả khách sạn (1)"}
+      - {en: "room service · staff · helpful · tourist · guest · delicious · recommend", vi: "tả khách sạn (2)"}
+      - {en: "a double / single / twin room · en suite · a shower · €60 a night · breakfast is included", vi: "phòng và giá"}
+      - {en: "I'd like to book … · I'm afraid not. · What a shame! · Never mind. · Right. · details", vi: "đặt phòng"}
+      - {en: "Next: Unit 56 · At the airport", vi: "Tiếp theo: Unit 56 · Ở sân bay"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Stay, facilities, a minibar, internet access, satellite TV, air conditioning, central heating, and a gym.", focus: 0}
+      - {tom: "Room service, staff, helpful, a tourist, a guest, delicious, and recommend.", focus: 1}
+      - {emma: "A double, single or twin room, en suite, a shower, sixty euros a night, and breakfast is included.", focus: 2}
+      - {tom: "I'd like to book a room. I'm afraid not. What a shame! Never mind. Right, and your card details.", focus: 3}
+      - {emma: "Next time, Unit 56: at the airport. See you then!", say: "Next time, Unit fifty-six: at the airport. See you then!", focus: 4}
