@@ -1,0 +1,566 @@
+# Video Oxford Word Skills Basic · Unit 56 — I can communicate in an airport (sách in tr. 144–145, Answer key tr. 218).
+# UNIT KHÓ (đợt 43): 41 mục Word list (nhiều cụm từ: check-in desk, hand luggage, boarding card, seat belt, passport control, baggage
+# reclaim), bảng giờ bay và thông báo ở sân bay (kiểu bài nghe General Training), thứ tự các bước từ lúc lên máy bay đến lúc ra khỏi
+# nhà ga — video khoảng 12 phút: phần sách, rồi luggage / baggage, ĐÓNG VAI ở quầy làm thủ tục (mẫu Tom – Emma, rồi người học làm
+# hành khách), ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (Part 2 "a time when you travelled by plane", hai bài mẫu). Khuôn: file 09
+# mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–8 theo Answer key tr. 218. Bài 2 (Test yourself): tranh quầy làm thủ tục tách hai nửa (trên, dưới) cho to,
+# Tom gọi tên 12 thứ; bài 3, 4 hiện kèm bảng giờ bay (bài 4: câu rút gọn trên màn hình, Emma đọc nguyên thông báo; câu 1 hai chỗ
+# trống tách a / b); bài 5: thứ tự 1–9 (g = 1 là ví dụ); bài 6: câu hai chỗ trống tách a / b; bài 7
+# (ABOUT YOU): Tom và Emma trả lời — Answer key chỉ có câu trả lời mẫu của một người Anh; bài 8 (Test yourself): sáu tranh cắt bỏ chú
+# thích, hai cảnh.
+# Hình trong sách: đoạn văn Check-in (hai cảnh, khung theo câu), tranh quầy làm thủ tục (12 số), bảng giờ bay (khung theo dòng), Glossary
+# hai cảnh, sáu tranh Take-off and landing (hai cảnh có chú thích, hai cảnh bài 8 không chú thích) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7, video A2 U05-explore): chuyến bay đầu tiên của Tom là từ Đà Lạt vào TP. Hồ
+# Chí Minh hai năm trước, khi vào học đại học; Tom chưa từng ra nước ngoài, thường về Đà Lạt bằng xe khách (bảy tiếng); chú của Tom là
+# phi công; Emma dạy ở TP. Hồ Chí Minh ba năm, về Anh dịp Giáng sinh, mê truyện trinh thám. Mới: Tom đi máy bay mỗi năm một lần (về Đà
+# Lạt dịp Tết), thích ghế cạnh cửa sổ, hành lý xách tay chỉ một ba lô; chuyến bay đầu tiên: bố giúp mang hành lý, xin ghế cạnh cửa sổ,
+# bay khoảng năm mươi phút, hơi sợ nhưng chú phi công bảo đi máy bay rất an toàn. Emma đi máy bay hai ba lần một năm (về Anh dịp Giáng
+# sinh, thỉnh thoảng đi Đà Nẵng, Hà Nội), thích ghế cạnh lối đi, chuyến bay bị hoãn thì đọc truyện trinh thám; ba năm trước bay từ
+# London sang TP. Hồ Chí Minh khoảng mười ba tiếng, hai va li nặng phải trả thêm tiền, vừa háo hức vừa buồn vì xa gia đình.
+# Đóng vai (không phải chuyện thật): Emma làm thủ tục bay về London dịp Giáng sinh, Tom là nhân viên quầy.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U56-airport.yaml
+id: U56-airport
+activity: U56-words
+title: "Unit 56 · At the airport"
+subtitle: "I can communicate in an airport"
+title_vi: "Ở sân bay: passenger, luggage, check-in desk, boarding card, window / aisle seat; departed, delayed, gate, last call; take off, land, passport control, baggage reclaim, customs"
+tag: "HOLIDAYS · UNIT 56"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 56: at the airport. Today: checking in, the departures board, airport announcements, and what happens from take-off to landing."
+        say: "Welcome to Unit fifty-six: at the airport. Today: checking in, the departures board, airport announcements, and what happens from take-off to landing."
+        vi: "Unit 56: ở sân bay — làm thủ tục, bảng giờ bay, thông báo, từ lúc cất cánh đến khi hạ cánh."
+      - tom: "Airport announcements are common in the IELTS listening test. No countdown: pause the video whenever you want to answer."
+        say: "Airport announcements are common in the eye-elts listening test. No countdown: pause the video whenever you want to answer."
+        vi: "Thông báo ở sân bay hay gặp trong bài nghe IELTS; không đếm ngược — tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Làm thủ tục"
+    heading: "A · Check-in (1)"
+    heading_vi: "tr. 144 — passengers, luggage (suitcase and bag), trolley, check-in desk, ticket, scales"
+    image: {pdf: course-book, page: 145, clip: [26, 92, 182, 179]}
+    items:
+      - {box: [28, 94, 180, 142.5]}
+      - {box: [28, 142.5, 180, 178.5]}
+    lines:
+      - {emma: "Look at page one hundred and forty-four. When passengers get to the airport, they put their luggage, suitcases and bags, on a trolley, and go to the check-in desk.", focus: 0, vi: "passenger: hành khách · luggage: hành lý · trolley: xe đẩy · check-in desk: quầy làm thủ tục"}
+      - {tom: "There, they show their ticket and passport, and put their luggage on the scales.", focus: 1, vi: "ticket: vé · scales: cái cân"}
+
+  - kind: figure
+    heading: "A · Check-in (2)"
+    heading_vi: "tr. 144 — hand luggage, window seat, aisle seat, boarding card, Have a good flight"
+    image: {pdf: course-book, page: 145, clip: [26, 166, 182, 263]}
+    items:
+      - {box: [28, 166.5, 180, 202]}
+      - {box: [28, 190.5, 180, 238.5]}
+      - {box: [28, 226.5, 180, 262]}
+    lines:
+      - {emma: "They can take hand luggage on the plane with them.", focus: 0, vi: "hand luggage: hành lý xách tay"}
+      - {tom: "The person at the check-in desk often asks: do you want a window seat, or an aisle seat?", focus: 1, vi: "window seat: ghế cạnh cửa sổ · aisle seat: ghế cạnh lối đi"}
+      - {emma: "They give the passenger a boarding card, and they often say: have a good flight.", focus: 2, vi: "boarding card: thẻ lên máy bay · Have a good flight: chúc chuyến bay tốt đẹp"}
+
+  - kind: blanks
+    chapter: "Bài 1: hoàn thành từ"
+    heading: "Exercise 1 · Complete the words"
+    heading_vi: "Ví dụ: p _ _ _ enger → passenger (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "su _ tca _ e  →  ___", answer: "suitcase"}
+      - {n: 2, q: "l _ gg _ ge  →  ___", answer: "luggage"}
+      - {n: 3, q: "ai _ le se _ t  →  ___", answer: "aisle seat"}
+      - {n: 4, q: "h _ nd l _ gg _ ge  →  ___", answer: "hand luggage"}
+      - {n: 5, q: "have a g _ _ d fl _ _ ht  →  ___", answer: "have a good flight"}
+      - {n: 6, q: "a _ _ p _ _ t  →  ___", answer: "airport"}
+      - {n: 7, q: "b _ _ rd _ _ g ca _ d  →  ___", answer: "boarding card"}
+      - {n: 8, q: "w _ nd _ w se _ t  →  ___", answer: "window seat"}
+      - {n: 9, q: "t _ ck _ t  →  ___", answer: "ticket"}
+      - {n: 10, q: "sc _ l _ s  →  ___", answer: "scales"}
+      - {n: 11, q: "tr _ ll _ y  →  ___", answer: "trolley"}
+    lines:
+      - emma: "Exercise 1. Complete the words. The example is passenger. Pause the video and try."
+        say: "Exercise one. Complete the words. The example is passenger. Pause the video and try."
+        vi: "Bài 1: điền chữ cái còn thiếu."
+      - {tom: "One, suitcase. Two, luggage. Three, aisle seat. Four, hand luggage.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five, have a good flight. Six, airport. Seven, boarding card. Eight, window seat.", reveal: [5, 6, 7, 8], focus: 7}
+      - {tom: "Nine, ticket. Ten, scales. Eleven, trolley. Be careful with aisle: we don't say the S.", say: "Nine, ticket. Ten, scales. Eleven, trolley. Be careful with aisle: we don't say the ess.", reveal: [9, 10, 11], focus: 10, vi: "aisle đọc /aɪl/, không đọc chữ s"}
+
+  - kind: figure
+    chapter: "Bài 2: gọi tên trong tranh"
+    heading: "Exercise 2 · Test yourself: name the things in the picture (1)"
+    heading_vi: "tr. 144 — che đoạn văn, gọi tên các thứ trong tranh; tạm dừng video rồi nghe Tom — nửa trên của tranh"
+    image: {pdf: course-book, page: 145, clip: [186, 66, 486, 182]}
+    items:
+      - {box: [236, 86, 334, 181]}
+      - {box: [277, 119, 308, 178]}
+      - {box: [389, 80, 424, 126]}
+      - {box: [424, 80, 458, 126]}
+    lines:
+      - {emma: "Exercise 2. Test yourself: cover the text, and name the things in the picture. Pause the video and try.", say: "Exercise two. Test yourself: cover the text, and name the things in the picture. Pause the video and try.", vi: "Bài 2: che đoạn văn, gọi tên các thứ trong tranh."}
+      - {tom: "One: passengers.", focus: 0}
+      - {tom: "Nine: hand luggage.", focus: 1}
+      - {tom: "Ten: a window seat.", focus: 2}
+      - {tom: "Eleven: an aisle seat.", focus: 3}
+
+  - kind: figure
+    heading: "Exercise 2 · Test yourself: name the things in the picture (2)"
+    heading_vi: "tr. 144 — nửa dưới của tranh"
+    image: {pdf: course-book, page: 145, clip: [180, 172, 486, 292]}
+    items:
+      - {box: [310, 185, 400, 254]}
+      - {box: [310, 193, 360, 263]}
+      - {box: [348, 199, 394, 251]}
+      - {box: [298, 175, 395, 264]}
+      - {box: [405, 173, 458, 262]}
+      - {box: [243, 225, 310, 288]}
+      - {box: [393, 215, 422, 246]}
+      - {box: [181, 214, 253, 291]}
+    lines:
+      - {tom: "Two: luggage.", focus: 0}
+      - {tom: "Three: a suitcase.", focus: 1, vi: "va li"}
+      - {tom: "Four: a bag.", focus: 2}
+      - {tom: "Five: a trolley.", focus: 3}
+      - {tom: "Six: the check-in desk.", focus: 4}
+      - {tom: "Seven: a ticket.", focus: 5}
+      - {tom: "Eight: the scales.", focus: 6}
+      - {tom: "And twelve: a boarding card.", focus: 7}
+
+  - kind: figure
+    chapter: "Bảng giờ bay"
+    heading: "B · Departures from Bristol Airport"
+    heading_vi: "tr. 144 — bảng giờ bay lúc 10.30: departed, flight closed, last call, boarding, delayed, check-in"
+    image: {pdf: course-book, page: 145, clip: [26, 430, 340, 548]}
+    items:
+      - {box: [28, 432, 338, 466]}
+      - {box: [30, 467, 337, 480]}
+      - {box: [30, 480, 337, 492.5]}
+      - {box: [30, 492.5, 337, 505.5]}
+      - {box: [30, 505.5, 337, 518]}
+      - {box: [30, 518, 337, 531]}
+      - {box: [30, 531, 337, 545]}
+    lines:
+      - {emma: "Part B: departures. This is the departures board at Bristol Airport. The time now is ten thirty.", focus: 0, vi: "departures: các chuyến bay đi · bảng giờ bay"}
+      - {tom: "EZY 6025 to Barcelona, 10.25: departed. The plane has left.", say: "ee, zed, why, six oh two five to Barcelona, ten twenty-five: departed. The plane has left.", focus: 1, vi: "departed: đã cất cánh"}
+      - {emma: "KL 1048 to Amsterdam, 10.35: flight closed.", say: "kay, el, one oh four eight to Amsterdam, ten thirty-five: flight closed.", focus: 2, vi: "flight closed: đã đóng cửa lên máy bay"}
+      - {tom: "BA 4021 to Munich, 10.50: last call, gate 5.", say: "bee, eigh, four oh two one to Munich, ten fifty: last call, gate five.", focus: 3, vi: "last call: gọi lần cuối · gate: cửa ra máy bay"}
+      - {emma: "FR 483 to Dublin, 11.00: boarding, gate 7.", say: "ef, ar, four eight three to Dublin, eleven o'clock: boarding, gate seven.", focus: 4, vi: "boarding: đang cho hành khách lên máy bay"}
+      - {tom: "BA 7643 to Milan, 11.05: delayed until 11.50.", say: "bee, eigh, seven six four three to Milan, eleven oh five: delayed until eleven fifty.", focus: 5, vi: "delayed: bị hoãn, trễ"}
+      - {emma: "BA 4084 to Paris, 11.35: check-in desk 22.", say: "bee, eigh, four oh eight four to Paris, eleven thirty-five: check-in desk twenty-two.", focus: 6}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · departed · flight closed · last call"
+    heading_vi: "tr. 144 — nghĩa của các từ in đậm"
+    image: {pdf: course-book, page: 145, clip: [352, 450, 487, 568]}
+    items:
+      - {box: [356, 472, 485, 519.5]}
+      - {box: [356, 520.5, 485, 543.5]}
+      - {box: [356, 544.5, 485, 567.5]}
+    lines:
+      - {emma: "Look at the glossary. Departed: if a plane has departed, it has left the airport. The noun is departure.", focus: 0, vi: "departure: sự khởi hành · departures: khu / bảng các chuyến bay đi"}
+      - {tom: "Flight closed means you can't get on the plane now.", focus: 1}
+      - {emma: "Last call means you must get on the plane now.", focus: 2}
+
+  - kind: figure
+    heading: "Glossary (2) · gate · boarding · delayed"
+    heading_vi: "tr. 144 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 145, clip: [352, 567, 487, 677]}
+    items:
+      - {box: [356, 568.5, 485, 603.5]}
+      - {box: [356, 604.5, 485, 639.5]}
+      - {box: [356, 640.5, 485, 676]}
+    lines:
+      - {tom: "A gate: the place where you leave the airport building to get on the plane.", focus: 0}
+      - {emma: "Boarding: if the flight is boarding, people are getting on the plane.", focus: 1}
+      - {tom: "Delayed: if a plane is delayed, it is going to be late. It isn't on time.", focus: 2, vi: "on time: đúng giờ"}
+
+  - kind: blanks
+    chapter: "Bài 3: đọc bảng giờ bay"
+    heading: "Exercise 3 · It is now 10.30. Circle the correct answer"
+    heading_vi: "Ví dụ: Can you get on the Dublin flight now? → Yes (Answer key tr. 218)"
+    image: {pdf: course-book, page: 145, clip: [26, 430, 340, 548]}
+    items:
+      - {n: 1, q: "Can you get on the Barcelona plane now?  →  ___", answer: "no"}
+      - {n: 2, q: "Can you get on the Amsterdam plane now?  →  ___", answer: "no"}
+      - {n: 3, q: "Can you get on the Munich plane now?  →  ___", answer: "yes"}
+      - {n: 4, q: "Is the Milan flight on time?  →  ___", answer: "no"}
+      - {n: 5, q: "How many flights are boarding now?  →  ___", answer: "2"}
+    lines:
+      - emma: "Exercise 3. Look at the departures board. It is now ten thirty. Circle the correct answer. The example is: can you get on the Dublin flight now? Yes. Pause the video and try."
+        say: "Exercise three. Look at the departures board. It is now ten thirty. Circle the correct answer. The example is: can you get on the Dublin flight now? Yes. Pause the video and try."
+        vi: "Bài 3: nhìn bảng giờ bay, lúc này là 10.30."
+      - {tom: "One. No: the Barcelona plane has departed. Two. No: the Amsterdam flight is closed. Three. Yes: it's the last call for Munich.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. No: the Milan flight is delayed. Five. Two: Dublin is boarding, and Munich is boarding too, with the last call.", reveal: [4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Bài 4: thông báo ở sân bay"
+    heading: "Exercise 4 · Complete the airport announcements"
+    heading_vi: "Ví dụ: Flight KL 1048 to Amsterdam is now closed. — câu rút gọn, Emma đọc nguyên thông báo (Answer key tr. 218)"
+    image: {pdf: course-book, page: 145, clip: [26, 430, 340, 548]}
+    items:
+      - {n: "1a", q: "This is the last ___ for BA 4021.", answer: "call"}
+      - {n: "1b", q: "Please go to ___ 5 immediately.", answer: "gate"}
+      - {n: 2, q: "FR 483 is now ___ at gate 7.", answer: "boarding"}
+      - {n: 3, q: "Sorry: BA 7643 to Milan is ___.", answer: "delayed"}
+      - {n: 4, q: "BA 4084: please go to ___ desk 22.", answer: "check-in"}
+      - {n: 5, q: "BA 7643 will now ___ at 11.50.", answer: "depart / leave"}
+    lines:
+      - emma: "Exercise 4. Complete the airport announcements. The example is: flight KL 1048 to Amsterdam is now closed. Pause the video and try."
+        say: "Exercise four. Complete the airport announcements. The example is: flight kay el one oh four eight to Amsterdam is now closed. Pause the video and try."
+        vi: "Bài 4: hoàn thành các thông báo ở sân bay."
+      - {emma: "One. This is the last call for passengers on flight BA 4021 to Munich. Please go to gate 5 immediately.", say: "One. This is the last call for passengers on flight bee eigh four oh two one to Munich. Please go to gate five immediately.", reveal: ["1a", "1b"], focus: 1, vi: "immediately: ngay lập tức"}
+      - {emma: "Two. Passengers on flight FR 483 to Dublin: this flight is now boarding at gate 7.", say: "Two. Passengers on flight ef ar four eight three to Dublin: this flight is now boarding at gate seven.", reveal: [2], focus: 2}
+      - {emma: "Three. We are very sorry that flight BA 7643 to Milan is delayed.", say: "Three. We are very sorry that flight bee eigh seven six four three to Milan is delayed.", reveal: [3], focus: 3}
+      - {emma: "Four. Would passengers on flight BA 4084 to Paris please go to check-in desk 22.", say: "Four. Would passengers on flight bee eigh four oh eight four to Paris please go to check-in desk twenty-two.", reveal: [4], focus: 4}
+      - {emma: "Five. Flight BA 7643 to Milan will now depart at 11.50. You can also say: leave.", say: "Five. Flight bee eigh seven six four three to Milan will now depart at eleven fifty. You can also say: leave.", reveal: [5], focus: 5}
+
+  - kind: figure
+    chapter: "Cất cánh và hạ cánh"
+    heading: "C · Take-off and landing (1)"
+    heading_vi: "tr. 145 — get on, fasten your seat belt, take off, land, get off"
+    image: {pdf: course-book, page: 146, clip: [46, 184, 484, 280]}
+    items:
+      - {box: [50, 188, 178, 276]}
+      - {box: [201, 189, 336, 266]}
+      - {box: [354, 191, 481, 278]}
+    lines:
+      - {emma: "Part C: take-off and landing. You get on the plane, and fasten your seat belt.", focus: 0, vi: "get on: lên (máy bay) · fasten your seat belt: thắt dây an toàn"}
+      - {tom: "The plane takes off.", focus: 1, vi: "take off: cất cánh"}
+      - {emma: "The plane lands, and you get off.", focus: 2, vi: "land: hạ cánh · get off: xuống (máy bay)"}
+
+  - kind: figure
+    heading: "C · Take-off and landing (2)"
+    heading_vi: "tr. 145 — passport control, check, collect your luggage, baggage reclaim, customs, terminal"
+    image: {pdf: course-book, page: 146, clip: [46, 277.5, 484, 370]}
+    items:
+      - {box: [48, 278, 210, 368]}
+      - {box: [211, 278.5, 336, 369]}
+      - {box: [354, 278.5, 480, 369]}
+    lines:
+      - {tom: "You go through passport control. Someone checks your passport.", focus: 0, vi: "passport control: kiểm soát hộ chiếu"}
+      - {emma: "You collect your luggage from baggage reclaim.", focus: 1, vi: "collect: lấy · baggage reclaim: nơi nhận hành lý"}
+      - {tom: "You go through customs, and leave the terminal.", focus: 2, vi: "customs: hải quan · terminal: nhà ga sân bay"}
+
+  - kind: blanks
+    chapter: "Bài 5: sắp xếp thứ tự"
+    heading: "Exercise 5 · Put the phrases in order"
+    heading_vi: "Ví dụ: g get on the plane → 1 (Answer key tr. 218)"
+    items:
+      - {n: a, q: "collect your luggage  →  ___", answer: "7"}
+      - {n: b, q: "go through customs  →  ___", answer: "8"}
+      - {n: c, q: "fasten your seat belt  →  ___", answer: "2"}
+      - {n: d, q: "the plane lands  →  ___", answer: "4"}
+      - {n: e, q: "get off the plane  →  ___", answer: "5"}
+      - {n: f, q: "leave the terminal  →  ___", answer: "9"}
+      - {n: g, q: "get on the plane  →  ___", answer: "1"}
+      - {n: h, q: "the plane takes off  →  ___", answer: "3"}
+      - {n: i, q: "someone checks your passport  →  ___", answer: "6"}
+    lines:
+      - emma: "Exercise 5. Put the phrases in order. Number one is g: get on the plane. Pause the video and try."
+        say: "Exercise five. Put the phrases in order. Number one is jee: get on the plane. Pause the video and try."
+        reveal: [g]
+        focus: 6
+        vi: "Bài 5: sắp xếp theo thứ tự, câu g là số 1."
+      - {tom: "Two, c: fasten your seat belt. Three, h: the plane takes off. Four, d: the plane lands.", say: "Two, see: fasten your seat belt. Three, aitch: the plane takes off. Four, dee: the plane lands.", reveal: [c, h, d], focus: 3}
+      - {tom: "Five, e: get off the plane. Six, i: someone checks your passport. Seven, a: collect your luggage.", say: "Five, ee: get off the plane. Six, eye: someone checks your passport. Seven, eigh: collect your luggage.", reveal: [e, i, a], focus: 0}
+      - {tom: "Eight, b: go through customs. And nine, f: leave the terminal.", say: "Eight, bee: go through customs. And nine, ef: leave the terminal.", reveal: [b, f], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 6: hoàn thành cụm từ"
+    heading: "Exercise 6 · Complete the phrases"
+    heading_vi: "Ví dụ: You leave the terminal. (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "The plane takes off and ___.", answer: "lands"}
+      - {n: 2, q: "You fasten ___.", answer: "your seat belt"}
+      - {n: "3a", q: "You go through ___ and …", answer: "customs"}
+      - {n: "3b", q: "… and ___.", answer: "passport control"}
+      - {n: "4a", q: "You collect your ___ from …", answer: "luggage"}
+      - {n: "4b", q: "… from ___.", answer: "baggage reclaim"}
+      - {n: "5a", q: "Passengers ___ and … the plane.", answer: "get on"}
+      - {n: "5b", q: "Passengers get on and ___ the plane.", answer: "get off"}
+    lines:
+      - emma: "Exercise 6. Complete the phrases. The example is: you leave the terminal. Pause the video and try."
+        say: "Exercise six. Complete the phrases. The example is: you leave the terminal. Pause the video and try."
+        vi: "Bài 6: hoàn thành cụm từ."
+      - {tom: "One. The plane takes off and lands. Two. You fasten your seat belt. Three. You go through customs and passport control.", reveal: [1, 2, "3a", "3b"], focus: 3}
+      - {tom: "Four. You collect your luggage from baggage reclaim. Five. Passengers get on and get off the plane.", reveal: ["4a", "4b", "5a", "5b"], focus: 7}
+
+  - kind: figure
+    chapter: "Bài 8: nói lại theo tranh"
+    heading: "Exercise 8 · Test yourself: what happens in each picture? (1)"
+    heading_vi: "tr. 145 — che chữ: tranh đã cắt bỏ chú thích; tạm dừng video, nói cụm từ rồi nghe Tom"
+    image: {pdf: course-book, page: 146, clip: [46, 186, 484, 251]}
+    items:
+      - {box: [50, 188, 178, 249]}
+      - {box: [201, 189, 336, 245]}
+      - {box: [354, 191, 481, 251]}
+    lines:
+      - {emma: "Exercise 8. Test yourself. Cover the words. Can you remember the phrases for each picture? Pause the video and try.", say: "Exercise eight. Test yourself. Cover the words. Can you remember the phrases for each picture? Pause the video and try.", vi: "Bài 8: che chữ, nhớ lại cụm từ cho từng tranh."}
+      - {tom: "One. You get on the plane and fasten your seat belt.", focus: 0}
+      - {tom: "Two. The plane takes off.", focus: 1}
+      - {tom: "Three. The plane lands and you get off.", focus: 2}
+
+  - kind: figure
+    heading: "Exercise 8 · Test yourself: what happens in each picture? (2)"
+    heading_vi: "tr. 145 — ba tranh dưới, đã cắt bỏ chú thích"
+    image: {pdf: course-book, page: 146, clip: [46, 277.5, 484, 342]}
+    items:
+      - {box: [50, 278, 174, 340]}
+      - {box: [211, 278, 334, 341]}
+      - {box: [354, 278, 478, 341]}
+    lines:
+      - {tom: "Four. You go through passport control. Someone checks your passport.", focus: 0}
+      - {tom: "Five. You collect your luggage from baggage reclaim.", focus: 1}
+      - {tom: "Six. You go through customs and leave the terminal.", focus: 2}
+
+  - kind: qa
+    chapter: "Nói 1: đi máy bay"
+    heading: "Speaking 1 · Exercise 7: about you"
+    heading_vi: "Bài 7 (ABOUT YOU) — tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, how often do you travel by plane?"
+        a: "Not very often: once a year, when I go home to Da Lat for Tet. Usually I take the bus, because it's cheaper."
+        ask: emma
+        by: tom
+        phrases: ["Not very often:", "once a year", "Usually I…"]
+      - q: "What do you do in the airport when your flight is delayed?"
+        a: "I get a coffee and play games on my phone."
+        ask: emma
+        by: tom
+        phrases: ["I get a coffee and…"]
+      - q: "Do you like to sit in a window seat or an aisle seat?"
+        a: "A window seat. I love looking at the clouds."
+        ask: emma
+        by: tom
+        phrases: ["I love looking at…"]
+      - q: "What hand luggage do you usually take on the plane?"
+        a: "Just a backpack, with my laptop and a book."
+        ask: emma
+        by: tom
+        phrases: ["Just a…, with…"]
+      - q: "And you, Emma? How often do you travel by plane?"
+        a: "Two or three times a year. I go home to England at Christmas, and sometimes I fly to Da Nang or Ha Noi for a holiday."
+        ask: tom
+        by: emma
+        phrases: ["Two or three times a year.", "sometimes I fly to…"]
+      - q: "What do you do when your flight is delayed?"
+        a: "I find a quiet café and read a detective story."
+        ask: tom
+        by: emma
+        phrases: ["I find … and…"]
+      - q: "Window seat or aisle seat?"
+        a: "An aisle seat. The flight to England is very long, and I like to get up and walk."
+        ask: tom
+        by: emma
+        phrases: ["An aisle seat.", "I like to…"]
+      - q: "What hand luggage do you take?"
+        a: "A small bag with my laptop, a book and some snacks."
+        ask: tom
+        by: emma
+        phrases: ["A small bag with…"]
+    lines:
+      - {emma: "Exercise 7 is about you. Tom, how often do you travel by plane?", say: "Exercise seven is about you. Tom, how often do you travel by plane?", focus: 0}
+      - {tom: "Not very often: once a year, when I go home to Da Lat for Tet. Usually I take the bus, because it's cheaper.", say: "Not very often: once a year, when I go home to Dah Lot for Tet. Usually I take the bus, because it's cheaper.", reveal: 0, vi: "Không thường xuyên: mỗi năm một lần, về Đà Lạt ăn Tết; thường đi xe khách cho rẻ."}
+      - {emma: "What do you do in the airport when your flight is delayed?", focus: 1}
+      - {tom: "I get a coffee and play games on my phone.", reveal: 1, vi: "Uống cà phê và chơi game trên điện thoại."}
+      - {emma: "Do you like to sit in a window seat or an aisle seat?", focus: 2}
+      - {tom: "A window seat. I love looking at the clouds.", reveal: 2, vi: "Ghế cạnh cửa sổ — thích ngắm mây."}
+      - {emma: "What hand luggage do you usually take on the plane?", focus: 3}
+      - {tom: "Just a backpack, with my laptop and a book.", reveal: 3, vi: "Chỉ một ba lô, có máy tính xách tay và một cuốn sách."}
+      - {tom: "And you, Emma? How often do you travel by plane?", focus: 4}
+      - {emma: "Two or three times a year. I go home to England at Christmas, and sometimes I fly to Da Nang or Ha Noi for a holiday.", say: "Two or three times a year. I go home to England at Christmas, and sometimes I fly to Dah Nang or Ha Noi for a holiday.", reveal: 4, vi: "Hai ba lần một năm: về Anh dịp Giáng sinh, thỉnh thoảng bay ra Đà Nẵng, Hà Nội nghỉ."}
+      - {tom: "What do you do when your flight is delayed?", focus: 5}
+      - {emma: "I find a quiet café and read a detective story.", reveal: 5, vi: "Tìm một quán cà phê yên tĩnh, đọc truyện trinh thám."}
+      - {tom: "Window seat or aisle seat?", focus: 6}
+      - {emma: "An aisle seat. The flight to England is very long, and I like to get up and walk.", reveal: 6, vi: "Ghế cạnh lối đi: bay về Anh rất lâu, thích đứng dậy đi lại."}
+      - {tom: "What hand luggage do you take?", focus: 7}
+      - {emma: "A small bag with my laptop, a book and some snacks.", reveal: 7, vi: "Một túi nhỏ: máy tính xách tay, sách và ít đồ ăn vặt."}
+
+  - kind: bullets
+    chapter: "luggage, baggage"
+    heading: "luggage, baggage, bag, suitcase"
+    heading_vi: "Thêm ngoài sách — luggage và baggage là danh từ không đếm được"
+    items:
+      - {en: "luggage = baggage: I've got a lot of luggage. (NOT luggages)", vi: "hành lý — không đếm được, không thêm -s"}
+      - {en: "a piece of luggage · two pieces of luggage", vi: "một / hai kiện hành lý"}
+      - {en: "a bag, two bags · a suitcase, two suitcases", vi: "đếm được"}
+      - {en: "How much luggage have you got? · How many bags have you got?", vi: "much với luggage, many với bags"}
+      - {en: "check in your luggage · collect your luggage from baggage reclaim", vi: "gửi hành lý · lấy hành lý"}
+    lines:
+      - {emma: "Here's something students often get wrong. Luggage and baggage mean the same, and they are uncountable. We don't say luggages.", focus: 0}
+      - {tom: "If you want to count, say: a piece of luggage, two pieces of luggage.", focus: 1}
+      - {emma: "But bag and suitcase are countable: a bag, two bags; a suitcase, two suitcases.", focus: 2}
+      - {tom: "So: how much luggage have you got? But: how many bags have you got?", focus: 3}
+      - {emma: "And remember: you check in your luggage, and you collect your luggage from baggage reclaim.", focus: 4}
+
+  - kind: qa
+    chapter: "Đóng vai: ở quầy làm thủ tục"
+    heading: "Role play · At the check-in desk"
+    heading_vi: "Tom đóng vai nhân viên quầy làm thủ tục, Emma bay về London dịp Giáng sinh"
+    items:
+      - q: "Good evening. Can I see your ticket and passport, please?"
+        a: "Here you are. I'm flying to London."
+        ask: tom
+        by: emma
+        phrases: ["Here you are.", "I'm flying to…"]
+      - q: "How many bags are you checking in?"
+        a: "Just one suitcase."
+        ask: tom
+        by: emma
+        phrases: ["Just one…"]
+      - q: "Can you put it on the scales, please? Did you pack it yourself?"
+        a: "Yes, I did."
+        ask: tom
+        by: emma
+        phrases: ["Yes, I did."]
+      - q: "Would you like a window seat or an aisle seat?"
+        a: "An aisle seat, please. It's a long flight."
+        ask: tom
+        by: emma
+        phrases: ["An aisle seat, please."]
+      - q: "Here's your boarding card. Boarding is at 10.40, at gate 12."
+        a: "Sorry, which gate?"
+        ask: tom
+        by: emma
+        phrases: ["Sorry, which…?"]
+      - q: "Gate 12. Have a good flight!"
+        a: "Thank you very much."
+        ask: tom
+        by: emma
+        phrases: ["Thank you very much."]
+    lines:
+      - {emma: "Now a role play. Tom works at the check-in desk, and I'm flying home to London for Christmas. Listen, then answer like me.", focus: 0, vi: "Đóng vai ở quầy làm thủ tục."}
+      - {tom: "Good evening. Can I see your ticket and passport, please?", focus: 0}
+      - {emma: "Here you are. I'm flying to London.", reveal: 0, vi: "Đây ạ. Tôi bay đi London."}
+      - {tom: "How many bags are you checking in?", focus: 1, vi: "Chị gửi mấy túi?"}
+      - {emma: "Just one suitcase.", reveal: 1}
+      - {tom: "Can you put it on the scales, please? Did you pack it yourself?", focus: 2, vi: "Chị đặt lên cân giúp. Chị tự xếp đồ phải không?"}
+      - {emma: "Yes, I did.", reveal: 2}
+      - {tom: "Would you like a window seat or an aisle seat?", focus: 3}
+      - {emma: "An aisle seat, please. It's a long flight.", reveal: 3, vi: "Ghế cạnh lối đi ạ; chuyến bay dài."}
+      - {tom: "Here's your boarding card. Boarding is at 10.40, at gate 12.", say: "Here's your boarding card. Boarding is at ten forty, at gate twelve.", focus: 4}
+      - {emma: "Sorry, which gate?", reveal: 4, vi: "Xin lỗi, cửa số mấy ạ?"}
+      - {tom: "Gate 12. Have a good flight!", say: "Gate twelve. Have a good flight!", focus: 5}
+      - {emma: "Thank you very much.", reveal: 5}
+
+  - kind: practice
+    chapter: "Đóng vai: đến lượt bạn"
+    heading: "Your turn · You are the passenger"
+    heading_vi: "Tom là nhân viên quầy — tạm dừng video sau mỗi câu và trả lời; gợi ý ở dưới mỗi câu"
+    items:
+      - {q: "Good morning. Can I see your ticket and passport, please?", hint: "Here you are. I'm flying to …"}
+      - {q: "How many bags are you checking in?", hint: "Just one suitcase. · Two bags. · None, just hand luggage."}
+      - {q: "Would you like a window seat or an aisle seat?", hint: "A window / an aisle seat, please, because …"}
+      - {q: "Here's your boarding card. Boarding is at 9.15, at gate 7.", hint: "Sorry, what time is boarding? · Which gate?"}
+      - {q: "Have a good flight!", hint: "Thank you. · Thanks very much."}
+    lines:
+      - {emma: "Now it's your turn. You are the passenger, and Tom works at the check-in desk. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn làm hành khách: tạm dừng video sau mỗi câu và trả lời."}
+      - {tom: "Good morning. Can I see your ticket and passport, please?", focus: 0, pause: 0.5}
+      - {tom: "How many bags are you checking in?", focus: 1, pause: 0.5}
+      - {tom: "Would you like a window seat or an aisle seat?", focus: 2, pause: 0.5}
+      - {tom: "Here's your boarding card. Boarding is at 9.15, at gate 7.", say: "Here's your boarding card. Boarding is at nine fifteen, at gate seven.", focus: 3, pause: 0.5}
+      - {tom: "Have a good flight!", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc ở sân bay — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I have three luggages.  →  ___", answer: "I have three bags. / three pieces of luggage"}
+      - {n: 2, q: "Our flight is delay.  →  ___", answer: "Our flight is delayed."}
+      - {n: 3, q: "We arrived to the airport at six.  →  ___", answer: "We arrived at the airport at six."}
+      - {n: 4, q: "Please fast your seat belt.  →  ___", answer: "Please fasten your seat belt."}
+      - {n: 5, q: "Passengers for Da Nang, please go to door 7.  →  ___", answer: "Passengers for Da Nang, please go to gate 7."}
+      - {n: 6, q: "We went out of the plane.  →  ___", answer: "We got off the plane."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. I have three bags, or three pieces of luggage. Two. Our flight is delayed, with E D.", say: "One. I have three bags, or three pieces of luggage. Two. Our flight is delayed, with ee dee.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. We arrived at the airport: arrive at a place. Four. Fasten your seat belt.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. At an airport, it's a gate, not a door. Six. We got off the plane.", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a time when you travelled by plane"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Tom"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about my first flight, two years ago. I flew from Da Lat to Ho Chi Minh City, when I started university."
+        say: "I'd like to talk about my first flight, two years ago. I flew from Dah Lot to Ho Chee Min City, when I started university."
+        note: "where and when"
+      - text: "My dad took me to the airport and helped me with my luggage. I had a big suitcase, and a backpack as hand luggage. At the check-in desk, I asked for a window seat."
+        note: "what happened at the airport"
+      - text: "The flight was only about fifty minutes. When the plane took off, I could see the mountains and the clouds. It was beautiful."
+        note: "the flight"
+      - text: "I felt nervous at first, but my uncle is a pilot, and he told me flying is very safe. Now I always ask for a window seat!"
+        note: "how you felt"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe a time when you travelled by plane. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe a time when you travelled by plane. Tom, can you start speaking now, please?", focus: 0, vi: "Luyện nói chung kiểu Part 2: một lần bạn đi máy bay."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma trả lời, Tom làm giám khảo"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about my flight from London to Ho Chi Minh City, three years ago, when I came to Vietnam to teach."
+        say: "I'd like to talk about my flight from London to Ho Chee Min City, three years ago, when I came to Vietnam to teach."
+        note: "where and when"
+      - text: "My parents took me to the airport. I had two very heavy suitcases, so I had to pay extra at the check-in desk!"
+        note: "what happened at the airport"
+      - text: "It was a long flight: about thirteen hours. I had an aisle seat, so I could get up and walk. I watched two films and read a detective story."
+        note: "the flight"
+      - text: "I felt excited, but a bit sad, because I was leaving my family. When the plane landed, it was very hot, and I thought: this is my new home!"
+        note: "how you felt"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a time when you travelled by plane.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn"
+    heading: "Your turn · Part 2: a time when you travelled by plane"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý (chưa đi máy bay: kể một chuyến đi bằng xe khách hay tàu)"
+    items:
+      - {q: "Where did you fly to, and when?", hint: "I'd like to talk about … · I flew from … to … in …"}
+      - {q: "What happened at the airport?", hint: "I checked in … · I had … as hand luggage · My flight was on time / delayed"}
+      - {q: "What was the flight like?", hint: "It was … hours · I had a window / an aisle seat · The plane took off / landed …"}
+      - {q: "How did you feel?", hint: "I felt excited / nervous / tired because …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use check-in desk, hand luggage, take off, and land."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz check-in desk, hand luggage, take off, and land."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "Where did you fly to, and when?", focus: 0, pause: 0.5}
+      - {emma: "What happened at the airport?", focus: 1, pause: 0.5}
+      - {emma: "What was the flight like?", focus: 2, pause: 0.5}
+      - {emma: "How did you feel?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che chữ, nói lại các bước từ lúc làm thủ tục đến khi ra khỏi nhà ga"
+    items:
+      - {en: "passenger · luggage (suitcase, bag) · trolley · check-in desk · ticket · scales · hand luggage", vi: "làm thủ tục"}
+      - {en: "a window seat / an aisle seat · a boarding card · Have a good flight!", vi: "ghế, thẻ lên máy bay"}
+      - {en: "departures · departed · flight closed · last call · gate · boarding · delayed · on time", vi: "bảng giờ bay"}
+      - {en: "get on · fasten your seat belt · take off · land · get off · passport control · baggage reclaim · customs · terminal", vi: "từ lúc lên máy bay đến khi ra khỏi nhà ga"}
+      - {en: "Next: Unit 57 · Beach holidays", vi: "Tiếp theo: Unit 57 · Kỳ nghỉ ở biển"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "A passenger, luggage, a suitcase and a bag, a trolley, the check-in desk, a ticket, the scales, and hand luggage.", focus: 0}
+      - {tom: "A window seat or an aisle seat, a boarding card, and: have a good flight!", focus: 1}
+      - {emma: "Departures: departed, flight closed, last call, gate, boarding, delayed, and on time.", focus: 2}
+      - {tom: "Get on, fasten your seat belt, take off, land, get off, passport control, baggage reclaim, customs, and the terminal.", focus: 3}
+      - {emma: "Next time, Unit 57: beach holidays. See you then!", say: "Next time, Unit fifty-seven: beach holidays. See you then!", focus: 4}
