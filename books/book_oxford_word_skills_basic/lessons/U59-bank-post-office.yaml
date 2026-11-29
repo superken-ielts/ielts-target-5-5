@@ -1,0 +1,560 @@
+# Video Oxford Word Skills Basic · Unit 59 — I can use the bank and post office (sách in tr. 148–149, Answer key tr. 219).
+# UNIT KHÓ (đợt 43): 38 mục Word list (bureau de change, exchange rate, commission, charge, per cent; envelope, postcode, parcel,
+# deliver…), hai tình huống General Training (đổi tiền ở ngân hàng, gửi bưu phẩm), câu hỏi lịch sự Can I…? / How much…? — video
+# khoảng 12 phút: phần sách, rồi từ về tiền (cash, PIN, receipt), hỏi lịch sự (Can I have…? / Can you…?), ĐÓNG VAI đổi tiền, Nghe
+# và viết (gọi ngân hàng báo mất thẻ, điền phiếu kiểu bài nghe phần 1; đáp án hiện sau khi nghe), đến lượt người học ở bưu điện,
+# ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (câu hỏi Part 1 về tiền và thư từ: Tom, Emma trả lời mẫu, rồi đến lượt người học; ba câu
+# thảo luận kiểu Part 3; Part 2 "a letter or card that you received" — bài mẫu của Emma, rồi đến lượt người học). Bản đầu ước 9:22
+# nên thêm hỏi lịch sự, bài nghe và phần thảo luận — còn ước 11:17; test đòi unit khó có Part 2 mẫu (cảnh letter) nên thêm Part 2
+# sau khi dựng bản 11:36. Unit cuối module
+# Holidays: tổng kết nhắc làm Review tr. 150–152. Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu
+# cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–6 theo Answer key tr. 219 (bài 1: nối 1–5 với a–f, hiện cả câu; bài 3 ABOUT YOU AND YOUR COUNTRY: Tom và Emma
+# trả lời — Answer key chỉ có câu trả lời mẫu của một người Anh; bài 4 hiện kèm khung đáp án; bài 5: thêm một từ, Tom nói từ thêm;
+# bài 6 Test yourself: tám tranh cắt bỏ chú thích, hai cảnh).
+# Hình trong sách: bảng Questions – Answers – Meaning (ba cảnh, khung theo hàng), tranh gửi thư và gửi bưu kiện (hai cảnh, khung theo
+# tranh), khung đáp án bài 4 — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7, kịch bản U54): Tom chưa từng ra nước ngoài, năm sau có thể sang Úc trao đổi;
+# ông nội sống cùng nhà; Emma người Anh, bà còn sống, về Anh dịp Giáng sinh. Mới: Tom chưa đổi tiền bao giờ, sang Úc sẽ cần đô la Úc;
+# trường có cây ATM; Tom thường trả tiền bằng điện thoại (quét mã QR), ra chợ thì trả tiền mặt; ông nội vẫn thích tiền mặt. Emma
+# thường rút tiền ở cây ATM ở sân bay, ra chợ thì dùng tiền mặt; tháng trước gửi thiệp sinh nhật cho bà ở Anh, bà thích nhận thư thật.
+# Đóng vai, bài nghe (không phải chuyện thật): Emma đổi hai trăm bảng Anh sang tiền đồng, Tom là nhân viên ngân hàng (tỉ giá chỉ là ví
+# dụ); Emma gọi ngân hàng báo mất thẻ Visa (lần cuối rút một triệu đồng ở cây ATM ở nhà ga chiều thứ Bảy). Thảo luận: bà của Emma giữ
+# mọi lá thư của Emma trong một cái hộp. Part 2: năm ngoái bà gửi thiệp sinh nhật từ Anh sang căn hộ của Emma ở TP. Hồ Chí Minh, viết
+# về ông (người dạy Emma bơi năm 10 tuổi — khớp hồ sơ); Emma để thiệp trên bàn, luôn viết thư lại cho bà.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U59-bank-post-office.yaml
+id: U59-bank-post-office
+activity: U59-words
+title: "Unit 59 · The bank and post office"
+subtitle: "I can use the bank and post office"
+title_vi: "Ngân hàng và bưu điện: cash machine (ATM), change money into, bureau de change, currency, exchange rate, sign, commission, charge, per cent; send a letter / a parcel, envelope, address, postcode, stamp, postbox, deliver, scales"
+tag: "HOLIDAYS · UNIT 59"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 59: the bank and post office. Today: changing money at the bank, and sending letters and parcels. This is the last unit of the holidays module."
+        say: "Welcome to Unit fifty-nine: the bank and post office. Today: changing money at the bank, and sending letters and parcels. This is the last unit of the holidays module."
+        vi: "Unit 59: ngân hàng và bưu điện — đổi tiền, gửi thư và bưu kiện; unit cuối của module Holidays."
+      - tom: "Banks and post offices are common in the IELTS General Training test. No countdown: pause the video whenever you want to answer."
+        say: "Banks and post offices are common in the eye-elts General Training test. No countdown: pause the video whenever you want to answer."
+        vi: "Ngân hàng, bưu điện hay gặp trong IELTS General Training; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Ở ngân hàng"
+    heading: "A · At the bank (1) · cash machine · change · bureau de change"
+    heading_vi: "tr. 148 — cột Questions, Answers, Meaning"
+    image: {pdf: course-book, page: 149, clip: [29, 94, 486, 199]}
+    items:
+      - {box: [31, 113, 484, 142]}
+      - {box: [31, 142, 484, 171]}
+      - {box: [31, 171, 484, 198]}
+    lines:
+      - {emma: "Look at page one hundred and forty-eight: at the bank. Can I use this card in this cash machine? If it's a Visa card, yes. A cash machine is also called an ATM.", say: "Look at page one hundred and forty-eight: at the bank. Can I use this card in this cash machine? If it's a Visa card, yes. A cash machine is also called an ay tee em.", focus: 0, vi: "cash machine = ATM: máy rút tiền"}
+      - {tom: "Where can I change dollars into euros? In a bank, a hotel, or a bureau de change. Change money: give someone dollars, and get the same in euros.", say: "Where can I change dollars into euros? In a bank, a hotel, or a byoo-roh duh shonj. Change money: give someone dollars, and get the same in euros.", focus: 1, vi: "change dollars into euros: đổi đô la sang euro"}
+      - {emma: "Is there a bureau de change near here? Yes, there's one at the station. A bureau de change is an office where you can change money.", say: "Is there a byoo-roh duh shonj near here? Yes, there's one at the station. A byoo-roh duh shonj is an office where you can change money.", focus: 2, vi: "bureau de change: quầy đổi tiền"}
+
+  - kind: figure
+    heading: "A · At the bank (2) · currency · exchange rate"
+    heading_vi: "tr. 148 — cột Questions, Answers, Meaning (tiếp)"
+    image: {pdf: course-book, page: 149, clip: [29, 196, 486, 264]}
+    items:
+      - {box: [31, 198, 484, 225]}
+      - {box: [31, 225, 484, 263]}
+    lines:
+      - {tom: "Which currency do I need for Argentina? You need pesos. Currency: the money that a country uses, for example dollars in the USA.", say: "Which currency do I need for Argentina? You need pesos. Currency: the money that a country yoozes, for example dollars in the you ess eigh.", focus: 0, vi: "currency: tiền tệ (của một nước)"}
+      - {emma: "I've got Japanese yen. What's the exchange rate for the euro? It's 142 yen to the euro. The exchange rate is how much money from one country you can buy with money from another country.", say: "I've got Japanese yen. What's the exchange rate for the euro? It's a hundred and forty-two yen to the euro. The exchange rate is how much money from one country you can buy with money from another country.", focus: 1, vi: "exchange rate: tỉ giá"}
+
+  - kind: figure
+    heading: "A · At the bank (3) · sign · commission · charge · per cent"
+    heading_vi: "tr. 148 — cột Questions, Answers, Meaning (tiếp)"
+    image: {pdf: course-book, page: 149, clip: [29, 262, 486, 366]}
+    items:
+      - {box: [31, 263, 484, 313]}
+      - {box: [31, 313, 484, 364]}
+    lines:
+      - {tom: "Where do I sign this? Just here.", focus: 0, vi: "sign: ký tên"}
+      - {emma: "What commission do you charge? We charge one per cent. Commission is the money you pay a bank, for example for changing currency. Charge means: ask someone to pay a price for something.", focus: 1, vi: "commission: phí giao dịch · charge: tính phí · per cent: phần trăm"}
+
+  - kind: blanks
+    chapter: "Bài 1: nối thành câu hỏi"
+    heading: "Exercise 1 · Match 1–5 with a–f to make questions"
+    heading_vi: "Nối 1–5 với a–f (khung bên trái) — ví dụ: Where can I change my euros f into dollars? (Answer key tr. 219)"
+    image: {pdf: course-book, page: 149, clip: [250, 394, 364, 483]}
+    items:
+      - {n: 1, q: "What currency do I need ___", answer: "a — for Brazil?"}
+      - {n: 2, q: "What commission ___", answer: "c — do you charge?"}
+      - {n: 3, q: "Can I use this card ___", answer: "d — in this cash machine?"}
+      - {n: 4, q: "What's the exchange rate ___", answer: "b — for the peso?"}
+      - {n: 5, q: "Is there a bureau de change ___", answer: "e — in the station?"}
+    lines:
+      - emma: "Exercise 1. Match one to five with a to f, to make questions. The example is: where can I change my euros into dollars? Pause the video and try."
+        say: "Exercise one. Match one to five with eigh to ef, to make questions. The example is: where can I change my euros into dollars? Pause the video and try."
+        vi: "Bài 1: nối để thành câu hỏi."
+      - {tom: "One, a: what currency do I need for Brazil? Two, c: what commission do you charge? Three, d: can I use this card in this cash machine?", say: "One, eigh: what currency do I need for Brazil? Two, see: what commission do you charge? Three, dee: can I use this card in this cash machine?", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four, b: what's the exchange rate for the peso? Five, e: is there a bureau de change in the station?", say: "Four, bee: what's the exchange rate for the peso? Five, ee: is there a byoo-roh duh shonj in the station?", reveal: [4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành câu"
+    heading: "Exercise 2 · Complete the sentences"
+    heading_vi: "Ví dụ: The banks charge 1.5% commission. (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "___ the cheque at the bottom.", answer: "Sign"}
+      - {n: 2, q: "___ dollars into euros.", answer: "Change"}
+      - {n: 3, q: "The ___ in China is the yuan.", answer: "currency"}
+      - {n: 4, q: "What's the exchange ___?", answer: "rate"}
+      - {n: 5, q: "You pay one ___ cent to the bank.", answer: "per"}
+      - {n: 6, q: "You get money from a ___ machine.", answer: "cash"}
+    lines:
+      - emma: "Exercise 2. Complete the sentences. The example is: the banks charge one point five per cent commission. Pause the video and try."
+        say: "Exercise two. Complete the sentences. The example is: the banks charge one point five per cent commission. Pause the video and try."
+        vi: "Bài 2: hoàn thành câu."
+      - {tom: "One. Sign the cheque at the bottom. Two. Change dollars into euros. Three. The currency in China is the yuan.", say: "One. Sign the cheque at the bottom. Two. Change dollars into euros. Three. The currency in China is the yoo-an.", reveal: [1, 2, 3], focus: 2, vi: "bottom: phía dưới cùng"}
+      - {tom: "Four. What's the exchange rate? Five. You pay one per cent to the bank. Six. You get money from a cash machine.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Nói 1: tiền ở nước bạn"
+    heading: "Speaking 1 · Exercise 3: about you and your country"
+    heading_vi: "Bài 3 (ABOUT YOU AND YOUR COUNTRY) — tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, what's the currency in your country?"
+        a: "The dong. We have notes, but we almost never use coins."
+        ask: emma
+        by: tom
+        phrases: ["The dong.", "we almost never use…"]
+      - q: "Do you know the exchange rate for the US dollar?"
+        a: "About twenty-six thousand dong to the dollar, I think. But I always check on my phone."
+        ask: emma
+        by: tom
+        phrases: ["…, I think.", "I always check…"]
+      - q: "When you travel, where do you get or change money?"
+        a: "I've never changed money, because I've never been abroad! But in Australia, I'll need dollars."
+        ask: emma
+        by: tom
+        phrases: ["I've never…", "I'll need…"]
+      - q: "Do you use a cash machine to get money?"
+        a: "Yes. There's one at my university."
+        ask: emma
+        by: tom
+        phrases: ["There's one at…"]
+      - q: "Where do you find cash machines in your country?"
+        a: "Everywhere: outside banks, in shopping centres, and in petrol stations."
+        ask: emma
+        by: tom
+        phrases: ["Everywhere:", "outside…, in…"]
+      - q: "And you, Emma? What's the currency in England?"
+        a: "The pound: pound sterling."
+        ask: tom
+        by: emma
+        phrases: ["The pound"]
+      - q: "Where do you get money when you travel?"
+        a: "Usually from a cash machine at the airport. It's easier than a bureau de change."
+        ask: tom
+        by: emma
+        phrases: ["It's easier than…"]
+      - q: "Do you use cash in Vietnam?"
+        a: "Yes, at the market everyone uses cash. But more and more people pay by phone now."
+        ask: tom
+        by: emma
+        phrases: ["more and more people…"]
+    lines:
+      - {emma: "Exercise 3 is about you and your country. Tom, what's the currency in your country?", say: "Exercise three is about you and your country. Tom, what's the currency in your country?", focus: 0}
+      - {tom: "The dong. We have notes, but we almost never use coins.", reveal: 0, vi: "Tiền đồng; có tiền giấy, hầu như không dùng tiền xu."}
+      - {emma: "Do you know the exchange rate for the US dollar?", focus: 1}
+      - {tom: "About twenty-six thousand dong to the dollar, I think. But I always check on my phone.", reveal: 1, vi: "Khoảng hai mươi sáu nghìn đồng một đô la; nhưng mình luôn xem trên điện thoại."}
+      - {emma: "When you travel, where do you get or change money?", focus: 2}
+      - {tom: "I've never changed money, because I've never been abroad! But in Australia, I'll need dollars.", reveal: 2, vi: "Chưa đổi tiền bao giờ vì chưa ra nước ngoài! Sang Úc thì sẽ cần đô la."}
+      - {emma: "Do you use a cash machine to get money?", focus: 3}
+      - {tom: "Yes. There's one at my university.", reveal: 3, vi: "Có, trường mình có một cây."}
+      - {emma: "Where do you find cash machines in your country?", focus: 4}
+      - {tom: "Everywhere: outside banks, in shopping centres, and in petrol stations.", reveal: 4, vi: "Khắp nơi: ngoài ngân hàng, trong trung tâm mua sắm, ở cây xăng."}
+      - {tom: "And you, Emma? What's the currency in England?", focus: 5}
+      - {emma: "The pound: pound sterling.", reveal: 5, vi: "Bảng Anh."}
+      - {tom: "Where do you get money when you travel?", focus: 6}
+      - {emma: "Usually from a cash machine at the airport. It's easier than a bureau de change.", say: "Usually from a cash machine at the airport. It's easier than a byoo-roh duh shonj.", reveal: 6, vi: "Thường rút ở cây ATM ở sân bay — dễ hơn quầy đổi tiền."}
+      - {tom: "Do you use cash in Vietnam?", focus: 7}
+      - {emma: "Yes, at the market everyone uses cash. But more and more people pay by phone now.", say: "Yes, at the market everyone yoozes cash. But more and more people pay by phone now.", reveal: 7, vi: "Có, ở chợ ai cũng dùng tiền mặt; nhưng ngày càng nhiều người trả bằng điện thoại."}
+
+  - kind: figure
+    chapter: "Ở bưu điện"
+    heading: "B · At the post office (1): you want to send a letter to a friend"
+    heading_vi: "tr. 149 — write the name, address and postcode · envelope · stamp · post · letter box / postbox · postman · deliver"
+    image: {pdf: course-book, page: 150, clip: [48, 53, 491, 198]}
+    items:
+      - {box: [52, 72, 162, 195]}
+      - {box: [164, 72, 272, 195]}
+      - {box: [274, 72, 383, 195]}
+      - {box: [385, 72, 489, 197]}
+    lines:
+      - {emma: "Part B: at the post office. You want to send a letter to a friend. You write the name, address and postcode on the envelope.", focus: 0, vi: "address: địa chỉ · postcode: mã bưu chính · envelope: phong bì"}
+      - {tom: "You put a stamp on it.", focus: 1, vi: "stamp: tem"}
+      - {emma: "You post it in the letter box, or postbox.", focus: 2, vi: "post: gửi (bỏ thư) · letter box / postbox: hòm thư"}
+      - {tom: "The postman, or postwoman, delivers it in the next day or two.", focus: 3, vi: "postman: người đưa thư · deliver: giao, phát"}
+
+  - kind: figure
+    heading: "B · At the post office (2): you want to send a parcel to Germany"
+    heading_vi: "tr. 149 — post office · parcel · How much is…? · scales · Can I have…? · postcard"
+    image: {pdf: course-book, page: 150, clip: [48, 203, 491, 345]}
+    items:
+      - {box: [51, 222, 162, 343]}
+      - {box: [161, 222, 272, 343]}
+      - {box: [272, 222, 383, 343]}
+      - {box: [383, 222, 489, 343]}
+    lines:
+      - {emma: "You want to send a parcel to Germany. You take it to the post office.", focus: 0, vi: "parcel: bưu kiện · post office: bưu điện"}
+      - {tom: "How much is this parcel to Germany, please?", focus: 1}
+      - {emma: "Put it on the scales, please. 350 grams: that's £3.43.", say: "Put it on the scales, please. Three hundred and fifty grams: that's three pounds forty-three.", focus: 2, vi: "scales: cái cân"}
+      - {tom: "That's fine. And can I have two stamps for postcards to Germany?", focus: 3, vi: "postcard: bưu thiếp"}
+
+  - kind: blanks
+    chapter: "Bài 4: trả lời câu hỏi"
+    heading: "Exercise 4 · Answer the questions. Choose answers from the box"
+    heading_vi: "Ví dụ: Where do you post letters? → in a postbox, in a letter box (Answer key tr. 219)"
+    image: {pdf: course-book, page: 150, clip: [384, 346, 491, 518]}
+    items:
+      - {n: 1, q: "What do postmen do?  →  ___", answer: "deliver letters"}
+      - {n: 2, q: "What do you write on an envelope?  →  ___", answer: "the name, address and postcode"}
+      - {n: 3, q: "Where do you take a parcel?  →  ___", answer: "to the post office"}
+      - {n: 4, q: "Where do you put the parcel?  →  ___", answer: "on the scales"}
+      - {n: 5, q: "What do you put on an envelope / parcel?  →  ___", answer: "a stamp"}
+      - {n: 6, q: "Who takes parcels to people's homes?  →  ___", answer: "the postman"}
+      - {n: 7, q: "Which three things can you send?  →  ___", answer: "a letter, a parcel, a postcard"}
+    lines:
+      - emma: "Exercise 4. Answer the questions. Choose answers from the box. The example is: where do you post letters? In a postbox, or in a letter box. Pause the video and try."
+        say: "Exercise four. Answer the questions. Choose answers from the box. The example is: where do you post letters? In a postbox, or in a letter box. Pause the video and try."
+        vi: "Bài 4: trả lời câu hỏi, chọn đáp án trong khung."
+      - {tom: "One. Postmen deliver letters. Two. The name, address and postcode. Three. To the post office. Four. On the scales.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. A stamp. Six. The postman. Seven. You can send a letter, a parcel and a postcard.", reveal: [5, 6, 7], focus: 6}
+
+  - kind: blanks
+    chapter: "Bài 5: đặt câu hỏi"
+    heading: "Exercise 5 · Use the words to make questions. Add one more word"
+    heading_vi: "Ví dụ: please / Japan / to / parcel / is / how / this → How much is this parcel to Japan, please? (Answer key tr. 219)"
+    items:
+      - {n: 1, q: "box / is / near / there / here / a  →  ___", answer: "Is there a letter / post box near here?"}
+      - {n: 2, q: "scales / can / it / you / the / on  →  ___", answer: "Can you put it on the scales?"}
+      - {n: 3, q: "Argentina / I / for / three / can / stamps  →  ___", answer: "Can I have three stamps for Argentina?"}
+      - {n: 4, q: "letter / where / post / this / I  →  ___", answer: "Where can / do I post this letter?"}
+      - {n: 5, q: "Russia / much / is / postcard / how / a  →  ___", answer: "How much is a postcard to Russia?"}
+      - {n: 6, q: "post / buy / envelopes / you / can / the / at  →  ___", answer: "Can you buy envelopes at the post office?"}
+    lines:
+      - emma: "Exercise 5. Use the words to make questions. You need to add one more word. The example is: how much is this parcel to Japan, please? The extra word is much. Pause the video and try."
+        say: "Exercise five. Yooz the words to make questions. You need to add one more word. The example is: how much is this parcel to Japan, please? The extra word is much. Pause the video and try."
+        vi: "Bài 5: sắp xếp thành câu hỏi, thêm một từ."
+      - {tom: "One. Is there a letter box near here? Add letter, or post. Two. Can you put it on the scales? Add put.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Can I have three stamps for Argentina? Add have. Four. Where can I post this letter? Add can, or do.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. How much is a postcard to Russia? Add to. Six. Can you buy envelopes at the post office? Add office.", reveal: [5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "Bài 6: nói lại theo tranh"
+    heading: "Exercise 6 · Test yourself: remember the sentences (1)"
+    heading_vi: "tr. 149 — che chữ: tranh đã cắt bỏ chú thích; tạm dừng video, nói câu rồi nghe Tom"
+    image: {pdf: course-book, page: 150, clip: [48, 70, 491, 158]}
+    items:
+      - {box: [52, 72, 162, 155]}
+      - {box: [164, 72, 272, 155]}
+      - {box: [274, 74, 383, 157]}
+      - {box: [385, 74, 489, 157]}
+    lines:
+      - {emma: "Exercise 6. Test yourself. Look at the pictures, and cover the texts. Can you remember the sentences? Pause the video and try.", say: "Exercise six. Test yourself. Look at the pictures, and cover the texts. Can you remember the sentences? Pause the video and try.", vi: "Bài 6: nhìn tranh, che chữ, nhớ lại câu."}
+      - {tom: "One. You write the name, address and postcode on the envelope.", focus: 0}
+      - {tom: "Two. You put a stamp on it.", focus: 1}
+      - {tom: "Three. You post it in the letter box.", focus: 2}
+      - {tom: "Four. The postman delivers it in the next day or two.", focus: 3}
+
+  - kind: figure
+    heading: "Exercise 6 · Test yourself: remember the sentences (2)"
+    heading_vi: "tr. 149 — bốn tranh gửi bưu kiện, đã cắt bỏ chú thích"
+    image: {pdf: course-book, page: 150, clip: [48, 221, 491, 302]}
+    items:
+      - {box: [53, 222, 159, 301]}
+      - {box: [163, 222, 271, 301]}
+      - {box: [273, 222, 381, 301]}
+      - {box: [385, 222, 489, 301]}
+    lines:
+      - {tom: "Five. You take the parcel to the post office.", focus: 0}
+      - {tom: "Six. How much is this parcel to Germany, please?", focus: 1}
+      - {tom: "Seven. Put it on the scales, please.", focus: 2}
+      - {tom: "Eight. Can I have two stamps for postcards to Germany?", focus: 3}
+
+  - kind: bullets
+    chapter: "Từ về tiền"
+    heading: "More money words: cash, card, PIN, receipt"
+    heading_vi: "Thêm ngoài sách — hay gặp ở ngân hàng, cửa hàng, bài nghe General Training"
+    items:
+      - {en: "pay in cash · pay by card · pay by phone", vi: "trả tiền mặt · trả bằng thẻ · trả bằng điện thoại"}
+      - {en: "notes and coins: a 50,000 dong note", vi: "tiền giấy và tiền xu"}
+      - {en: "a cash machine = an ATM: enter your PIN", vi: "nhập mã PIN"}
+      - {en: "Can I have a receipt, please?", vi: "receipt: hóa đơn, biên lai (không đọc chữ p)"}
+      - {en: "1% = one per cent · 50% = fifty per cent", vi: "per cent không thêm -s"}
+    lines:
+      - {emma: "Here are some more money words. You can pay in cash, pay by card, or pay by phone.", focus: 0}
+      - {tom: "Cash is notes and coins. For example: a fifty thousand dong note.", focus: 1}
+      - {emma: "At a cash machine, or ATM, you enter your PIN.", say: "At a cash machine, or ay tee em, you enter your pin.", focus: 2, vi: "PIN: mã số cá nhân"}
+      - {tom: "In a shop, you can ask: can I have a receipt, please? We don't say the P in receipt.", say: "In a shop, you can ask: can I have a receipt, please? We don't say the pee in receipt.", focus: 3}
+      - {emma: "And per cent: one per cent, fifty per cent. Never per cents.", focus: 4}
+
+  - kind: bullets
+    chapter: "Hỏi lịch sự"
+    heading: "Asking politely at the bank and post office"
+    heading_vi: "Thêm ngoài sách — Can I have…? / Can you…? / How much…? / I'd like to…"
+    items:
+      - {en: "Can I have three stamps, please? · Could I have a receipt?", vi: "xin một thứ: Can / Could I have…?"}
+      - {en: "Can you put it on the scales? · Could you sign here, please?", vi: "nhờ người khác: Can / Could you…?"}
+      - {en: "How much is this parcel to Japan? · How much is it?", vi: "hỏi giá"}
+      - {en: "I'd like to send this parcel to Germany. · I'd like to change some money.", vi: "nói điều mình muốn: I'd like to…"}
+    lines:
+      - {emma: "At the bank or the post office, we ask politely. To ask for something, say: can I have three stamps, please? Could I have a receipt?", focus: 0}
+      - {tom: "To ask someone to do something: can you put it on the scales? Could you sign here, please?", focus: 1}
+      - {emma: "To ask the price: how much is this parcel to Japan? How much is it?", focus: 2}
+      - {tom: "And to say what you want: I'd like to send this parcel to Germany. I'd like to change some money.", focus: 3}
+
+  - kind: qa
+    chapter: "Đóng vai: đổi tiền ở ngân hàng"
+    heading: "Role play · Changing money at the bank"
+    heading_vi: "Tom đóng vai nhân viên ngân hàng, Emma đổi bảng Anh sang tiền đồng (tỉ giá chỉ là ví dụ)"
+    items:
+      - q: "Good morning. How can I help you?"
+        a: "I'd like to change two hundred pounds into dong, please."
+        ask: tom
+        by: emma
+        phrases: ["I'd like to change … into…"]
+      - q: "Certainly. Can I see your passport, please?"
+        a: "Here you are. What's the exchange rate today?"
+        ask: tom
+        by: emma
+        phrases: ["What's the exchange rate…?"]
+      - q: "It's thirty-four thousand dong to the pound."
+        a: "And do you charge commission?"
+        ask: tom
+        by: emma
+        phrases: ["Do you charge commission?"]
+      - q: "Yes, we charge one per cent."
+        a: "OK, that's fine."
+        ask: tom
+        by: emma
+        phrases: ["That's fine."]
+      - q: "Please sign here."
+        a: "Sorry, where do I sign?"
+        ask: tom
+        by: emma
+        phrases: ["Where do I sign?"]
+      - q: "Just here, at the bottom. And here's your money."
+        a: "Thank you very much."
+        ask: tom
+        by: emma
+        phrases: ["Thank you very much."]
+    lines:
+      - {emma: "Now a role play. Tom works in a bank, and I want to change some money. Listen, then answer like me.", focus: 0, vi: "Đóng vai đổi tiền ở ngân hàng."}
+      - {tom: "Good morning. How can I help you?", focus: 0}
+      - {emma: "I'd like to change two hundred pounds into dong, please.", reveal: 0, vi: "Tôi muốn đổi hai trăm bảng Anh sang tiền đồng."}
+      - {tom: "Certainly. Can I see your passport, please?", focus: 1}
+      - {emma: "Here you are. What's the exchange rate today?", reveal: 1, vi: "Tỉ giá hôm nay là bao nhiêu?"}
+      - {tom: "It's thirty-four thousand dong to the pound.", focus: 2}
+      - {emma: "And do you charge commission?", reveal: 2, vi: "Có tính phí không?"}
+      - {tom: "Yes, we charge one per cent.", focus: 3}
+      - {emma: "OK, that's fine.", reveal: 3}
+      - {tom: "Please sign here.", focus: 4}
+      - {emma: "Sorry, where do I sign?", reveal: 4, vi: "Xin lỗi, tôi ký ở đâu?"}
+      - {tom: "Just here, at the bottom. And here's your money.", focus: 5}
+      - {emma: "Thank you very much.", reveal: 5}
+
+  - kind: blanks
+    chapter: "Nghe và viết: báo mất thẻ"
+    heading: "Listening · Reporting a lost bank card: complete the form"
+    heading_vi: "Thêm ngoài sách — kiểu bài nghe phần 1 của IELTS: Emma gọi ngân hàng (Tom) báo mất thẻ; nghe rồi điền, đáp án hiện sau"
+    items:
+      - {n: 1, q: "Name: Emma ___", answer: "Clarke"}
+      - {n: 2, q: "Type of card: ___", answer: "Visa"}
+      - {n: 3, q: "Last used at the cash machine in the ___", answer: "station"}
+      - {n: 4, q: "Day: ___ afternoon", answer: "Saturday"}
+      - {n: 5, q: "Money taken out: ___ dong", answer: "1,000,000"}
+      - {n: 6, q: "New card ready in ___ days", answer: "five (5)"}
+    lines:
+      - {emma: "Now a listening exercise, like part one of the IELTS listening test. I call my bank, because I've lost my card. Listen, and complete the form. Pause the video when you need to.", say: "Now a listening exercise, like part one of the eye-elts listening test. I call my bank, because I've lost my card. Listen, and complete the form. Pause the video when you need to.", vi: "Nghe cuộc gọi báo mất thẻ rồi điền phiếu."}
+      - {tom: "Good morning, City Bank. How can I help you?"}
+      - {emma: "Hello. I think I've lost my bank card."}
+      - {tom: "I'm sorry to hear that. Can I have your name, please?", focus: 0}
+      - {emma: "Emma Clarke. That's C-L-A-R-K-E.", say: "Emma Clarke. That's see, el, eigh, ar, kay, ee.", focus: 0}
+      - {tom: "Thank you. And what kind of card is it?", focus: 1}
+      - {emma: "It's a Visa card.", focus: 1}
+      - {tom: "When did you last use it?", say: "When did you last yooz it?", focus: 3}
+      - {emma: "On Saturday afternoon, at the cash machine in the station. I took out one million dong.", focus: 4}
+      - {tom: "OK, I've stopped the card. Your new card will be ready in five days.", focus: 5}
+      - {emma: "Let's check. One, Clarke. Two, a Visa card. Three, the station. Four, Saturday.", reveal: [1, 2, 3, 4, 5, 6], focus: 3}
+      - {emma: "Five, one million dong. Six, five days.", focus: 5}
+
+  - kind: practice
+    chapter: "Đóng vai: đến lượt bạn"
+    heading: "Your turn · At the post office"
+    heading_vi: "Emma là nhân viên bưu điện, bạn gửi một bưu kiện — tạm dừng video sau mỗi câu và trả lời"
+    items:
+      - {q: "Good morning. Can I help you?", hint: "Yes, I'd like to send this parcel to …, please."}
+      - {q: "Can you put it on the scales, please? It's two kilos.", hint: "How much is it?"}
+      - {q: "That's 450,000 dong.", hint: "Can I pay by card?"}
+      - {q: "Yes, of course. Anything else?", hint: "Can I have three stamps for postcards to …?"}
+      - {q: "Here you are.", hint: "Thanks. Is there a postbox near here?"}
+    lines:
+      - {emma: "Now it's your turn. You want to send a parcel, and I work at the post office. Pause the video after each sentence, and answer.", focus: 0, vi: "Đến lượt bạn: gửi bưu kiện ở bưu điện."}
+      - {emma: "Good morning. Can I help you?", focus: 0, pause: 0.5}
+      - {emma: "Can you put it on the scales, please? It's two kilos.", focus: 1, pause: 0.5}
+      - {emma: "That's 450,000 dong.", say: "That's four hundred and fifty thousand dong.", focus: 2, pause: 0.5}
+      - {emma: "Yes, of course. Anything else?", focus: 3, pause: 0.5}
+      - {emma: "Here you are.", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc ở ngân hàng, bưu điện — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Where can I take money?  →  ___", answer: "Where can I get money?"}
+      - {n: 2, q: "The bank charges two percents.  →  ___", answer: "The bank charges two per cent."}
+      - {n: 3, q: "I sent a letter for my grandmother.  →  ___", answer: "I sent a letter to my grandmother."}
+      - {n: 4, q: "Can I have two stamp for Germany?  →  ___", answer: "Can I have two stamps for Germany?"}
+      - {n: 5, q: "What is the money of Japan?  →  ___", answer: "What's the currency in Japan?"}
+      - {n: 6, q: "Please write your sign here.  →  ___", answer: "Please sign here."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Where can I get money? Two. Two per cent: no S.", say: "One. Where can I get money? Two. Two per cent: no ess.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Send a letter to someone. Four. Two stamps.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. What's the currency in Japan? Six. Please sign here: sign is a verb.", reveal: [5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Luyện nói chung: Part 1"
+    heading: "IELTS Part 1 · Money and post: Tom and Emma"
+    heading_vi: "Câu hỏi Part 1 — trả lời 2–3 câu, có lý do; tạm dừng để tự trả lời trước"
+    items:
+      - q: "Tom, do you prefer to pay in cash or by card?"
+        a: "Usually by phone: I scan a QR code. But at the market, I pay in cash."
+        ask: emma
+        by: tom
+        phrases: ["Usually…", "But at…, I…"]
+      - q: "Emma, when did you last send a letter or a postcard?"
+        a: "Last month. I sent a birthday card to my grandmother in England. She loves getting real letters!"
+        ask: tom
+        by: emma
+        phrases: ["Last month.", "She loves getting…"]
+      - q: "Do you think people will stop using cash in the future?"
+        a: "Maybe in big cities, yes. But older people, like my grandfather, still prefer cash."
+        ask: emma
+        by: tom
+        phrases: ["Maybe in…, yes.", "But older people…"]
+    lines:
+      - {emma: "Now, general speaking practice: some part one questions about money and post. Tom, do you prefer to pay in cash or by card?", focus: 0, vi: "Luyện nói chung: câu hỏi Part 1 về tiền và thư từ."}
+      - {tom: "Usually by phone: I scan a QR code. But at the market, I pay in cash.", say: "Usually by phone: I scan a cue ar code. But at the market, I pay in cash.", reveal: 0, vi: "Thường trả bằng điện thoại, quét mã QR; ra chợ thì trả tiền mặt."}
+      - {tom: "Emma, when did you last send a letter or a postcard?", focus: 1}
+      - {emma: "Last month. I sent a birthday card to my grandmother in England. She loves getting real letters!", reveal: 1, vi: "Tháng trước, gửi thiệp sinh nhật cho bà ở Anh — bà thích nhận thư thật."}
+      - {emma: "Do you think people will stop using cash in the future?", focus: 2}
+      - {tom: "Maybe in big cities, yes. But older people, like my grandfather, still prefer cash.", reveal: 2, vi: "Có thể ở thành phố lớn; nhưng người lớn tuổi như ông mình vẫn thích tiền mặt."}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn"
+    heading: "Your turn · IELTS Part 1: Money and post"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời 2–3 câu"
+    items:
+      - {q: "Do you prefer to pay in cash or by card? Why?", hint: "I usually pay … because … · But …"}
+      - {q: "How often do you use a cash machine?", hint: "Once a week · hardly ever, because I pay by phone"}
+      - {q: "When did you last go to a post office? Why?", hint: "Last … · I sent a parcel / a letter to …"}
+      - {q: "Do you like getting postcards? Why?", hint: "Yes, because … · Not really, because …"}
+      - {q: "Will people still use cash in twenty years?", hint: "I think … because … · Maybe …, but …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video after each question, and answer it."
+        vi: "Đến lượt bạn: tạm dừng video và trả lời."
+      - {emma: "Do you prefer to pay in cash or by card? Why?", focus: 0, pause: 0.5}
+      - {emma: "How often do you use a cash machine?", focus: 1, pause: 0.5}
+      - {emma: "When did you last go to a post office? Why?", focus: 2, pause: 0.5}
+      - {emma: "Do you like getting postcards? Why?", focus: 3, pause: 0.5}
+      - {emma: "Will people still use cash in twenty years?", focus: 4, pause: 1.0}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a letter or card that you received"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Emma (thiệp sinh nhật của bà từ Anh)"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about a birthday card from my grandmother in England. It arrived last year, a week before my birthday."
+        note: "who sent it, and when"
+      - text: "The postman delivered it to my flat in Ho Chi Minh City. The envelope had lots of English stamps on it, and she wrote my address very carefully, with the postcode."
+        say: "The postman delivered it to my flat in Ho Chee Min City. The envelope had lots of English stamps on it, and she wrote my address very carefully, with the postcode."
+        note: "how it arrived"
+      - text: "Inside, she wrote about my grandfather. He taught me to swim when I was ten, and she said he would be very proud of me."
+        note: "what it said"
+      - text: "I felt very happy, but a little sad too. I keep the card on my desk, and I always write a letter back to her."
+        note: "how you felt"
+    lines:
+      - {tom: "Now part two of the IELTS speaking test. Emma, please describe a letter or card that you received.", say: "Now part two of the eye-elts speaking test. Emma, please describe a letter or card that you received.", focus: 0, vi: "Part 2: một lá thư hay tấm thiệp bạn đã nhận."}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 2)"
+    heading: "Your turn · Part 2: a letter or card that you received"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý"
+    items:
+      - {q: "Who sent it, and when did you receive it?", hint: "I'd like to talk about a … from … · It arrived …"}
+      - {q: "How did it arrive?", hint: "The postman delivered it · It came by post / in a parcel · The envelope …"}
+      - {q: "What did it say?", hint: "Inside, he / she wrote about …"}
+      - {q: "How did you feel?", hint: "I felt … because … · I keep it …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use postman, deliver, envelope, and stamp."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz postman, deliver, envelope, and stamp."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "Who sent it, and when did you receive it?", focus: 0, pause: 0.5}
+      - {emma: "How did it arrive?", focus: 1, pause: 0.5}
+      - {emma: "What did it say?", focus: 2, pause: 0.5}
+      - {emma: "How did you feel?", focus: 3, pause: 1.0}
+
+  - kind: qa
+    chapter: "Luyện nói chung: thảo luận"
+    heading: "Discussion · money, banks and post"
+    heading_vi: "Câu hỏi kiểu Part 3: ý kiến + lý do + ví dụ"
+    items:
+      - q: "Is it better to use cash or a card when you travel abroad?"
+        a: "I think a card is safer: if you lose it, the bank can stop it. But you need some cash for small shops."
+        ask: emma
+        by: tom
+        phrases: ["I think … is safer:", "But you need…"]
+      - q: "Why do some people still send letters?"
+        a: "Because a letter is more personal. My grandmother keeps all my letters in a box!"
+        ask: tom
+        by: emma
+        phrases: ["Because … is more personal."]
+      - q: "Will we still need post offices in the future?"
+        a: "Yes, I think so. People buy more and more online, so someone has to deliver all those parcels!"
+        ask: emma
+        by: tom
+        phrases: ["Yes, I think so.", "so someone has to…"]
+    lines:
+      - {emma: "Let's finish with some discussion questions. Is it better to use cash or a card when you travel abroad?", say: "Let's finish with some discussion questions. Is it better to yooz cash or a card when you travel abroad?", focus: 0}
+      - {tom: "I think a card is safer: if you lose it, the bank can stop it. But you need some cash for small shops.", reveal: 0, vi: "Thẻ an toàn hơn: mất thì ngân hàng khóa được; nhưng vẫn cần ít tiền mặt cho cửa hàng nhỏ."}
+      - {tom: "Why do some people still send letters?", focus: 1}
+      - {emma: "Because a letter is more personal. My grandmother keeps all my letters in a box!", reveal: 1, vi: "Vì thư mang tính cá nhân hơn; bà mình giữ mọi lá thư trong một cái hộp!"}
+      - {emma: "Will we still need post offices in the future?", focus: 2}
+      - {tom: "Yes, I think so. People buy more and more online, so someone has to deliver all those parcels!", reveal: 2, vi: "Có: người ta mua hàng trên mạng ngày càng nhiều, nên vẫn cần người giao bưu kiện!"}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary · end of the Holidays module"
+    heading_vi: "Ghi nhớ — rồi làm Review tr. 150–152 để ôn cả module Holidays"
+    items:
+      - {en: "a cash machine (ATM) · change dollars into euros · a bureau de change · currency", vi: "đổi tiền"}
+      - {en: "the exchange rate · sign · commission · charge · per cent", vi: "ở ngân hàng"}
+      - {en: "send a letter / a parcel / a postcard · an envelope · the address · the postcode · a stamp", vi: "gửi thư"}
+      - {en: "post it in a letter box / postbox · the postman delivers it · put it on the scales", vi: "ở bưu điện"}
+      - {en: "Now do the Review on pages 150–152. Next: Unit 60 · Meeting people", vi: "Làm Review tr. 150–152. Tiếp theo: module Social English, Unit 60"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "A cash machine, or ATM; change dollars into euros; a bureau de change; and currency.", say: "A cash machine, or ay tee em; change dollars into euros; a byoo-roh duh shonj; and currency.", focus: 0}
+      - {tom: "The exchange rate, sign, commission, charge, and per cent.", focus: 1}
+      - {emma: "Send a letter, a parcel or a postcard: an envelope, the address, the postcode, and a stamp.", focus: 2}
+      - {tom: "Post it in a letter box; the postman delivers it; and put the parcel on the scales.", focus: 3}
+      - {emma: "That's the end of the holidays module. Now do the review on pages one hundred and fifty to one hundred and fifty-two. Next time: a new module, social English, starting with Unit 60: meeting people. See you then!", say: "That's the end of the holidays module. Now do the review on pages one hundred and fifty to one hundred and fifty-two. Next time: a new module, social English, starting with Unit sixty: meeting people. See you then!", focus: 4}

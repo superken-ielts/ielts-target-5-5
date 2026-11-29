@@ -1,0 +1,317 @@
+# Video nghe – viết (dictation) Unit 59 · The bank and post office — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U59-bank-post-office-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U59 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 59 có 38 mục: cash machine phủ machine và ATM, change … into phủ change, into; letter box phủ box,
+# post office phủ office, how much phủ much; postman, postwoman ghép một dòng; can (= xin) đọc trong Can I have…?. Unit cuối
+# module Holidays: lời chào cuối hẹn gặp ở module tiếp theo.
+id: U59-bank-post-office-dictation
+activity: U59-words
+title: "Unit 59 · The bank and post office"
+subtitle: "Dictation · listen and write: the bank and post office"
+title_vi: "Nghe – viết 10 phút: ngân hàng và bưu điện — từ trong sách, từ thêm, câu giao tiếp"
+tag: "HOLIDAYS · UNIT 59"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 59: The bank and post office. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit fifty-nine: The bank and post office. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 59: ngân hàng và bưu điện. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 31 words from the book. You hear each word twice, and then an example sentence twice. Then 16 more useful words, and 32 useful sentences for conversation.", "say": "There are three parts. First, thirty-one words from the book. You hear each word twice, and then an example sentence twice. Then sixteen more useful words, and thirty-two useful sentences for conversation.", "vi": "Ba phần: 31 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 16 từ thêm, 32 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "cash machine, ATM", "vi": "máy rút tiền", "ex": "Can I use this card in this cash machine?", "w": ["cash machine", "machine", "ATM"]}
+      - {"n": 2, "answer": "change … into", "vi": "đổi … sang", "ex": "Where can I change dollars into euros?", "w": ["change", "into"]}
+      - {"n": 3, "answer": "bureau de change", "vi": "quầy đổi tiền", "ex": "Is there a bureau de change near here?", "w": ["bureau de change"]}
+      - {"n": 4, "answer": "currency", "vi": "tiền tệ", "ex": "Which currency do I need for Argentina?", "w": ["currency"]}
+      - {"n": 5, "answer": "exchange rate", "vi": "tỉ giá", "ex": "What's the exchange rate for the euro?", "w": ["exchange rate"]}
+      - {"n": 6, "answer": "sign", "vi": "ký tên", "ex": "Where do I sign this?", "w": ["sign"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. cash machine, ATM. cash machine, ATM. Can I use this card in this cash machine? Can I use this card in this cash machine?", "say": "One. cash machine, ay tee em. cash machine, ay tee em. Can I use this card in this cash machine? Can I use this card in this cash machine?", "focus": 0}
+      - {"emma": "Two. change … into. change … into. Where can I change dollars into euros? Where can I change dollars into euros?", "say": "Two. change into. change into. Where can I change dollars into euros? Where can I change dollars into euros?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. bureau de change. bureau de change. Is there a bureau de change near here? Is there a bureau de change near here?", "say": "Three. byoo-roh duh shonj. byoo-roh duh shonj. Is there a byoo-roh duh shonj near here? Is there a byoo-roh duh shonj near here?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. currency. currency. Which currency do I need for Argentina? Which currency do I need for Argentina?", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. exchange rate. exchange rate. What's the exchange rate for the euro? What's the exchange rate for the euro?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. sign. sign. Where do I sign this? Where do I sign this?", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "bottom", "vi": "phía dưới cùng", "ex": "Sign the form at the bottom.", "w": ["bottom"]}
+      - {"n": 8, "answer": "commission", "vi": "phí giao dịch", "ex": "What commission do you charge?", "w": ["commission"]}
+      - {"n": 9, "answer": "charge", "vi": "tính phí", "ex": "We charge one per cent.", "w": ["charge"]}
+      - {"n": 10, "answer": "per cent", "vi": "phần trăm", "ex": "The bank charges two per cent.", "w": ["per cent"]}
+      - {"n": 11, "answer": "traveller's cheque", "vi": "séc du lịch", "ex": "Not many people use traveller's cheques now.", "w": ["traveller's cheque"]}
+      - {"n": 12, "answer": "send", "vi": "gửi", "ex": "I want to send a letter to a friend.", "w": ["send"]}
+    lines:
+      - {"emma": "Seven. bottom. bottom. Sign the form at the bottom. Sign the form at the bottom.", "focus": 0}
+      - {"emma": "Eight. commission. commission. What commission do you charge? What commission do you charge?", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. charge. charge. We charge one per cent. We charge one per cent.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. per cent. per cent. The bank charges two per cent. The bank charges two per cent.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. traveller's cheque. traveller's cheque. Not many people use traveller's cheques now. Not many people use traveller's cheques now.", "say": "Eleven. traveller's cheque. traveller's cheque. Not many people yooz traveller's cheques now. Not many people yooz traveller's cheques now.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. send. send. I want to send a letter to a friend. I want to send a letter to a friend.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "letter", "vi": "lá thư", "ex": "I wrote a letter to my grandmother.", "w": ["letter"]}
+      - {"n": 14, "answer": "write", "vi": "viết", "ex": "Write the address on the envelope.", "w": ["write"]}
+      - {"n": 15, "answer": "address", "vi": "địa chỉ", "ex": "What's your address?", "w": ["address"]}
+      - {"n": 16, "answer": "postcode", "vi": "mã bưu chính", "ex": "Don't forget the postcode.", "w": ["postcode"]}
+      - {"n": 17, "answer": "envelope", "vi": "phong bì", "ex": "I need an envelope and a stamp.", "w": ["envelope"]}
+      - {"n": 18, "answer": "stamp", "vi": "tem", "ex": "Put a stamp on the envelope.", "w": ["stamp"]}
+    lines:
+      - {"emma": "Thirteen. letter. letter. I wrote a letter to my grandmother. I wrote a letter to my grandmother.", "focus": 0}
+      - {"emma": "Fourteen. write. write. Write the address on the envelope. Write the address on the envelope.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. address. address. What's your address? What's your address?", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. postcode. postcode. Don't forget the postcode. Don't forget the postcode.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. envelope. envelope. I need an envelope and a stamp. I need an envelope and a stamp.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. stamp. stamp. Put a stamp on the envelope. Put a stamp on the envelope.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "put", "vi": "đặt, để", "ex": "Put it on the scales, please.", "w": ["put"]}
+      - {"n": 20, "answer": "post", "vi": "gửi thư, bỏ thư", "ex": "Can you post this letter for me?", "w": ["post"]}
+      - {"n": 21, "answer": "letter box", "vi": "hòm thư", "ex": "Is there a letter box near here?", "w": ["letter box", "box"]}
+      - {"n": 22, "answer": "postbox", "vi": "hòm thư", "ex": "There's a postbox outside the shop.", "w": ["postbox"]}
+      - {"n": 23, "answer": "postman, postwoman", "vi": "người đưa thư", "ex": "The postman comes at ten o'clock.", "w": ["postman", "postwoman"]}
+      - {"n": 24, "answer": "deliver", "vi": "phát, giao", "ex": "The postwoman delivers the letters.", "w": ["deliver"]}
+    lines:
+      - {"emma": "Nineteen. put. put. Put it on the scales, please. Put it on the scales, please.", "focus": 0}
+      - {"emma": "Twenty. post. post. Can you post this letter for me? Can you post this letter for me?", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. letter box. letter box. Is there a letter box near here? Is there a letter box near here?", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. postbox. postbox. There's a postbox outside the shop. There's a postbox outside the shop.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. postman, postwoman. postman, postwoman. The postman comes at ten o'clock. The postman comes at ten o'clock.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. deliver. deliver. The postwoman delivers the letters. The postwoman delivers the letters.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–28)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "parcel", "vi": "bưu kiện", "ex": "I want to send this parcel to Germany.", "w": ["parcel"]}
+      - {"n": 26, "answer": "post office", "vi": "bưu điện", "ex": "You take it to the post office.", "w": ["post office", "office"]}
+      - {"n": 27, "answer": "How much …?", "vi": "bao nhiêu tiền", "ex": "How much is this parcel to Germany?", "w": ["how much", "much"]}
+      - {"n": 28, "answer": "please", "vi": "làm ơn", "ex": "Two stamps, please.", "w": ["please"]}
+    lines:
+      - {"emma": "Twenty-five. parcel. parcel. I want to send this parcel to Germany. I want to send this parcel to Germany.", "focus": 0}
+      - {"emma": "Twenty-six. post office. post office. You take it to the post office. You take it to the post office.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. How much …?. How much …?. How much is this parcel to Germany? How much is this parcel to Germany?", "say": "Twenty-seven. How much. How much. How much is this parcel to Germany? How much is this parcel to Germany?", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. please. please. Two stamps, please. Two stamps, please.", "focus": 3, "reveal": [27]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [28]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (29–31)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 29, "answer": "scales", "vi": "cái cân", "ex": "Put the parcel on the scales.", "w": ["scales"]}
+      - {"n": 30, "answer": "Can I have…?", "vi": "cho tôi xin (một thứ gì)", "ex": "Can I have two stamps for postcards?", "w": ["can"]}
+      - {"n": 31, "answer": "postcard", "vi": "bưu thiếp", "ex": "I sent a postcard from Ha Noi.", "w": ["postcard"]}
+    lines:
+      - {"emma": "Twenty-nine. scales. scales. Put the parcel on the scales. Put the parcel on the scales.", "focus": 0}
+      - {"emma": "Thirty. Can I have…?. Can I have…?. Can I have two stamps for postcards? Can I have two stamps for postcards?", "say": "Thirty. Can I have. Can I have. Can I have two stamps for postcards? Can I have two stamps for postcards?", "focus": 1, "reveal": [29]}
+      - {"emma": "Thirty-one. postcard. postcard. I sent a postcard from Ha Noi. I sent a postcard from Ha Noi.", "focus": 2, "reveal": [30]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [31]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "bank account", "vi": "tài khoản ngân hàng", "ex": "I opened a bank account last week."}
+      - {"n": 33, "answer": "PIN", "vi": "mã PIN", "ex": "Never tell anyone your PIN."}
+      - {"n": 34, "answer": "receipt", "vi": "biên lai, hóa đơn", "ex": "Can I have a receipt, please?"}
+      - {"n": 35, "answer": "coin", "vi": "đồng xu", "ex": "I've got some coins in my pocket."}
+      - {"n": 36, "answer": "note", "vi": "tờ tiền giấy", "ex": "Have you got a fifty thousand dong note?"}
+      - {"n": 37, "answer": "cash", "vi": "tiền mặt", "ex": "Can I pay in cash?"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty-two. bank account. bank account. I opened a bank account last week. I opened a bank account last week.", "focus": 0}
+      - {"tom": "Thirty-three. PIN. PIN. Never tell anyone your PIN. Never tell anyone your PIN.", "say": "Thirty-three. pin. pin. Never tell anyone your pin. Never tell anyone your pin.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. receipt. receipt. Can I have a receipt, please? Can I have a receipt, please?", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. coin. coin. I've got some coins in my pocket. I've got some coins in my pocket.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. note. note. Have you got a fifty thousand dong note? Have you got a fifty thousand dong note?", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. cash. cash. Can I pay in cash? Can I pay in cash?", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "credit card", "vi": "thẻ tín dụng", "ex": "We take all credit cards."}
+      - {"n": 39, "answer": "withdraw", "vi": "rút (tiền)", "ex": "I withdrew some money from the cash machine."}
+      - {"n": 40, "answer": "transfer", "vi": "chuyển khoản", "ex": "I'll transfer the money tomorrow."}
+      - {"n": 41, "answer": "form", "vi": "mẫu đơn", "ex": "Please fill in this form."}
+      - {"n": 42, "answer": "signature", "vi": "chữ ký", "ex": "I need your signature here."}
+      - {"n": 43, "answer": "airmail", "vi": "thư gửi đường hàng không", "ex": "Send it by airmail; it's faster."}
+    lines:
+      - {"tom": "Thirty-eight. credit card. credit card. We take all credit cards. We take all credit cards.", "focus": 0}
+      - {"tom": "Thirty-nine. withdraw. withdraw. I withdrew some money from the cash machine. I withdrew some money from the cash machine.", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. transfer. transfer. I'll transfer the money tomorrow. I'll transfer the money tomorrow.", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. form. form. Please fill in this form. Please fill in this form.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. signature. signature. I need your signature here. I need your signature here.", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. airmail. airmail. Send it by airmail; it's faster. Send it by airmail; it's faster.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (44–47)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 44, "answer": "fragile", "vi": "dễ vỡ", "ex": "Write fragile on the parcel."}
+      - {"n": 45, "answer": "queue", "vi": "hàng người xếp", "ex": "There was a long queue at the post office."}
+      - {"n": 46, "answer": "savings", "vi": "tiền tiết kiệm", "ex": "I keep my savings in the bank."}
+      - {"n": 47, "answer": "delivery", "vi": "sự giao hàng", "ex": "Delivery takes three days."}
+    lines:
+      - {"tom": "Forty-four. fragile. fragile. Write fragile on the parcel. Write fragile on the parcel.", "focus": 0}
+      - {"tom": "Forty-five. queue. queue. There was a long queue at the post office. There was a long queue at the post office.", "focus": 1, "reveal": [44]}
+      - {"tom": "Forty-six. savings. savings. I keep my savings in the bank. I keep my savings in the bank.", "focus": 2, "reveal": [45]}
+      - {"tom": "Forty-seven. delivery. delivery. Delivery takes three days. Delivery takes three days.", "focus": 3, "reveal": [46]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [47]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (48–53)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 48, "answer": "I'd like to change some money, please.", "vi": "Tôi muốn đổi ít tiền."}
+      - {"n": 49, "answer": "Which currency would you like?", "vi": "Chị muốn đổi loại tiền nào?"}
+      - {"n": 50, "answer": "What's the exchange rate today?", "vi": "Tỉ giá hôm nay bao nhiêu?"}
+      - {"n": 51, "answer": "Do you charge commission?", "vi": "Có tính phí không?"}
+      - {"n": 52, "answer": "Yes, two per cent.", "vi": "Có, hai phần trăm."}
+      - {"n": 53, "answer": "Can I see your passport, please?", "vi": "Cho tôi xem hộ chiếu."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-eight. I'd like to change some money, please. I'd like to change some money, please.", "focus": 0}
+      - {"tom": "Forty-nine. Which currency would you like? Which currency would you like?", "focus": 1, "reveal": [48]}
+      - {"emma": "Fifty. What's the exchange rate today? What's the exchange rate today?", "focus": 2, "reveal": [49]}
+      - {"emma": "Fifty-one. Do you charge commission? Do you charge commission?", "focus": 3, "reveal": [50]}
+      - {"tom": "Fifty-two. Yes, two per cent. Yes, two per cent.", "focus": 4, "reveal": [51]}
+      - {"tom": "Fifty-three. Can I see your passport, please? Can I see your passport, please?", "focus": 5, "reveal": [52]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [53]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (54–59)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 54, "answer": "Please sign here, at the bottom.", "vi": "Xin ký ở đây, phía dưới."}
+      - {"n": 55, "answer": "Is there a cash machine near here?", "vi": "Gần đây có cây ATM không?"}
+      - {"n": 56, "answer": "Yes, outside the supermarket.", "vi": "Có, bên ngoài siêu thị."}
+      - {"n": 57, "answer": "The machine has taken my card!", "vi": "Cái máy nuốt thẻ của tôi rồi!"}
+      - {"n": 58, "answer": "I've lost my bank card.", "vi": "Tôi bị mất thẻ ngân hàng."}
+      - {"n": 59, "answer": "Do you take cards?", "vi": "Ở đây có nhận thẻ không?"}
+    lines:
+      - {"tom": "Fifty-four. Please sign here, at the bottom. Please sign here, at the bottom.", "focus": 0}
+      - {"tom": "Fifty-five. Is there a cash machine near here? Is there a cash machine near here?", "focus": 1, "reveal": [54]}
+      - {"emma": "Fifty-six. Yes, outside the supermarket. Yes, outside the supermarket.", "focus": 2, "reveal": [55]}
+      - {"emma": "Fifty-seven. The machine has taken my card! The machine has taken my card!", "focus": 3, "reveal": [56]}
+      - {"tom": "Fifty-eight. I've lost my bank card. I've lost my bank card.", "focus": 4, "reveal": [57]}
+      - {"emma": "Fifty-nine. Do you take cards? Do you take cards?", "focus": 5, "reveal": [58]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [59]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (60–65)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 60, "answer": "Sorry, cash only.", "vi": "Xin lỗi, chỉ nhận tiền mặt."}
+      - {"n": 61, "answer": "How much is a stamp for a postcard to England?", "vi": "Tem gửi bưu thiếp sang Anh bao nhiêu?"}
+      - {"n": 62, "answer": "Fifteen thousand dong.", "vi": "Mười lăm nghìn đồng."}
+      - {"n": 63, "answer": "I'd like to send this parcel to Australia.", "vi": "Tôi muốn gửi bưu kiện này sang Úc."}
+      - {"n": 64, "answer": "Put it on the scales, please.", "vi": "Đặt lên cân giúp tôi."}
+      - {"n": 65, "answer": "How long will it take?", "vi": "Mất bao lâu?"}
+    lines:
+      - {"tom": "Sixty. Sorry, cash only. Sorry, cash only.", "focus": 0}
+      - {"emma": "Sixty-one. How much is a stamp for a postcard to England? How much is a stamp for a postcard to England?", "focus": 1, "reveal": [60]}
+      - {"tom": "Sixty-two. Fifteen thousand dong. Fifteen thousand dong.", "focus": 2, "reveal": [61]}
+      - {"tom": "Sixty-three. I'd like to send this parcel to Australia. I'd like to send this parcel to Australia.", "focus": 3, "reveal": [62]}
+      - {"emma": "Sixty-four. Put it on the scales, please. Put it on the scales, please.", "focus": 4, "reveal": [63]}
+      - {"tom": "Sixty-five. How long will it take? How long will it take?", "focus": 5, "reveal": [64]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [65]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (66–71)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 66, "answer": "About a week.", "vi": "Khoảng một tuần."}
+      - {"n": 67, "answer": "Where can I post this letter?", "vi": "Tôi bỏ thư này ở đâu?"}
+      - {"n": 68, "answer": "There's a postbox on the corner.", "vi": "Có một hòm thư ở góc phố."}
+      - {"n": 69, "answer": "Don't forget the postcode!", "vi": "Đừng quên mã bưu chính!"}
+      - {"n": 70, "answer": "Has the postman been?", "vi": "Người đưa thư đến chưa?"}
+      - {"n": 71, "answer": "Yes, there's a parcel for you.", "vi": "Rồi, có một bưu kiện cho bạn."}
+    lines:
+      - {"emma": "Sixty-six. About a week. About a week.", "focus": 0}
+      - {"emma": "Sixty-seven. Where can I post this letter? Where can I post this letter?", "focus": 1, "reveal": [66]}
+      - {"tom": "Sixty-eight. There's a postbox on the corner. There's a postbox on the corner.", "focus": 2, "reveal": [67]}
+      - {"tom": "Sixty-nine. Don't forget the postcode! Don't forget the postcode!", "focus": 3, "reveal": [68]}
+      - {"emma": "Seventy. Has the postman been? Has the postman been?", "focus": 4, "reveal": [69]}
+      - {"tom": "Seventy-one. Yes, there's a parcel for you. Yes, there's a parcel for you.", "focus": 5, "reveal": [70]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [71]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (72–75)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 72, "answer": "Can I have a receipt, please?", "vi": "Cho tôi xin biên lai."}
+      - {"n": 73, "answer": "Here you are.", "vi": "Đây ạ."}
+      - {"n": 74, "answer": "Can I have three stamps, please?", "vi": "Cho tôi ba con tem."}
+      - {"n": 75, "answer": "I sent my grandmother a birthday card.", "vi": "Mình gửi thiệp sinh nhật cho bà."}
+    lines:
+      - {"emma": "Seventy-two. Can I have a receipt, please? Can I have a receipt, please?", "focus": 0}
+      - {"tom": "Seventy-three. Here you are. Here you are.", "focus": 1, "reveal": [72]}
+      - {"tom": "Seventy-four. Can I have three stamps, please? Can I have three stamps, please?", "focus": 2, "reveal": [73]}
+      - {"emma": "Seventy-five. I sent my grandmother a birthday card. I sent my grandmother a birthday card.", "focus": 3, "reveal": [74]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [75]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (76–79)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 76, "answer": "Fill in this form, please.", "vi": "Xin điền vào mẫu đơn này."}
+      - {"n": 77, "answer": "Have you got a pen?", "vi": "Bạn có bút không?"}
+      - {"n": 78, "answer": "What time does the bank open?", "vi": "Ngân hàng mấy giờ mở cửa?"}
+      - {"n": 79, "answer": "At eight o'clock, Monday to Friday.", "vi": "Tám giờ, từ thứ Hai đến thứ Sáu."}
+    lines:
+      - {"tom": "Seventy-six. Fill in this form, please. Fill in this form, please.", "focus": 0}
+      - {"emma": "Seventy-seven. Have you got a pen? Have you got a pen?", "focus": 1, "reveal": [76]}
+      - {"tom": "Seventy-eight. What time does the bank open? What time does the bank open?", "focus": 2, "reveal": [77]}
+      - {"emma": "Seventy-nine. At eight o'clock, Monday to Friday. At eight o'clock, Monday to Friday.", "focus": 3, "reveal": [78]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [79]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in the next module.", "say": "Well done! See you in the next module.", "vi": "Giỏi lắm! Hẹn gặp ở module tiếp theo."}
+
