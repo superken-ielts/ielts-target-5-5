@@ -1,0 +1,310 @@
+# Video nghe – viết (dictation) Unit 62 · Asking for information — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U62-asking-information-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U62 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 62 có 25 mục: how long phủ long, how often phủ often, how far phủ far, how many phủ many (many sách in
+# 26, 61 — xếp vào Unit 62 theo trang thật, file 09 mục 3.3); belong đọc trong belong to, worth trong worth seeing, kind trong
+# what kind of, like trong What's he like?, wrong trong What's wrong with…? Phần 1 thêm năm cụm trên trang sách.
+id: U62-asking-information-dictation
+activity: U62-words
+title: "Unit 62 · Asking for information"
+subtitle: "Dictation · listen and write: asking for information"
+title_vi: "Nghe – viết 10 phút: hỏi thông tin — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 62"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 62: Asking for information. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-two: Asking for information. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 62: hỏi thông tin. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 25 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 36 useful sentences for conversation.", "say": "There are three parts. First, twenty-five words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-six useful sentences for conversation.", "vi": "Ba phần: 25 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 36 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "who", "vi": "ai", "ex": "Who do you live with?", "w": ["who"]}
+      - {"n": 2, "answer": "whose", "vi": "của ai", "ex": "Whose bag is this?", "w": ["whose"]}
+      - {"n": 3, "answer": "belong to", "vi": "thuộc về", "ex": "Who does this bag belong to?", "w": ["belong"]}
+      - {"n": 4, "answer": "which", "vi": "cái nào", "ex": "There are two rooms. Which do you prefer?", "w": ["which"]}
+      - {"n": 5, "answer": "why", "vi": "tại sao", "ex": "Why are you learning Spanish?", "w": ["why"]}
+      - {"n": 6, "answer": "where", "vi": "ở đâu", "ex": "Where do you live?", "w": ["where"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. who. who. Who do you live with? Who do you live with?", "focus": 0}
+      - {"emma": "Two. whose. whose. Whose bag is this? Whose bag is this?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. belong to. belong to. Who does this bag belong to? Who does this bag belong to?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. which. which. There are two rooms. Which do you prefer? There are two rooms. Which do you prefer?", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. why. why. Why are you learning Spanish? Why are you learning Spanish?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. where. where. Where do you live? Where do you live?", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "when", "vi": "khi nào, lúc mấy giờ", "ex": "When does the museum open?", "w": ["when"]}
+      - {"n": 8, "answer": "what kind of", "vi": "loại … nào", "ex": "What kind of music do you like?", "w": ["kind"]}
+      - {"n": 9, "answer": "What's he like?", "vi": "anh ấy là người thế nào?", "ex": "What's your new teacher like?", "w": ["like"]}
+      - {"n": 10, "answer": "What's wrong with …?", "vi": "… có vấn đề gì?", "ex": "What's wrong with your phone?", "w": ["wrong"]}
+      - {"n": 11, "answer": "How about you?", "vi": "còn bạn thì sao?", "ex": "I love pizza. How about you?", "w": ["How about you?"]}
+      - {"n": 12, "answer": "how long", "vi": "bao lâu", "ex": "How long have you known him?", "w": ["how long", "long"]}
+    lines:
+      - {"emma": "Seven. when. when. When does the museum open? When does the museum open?", "focus": 0}
+      - {"emma": "Eight. what kind of. what kind of. What kind of music do you like? What kind of music do you like?", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. What's he like?. What's he like?. What's your new teacher like? What's your new teacher like?", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. What's wrong with …?. What's wrong with …?. What's wrong with your phone? What's wrong with your phone?", "say": "Ten. What's wrong with. What's wrong with. What's wrong with your phone? What's wrong with your phone?", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. How about you?. How about you?. I love pizza. How about you? I love pizza. How about you?", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. how long. how long. How long have you known him? How long have you known him?", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "how often", "vi": "bao lâu một lần", "ex": "How often are the classes?", "w": ["how often", "often"]}
+      - {"n": 14, "answer": "how far", "vi": "bao xa", "ex": "How far is it to the river?", "w": ["how far", "far"]}
+      - {"n": 15, "answer": "how many", "vi": "bao nhiêu (đếm được)", "ex": "How many places can we visit?", "w": ["how many", "many"]}
+      - {"n": 16, "answer": "recommend", "vi": "giới thiệu, khuyên", "ex": "Which restaurant do you recommend?", "w": ["recommend"]}
+      - {"n": 17, "answer": "worth seeing", "vi": "đáng xem", "ex": "Is the castle worth seeing?", "w": ["worth"]}
+      - {"n": 18, "answer": "the nearest", "vi": "gần nhất", "ex": "Where's the nearest bank?", "w": ["nearest"]}
+    lines:
+      - {"emma": "Thirteen. how often. how often. How often are the classes? How often are the classes?", "focus": 0}
+      - {"emma": "Fourteen. how far. how far. How far is it to the river? How far is it to the river?", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. how many. how many. How many places can we visit? How many places can we visit?", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. recommend. recommend. Which restaurant do you recommend? Which restaurant do you recommend?", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. worth seeing. worth seeing. Is the castle worth seeing? Is the castle worth seeing?", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. the nearest. the nearest. Where's the nearest bank? Where's the nearest bank?", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "open", "vi": "mở cửa", "ex": "The shop opens at eight.", "w": ["open"]}
+      - {"n": 20, "answer": "close, shut", "vi": "đóng cửa", "ex": "What time does the museum close?", "w": ["close", "shut"]}
+      - {"n": 21, "answer": "What does he do?", "vi": "anh ấy làm nghề gì?", "ex": "What does your father do?"}
+      - {"n": 22, "answer": "twice a week", "vi": "một tuần hai lần", "ex": "The classes are twice a week."}
+    lines:
+      - {"emma": "Nineteen. open. open. The shop opens at eight. The shop opens at eight.", "focus": 0}
+      - {"emma": "Twenty. close, shut. close, shut. What time does the museum close? What time does the museum close?", "say": "Twenty. cloze, shut. cloze, shut. What time does the museum cloze? What time does the museum cloze?", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. What does he do?. What does he do?. What does your father do? What does your father do?", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. twice a week. twice a week. The classes are twice a week. The classes are twice a week.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–25)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "What's the problem with …?", "vi": "… có vấn đề gì?", "ex": "What's the problem with England?"}
+      - {"n": 24, "answer": "a good idea", "vi": "ý hay", "ex": "I think it's a good idea."}
+      - {"n": 25, "answer": "possibilities", "vi": "khả năng, lựa chọn", "ex": "There are only two possibilities."}
+    lines:
+      - {"emma": "Twenty-three. What's the problem with …?. What's the problem with …?. What's the problem with England? What's the problem with England?", "say": "Twenty-three. What's the problem with. What's the problem with. What's the problem with England? What's the problem with England?", "focus": 0}
+      - {"emma": "Twenty-four. a good idea. a good idea. I think it's a good idea. I think it's a good idea.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. possibilities. possibilities. There are only two possibilities. There are only two possibilities.", "focus": 2, "reveal": [24]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [25]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (26–31)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 26, "answer": "information", "vi": "thông tin", "ex": "Can I have some information about the tours?"}
+      - {"n": 27, "answer": "distance", "vi": "khoảng cách", "ex": "What's the distance to the airport?"}
+      - {"n": 28, "answer": "entrance", "vi": "lối vào", "ex": "Meet me at the main entrance."}
+      - {"n": 29, "answer": "exit", "vi": "lối ra", "ex": "Where's the exit?"}
+      - {"n": 30, "answer": "timetable", "vi": "lịch giờ", "ex": "Can I have a bus timetable, please?"}
+      - {"n": 31, "answer": "local", "vi": "người địa phương", "ex": "Ask a local for the best restaurants."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-six. information. information. Can I have some information about the tours? Can I have some information about the tours?", "focus": 0}
+      - {"tom": "Twenty-seven. distance. distance. What's the distance to the airport? What's the distance to the airport?", "focus": 1, "reveal": [26]}
+      - {"tom": "Twenty-eight. entrance. entrance. Meet me at the main entrance. Meet me at the main entrance.", "focus": 2, "reveal": [27]}
+      - {"tom": "Twenty-nine. exit. exit. Where's the exit? Where's the exit?", "focus": 3, "reveal": [28]}
+      - {"tom": "Thirty. timetable. timetable. Can I have a bus timetable, please? Can I have a bus timetable, please?", "focus": 4, "reveal": [29]}
+      - {"tom": "Thirty-one. local. local. Ask a local for the best restaurants. Ask a local for the best restaurants.", "focus": 5, "reveal": [30]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [31]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "directions", "vi": "chỉ đường", "ex": "Can you give me directions to the station?"}
+      - {"n": 33, "answer": "visitor", "vi": "du khách", "ex": "The museum has lots of visitors."}
+      - {"n": 34, "answer": "nationality", "vi": "quốc tịch", "ex": "What's your nationality?"}
+      - {"n": 35, "answer": "cost", "vi": "giá, tốn", "ex": "How much does the tour cost?"}
+      - {"n": 36, "answer": "free", "vi": "miễn phí", "ex": "Entrance is free on Sundays."}
+      - {"n": 37, "answer": "souvenir shop", "vi": "cửa hàng quà lưu niệm", "ex": "Is there a souvenir shop in the museum?"}
+    lines:
+      - {"tom": "Thirty-two. directions. directions. Can you give me directions to the station? Can you give me directions to the station?", "focus": 0}
+      - {"tom": "Thirty-three. visitor. visitor. The museum has lots of visitors. The museum has lots of visitors.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. nationality. nationality. What's your nationality? What's your nationality?", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. cost. cost. How much does the tour cost? How much does the tour cost?", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. free. free. Entrance is free on Sundays. Entrance is free on Sundays.", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. souvenir shop. souvenir shop. Is there a souvenir shop in the museum? Is there a souvenir shop in the museum?", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "opening times", "vi": "giờ mở cửa", "ex": "What are the opening times?"}
+      - {"n": 39, "answer": "closed", "vi": "đóng cửa (đang)", "ex": "The museum is closed on Mondays."}
+      - {"n": 40, "answer": "lost property", "vi": "đồ thất lạc", "ex": "Ask at the lost property office."}
+      - {"n": 41, "answer": "landmark", "vi": "địa danh", "ex": "The old post office is a famous landmark."}
+      - {"n": 42, "answer": "information desk", "vi": "quầy thông tin", "ex": "Ask at the information desk."}
+      - {"n": 43, "answer": "leaflet", "vi": "tờ rơi", "ex": "Take a leaflet about the castle."}
+    lines:
+      - {"tom": "Thirty-eight. opening times. opening times. What are the opening times? What are the opening times?", "focus": 0}
+      - {"tom": "Thirty-nine. closed. closed. The museum is closed on Mondays. The museum is closed on Mondays.", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. lost property. lost property. Ask at the lost property office. Ask at the lost property office.", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. landmark. landmark. The old post office is a famous landmark. The old post office is a famous landmark.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. information desk. information desk. Ask at the information desk. Ask at the information desk.", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. leaflet. leaflet. Take a leaflet about the castle. Take a leaflet about the castle.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (44–49)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 44, "answer": "Excuse me, can I ask you a question?", "vi": "Xin lỗi, tôi hỏi một câu được không?"}
+      - {"n": 45, "answer": "Of course. What would you like to know?", "vi": "Dĩ nhiên. Chị muốn biết gì?"}
+      - {"n": 46, "answer": "Where's the nearest bus stop?", "vi": "Trạm xe buýt gần nhất ở đâu?"}
+      - {"n": 47, "answer": "It's just over there, on the corner.", "vi": "Ngay đằng kia, ở góc đường."}
+      - {"n": 48, "answer": "How far is it to the beach?", "vi": "Ra biển bao xa?"}
+      - {"n": 49, "answer": "About ten minutes on foot.", "vi": "Khoảng mười phút đi bộ."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-four. Excuse me, can I ask you a question? Excuse me, can I ask you a question?", "focus": 0}
+      - {"tom": "Forty-five. Of course. What would you like to know? Of course. What would you like to know?", "focus": 1, "reveal": [44]}
+      - {"tom": "Forty-six. Where's the nearest bus stop? Where's the nearest bus stop?", "focus": 2, "reveal": [45]}
+      - {"emma": "Forty-seven. It's just over there, on the corner. It's just over there, on the corner.", "focus": 3, "reveal": [46]}
+      - {"emma": "Forty-eight. How far is it to the beach? How far is it to the beach?", "focus": 4, "reveal": [47]}
+      - {"tom": "Forty-nine. About ten minutes on foot. About ten minutes on foot.", "focus": 5, "reveal": [48]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [49]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (50–55)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 50, "answer": "What time does the museum open?", "vi": "Bảo tàng mấy giờ mở cửa?"}
+      - {"n": 51, "answer": "At nine, and it closes at five.", "vi": "Chín giờ, và đóng cửa lúc năm giờ."}
+      - {"n": 52, "answer": "Is the night market worth seeing?", "vi": "Chợ đêm có đáng xem không?"}
+      - {"n": 53, "answer": "Yes, it's great. You should go.", "vi": "Có, hay lắm. Bạn nên đi."}
+      - {"n": 54, "answer": "Which bus goes to the airport?", "vi": "Xe buýt nào ra sân bay?"}
+      - {"n": 55, "answer": "The number 109.", "vi": "Xe số 109."}
+    lines:
+      - {"tom": "Fifty. What time does the museum open? What time does the museum open?", "focus": 0}
+      - {"emma": "Fifty-one. At nine, and it closes at five. At nine, and it closes at five.", "say": "Fifty-one. At nine, and it clozes at five. At nine, and it clozes at five.", "focus": 1, "reveal": [50]}
+      - {"emma": "Fifty-two. Is the night market worth seeing? Is the night market worth seeing?", "focus": 2, "reveal": [51]}
+      - {"tom": "Fifty-three. Yes, it's great. You should go. Yes, it's great. You should go.", "focus": 3, "reveal": [52]}
+      - {"tom": "Fifty-four. Which bus goes to the airport? Which bus goes to the airport?", "focus": 4, "reveal": [53]}
+      - {"emma": "Fifty-five. The number 109. The number 109.", "say": "Fifty-five. The number one oh nine. The number one oh nine.", "focus": 5, "reveal": [54]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [55]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (56–61)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 56, "answer": "How long does it take?", "vi": "Mất bao lâu?"}
+      - {"n": 57, "answer": "About forty minutes.", "vi": "Khoảng bốn mươi phút."}
+      - {"n": 58, "answer": "Whose umbrella is this?", "vi": "Cái ô này của ai?"}
+      - {"n": 59, "answer": "It's mine. Thanks!", "vi": "Của mình. Cảm ơn nhé!"}
+      - {"n": 60, "answer": "What's your new flat like?", "vi": "Căn hộ mới của bạn thế nào?"}
+      - {"n": 61, "answer": "It's small, but it's very quiet.", "vi": "Nhỏ, nhưng rất yên tĩnh."}
+    lines:
+      - {"emma": "Fifty-six. How long does it take? How long does it take?", "focus": 0}
+      - {"tom": "Fifty-seven. About forty minutes. About forty minutes.", "focus": 1, "reveal": [56]}
+      - {"tom": "Fifty-eight. Whose umbrella is this? Whose umbrella is this?", "focus": 2, "reveal": [57]}
+      - {"emma": "Fifty-nine. It's mine. Thanks! It's mine. Thanks!", "focus": 3, "reveal": [58]}
+      - {"emma": "Sixty. What's your new flat like? What's your new flat like?", "focus": 4, "reveal": [59]}
+      - {"tom": "Sixty-one. It's small, but it's very quiet. It's small, but it's very quiet.", "focus": 5, "reveal": [60]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [61]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (62–67)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 62, "answer": "How often do you go to the gym?", "vi": "Bạn đi tập gym bao lâu một lần?"}
+      - {"n": 63, "answer": "Twice a week, usually.", "vi": "Thường thì một tuần hai lần."}
+      - {"n": 64, "answer": "What kind of films do you like?", "vi": "Bạn thích loại phim nào?"}
+      - {"n": 65, "answer": "Science fiction, mostly.", "vi": "Chủ yếu là phim khoa học viễn tưởng."}
+      - {"n": 66, "answer": "Why are you learning English?", "vi": "Sao bạn học tiếng Anh?"}
+      - {"n": 67, "answer": "Because I want to study in Australia.", "vi": "Vì mình muốn đi du học Úc."}
+    lines:
+      - {"tom": "Sixty-two. How often do you go to the gym? How often do you go to the gym?", "focus": 0}
+      - {"emma": "Sixty-three. Twice a week, usually. Twice a week, usually.", "focus": 1, "reveal": [62]}
+      - {"emma": "Sixty-four. What kind of films do you like? What kind of films do you like?", "focus": 2, "reveal": [63]}
+      - {"tom": "Sixty-five. Science fiction, mostly. Science fiction, mostly.", "focus": 3, "reveal": [64]}
+      - {"emma": "Sixty-six. Why are you learning English? Why are you learning English?", "focus": 4, "reveal": [65]}
+      - {"tom": "Sixty-seven. Because I want to study in Australia. Because I want to study in Australia.", "focus": 5, "reveal": [66]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [67]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (68–73)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 68, "answer": "What's wrong with your bike?", "vi": "Xe đạp của bạn bị sao vậy?"}
+      - {"n": 69, "answer": "It's got a flat tyre.", "vi": "Bị xẹp lốp."}
+      - {"n": 70, "answer": "What do you recommend?", "vi": "Anh gợi ý món gì?"}
+      - {"n": 71, "answer": "The fish is very good here.", "vi": "Món cá ở đây rất ngon."}
+      - {"n": 72, "answer": "How many people live in your city?", "vi": "Thành phố của bạn có bao nhiêu người?"}
+      - {"n": 73, "answer": "About nine million.", "vi": "Khoảng chín triệu."}
+    lines:
+      - {"tom": "Sixty-eight. What's wrong with your bike? What's wrong with your bike?", "focus": 0}
+      - {"emma": "Sixty-nine. It's got a flat tyre. It's got a flat tyre.", "focus": 1, "reveal": [68]}
+      - {"tom": "Seventy. What do you recommend? What do you recommend?", "focus": 2, "reveal": [69]}
+      - {"emma": "Seventy-one. The fish is very good here. The fish is very good here.", "focus": 3, "reveal": [70]}
+      - {"emma": "Seventy-two. How many people live in your city? How many people live in your city?", "focus": 4, "reveal": [71]}
+      - {"tom": "Seventy-three. About nine million. About nine million.", "focus": 5, "reveal": [72]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [73]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (74–79)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 74, "answer": "Who's that girl over there?", "vi": "Cô gái đằng kia là ai vậy?"}
+      - {"n": 75, "answer": "That's my cousin. She's visiting from England.", "vi": "Em họ mình. Em ấy từ Anh sang chơi."}
+      - {"n": 76, "answer": "When is the next train?", "vi": "Chuyến tàu tiếp theo lúc mấy giờ?"}
+      - {"n": 77, "answer": "In twenty minutes.", "vi": "Hai mươi phút nữa."}
+      - {"n": 78, "answer": "How about a coffee?", "vi": "Đi cà phê nhé?"}
+      - {"n": 79, "answer": "Good idea! Where's the nearest café?", "vi": "Ý hay! Quán cà phê gần nhất ở đâu?"}
+    lines:
+      - {"tom": "Seventy-four. Who's that girl over there? Who's that girl over there?", "focus": 0}
+      - {"emma": "Seventy-five. That's my cousin. She's visiting from England. That's my cousin. She's visiting from England.", "focus": 1, "reveal": [74]}
+      - {"emma": "Seventy-six. When is the next train? When is the next train?", "focus": 2, "reveal": [75]}
+      - {"tom": "Seventy-seven. In twenty minutes. In twenty minutes.", "focus": 3, "reveal": [76]}
+      - {"emma": "Seventy-eight. How about a coffee? How about a coffee?", "focus": 4, "reveal": [77]}
+      - {"tom": "Seventy-nine. Good idea! Where's the nearest café? Good idea! Where's the nearest café?", "focus": 5, "reveal": [78]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [79]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 63.", "say": "Well done! See you in Unit sixty-three.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 63."}
+
