@@ -5,6 +5,77 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 43 — 29/11/2026: Oxford Word Skills Basic — module Holidays (Unit 54), 2 video
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 42 (`7986d4d`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit.
+
+### Yêu cầu
+
+Người học: "tiếp tục, xong tới đâu push tới đó". Module tiếp theo là Holidays (Unit 54–59, tr. 141–149). Như đợt 42, mỗi unit có
+hai video: bài giảng (file 09 mục 5) và nghe – viết (mục 5.9); xong unit nào thì đưa lên `main` unit đó (chạy đủ bốn bước kiểm thử
+trước mỗi lần).
+
+### Đã làm
+
+- **Word list Unit 54–59** (172 mục, 124 từ chưa có ở Unit 1–53) thêm vào `work/wordlist.json` (nay 1859 mục) ngay từ đầu đợt.
+  Soát khoảng hở giữa các dòng OCR (`gap_ocr.py`) và ảnh cắt các dòng khó đọc: không sót mục nào.
+- **Unit 54 Arranging a holiday** (unit thường, một trang, tr. 141, Answer key tr. 218): tám việc cần làm trước khi đi nước ngoài
+  (*book the flight / the accommodation*, *get a visa / travel insurance / foreign currency*, *pack*, *hire*) và *might* + động
+  từ. Bài 3 (Test yourself): Emma đọc nghĩa tiếng Việt, Tom nói cụm từ; phần tự viết danh sách thành cảnh Nói 1 (Tom: chuyến trao
+  đổi ở Úc, Emma: về Anh dịp Giáng sinh). Trang sách chỉ có ba bài nên thêm *might* hay *will*, *travel / trip / journey /
+  holiday*, đóng vai ở đại lý du lịch, ôn lỗi hay gặp, Nghe và viết, Part 1 "Travel and holidays". Nghe – viết: Word list có 19
+  mục nên phần 1 thêm năm cụm từ trên trang sách.
+
+| Unit | Video | Dài | Cảnh có hình | Bài trong sách |
+|---|---|---|---|---|
+| 54 Arranging a holiday | `U54-arranging-holiday` | 8:12 | 6 | 1–3 (bài 3: nói lại tám cụm từ, tự viết danh sách) |
+
+- **1 video nghe – viết** (9:31), sinh từ `work/dictation/units_54_59.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề, câu
+  giao tiếp khớp hồ sơ nhân vật; không `pause`.
+
+| Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
+|---|---|---|---|---|---|
+| 54 · Arranging a holiday | `U54-arranging-holiday-dictation` | 9:31 | 24 · 19 | 18 | 36 |
+
+Thử và sửa trong lúc làm:
+- **Unit một trang quá ngắn** (đợt 43, Unit 54): trang sách chỉ có danh sách, Spotlight, Glossary và ba bài; bản đầu ước 6:19.
+  Thêm ba cảnh có ích thay vì kéo dài lời giảng: phân biệt từ hay dùng lẫn (travel / trip / journey / holiday), đóng vai tình
+  huống General Training (đại lý du lịch), ôn lỗi hay gặp — còn ước 7:58. Glossary có tranh để chung một cảnh thì chữ nhỏ: tách
+  theo tranh.
+
+### File thêm, sửa
+
+| File | Thay đổi |
+|---|---|
+| `books/book_oxford_word_skills_basic/lessons/U54-arranging-holiday.yaml` (+ `.mp4`) | Video bài giảng Unit 54 |
+| `books/book_oxford_word_skills_basic/lessons/U54-arranging-holiday-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 54 |
+| `books/book_oxford_word_skills_basic/work/dictation/units_54_59.py` | Dữ liệu nghe – viết Unit 54 |
+| `books/book_oxford_word_skills_basic/work/wordlist.json` | Word list Unit 54–59 (172 mục) |
+| `agents/tests/test_lesson_video.py` | Đợt 43 trong mô tả test |
+| `tests/web/book.e2e.mjs` | Thẻ sách 108 video; Unit 1–54 mỗi unit hai nút |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 5.1, 5.6, 5.7, 5.8, 5.9, 6 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-78; đợt 43 ở P2-59 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 43 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 108 video (54 bài giảng, 54 nghe – viết) |
+| `cd agents && python -m pytest -q` | 150 passed, 5 skipped (5 test video tiếng Nhật cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 16 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 108 video, Unit 1–54 mỗi unit hai nút (bài giảng 7–10 phút, unit khó từ 10 phút; nghe – viết 9–10 phút) |
+| `python -m lesson_video check` / `phonemes` (2 kịch bản) | Hợp lệ, không còn ⚠ |
+| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U54 --level all` | Unit 54 "chưa hiện: 0" |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (2 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,42 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,04 giây (cuối video) |
+| Xem trước khung hình (`scenepick.py`, thư mục xem thử ngoài repo) và khung hình bản dựng | Khung đỏ đúng dòng, đúng ô; chữ trên hình đủ to; đáp án hiện đúng lúc; mỗi câu một chỗ trống |
+
+### Còn treo
+
+- Unit 55–59 chưa có video (P2-78): làm tiếp, xong unit nào đưa lên `main` unit đó.
+- Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
+
 ## Đợt 42 — 25–26/11/2026: Oxford Word Skills Basic — module Hobbies and interests (Unit 48–53), 12 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 41 (`3c69de9`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit; đã

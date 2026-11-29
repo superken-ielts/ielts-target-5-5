@@ -1,0 +1,403 @@
+# Video Oxford Word Skills Basic · Unit 54 — I can arrange a holiday (sách in tr. 141, Answer key tr. 218).
+# Khuôn: file 09 mục 5.2 (unit thường, 7–10 phút). Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời
+# `pause: 1.0`).
+# Bài trong sách: đủ 1–3. Bài 1, 2 theo Answer key tr. 218 (bài 2: đoạn văn tách theo chỗ trống, câu 4 nhận booked / arranged /
+# decided). Bài 3 (Test yourself): che danh sách — Emma đọc nghĩa tiếng Việt, Tom nói cụm từ; phần "write your own list" thành cảnh
+# Nói 1 (danh sách việc cần làm của Tom trước chuyến trao đổi ở Úc, của Emma trước khi về Anh dịp Giáng sinh).
+# Thêm ngoài sách: might hay will; travel / trip / journey / holiday; đóng vai ở đại lý du lịch (Tom là nhân viên, Emma là khách);
+# ôn tập lỗi hay gặp; Nghe và viết; Nói 2 (Part 1 "Travel and holidays").
+# Hình trong sách: danh sách việc cần làm trước khi đi nước ngoài (khung theo dòng), Spotlight might + verb, Glossary bốn cảnh (có tranh
+# hộ chiếu, va li) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom cần IELTS 5.5 để đi trao đổi ở Úc năm sau, đang để dành tiền, tháng
+# trước điền form chương trình trao đổi, form visa đầu tiên viết nhầm tên vào ô họ, lưu ảnh hộ chiếu trong điện thoại, chú là phi công;
+# Emma nhớ nhà nhất dịp Giáng sinh, lương đầu tiên dùng để đi Tây Ban Nha với Lucy. Mới: nếu đỗ, Tom phải xin visa du học, đặt vé máy bay,
+# có thể ở với một gia đình người Úc, mua bảo hiểm du lịch, đổi đô la Úc; chưa bao giờ ra nước ngoài, va li là của chị Hoa cho mượn;
+# Emma về Anh dịp Giáng sinh năm nay, đặt vé sớm vì tháng 12 vé đắt, mang cà phê Đà Lạt làm quà cho bố, không cần visa vào Anh nhưng
+# phải kiểm tra visa Việt Nam trước khi quay lại. Đóng vai: Emma đặt một tuần nghỉ ở Thái Lan vào tháng 4 (chỉ là bài đóng vai).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U54-arranging-holiday.yaml
+id: U54-arranging-holiday
+activity: U54-words
+title: "Unit 54 · Arranging a holiday"
+subtitle: "I can arrange a holiday"
+title_vi: "Chuẩn bị đi nghỉ: go abroad, book the flight / the accommodation, get a visa / travel insurance / foreign currency, pack, hire; might + verb"
+tag: "HOLIDAYS · UNIT 54"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 54: arranging a holiday. It's the first unit of a new module: holidays. Today: the things you do before you go abroad, and the word might."
+        say: "Welcome to Unit fifty-four: arranging a holiday. It's the first unit of a new module: holidays. Today: the things you do before you go abroad, and the word might."
+        vi: "Unit 54: chuẩn bị đi nghỉ — unit đầu của module Kỳ nghỉ."
+      - tom: "No countdown, as always. Pause the video whenever you want to answer."
+        vi: "Không đếm ngược: tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Trước khi đi nước ngoài"
+    heading: "Things you might do before you go abroad on holiday"
+    heading_vi: "tr. 141 — tám việc cần làm hoặc sắp xếp trước khi đi nước ngoài"
+    image: {pdf: course-book, page: 142, clip: [30, 69, 238, 212]}
+    items:
+      - {box: [38, 72, 232, 97]}
+      - {box: [38, 98.5, 232, 112]}
+      - {box: [38, 112.5, 232, 125.5]}
+      - {box: [38, 126.5, 232, 140.5]}
+      - {box: [38, 141, 232, 154.5]}
+      - {box: [38, 155, 232, 169]}
+      - {box: [38, 169.5, 232, 183.5]}
+      - {box: [38, 184, 232, 197.5]}
+      - {box: [38, 198, 232, 210.5]}
+    lines:
+      - {emma: "Look at page one hundred and forty-one. Here are things you might do, or arrange, before you go abroad on holiday.", focus: 0, vi: "arrange: sắp xếp · go abroad: ra nước ngoài · on holiday: đi nghỉ"}
+      - {tom: "Book the flight.", focus: 1, vi: "book the flight: đặt chuyến bay"}
+      - {emma: "Book the accommodation: a hotel, for example.", focus: 2, vi: "accommodation: chỗ ở"}
+      - {tom: "Find your passport!", focus: 3, vi: "find: tìm"}
+      - {emma: "Get a visa.", focus: 4, vi: "visa: thị thực"}
+      - {tom: "Get travel insurance.", focus: 5, vi: "travel insurance: bảo hiểm du lịch"}
+      - {emma: "Get foreign currency.", focus: 6, vi: "foreign currency: ngoại tệ"}
+      - {tom: "Pack your suitcase.", focus: 7, vi: "pack: xếp đồ · suitcase: va li"}
+      - {emma: "And hire a car.", focus: 8, vi: "hire: thuê"}
+
+  - kind: figure
+    chapter: "Spotlight: might"
+    heading: "Spotlight · might + verb"
+    heading_vi: "tr. 141 — might = có thể (chưa chắc); might + động từ nguyên mẫu, mọi ngôi giống nhau"
+    image: {pdf: course-book, page: 142, clip: [28, 224, 238, 312]}
+    items:
+      - {box: [33, 250.5, 232, 263.5]}
+      - {box: [33, 263.5, 232, 275.5]}
+      - {box: [33, 275.5, 232, 311]}
+    lines:
+      - {tom: "Look at the spotlight. Might means: it is possible that, or perhaps.", focus: 0, vi: "might = it is possible that / perhaps: có thể"}
+      - {emma: "Might is the same in all forms: I might, he might, they might. No S, and no to.", say: "Might is the same in all forms: I might, he might, they might. No ess, and no to.", focus: 1}
+      - {tom: "You might be ill on holiday. He might forget his passport. It might be cold in March.", focus: 2, vi: "might + động từ nguyên mẫu"}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · arrange · go abroad · on holiday · book · flight · accommodation · find"
+    heading_vi: "tr. 141 — nghĩa của các từ in đậm"
+    image: {pdf: course-book, page: 142, clip: [266, 68, 486, 199]}
+    items:
+      - {box: [267, 89.8, 485, 102]}
+      - {box: [267, 102, 485, 114]}
+      - {box: [267, 114, 485, 138]}
+      - {box: [267, 138, 485, 161.5]}
+      - {box: [267, 161.5, 485, 174]}
+      - {box: [267, 174, 485, 186]}
+      - {box: [267, 186, 485, 198]}
+    lines:
+      - {emma: "Look at the glossary. Arrange something: plan and organize something.", focus: 0}
+      - {tom: "Go abroad: go to another country.", focus: 1}
+      - {emma: "On holiday: if you are on holiday, you are not at work, and you are away from home.", focus: 2}
+      - {tom: "Book: arrange the plane ticket, for example, buy it before you travel.", focus: 3}
+      - {emma: "A flight: a journey by plane.", focus: 4}
+      - {tom: "Accommodation: a place to stay, for example, a hotel.", focus: 5}
+      - {emma: "Find: look and see where something is.", focus: 6}
+
+  - kind: figure
+    heading: "Glossary (2) · passport · visa"
+    heading_vi: "tr. 141 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 142, clip: [266, 198, 486, 306]}
+    items:
+      - {box: [267, 198.5, 485, 278.5]}
+      - {box: [267, 281.5, 485, 306]}
+    lines:
+      - {tom: "A passport.", focus: 0, vi: "passport: hộ chiếu"}
+      - {emma: "A visa: a document, or a note in your passport, which means you can travel to certain countries.", focus: 1, vi: "visa: thị thực"}
+
+  - kind: figure
+    heading: "Glossary (3) · travel insurance · foreign · currency"
+    heading_vi: "tr. 141 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 142, clip: [266, 305.5, 486, 378]}
+    items:
+      - {box: [267, 306, 485, 342]}
+      - {box: [267, 342, 485, 354]}
+      - {box: [267, 354, 485, 377.8]}
+    lines:
+      - {tom: "Travel insurance: you pay a company for travel insurance, so they will help you if you lose something, or are ill on holiday.", focus: 0, vi: "travel insurance: bảo hiểm du lịch"}
+      - {emma: "Foreign: of another country.", focus: 1, vi: "foreign: thuộc nước ngoài"}
+      - {tom: "Currency: the money of a country, for example dollars, or euros.", focus: 2, vi: "currency: tiền tệ"}
+
+  - kind: figure
+    heading: "Glossary (4) · pack · suitcase · hire"
+    heading_vi: "tr. 141 — nghĩa của các từ in đậm (tiếp)"
+    image: {pdf: course-book, page: 142, clip: [266, 377.8, 486, 488]}
+    items:
+      - {box: [267, 378, 485, 390]}
+      - {box: [267, 390, 485, 456]}
+      - {box: [267, 460, 485, 486]}
+    lines:
+      - {emma: "Pack: put clothes in a suitcase.", focus: 0}
+      - {tom: "A suitcase.", focus: 1}
+      - {emma: "And hire: pay to use something for a short time, for example, a car, or a bike.", focus: 2, vi: "hire = rent (thuê trong thời gian ngắn)"}
+
+  - kind: blanks
+    chapter: "Bài 1: chọn từ đúng"
+    heading: "Exercise 1 · Circle the correct word"
+    heading_vi: "Ví dụ: I have to get / find a visa. → get (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "We went abroad / holiday last summer.  →  ___", answer: "abroad"}
+      - {n: 2, q: "I had to hire / arrange accommodation.  →  ___", answer: "arrange"}
+      - {n: 3, q: "We might / have go to Japan in June.  →  ___", answer: "might"}
+      - {n: 4, q: "I need to hire / get travel insurance.  →  ___", answer: "get"}
+      - {n: 5, q: "Can we pack / hire a car here?  →  ___", answer: "hire"}
+      - {n: 6, q: "I must hire / find my passport.  →  ___", answer: "find"}
+      - {n: 7, q: "Have you made / packed your suitcase?  →  ___", answer: "packed"}
+      - {n: 8, q: "Did you book / have the flight to Paris?  →  ___", answer: "book"}
+    lines:
+      - emma: "Exercise 1. Circle the correct word. The example is: I have to get a visa. Pause the video and try."
+        say: "Exercise one. Circle the correct word. The example is: I have to get a visa. Pause the video and try."
+        vi: "Bài 1: khoanh từ đúng."
+      - {tom: "One. We went abroad last summer. Two. I had to arrange accommodation. Three. We might go to Japan: might, with no to. Four. I need to get travel insurance.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. Can we hire a car here? Six. I must find my passport. Seven. Have you packed your suitcase? Eight. Did you book the flight to Paris?", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành đoạn văn"
+    heading: "Exercise 2 · Complete the text"
+    heading_vi: "Ví dụ: I'm going on holiday for two weeks this Saturday. (Answer key tr. 218)"
+    items:
+      - {n: 1, q: "I wanted to go ___ this year, perhaps to the Far East,", answer: "abroad"}
+      - {n: 2, q: "and I finally decided to go to China. I booked the ___ with China Airlines.", answer: "flight(s)"}
+      - {n: 3, q: "I needed ___ too, so I looked on the internet for hotels in Beijing.", answer: "accommodation"}
+      - {n: 4, q: "I found a nice one and ___ to stay there for the first week.", answer: "booked / arranged / decided"}
+      - {n: 5, q: "I also had to ___ a visa,", answer: "get"}
+      - {n: 6, q: "and I got some foreign ___ – Chinese Yuan.", answer: "currency"}
+      - {n: 7, q: "I paid €30 for travel ___;", answer: "insurance"}
+      - {n: 8, q: "you never know, I ___ be ill or lose my things.", answer: "might"}
+      - {n: 9, q: "Tomorrow, I'm going to ___ my suitcase.", answer: "pack"}
+      - {n: 10, q: "I know I put my passport somewhere, but where? I'll have to ___ it before Saturday!", answer: "find"}
+    lines:
+      - emma: "Exercise 2. Complete the text. The example is: I'm going on holiday for two weeks this Saturday. Pause the video and try."
+        say: "Exercise two. Complete the text. The example is: I'm going on holiday for two weeks this Saturday. Pause the video and try."
+        vi: "Bài 2: hoàn thành đoạn văn."
+      - {tom: "One. I wanted to go abroad. Two. I booked the flight, or the flights. Three. I needed accommodation. Four. I booked a nice hotel: you can also say arranged, or decided. Five. I had to get a visa.", reveal: [1, 2, 3, 4, 5], focus: 4}
+      - {tom: "Six. Foreign currency. Seven. Travel insurance. Eight. I might be ill. Nine. I'm going to pack my suitcase. Ten. I'll have to find it before Saturday!", say: "Six. Foreign currency. Seven. Travel insurance. Eight. I might be ill. Nine. I'm going to pack my suitcase. Ten. I'll have to find it before Saturday!", reveal: [6, 7, 8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Bài 3: tự kiểm tra"
+    heading: "Exercise 3 · Test yourself: cover the list. Can you remember the phrases?"
+    heading_vi: "Che danh sách tr. 141 — nghe nghĩa tiếng Việt, nói cụm từ tiếng Anh; tạm dừng video"
+    items:
+      - {n: 1, q: "đặt chuyến bay  →  ___", answer: "book the flight"}
+      - {n: 2, q: "đặt chỗ ở  →  ___", answer: "book the accommodation"}
+      - {n: 3, q: "tìm hộ chiếu  →  ___", answer: "find your passport"}
+      - {n: 4, q: "xin thị thực  →  ___", answer: "get a visa"}
+      - {n: 5, q: "mua bảo hiểm du lịch  →  ___", answer: "get travel insurance"}
+      - {n: 6, q: "đổi ngoại tệ  →  ___", answer: "get foreign currency"}
+      - {n: 7, q: "xếp đồ vào va li  →  ___", answer: "pack your suitcase"}
+      - {n: 8, q: "thuê xe ô tô  →  ___", answer: "hire a car"}
+    lines:
+      - emma: "Exercise 3 is a test. Cover the list on page one hundred and forty-one. Look at the Vietnamese, and say the phrases. Pause the video and try."
+        say: "Exercise three is a test. Cover the list on page one hundred and forty-one. Look at the Vietnamese, and say the phrases. Pause the video and try."
+        vi: "Bài 3: che danh sách, nhìn nghĩa tiếng Việt, nói cụm từ."
+      - {tom: "Book the flight. Book the accommodation. Find your passport. Get a visa.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Get travel insurance. Get foreign currency. Pack your suitcase. And hire a car.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: qa
+    chapter: "Nói 1: danh sách của bạn"
+    heading: "Speaking 1 · Exercise 3: write your own list"
+    heading_vi: "Bài 3 — tự viết danh sách việc cần làm trước một chuyến đi; tạm dừng sau mỗi câu hỏi để tự trả lời"
+    items:
+      - q: "Tom, are you going abroad soon?"
+        a: "I might go to Australia next year, on an exchange. I need IELTS 5.5 first!"
+        ask: emma
+        by: tom
+        phrases: ["I might…", "I need … first"]
+      - q: "What do you have to do before you go?"
+        a: "I have to get a student visa, and book the flight. I might stay with an Australian family."
+        ask: emma
+        by: tom
+        phrases: ["I have to…", "I might…"]
+      - q: "Have you got a suitcase?"
+        a: "Not yet. I've never been abroad! My sister Hoa might lend me hers."
+        ask: emma
+        by: tom
+        phrases: ["I've never…", "… might lend me…"]
+      - q: "Emma, are you going on holiday this year?"
+        a: "Yes, I'm going home to England for Christmas. I booked the flight early, because flights are expensive in December."
+        ask: tom
+        by: emma
+        phrases: ["I'm going … for…", "I booked … early, because…"]
+      - q: "Do you need a visa?"
+        a: "Not for England: it's my country! But I have to check my Vietnamese visa before I come back."
+        ask: tom
+        by: emma
+        phrases: ["Not for…", "I have to check…"]
+      - q: "What will you pack?"
+        a: "Warm clothes, and some Da Lat coffee for my dad. He loves it!"
+        ask: tom
+        by: emma
+        phrases: ["… for my dad"]
+    lines:
+      - {emma: "Exercise 3 also says: write your own list. Tom, are you going abroad soon?", say: "Exercise three also says: write your own list. Tom, are you going abroad soon?", focus: 0}
+      - {tom: "I might go to Australia next year, on an exchange. I need IELTS 5.5 first!", say: "I might go to Australia next year, on an exchange. I need eye-elts five point five first!", reveal: 0, vi: "Có thể sang Úc năm sau theo chương trình trao đổi — trước hết cần IELTS 5.5!"}
+      - {emma: "What do you have to do before you go?", focus: 1}
+      - {tom: "I have to get a student visa, and book the flight. I might stay with an Australian family.", reveal: 1, vi: "Phải xin visa du học, đặt vé máy bay; có thể ở với một gia đình người Úc."}
+      - {emma: "Have you got a suitcase?", focus: 2}
+      - {tom: "Not yet. I've never been abroad! My sister Hoa might lend me hers.", say: "Not yet. I've never been abroad! My sister Whah might lend me hers.", reveal: 2, vi: "Chưa: chưa từng ra nước ngoài! Chị Hoa có thể cho mượn va li."}
+      - {tom: "Emma, are you going on holiday this year?", focus: 3}
+      - {emma: "Yes, I'm going home to England for Christmas. I booked the flight early, because flights are expensive in December.", reveal: 3, vi: "Có, về Anh dịp Giáng sinh; đặt vé sớm vì tháng 12 vé đắt."}
+      - {tom: "Do you need a visa?", focus: 4}
+      - {emma: "Not for England: it's my country! But I have to check my Vietnamese visa before I come back.", reveal: 4, vi: "Vào Anh thì không — nước mình mà! Nhưng phải kiểm tra visa Việt Nam trước khi quay lại."}
+      - {tom: "What will you pack?", focus: 5}
+      - {emma: "Warm clothes, and some Da Lat coffee for my dad. He loves it!", say: "Warm clothes, and some Dah Lot coffee for my dad. He loves it!", reveal: 5, vi: "Quần áo ấm, và ít cà phê Đà Lạt cho bố."}
+
+  - kind: compare
+    chapter: "might hay will?"
+    heading: "might or will?"
+    heading_vi: "Thêm ngoài sách — will: chắc chắn · might: có thể, chưa chắc · might not: có thể không"
+    items:
+      - title: "will"
+        title_vi: "chắc chắn sẽ"
+        lines: ["I'll be in England on 24th December.", "The flight will leave at 11.30."]
+      - title: "might"
+        title_vi: "có thể sẽ (chưa chắc)"
+        lines: ["I might go to Australia next year.", "It might rain in London."]
+      - title: "might not"
+        title_vi: "có thể không (không nói: don't might)"
+        lines: ["I might not get a visa.", "We might not have time."]
+    lines:
+      - {emma: "Here's a useful difference. Will means you are sure. I'll be in England on the twenty-fourth of December. The flight will leave at eleven thirty.", focus: 0}
+      - {tom: "Might means it's possible, but you're not sure. I might go to Australia next year. It might rain in London.", focus: 1}
+      - {emma: "And the negative is might not. I might not get a visa. We might not have time. Never: I don't might.", focus: 2, vi: "phủ định: might not (không nói don't might)"}
+
+  - kind: bullets
+    chapter: "travel, trip, journey, holiday"
+    heading: "travel, trip, journey or holiday?"
+    heading_vi: "Thêm ngoài sách — bốn từ người Việt hay dùng lẫn"
+    items:
+      - {en: "travel (verb): I love travelling. · We travelled by bus.", vi: "đi lại, du lịch — thường là động từ (không nói: a travel)"}
+      - {en: "a trip: a day trip · a business trip · a trip to Vung Tau", vi: "chuyến đi ngắn, đi rồi về"}
+      - {en: "a journey: The bus journey to Da Lat takes seven hours.", vi: "hành trình, quãng đường từ nơi này đến nơi khác"}
+      - {en: "a holiday: go on holiday · the summer holidays", vi: "kỳ nghỉ (Mỹ: vacation)"}
+    lines:
+      - {emma: "Here are four words that students often mix up. Travel is usually a verb. I love travelling. We travelled by bus. Don't say: a travel.", focus: 0, vi: "travel: động từ"}
+      - {tom: "A trip is a short visit somewhere, and then you come back. A day trip, a business trip, or a trip to Vung Tau.", say: "A trip is a short visit somewhere, and then you come back. A day trip, a business trip, or a trip to Voong Tau.", focus: 1}
+      - {emma: "A journey is going from one place to another. Tom, how long is the bus journey to Da Lat?", say: "A journey is going from one place to another. Tom, how long is the bus journey to Dah Lot?", focus: 2}
+      - {tom: "About seven hours! The bus journey to Da Lat takes seven hours.", say: "About seven hours! The bus journey to Dah Lot takes seven hours.", focus: 2}
+      - {emma: "And a holiday is time away from work or school. We go on holiday. In American English, people say vacation.", focus: 3}
+
+  - kind: qa
+    chapter: "Đóng vai: ở đại lý du lịch"
+    heading: "Role play · At the travel agent's"
+    heading_vi: "Tom đóng vai nhân viên đại lý du lịch, Emma là khách — tạm dừng video và trả lời thay Emma"
+    items:
+      - q: "Good morning. How can I help you?"
+        a: "Hello. I'd like to arrange a holiday in Thailand, for one week in April."
+        ask: tom
+        by: emma
+        phrases: ["I'd like to arrange…", "for one week in…"]
+      - q: "Shall I book the flight and the accommodation?"
+        a: "Yes, please. A small hotel near the beach would be perfect."
+        ask: tom
+        by: emma
+        phrases: ["Yes, please.", "… would be perfect"]
+      - q: "Would you like travel insurance?"
+        a: "Yes, please. You never know: I might be ill, or lose my bag."
+        ask: tom
+        by: emma
+        phrases: ["You never know:", "I might…"]
+      - q: "Do you want to hire a car?"
+        a: "No, thanks. But I might hire a bike for a day."
+        ask: tom
+        by: emma
+        phrases: ["No, thanks.", "But I might…"]
+      - q: "Do you need any foreign currency?"
+        a: "Yes, I'd like some Thai baht, please."
+        ask: tom
+        by: emma
+        phrases: ["I'd like some…"]
+    lines:
+      - {emma: "Now a role play. Tom is a travel agent, and I'm a customer. Pause the video after each question, and answer it yourself.", focus: 0, vi: "travel agent: nhân viên đại lý du lịch"}
+      - {tom: "Good morning. How can I help you?", focus: 0}
+      - {emma: "Hello. I'd like to arrange a holiday in Thailand, for one week in April.", reveal: 0, vi: "Tôi muốn sắp xếp một kỳ nghỉ ở Thái Lan, một tuần vào tháng 4."}
+      - {tom: "Shall I book the flight and the accommodation?", focus: 1}
+      - {emma: "Yes, please. A small hotel near the beach would be perfect.", reveal: 1, vi: "Vâng. Một khách sạn nhỏ gần biển là tuyệt nhất."}
+      - {tom: "Would you like travel insurance?", focus: 2}
+      - {emma: "Yes, please. You never know: I might be ill, or lose my bag.", reveal: 2, vi: "Có: biết đâu được — có thể bị ốm hay mất túi."}
+      - {tom: "Do you want to hire a car?", focus: 3}
+      - {emma: "No, thanks. But I might hire a bike for a day.", reveal: 3, vi: "Không, cảm ơn. Nhưng có thể thuê xe đạp một ngày."}
+      - {tom: "Do you need any foreign currency?", focus: 4}
+      - {emma: "Yes, I'd like some Thai baht, please.", say: "Yes, I'd like some Thai baht, please.", reveal: 4, vi: "Có, cho tôi ít tiền baht Thái."}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I'm going to abroad next month.  →  ___", answer: "I'm going abroad next month."}
+      - {n: 2, q: "I might to go to Japan.  →  ___", answer: "I might go to Japan."}
+      - {n: 3, q: "She mights come with us.  →  ___", answer: "She might come with us."}
+      - {n: 4, q: "We booked a ticket of plane.  →  ___", answer: "We booked a plane ticket."}
+      - {n: 5, q: "Did you make your suitcase?  →  ___", answer: "Did you pack your suitcase?"}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. I'm going abroad, with no to. Two. I might go: might has no to. Three. She might: no S.", say: "One. I'm going abroad, with no to. Two. I might go: might has no to. Three. She might: no ess.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. We booked a plane ticket, or we booked the flight. Five. Did you pack your suitcase?", reveal: [4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write · arranging a holiday"
+    heading_vi: "Tạm dừng sau mỗi câu, viết đúng chính tả"
+    items:
+      - {n: 1, q: "Did you book the ___?", answer: "accommodation"}
+      - {n: 2, q: "You need a ___ to go to Australia.", answer: "visa"}
+      - {n: 3, q: "Don't forget your ___!", answer: "passport"}
+      - {n: 4, q: "I got some foreign ___ at the bank.", answer: "currency"}
+      - {n: 5, q: "We're going to ___ a car.", answer: "hire"}
+      - {n: 6, q: "Have you packed your ___?", answer: "suitcase"}
+    lines:
+      - emma: "Now, a listening test. Pause the video after each sentence, and write the missing word."
+        vi: "Bài nghe: tạm dừng sau mỗi câu, viết từ còn thiếu."
+      - {emma: "Number one. Did you book the accommodation?", focus: 0}
+      - {emma: "Number two. You need a visa to go to Australia.", focus: 1}
+      - {emma: "Number three. Don't forget your passport!", focus: 2}
+      - {emma: "Number four. I got some foreign currency at the bank.", focus: 3}
+      - {emma: "Number five. We're going to hire a car.", focus: 4}
+      - {emma: "Number six. Have you packed your suitcase?", focus: 5}
+      - {tom: "Accommodation: double C, and double M. Visa: V, I, S, A. Passport: double S.", say: "Accommodation: double see, and double em. Visa: vee, eye, ess, eigh. Passport: double ess.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Currency: double R, and C, Y at the end. Hire: H, I, R, E. Suitcase: S, U, I, T, C, A, S, E.", say: "Currency: double ar, and see, why at the end. Hire: aitch, eye, ar, ee. Suitcase: ess, yoo, eye, tee, see, eigh, ess, ee.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · IELTS Part 1: Travel and holidays"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời 2–3 câu"
+    items:
+      - {q: "Do you like travelling? Why?", hint: "Yes, I love … because … · Not really, because …"}
+      - {q: "Have you ever been abroad?", hint: "Yes, I went to … · No, but I'd like to go to …"}
+      - {q: "Where would you like to go on holiday?", hint: "I'd like to go to … because …"}
+      - {q: "What do you usually do before a trip?", hint: "I book … · I pack … · I check …"}
+      - {q: "Do you prefer to plan a holiday, or just go?", hint: "I prefer to plan … · I like to just go, because …"}
+    lines:
+      - emma: "Your turn. These are IELTS part one questions about travel and holidays. Pause the video after each question, and answer."
+        say: "Your turn. These are eye-elts part one questions about travel and holidays. Pause the video after each question, and answer."
+        vi: "Đến lượt bạn: câu hỏi Part 1 về du lịch, kỳ nghỉ."
+      - {emma: "Do you like travelling? Why?", focus: 0, pause: 0.5}
+      - {emma: "Have you ever been abroad?", focus: 1, pause: 0.5}
+      - {emma: "Where would you like to go on holiday?", focus: 2, pause: 0.5}
+      - {emma: "What do you usually do before a trip?", focus: 3, pause: 0.5}
+      - {emma: "Do you prefer to plan a holiday, or just go?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi làm lại bài 3: che danh sách tr. 141, nói tám cụm từ"
+    items:
+      - {en: "go abroad · on holiday · arrange · book the flight / the accommodation", vi: "đi nước ngoài, đặt trước"}
+      - {en: "find your passport · get a visa / travel insurance / foreign currency", vi: "giấy tờ, bảo hiểm, ngoại tệ"}
+      - {en: "pack your suitcase · hire a car", vi: "xếp đồ, thuê xe"}
+      - {en: "might + verb: I might go. He might forget. (no to, no -s) · might not", vi: "có thể (chưa chắc)"}
+      - {en: "Next: Unit 55 · Booking a hotel room", vi: "Tiếp theo: Unit 55 · Đặt phòng khách sạn"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Go abroad, on holiday, arrange, and book the flight or the accommodation.", focus: 0}
+      - {tom: "Find your passport, get a visa, get travel insurance, and get foreign currency.", focus: 1}
+      - {emma: "Pack your suitcase, and hire a car.", focus: 2}
+      - {tom: "Might, plus a verb: I might go. He might forget. And the negative: might not.", focus: 3}
+      - {emma: "Next time, Unit 55: booking a hotel room. See you then!", say: "Next time, Unit fifty-five: booking a hotel room. See you then!", focus: 4}

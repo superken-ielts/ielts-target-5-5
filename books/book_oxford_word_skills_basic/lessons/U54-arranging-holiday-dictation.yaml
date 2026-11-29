@@ -1,0 +1,300 @@
+# Video nghe – viết (dictation) Unit 54 · Arranging a holiday — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U54-arranging-holiday-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U54 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 54 chỉ có 19 mục: phần 1 thêm năm cụm từ trên trang sách (go abroad, foreign currency, hire a car,
+# book the flight, get a visa) cho đủ 20 dòng trở lên.
+id: U54-arranging-holiday-dictation
+activity: U54-words
+title: "Unit 54 · Arranging a holiday"
+subtitle: "Dictation · listen and write: arranging a holiday"
+title_vi: "Nghe – viết 10 phút: chuẩn bị đi nghỉ — từ trong sách, từ thêm, câu giao tiếp"
+tag: "HOLIDAYS · UNIT 54"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 54: Arranging a holiday. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit fifty-four: Arranging a holiday. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 54: chuẩn bị đi nghỉ. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 24 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 36 useful sentences for conversation.", "say": "There are three parts. First, twenty-four words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-six useful sentences for conversation.", "vi": "Ba phần: 24 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 36 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "holiday", "vi": "kỳ nghỉ", "ex": "We're going on holiday next week.", "w": ["holiday"]}
+      - {"n": 2, "answer": "on holiday", "vi": "đang đi nghỉ", "ex": "Sorry, my boss is on holiday.", "w": ["on holiday"]}
+      - {"n": 3, "answer": "abroad", "vi": "ở nước ngoài, ra nước ngoài", "ex": "Have you ever been abroad?", "w": ["abroad"]}
+      - {"n": 4, "answer": "go abroad", "vi": "ra nước ngoài", "ex": "I'd like to go abroad next year."}
+      - {"n": 5, "answer": "arrange", "vi": "sắp xếp", "ex": "Who arranged the holiday?", "w": ["arrange"]}
+      - {"n": 6, "answer": "book", "vi": "đặt trước", "ex": "I booked the flight online.", "w": ["book"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. holiday. holiday. We're going on holiday next week. We're going on holiday next week.", "focus": 0}
+      - {"emma": "Two. on holiday. on holiday. Sorry, my boss is on holiday. Sorry, my boss is on holiday.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. abroad. abroad. Have you ever been abroad? Have you ever been abroad?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. go abroad. go abroad. I'd like to go abroad next year. I'd like to go abroad next year.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. arrange. arrange. Who arranged the holiday? Who arranged the holiday?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. book. book. I booked the flight online. I booked the flight online.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "flight", "vi": "chuyến bay", "ex": "The flight leaves at seven o'clock.", "w": ["flight"]}
+      - {"n": 8, "answer": "accommodation", "vi": "chỗ ở", "ex": "We need to book the accommodation.", "w": ["accommodation"]}
+      - {"n": 9, "answer": "find", "vi": "tìm", "ex": "I can't find my passport!", "w": ["find"]}
+      - {"n": 10, "answer": "passport", "vi": "hộ chiếu", "ex": "Don't forget your passport.", "w": ["passport"]}
+      - {"n": 11, "answer": "visa", "vi": "thị thực", "ex": "You need a visa for China.", "w": ["visa"]}
+      - {"n": 12, "answer": "insurance", "vi": "bảo hiểm", "ex": "Insurance isn't very expensive.", "w": ["insurance"]}
+    lines:
+      - {"emma": "Seven. flight. flight. The flight leaves at seven o'clock. The flight leaves at seven o'clock.", "focus": 0}
+      - {"emma": "Eight. accommodation. accommodation. We need to book the accommodation. We need to book the accommodation.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. find. find. I can't find my passport! I can't find my passport!", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. passport. passport. Don't forget your passport. Don't forget your passport.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. visa. visa. You need a visa for China. You need a visa for China.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. insurance. insurance. Insurance isn't very expensive. Insurance isn't very expensive.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "travel insurance", "vi": "bảo hiểm du lịch", "ex": "I paid thirty euros for travel insurance.", "w": ["travel insurance"]}
+      - {"n": 14, "answer": "foreign", "vi": "thuộc nước ngoài", "ex": "Do you speak any foreign languages?", "w": ["foreign"]}
+      - {"n": 15, "answer": "currency", "vi": "tiền tệ", "ex": "The currency in Japan is the yen.", "w": ["currency"]}
+      - {"n": 16, "answer": "foreign currency", "vi": "ngoại tệ", "ex": "You can get foreign currency at the bank."}
+      - {"n": 17, "answer": "pack", "vi": "xếp đồ", "ex": "I'll pack my suitcase tonight.", "w": ["pack"]}
+      - {"n": 18, "answer": "suitcase", "vi": "va li", "ex": "My suitcase is too heavy.", "w": ["suitcase"]}
+    lines:
+      - {"emma": "Thirteen. travel insurance. travel insurance. I paid thirty euros for travel insurance. I paid thirty euros for travel insurance.", "focus": 0}
+      - {"emma": "Fourteen. foreign. foreign. Do you speak any foreign languages? Do you speak any foreign languages?", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. currency. currency. The currency in Japan is the yen. The currency in Japan is the yen.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. foreign currency. foreign currency. You can get foreign currency at the bank. You can get foreign currency at the bank.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. pack. pack. I'll pack my suitcase tonight. I'll pack my suitcase tonight.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. suitcase. suitcase. My suitcase is too heavy. My suitcase is too heavy.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "hire", "vi": "thuê", "ex": "We hired a car for three days.", "w": ["hire"]}
+      - {"n": 20, "answer": "hire a car", "vi": "thuê xe ô tô", "ex": "Can we hire a car at the airport?"}
+      - {"n": 21, "answer": "might", "vi": "có thể", "ex": "It might be cold in March.", "w": ["might"]}
+      - {"n": 22, "answer": "perhaps", "vi": "có lẽ", "ex": "Perhaps we'll go to Thailand.", "w": ["perhaps"]}
+      - {"n": 23, "answer": "book the flight", "vi": "đặt chuyến bay", "ex": "Did you book the flight to Paris?"}
+      - {"n": 24, "answer": "get a visa", "vi": "xin thị thực", "ex": "I have to get a visa first."}
+    lines:
+      - {"emma": "Nineteen. hire. hire. We hired a car for three days. We hired a car for three days.", "focus": 0}
+      - {"emma": "Twenty. hire a car. hire a car. Can we hire a car at the airport? Can we hire a car at the airport?", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. might. might. It might be cold in March. It might be cold in March.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. perhaps. perhaps. Perhaps we'll go to Thailand. Perhaps we'll go to Thailand.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. book the flight. book the flight. Did you book the flight to Paris? Did you book the flight to Paris?", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. get a visa. get a visa. I have to get a visa first. I have to get a visa first.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (25–30)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 25, "answer": "travel agent", "vi": "nhân viên đại lý du lịch", "ex": "The travel agent booked everything for us."}
+      - {"n": 26, "answer": "package holiday", "vi": "tour trọn gói", "ex": "A package holiday includes the flight and the hotel."}
+      - {"n": 27, "answer": "destination", "vi": "điểm đến", "ex": "Bali is a popular destination."}
+      - {"n": 28, "answer": "return flight", "vi": "chuyến bay khứ hồi", "ex": "How much is a return flight to Bangkok?"}
+      - {"n": 29, "answer": "one-way ticket", "vi": "vé một chiều", "ex": "I only need a one-way ticket."}
+      - {"n": 30, "answer": "budget", "vi": "ngân sách", "ex": "What's your budget for the holiday?"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-five. travel agent. travel agent. The travel agent booked everything for us. The travel agent booked everything for us.", "focus": 0}
+      - {"tom": "Twenty-six. package holiday. package holiday. A package holiday includes the flight and the hotel. A package holiday includes the flight and the hotel.", "focus": 1, "reveal": [25]}
+      - {"tom": "Twenty-seven. destination. destination. Bali is a popular destination. Bali is a popular destination.", "focus": 2, "reveal": [26]}
+      - {"tom": "Twenty-eight. return flight. return flight. How much is a return flight to Bangkok? How much is a return flight to Bangkok?", "focus": 3, "reveal": [27]}
+      - {"tom": "Twenty-nine. one-way ticket. one-way ticket. I only need a one-way ticket. I only need a one-way ticket.", "focus": 4, "reveal": [28]}
+      - {"tom": "Thirty. budget. budget. What's your budget for the holiday? What's your budget for the holiday?", "focus": 5, "reveal": [29]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (31–36)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 31, "answer": "reservation", "vi": "sự đặt chỗ", "ex": "I have a reservation for two nights."}
+      - {"n": 32, "answer": "cancel", "vi": "hủy", "ex": "We had to cancel our holiday."}
+      - {"n": 33, "answer": "confirm", "vi": "xác nhận", "ex": "Please confirm your booking by email."}
+      - {"n": 34, "answer": "embassy", "vi": "đại sứ quán", "ex": "She applied for a visa at the embassy."}
+      - {"n": 35, "answer": "backpack", "vi": "ba lô", "ex": "I travel with a small backpack."}
+      - {"n": 36, "answer": "adapter", "vi": "ổ chuyển phích cắm", "ex": "Don't forget a plug adapter."}
+    lines:
+      - {"tom": "Thirty-one. reservation. reservation. I have a reservation for two nights. I have a reservation for two nights.", "focus": 0}
+      - {"tom": "Thirty-two. cancel. cancel. We had to cancel our holiday. We had to cancel our holiday.", "focus": 1, "reveal": [31]}
+      - {"tom": "Thirty-three. confirm. confirm. Please confirm your booking by email. Please confirm your booking by email.", "focus": 2, "reveal": [32]}
+      - {"tom": "Thirty-four. embassy. embassy. She applied for a visa at the embassy. She applied for a visa at the embassy.", "focus": 3, "reveal": [33]}
+      - {"tom": "Thirty-five. backpack. backpack. I travel with a small backpack. I travel with a small backpack.", "focus": 4, "reveal": [34]}
+      - {"tom": "Thirty-six. adapter. adapter. Don't forget a plug adapter. Don't forget a plug adapter.", "focus": 5, "reveal": [35]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [36]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (37–42)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 37, "answer": "sun cream", "vi": "kem chống nắng", "ex": "Put some sun cream in your bag."}
+      - {"n": 38, "answer": "charger", "vi": "bộ sạc", "ex": "I left my phone charger at home!"}
+      - {"n": 39, "answer": "first aid kit", "vi": "túi cứu thương", "ex": "We always take a small first aid kit."}
+      - {"n": 40, "answer": "sunglasses", "vi": "kính râm", "ex": "I can't find my sunglasses."}
+      - {"n": 41, "answer": "souvenir", "vi": "quà lưu niệm", "ex": "We bought some souvenirs for our friends."}
+      - {"n": 42, "answer": "tourist visa", "vi": "thị thực du lịch", "ex": "You can get a tourist visa online."}
+    lines:
+      - {"tom": "Thirty-seven. sun cream. sun cream. Put some sun cream in your bag. Put some sun cream in your bag.", "focus": 0}
+      - {"tom": "Thirty-eight. charger. charger. I left my phone charger at home! I left my phone charger at home!", "focus": 1, "reveal": [37]}
+      - {"tom": "Thirty-nine. first aid kit. first aid kit. We always take a small first aid kit. We always take a small first aid kit.", "focus": 2, "reveal": [38]}
+      - {"tom": "Forty. sunglasses. sunglasses. I can't find my sunglasses. I can't find my sunglasses.", "focus": 3, "reveal": [39]}
+      - {"tom": "Forty-one. souvenir. souvenir. We bought some souvenirs for our friends. We bought some souvenirs for our friends.", "focus": 4, "reveal": [40]}
+      - {"tom": "Forty-two. tourist visa. tourist visa. You can get a tourist visa online. You can get a tourist visa online.", "focus": 5, "reveal": [41]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [42]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (43–48)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 43, "answer": "Where are you going on holiday?", "vi": "Bạn đi nghỉ ở đâu?"}
+      - {"n": 44, "answer": "Home to Da Lat, to see my family.", "vi": "Về Đà Lạt thăm gia đình."}
+      - {"n": 45, "answer": "Have you booked your flight yet?", "vi": "Bạn đặt vé máy bay chưa?"}
+      - {"n": 46, "answer": "Yes, I booked it last month.", "vi": "Rồi, mình đặt từ tháng trước."}
+      - {"n": 47, "answer": "Do I need a visa?", "vi": "Tôi có cần thị thực không?"}
+      - {"n": 48, "answer": "It depends on your passport.", "vi": "Còn tùy hộ chiếu của bạn."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-three. Where are you going on holiday? Where are you going on holiday?", "focus": 0}
+      - {"tom": "Forty-four. Home to Da Lat, to see my family. Home to Da Lat, to see my family.", "say": "Forty-four. Home to Dah Lot, to see my family. Home to Dah Lot, to see my family.", "focus": 1, "reveal": [43]}
+      - {"tom": "Forty-five. Have you booked your flight yet? Have you booked your flight yet?", "focus": 2, "reveal": [44]}
+      - {"emma": "Forty-six. Yes, I booked it last month. Yes, I booked it last month.", "focus": 3, "reveal": [45]}
+      - {"emma": "Forty-seven. Do I need a visa? Do I need a visa?", "focus": 4, "reveal": [46]}
+      - {"tom": "Forty-eight. It depends on your passport. It depends on your passport.", "focus": 5, "reveal": [47]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [48]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (49–54)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 49, "answer": "How long are you staying?", "vi": "Bạn ở lại bao lâu?"}
+      - {"n": 50, "answer": "Two weeks, over Christmas.", "vi": "Hai tuần, qua dịp Giáng sinh."}
+      - {"n": 51, "answer": "Don't forget your passport!", "vi": "Đừng quên hộ chiếu nhé!"}
+      - {"n": 52, "answer": "It's in my bag.", "vi": "Nó ở trong túi mình."}
+      - {"n": 53, "answer": "Where can I change money?", "vi": "Tôi đổi tiền ở đâu được?"}
+      - {"n": 54, "answer": "At the bank, or at the airport.", "vi": "Ở ngân hàng, hoặc ở sân bay."}
+    lines:
+      - {"tom": "Forty-nine. How long are you staying? How long are you staying?", "focus": 0}
+      - {"emma": "Fifty. Two weeks, over Christmas. Two weeks, over Christmas.", "focus": 1, "reveal": [49]}
+      - {"emma": "Fifty-one. Don't forget your passport! Don't forget your passport!", "focus": 2, "reveal": [50]}
+      - {"tom": "Fifty-two. It's in my bag. It's in my bag.", "focus": 3, "reveal": [51]}
+      - {"emma": "Fifty-three. Where can I change money? Where can I change money?", "focus": 4, "reveal": [52]}
+      - {"tom": "Fifty-four. At the bank, or at the airport. At the bank, or at the airport.", "focus": 5, "reveal": [53]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [54]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (55–60)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 55, "answer": "Shall we hire a car?", "vi": "Mình thuê xe ô tô nhé?"}
+      - {"n": 56, "answer": "Good idea. It's cheaper than taxis.", "vi": "Ý hay. Rẻ hơn đi taxi."}
+      - {"n": 57, "answer": "I might go to Thailand in April.", "vi": "Có thể tháng 4 mình đi Thái Lan."}
+      - {"n": 58, "answer": "Lucky you!", "vi": "Sướng thế!"}
+      - {"n": 59, "answer": "What do I need to pack?", "vi": "Mình cần mang theo những gì?"}
+      - {"n": 60, "answer": "Light clothes, and some sun cream.", "vi": "Quần áo mỏng, và ít kem chống nắng."}
+    lines:
+      - {"tom": "Fifty-five. Shall we hire a car? Shall we hire a car?", "focus": 0}
+      - {"emma": "Fifty-six. Good idea. It's cheaper than taxis. Good idea. It's cheaper than taxis.", "focus": 1, "reveal": [55]}
+      - {"emma": "Fifty-seven. I might go to Thailand in April. I might go to Thailand in April.", "focus": 2, "reveal": [56]}
+      - {"tom": "Fifty-eight. Lucky you! Lucky you!", "focus": 3, "reveal": [57]}
+      - {"tom": "Fifty-nine. What do I need to pack? What do I need to pack?", "focus": 4, "reveal": [58]}
+      - {"emma": "Sixty. Light clothes, and some sun cream. Light clothes, and some sun cream.", "focus": 5, "reveal": [59]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [60]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (61–66)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 61, "answer": "My suitcase is too heavy.", "vi": "Va li của mình nặng quá."}
+      - {"n": 62, "answer": "Take some things out!", "vi": "Bỏ bớt đồ ra đi!"}
+      - {"n": 63, "answer": "When does your flight leave?", "vi": "Chuyến bay của bạn mấy giờ cất cánh?"}
+      - {"n": 64, "answer": "At ten past eleven at night.", "vi": "Mười một giờ mười tối."}
+      - {"n": 65, "answer": "I've lost my passport!", "vi": "Mình mất hộ chiếu rồi!"}
+      - {"n": 66, "answer": "Don't panic. Call the embassy.", "vi": "Bình tĩnh. Gọi cho đại sứ quán đi."}
+    lines:
+      - {"emma": "Sixty-one. My suitcase is too heavy. My suitcase is too heavy.", "focus": 0}
+      - {"tom": "Sixty-two. Take some things out! Take some things out!", "focus": 1, "reveal": [61]}
+      - {"tom": "Sixty-three. When does your flight leave? When does your flight leave?", "focus": 2, "reveal": [62]}
+      - {"emma": "Sixty-four. At ten past eleven at night. At ten past eleven at night.", "focus": 3, "reveal": [63]}
+      - {"emma": "Sixty-five. I've lost my passport! I've lost my passport!", "focus": 4, "reveal": [64]}
+      - {"tom": "Sixty-six. Don't panic. Call the embassy. Don't panic. Call the embassy.", "focus": 5, "reveal": [65]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [66]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (67–72)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 67, "answer": "I'd like to book a holiday, please.", "vi": "Tôi muốn đặt một chuyến đi nghỉ."}
+      - {"n": 68, "answer": "Certainly. Where would you like to go?", "vi": "Vâng. Anh muốn đi đâu ạ?"}
+      - {"n": 69, "answer": "Is travel insurance expensive?", "vi": "Bảo hiểm du lịch có đắt không?"}
+      - {"n": 70, "answer": "No, not very.", "vi": "Không, không đắt lắm."}
+      - {"n": 71, "answer": "I've never been abroad.", "vi": "Mình chưa từng ra nước ngoài."}
+      - {"n": 72, "answer": "You'll love it!", "vi": "Bạn sẽ thích lắm cho xem!"}
+    lines:
+      - {"tom": "Sixty-seven. I'd like to book a holiday, please. I'd like to book a holiday, please.", "focus": 0}
+      - {"emma": "Sixty-eight. Certainly. Where would you like to go? Certainly. Where would you like to go?", "focus": 1, "reveal": [67]}
+      - {"emma": "Sixty-nine. Is travel insurance expensive? Is travel insurance expensive?", "focus": 2, "reveal": [68]}
+      - {"tom": "Seventy. No, not very. No, not very.", "focus": 3, "reveal": [69]}
+      - {"tom": "Seventy-one. I've never been abroad. I've never been abroad.", "focus": 4, "reveal": [70]}
+      - {"emma": "Seventy-two. You'll love it! You'll love it!", "focus": 5, "reveal": [71]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [72]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (73–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 73, "answer": "Have a good trip!", "vi": "Chúc bạn đi vui vẻ!"}
+      - {"n": 74, "answer": "Thanks. See you next month.", "vi": "Cảm ơn. Tháng sau gặp lại nhé."}
+      - {"n": 75, "answer": "How much is a ticket to Singapore?", "vi": "Vé đi Singapore bao nhiêu tiền?"}
+      - {"n": 76, "answer": "It depends on the day.", "vi": "Còn tùy ngày."}
+      - {"n": 77, "answer": "We're leaving early tomorrow morning.", "vi": "Sáng sớm mai tụi mình đi."}
+      - {"n": 78, "answer": "Don't forget to set your alarm!", "vi": "Nhớ đặt báo thức nhé!"}
+    lines:
+      - {"tom": "Seventy-three. Have a good trip! Have a good trip!", "focus": 0}
+      - {"emma": "Seventy-four. Thanks. See you next month. Thanks. See you next month.", "focus": 1, "reveal": [73]}
+      - {"tom": "Seventy-five. How much is a ticket to Singapore? How much is a ticket to Singapore?", "focus": 2, "reveal": [74]}
+      - {"emma": "Seventy-six. It depends on the day. It depends on the day.", "focus": 3, "reveal": [75]}
+      - {"emma": "Seventy-seven. We're leaving early tomorrow morning. We're leaving early tomorrow morning.", "focus": 4, "reveal": [76]}
+      - {"tom": "Seventy-eight. Don't forget to set your alarm! Don't forget to set your alarm!", "focus": 5, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 55.", "say": "Well done! See you in Unit fifty-five.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 55."}
+

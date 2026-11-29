@@ -26,13 +26,16 @@ unit hai video như đợt 37–38.
 Đợt 42, người học: "tiếp tục module tiếp theo xong tới đâu commit push main tới đó" — module Hobbies and interests
 (Unit 48–53), mỗi unit hai video như đợt 37–41; xong unit nào thì đưa lên `main` unit đó.
 
+Đợt 43, người học: "tiếp tục, xong tới đâu push tới đó" — module Holidays (Unit 54–59), mỗi unit hai video như đợt
+37–42; xong unit nào thì đưa lên `main` unit đó.
+
 | Thành phần | Ở đâu |
 |---|---|
 | Sách, hồ sơ lộ trình | `books/book_oxford_word_skills_basic/`: `Oxford_Word_Skills_Bas.pdf` (bản quét, 254 trang), `book.yaml` (mẫu `lessons-v1`), `book.json`, `plan.json`, `report.md`, `web/` (122 đoạn PDF, 83 MB) |
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–53 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–54 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 
 ---
@@ -504,12 +507,16 @@ khi dựng (trong `agents/`):
 - **Bảng hỏi nhiều phương án** (đợt 42, Unit 53): bảng hỏi bốn câu (mỗi câu a–d) để hai câu một cảnh thì chữ nhỏ; mỗi câu một
   cảnh, khung theo câu hỏi rồi từng phương án, Tom và Emma đọc xen kẽ. Glossary bảy mục cũng tách hai cảnh. Bài ghép nghĩa S / D
   (bài 1) chỉ cần ô ví dụ và các ô có nhãn: Tom đọc đáp án, nhãn hiện trên đúng hàng.
+- **Unit một trang quá ngắn** (đợt 43, Unit 54): trang sách chỉ có danh sách, Spotlight, Glossary và ba bài; bản đầu ước 6:19.
+  Thêm ba cảnh có ích thay vì kéo dài lời giảng: phân biệt từ hay dùng lẫn (travel / trip / journey / holiday), đóng vai tình
+  huống General Training (đại lý du lịch), ôn lỗi hay gặp — còn ước 7:58. Glossary có tranh để chung một cảnh thì chữ nhỏ: tách
+  theo tranh.
 
 ### 5.7 Độ phủ video và chi tiết nhân vật
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Cả sách: 53 video bài giảng, 8:26:58, 343 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays có 1/6 unit, tổng 8:12 (đợt 43). Cả sách: 54 video bài giảng, 8:35:10, 349 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -821,6 +828,20 @@ Module Hobbies and interests (đợt 42) — thích và không thích, thể tha
   - sáng nào cũng đọc một trang tin của Anh, nghe BBC qua mạng khi làm bữa sáng, tin phần lớn tin tức; Part 2: phim truyền hình
     Sherlock, xem ở nhà tại Anh với anh Jack, nay thỉnh thoảng xem lại trên mạng (Unit 53).
 
+Module Holidays (đợt 43, đưa lên `main` từng unit) — **unit khó** in đậm; mọi unit đủ bài tập trong sách:
+
+| Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Luyện nói chung / Nói 2 | Thêm ngoài sách |
+|---|---|---|---|---|---|---|---|---|
+| 54 Arranging a holiday | `U54-arranging-holiday` | 8:12 | 15 | 6 | 1–3 (bài 3: nói lại tám cụm từ theo nghĩa tiếng Việt; phần tự viết danh sách thành Nói 1) | Bài 3: danh sách trước chuyến đi (6); đóng vai ở đại lý du lịch (5) | Part 1 "Travel and holidays" (5 câu) | danh sách việc cần làm trước khi đi nước ngoài, Spotlight might, Glossary bốn cảnh; might hay will, travel / trip / journey / holiday, đóng vai ở đại lý du lịch, lỗi hay gặp; Nghe và viết |
+
+Module Holidays (đợt 43) — chuẩn bị đi nghỉ, khách sạn, sân bay, nghỉ biển, tham quan, ngân hàng và bưu điện:
+- **Tom:**
+  - nếu đạt IELTS 5.5, năm sau có thể sang Úc theo chương trình trao đổi: phải xin visa du học, đặt vé máy bay, có thể ở với một
+    gia đình người Úc; chưa từng ra nước ngoài, chưa có va li (chị Hoa có thể cho mượn) (Unit 54).
+- **Emma:**
+  - về Anh dịp Giáng sinh năm nay, đặt vé sớm vì tháng 12 vé đắt; không cần visa vào Anh nhưng phải kiểm tra visa Việt Nam trước
+    khi quay lại; mang quần áo ấm và cà phê Đà Lạt làm quà cho bố (Unit 54).
+
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
 | Unit | Trang | Có thể khó (tới 15 phút) | Gợi ý phần nói | Hình trong sách (đã xem trang) |
@@ -880,6 +901,8 @@ thường. Module tiếp theo: **Holidays** (Unit 54–59, Review tr. 150–152)
 (148–149); Answer key tr. 218–219; chưa xem trang; đặt phòng, sân bay, ngân hàng là tình huống General Training, kỳ nghỉ là đề
 Part 2 hay gặp.
 
+Đợt 43 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 54. Còn Unit 55–59.
+
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
 Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu theo chủ đề
@@ -918,7 +941,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 - **Word list của sách** (tr. 237–254, tức PDF 236–253; hai cột, mỗi từ kèm số unit):
   - Bản quét không có lớp chữ, nên OCR bằng rapidocr hai lần. Lần đầu lề trên 30 điểm làm mất dòng đầu mỗi cột; lần hai lề
     8 điểm thì đọc "11" thành "1l". Lấy hợp của hai lần rồi soát tay theo ảnh trang.
-  - Kết quả ở `work/wordlist.json`: 1687 mục của Unit 1–53 (1417 từ khác nhau); `level` để trống vì sách không chia cấp độ.
+  - Kết quả ở `work/wordlist.json`: 1859 mục của Unit 1–59 (1541 từ khác nhau); `level` để trống vì sách không chia cấp độ.
   - Đợt 37 thêm 246 mục Unit 17–23 từ cùng hai lần OCR. Soát khoảng hở giữa các dòng OCR (dòng bị bỏ) rồi xem ảnh: sót *get dressed*
     (17); bộ tách bỏ qua dòng *red* (18). Ba mục in số unit của bản thảo cũ (mục 3.3) xếp theo trang thật: *like* vào Unit 21, *have
     got* và *what's the matter?* vào Unit 22; câu chú thích ở `make_wordlist.py` và đầu kịch bản nghe – viết.
@@ -940,6 +963,10 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   - Đợt 42 thêm 191 mục Unit 48–53 (141 từ chưa có ở Unit 1–47) ngay từ đầu đợt. Soát từng dòng có số unit 48–53 bằng tờ ảnh
     cắt dòng và khoảng hở giữa các dòng OCR (`gap_ocr.py`, OCR lại ở 400 dpi): năm chỗ hở đều là mục đã có, không sót mục nào.
     Unit 52 có hai mục *in* (= taking part; as in Who's in it?) chung một khóa; *on TV/on the radio* (Unit 53) là một mục.
+  - Đợt 43 thêm 172 mục Unit 54–59 (124 từ chưa có ở Unit 1–53) ngay từ đầu đợt. Soát khoảng hở giữa các dòng OCR
+    (`gap_ocr.py`): sáu chỗ hở đều là mục đã có (gym, like, on time, reclaim, recommend, typical), không sót mục nào; các dòng khó
+    đọc (letter box, per cent, en suite, stay, check-in, or so…) soát bằng ảnh cắt dòng. *check-in, check-in desk* là một dòng,
+    tách hai khóa.
   - Soát đủ từ: `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U04 --level all` phải ra
     "chưa hiện: 0" (test kiểm mọi unit có video).
 - **Sinh kịch bản:** dữ liệu từng unit (từ, nghĩa, câu ví dụ, mục Word list, cách đọc `s` / `se`) ở `work/dictation/units_*.py`.
@@ -965,7 +992,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**53 video, 8:45:30** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**54 video, 8:55:01** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1022,10 +1049,11 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 51 · Music | `U51-music-dictation` | 9:41 | 25 · 31 | 18 | 33 |
 | 52 · Films | `U52-films-dictation` | 9:31 | 24 · 28 | 21 | 37 |
 | 53 · The media | `U53-media-dictation` | 9:43 | 29 · 39 | 14 | 32 |
+| 54 · Arranging a holiday | `U54-arranging-holiday-dictation` | 9:31 | 24 · 19 | 18 | 36 |
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 54 trở đi theo mục 5 (checklist P2-59), module Holidays (cuối mục 5.8). Mỗi unit hai video: bài giảng (mục 5)
-   và nghe – viết (mục 5.9).
+1. Video Unit 55 trở đi theo mục 5 (checklist P2-59, P2-78), module Holidays (cuối mục 5.8): xong unit nào thì đưa
+   lên `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.
