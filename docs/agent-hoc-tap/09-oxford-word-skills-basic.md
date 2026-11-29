@@ -38,7 +38,7 @@ video như đợt 37–43; xong unit nào thì đưa lên `main` unit đó.
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–60 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–61 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 
 ---
@@ -538,7 +538,7 @@ khi dựng (trong `agents/`):
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English có 1/10 unit, tổng 11:10 (đợt 44). Cả sách: 60 video bài giảng, 9:39:33, 400 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English có 2/10 unit, tổng 18:44 (đợt 44). Cả sách: 61 video bài giảng, 9:47:06, 408 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -900,15 +900,20 @@ Module Social English (đợt 44, đưa lên `main` từng unit) — **unit khó
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Luyện nói chung / Nói 2 | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
 | **60 Meeting people** | `U60-meeting-people` | 11:10 | 20 | 7 | 1–5 (bài 2, 4: hội thoại, mỗi chỗ trống một dòng; bài 5 Test yourself: che bảng, trả lời cả hai cột) | Chào hỏi ở Việt Nam và ở Anh (5); đóng vai gặp bạn (4) | Phút đầu bài thi Nói và Part 1 "Meeting people" (Tom, đến lượt bạn); Part 2 "a time when you met someone for the first time" (Tom, Emma, đến lượt bạn) | hai tranh và hội thoại phần A, Glossary và Spotlight Introductions, hội thoại Tess – Matt hai cảnh, Glossary B, Spotlight See you…, bảng phần C (khung theo cột); meet hay see, lỗi hay gặp |
+| 61 Special greetings | `U61-special-greetings` | 7:33 | 14 | 8 | 1–3 (bài 1: cột a–j là hình trong sách; bài 3 Test yourself: cột một của bảng, ba cảnh) | Tết, sinh nhật, Giáng sinh (4); nói gì trong tình huống mới (4) | Part 1 "Celebrations" (Tom trả lời mẫu, đến lượt bạn) | bảng lời chúc ba cảnh, Spotlight cheers; lời chúc khi viết thiệp, đến lượt bạn đáp lời chúc, lỗi hay gặp |
 
 Module Social English (đợt 44) — chào hỏi, chúc mừng, hỏi thông tin, nhờ và xin phép, mời, gợi ý, đề nghị giúp, xin lỗi, nêu ý kiến, gọi điện:
 - **Tom:**
   - chào bạn bè bằng hi hay chào, đôi khi hỏi "ăn cơm chưa?"; ít bắt tay với bạn; Part 2: ngày đầu ở TP. Hồ Chí Minh (tháng 8, hai
-    năm trước) gặp hai bạn cùng phòng đang nấu cơm, được mời ăn cùng, nay nấu ăn chung và đi chợ sáng thứ Bảy (Unit 60).
+    năm trước) gặp hai bạn cùng phòng đang nấu cơm, được mời ăn cùng, nay nấu ăn chung và đi chợ sáng thứ Bảy (Unit 60);
+  - Tết vừa rồi lần đầu lì xì cho em Bao vì đã đi làm thêm; sinh nhật thì nấu một bữa lớn với hai bạn cùng phòng, gia đình gọi từ
+    Đà Lạt (Unit 61).
 - **Emma:**
   - ở Anh bạn bè chào nhau hi, hiya, bạn thân hay ôm; Part 2: ngày đầu ở trường ba năm trước, giám đốc trường đón ở cửa, giới
     thiệu ở phòng giáo viên (12 giáo viên từ 5 nước), một người mời cà phê; nay vài người là bạn thân nhất của Emma ở Việt Nam
-    (Unit 60).
+    (Unit 60);
+  - nhà gửi thiệp Giáng sinh, Giáng sinh nào bà cũng đan cho mỗi người một áo len; sinh nhật năm ngoái học viên làm bánh có tên
+    Emma bằng tiếng Việt (khớp hồ sơ) và cả lớp hát mừng sinh nhật (Unit 61).
 
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
@@ -979,8 +984,8 @@ things (158–159), 64 Invitations (160), 65 Suggestions (161), 66 Offers (162�
 Using the phone (166–167); Answer key tr. 219–221; chưa xem trang; câu giao tiếp hằng ngày, gọi điện là tình huống General
 Training.
 
-Đợt 44 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 60. Unit khó: 60 Meeting people (41 mục Word list toàn cụm cố định;
-trang trọng hay thân mật, gặp hay chia tay — người Việt hay dùng sai; chào hỏi là phút đầu bài thi Nói). Còn Unit 61–69.
+Đợt 44 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 60–61. Unit khó: 60 Meeting people (41 mục Word list toàn cụm cố định;
+trang trọng hay thân mật, gặp hay chia tay — người Việt hay dùng sai; chào hỏi là phút đầu bài thi Nói). Còn Unit 62–69.
 
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
@@ -1077,7 +1082,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**60 video, 9:52:52** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**61 video, 10:02:13** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1141,10 +1146,11 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 58 · Sightseeing holidays | `U58-sightseeing-dictation` | 9:47 | 24 · 17 | 18 | 36 |
 | 59 · The bank and post office | `U59-bank-post-office-dictation` | 9:40 | 31 · 38 | 16 | 32 |
 | 60 · Meeting people | `U60-meeting-people-dictation` | 9:18 | 30 · 41 | 16 | 39 |
+| 61 · Special greetings | `U61-special-greetings-dictation` | 9:21 | 28 · 30 | 16 | 34 |
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 61 trở đi theo mục 5 (checklist P2-59, P2-79), module Social English (cuối mục 5.8): xong unit nào thì
+1. Video Unit 62 trở đi theo mục 5 (checklist P2-59, P2-79), module Social English (cuối mục 5.8): xong unit nào thì
    đưa lên `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.
