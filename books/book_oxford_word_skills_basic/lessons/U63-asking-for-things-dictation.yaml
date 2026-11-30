@@ -1,0 +1,309 @@
+# Video nghe – viết (dictation) Unit 63 · Asking for things — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U63-asking-for-things-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U63 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 63 có 25 mục: can và could mỗi từ hai nghĩa (nhờ, xin phép) — mỗi nghĩa một dòng (Can you…? /
+# Can I…?, Could you…? / Could I…?); afraid đọc trong I'm afraid I can't, ahead trong go ahead, places trong change places,
+# problem trong no problem, fine trong that's fine, mind trong Do you mind if I…?, all right trong Is it all right if I…?
+# Phần 1 thêm sáu từ / cụm trên trang sách.
+id: U63-asking-for-things-dictation
+activity: U63-words
+title: "Unit 63 · Asking for things"
+subtitle: "Dictation · listen and write: asking for things"
+title_vi: "Nghe – viết 10 phút: nhờ và xin phép — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 63"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 63: Asking for things. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-three: Asking for things. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 63: nhờ và xin phép. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 26 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 34 useful sentences for conversation.", "say": "There are three parts. First, twenty-six words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-four useful sentences for conversation.", "vi": "Ba phần: 26 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 34 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "bring", "vi": "mang đến", "ex": "Can you bring the dictionaries here, please?", "w": ["bring"]}
+      - {"n": 2, "answer": "take", "vi": "mang đi", "ex": "Could you take these books to the staffroom?", "w": ["take"]}
+      - {"n": 3, "answer": "finish", "vi": "làm xong", "ex": "Could you finish this exercise for homework?", "w": ["finish"]}
+      - {"n": 4, "answer": "change places", "vi": "đổi chỗ", "ex": "Elena, can you change places with Gabi?", "w": ["change places", "places"]}
+      - {"n": 5, "answer": "lend", "vi": "cho mượn", "ex": "Could you lend me a pen?", "w": ["lend"]}
+      - {"n": 6, "answer": "borrow", "vi": "mượn", "ex": "Could I borrow your pen?", "w": ["borrow"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. bring. bring. Can you bring the dictionaries here, please? Can you bring the dictionaries here, please?", "focus": 0}
+      - {"emma": "Two. take. take. Could you take these books to the staffroom? Could you take these books to the staffroom?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. finish. finish. Could you finish this exercise for homework? Could you finish this exercise for homework?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. change places. change places. Elena, can you change places with Gabi? Elena, can you change places with Gabi?", "say": "Four. change places. change places. Elena, can you change places with Gabby? Elena, can you change places with Gabby?", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. lend. lend. Could you lend me a pen? Could you lend me a pen?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. borrow. borrow. Could I borrow your pen? Could I borrow your pen?", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "please", "vi": "làm ơn, vui lòng", "ex": "Could you bring the books here, please?", "w": ["please"]}
+      - {"n": 8, "answer": "possibly", "vi": "(lịch sự) có thể nào", "ex": "Could you possibly wait here a few minutes?", "w": ["possibly"]}
+      - {"n": 9, "answer": "Can you …?", "vi": "bạn … giúp được không? (nhờ)", "ex": "Can you lend me a pen?", "w": ["can"]}
+      - {"n": 10, "answer": "Could you …?", "vi": "bạn … giúp được không? (lịch sự)", "ex": "Could you close the door, please?", "w": ["could"]}
+      - {"n": 11, "answer": "Can I …?", "vi": "tôi … được không? (xin phép)", "ex": "Can I open the window?", "w": ["can"]}
+      - {"n": 12, "answer": "Could I …?", "vi": "tôi … được không? (xin phép, lịch sự)", "ex": "Could I borrow your dictionary?", "w": ["could"]}
+    lines:
+      - {"emma": "Seven. please. please. Could you bring the books here, please? Could you bring the books here, please?", "focus": 0}
+      - {"emma": "Eight. possibly. possibly. Could you possibly wait here a few minutes? Could you possibly wait here a few minutes?", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. Can you …?. Can you …?. Can you lend me a pen? Can you lend me a pen?", "say": "Nine. Can you. Can you. Can you lend me a pen? Can you lend me a pen?", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. Could you …?. Could you …?. Could you close the door, please? Could you close the door, please?", "say": "Ten. Could you. Could you. Could you cloze the door, please? Could you cloze the door, please?", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. Can I …?. Can I …?. Can I open the window? Can I open the window?", "say": "Eleven. Can I. Can I. Can I open the window? Can I open the window?", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. Could I …?. Could I …?. Could I borrow your dictionary? Could I borrow your dictionary?", "say": "Twelve. Could I. Could I. Could I borrow your dictionary? Could I borrow your dictionary?", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "sure", "vi": "được chứ", "ex": "Can you help me? – Sure.", "w": ["sure"]}
+      - {"n": 14, "answer": "no problem", "vi": "không vấn đề gì", "ex": "Can you wait a few minutes? – Yes, no problem.", "w": ["no problem", "problem"]}
+      - {"n": 15, "answer": "of course", "vi": "tất nhiên", "ex": "Can I sit here? – Yes, of course.", "w": ["of course"]}
+      - {"n": 16, "answer": "I'm afraid I can't", "vi": "tiếc là tôi không … được", "ex": "Could you help me tomorrow? – I'm afraid I can't.", "w": ["I'm afraid", "afraid"]}
+      - {"n": 17, "answer": "sorry", "vi": "xin lỗi, tiếc", "ex": "I'm sorry, but I can't.", "w": ["sorry"]}
+      - {"n": 18, "answer": "Is it all right if I …?", "vi": "tôi … có được không?", "ex": "Is it all right if I sit in that chair?", "w": ["all right"]}
+    lines:
+      - {"emma": "Thirteen. sure. sure. Can you help me? – Sure. Can you help me? – Sure.", "focus": 0}
+      - {"emma": "Fourteen. no problem. no problem. Can you wait a few minutes? – Yes, no problem. Can you wait a few minutes? – Yes, no problem.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. of course. of course. Can I sit here? – Yes, of course. Can I sit here? – Yes, of course.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. I'm afraid I can't. I'm afraid I can't. Could you help me tomorrow? – I'm afraid I can't. Could you help me tomorrow? – I'm afraid I can't.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. sorry. sorry. I'm sorry, but I can't. I'm sorry, but I can't.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. Is it all right if I …?. Is it all right if I …?. Is it all right if I sit in that chair? Is it all right if I sit in that chair?", "say": "Eighteen. Is it all right if I. Is it all right if I. Is it all right if I sit in that chair? Is it all right if I sit in that chair?", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "Do you mind if I …?", "vi": "tôi … có phiền bạn không?", "ex": "Do you mind if I look at your answers?", "w": ["mind"]}
+      - {"n": 20, "answer": "go ahead", "vi": "cứ tự nhiên", "ex": "Can I open the window? – Sure, go ahead.", "w": ["go ahead", "ahead"]}
+      - {"n": 21, "answer": "that's fine", "vi": "được, không sao", "ex": "Is it all right if I sit here? – Yes, that's fine.", "w": ["fine"]}
+      - {"n": 22, "answer": "Is it OK if I …?", "vi": "tôi … có được không?", "ex": "Is it OK if I close the door?"}
+    lines:
+      - {"emma": "Nineteen. Do you mind if I …?. Do you mind if I …?. Do you mind if I look at your answers? Do you mind if I look at your answers?", "say": "Nineteen. Do you mind if I. Do you mind if I. Do you mind if I look at your answers? Do you mind if I look at your answers?", "focus": 0}
+      - {"emma": "Twenty. go ahead. go ahead. Can I open the window? – Sure, go ahead. Can I open the window? – Sure, go ahead.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. that's fine. that's fine. Is it all right if I sit here? – Yes, that's fine. Is it all right if I sit here? – Yes, that's fine.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. Is it OK if I …?. Is it OK if I …?. Is it OK if I close the door? Is it OK if I close the door?", "say": "Twenty-two. Is it OK if I. Is it OK if I. Is it OK if I cloze the door? Is it OK if I cloze the door?", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–26)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "wait", "vi": "chờ, đợi", "ex": "Please wait here a few minutes."}
+      - {"n": 24, "answer": "staffroom", "vi": "phòng giáo viên", "ex": "Take these books to the staffroom."}
+      - {"n": 25, "answer": "polite", "vi": "lịch sự", "ex": "Please makes a request more polite."}
+      - {"n": 26, "answer": "permission", "vi": "sự cho phép", "ex": "You say go ahead when you give someone permission."}
+    lines:
+      - {"emma": "Twenty-three. wait. wait. Please wait here a few minutes. Please wait here a few minutes.", "focus": 0}
+      - {"emma": "Twenty-four. staffroom. staffroom. Take these books to the staffroom. Take these books to the staffroom.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. polite. polite. Please makes a request more polite. Please makes a request more polite.", "focus": 2, "reveal": [24]}
+      - {"emma": "Twenty-six. permission. permission. You say go ahead when you give someone permission. You say go ahead when you give someone permission.", "focus": 3, "reveal": [25]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [26]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (27–32)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 27, "answer": "help", "vi": "giúp", "ex": "Could you help me with this bag?"}
+      - {"n": 28, "answer": "a favour", "vi": "việc nhờ", "ex": "Can I ask you a favour?"}
+      - {"n": 29, "answer": "repeat", "vi": "nhắc lại", "ex": "Could you repeat the question, please?"}
+      - {"n": 30, "answer": "explain", "vi": "giải thích", "ex": "Could you explain this word again?"}
+      - {"n": 31, "answer": "say that again", "vi": "nói lại", "ex": "Sorry, could you say that again?"}
+      - {"n": 32, "answer": "more slowly", "vi": "chậm hơn", "ex": "Could you speak more slowly, please?"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-seven. help. help. Could you help me with this bag? Could you help me with this bag?", "focus": 0}
+      - {"tom": "Twenty-eight. a favour. a favour. Can I ask you a favour? Can I ask you a favour?", "focus": 1, "reveal": [27]}
+      - {"tom": "Twenty-nine. repeat. repeat. Could you repeat the question, please? Could you repeat the question, please?", "focus": 2, "reveal": [28]}
+      - {"tom": "Thirty. explain. explain. Could you explain this word again? Could you explain this word again?", "focus": 3, "reveal": [29]}
+      - {"tom": "Thirty-one. say that again. say that again. Sorry, could you say that again? Sorry, could you say that again?", "focus": 4, "reveal": [30]}
+      - {"tom": "Thirty-two. more slowly. more slowly. Could you speak more slowly, please? Could you speak more slowly, please?", "focus": 5, "reveal": [31]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [32]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (33–38)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 33, "answer": "turn on", "vi": "bật", "ex": "Could you turn on the light, please?"}
+      - {"n": 34, "answer": "turn off", "vi": "tắt", "ex": "Do you mind if I turn off the fan?"}
+      - {"n": 35, "answer": "give back", "vi": "trả lại (đồ)", "ex": "I'll give it back tomorrow."}
+      - {"n": 36, "answer": "pay back", "vi": "trả lại (tiền)", "ex": "I'll pay you back next week."}
+      - {"n": 37, "answer": "charger", "vi": "cái sạc", "ex": "Can I borrow your phone charger?"}
+      - {"n": 38, "answer": "rubber", "vi": "cục tẩy", "ex": "Could I borrow a rubber?"}
+    lines:
+      - {"tom": "Thirty-three. turn on. turn on. Could you turn on the light, please? Could you turn on the light, please?", "focus": 0}
+      - {"tom": "Thirty-four. turn off. turn off. Do you mind if I turn off the fan? Do you mind if I turn off the fan?", "focus": 1, "reveal": [33]}
+      - {"tom": "Thirty-five. give back. give back. I'll give it back tomorrow. I'll give it back tomorrow.", "focus": 2, "reveal": [34]}
+      - {"tom": "Thirty-six. pay back. pay back. I'll pay you back next week. I'll pay you back next week.", "focus": 3, "reveal": [35]}
+      - {"tom": "Thirty-seven. charger. charger. Can I borrow your phone charger? Can I borrow your phone charger?", "focus": 4, "reveal": [36]}
+      - {"tom": "Thirty-eight. rubber. rubber. Could I borrow a rubber? Could I borrow a rubber?", "focus": 5, "reveal": [37]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [38]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (39–44)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 39, "answer": "umbrella", "vi": "ô, dù", "ex": "Can I borrow your umbrella?"}
+      - {"n": 40, "answer": "raincoat", "vi": "áo mưa", "ex": "She lent me a raincoat."}
+      - {"n": 41, "answer": "seat", "vi": "chỗ ngồi", "ex": "Is it OK if I sit in a different seat?"}
+      - {"n": 42, "answer": "leave early", "vi": "về sớm", "ex": "Do you mind if I leave early today?"}
+      - {"n": 43, "answer": "grateful", "vi": "biết ơn", "ex": "I'm very grateful for your help."}
+      - {"n": 44, "answer": "kind", "vi": "tốt bụng", "ex": "That's very kind of you."}
+    lines:
+      - {"tom": "Thirty-nine. umbrella. umbrella. Can I borrow your umbrella? Can I borrow your umbrella?", "focus": 0}
+      - {"tom": "Forty. raincoat. raincoat. She lent me a raincoat. She lent me a raincoat.", "focus": 1, "reveal": [39]}
+      - {"tom": "Forty-one. seat. seat. Is it OK if I sit in a different seat? Is it OK if I sit in a different seat?", "focus": 2, "reveal": [40]}
+      - {"tom": "Forty-two. leave early. leave early. Do you mind if I leave early today? Do you mind if I leave early today?", "focus": 3, "reveal": [41]}
+      - {"tom": "Forty-three. grateful. grateful. I'm very grateful for your help. I'm very grateful for your help.", "focus": 4, "reveal": [42]}
+      - {"tom": "Forty-four. kind. kind. That's very kind of you. That's very kind of you.", "focus": 5, "reveal": [43]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [44]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (45–50)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 45, "answer": "Excuse me, could you help me, please?", "vi": "Xin lỗi, bạn giúp tôi được không?"}
+      - {"n": 46, "answer": "Sure. What's the problem?", "vi": "Được chứ. Có chuyện gì vậy?"}
+      - {"n": 47, "answer": "Can I borrow your pen for a minute?", "vi": "Cho mình mượn bút một lát được không?"}
+      - {"n": 48, "answer": "Yes, of course. Here you are.", "vi": "Được chứ. Đây."}
+      - {"n": 49, "answer": "Could you lend me your notes?", "vi": "Cho mình mượn vở ghi được không?"}
+      - {"n": 50, "answer": "I'm afraid I need them tonight.", "vi": "Tiếc là tối nay mình cần."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-five. Excuse me, could you help me, please? Excuse me, could you help me, please?", "focus": 0}
+      - {"tom": "Forty-six. Sure. What's the problem? Sure. What's the problem?", "focus": 1, "reveal": [45]}
+      - {"tom": "Forty-seven. Can I borrow your pen for a minute? Can I borrow your pen for a minute?", "focus": 2, "reveal": [46]}
+      - {"emma": "Forty-eight. Yes, of course. Here you are. Yes, of course. Here you are.", "focus": 3, "reveal": [47]}
+      - {"emma": "Forty-nine. Could you lend me your notes? Could you lend me your notes?", "focus": 4, "reveal": [48]}
+      - {"tom": "Fifty. I'm afraid I need them tonight. I'm afraid I need them tonight.", "focus": 5, "reveal": [49]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [50]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (51–56)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 51, "answer": "Is it OK if I sit here?", "vi": "Mình ngồi đây được không?"}
+      - {"n": 52, "answer": "Yes, that's fine.", "vi": "Được, không sao."}
+      - {"n": 53, "answer": "Do you mind if I open the window?", "vi": "Mình mở cửa sổ có phiền bạn không?"}
+      - {"n": 54, "answer": "No, go ahead. It's very hot.", "vi": "Không, cứ mở đi. Nóng quá."}
+      - {"n": 55, "answer": "Could you possibly give me a lift home?", "vi": "Bạn có thể nào chở mình về nhà không?"}
+      - {"n": 56, "answer": "I'm sorry, I can't. I haven't got my motorbike today.", "vi": "Xin lỗi, không được. Hôm nay mình không đi xe máy."}
+    lines:
+      - {"tom": "Fifty-one. Is it OK if I sit here? Is it OK if I sit here?", "focus": 0}
+      - {"emma": "Fifty-two. Yes, that's fine. Yes, that's fine.", "focus": 1, "reveal": [51]}
+      - {"emma": "Fifty-three. Do you mind if I open the window? Do you mind if I open the window?", "focus": 2, "reveal": [52]}
+      - {"tom": "Fifty-four. No, go ahead. It's very hot. No, go ahead. It's very hot.", "focus": 3, "reveal": [53]}
+      - {"tom": "Fifty-five. Could you possibly give me a lift home? Could you possibly give me a lift home?", "focus": 4, "reveal": [54]}
+      - {"emma": "Fifty-six. I'm sorry, I can't. I haven't got my motorbike today. I'm sorry, I can't. I haven't got my motorbike today.", "focus": 5, "reveal": [55]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [56]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (57–62)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 57, "answer": "Can you wait here a few minutes?", "vi": "Bạn chờ ở đây vài phút được không?"}
+      - {"n": 58, "answer": "Yes, no problem.", "vi": "Được, không vấn đề gì."}
+      - {"n": 59, "answer": "Sorry, could you repeat the question, please?", "vi": "Xin lỗi, nhắc lại câu hỏi giúp em được không ạ?"}
+      - {"n": 60, "answer": "Of course. Do you like your job?", "vi": "Được. Em có thích công việc của mình không?"}
+      - {"n": 61, "answer": "Could you speak a bit more slowly, please?", "vi": "Nói chậm hơn một chút giúp mình được không?"}
+      - {"n": 62, "answer": "Sure. Sorry, I speak very fast!", "vi": "Được chứ. Xin lỗi, mình nói nhanh quá!"}
+    lines:
+      - {"emma": "Fifty-seven. Can you wait here a few minutes? Can you wait here a few minutes?", "focus": 0}
+      - {"tom": "Fifty-eight. Yes, no problem. Yes, no problem.", "focus": 1, "reveal": [57]}
+      - {"tom": "Fifty-nine. Sorry, could you repeat the question, please? Sorry, could you repeat the question, please?", "focus": 2, "reveal": [58]}
+      - {"emma": "Sixty. Of course. Do you like your job? Of course. Do you like your job?", "focus": 3, "reveal": [59]}
+      - {"emma": "Sixty-one. Could you speak a bit more slowly, please? Could you speak a bit more slowly, please?", "focus": 4, "reveal": [60]}
+      - {"tom": "Sixty-two. Sure. Sorry, I speak very fast! Sure. Sorry, I speak very fast!", "focus": 5, "reveal": [61]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [62]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (63–68)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 63, "answer": "Can I use your phone? My battery's dead.", "vi": "Cho mình dùng điện thoại được không? Mình hết pin."}
+      - {"n": 64, "answer": "Sure, go ahead.", "vi": "Được, cứ dùng đi."}
+      - {"n": 65, "answer": "Could you bring your dictionary tomorrow?", "vi": "Mai bạn mang từ điển theo được không?"}
+      - {"n": 66, "answer": "OK. I won't forget.", "vi": "Ừ. Mình sẽ không quên."}
+      - {"n": 67, "answer": "Can you change places with me? I can't see the board.", "vi": "Đổi chỗ với mình được không? Mình không thấy bảng."}
+      - {"n": 68, "answer": "Yeah, sure.", "vi": "Ừ, được."}
+    lines:
+      - {"tom": "Sixty-three. Can I use your phone? My battery's dead. Can I use your phone? My battery's dead.", "say": "Sixty-three. Can I yooz your phone? My battery's dead. Can I yooz your phone? My battery's dead.", "focus": 0}
+      - {"emma": "Sixty-four. Sure, go ahead. Sure, go ahead.", "focus": 1, "reveal": [63]}
+      - {"emma": "Sixty-five. Could you bring your dictionary tomorrow? Could you bring your dictionary tomorrow?", "focus": 2, "reveal": [64]}
+      - {"tom": "Sixty-six. OK. I won't forget. OK. I won't forget.", "focus": 3, "reveal": [65]}
+      - {"tom": "Sixty-seven. Can you change places with me? I can't see the board. Can you change places with me? I can't see the board.", "focus": 4, "reveal": [66]}
+      - {"emma": "Sixty-eight. Yeah, sure. Yeah, sure.", "focus": 5, "reveal": [67]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [68]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (69–74)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 69, "answer": "Could I borrow some money? I'll pay you back on Friday.", "vi": "Cho mình vay ít tiền được không? Thứ Sáu mình trả."}
+      - {"n": 70, "answer": "I'm afraid I haven't got any.", "vi": "Tiếc là mình không có đồng nào."}
+      - {"n": 71, "answer": "Is it all right if I leave early today?", "vi": "Hôm nay em về sớm được không ạ?"}
+      - {"n": 72, "answer": "Yes, that's fine. See you tomorrow.", "vi": "Được. Mai gặp lại."}
+      - {"n": 73, "answer": "Do you mind if I record the lesson?", "vi": "Em ghi âm bài học có được không ạ?"}
+      - {"n": 74, "answer": "No, go ahead. But please don't share it.", "vi": "Không, em cứ ghi. Nhưng đừng chia sẻ nhé."}
+    lines:
+      - {"emma": "Sixty-nine. Could I borrow some money? I'll pay you back on Friday. Could I borrow some money? I'll pay you back on Friday.", "focus": 0}
+      - {"tom": "Seventy. I'm afraid I haven't got any. I'm afraid I haven't got any.", "focus": 1, "reveal": [69]}
+      - {"tom": "Seventy-one. Is it all right if I leave early today? Is it all right if I leave early today?", "focus": 2, "reveal": [70]}
+      - {"emma": "Seventy-two. Yes, that's fine. See you tomorrow. Yes, that's fine. See you tomorrow.", "focus": 3, "reveal": [71]}
+      - {"tom": "Seventy-three. Do you mind if I record the lesson? Do you mind if I record the lesson?", "focus": 4, "reveal": [72]}
+      - {"emma": "Seventy-four. No, go ahead. But please don't share it. No, go ahead. But please don't share it.", "focus": 5, "reveal": [73]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [74]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (75–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 75, "answer": "Could I ask you a favour?", "vi": "Mình nhờ bạn một việc được không?"}
+      - {"n": 76, "answer": "Sure. What is it?", "vi": "Được chứ. Việc gì vậy?"}
+      - {"n": 77, "answer": "Thanks for lending me your laptop.", "vi": "Cảm ơn đã cho mình mượn máy tính."}
+      - {"n": 78, "answer": "No problem. Any time!", "vi": "Không có gì. Lúc nào cũng được!"}
+    lines:
+      - {"emma": "Seventy-five. Could I ask you a favour? Could I ask you a favour?", "focus": 0}
+      - {"tom": "Seventy-six. Sure. What is it? Sure. What is it?", "focus": 1, "reveal": [75]}
+      - {"tom": "Seventy-seven. Thanks for lending me your laptop. Thanks for lending me your laptop.", "focus": 2, "reveal": [76]}
+      - {"emma": "Seventy-eight. No problem. Any time! No problem. Any time!", "focus": 3, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 64.", "say": "Well done! See you in Unit sixty-four.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 64."}
+

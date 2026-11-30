@@ -1,0 +1,550 @@
+# Video Oxford Word Skills Basic · Unit 63 — I can ask for things (sách in tr. 158–159, Answer key tr. 220).
+# UNIT KHÓ (đợt 44): nhờ (Can / Could you…, please? · Could you possibly…?) và xin phép (Can / Could I…? · Is it OK / all right if
+# I…? · Do you mind if I…?), cách đồng ý và từ chối lịch sự (Sure. · No problem. · Of course. · Go ahead. · That's fine. · I'm
+# afraid I can't.), lend / borrow, bring / take — năm bài; người Việt hay nhầm lend / borrow (cùng là "mượn"), trả lời Yes cho Do you
+# mind if…?, I'm afraid but…, change place, borrow your toilet. Video khoảng 12 phút: phần sách, rồi bảng nhờ / xin phép, câu nhờ
+# giám khảo trong bài thi Nói (Could you repeat the question, please?), tình huống (đến lượt bạn), đóng vai trong lớp, ÔN TẬP (lỗi
+# hay gặp) và LUYỆN NÓI CHUNG (Part 1 "borrowing and lending", Part 2 "a time when you borrowed something from someone": bài mẫu
+# của Tom và Emma, rồi đến lượt bạn). Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự
+# trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–5 theo Answer key tr. 220 (bài 1: mỗi chỗ trống một dòng 1a / 1b…, chỗ trống khác ghi "…"; bài 2, 3, 4: đáp án
+# tham khảo; bài 3: từ in đậm ghi trong ngoặc; bài 5 Test yourself: năm dòng trống).
+# Hình trong sách: bảng Requests and responses (hai cảnh, khung theo hàng và cột Responses), Glossary (tranh bring / take, rồi năm
+# định nghĩa), Spotlight Being polite, tranh thư viện có sáu cặp bong bóng (khung theo cặp hỏi – đáp), Glossary phần B và Spotlight
+# lend and borrow (hai cảnh) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Khoa là bạn thân của Tom (Unit 13–15), gia đình Tom ở Đà Lạt, Tom học
+# đại học ở TP. Hồ Chí Minh; Emma dạy ở TP. Hồ Chí Minh ba năm. Mới: năm ngoái, một tuần trước kỳ thi cuối năm, máy tính của Tom hỏng,
+# Tom mượn máy của Khoa bốn ngày, trả kèm một hộp dâu tây Đà Lạt; tháng đầu ở TP. Hồ Chí Minh, mùa mưa, Emma mượn áo mưa của bà chủ
+# một cửa hàng nhỏ, hôm sau trả kèm sô-cô-la từ Anh, giờ tuần nào cũng mua trái cây ở đó.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U63-asking-for-things.yaml
+id: U63-asking-for-things
+activity: U63-words
+title: "Unit 63 · Asking for things"
+subtitle: "I can ask for things"
+title_vi: "Nhờ và xin phép: Can / Could you…, please? · Could you possibly…? · Can / Could I…? · Is it OK / all right if I…? · Do you mind if I…? · Sure. · No problem. · Of course. · Go ahead. · I'm afraid I can't. · lend / borrow · bring / take"
+tag: "SOCIAL ENGLISH · UNIT 63"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 63: asking for things. Today: polite requests, and asking for permission."
+        say: "Welcome to Unit sixty-three: asking for things. Today: polite requests, and asking for permission."
+        vi: "Unit 63: nhờ người khác và xin phép — một cách lịch sự."
+      - tom: "In the IELTS speaking test, you can say: could you repeat the question, please? No countdown: pause the video whenever you want to answer."
+        say: "In the eye-elts speaking test, you can say: could you repeat the question, please? No countdown: pause the video whenever you want to answer."
+        vi: "Trong bài thi Nói có thể nói: Could you repeat the question, please?; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Nhờ và trả lời"
+    heading: "A · Requests and responses (1)"
+    heading_vi: "tr. 158 — Can you…, please? · Could you…, please? · Could you possibly…? – Sure. / OK. / No problem. / Of course."
+    image: {pdf: course-book, page: 159, clip: [24, 94, 258, 200]}
+    items:
+      - {box: [30, 115, 173.5, 142.5]}
+      - {box: [30, 142.5, 173.5, 170]}
+      - {box: [30, 170, 173.5, 198.5]}
+      - {box: [173.5, 115, 252, 198.5]}
+    lines:
+      - {emma: "Look at page one hundred and fifty-eight: requests in the classroom. The teacher says: can you bring the dictionaries here, please?", focus: 0, vi: "Can you …, please?: bạn … giúp được không?"}
+      - {tom: "Sure.", focus: 3, vi: "Sure.: được chứ."}
+      - {emma: "Could you finish this exercise for homework, please?", focus: 1, vi: "finish: làm xong · for homework: làm ở nhà"}
+      - {tom: "OK. Yeah, sure.", focus: 3}
+      - {emma: "Yuri, could you possibly take these books to the staffroom?", focus: 2, vi: "could you possibly…?: lịch sự hơn · staffroom: phòng giáo viên"}
+      - {tom: "Yeah, no problem. Or: yes, of course. These are all ways to say yes.", focus: 3, vi: "No problem. / Of course.: không vấn đề gì / tất nhiên rồi"}
+
+  - kind: figure
+    heading: "A · Requests and responses (2)"
+    heading_vi: "tr. 158 — change places with · lend · wait – (No), I'm afraid I can't."
+    image: {pdf: course-book, page: 159, clip: [24, 198, 258, 287]}
+    items:
+      - {box: [30, 198.5, 173.5, 225.5]}
+      - {box: [30, 225.5, 173.5, 255]}
+      - {box: [30, 255, 173.5, 283]}
+      - {box: [173.5, 198.5, 252, 283]}
+    lines:
+      - {emma: "Elena, can you change places with Gabi?", say: "Elena, can you change places with Gabby?", focus: 0, vi: "change places with: đổi chỗ với"}
+      - {tom: "Yes, of course.", focus: 0}
+      - {emma: "Could you lend me a pen, Boris?", focus: 1, vi: "lend: cho mượn"}
+      - {tom: "Sure.", focus: 1}
+      - {emma: "Dmitri, could you possibly wait here a few minutes?", focus: 2, vi: "wait: chờ, đợi"}
+      - {tom: "No, I'm afraid I can't. That's a polite way to say no.", focus: 3, vi: "I'm afraid I can't.: tiếc là tôi không … được — từ chối lịch sự"}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary · bring and take"
+    heading_vi: "tr. 158 — bring: mang đến (chỗ người nói) · take: mang đi (chỗ khác)"
+    image: {pdf: course-book, page: 159, clip: [262, 96, 492, 268]}
+    items:
+      - {box: [266, 124, 368, 264]}
+      - {box: [378, 124, 481, 264]}
+    lines:
+      - {tom: "Look at the glossary. Bring: the teacher wants the dictionaries here, so the student brings them to her.", focus: 0, vi: "bring: mang đến (chỗ người nói)"}
+      - {emma: "Take: the teacher wants the books in a different place, so the boy takes them there, for example to the staffroom.", focus: 1, vi: "take: mang đi (chỗ khác)"}
+      - {tom: "So: bring it here, but take it there.", focus: 1, vi: "bring … here · take … there"}
+
+  - kind: figure
+    heading: "Glossary · finish, change places, lend, wait, I'm afraid I can't"
+    heading_vi: "tr. 158 — I'm afraid I can't = I'm sorry, but I can't (không nói I'm afraid but I can't)"
+    image: {pdf: course-book, page: 159, clip: [262, 268, 492, 398]}
+    items:
+      - {box: [263.5, 275.5, 481, 300]}
+      - {box: [263.5, 299.5, 481, 324]}
+      - {box: [263.5, 323.5, 481, 346.5]}
+      - {box: [263.5, 347.5, 481, 372]}
+      - {box: [263.5, 371.5, 481, 394.5]}
+    lines:
+      - {emma: "Finish something: do or complete the last part of something.", focus: 0, vi: "finish: làm xong"}
+      - {tom: "Change places. For example, Elena sits in Gabi's place, and Gabi sits in Elena's place.", say: "Change places. For example, Elena sits in Gabby's place, and Gabby sits in Elena's place.", focus: 1, vi: "change places: đổi chỗ (luôn là places)"}
+      - {emma: "Lend: give something to someone to use for a short time.", say: "Lend: give something to someone to yooz for a short time.", focus: 2, vi: "lend: cho mượn"}
+      - {tom: "Wait: stay in one place for a short time until something happens.", focus: 3, vi: "wait: chờ, đợi"}
+      - {emma: "I'm afraid I can't means: I'm sorry, but I can't. We don't say: I'm afraid but I can't.", focus: 4, vi: "I'm afraid ở đây là \"tiếc là\", không phải \"sợ\""}
+
+  - kind: figure
+    chapter: "Spotlight: lịch sự"
+    heading: "Spotlight · Being polite"
+    heading_vi: "tr. 158 — can = could · could you possibly…? lịch sự hơn · please · I'm afraid…"
+    image: {pdf: course-book, page: 159, clip: [24, 288, 258, 405]}
+    items:
+      - {box: [32, 317, 252, 330]}
+      - {box: [32, 329.5, 252, 352]}
+      - {box: [32, 353.5, 252, 376]}
+      - {box: [32, 377.5, 252, 401.5]}
+    lines:
+      - {emma: "Look at the spotlight: being polite. Can and could have the same meaning in the table.", focus: 0, vi: "can = could khi nhờ"}
+      - {tom: "Could you possibly is more polite, for a bigger request.", focus: 1, vi: "could you possibly: lịch sự hơn, khi nhờ việc lớn hơn"}
+      - {emma: "Please is very common, and makes a request more polite.", focus: 2, vi: "please: làm lời nhờ lịch sự hơn"}
+      - {tom: "And I'm afraid is used to say politely that you are sorry about something.", focus: 3, vi: "I'm afraid…: lịch sự báo một tin không vui"}
+
+  - kind: blanks
+    chapter: "Bài 1: hoàn thành hội thoại"
+    heading: "Exercise 1 · Complete the dialogues with one word in each space (1–2)"
+    heading_vi: "Ví dụ: Can you clean the board? — mỗi chỗ trống một dòng, chỗ trống khác ghi … (Answer key tr. 220)"
+    items:
+      - {n: "1a", q: "Can ___ lend … a pen?", answer: "you"}
+      - {n: "1b", q: "Can … lend ___ a pen?", answer: "me"}
+      - {n: "1c", q: "~ Yes, ___ course.", answer: "of"}
+      - {n: "2a", q: "Could you ___ the books here, …?", answer: "bring"}
+      - {n: "2b", q: "Could you … the books here, ___?", answer: "please"}
+      - {n: "2c", q: "~ Yes, ___ problem.", answer: "no"}
+    lines:
+      - emma: "Exercise 1. Complete the dialogues with one word in each space. The example is: can you clean the board? Pause the video and try."
+        say: "Exercise one. Complete the dialogues with one word in each space. The example is: can you clean the board? Pause the video and try."
+        vi: "Bài 1: mỗi chỗ trống một từ."
+      - {tom: "Dialogue one. Can you lend me a pen? Yes, of course.", reveal: ["1a", "1b", "1c"], focus: 2}
+      - {tom: "Dialogue two. Could you bring the books here, please? Yes, no problem.", reveal: ["2a", "2b", "2c"], focus: 5}
+
+  - kind: blanks
+    heading: "Exercise 1 · Complete the dialogues with one word in each space (3–4)"
+    heading_vi: "Hội thoại 3–4 — mỗi chỗ trống một dòng (Answer key tr. 220)"
+    items:
+      - {n: "3a", q: "Could you ___ wait here a few …?", answer: "possibly"}
+      - {n: "3b", q: "Could you … wait here a few ___?", answer: "minutes"}
+      - {n: "3c", q: "~ I'm ___ I can't.", answer: "afraid"}
+      - {n: "4a", q: "Lia, can you ___ places … Maris, …?", answer: "change"}
+      - {n: "4b", q: "Lia, can you … places ___ Maris, …?", answer: "with"}
+      - {n: "4c", q: "Lia, can you … places … Maris, ___?", answer: "please"}
+      - {n: "4d", q: "~ Yeah, ___.", answer: "sure"}
+    lines:
+      - {emma: "Now dialogues three and four. Pause the video and try.", focus: 0}
+      - {tom: "Dialogue three. Could you possibly wait here a few minutes? I'm afraid I can't.", reveal: ["3a", "3b", "3c"], focus: 2}
+      - {tom: "Dialogue four. Lia, can you change places with Maris, please? Yeah, sure.", reveal: ["4a", "4b", "4c", "4d"], focus: 6}
+
+  - kind: blanks
+    chapter: "Bài 2: viết lời nhờ và trả lời"
+    heading: "Exercise 2 · Write requests and responses"
+    heading_vi: "Dùng can, could, could … possibly và nhiều cách trả lời. Ví dụ: Could you take these books away, please? – Yes, sure. (đáp án tham khảo, tr. 220)"
+    items:
+      - {n: 1, q: "finish / exercise / homework  →  ___", answer: "Could you finish this exercise for homework, please? – Yes, sure."}
+      - {n: 2, q: "Luca / change places / Maria  →  ___", answer: "Luca, can you change places with Maria, please? – Yes, no problem."}
+      - {n: 3, q: "bring / notebook / tomorrow  →  ___", answer: "Could you bring your notebook tomorrow, please? – I'm afraid I can't."}
+      - {n: 4, q: "lend / pencil  →  ___", answer: "Can you lend me a pencil, please? – Yes, sure."}
+      - {n: 5, q: "wait / classroom a few minutes  →  ___", answer: "Could you possibly wait in the classroom a few minutes? – Yes, no problem."}
+    lines:
+      - emma: "Exercise 2. Use the words to write requests and responses. Use can, could, and could possibly, and different responses. The example is: could you take these books away, please? Yes, sure. Pause the video and try."
+        say: "Exercise two. Yooz the words to write requests and responses. Yooz can, could, and could possibly, and different responses. The example is: could you take these books away, please? Yes, sure. Pause the video and try."
+        vi: "Bài 2: dùng từ gợi ý viết lời nhờ và câu trả lời."
+      - {tom: "One. Could you finish this exercise for homework, please? Yes, sure. Two. Luca, can you change places with Maria, please? Yes, no problem.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Could you bring your notebook tomorrow, please? I'm afraid I can't.", reveal: [3], focus: 2}
+      - {tom: "Four. Can you lend me a pencil, please? Yes, sure. Five. Could you possibly wait in the classroom a few minutes? Yes, no problem.", reveal: [4, 5], focus: 4}
+      - {emma: "These are possible answers. You can use can or could, and any yes or no response.", say: "These are possible answers. You can yooz can or could, and any yes or no response.", focus: 4, vi: "Đáp án tham khảo: can hay could đều được, trả lời đồng ý hay từ chối đều được."}
+
+  - kind: figure
+    chapter: "Xin phép"
+    heading: "B · Asking for and giving permission"
+    heading_vi: "tr. 159 — Is it all right if I…? · Do you mind if I…? · Could I borrow…? · Is it OK if I…? · Can I…?"
+    image: {pdf: course-book, page: 160, clip: [15, 40, 494, 216]}
+    items:
+      - {box: [24, 46, 140, 97]}
+      - {box: [24, 101, 140, 154]}
+      - {box: [16, 159, 140, 214]}
+      - {box: [362, 50, 478, 104]}
+      - {box: [348, 116, 490, 159]}
+      - {box: [358, 171, 490, 214]}
+    lines:
+      - {emma: "Part B: asking for and giving permission. Two students are in a library. Could you lend me your dictionary? Sure.", focus: 0, vi: "permission: sự cho phép"}
+      - {tom: "Is it all right if I sit in that chair? Yes, that's fine.", focus: 1, vi: "Is it all right if I…?: tôi … có được không?"}
+      - {emma: "Do you mind if I look at your answers? No, go ahead.", focus: 2, vi: "Do you mind if I…? – No, go ahead.: trả lời No là đồng ý!"}
+      - {tom: "Could I borrow your pen? I'm afraid I need it.", focus: 3, vi: "borrow: mượn"}
+      - {emma: "Is it OK if I close the door? Yes, sure.", say: "Is it OK if I cloze the door? Yes, sure.", focus: 4}
+      - {tom: "Can I open the window? Sure, go ahead.", focus: 5, vi: "go ahead: cứ tự nhiên"}
+
+  - kind: figure
+    heading: "Glossary · go ahead, that's fine, all right, Do you mind if…?"
+    heading_vi: "tr. 159 — go ahead / that's fine: cho phép · all right = OK · Do you mind if…? – No, go ahead: không phiền gì"
+    image: {pdf: course-book, page: 160, clip: [22, 216, 262, 330]}
+    items:
+      - {box: [26.5, 240.5, 259, 277]}
+      - {box: [26.5, 277, 259, 289]}
+      - {box: [26.5, 289, 259, 325.5]}
+    lines:
+      - {tom: "Look at the glossary. Go ahead, or that's fine: you say these when you give someone permission to do something.", focus: 0, vi: "go ahead / that's fine: cho phép"}
+      - {emma: "All right means OK.", focus: 1}
+      - {tom: "Do you mind if…? means: is it a problem for you if…? The answer: no, go ahead, means: it's not a problem.", focus: 2, vi: "No, go ahead = không phiền gì, cứ làm đi"}
+
+  - kind: figure
+    chapter: "Spotlight: lend và borrow"
+    heading: "Spotlight · lend and borrow"
+    heading_vi: "tr. 159 — borrow something from someone: mượn · lend someone something: cho mượn"
+    image: {pdf: course-book, page: 160, clip: [276, 216, 488, 326]}
+    items:
+      - {box: [281.5, 246.5, 480.5, 270.5]}
+      - {box: [281.5, 270.5, 480.5, 294.5]}
+      - {box: [281.5, 294.5, 480.5, 318.5]}
+    lines:
+      - {emma: "Now the spotlight: lend and borrow. If you borrow a pen from someone, you use their pen, then give it back.", say: "Now the spotlight: lend and borrow. If you borrow a pen from someone, you yooz their pen, then give it back.", focus: 0, vi: "borrow something from someone: mượn của ai"}
+      - {tom: "If you lend someone a pen, you give them your pen to use for a short time.", say: "If you lend someone a pen, you give them your pen to yooz for a short time.", focus: 1, vi: "lend someone something: cho ai mượn"}
+      - {emma: "So: could I borrow your pen? is the same as: could you lend me your pen?", focus: 2}
+
+  - kind: blanks
+    chapter: "Bài 3: đổi từ in đậm"
+    heading: "Exercise 3 · Write new sentences: change the bold words"
+    heading_vi: "Nghĩa không đổi; từ in đậm ghi trong ngoặc. Ví dụ: Can we sit down? → Is it OK if we sit down? (tham khảo, tr. 220)"
+    items:
+      - {n: 1, q: "Is it OK if I use this dictionary? (OK)  →  ___", answer: "Is it all right if I use this dictionary?"}
+      - {n: 2, q: "Is it OK if I make a coffee? (Is it OK)  →  ___", answer: "Do you mind if I make a coffee?"}
+      - {n: 3, q: "Can I stay for another ten minutes? (Can)  →  ___", answer: "Could I stay for another ten minutes?"}
+      - {n: 4, q: "Is it OK to close the window? (to)  →  ___", answer: "Is it OK if I close the window?"}
+      - {n: 5, q: "Can you lend me your book? (Can you lend me)  →  ___", answer: "Can I borrow your book?"}
+      - {n: 6, q: "Can I sit here? ~ Yes, of course. (of course)  →  ___", answer: "Yes, sure / no problem / go ahead / that's fine."}
+      - {n: 7, q: "Can I use the computer? ~ I'm sorry but I need it. (I'm sorry but)  →  ___", answer: "I'm afraid I need it."}
+      - {n: 8, q: "Is it OK to have my coffee here? ~ Yes, sure. (OK · sure)  →  ___", answer: "Is it all right to have my coffee here? – Yes, of course."}
+    lines:
+      - emma: "Exercise 3. Write new sentences. Change the bold words. The meaning must be the same. The example is: can we sit down? Is it OK if we sit down? Pause the video and try."
+        say: "Exercise three. Write new sentences. Change the bold words. The meaning must be the same. The example is: can we sit down? Is it OK if we sit down? Pause the video and try."
+        vi: "Bài 3: đổi từ in đậm, giữ nguyên nghĩa."
+      - {tom: "One. Is it all right if I use this dictionary? Two. Do you mind if I make a coffee? Or: is it all right if I make a coffee? Three. Could I stay for another ten minutes? Four. Is it OK if I close the window?", say: "One. Is it all right if I yooz this dictionary? Two. Do you mind if I make a coffee? Or: is it all right if I make a coffee? Three. Could I stay for another ten minutes? Four. Is it OK if I cloze the window?", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. Can I borrow your book? Six. Yes, sure. Or: no problem, go ahead, that's fine. Seven. I'm afraid I need it. Eight. Is it all right to have my coffee here? Yes, of course.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 4: xin phép"
+    heading: "Exercise 4 · Ask for permission: use different words in each sentence"
+    heading_vi: "Ví dụ: You want to sit near the window. → Can I sit near the window? (tham khảo, tr. 220)"
+    items:
+      - {n: 1, q: "You want to go at one o'clock today.  →  ___", answer: "Do you mind if I go at one o'clock today?"}
+      - {n: 2, q: "You want to borrow a rubber.  →  ___", answer: "Could I borrow a rubber?"}
+      - {n: 3, q: "You want to go to the toilet.  →  ___", answer: "Is it OK if I go to the toilet?"}
+      - {n: 4, q: "You want to sit in a different seat.  →  ___", answer: "Is it all right if I sit in a different seat?"}
+    lines:
+      - emma: "Exercise 4. Ask for permission. Use different words in each sentence. The example is: you want to sit near the window. Can I sit near the window? Pause the video and try."
+        say: "Exercise four. Ask for permission. Yooz different words in each sentence. The example is: you want to sit near the window. Can I sit near the window? Pause the video and try."
+        vi: "Bài 4: xin phép, mỗi câu một cách khác nhau."
+      - {tom: "One. Do you mind if I go at one o'clock today? Two. Could I borrow a rubber? A rubber is for removing pencil mistakes.", reveal: [1, 2], focus: 1, vi: "rubber: cục tẩy (Anh-Anh; Anh-Mỹ: eraser)"}
+      - {tom: "Three. Is it OK if I go to the toilet? Four. Is it all right if I sit in a different seat?", reveal: [3, 4], focus: 3}
+
+  - kind: blanks
+    chapter: "Bài 5: Test yourself"
+    heading: "Exercise 5 · Test yourself: five more ways to give permission"
+    heading_vi: "Ví dụ: Yes, sure. — viết năm cách khác có trong unit (Answer key tr. 220)"
+    items:
+      - {n: 1, q: "___", answer: "OK."}
+      - {n: 2, q: "___", answer: "Yes, no problem."}
+      - {n: 3, q: "___", answer: "Yes, of course."}
+      - {n: 4, q: "___", answer: "Go ahead."}
+      - {n: 5, q: "___", answer: "Yes, that's fine."}
+    lines:
+      - emma: "Exercise 5. Test yourself. Write five more ways to give permission from this unit. The example is: yes, sure. Pause the video and try."
+        say: "Exercise five. Test yourself. Write five more ways to give permission from this unit. The example is: yes, sure. Pause the video and try."
+        vi: "Bài 5: viết năm cách cho phép."
+      - {tom: "OK. Yes, no problem. Yes, of course.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Go ahead. And: yes, that's fine.", reveal: [4, 5], focus: 4}
+
+  - kind: bullets
+    chapter: "Nhờ hay xin phép?"
+    heading: "Requests and permission: the patterns"
+    heading_vi: "Thêm ngoài sách — nhờ người khác làm (you) hay xin phép để mình làm (I)"
+    items:
+      - {en: "Request (you do it): Can / Could you…? · Could you possibly…? · …, please?", vi: "nhờ: bạn làm giúp"}
+      - {en: "Permission (I do it): Can / Could I…? · Is it OK / all right if I…? · Do you mind if I…?", vi: "xin phép: tôi làm"}
+      - {en: "Yes: Sure. · OK. · No problem. · Of course. · Go ahead. · That's fine.", vi: "đồng ý"}
+      - {en: "No, politely: I'm afraid I can't. · Sorry, I'm afraid I need it.", vi: "từ chối lịch sự"}
+      - {en: "Do you mind if I…? – No, go ahead. (= OK!)", vi: "Do you mind…?: trả lời No là đồng ý"}
+    lines:
+      - {emma: "Let's put it together. A request: you want someone to do something. Can you, could you, could you possibly, and please.", focus: 0}
+      - {tom: "Permission: you want to do something. Can I, could I, is it OK if I, is it all right if I, and do you mind if I.", focus: 1}
+      - {emma: "To say yes: sure, OK, no problem, of course, go ahead, that's fine.", focus: 2}
+      - {tom: "To say no politely: I'm afraid I can't. Or: sorry, I'm afraid I need it.", focus: 3}
+      - {emma: "Be careful with: do you mind if I…? The answer no means: it's not a problem. No, go ahead!", focus: 4}
+
+  - kind: bullets
+    chapter: "Nhờ giám khảo trong bài thi Nói"
+    heading: "In the IELTS speaking test: polite requests to the examiner"
+    heading_vi: "Thêm ngoài sách — khi không nghe rõ câu hỏi"
+    items:
+      - {en: "Sorry, could you repeat the question, please?", vi: "Xin lỗi, nhắc lại câu hỏi giúp em được không ạ?"}
+      - {en: "Could you say that again, please?", vi: "Nói lại giúp em được không ạ?"}
+      - {en: "Sorry, could you speak a bit more slowly, please?", vi: "nói chậm hơn một chút"}
+      - {en: "Not: What? · Repeat! · Again!", vi: "đừng nói cộc lốc"}
+    lines:
+      - {tom: "In the speaking test, it's OK to ask the examiner for help. If you don't hear the question, say: sorry, could you repeat the question, please?", focus: 0}
+      - {emma: "Or: could you say that again, please?", focus: 1}
+      - {tom: "Or: sorry, could you speak a bit more slowly, please?", focus: 2}
+      - {emma: "But don't just say: what? Or: repeat! That isn't polite.", focus: 3, vi: "Nói cộc lốc là bất lịch sự."}
+
+  - kind: qa
+    chapter: "Tình huống: bạn nói gì?"
+    heading: "What do you say? · Make a request or ask for permission"
+    heading_vi: "Nghe tình huống, tạm dừng video và nói; rồi nghe Tom nói và Emma trả lời"
+    items:
+      - q: "Your flatmate is going to the shop. You need some milk."
+        a: "Could you buy some milk for me, please? – Yes, no problem."
+        ask: emma
+        by: tom
+        phrases: ["Could you … for me, please?"]
+      - q: "You want to use your friend's phone charger."
+        a: "Can I borrow your charger for an hour? – Sure, go ahead."
+        ask: emma
+        by: tom
+        phrases: ["Can I borrow your …?"]
+      - q: "It's very hot in the classroom, and the window is closed."
+        a: "Is it OK if I open the window? – Yes, that's fine."
+        ask: emma
+        by: tom
+        phrases: ["Is it OK if I…?"]
+      - q: "You want to leave work early on Friday."
+        a: "Do you mind if I leave early on Friday? – No, that's fine."
+        ask: emma
+        by: tom
+        phrases: ["Do you mind if I…?"]
+      - q: "Your friend wants to borrow your motorbike, but you need it. Say no politely."
+        a: "Sorry, I'm afraid I need it today."
+        ask: emma
+        by: tom
+        phrases: ["Sorry, I'm afraid…"]
+    lines:
+      - {emma: "Now, what do you say? Pause the video and make a request, or ask for permission. Your flatmate is going to the shop. You need some milk.", focus: 0}
+      - {tom: "Could you buy some milk for me, please?", reveal: 0}
+      - {emma: "Yes, no problem. Next: you want to use your friend's phone charger.", say: "Yes, no problem. Next: you want to yooz your friend's phone charger.", focus: 1}
+      - {tom: "Can I borrow your charger for an hour?", reveal: 1}
+      - {emma: "Sure, go ahead. It's very hot in the classroom, and the window is closed.", focus: 2}
+      - {tom: "Is it OK if I open the window?", reveal: 2}
+      - {emma: "Yes, that's fine. You want to leave work early on Friday.", focus: 3}
+      - {tom: "Do you mind if I leave early on Friday?", reveal: 3}
+      - {emma: "No, that's fine. And your friend wants to borrow your motorbike, but you need it. Say no politely.", focus: 4}
+      - {tom: "Sorry, I'm afraid I need it today.", reveal: 4, vi: "Xin lỗi, tiếc là hôm nay mình cần dùng."}
+
+  - kind: qa
+    chapter: "Đóng vai: trong lớp học"
+    heading: "Role play · In class: Tom asks Emma"
+    heading_vi: "Tom là học viên, Emma là giáo viên — tạm dừng sau mỗi câu hỏi, tự trả lời trước rồi nghe Emma"
+    items:
+      - q: "Emma, could you possibly explain this word again?"
+        a: "Yes, of course. Which word?"
+        ask: tom
+        by: emma
+        phrases: ["Yes, of course."]
+      - q: "Is it all right if I record the lesson on my phone?"
+        a: "Yes, that's fine. But please don't share it."
+        ask: tom
+        by: emma
+        phrases: ["Yes, that's fine. But please…"]
+      - q: "Do you mind if I sit near the window? I can't see the board very well."
+        a: "No, go ahead."
+        ask: tom
+        by: emma
+        phrases: ["No, go ahead."]
+      - q: "Could I borrow your dictionary for the weekend?"
+        a: "I'm afraid I need it. But you can use the one in the library."
+        ask: tom
+        by: emma
+        phrases: ["I'm afraid I need it.", "But you can…"]
+    lines:
+      - {tom: "Now a role play in class. I'm the student, and Emma is the teacher. Emma, could you possibly explain this word again?", focus: 0}
+      - {emma: "Yes, of course. Which word?", reveal: 0}
+      - {tom: "Is it all right if I record the lesson on my phone?", focus: 1}
+      - {emma: "Yes, that's fine. But please don't share it.", reveal: 1, vi: "Được, nhưng đừng chia sẻ nhé."}
+      - {tom: "Do you mind if I sit near the window? I can't see the board very well.", focus: 2}
+      - {emma: "No, go ahead.", reveal: 2}
+      - {tom: "Could I borrow your dictionary for the weekend?", focus: 3}
+      - {emma: "I'm afraid I need it. But you can use the one in the library.", say: "I'm afraid I need it. But you can yooz the one in the library.", reveal: 3, vi: "Tiếc là chị cần dùng; em mượn cuốn ở thư viện nhé."}
+
+  - kind: practice
+    chapter: "Tình huống: đến lượt bạn"
+    heading: "Your turn · What do you say?"
+    heading_vi: "Tạm dừng video sau mỗi tình huống và nói"
+    items:
+      - {q: "You didn't hear the examiner's question.", hint: "Sorry, could you repeat the question, please?"}
+      - {q: "You want to borrow your friend's laptop for a day.", hint: "Could I possibly borrow…? · Could you lend me…?"}
+      - {q: "You want to close the door. Ask your teacher.", hint: "Is it OK if I…? · Do you mind if I…?"}
+      - {q: "Your friend asks: can you help me move house on Sunday? You're busy.", hint: "I'm afraid I can't. I'm …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each situation, and speak.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và nói."}
+      - {emma: "You didn't hear the examiner's question.", focus: 0, pause: 0.5}
+      - {emma: "You want to borrow your friend's laptop for a day.", focus: 1, pause: 0.5}
+      - {emma: "You want to close the door. Ask your teacher.", say: "You want to cloze the door. Ask your teacher.", focus: 2, pause: 0.5}
+      - {emma: "Your friend asks: can you help me move house on Sunday? But you're busy.", focus: 3, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi nhờ và xin phép — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Can you borrow me your pen?  →  ___", answer: "Can you lend me your pen?"}
+      - {n: 2, q: "Could I lend your dictionary?  →  ___", answer: "Could I borrow your dictionary?"}
+      - {n: 3, q: "Do you mind if I open the window? – Yes, go ahead.  →  ___", answer: "No, go ahead."}
+      - {n: 4, q: "I'm afraid but I can't.  →  ___", answer: "I'm afraid I can't."}
+      - {n: 5, q: "Can you change place with me?  →  ___", answer: "Can you change places with me?"}
+      - {n: 6, q: "Can I borrow your toilet?  →  ___", answer: "Can I use your toilet?"}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Can you lend me your pen? Two. Could I borrow your dictionary? You borrow from someone, and you lend to someone.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. No, go ahead: yes means it's a problem. Four. I'm afraid I can't, with no but.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. Change places, with s. Six. Can I use your toilet? You borrow things that you take away and give back.", say: "Five. Change places, with ess. Six. Can I yooz your toilet? You borrow things that you take away and give back.", reveal: [5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Luyện nói chung: Part 1"
+    heading: "IELTS Part 1 · Borrowing and lending"
+    heading_vi: "Tom trả lời — tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Do you often borrow things from your friends?"
+        a: "Not often. Sometimes I borrow notes from my classmates before an exam."
+        ask: emma
+        by: tom
+        phrases: ["Not often.", "Sometimes I borrow … from…"]
+      - q: "Do you like lending things to other people?"
+        a: "Yes, usually. I'm happy to lend my books to my friends, but I don't like lending money."
+        ask: emma
+        by: tom
+        phrases: ["I'm happy to lend…", "but I don't like lending…"]
+      - q: "What do students often borrow?"
+        a: "Pens, notes, phone chargers… and sometimes motorbikes!"
+        ask: emma
+        by: tom
+        phrases: ["…, and sometimes…"]
+      - q: "Is it easy for you to say no when someone asks you for something?"
+        a: "Not really. I usually say yes. But I'm learning to say: I'm afraid I can't."
+        ask: emma
+        by: tom
+        phrases: ["Not really.", "I'm learning to say:…"]
+    lines:
+      - {emma: "Now, general speaking practice, like part one of the IELTS speaking test. The topic is borrowing and lending. Tom, do you often borrow things from your friends?", say: "Now, general speaking practice, like part one of the eye-elts speaking test. The topic is borrowing and lending. Tom, do you often borrow things from your friends?", focus: 0, vi: "Luyện nói chung kiểu Part 1: chủ đề mượn và cho mượn."}
+      - {tom: "Not often. Sometimes I borrow notes from my classmates before an exam.", reveal: 0, vi: "Không hay lắm; thỉnh thoảng mượn vở bạn trước kỳ thi."}
+      - {emma: "Do you like lending things to other people?", focus: 1}
+      - {tom: "Yes, usually. I'm happy to lend my books to my friends, but I don't like lending money.", reveal: 1, vi: "Thường là có; cho bạn mượn sách thì vui, nhưng không thích cho mượn tiền."}
+      - {emma: "What do students often borrow?", focus: 2}
+      - {tom: "Pens, notes, phone chargers… and sometimes motorbikes!", reveal: 2, vi: "Bút, vở ghi, sạc điện thoại… có khi cả xe máy!"}
+      - {emma: "Is it easy for you to say no when someone asks you for something?", focus: 3}
+      - {tom: "Not really. I usually say yes. But I'm learning to say: I'm afraid I can't.", reveal: 3, vi: "Không dễ lắm; Tom hay đồng ý, nhưng đang tập nói I'm afraid I can't."}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 1)"
+    heading: "Your turn · Part 1: borrowing and lending"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời bằng hai, ba câu"
+    items:
+      - {q: "Do you often borrow things from your friends?", hint: "Not often. · Sometimes I borrow … from …"}
+      - {q: "Do you like lending things to other people? Why / why not?", hint: "I'm happy to lend … · I don't like lending … because …"}
+      - {q: "What do people in your family often borrow from each other?", hint: "My sister often borrows my … · I sometimes borrow my dad's …"}
+      - {q: "How do you feel when someone doesn't give back something you lent them?", hint: "I feel a bit annoyed … · I ask them politely: could you …?"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "Do you often borrow things from your friends?", focus: 0, pause: 0.5}
+      - {emma: "Do you like lending things to other people? Why, or why not?", focus: 1, pause: 0.5}
+      - {emma: "What do people in your family often borrow from each other?", focus: 2, pause: 0.5}
+      - {emma: "How do you feel when someone doesn't give back something you lent them?", focus: 3, pause: 1.0}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a time when you borrowed something from someone"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Tom (mượn máy tính của Khoa)"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about a time when I borrowed a laptop from my best friend, Khoa. It was last year, a week before my end-of-year exams."
+        say: "I'd like to talk about a time when I borrowed a laptop from my best friend, Kwah. It was last year, a week before my end-of-year exams."
+        note: "what and who"
+      - text: "My old laptop suddenly stopped working, and I had to finish a long essay. So I called Khoa and asked: could you possibly lend me your laptop for a few days?"
+        say: "My old laptop suddenly stopped working, and I had to finish a long essay. So I called Kwah and asked: could you possibly lend me your laptop for a few days?"
+        note: "why you needed it"
+      - text: "He said: yes, of course, no problem! He brought it to my flat the same evening, and I finished my essay on time."
+        note: "what happened"
+      - text: "I gave it back after four days, with a big box of strawberries from Da Lat. I felt very grateful, because he really helped me."
+        say: "I gave it back after four days, with a big box of strawberries from Dah Lot. I felt very grateful, because he really helped me."
+        note: "how you felt"
+    lines:
+      - {emma: "Now part two. Describe a time when you borrowed something from someone. Tom, can you start speaking now, please?", focus: 0, vi: "Part 2: một lần bạn mượn đồ của ai đó."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma mượn áo mưa của bà chủ cửa hàng, Tom làm giám khảo"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about a time when I borrowed a raincoat from a shop owner. It was in my first month in Ho Chi Minh City, in the rainy season."
+        say: "I'd like to talk about a time when I borrowed a raincoat from a shop owner. It was in my first month in Ho Chee Min City, in the rainy season."
+        note: "what and who"
+      - text: "I was walking home from school, and suddenly it started to rain very hard. I didn't have an umbrella, so I waited outside a small shop."
+        note: "why you needed it"
+      - text: "The owner, an old lady, brought me a raincoat. I asked: could I borrow it until tomorrow? She smiled and said: of course, go ahead."
+        note: "what happened"
+      - text: "The next day, I took it back with some chocolates from England. I felt very happy, and now I buy my fruit from her every week."
+        note: "how you felt"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a time when you borrowed something from someone.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 2)"
+    heading: "Your turn · Part 2: a time when you borrowed something from someone"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý"
+    items:
+      - {q: "What did you borrow, and who did you borrow it from?", hint: "I'd like to talk about a time when I borrowed … from …"}
+      - {q: "When was it, and why did you need it?", hint: "It was … · My … stopped working · I didn't have …"}
+      - {q: "What did you say, and what happened?", hint: "I asked: could I borrow …? · He / She said: of course …"}
+      - {q: "How did you feel about it?", hint: "I felt very grateful / happy, because …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use borrow, lend, and could I possibly."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz borrow, lend, and could I possibly."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "What did you borrow, and who did you borrow it from?", focus: 0, pause: 0.5}
+      - {emma: "When was it, and why did you need it?", focus: 1, pause: 0.5}
+      - {emma: "What did you say, and what happened?", focus: 2, pause: 0.5}
+      - {emma: "How did you feel about it?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che đáp án, tự nhờ và xin phép theo các tình huống trong video"
+    items:
+      - {en: "Can / Could you…, please? · Could you possibly…? – Sure. / OK. / No problem. / Of course.", vi: "nhờ — đồng ý"}
+      - {en: "I'm afraid I can't. (= I'm sorry, but I can't.)", vi: "từ chối lịch sự"}
+      - {en: "Can / Could I…? · Is it OK / all right if I…? · Do you mind if I…? – No, go ahead. / That's fine.", vi: "xin phép — cho phép"}
+      - {en: "borrow something from someone · lend someone something · bring it here · take it there", vi: "mượn · cho mượn · mang đến · mang đi"}
+      - {en: "Next: Unit 64 · Invitations", vi: "Tiếp theo: Unit 64 · Lời mời"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Can you, could you, could you possibly, please. And the answers: sure, OK, no problem, of course.", focus: 0}
+      - {tom: "To say no politely: I'm afraid I can't.", focus: 1}
+      - {emma: "Permission: can I, could I, is it OK if I, is it all right if I, do you mind if I. No, go ahead. That's fine.", focus: 2}
+      - {tom: "Borrow something from someone. Lend someone something. Bring it here, and take it there.", focus: 3}
+      - {emma: "Next time, Unit 64: invitations. See you then!", say: "Next time, Unit sixty-four: invitations. See you then!", focus: 4}
