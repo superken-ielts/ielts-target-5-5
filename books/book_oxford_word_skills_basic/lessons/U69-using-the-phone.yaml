@@ -1,0 +1,513 @@
+# Video Oxford Word Skills Basic · Unit 69 — I can use the phone (sách in tr. 166–167, Answer key tr. 220–221).
+# UNIT KHÓ (đợt 44), unit cuối module Social English: số điện thoại (đọc từng số, double, oh / zero, area code), động từ (call / ring –
+# rang, text, take / leave a message), sự cố (the line is engaged / busy, out / isn't in, wrong number, the battery's flat) và hội thoại
+# điện thoại (Is that…? · Speaking. · This is… · Just a moment. · Who's calling? · ring someone back) — năm bài; người Việt hay nói Are
+# you Brenda?, I am Laura, đọc số theo cặp, và lúng túng khi nghe số, đánh vần tên trong bài nghe phần 1. Video khoảng 13 phút: phần sách,
+# rồi NGHE VÀ VIẾT kiểu bài nghe phần 1 (ghi lời nhắn: tên đánh vần, số điện thoại), các bước một cuộc gọi, Nói 1 (điện thoại ở Việt
+# Nam và ở Anh), đóng vai gọi điện (đến lượt bạn), ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (Part 2 "an important phone call": bài mẫu
+# của Tom và Emma, rồi đến lượt bạn). Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả
+# lời `pause: 1.0`).
+# Bài trong sách: đủ 1–5 theo Answer key tr. 220–221 (bài 2: chữ cái gợi ý của sách giữ nguyên, mỗi chỗ trống một dòng; bài 3 ABOUT YOU:
+# Tom trả lời — không đọc số di động thật, chỉ mã vùng 028 của TP. Hồ Chí Minh — rồi đến lượt bạn; bài 4: hai câu trả lời ghi trong
+# ngoặc; bài 5: số chỗ trống (1)–(11) như sách). Số điện thoại trong video thuộc dải 07700 900 xxx dành cho phim, sách như sách in.
+# Hình trong sách: bảng Phone numbers – Phone verbs – Phone problems (ba cảnh, khung theo dòng), Spotlight Saying phone numbers, hai hội
+# thoại phần B (khung theo lượt lời), Glossary B (hai cảnh) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom học đại học ở TP. Hồ Chí Minh từ hai năm trước, gia đình ở Đà Lạt; Emma
+# dạy ở TP. Hồ Chí Minh ba năm, bà ở Anh (đan áo, Unit 61). Mới: Tom ít gọi điện, chủ yếu nhắn tin qua ứng dụng, gọi bố mẹ ở Đà Lạt
+# tối Chủ nhật; Part 2: Tom nhận cuộc gọi báo đỗ ngành kinh doanh hai năm trước, chạy vào bếp báo bố mẹ; Emma phỏng vấn xin việc qua điện thoại với
+# trường ở TP. Hồ Chí Minh ba năm trước (đường truyền kém, phải nhờ nhắc lại), một tuần sau trường gọi lại nhận Emma; bà của Emma gọi
+# cho Emma mỗi Chủ nhật.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U69-using-the-phone.yaml
+id: U69-using-the-phone
+activity: U69-words
+title: "Unit 69 · Using the phone"
+subtitle: "I can use the phone"
+title_vi: "Gọi điện thoại: phone / mobile number · area code · double, oh / zero · call / ring – rang · text · take / leave a message · engaged / busy · out · wrong number · the battery's flat · Is that…? · Speaking. · This is… · Just a moment. · Who's calling? · ring someone back"
+tag: "SOCIAL ENGLISH · UNIT 69"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 69: using the phone. Today: phone numbers, phone verbs, phone problems, and phone conversations."
+        say: "Welcome to Unit sixty-nine: using the phone. Today: phone numbers, phone verbs, phone problems, and phone conversations."
+        vi: "Unit 69: số điện thoại, động từ, sự cố và hội thoại qua điện thoại."
+      - tom: "Part one of the IELTS listening test is often a phone call, with numbers and names. No countdown: pause the video whenever you want to answer."
+        say: "Part one of the eye-elts listening test is often a phone call, with numbers and names. No countdown: pause the video whenever you want to answer."
+        vi: "Phần 1 bài nghe IELTS thường là một cuộc gọi có số và tên; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Số điện thoại"
+    heading: "A · Phone numbers"
+    heading_vi: "tr. 166 — What's your phone / mobile number? · What's the (area) code for…?"
+    image: {pdf: course-book, page: 167, clip: [22, 94, 477, 148]}
+    items:
+      - {box: [102, 100.5, 339, 112.2]}
+      - {box: [102, 112.2, 339, 123.7]}
+      - {box: [102, 123.7, 339, 135.5]}
+      - {box: [345, 96, 468, 146]}
+    lines:
+      - {emma: "Look at page one hundred and sixty-six. What's your phone number? It's two four five seven three one.", focus: 0, vi: "phone number: số điện thoại"}
+      - {tom: "What's your mobile number? It's oh seven seven double oh, nine double oh, seven nine six.", focus: 1, vi: "mobile number: số di động"}
+      - {emma: "What's the code for Liverpool? Or: what's the area code? It's oh one five one.", focus: 2, vi: "area code: mã vùng"}
+      - {tom: "A phone at home has a phone number. Your mobile has a mobile number.", focus: 3}
+
+  - kind: figure
+    chapter: "Spotlight: đọc số điện thoại"
+    heading: "Spotlight · Saying phone numbers"
+    heading_vi: "tr. 166 — đọc từng số · hai số giống nhau: double · số 0: oh hoặc zero"
+    image: {pdf: course-book, page: 167, clip: [285, 351, 482, 455]}
+    items:
+      - {box: [290, 378.5, 478, 402]}
+      - {box: [290, 402, 478, 426]}
+      - {box: [290, 426.5, 478, 450]}
+    lines:
+      - {emma: "Look at the spotlight. Say each number. Two four five seven three one: two, four, five, seven, three, one.", focus: 0, vi: "đọc từng số, không đọc theo cặp"}
+      - {tom: "Say double when two numbers are the same. Thirty-three is: double three.", focus: 1, vi: "double: hai số giống nhau"}
+      - {emma: "For zero, say oh, or zero. Six oh two double four eight.", focus: 2, vi: "0: oh hoặc zero"}
+
+  - kind: figure
+    chapter: "Động từ điện thoại"
+    heading: "A · Phone verbs"
+    heading_vi: "tr. 166 — call / ring (PT rang) = phone · text · take a message · leave a message"
+    image: {pdf: course-book, page: 167, clip: [22, 148, 477, 251]}
+    items:
+      - {box: [101, 151, 475, 170]}
+      - {box: [101, 170, 475, 196]}
+      - {box: [101, 196, 475, 222.5]}
+      - {box: [101, 222.5, 475, 249]}
+    lines:
+      - {emma: "Phone verbs. You call or ring someone. The past tense of ring is rang. It means: phone someone.", focus: 0, vi: "call / ring – rang = phone: gọi điện"}
+      - {tom: "You text someone: send someone a text, or a text message. For example: CUL8R means: see you later.", say: "You text someone: send someone a text, or a text message. For example: see, you, el, eight, ar means: see you later.", focus: 1, vi: "text: nhắn tin"}
+      - {emma: "You take a message: take information during a phone call, and give it to someone else.", focus: 2, vi: "take a message: ghi lời nhắn (cho người khác)"}
+      - {tom: "You leave a message: give information to someone on the phone, who then gives it to someone else.", focus: 3, vi: "leave a message: để lại lời nhắn"}
+
+  - kind: figure
+    chapter: "Sự cố khi gọi"
+    heading: "A · Phone problems"
+    heading_vi: "tr. 166 — the line is engaged / busy · out / isn't in · wrong number · the battery's flat"
+    image: {pdf: course-book, page: 167, clip: [22, 247, 477, 328]}
+    items:
+      - {box: [101, 249, 475, 276]}
+      - {box: [101, 276, 475, 292.5]}
+      - {box: [101, 292.5, 475, 308.5]}
+      - {box: [101, 308.5, 475, 325]}
+    lines:
+      - {emma: "Phone problems. The line is engaged, or busy: the person you phoned is speaking on the phone already.", focus: 0, vi: "engaged / busy: máy bận"}
+      - {tom: "The person is out, or isn't in: not there.", focus: 1, vi: "out / isn't in: không có ở đây"}
+      - {emma: "It's the wrong number: you make a mistake with the number.", focus: 2, vi: "wrong number: nhầm số"}
+      - {tom: "The battery's flat on the mobile: no electricity.", focus: 3, vi: "the battery's flat: hết pin"}
+
+  - kind: blanks
+    chapter: "Bài 1: giống hay khác"
+    heading: "Exercise 1 · Same or different? Write S or D."
+    heading_vi: "Ví dụ: He phoned / rang his sister. → S (Answer key tr. 220)"
+    items:
+      - {n: 1, q: "What's your phone / mobile number?  →  ___", answer: "D"}
+      - {n: 2, q: "… two six oh / zero four …  →  ___", answer: "S"}
+      - {n: 3, q: "I left / took a message.  →  ___", answer: "D"}
+      - {n: 4, q: "I'm sorry, she isn't in / 's out.  →  ___", answer: "S"}
+      - {n: 5, q: "The line was busy / engaged.  →  ___", answer: "S"}
+      - {n: 6, q: "I texted him / sent him a text.  →  ___", answer: "S"}
+    lines:
+      - emma: "Exercise 1. Same or different? Write S or D. The example is: he phoned his sister, or he rang his sister. That's S: the same. Pause the video and try."
+        say: "Exercise one. Same or different? Write ess or dee. The example is: he phoned his sister, or he rang his sister. That's ess: the same. Pause the video and try."
+        vi: "Bài 1: giống (S) hay khác (D)?"
+      - {tom: "One, D: a phone number and a mobile number are different. Two, S: oh and zero are the same. Three, D: you leave a message, or you take a message for someone else.", say: "One, dee: a phone number and a mobile number are different. Two, ess: oh and zero are the same. Three, dee: you leave a message, or you take a message for someone else.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four, S: she isn't in, she's out. Five, S: busy and engaged. Six, S: I texted him, I sent him a text.", say: "Four, ess: she isn't in, she's out. Five, ess: busy and engaged. Six, ess: I texted him, I sent him a text.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành hội thoại"
+    heading: "Exercise 2 · Complete the dialogues (1–2)"
+    heading_vi: "Mỗi chỗ trống một từ, chữ cái đầu cho sẵn. Ví dụ: Did you ring Jo this morning? (Answer key tr. 220)"
+    items:
+      - {n: "1a", q: "Did you ring Jo this morning? ~ Yes, but the line was e ___.", answer: "engaged"}
+      - {n: "1b", q: "I'll p ___ her later.", answer: "phone"}
+      - {n: "2a", q: "What's your phone n ___? ~ It's 345489.", answer: "number"}
+      - {n: "2b", q: "And the c ___ for Oxford is 01865.", answer: "code"}
+    lines:
+      - emma: "Exercise 2. Complete the dialogues with one word in each space. The first letter is there to help you. The example is: did you ring Jo this morning? Pause the video and try."
+        say: "Exercise two. Complete the dialogues with one word in each space. The first letter is there to help you. The example is: did you ring Jo this morning? Pause the video and try."
+        vi: "Bài 2: mỗi chỗ trống một từ, có chữ cái đầu gợi ý."
+      - {tom: "One. Did you ring Jo this morning? Yes, but the line was engaged. I'll phone her later.", reveal: ["1a", "1b"], focus: 1}
+      - {tom: "Two. What's your phone number? It's three four five four eight nine. And the code for Oxford is oh one eight six five.", reveal: ["2a", "2b"], focus: 3}
+
+  - kind: blanks
+    heading: "Exercise 2 · Complete the dialogues (3–4)"
+    heading_vi: "Hội thoại 3–4 (Answer key tr. 220)"
+    items:
+      - {n: "3a", q: "Did you c ___ Sue last night?", answer: "call"}
+      - {n: "3b", q: "~ Yes, but she was o ___, so I left a …", answer: "out"}
+      - {n: "3c", q: "… so I left a m ___.", answer: "message"}
+      - {n: "3d", q: "I r ___ her mobile too, …", answer: "rang"}
+      - {n: "3e", q: "… but I think the b ___ was flat.", answer: "battery"}
+      - {n: 4, q: "Hello, can I speak to Charlie, please? ~ Sorry, you've got the w ___ number.", answer: "wrong"}
+    lines:
+      - {emma: "Now dialogues three and four. Pause the video and try.", focus: 0}
+      - {tom: "Three. Did you call Sue last night? Yes, but she was out, so I left a message. I rang her mobile too, but I think the battery was flat.", reveal: ["3a", "3b", "3c", "3d", "3e"], focus: 4}
+      - {tom: "Four. Hello, can I speak to Charlie, please? Sorry, you've got the wrong number.", reveal: [4], focus: 5}
+
+  - kind: qa
+    chapter: "Bài 3: About you"
+    heading: "Exercise 3 · About you: you and your phone"
+    heading_vi: "Bài 3 (ABOUT YOU) — Emma hỏi, Tom trả lời; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "What's your phone number, area code and mobile number?"
+        a: "I'm not going to tell you my mobile number! But the area code for Ho Chi Minh City is 028."
+        ask: emma
+        by: tom
+        phrases: ["The area code for … is…"]
+      - q: "Who do you ring most often?"
+        a: "My parents in Da Lat. I ring them every Sunday evening."
+        ask: emma
+        by: tom
+        phrases: ["I ring them every…"]
+      - q: "How long do you spend on the phone every day?"
+        a: "Only about ten minutes on calls. But I spend hours on messages!"
+        ask: emma
+        by: tom
+        phrases: ["Only about … on calls.", "But I spend hours on…"]
+      - q: "Do you text a lot? If so, who to?"
+        a: "Yes, I text my friends and my flatmates all day, mostly on apps."
+        ask: emma
+        by: tom
+        phrases: ["Yes, I text … all day,…"]
+    lines:
+      - {emma: "Exercise 3 is about you. Tom, what's your phone number, area code and mobile number?", say: "Exercise three is about you. Tom, what's your phone number, area code and mobile number?", focus: 0}
+      - {tom: "I'm not going to tell you my mobile number! But the area code for Ho Chi Minh City is 028.", say: "I'm not going to tell you my mobile number! But the area code for Ho Chee Min City is oh two eight.", reveal: 0, vi: "Không nói số di động! Mã vùng TP. Hồ Chí Minh là 028."}
+      - {emma: "Who do you ring most often?", focus: 1}
+      - {tom: "My parents in Da Lat. I ring them every Sunday evening.", say: "My parents in Dah Lot. I ring them every Sunday evening.", reveal: 1, vi: "Bố mẹ ở Đà Lạt; gọi tối Chủ nhật hằng tuần."}
+      - {emma: "How long do you spend on the phone every day?", focus: 2}
+      - {tom: "Only about ten minutes on calls. But I spend hours on messages!", reveal: 2, vi: "Gọi chỉ khoảng mười phút; nhắn tin thì hàng giờ!"}
+      - {emma: "Do you text a lot? If so, who to?", focus: 3}
+      - {tom: "Yes, I text my friends and my flatmates all day, mostly on apps.", reveal: 3, vi: "Có, nhắn với bạn bè và bạn cùng phòng cả ngày, chủ yếu qua ứng dụng."}
+
+  - kind: practice
+    chapter: "Bài 3: đến lượt bạn"
+    heading: "Your turn · You and your phone"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời"
+    items:
+      - {q: "What's the area code for your town?", hint: "It's … · The area code for … is …"}
+      - {q: "Who do you ring most often?", hint: "My … · I ring them every …"}
+      - {q: "How long do you spend on the phone every day?", hint: "About … minutes / hours …"}
+      - {q: "Do you text a lot? If so, who to?", hint: "Yes, I text my … · Not really, I prefer to …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "What's the area code for your town?", focus: 0, pause: 0.5}
+      - {emma: "Who do you ring most often?", focus: 1, pause: 0.5}
+      - {emma: "How long do you spend on the phone every day?", focus: 2, pause: 0.5}
+      - {emma: "Do you text a lot? If so, who to?", focus: 3, pause: 1.0}
+
+  - kind: figure
+    chapter: "Hội thoại điện thoại"
+    heading: "B · Laura is phoning Brenda"
+    heading_vi: "tr. 167 — Is that Brenda? – Yes, speaking. · This is Laura. · Is Jessica in? · Just a moment – I'll get her for you."
+    image: {pdf: course-book, page: 168, clip: [22, 54, 240, 156]}
+    items:
+      - {box: [26, 70.5, 234, 82]}
+      - {box: [26, 82, 234, 93.5]}
+      - {box: [26, 93.5, 234, 105.8]}
+      - {box: [26, 105.8, 234, 117]}
+      - {box: [26, 117, 234, 128.8]}
+      - {box: [26, 128.8, 234, 140.5]}
+      - {box: [26, 140.5, 234, 152.5]}
+    lines:
+      - {emma: "Part B: phone conversations. Laura is phoning Brenda. Hello?", focus: 0}
+      - {tom: "Is that Brenda?", focus: 1, vi: "Is that…?: có phải … không? (không nói Are you…?)"}
+      - {emma: "Yes, speaking.", focus: 2, vi: "Speaking.: tôi đây."}
+      - {tom: "Oh, hello. This is Laura, Laura Freebairn.", say: "Oh, hello. This is Laura, Laura Freebairn.", focus: 3, vi: "This is…: tôi là … (khi gọi điện)"}
+      - {emma: "Hi, Laura, how are you?", focus: 4}
+      - {tom: "I'm fine, thanks. Is Jessica in, please?", focus: 5, vi: "Is … in?: … có nhà không?"}
+      - {emma: "Yes, just a moment. I'll get her for you.", focus: 6, vi: "Just a moment.: chờ một chút. · get someone: gọi ai ra nghe"}
+
+  - kind: figure
+    heading: "B · Anton Jackson is speaking to a receptionist"
+    heading_vi: "tr. 167 — Can I speak to…, please? · He's out at the moment. · Who's calling? · leave a message · ring him back"
+    image: {pdf: course-book, page: 168, clip: [254, 54, 486, 190]}
+    items:
+      - {box: [258, 71, 482, 82]}
+      - {box: [258, 82.5, 482, 95]}
+      - {box: [258, 95, 482, 117.5]}
+      - {box: [258, 117.5, 482, 129]}
+      - {box: [258, 129, 482, 141]}
+      - {box: [258, 141, 482, 164]}
+      - {box: [258, 164, 482, 175]}
+      - {box: [258, 175, 482, 187]}
+    lines:
+      - {emma: "Anton Jackson is speaking to a receptionist. Hello?", focus: 0, vi: "receptionist: lễ tân"}
+      - {tom: "Oh, hello, can I speak to Mr Ellis, please?", focus: 1, vi: "Can I speak to…, please?: cho tôi nói chuyện với…"}
+      - {emma: "I'm sorry, but he's out at the moment. Who's calling?", focus: 2, vi: "at the moment: lúc này · Who's calling?: ai gọi đấy ạ?"}
+      - {tom: "It's Anton Jackson.", focus: 3}
+      - {emma: "Right, and do you want to leave a message?", focus: 4}
+      - {tom: "Yes, please. Can you tell him I'll ring him back this evening?", focus: 5, vi: "ring someone back: gọi lại"}
+      - {emma: "Of course, no problem.", focus: 6}
+      - {tom: "Thanks very much. Goodbye.", focus: 7}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · Is that…?, speaking, This is…, just a moment"
+    heading_vi: "tr. 167 — không nói Are you Brenda? · không nói I am / Here is Laura"
+    image: {pdf: course-book, page: 168, clip: [347, 199, 488, 307]}
+    items:
+      - {box: [351, 222, 485, 244]}
+      - {box: [351, 246, 485, 268]}
+      - {box: [351, 270, 485, 292]}
+      - {box: [351, 294.5, 485, 306]}
+    lines:
+      - {tom: "Look at the glossary. Is that Brenda? Not: are you Brenda?", focus: 0}
+      - {emma: "Speaking means: yes, this is Brenda.", focus: 1}
+      - {tom: "This is Laura, or it's Laura. Not: I am Laura, or here is Laura.", focus: 2}
+      - {emma: "Just a moment: wait a minute.", focus: 3}
+
+  - kind: figure
+    heading: "Glossary (2) · get someone, at the moment, Who's calling?, ring someone back"
+    heading_vi: "tr. 167 — Who's calling? là cách hỏi lịch sự Who are you? · ring / phone / call someone back = gọi lại"
+    image: {pdf: course-book, page: 168, clip: [347, 304, 488, 416]}
+    items:
+      - {box: [351, 306, 485, 342]}
+      - {box: [351, 342, 485, 352.5]}
+      - {box: [351, 354, 485, 390]}
+      - {box: [351, 390, 485, 414]}
+    lines:
+      - {emma: "Get someone: go and find someone, and bring them to the phone.", focus: 0}
+      - {tom: "At the moment means: now.", focus: 1}
+      - {emma: "Who's calling? This is the polite way to ask: who are you?", focus: 2}
+      - {tom: "Ring, phone, or call someone back: phone someone again.", focus: 3}
+
+  - kind: blanks
+    chapter: "Bài 4: chọn câu đáp đúng"
+    heading: "Exercise 4 · Tick the correct response"
+    heading_vi: "Ví dụ: Can I speak to Sam, please? → He's not in at the moment. (Answer key tr. 221)"
+    items:
+      - {n: 1, q: "Hello?  (Speaking. / Oh, hello, is that Kamal?)  →  ___", answer: "Oh, hello, is that Kamal?"}
+      - {n: 2, q: "Can I speak to Lia Ponte, please?  (Just a moment. / It's Natasha.)  →  ___", answer: "Just a moment."}
+      - {n: 3, q: "Hello, is that Galina?  (Oh, hello, this is Carla. / Speaking.)  →  ___", answer: "Speaking."}
+      - {n: 4, q: "Hello, this is Angela Brandt.  (Oh, hello, how are you? / Who's calling?)  →  ___", answer: "Oh, hello, how are you?"}
+    lines:
+      - emma: "Exercise 4. Tick the correct response. The example is: can I speak to Sam, please? He's not in at the moment. Pause the video and try."
+        say: "Exercise four. Tick the correct response. The example is: can I speak to Sam, please? He's not in at the moment. Pause the video and try."
+        vi: "Bài 4: chọn câu đáp đúng."
+      - {tom: "One. Hello? Oh, hello, is that Kamal? Two. Can I speak to Lia Ponte, please? Just a moment.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Hello, is that Galina? Speaking. Four. Hello, this is Angela Brandt. Oh, hello, how are you? She said her name, so we don't ask: who's calling?", reveal: [3, 4], focus: 3}
+
+  - kind: blanks
+    chapter: "Bài 5: hoàn thành hội thoại"
+    heading: "Exercise 5 · Complete the conversations (1)"
+    heading_vi: "Ví dụ: Hello. Is that Marisa? — chỗ trống (1)–(5) (Answer key tr. 221)"
+    items:
+      - {n: 1, q: "A: Yes, (1) ___.", answer: "speaking"}
+      - {n: 2, q: "B: Oh, hello. (2) ___ Dagmar.", answer: "This is / It's"}
+      - {n: 3, q: "B: Is Mikki (3) ___?", answer: "in / there, please"}
+      - {n: 4, q: "A: I'm sorry, he's out at (4) ___. Can I take a message?", answer: "the moment"}
+      - {n: 5, q: "B: Yes, please. Tell him I'll (5) ___ after lunch.", answer: "ring / call / phone him back / again"}
+    lines:
+      - emma: "Exercise 5. Complete the conversations. The example is: hello. Is that Marisa? Pause the video and try."
+        say: "Exercise five. Complete the conversations. The example is: hello. Is that Marisa? Pause the video and try."
+        vi: "Bài 5: hoàn thành hội thoại."
+      - {tom: "Conversation one. Hello? Hello. Is that Marisa? Yes, speaking. Oh, hello. This is Dagmar, or it's Dagmar.", reveal: [1, 2], focus: 1}
+      - {tom: "Is Mikki in, please? Or: is Mikki there? I'm sorry, he's out at the moment. Can I take a message? Yes, please. Tell him I'll ring him back after lunch.", reveal: [3, 4, 5], focus: 4}
+
+  - kind: blanks
+    heading: "Exercise 5 · Complete the conversations (2–3)"
+    heading_vi: "Chỗ trống (6)–(11) (Answer key tr. 221)"
+    items:
+      - {n: 6, q: "B: Oh, can I (6) ___ Tibor, please?", answer: "speak to"}
+      - {n: 7, q: "A: Yes, (7) ___ moment.", answer: "just a"}
+      - {n: 8, q: "A: I'll (8) ___ him for you.", answer: "get"}
+      - {n: 9, q: "B: Oh, hello. (9) ___ Joanna?", answer: "Is that"}
+      - {n: 10, q: "A: Yes, (10) ___.", answer: "speaking"}
+      - {n: 11, q: "B: Hello, Joanna, (11) ___'s Rudy.", answer: "It"}
+    lines:
+      - {emma: "Now conversations two and three. Pause the video and try.", focus: 0}
+      - {tom: "Conversation two. Hello? Oh, can I speak to Tibor, please? Yes, just a moment. I'll get him for you.", reveal: [6, 7, 8], focus: 2}
+      - {tom: "Conversation three. Hello? Oh, hello. Is that Joanna? Yes, speaking. Hello, Joanna, it's Rudy.", say: "Conversation three. Hello? Oh, hello. Is that Joanna? Yes, speaking. Hello, Joanna, it's Roody.", reveal: [9, 10, 11], focus: 5}
+
+  - kind: blanks
+    chapter: "Nghe và viết: ghi lời nhắn"
+    heading: "Listening · Take a message: complete the form"
+    heading_vi: "Thêm ngoài sách — kiểu bài nghe phần 1 của IELTS: Emma gọi đến trường (Tom trực điện thoại); nghe rồi điền, đáp án hiện sau"
+    items:
+      - {n: 1, q: "Message for: ___", answer: "Mr Ellis"}
+      - {n: 2, q: "Caller: Sarah ___", answer: "Pickford"}
+      - {n: 3, q: "Mobile number: ___", answer: "07700 900 461"}
+      - {n: 4, q: "Please call back: this afternoon, after ___", answer: "3 o'clock"}
+      - {n: 5, q: "About: the ___ course", answer: "IELTS"}
+    lines:
+      - {emma: "Now a listening exercise, like part one of the IELTS listening test. I'm phoning a language school. Listen, and complete the message. Pause the video when you need to.", say: "Now a listening exercise, like part one of the eye-elts listening test. I'm phoning a language school. Listen, and complete the message. Pause the video when you need to.", vi: "Nghe cuộc gọi rồi điền lời nhắn."}
+      - {tom: "Good morning, City Language School. Can I help you?"}
+      - {emma: "Hello. Can I speak to Mr Ellis, please?", focus: 0}
+      - {tom: "I'm sorry, he's out at the moment. Can I take a message?", focus: 0}
+      - {emma: "Yes, please. My name's Sarah Pickford. That's P-I-C-K-F-O-R-D.", say: "Yes, please. My name's Sarah Pickford. That's pee, eye, see, kay, ef, oh, ar, dee.", focus: 1}
+      - {tom: "Thank you. And what's your mobile number?", focus: 2}
+      - {emma: "It's oh seven seven double oh, nine double oh, four six one.", focus: 2}
+      - {tom: "And what's the message?", focus: 3}
+      - {emma: "Can he call me back this afternoon, after three o'clock? It's about the IELTS course.", say: "Can he call me back this afternoon, after three o'clock? It's about the eye-elts course.", focus: 4}
+      - {tom: "Of course. I'll give him the message.", focus: 4}
+      - {emma: "Let's check. One: Mr Ellis. Two: Pickford, P-I-C-K-F-O-R-D. Three: oh seven seven double oh, nine double oh, four six one.", say: "Let's check. One: Mister Ellis. Two: Pickford, pee, eye, see, kay, ef, oh, ar, dee. Three: oh seven seven double oh, nine double oh, four six one.", reveal: [1, 2, 3, 4, 5], focus: 2}
+      - {emma: "Four: after three o'clock. Five: the IELTS course.", say: "Four: after three o'clock. Five: the eye-elts course.", focus: 4}
+
+  - kind: bullets
+    chapter: "Các bước một cuộc gọi"
+    heading: "A phone call, step by step"
+    heading_vi: "Thêm ngoài sách — người gọi và người nghe nói gì ở từng bước"
+    items:
+      - {en: "Answer: Hello? · Good morning, City Language School.", vi: "nhấc máy"}
+      - {en: "Start: Is that…? · Can I speak to…, please? · This is… / It's…", vi: "hỏi người cần gặp, xưng tên"}
+      - {en: "Answer: Speaking. · Just a moment. · Who's calling?", vi: "trả lời"}
+      - {en: "Not there: He's out at the moment. · Can I take a message? · I'll ring back later.", vi: "người cần gặp vắng"}
+      - {en: "End: Thanks very much. Goodbye. · Speak to you soon. · Bye!", vi: "kết thúc"}
+    lines:
+      - {emma: "Let's put it together. To answer the phone: hello? At work: good morning, City Language School.", focus: 0}
+      - {tom: "To start: is that Brenda? Can I speak to Mr Ellis, please? This is Tom, or it's Tom.", focus: 1}
+      - {emma: "To answer: speaking. Just a moment. Who's calling?", focus: 2}
+      - {tom: "When someone isn't there: he's out at the moment. Can I take a message? Or: I'll ring back later.", focus: 3}
+      - {emma: "To finish: thanks very much, goodbye. Speak to you soon. Or just: bye!", focus: 4}
+
+  - kind: qa
+    chapter: "Điện thoại ở Việt Nam và ở Anh"
+    heading: "Phones in Vietnam and in England"
+    heading_vi: "Nói 1 — gọi hay nhắn tin, ai còn gọi điện, nghe máy thế nào"
+    items:
+      - q: "Tom, do people in Vietnam phone or text more?"
+        a: "We text more, mostly on apps. We only phone for important things, or to talk to our parents."
+        ask: emma
+        by: tom
+        phrases: ["We text more,…", "We only phone for…"]
+      - q: "And in England?"
+        a: "Young people text a lot, too. But my grandmother still phones me every Sunday!"
+        ask: tom
+        by: emma
+        phrases: ["…, too.", "But my … still phones me…"]
+      - q: "What do people say when they answer the phone in Vietnam?"
+        a: "We say: a lo! It sounds a bit like hello."
+        ask: emma
+        by: tom
+        phrases: ["We say:…", "It sounds a bit like…"]
+    lines:
+      - {emma: "Let's compare Vietnam and England. Tom, do people in Vietnam phone or text more?", focus: 0}
+      - {tom: "We text more, mostly on apps. We only phone for important things, or to talk to our parents.", reveal: 0, vi: "Nhắn tin nhiều hơn, chủ yếu qua ứng dụng; chỉ gọi khi có việc quan trọng hay gọi bố mẹ."}
+      - {tom: "And in England?", focus: 1}
+      - {emma: "Young people text a lot, too. But my grandmother still phones me every Sunday!", reveal: 1, vi: "Người trẻ cũng nhắn nhiều; nhưng bà chị vẫn gọi mỗi Chủ nhật!"}
+      - {emma: "What do people say when they answer the phone in Vietnam?", focus: 2}
+      - {tom: "We say: a lo! It sounds a bit like hello.", say: "We say: ah low! It sounds a bit like hello.", reveal: 2, vi: "Người Việt nói \"A lô!\" — nghe giống hello."}
+
+  - kind: practice
+    chapter: "Đóng vai: đến lượt bạn"
+    heading: "Your turn · On the phone"
+    heading_vi: "Bạn gọi cho Khoa, Emma nghe máy — tạm dừng video sau mỗi câu và nói"
+    items:
+      - {q: "Hello?", hint: "Hello. Is that …? · Can I speak to Khoa, please?"}
+      - {q: "Who's calling?", hint: "This is … / It's …"}
+      - {q: "I'm sorry, he's out at the moment. Can I take a message?", hint: "Yes, please. Can you tell him …?"}
+      - {q: "OK. What's your number?", hint: "It's oh nine … (read each number; use double and oh)"}
+      - {q: "Fine. I'll give him the message.", hint: "Thanks very much. Goodbye."}
+    lines:
+      - {emma: "Now it's your turn. You're phoning your friend Khoa, and I answer the phone. Pause the video after each sentence, and speak.", say: "Now it's your turn. You're phoning your friend Kwah, and I answer the phone. Pause the video after each sentence, and speak.", focus: 0, vi: "Đến lượt bạn: gọi điện tìm Khoa."}
+      - {emma: "Hello?", focus: 0, pause: 0.5}
+      - {emma: "Who's calling?", focus: 1, pause: 0.5}
+      - {emma: "I'm sorry, he's out at the moment. Can I take a message?", focus: 2, pause: 0.5}
+      - {emma: "OK. What's your number?", focus: 3, pause: 0.5}
+      - {emma: "Fine. I'll give him the message.", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi gọi điện — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "(on the phone) Are you Brenda?  →  ___", answer: "Is that Brenda?"}
+      - {n: 2, q: "(on the phone) Hello, I am Laura.  →  ___", answer: "Hello, this is Laura. / It's Laura."}
+      - {n: 3, q: "Who are you?  →  ___", answer: "Who's calling?"}
+      - {n: 4, q: "My number is twenty-four, fifty-seven, thirty-one.  →  ___", answer: "two four five seven three one"}
+      - {n: 5, q: "The line is engage.  →  ___", answer: "The line is engaged."}
+      - {n: 6, q: "I'll call back you later.  →  ___", answer: "I'll call you back later."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Is that Brenda? Two. Hello, this is Laura, or it's Laura.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Who's calling? Who are you is not polite. Four. Say each number: two four five seven three one.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. The line is engaged. Six. I'll call you back later: call someone back.", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe an important phone call that you made or received"
+    heading_vi: "Thẻ đề Part 2: 1 phút chuẩn bị, nói 1–2 phút — bài mẫu của Tom (cuộc gọi báo đỗ đại học)"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about a phone call I received two years ago, in July. I was at home in Da Lat, and my mobile rang."
+        say: "I'd like to talk about a phone call I received two years ago, in July. I was at home in Dah Lot, and my mobile rang."
+        note: "when and where"
+      - text: "A woman said: hello, is that Tran Minh Tuan? This is the university in Ho Chi Minh City. I said: yes, speaking."
+        say: "A woman said: hello, is that Chan Min Twan? This is the university in Ho Chee Min City. I said: yes, speaking."
+        note: "who called"
+      - text: "Then she said: congratulations, you've got a place on the business course! I couldn't believe it."
+        note: "what they said"
+      - text: "I ran into the kitchen and told my parents. It was important, because it was the start of my new life in the city."
+        note: "why it was important"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe an important phone call that you made, or received. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe an important phone call that you made, or received. Tom, can you start speaking now, please?", focus: 0, vi: "Luyện nói chung kiểu Part 2: một cuộc gọi quan trọng."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma phỏng vấn xin việc qua điện thoại, Tom làm giám khảo"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about a phone call I made three years ago. It was a job interview with a language school in Ho Chi Minh City."
+        say: "I'd like to talk about a phone call I made three years ago. It was a job interview with a language school in Ho Chee Min City."
+        note: "when and who"
+      - text: "I was very nervous, and the line was bad. Twice I had to say: sorry, could you repeat that, please?"
+        note: "what happened"
+      - text: "At the end, the director said: thank you, we'll call you back next week. A week later, my phone rang, and they offered me the job."
+        note: "what they said"
+      - text: "It was important, because that phone call brought me to Vietnam. Now I tell my students: don't worry if you ask someone to repeat!"
+        note: "why it was important"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe an important phone call that you made, or received.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 2)"
+    heading: "Your turn · Part 2: an important phone call"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý"
+    items:
+      - {q: "When was it, and where were you?", hint: "I'd like to talk about a phone call I made / received …"}
+      - {q: "Who called, or who did you call?", hint: "My … rang me. · I rang …"}
+      - {q: "What did you say? What did they say?", hint: "They said: … · I said: …"}
+      - {q: "Why was it important?", hint: "It was important, because …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use ring, rang, speaking, and call back."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz ring, rang, speaking, and call back."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "When was it, and where were you?", focus: 0, pause: 0.5}
+      - {emma: "Who called, or who did you call?", focus: 1, pause: 0.5}
+      - {emma: "What did you say? What did they say?", focus: 2, pause: 0.5}
+      - {emma: "Why was it important?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết module"
+    heading: "Summary · Unit 69 and the Social English module"
+    heading_vi: "Ghi nhớ — rồi làm Review tr. 168–171 trong sách"
+    items:
+      - {en: "Say each number: two four five… · double three · oh / zero · area code", vi: "đọc số điện thoại"}
+      - {en: "call / ring – rang · text · take / leave a message · engaged / busy · out · wrong number · the battery's flat", vi: "động từ và sự cố"}
+      - {en: "Is that…? – Speaking. · This is… · Just a moment. · Who's calling? · I'll ring you back.", vi: "hội thoại điện thoại"}
+      - {en: "Units 60–69: greetings · asking · inviting · suggesting · offering · sorry · opinions · the phone", vi: "cả module: chào hỏi, hỏi, mời, gợi ý, đề nghị, xin lỗi, ý kiến, điện thoại"}
+      - {en: "Next module: Language · Unit 70 Common adjectives", vi: "Module tiếp theo: Language · Unit 70 tính từ thông dụng"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Say each number. Double three. Oh, or zero. And the area code.", focus: 0}
+      - {tom: "Call, ring, rang. Text. Take a message, leave a message. Engaged, out, the wrong number, and the battery's flat.", focus: 1}
+      - {emma: "Is that Brenda? Speaking. This is Laura. Just a moment. Who's calling? I'll ring you back.", focus: 2}
+      - {tom: "That's the end of the Social English module: greetings, asking, inviting, suggesting, offering, saying sorry, opinions and the phone. Now do the review on pages one hundred and sixty-eight to one hundred and seventy-one.", focus: 3}
+      - {emma: "Next time, a new module: language. Unit 70: common adjectives. See you then!", say: "Next time, a new module: language. Unit seventy: common adjectives. See you then!", focus: 4}

@@ -1,0 +1,318 @@
+# Video nghe – viết (dictation) Unit 69 · Using the phone — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U69-using-the-phone-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U69 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 69 có 34 mục: camera (as in speed camera, sách in 69, là từ của Unit 32 — file 09 mục 3.3) đọc trong
+# speed camera; line trong The line is engaged.; hai mục moment (at the moment, just a moment) và hai mục number (phone number,
+# wrong number) chung một khóa; can (= request) trong Can I speak to…?, have (= do something) trong have a chat, get (= fetch)
+# trong I'll get her for you, please trong Is Jessica in, please?, area trong area code. Phần 1 thêm năm cụm trên trang sách.
+id: U69-using-the-phone-dictation
+activity: U69-words
+title: "Unit 69 · Using the phone"
+subtitle: "Dictation · listen and write: using the phone"
+title_vi: "Nghe – viết 10 phút: gọi điện thoại — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 69"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 69: Using the phone. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-nine: Using the phone. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 69: gọi điện thoại. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 31 words from the book. You hear each word twice, and then an example sentence twice. Then 14 more useful words, and 34 useful sentences for conversation.", "say": "There are three parts. First, thirty-one words from the book. You hear each word twice, and then an example sentence twice. Then fourteen more useful words, and thirty-four useful sentences for conversation.", "vi": "Ba phần: 31 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 14 từ thêm, 34 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "phone number", "vi": "số điện thoại", "ex": "What's your phone number?", "w": ["phone number", "number", "phone"]}
+      - {"n": 2, "answer": "mobile number", "vi": "số di động", "ex": "What's your mobile number?", "w": ["mobile number"]}
+      - {"n": 3, "answer": "area code", "vi": "mã vùng", "ex": "What's the area code for Liverpool?", "w": ["area", "code"]}
+      - {"n": 4, "answer": "zero", "vi": "số không", "ex": "For zero, you can say oh.", "w": ["zero"]}
+      - {"n": 5, "answer": "call", "vi": "gọi điện", "ex": "I'll call you tonight.", "w": ["call"]}
+      - {"n": 6, "answer": "ring – rang", "vi": "gọi điện", "ex": "She rang me last night.", "w": ["ring"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. phone number. phone number. What's your phone number? What's your phone number?", "focus": 0}
+      - {"emma": "Two. mobile number. mobile number. What's your mobile number? What's your mobile number?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. area code. area code. What's the area code for Liverpool? What's the area code for Liverpool?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. zero. zero. For zero, you can say oh. For zero, you can say oh.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. call. call. I'll call you tonight. I'll call you tonight.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. ring – rang. ring – rang. She rang me last night. She rang me last night.", "say": "Six. ring, rang. ring, rang. She rang me last night. She rang me last night.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "text", "vi": "nhắn tin, tin nhắn", "ex": "I'll text you the address.", "w": ["text"]}
+      - {"n": 8, "answer": "send", "vi": "gửi", "ex": "Send me a text when you arrive.", "w": ["send"]}
+      - {"n": 9, "answer": "text message", "vi": "tin nhắn", "ex": "I got a text message from Khoa.", "w": ["message"]}
+      - {"n": 10, "answer": "take a message", "vi": "ghi lời nhắn", "ex": "He's out. Can I take a message?"}
+      - {"n": 11, "answer": "leave a message", "vi": "để lại lời nhắn", "ex": "Do you want to leave a message?"}
+      - {"n": 12, "answer": "on the phone", "vi": "đang nói chuyện điện thoại", "ex": "She's on the phone at the moment.", "w": ["on the phone"]}
+    lines:
+      - {"emma": "Seven. text. text. I'll text you the address. I'll text you the address.", "focus": 0}
+      - {"emma": "Eight. send. send. Send me a text when you arrive. Send me a text when you arrive.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. text message. text message. I got a text message from Khoa. I got a text message from Khoa.", "say": "Nine. text message. text message. I got a text message from Kwah. I got a text message from Kwah.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. take a message. take a message. He's out. Can I take a message? He's out. Can I take a message?", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. leave a message. leave a message. Do you want to leave a message? Do you want to leave a message?", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. on the phone. on the phone. She's on the phone at the moment. She's on the phone at the moment.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "The line is engaged.", "vi": "máy bận", "ex": "I rang Jo, but the line was engaged.", "w": ["line", "engaged"]}
+      - {"n": 14, "answer": "busy", "vi": "bận (máy)", "ex": "The line is busy. I'll try again later.", "w": ["busy"]}
+      - {"n": 15, "answer": "wrong number", "vi": "nhầm số", "ex": "Sorry, you've got the wrong number.", "w": ["wrong number"]}
+      - {"n": 16, "answer": "The battery's flat.", "vi": "hết pin", "ex": "I can't call you. My battery's flat.", "w": ["battery", "flat"]}
+      - {"n": 17, "answer": "Is that …?", "vi": "có phải … không?", "ex": "Hello, is that Brenda?"}
+      - {"n": 18, "answer": "speaking", "vi": "tôi đây (khi nghe máy)", "ex": "Is that Brenda? – Yes, speaking.", "w": ["speaking"]}
+    lines:
+      - {"emma": "Thirteen. The line is engaged.. The line is engaged.. I rang Jo, but the line was engaged. I rang Jo, but the line was engaged.", "focus": 0}
+      - {"emma": "Fourteen. busy. busy. The line is busy. I'll try again later. The line is busy. I'll try again later.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. wrong number. wrong number. Sorry, you've got the wrong number. Sorry, you've got the wrong number.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. The battery's flat.. The battery's flat.. I can't call you. My battery's flat. I can't call you. My battery's flat.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. Is that …?. Is that …?. Hello, is that Brenda? Hello, is that Brenda?", "say": "Seventeen. Is that. Is that. Hello, is that Brenda? Hello, is that Brenda?", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. speaking. speaking. Is that Brenda? – Yes, speaking. Is that Brenda? – Yes, speaking.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "This is …", "vi": "tôi là … (khi gọi điện)", "ex": "Hello, this is Laura.", "w": ["this is"]}
+      - {"n": 20, "answer": "Can I speak to Mr Ellis, please?", "vi": "cho tôi nói chuyện với ông Ellis", "ex": "Hello, can I speak to Mr Ellis, please?", "w": ["can", "speak", "please"]}
+      - {"n": 21, "answer": "just a moment", "vi": "chờ một chút", "ex": "Yes, just a moment.", "w": ["just a moment", "moment"]}
+      - {"n": 22, "answer": "get someone", "vi": "gọi ai ra nghe máy", "ex": "Just a moment. I'll get her for you.", "w": ["get"]}
+      - {"n": 23, "answer": "at the moment", "vi": "lúc này", "ex": "I'm sorry, he's out at the moment."}
+      - {"n": 24, "answer": "Who's calling?", "vi": "ai gọi đấy ạ?", "ex": "Who's calling, please?"}
+    lines:
+      - {"emma": "Nineteen. This is …. This is …. Hello, this is Laura. Hello, this is Laura.", "say": "Nineteen. This is. This is. Hello, this is Laura. Hello, this is Laura.", "focus": 0}
+      - {"emma": "Twenty. Can I speak to Mr Ellis, please?. Can I speak to Mr Ellis, please?. Hello, can I speak to Mr Ellis, please? Hello, can I speak to Mr Ellis, please?", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. just a moment. just a moment. Yes, just a moment. Yes, just a moment.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. get someone. get someone. Just a moment. I'll get her for you. Just a moment. I'll get her for you.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. at the moment. at the moment. I'm sorry, he's out at the moment. I'm sorry, he's out at the moment.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. Who's calling?. Who's calling?. Who's calling, please? Who's calling, please?", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–28)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "call someone back", "vi": "gọi lại cho ai", "ex": "Can you call me back this evening?", "w": ["call someone back"]}
+      - {"n": 26, "answer": "ring someone back", "vi": "gọi lại cho ai", "ex": "I'll ring him back after lunch.", "w": ["ring someone back"]}
+      - {"n": 27, "answer": "phone someone back", "vi": "gọi lại cho ai", "ex": "Please phone me back tomorrow.", "w": ["phone someone back"]}
+      - {"n": 28, "answer": "have a chat", "vi": "nói chuyện, tán gẫu", "ex": "We had a long chat on the phone.", "w": ["have"]}
+    lines:
+      - {"emma": "Twenty-five. call someone back. call someone back. Can you call me back this evening? Can you call me back this evening?", "focus": 0}
+      - {"emma": "Twenty-six. ring someone back. ring someone back. I'll ring him back after lunch. I'll ring him back after lunch.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. phone someone back. phone someone back. Please phone me back tomorrow. Please phone me back tomorrow.", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. have a chat. have a chat. We had a long chat on the phone. We had a long chat on the phone.", "focus": 3, "reveal": [27]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [28]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (29–31)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 29, "answer": "speed camera", "vi": "camera bắn tốc độ", "ex": "There's a speed camera on this road.", "w": ["camera"]}
+      - {"n": 30, "answer": "double three", "vi": "hai số ba", "ex": "Thirty-three is double three."}
+      - {"n": 31, "answer": "receptionist", "vi": "lễ tân", "ex": "The receptionist took a message."}
+    lines:
+      - {"emma": "Twenty-nine. speed camera. speed camera. There's a speed camera on this road. There's a speed camera on this road.", "focus": 0}
+      - {"emma": "Thirty. double three. double three. Thirty-three is double three. Thirty-three is double three.", "focus": 1, "reveal": [29]}
+      - {"emma": "Thirty-one. receptionist. receptionist. The receptionist took a message. The receptionist took a message.", "focus": 2, "reveal": [30]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [31]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "hang up", "vi": "cúp máy", "ex": "Don't hang up! I'm still here."}
+      - {"n": 33, "answer": "answer the phone", "vi": "nghe máy", "ex": "Can you answer the phone, please?"}
+      - {"n": 34, "answer": "missed call", "vi": "cuộc gọi nhỡ", "ex": "I've got three missed calls from my mum."}
+      - {"n": 35, "answer": "voicemail", "vi": "hộp thư thoại", "ex": "I left a message on her voicemail."}
+      - {"n": 36, "answer": "charger", "vi": "cái sạc", "ex": "Can I borrow your charger?"}
+      - {"n": 37, "answer": "signal", "vi": "sóng điện thoại", "ex": "There's no signal in the mountains."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty-two. hang up. hang up. Don't hang up! I'm still here. Don't hang up! I'm still here.", "focus": 0}
+      - {"tom": "Thirty-three. answer the phone. answer the phone. Can you answer the phone, please? Can you answer the phone, please?", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. missed call. missed call. I've got three missed calls from my mum. I've got three missed calls from my mum.", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. voicemail. voicemail. I left a message on her voicemail. I left a message on her voicemail.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. charger. charger. Can I borrow your charger? Can I borrow your charger?", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. signal. signal. There's no signal in the mountains. There's no signal in the mountains.", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–41)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "bad line", "vi": "đường truyền kém", "ex": "Sorry, it's a bad line. Can you repeat that?"}
+      - {"n": 39, "answer": "spell", "vi": "đánh vần", "ex": "Could you spell your surname, please?"}
+      - {"n": 40, "answer": "surname", "vi": "họ", "ex": "My surname is Pickford."}
+      - {"n": 41, "answer": "extension", "vi": "số máy lẻ", "ex": "Can I have extension 204, please?"}
+    lines:
+      - {"tom": "Thirty-eight. bad line. bad line. Sorry, it's a bad line. Can you repeat that? Sorry, it's a bad line. Can you repeat that?", "focus": 0}
+      - {"tom": "Thirty-nine. spell. spell. Could you spell your surname, please? Could you spell your surname, please?", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. surname. surname. My surname is Pickford. My surname is Pickford.", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. extension. extension. Can I have extension 204, please? Can I have extension 204, please?", "say": "Forty-one. extension. extension. Can I have extension two oh four, please? Can I have extension two oh four, please?", "focus": 3, "reveal": [40]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [41]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (42–45)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 42, "answer": "put someone through", "vi": "nối máy cho ai", "ex": "Can you put me through to Mr Ellis?"}
+      - {"n": 43, "answer": "hold on", "vi": "giữ máy", "ex": "Hold on, please. I'll get him."}
+      - {"n": 44, "answer": "video call", "vi": "cuộc gọi video", "ex": "We have a video call every Sunday."}
+      - {"n": 45, "answer": "app", "vi": "ứng dụng", "ex": "I send messages on an app."}
+    lines:
+      - {"tom": "Forty-two. put someone through. put someone through. Can you put me through to Mr Ellis? Can you put me through to Mr Ellis?", "focus": 0}
+      - {"tom": "Forty-three. hold on. hold on. Hold on, please. I'll get him. Hold on, please. I'll get him.", "focus": 1, "reveal": [42]}
+      - {"tom": "Forty-four. video call. video call. We have a video call every Sunday. We have a video call every Sunday.", "focus": 2, "reveal": [43]}
+      - {"tom": "Forty-five. app. app. I send messages on an app. I send messages on an app.", "focus": 3, "reveal": [44]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [45]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (46–51)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 46, "answer": "Hello? Is that Khoa?", "vi": "A lô? Khoa phải không?"}
+      - {"n": 47, "answer": "Yes, speaking. Hi, Tom!", "vi": "Ừ, mình đây. Chào Tom!"}
+      - {"n": 48, "answer": "Can I speak to Mr Ellis, please?", "vi": "Cho tôi nói chuyện với thầy Ellis."}
+      - {"n": 49, "answer": "I'm sorry, he's out at the moment.", "vi": "Xin lỗi, thầy ấy không có ở đây lúc này."}
+      - {"n": 50, "answer": "Who's calling, please?", "vi": "Ai gọi đấy ạ?"}
+      - {"n": 51, "answer": "It's Emma, from the language school.", "vi": "Emma đây, ở trường ngoại ngữ."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-six. Hello? Is that Khoa? Hello? Is that Khoa?", "say": "Forty-six. Hello? Is that Kwah? Hello? Is that Kwah?", "focus": 0}
+      - {"emma": "Forty-seven. Yes, speaking. Hi, Tom! Yes, speaking. Hi, Tom!", "focus": 1, "reveal": [46]}
+      - {"emma": "Forty-eight. Can I speak to Mr Ellis, please? Can I speak to Mr Ellis, please?", "focus": 2, "reveal": [47]}
+      - {"tom": "Forty-nine. I'm sorry, he's out at the moment. I'm sorry, he's out at the moment.", "focus": 3, "reveal": [48]}
+      - {"tom": "Fifty. Who's calling, please? Who's calling, please?", "focus": 4, "reveal": [49]}
+      - {"emma": "Fifty-one. It's Emma, from the language school. It's Emma, from the language school.", "focus": 5, "reveal": [50]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [51]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (52–57)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 52, "answer": "Can I take a message?", "vi": "Tôi ghi lời nhắn nhé?"}
+      - {"n": 53, "answer": "Yes, please. Can he call me back?", "vi": "Vâng. Anh ấy gọi lại cho tôi được không?"}
+      - {"n": 54, "answer": "What's your mobile number?", "vi": "Số di động của bạn là gì?"}
+      - {"n": 55, "answer": "It's oh seven seven double oh, nine double oh, five two three.", "vi": "Là 07700 900 523."}
+      - {"n": 56, "answer": "Sorry, could you say that again?", "vi": "Xin lỗi, bạn nói lại được không?"}
+      - {"n": 57, "answer": "Of course. Oh seven seven double oh…", "vi": "Được. 07700…"}
+    lines:
+      - {"tom": "Fifty-two. Can I take a message? Can I take a message?", "focus": 0}
+      - {"emma": "Fifty-three. Yes, please. Can he call me back? Yes, please. Can he call me back?", "focus": 1, "reveal": [52]}
+      - {"emma": "Fifty-four. What's your mobile number? What's your mobile number?", "focus": 2, "reveal": [53]}
+      - {"tom": "Fifty-five. It's oh seven seven double oh, nine double oh, five two three. It's oh seven seven double oh, nine double oh, five two three.", "focus": 3, "reveal": [54]}
+      - {"emma": "Fifty-six. Sorry, could you say that again? Sorry, could you say that again?", "focus": 4, "reveal": [55]}
+      - {"tom": "Fifty-seven. Of course. Oh seven seven double oh… Of course. Oh seven seven double oh…", "focus": 5, "reveal": [56]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [57]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (58–63)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 58, "answer": "I rang you, but the line was engaged.", "vi": "Mình gọi bạn mà máy bận."}
+      - {"n": 59, "answer": "Sorry, I was on the phone to my mum.", "vi": "Xin lỗi, lúc đó mình đang nói chuyện với mẹ."}
+      - {"n": 60, "answer": "Why didn't you answer?", "vi": "Sao bạn không nghe máy?"}
+      - {"n": 61, "answer": "Sorry, my battery was flat.", "vi": "Xin lỗi, điện thoại mình hết pin."}
+      - {"n": 62, "answer": "Hello, is that the pizza shop?", "vi": "A lô, có phải tiệm pizza không?"}
+      - {"n": 63, "answer": "No, sorry, you've got the wrong number.", "vi": "Không, xin lỗi, bạn nhầm số rồi."}
+    lines:
+      - {"tom": "Fifty-eight. I rang you, but the line was engaged. I rang you, but the line was engaged.", "focus": 0}
+      - {"emma": "Fifty-nine. Sorry, I was on the phone to my mum. Sorry, I was on the phone to my mum.", "focus": 1, "reveal": [58]}
+      - {"emma": "Sixty. Why didn't you answer? Why didn't you answer?", "focus": 2, "reveal": [59]}
+      - {"tom": "Sixty-one. Sorry, my battery was flat. Sorry, my battery was flat.", "focus": 3, "reveal": [60]}
+      - {"tom": "Sixty-two. Hello, is that the pizza shop? Hello, is that the pizza shop?", "focus": 4, "reveal": [61]}
+      - {"emma": "Sixty-three. No, sorry, you've got the wrong number. No, sorry, you've got the wrong number.", "focus": 5, "reveal": [62]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [63]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (64–69)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 64, "answer": "Just a moment. I'll get her for you.", "vi": "Chờ một chút. Mình gọi cô ấy ra nghe nhé."}
+      - {"n": 65, "answer": "Thanks very much.", "vi": "Cảm ơn nhiều."}
+      - {"n": 66, "answer": "I'll text you the address.", "vi": "Mình sẽ nhắn địa chỉ cho bạn."}
+      - {"n": 67, "answer": "Great. Send it now, please.", "vi": "Tuyệt. Gửi giúp mình luôn nhé."}
+      - {"n": 68, "answer": "Do you want to leave a message?", "vi": "Bạn có muốn để lại lời nhắn không?"}
+      - {"n": 69, "answer": "Yes. Tell him I'll ring back this evening.", "vi": "Có. Nhắn anh ấy là tối nay tôi gọi lại."}
+    lines:
+      - {"emma": "Sixty-four. Just a moment. I'll get her for you. Just a moment. I'll get her for you.", "focus": 0}
+      - {"tom": "Sixty-five. Thanks very much. Thanks very much.", "focus": 1, "reveal": [64]}
+      - {"tom": "Sixty-six. I'll text you the address. I'll text you the address.", "focus": 2, "reveal": [65]}
+      - {"emma": "Sixty-seven. Great. Send it now, please. Great. Send it now, please.", "focus": 3, "reveal": [66]}
+      - {"emma": "Sixty-eight. Do you want to leave a message? Do you want to leave a message?", "focus": 4, "reveal": [67]}
+      - {"tom": "Sixty-nine. Yes. Tell him I'll ring back this evening. Yes. Tell him I'll ring back this evening.", "focus": 5, "reveal": [68]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [69]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (70–75)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 70, "answer": "Could you spell your surname, please?", "vi": "Bạn đánh vần họ của bạn được không?"}
+      - {"n": 71, "answer": "Yes, it's C-L-A-R-K-E.", "vi": "Vâng, C-L-A-R-K-E."}
+      - {"n": 72, "answer": "Sorry, it's a bad line.", "vi": "Xin lỗi, đường truyền kém quá."}
+      - {"n": 73, "answer": "I'll call you back in five minutes.", "vi": "Năm phút nữa mình gọi lại nhé."}
+      - {"n": 74, "answer": "Hold on, please.", "vi": "Xin giữ máy."}
+      - {"n": 75, "answer": "OK, I'll wait.", "vi": "Được, tôi chờ."}
+    lines:
+      - {"tom": "Seventy. Could you spell your surname, please? Could you spell your surname, please?", "focus": 0}
+      - {"emma": "Seventy-one. Yes, it's C-L-A-R-K-E. Yes, it's C-L-A-R-K-E.", "say": "Seventy-one. Yes, it's see, el, eigh, ar, kay, ee. Yes, it's see, el, eigh, ar, kay, ee.", "focus": 1, "reveal": [70]}
+      - {"emma": "Seventy-two. Sorry, it's a bad line. Sorry, it's a bad line.", "focus": 2, "reveal": [71]}
+      - {"tom": "Seventy-three. I'll call you back in five minutes. I'll call you back in five minutes.", "focus": 3, "reveal": [72]}
+      - {"tom": "Seventy-four. Hold on, please. Hold on, please.", "focus": 4, "reveal": [73]}
+      - {"emma": "Seventy-five. OK, I'll wait. OK, I'll wait.", "focus": 5, "reveal": [74]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [75]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (76–79)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 76, "answer": "Is Jessica in, please?", "vi": "Jessica có nhà không ạ?"}
+      - {"n": 77, "answer": "No, she's out. Can I take a message?", "vi": "Không, cô ấy đi vắng. Tôi ghi lời nhắn nhé?"}
+      - {"n": 78, "answer": "Thanks for calling. Bye!", "vi": "Cảm ơn đã gọi. Tạm biệt!"}
+      - {"n": 79, "answer": "Speak to you soon. Bye!", "vi": "Nói chuyện sau nhé. Tạm biệt!"}
+    lines:
+      - {"emma": "Seventy-six. Is Jessica in, please? Is Jessica in, please?", "focus": 0}
+      - {"tom": "Seventy-seven. No, she's out. Can I take a message? No, she's out. Can I take a message?", "focus": 1, "reveal": [76]}
+      - {"emma": "Seventy-eight. Thanks for calling. Bye! Thanks for calling. Bye!", "focus": 2, "reveal": [77]}
+      - {"tom": "Seventy-nine. Speak to you soon. Bye! Speak to you soon. Bye!", "focus": 3, "reveal": [78]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [79]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 70.", "say": "Well done! See you in Unit seventy.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 70."}
+
