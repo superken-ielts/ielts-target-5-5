@@ -38,7 +38,7 @@ video như đợt 37–43; xong unit nào thì đưa lên `main` unit đó.
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–65 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–66 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 
 ---
@@ -199,7 +199,7 @@ lại ra y hệt).
   vẫn trong cùng một video (mục 5.2, hàng 9–10). Unit khó là unit nhiều từ, từ trừu tượng, nhiều cặp dễ nhầm, hay chủ đề
   hay gặp ở IELTS Part 2. Module People có 4 unit khó: 10 My family, 13 Describing people, 14 Character, 16 Feelings;
   Everyday life có 3 (17, 19, 22 — đợt 37); Food and drink có 2 (26, 28 — đợt 38); Getting around có 2 (30, 32 — đợt 39);
-  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43); Social English có 3 (60, 62, 63 — đợt 44).
+  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43); Social English có 4 (60, 62, 63, 66 — đợt 44).
   Đầu kịch bản ghi `# UNIT KHÓ (đợt …)`; test dùng dấu này để cho phép tới 15 phút.
 - **Hình trong sách** (đợt 29, theo góp ý người học): tranh, bảng, đoạn văn của trang sách hiện ngay trong video, kèm
   khung đỏ chỉ đúng chỗ đang nói tới (mục 5.3a). Mọi unit đều có ít nhất một cảnh có hình (test kiểm): module People
@@ -538,12 +538,14 @@ khi dựng (trong `agents/`):
   thì chữ to và rõ. Bản đầu ước 8:40 (unit khó) nên thêm cảnh đặt câu hỏi, bài nói của Emma và phần thảo luận.
 - **Hội thoại nhiều chỗ trống** (đợt 44, từ Unit 63): cảnh `blanks` chỉ nhận một `___` mỗi dòng; câu có ba, bốn chỗ trống tách
   thành 1a / 1b…, chỗ trống khác ghi "…" để không lộ đáp án của dòng khác; chín dòng một cảnh vẫn đọc rõ.
+- **Nghe – viết sát ngưỡng 9 phút** (đợt 44, Unit 66): bản ước 9:20 dựng ra 9:02 (ngắn hơn ước tính, thường dài hơn 2–7 %), chỉ
+  hơn ngưỡng 9 phút của test 2 giây; thêm hai từ và bốn câu giao tiếp (ước 10:01), dựng lại 9:41. Nên ước từ 9:30 trở lên.
 
 ### 5.7 Độ phủ video và chi tiết nhân vật
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English có 6/10 unit, tổng 57:00 (đợt 44). Cả sách: 65 video bài giảng, 10:25:23, 431 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English có 7/10 unit, tổng 1:08:13 (đợt 44). Cả sách: 66 video bài giảng, 10:36:36, 437 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -910,6 +912,7 @@ Module Social English (đợt 44, đưa lên `main` từng unit) — **unit khó
 | **63 Asking for things** | `U63-asking-for-things` | 12:37 | 22 | 8 | 1–5 (bài 1: mỗi chỗ trống một dòng, chỗ trống khác ghi …; bài 3: từ in đậm ghi trong ngoặc; bài 5 Test yourself: năm dòng trống) | Tình huống: nhờ hay xin phép (5); đóng vai trong lớp, Tom hỏi Emma (4), rồi đến lượt bạn | Part 1 "Borrowing and lending" (Tom, đến lượt bạn); Part 2 "a time when you borrowed something from someone" (Tom: máy tính của Khoa, Emma: áo mưa của bà chủ cửa hàng, đến lượt bạn) | bảng Requests and responses hai cảnh, Glossary bring / take và năm định nghĩa, Spotlight Being polite, tranh thư viện sáu cặp bong bóng, Glossary B, Spotlight lend and borrow; bảng nhờ / xin phép, câu nhờ giám khảo nhắc lại, lỗi hay gặp |
 | 64 Invitations | `U64-invitations` | 7:45 | 16 | 5 | 1–2 (bài 1: từ còn thiếu ghi ở cuối câu; bài 2: mỗi lời mời / câu trả lời một dòng, chữ gợi ý của sách giữ nguyên) | Đóng vai: Tom mời Emma, Emma mời Tom (4); lời mời ở Việt Nam và ở Anh (3) | Part 1 "Going out" (Tom, đến lượt bạn) | bảng Inviting – Saying yes – Saying no hai cảnh, Spotlight Would you like to… or Do you want to…?, Glossary hai cảnh; nhận lời, từ chối và hỏi thêm chi tiết, thư mời kiểu Writing Task 1, đến lượt bạn, lỗi hay gặp |
 | 65 Suggestions | `U65-suggestions` | 7:14 | 16 | 4 | 1–3 (bài 1: nhãn a–g theo thứ tự in, đáp án là số thứ tự, rồi đọc lại hội thoại trên hình trong sách; bài 3: mỗi lượt lời một dòng) | Đóng vai lên kế hoạch chuyến đi của lớp (4); vấn đề và gợi ý (4) | Part 1 "Weekends" và gợi ý trong Part 3 (Tom, đến lượt bạn) | sơ đồ hỏi – gợi ý – đồng ý / từ chối hai cảnh, Glossary và Spotlight Saying no, hội thoại bài 1; ngữ pháp của lời gợi ý, đến lượt bạn, lỗi hay gặp |
+| **66 Offers** | `U66-offers` | 11:12 | 22 | 6 | 1–6 (bài 1: mỗi câu một dòng; bài 3, 6: mỗi chỗ trống một dòng, chỗ trống khác ghi …; bài 4: cột a–g là hình trong sách bên trái) | Mời ở Việt Nam và ở Anh (4); đóng vai ở bữa tối sinh nhật của Tom (5), rồi đến lượt bạn | Part 1 "Helping people" (Tom, đến lượt bạn); Part 2 "a time when you helped someone" (Tom: du khách ở bến xe, Emma: học viên luyện nói, đến lượt bạn); hai câu thảo luận kiểu Part 3 | hai tranh và chữ phần A, Spotlight Saying thank you, bốn tranh phần B, Spotlight let me + verb, cột a–g bài 4; bảng mẫu câu, lỗi hay gặp |
 
 Module Social English (đợt 44) — chào hỏi, chúc mừng, hỏi thông tin, nhờ và xin phép, mời, gợi ý, đề nghị giúp, xin lỗi, nêu ý kiến, gọi điện:
 - **Tom:**
@@ -923,7 +926,9 @@ Module Social English (đợt 44) — chào hỏi, chúc mừng, hỏi thông ti
   - mời Emma ăn tối sinh nhật ở căn hộ tối thứ Bảy lúc bảy giờ (hai bạn cùng phòng cùng nấu); tối thứ Sáu làm ở quán cà phê nên từ
     chối tiệc cuối khóa; tháng trước mời bạn cùng lớp đến ăn tối (Unit 64);
   - gợi ý Cần Giờ cho chuyến đi của lớp, rồi cả lớp đi thuyền trên sông Sài Gòn và ăn trưa ở nhà hàng ven sông; thứ Bảy dậy muộn,
-    chiều đi cà phê với bạn; nhóm bạn hay để Khoa quyết định (Unit 65).
+    chiều đi cà phê với bạn; nhóm bạn hay để Khoa quyết định (Unit 65);
+  - ở bữa tối sinh nhật, bạn cùng phòng làm chả giò, Tom gọi taxi cho Emma; Tết ông nội mời khách một ly rượu; tháng trước giúp
+    một du khách Đức mang va li ở bến xe khi về Đà Lạt (Unit 66).
 - **Emma:**
   - ở Anh bạn bè chào nhau hi, hiya, bạn thân hay ôm; Part 2: ngày đầu ở trường ba năm trước, giám đốc trường đón ở cửa, giới
     thiệu ở phòng giáo viên (12 giáo viên từ 5 nước), một người mời cà phê; nay vài người là bạn thân nhất của Emma ở Việt Nam
@@ -935,7 +940,9 @@ Module Social English (đợt 44) — chào hỏi, chúc mừng, hỏi thông ti
   - tháng đầu ở TP. Hồ Chí Minh, mùa mưa, mượn áo mưa của bà chủ một cửa hàng nhỏ, hôm sau trả kèm sô-cô-la từ Anh; giờ tuần nào
     cũng mua trái cây ở đó (Unit 63);
   - nhận lời và hỏi mang gì theo; ở Anh khách thường mang hoa hoặc một hộp sô-cô-la (Unit 64);
-  - ngại Cần Giờ vì xa; một người em họ sang TP. Hồ Chí Minh một ngày (Unit 65).
+  - ngại Cần Giờ vì xa; một người em họ sang TP. Hồ Chí Minh một ngày (Unit 65);
+  - ở bữa tối sinh nhật xin nước cam, đề nghị rửa bát; kèm học viên Lan luyện nói hai tuần trước kỳ thi IELTS, Lan đạt điểm cần và
+    tặng hoa (Unit 66).
 
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
@@ -1006,11 +1013,12 @@ things (158–159), 64 Invitations (160), 65 Suggestions (161), 66 Offers (162�
 Using the phone (166–167); Answer key tr. 219–221; chưa xem trang; câu giao tiếp hằng ngày, gọi điện là tình huống General
 Training.
 
-Đợt 44 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 60–65. Unit khó: 60 Meeting people (41 mục Word list toàn cụm cố định;
+Đợt 44 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 60–66. Unit khó: 60 Meeting people (41 mục Word list toàn cụm cố định;
 trang trọng hay thân mật, gặp hay chia tay — người Việt hay dùng sai; chào hỏi là phút đầu bài thi Nói); 62 Asking for information
 (sáu bài; từ để hỏi người Việt hay nhầm — how long time, whose … belong to, which / what, what does he like / what's he like; câu
 hỏi là phần 1 bài nghe và cả bài thi Nói); 63 Asking for things (năm bài; nhờ và xin phép — lend / borrow cùng là "mượn", Do you
-mind if…? – No, go ahead, I'm afraid…; nhờ giám khảo nhắc lại câu hỏi). Còn Unit 66–69.
+mind if…? – No, go ahead, I'm afraid…; nhờ giám khảo nhắc lại câu hỏi); 66 Offers (sáu bài; mời, đề nghị, nhận lời và từ chối — Do
+you want that I…?, Let me to…, kind for you; người Việt hay từ chối lần đầu cho lịch sự). Còn Unit 67–69.
 
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
@@ -1107,7 +1115,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**65 video, 10:40:01** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**66 video, 10:49:42** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1176,10 +1184,11 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 63 · Asking for things | `U63-asking-for-things-dictation` | 9:40 | 26 · 25 | 18 | 34 |
 | 64 · Invitations | `U64-invitations-dictation` | 9:28 | 22 · 14 | 18 | 36 |
 | 65 · Suggestions | `U65-suggestions-dictation` | 9:27 | 24 · 12 | 18 | 36 |
+| 66 · Offers | `U66-offers-dictation` | 9:41 | 27 · 20 | 18 | 38 |
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 66 trở đi theo mục 5 (checklist P2-59, P2-79), module Social English (cuối mục 5.8): xong unit nào thì
+1. Video Unit 67 trở đi theo mục 5 (checklist P2-59, P2-79), module Social English (cuối mục 5.8): xong unit nào thì
    đưa lên `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.
