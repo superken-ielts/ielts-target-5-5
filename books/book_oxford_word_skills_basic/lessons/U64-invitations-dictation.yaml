@@ -1,0 +1,297 @@
+# Video nghe – viết (dictation) Unit 64 · Invitations — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U64-invitations-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U64 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 64 có 14 mục: like đọc trong Would you like to…?, want trong Do you want to…?, sounds trong That
+# sounds lovely, afraid trong I'm afraid I can't, sorry trong I'm sorry, but I'm busy; go out for (a meal/a drink) một dòng.
+# Phần 1 thêm mười từ / cụm trên trang sách.
+id: U64-invitations-dictation
+activity: U64-words
+title: "Unit 64 · Invitations"
+subtitle: "Dictation · listen and write: invitations"
+title_vi: "Nghe – viết 10 phút: lời mời — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 64"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 64: Invitations. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-four: Invitations. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 64: lời mời. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 22 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 36 useful sentences for conversation.", "say": "There are three parts. First, twenty-two words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-six useful sentences for conversation.", "vi": "Ba phần: 22 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 36 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "invite", "vi": "mời", "ex": "I'd like to invite you to my party.", "w": ["invite"]}
+      - {"n": 2, "answer": "Would you like to …?", "vi": "bạn có muốn … không? (lịch sự)", "ex": "Would you like to come round later?", "w": ["like"]}
+      - {"n": 3, "answer": "Do you want to …?", "vi": "bạn có muốn … không?", "ex": "Do you want to go out for dinner?", "w": ["want"]}
+      - {"n": 4, "answer": "go out for a meal", "vi": "đi ăn (ở nhà hàng)", "ex": "Would you like to go out for a meal?", "w": ["go out for (a meal/a drink)", "meal"]}
+      - {"n": 5, "answer": "go out for a drink", "vi": "đi uống (ở quán)", "ex": "Do you want to go out for a drink after work?"}
+      - {"n": 6, "answer": "come round", "vi": "ghé nhà", "ex": "Do you want to come round for a coffee?", "w": ["come round"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. invite. invite. I'd like to invite you to my party. I'd like to invite you to my party.", "focus": 0}
+      - {"emma": "Two. Would you like to …?. Would you like to …?. Would you like to come round later? Would you like to come round later?", "say": "Two. Would you like to. Would you like to. Would you like to come round later? Would you like to come round later?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. Do you want to …?. Do you want to …?. Do you want to go out for dinner? Do you want to go out for dinner?", "say": "Three. Do you want to. Do you want to. Do you want to go out for dinner? Do you want to go out for dinner?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. go out for a meal. go out for a meal. Would you like to go out for a meal? Would you like to go out for a meal?", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. go out for a drink. go out for a drink. Do you want to go out for a drink after work? Do you want to go out for a drink after work?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. come round. come round. Do you want to come round for a coffee? Do you want to come round for a coffee?", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "party", "vi": "bữa tiệc", "ex": "Would you like to come to a party?", "w": ["party"]}
+      - {"n": 8, "answer": "Yes, great!", "vi": "Được, tuyệt!", "ex": "Do you want to go out tonight? – Yes, great!", "w": ["great"]}
+      - {"n": 9, "answer": "I'd love to", "vi": "mình rất muốn", "ex": "Would you like to come? – Yes, I'd love to!", "w": ["I'd love to"]}
+      - {"n": 10, "answer": "That sounds lovely", "vi": "nghe hay đấy", "ex": "Let's go to the beach. – That sounds lovely.", "w": ["sounds"]}
+      - {"n": 11, "answer": "That sounds fun", "vi": "nghe vui đấy", "ex": "We're going to play games. – That sounds fun!"}
+      - {"n": 12, "answer": "That would be nice", "vi": "thế thì hay quá", "ex": "Do you want to come round for lunch? – That would be nice."}
+    lines:
+      - {"emma": "Seven. party. party. Would you like to come to a party? Would you like to come to a party?", "focus": 0}
+      - {"emma": "Eight. Yes, great!. Yes, great!. Do you want to go out tonight? – Yes, great! Do you want to go out tonight? – Yes, great!", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. I'd love to. I'd love to. Would you like to come? – Yes, I'd love to! Would you like to come? – Yes, I'd love to!", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. That sounds lovely. That sounds lovely. Let's go to the beach. – That sounds lovely. Let's go to the beach. – That sounds lovely.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. That sounds fun. That sounds fun. We're going to play games. – That sounds fun! We're going to play games. – That sounds fun!", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. That would be nice. That would be nice. Do you want to come round for lunch? – That would be nice. Do you want to come round for lunch? – That would be nice.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "busy", "vi": "bận", "ex": "I'm sorry, but I'm busy tonight.", "w": ["busy"]}
+      - {"n": 14, "answer": "I'm afraid I can't", "vi": "tiếc là mình không … được", "ex": "Would you like to come? – I'm afraid I can't.", "w": ["I'm afraid", "afraid"]}
+      - {"n": 15, "answer": "I'm sorry, but …", "vi": "xin lỗi, nhưng …", "ex": "I'm sorry, but I'm going to the cinema.", "w": ["sorry"]}
+      - {"n": 16, "answer": "I'd love to, but …", "vi": "mình rất muốn, nhưng …", "ex": "I'd love to, but I'm going to the gym."}
+      - {"n": 17, "answer": "a little more polite", "vi": "lịch sự hơn một chút", "ex": "Would you like to is a little more polite."}
+      - {"n": 18, "answer": "wonderful", "vi": "tuyệt vời", "ex": "Great means very good, or wonderful."}
+    lines:
+      - {"emma": "Thirteen. busy. busy. I'm sorry, but I'm busy tonight. I'm sorry, but I'm busy tonight.", "focus": 0}
+      - {"emma": "Fourteen. I'm afraid I can't. I'm afraid I can't. Would you like to come? – I'm afraid I can't. Would you like to come? – I'm afraid I can't.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. I'm sorry, but …. I'm sorry, but …. I'm sorry, but I'm going to the cinema. I'm sorry, but I'm going to the cinema.", "say": "Fifteen. I'm sorry, but. I'm sorry, but. I'm sorry, but I'm going to the cinema. I'm sorry, but I'm going to the cinema.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. I'd love to, but …. I'd love to, but …. I'd love to, but I'm going to the gym. I'd love to, but I'm going to the gym.", "say": "Sixteen. I'd love to, but. I'd love to, but. I'd love to, but I'm going to the gym. I'd love to, but I'm going to the gym.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. a little more polite. a little more polite. Would you like to is a little more polite. Would you like to is a little more polite.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. wonderful. wonderful. Great means very good, or wonderful. Great means very good, or wonderful.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "dance", "vi": "khiêu vũ, nhảy", "ex": "At a party, people eat, drink and dance."}
+      - {"n": 20, "answer": "play games", "vi": "chơi trò chơi", "ex": "We played games at the party."}
+      - {"n": 21, "answer": "go to the cinema", "vi": "đi xem phim", "ex": "I'm going to the cinema tonight."}
+      - {"n": 22, "answer": "a lovely idea", "vi": "ý hay", "ex": "That sounds like a lovely idea."}
+    lines:
+      - {"emma": "Nineteen. dance. dance. At a party, people eat, drink and dance. At a party, people eat, drink and dance.", "focus": 0}
+      - {"emma": "Twenty. play games. play games. We played games at the party. We played games at the party.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. go to the cinema. go to the cinema. I'm going to the cinema tonight. I'm going to the cinema tonight.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. a lovely idea. a lovely idea. That sounds like a lovely idea. That sounds like a lovely idea.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (23–28)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 23, "answer": "invitation", "vi": "lời mời, thiệp mời", "ex": "Thanks for the invitation!"}
+      - {"n": 24, "answer": "accept", "vi": "nhận lời", "ex": "I'd like to accept your invitation."}
+      - {"n": 25, "answer": "birthday party", "vi": "tiệc sinh nhật", "ex": "Would you like to come to my birthday party?"}
+      - {"n": 26, "answer": "dinner party", "vi": "bữa tiệc tối", "ex": "We're having a dinner party on Saturday."}
+      - {"n": 27, "answer": "guest", "vi": "khách", "ex": "We invited twenty guests."}
+      - {"n": 28, "answer": "host", "vi": "chủ nhà, chủ tiệc", "ex": "The host cooked a wonderful meal."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-three. invitation. invitation. Thanks for the invitation! Thanks for the invitation!", "focus": 0}
+      - {"tom": "Twenty-four. accept. accept. I'd like to accept your invitation. I'd like to accept your invitation.", "focus": 1, "reveal": [23]}
+      - {"tom": "Twenty-five. birthday party. birthday party. Would you like to come to my birthday party? Would you like to come to my birthday party?", "focus": 2, "reveal": [24]}
+      - {"tom": "Twenty-six. dinner party. dinner party. We're having a dinner party on Saturday. We're having a dinner party on Saturday.", "focus": 3, "reveal": [25]}
+      - {"tom": "Twenty-seven. guest. guest. We invited twenty guests. We invited twenty guests.", "focus": 4, "reveal": [26]}
+      - {"tom": "Twenty-eight. host. host. The host cooked a wonderful meal. The host cooked a wonderful meal.", "focus": 5, "reveal": [27]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [28]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (29–34)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 29, "answer": "celebrate", "vi": "ăn mừng", "ex": "Let's go out to celebrate!"}
+      - {"n": 30, "answer": "bring", "vi": "mang theo", "ex": "Can I bring anything?"}
+      - {"n": 31, "answer": "a present", "vi": "món quà", "ex": "We took a present for the host."}
+      - {"n": 32, "answer": "on time", "vi": "đúng giờ", "ex": "Please arrive on time."}
+      - {"n": 33, "answer": "free", "vi": "rảnh", "ex": "Are you free on Saturday evening?"}
+      - {"n": 34, "answer": "plans", "vi": "kế hoạch, dự định", "ex": "Sorry, I've got plans this weekend."}
+    lines:
+      - {"tom": "Twenty-nine. celebrate. celebrate. Let's go out to celebrate! Let's go out to celebrate!", "focus": 0}
+      - {"tom": "Thirty. bring. bring. Can I bring anything? Can I bring anything?", "focus": 1, "reveal": [29]}
+      - {"tom": "Thirty-one. a present. a present. We took a present for the host. We took a present for the host.", "focus": 2, "reveal": [30]}
+      - {"tom": "Thirty-two. on time. on time. Please arrive on time. Please arrive on time.", "focus": 3, "reveal": [31]}
+      - {"tom": "Thirty-three. free. free. Are you free on Saturday evening? Are you free on Saturday evening?", "focus": 4, "reveal": [32]}
+      - {"tom": "Thirty-four. plans. plans. Sorry, I've got plans this weekend. Sorry, I've got plans this weekend.", "focus": 5, "reveal": [33]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [34]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (35–40)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 35, "answer": "another time", "vi": "dịp khác", "ex": "Maybe another time!"}
+      - {"n": 36, "answer": "let me know", "vi": "báo cho mình biết", "ex": "Please let me know if you can come."}
+      - {"n": 37, "answer": "pity", "vi": "tiếc", "ex": "You can't come? That's a pity."}
+      - {"n": 38, "answer": "take turns", "vi": "thay phiên nhau", "ex": "We take turns to pay."}
+      - {"n": 39, "answer": "wedding", "vi": "đám cưới", "ex": "They invited us to their wedding."}
+      - {"n": 40, "answer": "barbecue", "vi": "tiệc nướng ngoài trời", "ex": "We're having a barbecue in the garden."}
+    lines:
+      - {"tom": "Thirty-five. another time. another time. Maybe another time! Maybe another time!", "focus": 0}
+      - {"tom": "Thirty-six. let me know. let me know. Please let me know if you can come. Please let me know if you can come.", "focus": 1, "reveal": [35]}
+      - {"tom": "Thirty-seven. pity. pity. You can't come? That's a pity. You can't come? That's a pity.", "focus": 2, "reveal": [36]}
+      - {"tom": "Thirty-eight. take turns. take turns. We take turns to pay. We take turns to pay.", "focus": 3, "reveal": [37]}
+      - {"tom": "Thirty-nine. wedding. wedding. They invited us to their wedding. They invited us to their wedding.", "focus": 4, "reveal": [38]}
+      - {"tom": "Forty. barbecue. barbecue. We're having a barbecue in the garden. We're having a barbecue in the garden.", "focus": 5, "reveal": [39]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [40]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (41–46)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 41, "answer": "Would you like to come to my birthday party?", "vi": "Bạn có muốn đến dự sinh nhật mình không?"}
+      - {"n": 42, "answer": "Yes, I'd love to! When is it?", "vi": "Có chứ! Khi nào vậy?"}
+      - {"n": 43, "answer": "Do you want to go out for a coffee after class?", "vi": "Tan học đi cà phê không?"}
+      - {"n": 44, "answer": "Yes, great! Where shall we go?", "vi": "Được, tuyệt! Mình đi đâu?"}
+      - {"n": 45, "answer": "Are you free on Saturday evening?", "vi": "Tối thứ Bảy bạn rảnh không?"}
+      - {"n": 46, "answer": "I think so. Why?", "vi": "Chắc là rảnh. Sao vậy?"}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-one. Would you like to come to my birthday party? Would you like to come to my birthday party?", "focus": 0}
+      - {"emma": "Forty-two. Yes, I'd love to! When is it? Yes, I'd love to! When is it?", "focus": 1, "reveal": [41]}
+      - {"emma": "Forty-three. Do you want to go out for a coffee after class? Do you want to go out for a coffee after class?", "focus": 2, "reveal": [42]}
+      - {"tom": "Forty-four. Yes, great! Where shall we go? Yes, great! Where shall we go?", "focus": 3, "reveal": [43]}
+      - {"tom": "Forty-five. Are you free on Saturday evening? Are you free on Saturday evening?", "focus": 4, "reveal": [44]}
+      - {"emma": "Forty-six. I think so. Why? I think so. Why?", "focus": 5, "reveal": [45]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [46]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (47–52)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 47, "answer": "Do you want to come round for dinner?", "vi": "Đến nhà mình ăn tối không?"}
+      - {"n": 48, "answer": "That sounds lovely. What time?", "vi": "Nghe hay đấy. Mấy giờ?"}
+      - {"n": 49, "answer": "Would you like to go to the cinema tonight?", "vi": "Tối nay đi xem phim không?"}
+      - {"n": 50, "answer": "I'm sorry, but I'm busy tonight.", "vi": "Xin lỗi, tối nay mình bận."}
+      - {"n": 51, "answer": "Maybe another time?", "vi": "Để dịp khác nhé?"}
+      - {"n": 52, "answer": "Yes, how about Friday?", "vi": "Ừ, thứ Sáu được không?"}
+    lines:
+      - {"tom": "Forty-seven. Do you want to come round for dinner? Do you want to come round for dinner?", "focus": 0}
+      - {"emma": "Forty-eight. That sounds lovely. What time? That sounds lovely. What time?", "focus": 1, "reveal": [47]}
+      - {"emma": "Forty-nine. Would you like to go to the cinema tonight? Would you like to go to the cinema tonight?", "focus": 2, "reveal": [48]}
+      - {"tom": "Fifty. I'm sorry, but I'm busy tonight. I'm sorry, but I'm busy tonight.", "focus": 3, "reveal": [49]}
+      - {"emma": "Fifty-one. Maybe another time? Maybe another time?", "focus": 4, "reveal": [50]}
+      - {"tom": "Fifty-two. Yes, how about Friday? Yes, how about Friday?", "focus": 5, "reveal": [51]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [52]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (53–58)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 53, "answer": "We're having a party on Saturday. Can you come?", "vi": "Thứ Bảy nhà mình có tiệc. Bạn đến được không?"}
+      - {"n": 54, "answer": "I'd love to, but I'm working that day.", "vi": "Mình rất muốn, nhưng hôm đó mình đi làm."}
+      - {"n": 55, "answer": "That's a pity.", "vi": "Tiếc quá."}
+      - {"n": 56, "answer": "Can I bring anything?", "vi": "Mình mang gì theo không?"}
+      - {"n": 57, "answer": "Just bring a friend!", "vi": "Cứ dẫn một người bạn theo!"}
+      - {"n": 58, "answer": "Who's going?", "vi": "Có những ai đi?"}
+    lines:
+      - {"tom": "Fifty-three. We're having a party on Saturday. Can you come? We're having a party on Saturday. Can you come?", "focus": 0}
+      - {"emma": "Fifty-four. I'd love to, but I'm working that day. I'd love to, but I'm working that day.", "focus": 1, "reveal": [53]}
+      - {"tom": "Fifty-five. That's a pity. That's a pity.", "focus": 2, "reveal": [54]}
+      - {"emma": "Fifty-six. Can I bring anything? Can I bring anything?", "focus": 3, "reveal": [55]}
+      - {"tom": "Fifty-seven. Just bring a friend! Just bring a friend!", "focus": 4, "reveal": [56]}
+      - {"emma": "Fifty-eight. Who's going? Who's going?", "focus": 5, "reveal": [57]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [58]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (59–64)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 59, "answer": "Most of our class.", "vi": "Gần hết lớp mình."}
+      - {"n": 60, "answer": "Do you want to go out for a drink?", "vi": "Đi uống chút gì không?"}
+      - {"n": 61, "answer": "That would be nice. Where?", "vi": "Hay đấy. Ở đâu?"}
+      - {"n": 62, "answer": "There's a new café near the station.", "vi": "Có quán cà phê mới gần ga."}
+      - {"n": 63, "answer": "Thanks for inviting me.", "vi": "Cảm ơn bạn đã mời mình."}
+      - {"n": 64, "answer": "You're welcome. See you on Saturday!", "vi": "Không có gì. Hẹn thứ Bảy nhé!"}
+    lines:
+      - {"tom": "Fifty-nine. Most of our class. Most of our class.", "focus": 0}
+      - {"emma": "Sixty. Do you want to go out for a drink? Do you want to go out for a drink?", "focus": 1, "reveal": [59]}
+      - {"tom": "Sixty-one. That would be nice. Where? That would be nice. Where?", "focus": 2, "reveal": [60]}
+      - {"emma": "Sixty-two. There's a new café near the station. There's a new café near the station.", "focus": 3, "reveal": [61]}
+      - {"tom": "Sixty-three. Thanks for inviting me. Thanks for inviting me.", "focus": 4, "reveal": [62]}
+      - {"emma": "Sixty-four. You're welcome. See you on Saturday! You're welcome. See you on Saturday!", "focus": 5, "reveal": [63]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [64]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (65–70)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 65, "answer": "Would you like to come and stay with us?", "vi": "Bạn có muốn đến ở chơi với nhà mình không?"}
+      - {"n": 66, "answer": "Thank you. I'd love to come!", "vi": "Cảm ơn. Mình rất muốn đến!"}
+      - {"n": 67, "answer": "I'm afraid I can't come to your party.", "vi": "Tiếc là mình không đến dự tiệc của bạn được."}
+      - {"n": 68, "answer": "Don't worry. Maybe next time.", "vi": "Không sao. Lần sau nhé."}
+      - {"n": 69, "answer": "I'm writing to invite you to my wedding.", "vi": "Mình viết thư này để mời bạn dự đám cưới."}
+      - {"n": 70, "answer": "Please let me know if you can come.", "vi": "Báo cho mình biết bạn có đến được không nhé."}
+    lines:
+      - {"emma": "Sixty-five. Would you like to come and stay with us? Would you like to come and stay with us?", "focus": 0}
+      - {"tom": "Sixty-six. Thank you. I'd love to come! Thank you. I'd love to come!", "focus": 1, "reveal": [65]}
+      - {"tom": "Sixty-seven. I'm afraid I can't come to your party. I'm afraid I can't come to your party.", "focus": 2, "reveal": [66]}
+      - {"emma": "Sixty-eight. Don't worry. Maybe next time. Don't worry. Maybe next time.", "focus": 3, "reveal": [67]}
+      - {"emma": "Sixty-nine. I'm writing to invite you to my wedding. I'm writing to invite you to my wedding.", "focus": 4, "reveal": [68]}
+      - {"emma": "Seventy. Please let me know if you can come. Please let me know if you can come.", "focus": 5, "reveal": [69]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [70]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (71–76)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 71, "answer": "Would you like to join us for lunch?", "vi": "Bạn có muốn ăn trưa cùng chúng tôi không?"}
+      - {"n": 72, "answer": "Yes, please. That would be lovely.", "vi": "Có ạ. Thế thì hay quá."}
+      - {"n": 73, "answer": "What are you doing this weekend?", "vi": "Cuối tuần này bạn làm gì?"}
+      - {"n": 74, "answer": "Nothing special. Why?", "vi": "Không có gì đặc biệt. Sao vậy?"}
+      - {"n": 75, "answer": "We're having a barbecue. Do you want to come?", "vi": "Bọn mình làm tiệc nướng. Bạn đến không?"}
+      - {"n": 76, "answer": "Yes, that sounds fun!", "vi": "Có chứ, nghe vui đấy!"}
+    lines:
+      - {"tom": "Seventy-one. Would you like to join us for lunch? Would you like to join us for lunch?", "focus": 0}
+      - {"emma": "Seventy-two. Yes, please. That would be lovely. Yes, please. That would be lovely.", "focus": 1, "reveal": [71]}
+      - {"tom": "Seventy-three. What are you doing this weekend? What are you doing this weekend?", "focus": 2, "reveal": [72]}
+      - {"emma": "Seventy-four. Nothing special. Why? Nothing special. Why?", "focus": 3, "reveal": [73]}
+      - {"tom": "Seventy-five. We're having a barbecue. Do you want to come? We're having a barbecue. Do you want to come?", "focus": 4, "reveal": [74]}
+      - {"emma": "Seventy-six. Yes, that sounds fun! Yes, that sounds fun!", "focus": 5, "reveal": [75]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [76]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 65.", "say": "Well done! See you in Unit sixty-five.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 65."}
+

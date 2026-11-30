@@ -1,0 +1,367 @@
+# Video Oxford Word Skills Basic · Unit 64 — I can invite people (sách in tr. 160, Answer key tr. 220).
+# Unit thường (đợt 44), một trang: mời (Would you like to…? · Do you want to…? · go out for a meal / a drink · come round · come to a
+# party), nhận lời (Yes, great! · I'd love to! · That sounds lovely / fun / good. · That would be lovely / nice.) và từ chối lịch sự
+# (I'm afraid I can't. · I'm sorry, but I'm busy. · I'd love to, but…), hai bài. Trang sách chỉ có hai bài nên thêm: nhận lời, từ chối
+# và hỏi thêm chi tiết, thư mời kiểu General Training Task 1, đóng vai (Tom mời Emma, Emma mời Tom), Nói 1 (lời mời ở Việt Nam và ở
+# Anh: ai trả tiền, mang quà, đến muộn), đến lượt bạn, ôn lỗi hay gặp
+# (Would you like come…?, I'd love!, I invite you…), Part 1 "Going out" (Tom, rồi đến lượt bạn). Khuôn: file 09 mục 5.2. Không
+# `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–2 theo Answer key tr. 220 (bài 1: từ còn thiếu ghi ở cuối câu; bài 2: mỗi lời mời / câu trả lời một dòng 1A /
+# 1B…, chữ gợi ý của sách giữ nguyên).
+# Hình trong sách: bảng Inviting – Saying yes – Saying no (hai cảnh, khung theo dòng và tranh), Spotlight Would you like to… or Do you
+# want to…?, Glossary (hai cảnh) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): sinh nhật Tom nấu một bữa lớn với hai bạn cùng phòng (Unit 61), Tom làm
+# thêm ở quán cà phê; Emma dạy ở TP. Hồ Chí Minh ba năm. Mới: Tom mời Emma ăn tối sinh nhật ở căn hộ tối thứ Bảy lúc bảy giờ, Emma
+# nhận lời và hỏi mang gì theo; Emma mời Tom dự tiệc cuối khóa của trường tối thứ Sáu, Tom phải làm ở quán nên từ chối lịch sự; tháng
+# trước Tom mời bạn cùng lớp đến căn hộ ăn tối.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U64-invitations.yaml
+id: U64-invitations
+activity: U64-words
+title: "Unit 64 · Invitations"
+subtitle: "I can invite people"
+title_vi: "Lời mời: Would you like to…? · Do you want to…? · go out for a meal / a drink · come round · party · Yes, great! · I'd love to! · That sounds lovely. · That would be nice. · I'm afraid I can't. · I'm sorry, but I'm busy."
+tag: "SOCIAL ENGLISH · UNIT 64"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 64: invitations. Today: how to invite people, and how to say yes, or no."
+        say: "Welcome to Unit sixty-four: invitations. Today: how to invite people, and how to say yes, or no."
+        vi: "Unit 64: mời người khác, nhận lời và từ chối."
+      - tom: "In the IELTS writing test, you sometimes write a letter of invitation. No countdown: pause the video whenever you want to answer."
+        say: "In the eye-elts writing test, you sometimes write a letter of invitation. No countdown: pause the video whenever you want to answer."
+        vi: "Bài viết IELTS đôi khi yêu cầu viết thư mời; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Mời và nhận lời"
+    heading: "Inviting · Saying yes"
+    heading_vi: "tr. 160 — Would you like to…? · Do you want to…? – Yes, great! · I'd love to! · That sounds lovely. · That would be nice."
+    image: {pdf: course-book, page: 161, clip: [24, 70, 486, 162]}
+    items:
+      - {box: [32, 93.5, 216, 106]}
+      - {box: [32, 106, 216, 117.5]}
+      - {box: [32, 119.5, 216, 131.5]}
+      - {box: [32, 133.5, 216, 144.5]}
+      - {box: [32, 148, 216, 160]}
+      - {box: [222, 94.5, 404, 106]}
+      - {box: [222, 106, 404, 117]}
+      - {box: [222, 117.5, 404, 129.5]}
+      - {box: [222, 129.5, 404, 141.5]}
+    lines:
+      - {emma: "Look at page one hundred and sixty. To invite someone, say: would you like to…?", focus: 0, vi: "Would you like to…?: bạn có muốn … không?"}
+      - {tom: "Or: do you want to…?", focus: 1}
+      - {emma: "Would you like to go out for a meal, or a drink?", focus: 2, vi: "go out for a meal / a drink: đi ăn / đi uống"}
+      - {tom: "Do you want to come round for a coffee? Come round means: come to my home.", focus: 3, vi: "come round: ghé nhà"}
+      - {emma: "Would you like to come to a party?", focus: 4, vi: "party: bữa tiệc"}
+      - {tom: "To say yes: yes, great!", focus: 5, vi: "great: tuyệt"}
+      - {emma: "Yes, I'd love to!", focus: 6, vi: "I'd love to!: mình rất muốn!"}
+      - {tom: "That sounds lovely. Or: that sounds fun, or good.", focus: 7, vi: "That sounds lovely.: nghe hay đấy."}
+      - {emma: "That would be lovely. Or: that would be nice.", focus: 8, vi: "That would be nice.: thế thì hay quá."}
+
+  - kind: figure
+    chapter: "Từ chối lịch sự"
+    heading: "Saying no"
+    heading_vi: "tr. 160 — I'm afraid I can't. · I'm sorry, but I'm busy. · I'd love to, but I'm going to the cinema."
+    image: {pdf: course-book, page: 161, clip: [24, 160, 486, 250]}
+    items:
+      - {box: [76, 167, 216, 248]}
+      - {box: [222, 185, 404, 196.5]}
+      - {box: [222, 197, 404, 208.5]}
+      - {box: [222, 208.5, 404, 221]}
+    lines:
+      - {tom: "Look at the picture. He wants to invite her, but she can't go. What can she say?", focus: 0}
+      - {emma: "I'm afraid I can't.", focus: 1, vi: "Tiếc là mình không đi được."}
+      - {tom: "I'm sorry, but I'm busy.", focus: 2, vi: "busy: bận"}
+      - {emma: "I'd love to, but I'm going to the cinema. Give a reason: it's more polite.", focus: 3, vi: "nêu lý do thì lịch sự hơn"}
+
+  - kind: figure
+    chapter: "Spotlight: would you like to…?"
+    heading: "Spotlight · Would you like to…? or Do you want to…?"
+    heading_vi: "tr. 160 — Would you like to…? lịch sự hơn một chút"
+    image: {pdf: course-book, page: 161, clip: [24, 258, 292, 310]}
+    items:
+      - {box: [32, 286.5, 290, 308]}
+    lines:
+      - {emma: "Look at the spotlight. Would you like to…? is a little more polite than: do you want to…?", focus: 0, vi: "Would you like to…? lịch sự hơn Do you want to…?"}
+      - {tom: "With friends, do you want to…? is fine. With a teacher, or a new colleague, would you like to…? is better.", focus: 0, vi: "Bạn bè: Do you want to…? · thầy cô, đồng nghiệp mới: Would you like to…?"}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · invite, go out for, come round, party, great"
+    heading_vi: "tr. 160 — invite: mời · come round: ghé nhà · great = wonderful"
+    image: {pdf: course-book, page: 161, clip: [303, 258, 486, 380]}
+    items:
+      - {box: [308, 283.5, 481, 307]}
+      - {box: [308, 307.5, 481, 331]}
+      - {box: [308, 331.5, 481, 343.5]}
+      - {box: [308, 343.5, 481, 367.5]}
+      - {box: [308, 367.5, 481, 379.5]}
+    lines:
+      - {tom: "Look at the glossary. Invite: ask someone to come to a party, your house, and so on.", focus: 0, vi: "invite: mời"}
+      - {emma: "Go out for a meal, or a drink, means: go to a restaurant, or a café or bar.", focus: 1}
+      - {tom: "Come round: come to my home.", focus: 2}
+      - {emma: "Party: a time when friends meet to eat, drink, dance, play games, and so on.", focus: 3}
+      - {tom: "Great: very good. The same as wonderful.", focus: 4, vi: "great = wonderful: tuyệt"}
+
+  - kind: figure
+    heading: "Glossary (2) · I'd love to, That sounds lovely, That would be lovely, busy, I'm afraid I can't"
+    heading_vi: "tr. 160 — I'd = I would · I'm afraid I can't = I'm sorry, (but) I can't"
+    image: {pdf: course-book, page: 161, clip: [303, 379.5, 486, 501]}
+    items:
+      - {box: [308, 379.5, 481, 403]}
+      - {box: [308, 403.5, 481, 427]}
+      - {box: [308, 427.5, 481, 449.5]}
+      - {box: [308, 451, 481, 475.5]}
+      - {box: [308, 475.5, 481, 498.5]}
+    lines:
+      - {emma: "I'd love to means: I want to do it very much. I'd is: I would.", focus: 0}
+      - {tom: "That sounds lovely: I think that's a lovely idea.", focus: 1}
+      - {emma: "That would be lovely: I would like to do it.", focus: 2}
+      - {tom: "Busy: if you are busy, you have a lot of things to do.", focus: 3}
+      - {emma: "I'm afraid I can't: I'm sorry, but I can't. Not: I'm afraid but I can't.", focus: 4}
+
+  - kind: blanks
+    chapter: "Bài 1: từ còn thiếu"
+    heading: "Exercise 1 · A word is missing. Where from? Write it at the end."
+    heading_vi: "Ví dụ: How tomorrow? → How about tomorrow? — about (Answer key tr. 220)"
+    items:
+      - {n: 1, q: "Would you to come round later?  →  ___", answer: "like"}
+      - {n: 2, q: "Yes, I'd love.  →  ___", answer: "to"}
+      - {n: 3, q: "Do you want to out for dinner?  →  ___", answer: "go"}
+      - {n: 4, q: "That lovely.  →  ___", answer: "sounds"}
+      - {n: 5, q: "I'm afraid can't.  →  ___", answer: "I"}
+      - {n: 6, q: "That be nice.  →  ___", answer: "would"}
+      - {n: 7, q: "Do you want come to a party?  →  ___", answer: "to"}
+      - {n: 8, q: "I'm, but I'm busy tonight.  →  ___", answer: "sorry"}
+    lines:
+      - emma: "Exercise 1. A word is missing. Where from? Write it at the end. The example is: how tomorrow? The missing word is about: how about tomorrow? Pause the video and try."
+        say: "Exercise one. A word is missing. Where from? Write it at the end. The example is: how tomorrow? The missing word is about: how about tomorrow? Pause the video and try."
+        vi: "Bài 1: mỗi câu thiếu một từ — tìm chỗ thiếu, viết từ đó ở cuối."
+      - {tom: "One. Would you like to come round later? Two. Yes, I'd love to. Three. Do you want to go out for dinner? Four. That sounds lovely.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five. I'm afraid I can't. Six. That would be nice. Seven. Do you want to come to a party? Eight. I'm sorry, but I'm busy tonight.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 2: mời và trả lời"
+    heading: "Exercise 2 · Complete the questions and answers"
+    heading_vi: "Ví dụ: Invite someone for a drink in a bar. Say yes. → Do you want to go out for a drink? – That would be lovely. (tr. 220)"
+    items:
+      - {n: "1A", q: "Invite a friend for a meal in a restaurant.  A: Would ___?", answer: "you like to go out for a meal / dinner"}
+      - {n: "1B", q: "Say yes.  B: Yes, g ___", answer: "great!"}
+      - {n: "2A", q: "Invite a friend to your home for a coffee.  A: Do ___?", answer: "you want to come round for a coffee"}
+      - {n: "2B", q: "Say no politely.  B: I'm a ___", answer: "afraid I can't."}
+      - {n: "3A", q: "Invite someone to a party tomorrow.  A: Would ___?", answer: "you like to come to a party tomorrow"}
+      - {n: "3B", q: "Say yes.  B: Yes, that s ___", answer: "sounds lovely."}
+      - {n: "4A", q: "Invite someone for a coffee in a café.  A: Do ___?", answer: "you want to go out for a coffee"}
+      - {n: "4B", q: "Say no politely.  B: I'd ___ gym.", answer: "love to, but I'm going to the"}
+    lines:
+      - emma: "Exercise 2. Complete the questions and answers. The example is: invite someone for a drink in a bar, and say yes. Do you want to go out for a drink? That would be lovely. Pause the video and try."
+        say: "Exercise two. Complete the questions and answers. The example is: invite someone for a drink in a bar, and say yes. Do you want to go out for a drink? That would be lovely. Pause the video and try."
+        vi: "Bài 2: viết lời mời và câu trả lời theo tình huống."
+      - {tom: "One. Would you like to go out for a meal? Yes, great! Two. Do you want to come round for a coffee? I'm afraid I can't.", reveal: ["1A", "1B", "2A", "2B"], focus: 3}
+      - {tom: "Three. Would you like to come to a party tomorrow? Yes, that sounds lovely. Four. Do you want to go out for a coffee? I'd love to, but I'm going to the gym.", reveal: ["3A", "3B", "4A", "4B"], focus: 7}
+
+  - kind: bullets
+    chapter: "Nhận lời, từ chối, hỏi thêm"
+    heading: "Invitations: yes, no, and asking for details"
+    heading_vi: "Thêm ngoài sách — mời luôn có to + động từ; từ chối thì nêu lý do; nhận lời thì hỏi thêm"
+    items:
+      - {en: "Would you like to… / Do you want to… + go out / come round / come to…", vi: "mời: to + động từ"}
+      - {en: "Yes: Yes, great! · I'd love to! · That sounds fun. · That would be nice.", vi: "nhận lời"}
+      - {en: "No: I'm afraid I can't. · I'm sorry, but I'm busy. · I'd love to, but…", vi: "từ chối + lý do"}
+      - {en: "Details: What time? · Where is it? · Who's going? · Can I bring anything?", vi: "hỏi thêm chi tiết"}
+      - {en: "Another time: Maybe next week? · How about Saturday?", vi: "hẹn dịp khác"}
+    lines:
+      - {emma: "Let's put it together. To invite: would you like to, or do you want to, and a verb: go out, come round, come to.", focus: 0}
+      - {tom: "To say yes: yes, great! I'd love to! That sounds fun. That would be nice.", focus: 1}
+      - {emma: "To say no: I'm afraid I can't. I'm sorry, but I'm busy. I'd love to, but… And give a reason.", focus: 2}
+      - {tom: "When you say yes, ask for details. What time? Where is it? Who's going? Can I bring anything?", focus: 3, vi: "Can I bring anything?: mình mang gì theo không?"}
+      - {emma: "When you say no, you can suggest another time. Maybe next week? How about Saturday?", focus: 4}
+
+  - kind: bullets
+    chapter: "Thư mời (Writing Task 1)"
+    heading: "IELTS Writing Task 1 · Invitation letters"
+    heading_vi: "Thêm ngoài sách — thư mời và thư trả lời trong bài viết General Training"
+    items:
+      - {en: "I'm writing to invite you to my birthday party on Saturday 12th June.", vi: "mở đầu thư mời"}
+      - {en: "Would you like to come and stay with us for a few days?", vi: "mời đến ở chơi"}
+      - {en: "Thank you for inviting me. I'd love to come!", vi: "nhận lời"}
+      - {en: "I'm afraid I can't come, because I'm working that weekend.", vi: "từ chối + lý do"}
+      - {en: "Please let me know if you can come.", vi: "nhờ hồi âm"}
+    lines:
+      - {emma: "In the writing test, you may write a letter of invitation. Start like this: I'm writing to invite you to my birthday party on Saturday, the twelfth of June.", focus: 0}
+      - {tom: "Or: would you like to come and stay with us for a few days?", focus: 1}
+      - {emma: "To say yes in a letter: thank you for inviting me. I'd love to come!", focus: 2}
+      - {tom: "To say no: I'm afraid I can't come, because I'm working that weekend.", focus: 3}
+      - {emma: "And at the end: please let me know if you can come.", focus: 4, vi: "let me know: báo cho mình biết"}
+
+  - kind: qa
+    chapter: "Đóng vai: mời và trả lời"
+    heading: "Role play · Tom invites Emma, Emma invites Tom"
+    heading_vi: "Tạm dừng sau mỗi lời mời, tự trả lời trước rồi nghe"
+    items:
+      - q: "Emma, would you like to come to my birthday dinner on Saturday?"
+        a: "Yes, I'd love to! What time?"
+        ask: tom
+        by: emma
+        phrases: ["Yes, I'd love to!", "What time?"]
+      - q: "At seven, at my flat. My flatmates and I are cooking."
+        a: "That sounds lovely. Can I bring anything?"
+        ask: tom
+        by: emma
+        phrases: ["That sounds lovely.", "Can I bring anything?"]
+      - q: "Tom, do you want to come to our school's end-of-term party on Friday?"
+        a: "I'd love to, but I'm working at the café on Friday evening."
+        ask: emma
+        by: tom
+        phrases: ["I'd love to, but I'm…"]
+      - q: "That's a pity. Maybe next time?"
+        a: "Yes, great. Thanks for inviting me!"
+        ask: emma
+        by: tom
+        phrases: ["Thanks for inviting me!"]
+    lines:
+      - {tom: "Now a role play. Emma, would you like to come to my birthday dinner on Saturday?", focus: 0}
+      - {emma: "Yes, I'd love to! What time?", reveal: 0, vi: "Có chứ! Mấy giờ vậy?"}
+      - {tom: "At seven, at my flat. My flatmates and I are cooking.", focus: 1}
+      - {emma: "That sounds lovely. Can I bring anything?", reveal: 1, vi: "Nghe hay đấy. Chị mang gì theo không?"}
+      - {emma: "Now it's my turn. Tom, do you want to come to our school's end-of-term party on Friday?", focus: 2}
+      - {tom: "I'd love to, but I'm working at the café on Friday evening.", reveal: 2, vi: "Em rất muốn, nhưng tối thứ Sáu em làm ở quán cà phê."}
+      - {emma: "That's a pity. Maybe next time?", focus: 3}
+      - {tom: "Yes, great. Thanks for inviting me!", reveal: 3, vi: "Vâng. Cảm ơn chị đã mời!"}
+
+  - kind: qa
+    chapter: "Lời mời ở Việt Nam và ở Anh"
+    heading: "Invitations in Vietnam and in England"
+    heading_vi: "Nói 1 — ai trả tiền, mang quà gì, đến muộn được không"
+    items:
+      - q: "Tom, in Vietnam, when someone invites you for a meal, who pays?"
+        a: "Usually the person who invites you pays. But with friends, we often take turns."
+        ask: emma
+        by: tom
+        phrases: ["Usually…", "we often take turns"]
+      - q: "And in England, do you take a present when you go to someone's home for dinner?"
+        a: "Yes, usually. People often take some flowers, or a box of chocolates."
+        ask: tom
+        by: emma
+        phrases: ["People often take…"]
+      - q: "Is it OK to arrive late to a party in Vietnam?"
+        a: "A little late is OK for a party. But for a dinner, it's better to arrive on time."
+        ask: emma
+        by: tom
+        phrases: ["… is OK for…", "it's better to…"]
+    lines:
+      - {emma: "Let's compare Vietnam and England. Tom, in Vietnam, when someone invites you for a meal, who pays?", focus: 0}
+      - {tom: "Usually the person who invites you pays. But with friends, we often take turns.", reveal: 0, vi: "Thường người mời trả; bạn bè thì hay thay phiên nhau."}
+      - {tom: "And in England, do you take a present when you go to someone's home for dinner?", focus: 1}
+      - {emma: "Yes, usually. People often take some flowers, or a box of chocolates.", reveal: 1, vi: "Thường có: hoa hoặc một hộp sô-cô-la."}
+      - {emma: "Is it OK to arrive late to a party in Vietnam?", focus: 2}
+      - {tom: "A little late is OK for a party. But for a dinner, it's better to arrive on time.", reveal: 2, vi: "Tiệc thì muộn chút không sao; ăn tối thì nên đúng giờ."}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Invite and answer"
+    heading_vi: "Tạm dừng video sau mỗi tình huống và nói"
+    items:
+      - {q: "Invite a friend to come round for dinner on Sunday.", hint: "Would you like to come round for dinner on Sunday?"}
+      - {q: "A friend says: do you want to go to the cinema tonight? Say yes, and ask a question.", hint: "Yes, great! What time? · That sounds fun. Who's going?"}
+      - {q: "A colleague says: would you like to come to my party on Saturday? Say no politely.", hint: "I'd love to, but … · I'm afraid I can't. I'm …"}
+      - {q: "Invite a new classmate for a coffee after class.", hint: "Do you want to go out for a coffee after class?"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each situation, and speak.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và nói."}
+      - {emma: "Invite a friend to come round for dinner on Sunday.", focus: 0, pause: 0.5}
+      - {emma: "A friend says: do you want to go to the cinema tonight? Say yes, and ask a question.", focus: 1, pause: 0.5}
+      - {emma: "A colleague says: would you like to come to my party on Saturday? Say no politely.", focus: 2, pause: 0.5}
+      - {emma: "Invite a new classmate for a coffee after class.", focus: 3, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi mời và trả lời — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Would you like come to my party?  →  ___", answer: "Would you like to come to my party?"}
+      - {n: 2, q: "Do you want go out for a drink?  →  ___", answer: "Do you want to go out for a drink?"}
+      - {n: 3, q: "Yes, I'd love!  →  ___", answer: "Yes, I'd love to!"}
+      - {n: 4, q: "That sounds love.  →  ___", answer: "That sounds lovely."}
+      - {n: 5, q: "Sorry, I busy tonight.  →  ___", answer: "Sorry, I'm busy tonight."}
+      - {n: 6, q: "(to a friend) I invite you to my party.  →  ___", answer: "Would you like to come to my party?"}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Would you like to come to my party? Two. Do you want to go out for a drink? We need to before the verb.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Yes, I'd love to! Four. That sounds lovely: sounds and an adjective.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. Sorry, I'm busy tonight. Six. When we speak, we don't say: I invite you. We say: would you like to come to my party?", reveal: [5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Luyện nói: Part 1"
+    heading: "IELTS Part 1 · Going out"
+    heading_vi: "Tom trả lời — tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Do you often go out with your friends?"
+        a: "Yes, quite often. We usually go out for a coffee or a meal at the weekend."
+        ask: emma
+        by: tom
+        phrases: ["Yes, quite often.", "We usually go out for…"]
+      - q: "Do you like going to parties?"
+        a: "Yes, especially small parties with close friends. Big parties are a bit noisy for me."
+        ask: emma
+        by: tom
+        phrases: ["Yes, especially…", "… are a bit … for me."]
+      - q: "When did you last invite someone to your home?"
+        a: "Last month. I invited my classmates round for dinner, and my flatmates and I cooked."
+        ask: emma
+        by: tom
+        phrases: ["Last month. I invited … round for…"]
+      - q: "Is it OK to say no to an invitation in your culture?"
+        a: "Yes, but you should say sorry and give a reason. For example: I'd love to, but I'm working."
+        ask: emma
+        by: tom
+        phrases: ["Yes, but you should…", "For example:…"]
+    lines:
+      - {emma: "Now some questions like part one of the IELTS speaking test. The topic is going out. Tom, do you often go out with your friends?", say: "Now some questions like part one of the eye-elts speaking test. The topic is going out. Tom, do you often go out with your friends?", focus: 0, vi: "Câu hỏi kiểu Part 1: chủ đề đi chơi."}
+      - {tom: "Yes, quite often. We usually go out for a coffee or a meal at the weekend.", reveal: 0, vi: "Khá thường; cuối tuần hay đi cà phê hoặc đi ăn."}
+      - {emma: "Do you like going to parties?", focus: 1}
+      - {tom: "Yes, especially small parties with close friends. Big parties are a bit noisy for me.", reveal: 1, vi: "Có, nhất là tiệc nhỏ với bạn thân; tiệc lớn hơi ồn với Tom."}
+      - {emma: "When did you last invite someone to your home?", focus: 2}
+      - {tom: "Last month. I invited my classmates round for dinner, and my flatmates and I cooked.", reveal: 2, vi: "Tháng trước Tom mời bạn cùng lớp đến ăn tối, Tom và bạn cùng phòng nấu."}
+      - {emma: "Is it OK to say no to an invitation in your culture?", focus: 3}
+      - {tom: "Yes, but you should say sorry and give a reason. For example: I'd love to, but I'm working.", reveal: 3, vi: "Được, nhưng nên xin lỗi và nêu lý do."}
+
+  - kind: practice
+    chapter: "Luyện nói: đến lượt bạn"
+    heading: "Your turn · Part 1: going out"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời bằng hai, ba câu"
+    items:
+      - {q: "Do you often go out with your friends?", hint: "Yes, quite often. / Not very often. We usually …"}
+      - {q: "Do you like going to parties? Why / why not?", hint: "Yes, especially … · Not really, because …"}
+      - {q: "When did you last invite someone to your home?", hint: "Last … I invited … round for …"}
+      - {q: "What do you say when you can't accept an invitation?", hint: "I'd love to, but … · I'm afraid I can't, because …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "Do you often go out with your friends?", focus: 0, pause: 0.5}
+      - {emma: "Do you like going to parties? Why, or why not?", focus: 1, pause: 0.5}
+      - {emma: "When did you last invite someone to your home?", focus: 2, pause: 0.5}
+      - {emma: "What do you say when you can't accept an invitation?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che đáp án, tự mời một người bạn và trả lời cả hai cách"
+    items:
+      - {en: "Would you like to…? (more polite) · Do you want to…? + go out for a meal / come round / come to a party", vi: "mời"}
+      - {en: "Yes, great! · I'd love to! · That sounds lovely. · That would be nice.", vi: "nhận lời"}
+      - {en: "I'm afraid I can't. · I'm sorry, but I'm busy. · I'd love to, but…", vi: "từ chối lịch sự"}
+      - {en: "invite · busy · party · come round · go out for a meal / a drink", vi: "mời · bận · bữa tiệc · ghé nhà · đi ăn / đi uống"}
+      - {en: "Next: Unit 65 · Suggestions", vi: "Tiếp theo: Unit 65 · Gợi ý"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Would you like to, or do you want to. Go out for a meal, come round, come to a party.", focus: 0}
+      - {tom: "To say yes: yes, great! I'd love to! That sounds lovely. That would be nice.", focus: 1}
+      - {emma: "To say no: I'm afraid I can't. I'm sorry, but I'm busy. I'd love to, but…", focus: 2}
+      - {tom: "Invite, busy, party, come round, and go out for a meal.", focus: 3}
+      - {emma: "Next time, Unit 65: suggestions. See you then!", say: "Next time, Unit sixty-five: suggestions. See you then!", focus: 4}
