@@ -637,6 +637,8 @@ UNITS["U66"] = dict(
         ("My pleasure.", "rất sẵn lòng", "Thank you for your help. – My pleasure.", None),
         ("take a seat", "mời ngồi", "Please take a seat.", None),
         ("make yourself at home", "cứ tự nhiên như ở nhà", "Come in and make yourself at home.", None),
+        ("offer to do something", "đề nghị làm gì", "He offered to carry my bag.", None),
+        ("thoughtful", "chu đáo", "That's very thoughtful of you.", None),
     ],
     phrases=[
         ("Would you like some tea?", "Bạn dùng trà không?", "tom"),
@@ -673,5 +675,9 @@ UNITS["U66"] = dict(
         ("You're welcome. Any time.", "Không có gì. Lúc nào cũng được.", "tom"),
         ("I'm going to the shop. Do you need anything?", "Mình ra cửa hàng. Bạn cần gì không?", "tom"),
         ("Yes, please. Could you get some bread?", "Có. Mua giúp mình ít bánh mì nhé?", "emma"),
+        ("Shall I turn on the air conditioner?", "Để mình bật điều hòa nhé?", "tom"),
+        ("Yes, please. It's so hot today.", "Ừ, hôm nay nóng quá.", "emma"),
+        ("Would you like me to show you the way?", "Bạn có muốn mình chỉ đường không?", "emma"),
+        ("That's very kind of you. I'm a bit lost.", "Bạn tốt quá. Mình hơi bị lạc.", "tom"),
     ],
 )
