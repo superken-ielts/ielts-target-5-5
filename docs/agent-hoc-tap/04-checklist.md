@@ -451,7 +451,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 41:* xong module Study and work, Unit 42–47 — 12 video (P2-76). Còn Unit 48 trở đi; module Hobbies and interests ở cuối file 09 mục 5.8.
   - *Đợt 42:* module Hobbies and interests, đưa lên `main` từng unit — xong Unit 48–53 (12 video, P2-77). Còn Unit 54 trở đi; module Holidays ở cuối file 09 mục 5.8.
   - *Đợt 43:* module Holidays, đưa lên `main` từng unit — xong Unit 54–59 (12 video, P2-78). Còn Unit 60 trở đi; module Social English ở cuối file 09 mục 5.8.
-  - *Đợt 44:* module Social English, đưa lên `main` từng unit — xong Unit 60–66 (14 video, P2-79). Còn Unit 67 trở đi.
+  - *Đợt 44:* module Social English, đưa lên `main` từng unit — xong Unit 60–67 (16 video, P2-79). Còn Unit 68 trở đi.
 - [x] **P2-60** **GENKI Unit 0: gom thành bảy video 7–10 phút, bỏ đếm ngược** (đợt 27, 7 video, 1:00:10), theo yêu cầu người học. Chi tiết: file 07 mục 4.1, 4.4.
   - 19 video 2,5–5 phút của đợt 23 gom thành 7 video theo thứ tự học: Hiragana 1 (Unit 0 học gì, cách xem video, ba loại chữ, nguyên âm, hàng か さ), Hiragana 2 (hàng た → ん, cả bảng), Hiragana 3 (luyện tập, ゛゜, ゃゅょ), Hiragana 4 & Katakana 1 (っ, trường âm, bảng katakana), Katakana 2 (chữ dễ nhầm, dấu và ー, từ mượn, chữ Hán), Greetings, Numbers.
   - Không còn `wait` / `echo`: nhắc lại trong khoảng nghỉ sau mỗi chữ hoặc đọc cùng Yuki; câu đố nghỉ 3 giây (nghe – viết 2,5 giây) rồi tới đáp án, Emma nhắc "Pause the video if you need more time"; viết tay, tự giới thiệu, đếm 1–20 thì tự tạm dừng video.
@@ -564,11 +564,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Không khoảng lặng từ 3 giây: câu cuối cảnh tự trả lời `pause` 1,0. Đo bản dựng: bài giảng dài nhất 2,39–2,50 giây, nghe – viết 2,03–2,08 giây.
   - Word list Unit 54–59 (172 mục) thêm vào `work/wordlist.json` (nay 1859 mục), không sót mục nào; video nghe – viết đủ mọi mục ("chưa hiện: 0").
   - Test: unit khó U55, U56, U59; e2e: thẻ sách 118 video, Unit 1–59 mỗi unit hai nút.
-- [ ] **P2-79** **Oxford Word Skills Basic module Social English: bài giảng và nghe – viết Unit 60–69, đưa lên `main` từng unit** (đợt 44; xong Unit 60–66: bài giảng 1:08:13, nghe – viết 1:06:08), theo yêu cầu người học: "tiếp tục xong tới đâu commit push main tới đó". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
-  - Bài giảng theo khuôn file 09 mục 5, đủ mọi bài tập trong sách, hình trong sách ở mọi video: Unit 60 Meeting people (unit khó, 11:10); Unit 61 Special greetings (7:33); Unit 62 Asking for information (unit khó, 10:41); Unit 63 Asking for things (unit khó, 12:37); Unit 64 Invitations (7:45); Unit 65 Suggestions (7:14); Unit 66 Offers (unit khó, 11:12).
+- [ ] **P2-79** **Oxford Word Skills Basic module Social English: bài giảng và nghe – viết Unit 60–69, đưa lên `main` từng unit** (đợt 44; xong Unit 60–67: bài giảng 1:15:51, nghe – viết 1:16:19), theo yêu cầu người học: "tiếp tục xong tới đâu commit push main tới đó". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
+  - Bài giảng theo khuôn file 09 mục 5, đủ mọi bài tập trong sách, hình trong sách ở mọi video: Unit 60 Meeting people (unit khó, 11:10); Unit 61 Special greetings (7:33); Unit 62 Asking for information (unit khó, 10:41); Unit 63 Asking for things (unit khó, 12:37); Unit 64 Invitations (7:45); Unit 65 Suggestions (7:14); Unit 66 Offers (unit khó, 11:12); Unit 67 Saying sorry (7:38).
   - Không khoảng lặng từ 3 giây: câu cuối cảnh tự trả lời `pause` 1,0. Đo bản dựng: bài giảng dài nhất 2,36–2,48 giây, nghe – viết 2,02–2,08 giây.
   - Word list Unit 60–69 (225 mục) thêm vào `work/wordlist.json` (nay 2084 mục); OCR sót *disagree*, thêm tay; bốn mục in số bản thảo cũ (file 09 mục 3.3); video nghe – viết đủ mọi mục ("chưa hiện: 0").
-  - Test: unit khó U60, U62, U63, U66; e2e: thẻ sách 132 video, Unit 1–66 mỗi unit hai nút.
+  - Test: unit khó U60, U62, U63, U66; e2e: thẻ sách 134 video, Unit 1–67 mỗi unit hai nút.
 
 ### Cổng G2
 
