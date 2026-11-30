@@ -1,0 +1,370 @@
+# Video Oxford Word Skills Basic · Unit 68 — I can express my opinion (sách in tr. 165, Answer key tr. 220).
+# Unit thường (đợt 44), một trang: hỏi ý kiến (What do you think of…? · What's your opinion?), nêu ý kiến (I think… · I don't think… ·
+# Personally,… · I prefer…), đồng ý (I agree (with you).) và không đồng ý (I disagree. · I'm not sure.), a waste of money, ba bài. Thêm:
+# ngữ pháp ý kiến (I don't think…, không nói I think … not; I agree, không nói I'm agree; prefer A to B), câu nêu ý kiến cho bài viết
+# Task 2 và Part 3, đóng vai bàn về một bộ phim, Nói 1 (TP. Hồ Chí Minh, món ăn Anh), ôn lỗi hay gặp, Part 3 "Cities and transport"
+# (Tom, rồi đến lượt bạn).
+# Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–3 theo Answer key tr. 220 (bài 1: sắp xếp và thêm một từ; bài 2: mỗi chỗ trống một dòng 1a / 1b…; bài 3 ABOUT YOU:
+# Tom nêu ý kiến về năm câu — Answer key chỉ có câu trả lời mẫu của một người Anh — rồi đến lượt bạn).
+# Hình trong sách: mười hai bong bóng (sáu câu bên trái, sáu câu đáp bên phải), Glossary (hai cảnh) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom thích phim khoa học viễn tưởng, đi học bằng xe buýt, sống ở TP. Hồ Chí
+# Minh; Emma dạy ở TP. Hồ Chí Minh ba năm, quê ở Anh. Mới: Tom và Emma cùng xem một phim khoa học viễn tưởng mới — Tom thích, Emma thấy
+# hơi dài và cái kết chưa hay; Tom thấy xe buýt rẻ nhưng chậm (giờ cao điểm vào trung tâm mất bốn mươi phút), mong có thêm metro; Tom thích bóng rổ hơn bóng đá;
+# Emma thấy TP. Hồ Chí Minh sôi động, đồ ăn tuyệt nhưng không thích kẹt xe; Tom mới ăn món Anh duy nhất là cá rán khoai tây chiên.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U68-opinions.yaml
+id: U68-opinions
+activity: U68-words
+title: "Unit 68 · Opinions"
+subtitle: "I can express my opinion"
+title_vi: "Nêu ý kiến: I think… · I don't think… · What do you think of…? · opinion · Personally,… · I agree (with you). · I disagree. · I'm not sure. · prefer · excellent · a waste of money / time"
+tag: "SOCIAL ENGLISH · UNIT 68"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 68: opinions. Today: how to say what you think, and how to agree, or disagree, politely."
+        say: "Welcome to Unit sixty-eight: opinions. Today: how to say what you think, and how to agree, or disagree, politely."
+        vi: "Unit 68: nêu ý kiến, đồng ý và không đồng ý một cách lịch sự."
+      - tom: "In the IELTS test, you give your opinion in speaking part three, and in writing task two. No countdown: pause the video whenever you want to answer."
+        say: "In the eye-elts test, you give your opinion in speaking part three, and in writing task two. No countdown: pause the video whenever you want to answer."
+        vi: "Bài thi IELTS: nêu ý kiến ở Part 3 bài Nói và Task 2 bài Viết; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Nêu ý kiến"
+    heading: "Opinions · agree and disagree"
+    heading_vi: "tr. 165 — I think… · What do you think of…? – I agree. · I don't think… · Personally,… · I'm not sure. · I disagree."
+    image: {pdf: course-book, page: 166, clip: [44, 64, 476, 226]}
+    items:
+      - {box: [48, 68, 213, 92]}
+      - {box: [48, 94, 233, 114]}
+      - {box: [48, 117, 226, 139]}
+      - {box: [48, 141, 213, 164]}
+      - {box: [44, 166, 236, 187]}
+      - {box: [48, 191, 237, 224]}
+      - {box: [244, 79, 345, 102]}
+      - {box: [242, 102, 433, 126]}
+      - {box: [242, 126, 403, 148]}
+      - {box: [242, 151, 428, 173]}
+      - {box: [242, 174, 474, 197]}
+      - {box: [242, 198, 428, 222]}
+    lines:
+      - {emma: "Look at page one hundred and sixty-five. I think the school is excellent.", focus: 0, vi: "excellent: rất tốt"}
+      - {tom: "Yes, I agree.", focus: 6, vi: "agree: đồng ý"}
+      - {emma: "He wants our opinion of the course.", focus: 1, vi: "opinion: ý kiến"}
+      - {tom: "Well, I don't think it's very good.", focus: 7}
+      - {emma: "I thought it was a very funny book.", focus: 2, vi: "think – thought: nghĩ"}
+      - {tom: "I agree with you. I loved it.", focus: 8}
+      - {emma: "What do you think of London?", focus: 3, vi: "What do you think of…?: bạn thấy … thế nào?"}
+      - {tom: "Personally, I don't like big cities.", focus: 9, vi: "personally: riêng tôi thì"}
+      - {emma: "I like this dress. What do you think?", focus: 4}
+      - {tom: "I'm not sure. I think I prefer the other one.", focus: 10, vi: "prefer: thích … hơn"}
+      - {emma: "Max said the course was a waste of money.", focus: 5, vi: "a waste of money: phí tiền"}
+      - {tom: "I disagree. I thought it was great.", focus: 11, vi: "disagree: không đồng ý"}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · think, excellent, agree with, opinion, I don't think…"
+    heading_vi: "tr. 165 — không nói I'm agree · nói I don't think it's very good, không nói I think it's not very good"
+    image: {pdf: course-book, page: 166, clip: [250, 236, 490, 342]}
+    items:
+      - {box: [253, 257, 487, 270.5]}
+      - {box: [253, 270.5, 487, 281.5]}
+      - {box: [253, 281.5, 487, 306]}
+      - {box: [253, 306, 487, 318]}
+      - {box: [253, 318, 487, 341]}
+    lines:
+      - {tom: "Look at the glossary. Think, past tense thought: have an opinion about something.", focus: 0}
+      - {emma: "Excellent: very good.", focus: 1}
+      - {tom: "Agree with someone: have the same opinion as someone. Not: I'm agree. The opposite is disagree.", focus: 2, vi: "agree với someone; không nói I'm agree"}
+      - {emma: "Opinion: what you think about something.", focus: 3}
+      - {tom: "I don't think it's very good. Not: I think it's not very good.", focus: 4, vi: "phủ định ở think: I don't think…"}
+
+  - kind: figure
+    heading: "Glossary (2) · personally, I'm not sure, prefer, a waste of money"
+    heading_vi: "tr. 165 — personally: mở đầu ý kiến · I'm not sure: không đồng ý một cách lịch sự"
+    image: {pdf: course-book, page: 166, clip: [250, 340, 490, 426]}
+    items:
+      - {box: [253, 341.5, 487, 365]}
+      - {box: [253, 365.5, 487, 389]}
+      - {box: [253, 389, 487, 401.5]}
+      - {box: [253, 401.5, 487, 424]}
+    lines:
+      - {emma: "Personally: you can use personally to introduce your opinion.", say: "Personally: you can yooz personally to introduce your opinion.", focus: 0}
+      - {tom: "I'm not sure: you can use I'm not sure to disagree politely.", say: "I'm not sure: you can yooz I'm not sure to disagree politely.", focus: 1}
+      - {emma: "Prefer: like one thing more than another.", focus: 2}
+      - {tom: "A waste of money: a bad way to use money. Also: a waste of time.", say: "A waste of money: a bad way to yooz money. Also: a waste of time.", focus: 3, vi: "a waste of time: phí thời gian"}
+
+  - kind: blanks
+    chapter: "Bài 1: sắp xếp câu"
+    heading: "Exercise 1 · Put the words in order, and add one more word"
+    heading_vi: "Ví dụ: very / I / good / it's → I think it's very good. (Answer key tr. 220)"
+    items:
+      - {n: 1, q: "do / it / think / what / you / ?  →  ___", answer: "What do you think of it?"}
+      - {n: 2, q: "you / agree / I  →  ___", answer: "I agree with you."}
+      - {n: 3, q: "don't / very / I / good / it's  →  ___", answer: "I don't think it's very good."}
+      - {n: 4, q: "waste / it / money / a / was  →  ___", answer: "It was a waste of money."}
+      - {n: 5, q: "I / like / personally / didn't  →  ___", answer: "Personally, I didn't like it."}
+      - {n: 6, q: "one / I / other / prefer  →  ___", answer: "I prefer the other one."}
+    lines:
+      - emma: "Exercise 1. Put the words in order, and add one more word to make a sentence. The example is: I think it's very good. The extra word is think. Pause the video and try."
+        say: "Exercise one. Put the words in order, and add one more word to make a sentence. The example is: I think it's very good. The extra word is think. Pause the video and try."
+        vi: "Bài 1: sắp xếp từ và thêm một từ."
+      - {tom: "One. What do you think of it? The extra word is of. Two. I agree with you: with. Three. I don't think it's very good: think.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. It was a waste of money: of. Five. Personally, I didn't like it: it. Six. I prefer the other one: the.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành hội thoại"
+    heading: "Exercise 2 · Complete the dialogues"
+    heading_vi: "Ví dụ: I like this. ~ Yes, I agree. — mỗi chỗ trống một dòng (Answer key tr. 220)"
+    items:
+      - {n: "1a", q: "I love this colour. What do you ___ of it?", answer: "think"}
+      - {n: "1b", q: "~ ___, I don't like it very much.", answer: "Personally"}
+      - {n: "2a", q: "Pete likes it. What's your ___?", answer: "opinion"}
+      - {n: "2b", q: "~ Yes, I ___ with him. I think it's great.", answer: "agree"}
+      - {n: "3a", q: "What did you think ___ her idea?", answer: "of"}
+      - {n: "3b", q: "~ Personally, I didn't ___ it was very good.", answer: "think"}
+      - {n: "4a", q: "I really like her new flat. ~ I'm not ___; it's a bit small.", answer: "sure"}
+      - {n: "4b", q: "~ I think I ___ her old one.", answer: "prefer"}
+    lines:
+      - emma: "Exercise 2. Complete the dialogues. The example is: I like this. Yes, I agree. Pause the video and try."
+        say: "Exercise two. Complete the dialogues. The example is: I like this. Yes, I agree. Pause the video and try."
+        vi: "Bài 2: hoàn thành hội thoại."
+      - {tom: "One. I love this colour. What do you think of it? Personally, I don't like it very much. Two. Pete likes it. What's your opinion? Yes, I agree with him. I think it's great.", reveal: ["1a", "1b", "2a", "2b"], focus: 3}
+      - {tom: "Three. What did you think of her idea? Personally, I didn't think it was very good. Four. I really like her new flat. I'm not sure; it's a bit small. I think I prefer her old one.", reveal: ["3a", "3b", "4a", "4b"], focus: 7}
+
+  - kind: qa
+    chapter: "Bài 3: About you"
+    heading: "Exercise 3 · About you: do you agree or disagree?"
+    heading_vi: "Bài 3 (ABOUT YOU) — Emma đọc câu, Tom nêu ý kiến; tạm dừng để tự trả lời trước"
+    items:
+      - q: "I think people watch too much TV."
+        a: "I agree. But personally, I don't watch much TV. I watch films on my laptop."
+        ask: emma
+        by: tom
+        phrases: ["I agree.", "But personally, I…"]
+      - q: "Smoking's bad for you."
+        a: "Yes, I agree with you. And it's a waste of money."
+        ask: emma
+        by: tom
+        phrases: ["Yes, I agree with you.", "And it's a waste of money."]
+      - q: "I think football's boring."
+        a: "I'm not sure. I prefer basketball, but I don't think football's boring."
+        ask: emma
+        by: tom
+        phrases: ["I'm not sure.", "I prefer…, but I don't think…"]
+      - q: "Money makes you happy."
+        a: "I disagree. Personally, I think friends and family make you happy."
+        ask: emma
+        by: tom
+        phrases: ["I disagree.", "Personally, I think…"]
+      - q: "Public transport in my country is excellent."
+        a: "I don't think it's excellent. The buses are cheap, but they're slow."
+        ask: emma
+        by: tom
+        phrases: ["I don't think it's…", "…, but…"]
+    lines:
+      - {emma: "Exercise 3 is about you. Do you agree or disagree? Pause the video and give your opinion, then listen to Tom. I think people watch too much TV.", say: "Exercise three is about you. Do you agree or disagree? Pause the video and give your opinion, then listen to Tom. I think people watch too much TV.", focus: 0}
+      - {tom: "I agree. But personally, I don't watch much TV. I watch films on my laptop.", reveal: 0, vi: "Đồng ý; nhưng Tom ít xem TV, xem phim trên máy tính."}
+      - {emma: "Smoking's bad for you.", focus: 1}
+      - {tom: "Yes, I agree with you. And it's a waste of money.", reveal: 1, vi: "Đồng ý; lại còn phí tiền."}
+      - {emma: "I think football's boring.", focus: 2}
+      - {tom: "I'm not sure. I prefer basketball, but I don't think football's boring.", reveal: 2, vi: "Tom thích bóng rổ hơn, nhưng không thấy bóng đá chán."}
+      - {emma: "Money makes you happy.", focus: 3}
+      - {tom: "I disagree. Personally, I think friends and family make you happy.", reveal: 3, vi: "Không đồng ý: bạn bè và gia đình mới làm ta hạnh phúc."}
+      - {emma: "Public transport in my country is excellent.", focus: 4}
+      - {tom: "I don't think it's excellent. The buses are cheap, but they're slow.", reveal: 4, vi: "Không xuất sắc: xe buýt rẻ nhưng chậm."}
+
+  - kind: practice
+    chapter: "Bài 3: đến lượt bạn"
+    heading: "Your turn · Do you agree or disagree?"
+    heading_vi: "Tạm dừng video sau mỗi câu, nêu ý kiến và một lý do"
+    items:
+      - {q: "I think people watch too much TV.", hint: "I agree. / I disagree. · Personally, I …"}
+      - {q: "Smoking's bad for you.", hint: "Yes, I agree, because …"}
+      - {q: "I think football's boring.", hint: "I'm not sure. · I prefer … · I disagree …"}
+      - {q: "Money makes you happy.", hint: "I don't think … · Personally, I think …"}
+      - {q: "Public transport in my country is excellent.", hint: "I agree / I don't think it's … · The buses / trains are …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each sentence, and give your opinion with a reason.", focus: 0, vi: "Đến lượt bạn: tạm dừng video, nêu ý kiến và lý do."}
+      - {emma: "I think people watch too much TV.", focus: 0, pause: 0.5}
+      - {emma: "Smoking's bad for you.", focus: 1, pause: 0.5}
+      - {emma: "I think football's boring.", focus: 2, pause: 0.5}
+      - {emma: "Money makes you happy.", focus: 3, pause: 0.5}
+      - {emma: "Public transport in my country is excellent.", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Ngữ pháp của ý kiến"
+    heading: "Opinions: the grammar"
+    heading_vi: "Thêm ngoài sách — chỗ người Việt hay sai"
+    items:
+      - {en: "I don't think it's very good. (not: I think it's not very good.)", vi: "phủ định ở think"}
+      - {en: "I agree (with you). · I disagree. (not: I'm agree.)", vi: "agree là động từ"}
+      - {en: "What do you think of London? (not: How do you think…?)", vi: "What … think of…?"}
+      - {en: "I prefer tea to coffee. · I prefer the other one.", vi: "prefer A to B"}
+      - {en: "a waste of money · a waste of time", vi: "phí tiền · phí thời gian"}
+    lines:
+      - {emma: "Some grammar. Say: I don't think it's very good. Not: I think it's not very good.", focus: 0}
+      - {tom: "Agree is a verb: I agree, or I agree with you. Not: I'm agree.", focus: 1}
+      - {emma: "What do you think of London? Not: how do you think?", focus: 2}
+      - {tom: "Prefer one thing to another: I prefer tea to coffee.", focus: 3}
+      - {emma: "And: a waste of money, a waste of time.", focus: 4}
+
+  - kind: bullets
+    chapter: "Ý kiến trong bài thi IELTS"
+    heading: "Opinions in IELTS: speaking part three and writing task two"
+    heading_vi: "Thêm ngoài sách — ý kiến + lý do + ví dụ"
+    items:
+      - {en: "In my opinion, … because …", vi: "theo tôi, … vì …"}
+      - {en: "Personally, I think … · I don't think …", vi: "riêng tôi thì …"}
+      - {en: "I agree that … However, …", vi: "tôi đồng ý rằng … Tuy nhiên, …"}
+      - {en: "Some people think …, but I disagree.", vi: "một số người cho rằng …, nhưng tôi không đồng ý"}
+      - {en: "For example, …", vi: "ví dụ, …"}
+    lines:
+      - {tom: "In the IELTS test, give your opinion, a reason, and an example. In my opinion, public transport is important, because it's cheap.", say: "In the eye-elts test, give your opinion, a reason, and an example. In my opinion, public transport is important, because it's cheap.", focus: 0}
+      - {emma: "Personally, I think cities need more parks. Or: I don't think cities have enough parks.", focus: 1}
+      - {tom: "I agree that money is important. However, it isn't everything.", focus: 2, vi: "however: tuy nhiên"}
+      - {emma: "Some people think football is boring, but I disagree.", focus: 3}
+      - {tom: "And give an example. For example, my brother plays football every weekend, and he loves it.", focus: 4}
+
+  - kind: qa
+    chapter: "Đóng vai: bàn về một bộ phim"
+    heading: "Role play · Talking about a film"
+    heading_vi: "Tom và Emma vừa xem cùng một phim — tạm dừng sau mỗi câu hỏi, tự trả lời trước rồi nghe"
+    items:
+      - q: "What did you think of the film, Emma?"
+        a: "Personally, I thought it was a bit long. What about you?"
+        ask: tom
+        by: emma
+        phrases: ["Personally, I thought…", "What about you?"]
+      - q: "I loved it! I think it's the best science fiction film this year."
+        a: "Really? I'm not sure. I prefer the first one."
+        ask: tom
+        by: emma
+        phrases: ["I'm not sure.", "I prefer…"]
+      - q: "What's your opinion of the ending?"
+        a: "I don't think it was very good. It was too sad."
+        ask: tom
+        by: emma
+        phrases: ["I don't think it was very…"]
+      - q: "Hmm, I disagree. I thought it was excellent!"
+        a: "Well, at least the tickets weren't a waste of money!"
+        ask: tom
+        by: emma
+        phrases: ["Well, at least…"]
+    lines:
+      - {tom: "Now a role play. Emma and I have just seen a new science fiction film. What did you think of the film, Emma?", focus: 0}
+      - {emma: "Personally, I thought it was a bit long. What about you?", reveal: 0, vi: "Riêng chị thấy hơi dài. Còn em?"}
+      - {tom: "I loved it! I think it's the best science fiction film this year.", focus: 1}
+      - {emma: "Really? I'm not sure. I prefer the first one.", reveal: 1, vi: "Thật à? Chị không chắc; chị thích phần một hơn."}
+      - {tom: "What's your opinion of the ending?", focus: 2}
+      - {emma: "I don't think it was very good. It was too sad.", reveal: 2, vi: "Chị thấy kết không hay lắm: buồn quá."}
+      - {tom: "Hmm, I disagree. I thought it was excellent!", focus: 3}
+      - {emma: "Well, at least the tickets weren't a waste of money!", reveal: 3, vi: "Ừ, ít ra vé không phí tiền!"}
+
+  - kind: qa
+    chapter: "Nói 1: thành phố và món ăn"
+    heading: "What do you think of…? · Tom and Emma"
+    heading_vi: "Nói 1 — hỏi ý kiến nhau về TP. Hồ Chí Minh và món ăn Anh"
+    items:
+      - q: "Emma, what do you think of Ho Chi Minh City?"
+        a: "I think it's exciting, and the food is excellent. But personally, I don't like the traffic!"
+        ask: tom
+        by: emma
+        phrases: ["I think it's…", "But personally, I don't like…"]
+      - q: "Tom, what's your opinion of English food?"
+        a: "I'm not sure. I've only tried fish and chips. I prefer Vietnamese food!"
+        ask: emma
+        by: tom
+        phrases: ["I'm not sure.", "I prefer…"]
+    lines:
+      - {tom: "Emma, what do you think of Ho Chi Minh City?", say: "Emma, what do you think of Ho Chee Min City?", focus: 0}
+      - {emma: "I think it's exciting, and the food is excellent. But personally, I don't like the traffic!", reveal: 0, vi: "Sôi động, đồ ăn tuyệt; nhưng chị không thích cảnh kẹt xe!"}
+      - {emma: "Tom, what's your opinion of English food?", focus: 1}
+      - {tom: "I'm not sure. I've only tried fish and chips. I prefer Vietnamese food!", reveal: 1, vi: "Không chắc: mới ăn cá rán khoai tây chiên; thích đồ ăn Việt hơn!"}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi nêu ý kiến — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I'm agree with you.  →  ___", answer: "I agree with you."}
+      - {n: 2, q: "I think it's not very good.  →  ___", answer: "I don't think it's very good."}
+      - {n: 3, q: "How do you think about the course?  →  ___", answer: "What do you think of the course?"}
+      - {n: 4, q: "I prefer tea than coffee.  →  ___", answer: "I prefer tea to coffee."}
+      - {n: 5, q: "It was waste money.  →  ___", answer: "It was a waste of money."}
+      - {n: 6, q: "Personally, I am not like big cities.  →  ___", answer: "Personally, I don't like big cities."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. I agree with you. Two. I don't think it's very good.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. What do you think of the course? Four. I prefer tea to coffee.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. It was a waste of money. Six. Personally, I don't like big cities.", reveal: [5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Luyện nói: Part 3"
+    heading: "IELTS Part 3 · Cities and transport"
+    heading_vi: "Tom trả lời: ý kiến + lý do + ví dụ — tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Do you think it's better to live in a city or in the countryside?"
+        a: "Personally, I prefer the city, because there are more jobs and universities. But I don't think it's good for old people. It's too noisy."
+        ask: emma
+        by: tom
+        phrases: ["Personally, I prefer…, because…", "But I don't think…"]
+      - q: "What do you think of public transport in your city?"
+        a: "In my opinion, the buses are cheap, but they're slow. For example, in the rush hour, my bus to the city centre takes forty minutes. I think we need more metro lines."
+        ask: emma
+        by: tom
+        phrases: ["In my opinion,…", "For example,…", "I think we need…"]
+      - q: "Some people say cars should not be allowed in city centres. Do you agree?"
+        a: "I'm not sure. I agree that cities need cleaner air. However, many people need their cars or motorbikes for work."
+        ask: emma
+        by: tom
+        phrases: ["I'm not sure.", "I agree that… However,…"]
+    lines:
+      - {emma: "Now some questions like part three of the IELTS speaking test. Do you think it's better to live in a city or in the countryside?", say: "Now some questions like part three of the eye-elts speaking test. Do you think it's better to live in a city or in the countryside?", focus: 0, vi: "Câu hỏi kiểu Part 3: thành phố và giao thông."}
+      - {tom: "Personally, I prefer the city, because there are more jobs and universities. But I don't think it's good for old people. It's too noisy.", reveal: 0, vi: "Thích thành phố hơn: nhiều việc làm, trường đại học; nhưng không tốt cho người già: ồn quá."}
+      - {emma: "What do you think of public transport in your city?", focus: 1}
+      - {tom: "In my opinion, the buses are cheap, but they're slow. For example, in the rush hour, my bus to the city centre takes forty minutes. I think we need more metro lines.", reveal: 1, vi: "Xe buýt rẻ nhưng chậm: giờ cao điểm vào trung tâm mất bốn mươi phút; cần thêm tuyến metro."}
+      - {emma: "Some people say cars should not be allowed in city centres. Do you agree?", focus: 2}
+      - {tom: "I'm not sure. I agree that cities need cleaner air. However, many people need their cars or motorbikes for work.", reveal: 2, vi: "Không chắc: đồng ý cần không khí sạch hơn, nhưng nhiều người cần xe để đi làm."}
+
+  - kind: practice
+    chapter: "Luyện nói: đến lượt bạn"
+    heading: "Your turn · Part 3: give your opinion"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi: ý kiến + lý do + ví dụ"
+    items:
+      - {q: "Is it better to live in a city or in the countryside?", hint: "Personally, I prefer … because … · For example, …"}
+      - {q: "What do you think of public transport in your town?", hint: "In my opinion, … · I don't think it's … · We need …"}
+      - {q: "Do you think people spend too much time on their phones?", hint: "I agree / I disagree … · However, …"}
+      - {q: "Is a university degree a waste of money?", hint: "I don't think … · Some people think …, but …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question. Give your opinion, a reason, and an example.", focus: 0, vi: "Đến lượt bạn: ý kiến, lý do, ví dụ."}
+      - {emma: "Is it better to live in a city or in the countryside?", focus: 0, pause: 0.5}
+      - {emma: "What do you think of public transport in your town?", focus: 1, pause: 0.5}
+      - {emma: "Do you think people spend too much time on their phones?", focus: 2, pause: 0.5}
+      - {emma: "Is a university degree a waste of money?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che đáp án, tự nêu ý kiến về năm câu ở bài 3"
+    items:
+      - {en: "What do you think of…? · What's your opinion (of…)?", vi: "hỏi ý kiến"}
+      - {en: "I think… · I don't think… · Personally,… · In my opinion,… · I prefer…", vi: "nêu ý kiến"}
+      - {en: "I agree (with you). · I disagree. · I'm not sure. (polite)", vi: "đồng ý · không đồng ý"}
+      - {en: "excellent · a waste of money / time · think – thought", vi: "rất tốt · phí tiền / thời gian · nghĩ"}
+      - {en: "Next: Unit 69 · Using the phone", vi: "Tiếp theo: Unit 69 · Gọi điện thoại"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "What do you think of? What's your opinion?", focus: 0}
+      - {tom: "I think. I don't think. Personally. In my opinion. I prefer.", focus: 1}
+      - {emma: "I agree with you. I disagree. Or, more politely: I'm not sure.", focus: 2}
+      - {tom: "Excellent. A waste of money, a waste of time. Think, thought.", focus: 3}
+      - {emma: "Next time, Unit 69: using the phone. See you then!", say: "Next time, Unit sixty-nine: using the phone. See you then!", focus: 4}

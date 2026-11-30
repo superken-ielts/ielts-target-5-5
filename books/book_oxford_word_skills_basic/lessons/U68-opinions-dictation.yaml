@@ -1,0 +1,316 @@
+# Video nghe – viết (dictation) Unit 68 · Opinions — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U68-opinions-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U68 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 68 có 10 mục: think đọc cả hai dạng think – thought, sure trong I'm not sure., waste trong a waste of
+# money; agree và agree with someone mỗi mục một dòng. Phần 1 thêm mười từ / cụm trên trang sách.
+id: U68-opinions-dictation
+activity: U68-words
+title: "Unit 68 · Opinions"
+subtitle: "Dictation · listen and write: opinions"
+title_vi: "Nghe – viết 10 phút: nêu ý kiến — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 68"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 68: Opinions. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-eight: Opinions. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 68: nêu ý kiến. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 20 words from the book. You hear each word twice, and then an example sentence twice. Then 21 more useful words, and 38 useful sentences for conversation.", "say": "There are three parts. First, twenty words from the book. You hear each word twice, and then an example sentence twice. Then twenty-one more useful words, and thirty-eight useful sentences for conversation.", "vi": "Ba phần: 20 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 21 từ thêm, 38 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "think – thought", "vi": "nghĩ", "ex": "I thought it was a very funny book.", "w": ["think"]}
+      - {"n": 2, "answer": "What do you think of …?", "vi": "bạn thấy … thế nào?", "ex": "What do you think of London?"}
+      - {"n": 3, "answer": "opinion", "vi": "ý kiến", "ex": "He wants our opinion of the course.", "w": ["opinion"]}
+      - {"n": 4, "answer": "excellent", "vi": "rất tốt, xuất sắc", "ex": "I think the school is excellent.", "w": ["excellent"]}
+      - {"n": 5, "answer": "agree", "vi": "đồng ý", "ex": "Yes, I agree.", "w": ["agree"]}
+      - {"n": 6, "answer": "agree with someone", "vi": "đồng ý với ai", "ex": "I agree with you. I loved it.", "w": ["agree with someone"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. think – thought. think – thought. I thought it was a very funny book. I thought it was a very funny book.", "say": "One. think, thought. think, thought. I thought it was a very funny book. I thought it was a very funny book.", "focus": 0}
+      - {"emma": "Two. What do you think of …?. What do you think of …?. What do you think of London? What do you think of London?", "say": "Two. What do you think of. What do you think of. What do you think of London? What do you think of London?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. opinion. opinion. He wants our opinion of the course. He wants our opinion of the course.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. excellent. excellent. I think the school is excellent. I think the school is excellent.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. agree. agree. Yes, I agree. Yes, I agree.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. agree with someone. agree with someone. I agree with you. I loved it. I agree with you. I loved it.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "disagree", "vi": "không đồng ý", "ex": "I disagree. I thought it was great.", "w": ["disagree"]}
+      - {"n": 8, "answer": "I don't think …", "vi": "tôi không nghĩ là …", "ex": "Well, I don't think it's very good."}
+      - {"n": 9, "answer": "personally", "vi": "riêng tôi thì", "ex": "Personally, I don't like big cities.", "w": ["personally"]}
+      - {"n": 10, "answer": "I'm not sure.", "vi": "tôi không chắc lắm", "ex": "I'm not sure. I think I prefer the other one.", "w": ["sure"]}
+      - {"n": 11, "answer": "prefer", "vi": "thích hơn", "ex": "I prefer the other one.", "w": ["prefer"]}
+      - {"n": 12, "answer": "a waste of money", "vi": "phí tiền", "ex": "Max said the course was a waste of money.", "w": ["waste"]}
+    lines:
+      - {"emma": "Seven. disagree. disagree. I disagree. I thought it was great. I disagree. I thought it was great.", "focus": 0}
+      - {"emma": "Eight. I don't think …. I don't think …. Well, I don't think it's very good. Well, I don't think it's very good.", "say": "Eight. I don't think. I don't think. Well, I don't think it's very good. Well, I don't think it's very good.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. personally. personally. Personally, I don't like big cities. Personally, I don't like big cities.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. I'm not sure.. I'm not sure.. I'm not sure. I think I prefer the other one. I'm not sure. I think I prefer the other one.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. prefer. prefer. I prefer the other one. I prefer the other one.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. a waste of money. a waste of money. Max said the course was a waste of money. Max said the course was a waste of money.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–16)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "a waste of time", "vi": "phí thời gian", "ex": "That film was a waste of time."}
+      - {"n": 14, "answer": "big cities", "vi": "thành phố lớn", "ex": "Personally, I don't like big cities."}
+      - {"n": 15, "answer": "funny", "vi": "buồn cười, hài hước", "ex": "I thought it was a very funny book."}
+      - {"n": 16, "answer": "course", "vi": "khóa học", "ex": "He wants our opinion of the course."}
+    lines:
+      - {"emma": "Thirteen. a waste of time. a waste of time. That film was a waste of time. That film was a waste of time.", "focus": 0}
+      - {"emma": "Fourteen. big cities. big cities. Personally, I don't like big cities. Personally, I don't like big cities.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. funny. funny. I thought it was a very funny book. I thought it was a very funny book.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. course. course. He wants our opinion of the course. He wants our opinion of the course.", "focus": 3, "reveal": [15]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [16]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (17–20)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 17, "answer": "dress", "vi": "cái váy", "ex": "I like this dress. What do you think?"}
+      - {"n": 18, "answer": "the other one", "vi": "cái kia", "ex": "I think I prefer the other one."}
+      - {"n": 19, "answer": "introduce", "vi": "mở đầu, giới thiệu", "ex": "You can use personally to introduce your opinion."}
+      - {"n": 20, "answer": "politely", "vi": "một cách lịch sự", "ex": "I'm not sure is a way to disagree politely."}
+    lines:
+      - {"emma": "Seventeen. dress. dress. I like this dress. What do you think? I like this dress. What do you think?", "focus": 0}
+      - {"emma": "Eighteen. the other one. the other one. I think I prefer the other one. I think I prefer the other one.", "focus": 1, "reveal": [17]}
+      - {"emma": "Nineteen. introduce. introduce. You can use personally to introduce your opinion. You can use personally to introduce your opinion.", "say": "Nineteen. introduce. introduce. You can yooz personally to introduce your opinion. You can yooz personally to introduce your opinion.", "focus": 2, "reveal": [18]}
+      - {"emma": "Twenty. politely. politely. I'm not sure is a way to disagree politely. I'm not sure is a way to disagree politely.", "focus": 3, "reveal": [19]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [20]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (21–26)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 21, "answer": "in my opinion", "vi": "theo ý tôi", "ex": "In my opinion, the buses are too slow."}
+      - {"n": 22, "answer": "however", "vi": "tuy nhiên", "ex": "It's cheap. However, it's slow."}
+      - {"n": 23, "answer": "because", "vi": "bởi vì", "ex": "I like it because it's quiet."}
+      - {"n": 24, "answer": "for example", "vi": "ví dụ", "ex": "For example, my bus takes forty minutes."}
+      - {"n": 25, "answer": "I believe", "vi": "tôi tin rằng", "ex": "I believe everyone should learn English."}
+      - {"n": 26, "answer": "Exactly!", "vi": "chính xác!", "ex": "Money doesn't make you happy. – Exactly!"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-one. in my opinion. in my opinion. In my opinion, the buses are too slow. In my opinion, the buses are too slow.", "focus": 0}
+      - {"tom": "Twenty-two. however. however. It's cheap. However, it's slow. It's cheap. However, it's slow.", "focus": 1, "reveal": [21]}
+      - {"tom": "Twenty-three. because. because. I like it because it's quiet. I like it because it's quiet.", "focus": 2, "reveal": [22]}
+      - {"tom": "Twenty-four. for example. for example. For example, my bus takes forty minutes. For example, my bus takes forty minutes.", "focus": 3, "reveal": [23]}
+      - {"tom": "Twenty-five. I believe. I believe. I believe everyone should learn English. I believe everyone should learn English.", "focus": 4, "reveal": [24]}
+      - {"tom": "Twenty-six. Exactly!. Exactly!. Money doesn't make you happy. – Exactly! Money doesn't make you happy. – Exactly!", "focus": 5, "reveal": [25]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [26]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (27–32)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 27, "answer": "That's true.", "vi": "đúng vậy", "ex": "It's expensive. – That's true."}
+      - {"n": 28, "answer": "Maybe you're right.", "vi": "có lẽ bạn đúng", "ex": "Maybe you're right. It is a bit small."}
+      - {"n": 29, "answer": "point of view", "vi": "quan điểm", "ex": "I understand your point of view."}
+      - {"n": 30, "answer": "boring", "vi": "chán", "ex": "I think football's boring."}
+      - {"n": 31, "answer": "interesting", "vi": "thú vị", "ex": "I thought the museum was very interesting."}
+      - {"n": 32, "answer": "important", "vi": "quan trọng", "ex": "In my opinion, family is very important."}
+    lines:
+      - {"tom": "Twenty-seven. That's true.. That's true.. It's expensive. – That's true. It's expensive. – That's true.", "focus": 0}
+      - {"tom": "Twenty-eight. Maybe you're right.. Maybe you're right.. Maybe you're right. It is a bit small. Maybe you're right. It is a bit small.", "focus": 1, "reveal": [27]}
+      - {"tom": "Twenty-nine. point of view. point of view. I understand your point of view. I understand your point of view.", "focus": 2, "reveal": [28]}
+      - {"tom": "Thirty. boring. boring. I think football's boring. I think football's boring.", "focus": 3, "reveal": [29]}
+      - {"tom": "Thirty-one. interesting. interesting. I thought the museum was very interesting. I thought the museum was very interesting.", "focus": 4, "reveal": [30]}
+      - {"tom": "Thirty-two. important. important. In my opinion, family is very important. In my opinion, family is very important.", "focus": 5, "reveal": [31]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [32]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (33–38)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 33, "answer": "terrible", "vi": "tệ", "ex": "The food was terrible."}
+      - {"n": 34, "answer": "too", "vi": "quá", "ex": "It's too expensive for me."}
+      - {"n": 35, "answer": "worth it", "vi": "đáng (tiền, công)", "ex": "It was expensive, but it was worth it."}
+      - {"n": 36, "answer": "review", "vi": "bài nhận xét", "ex": "I read a review of the film."}
+      - {"n": 37, "answer": "discuss", "vi": "thảo luận", "ex": "Let's discuss your ideas."}
+      - {"n": 38, "answer": "argue", "vi": "tranh cãi", "ex": "We often argue about football."}
+    lines:
+      - {"tom": "Thirty-three. terrible. terrible. The food was terrible. The food was terrible.", "focus": 0}
+      - {"tom": "Thirty-four. too. too. It's too expensive for me. It's too expensive for me.", "focus": 1, "reveal": [33]}
+      - {"tom": "Thirty-five. worth it. worth it. It was expensive, but it was worth it. It was expensive, but it was worth it.", "focus": 2, "reveal": [34]}
+      - {"tom": "Thirty-six. review. review. I read a review of the film. I read a review of the film.", "focus": 3, "reveal": [35]}
+      - {"tom": "Thirty-seven. discuss. discuss. Let's discuss your ideas. Let's discuss your ideas.", "focus": 4, "reveal": [36]}
+      - {"tom": "Thirty-eight. argue. argue. We often argue about football. We often argue about football.", "focus": 5, "reveal": [37]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [38]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (39–41)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 39, "answer": "compare", "vi": "so sánh", "ex": "Let's compare the two phones."}
+      - {"n": 40, "answer": "in my view", "vi": "theo quan điểm của tôi", "ex": "In my view, cities need more parks."}
+      - {"n": 41, "answer": "on the other hand", "vi": "mặt khác", "ex": "It's cheap. On the other hand, it's slow."}
+    lines:
+      - {"tom": "Thirty-nine. compare. compare. Let's compare the two phones. Let's compare the two phones.", "focus": 0}
+      - {"tom": "Forty. in my view. in my view. In my view, cities need more parks. In my view, cities need more parks.", "focus": 1, "reveal": [39]}
+      - {"tom": "Forty-one. on the other hand. on the other hand. It's cheap. On the other hand, it's slow. It's cheap. On the other hand, it's slow.", "focus": 2, "reveal": [40]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [41]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (42–47)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 42, "answer": "What do you think of my new haircut?", "vi": "Bạn thấy kiểu tóc mới của mình thế nào?"}
+      - {"n": 43, "answer": "I think it's great!", "vi": "Mình thấy đẹp lắm!"}
+      - {"n": 44, "answer": "What's your opinion of the new café?", "vi": "Bạn thấy quán cà phê mới thế nào?"}
+      - {"n": 45, "answer": "Personally, I think it's too expensive.", "vi": "Riêng mình thấy đắt quá."}
+      - {"n": 46, "answer": "This book is excellent.", "vi": "Cuốn sách này hay lắm."}
+      - {"n": 47, "answer": "I agree with you. I loved it.", "vi": "Mình đồng ý. Mình rất thích."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-two. What do you think of my new haircut? What do you think of my new haircut?", "focus": 0}
+      - {"tom": "Forty-three. I think it's great! I think it's great!", "focus": 1, "reveal": [42]}
+      - {"tom": "Forty-four. What's your opinion of the new café? What's your opinion of the new café?", "focus": 2, "reveal": [43]}
+      - {"emma": "Forty-five. Personally, I think it's too expensive. Personally, I think it's too expensive.", "focus": 3, "reveal": [44]}
+      - {"emma": "Forty-six. This book is excellent. This book is excellent.", "focus": 4, "reveal": [45]}
+      - {"tom": "Forty-seven. I agree with you. I loved it. I agree with you. I loved it.", "focus": 5, "reveal": [46]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [47]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (48–53)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 48, "answer": "The film was a waste of time.", "vi": "Bộ phim phí thời gian quá."}
+      - {"n": 49, "answer": "I disagree. I thought it was very funny.", "vi": "Mình không đồng ý. Mình thấy rất buồn cười."}
+      - {"n": 50, "answer": "I don't think it's a good idea.", "vi": "Mình không nghĩ đó là ý hay."}
+      - {"n": 51, "answer": "Really? Why not?", "vi": "Thật à? Sao vậy?"}
+      - {"n": 52, "answer": "Do you prefer tea or coffee?", "vi": "Bạn thích trà hay cà phê hơn?"}
+      - {"n": 53, "answer": "I prefer coffee, especially Vietnamese coffee.", "vi": "Mình thích cà phê hơn, nhất là cà phê Việt."}
+    lines:
+      - {"tom": "Forty-eight. The film was a waste of time. The film was a waste of time.", "focus": 0}
+      - {"emma": "Forty-nine. I disagree. I thought it was very funny. I disagree. I thought it was very funny.", "focus": 1, "reveal": [48]}
+      - {"emma": "Fifty. I don't think it's a good idea. I don't think it's a good idea.", "focus": 2, "reveal": [49]}
+      - {"tom": "Fifty-one. Really? Why not? Really? Why not?", "focus": 3, "reveal": [50]}
+      - {"tom": "Fifty-two. Do you prefer tea or coffee? Do you prefer tea or coffee?", "focus": 4, "reveal": [51]}
+      - {"emma": "Fifty-three. I prefer coffee, especially Vietnamese coffee. I prefer coffee, especially Vietnamese coffee.", "focus": 5, "reveal": [52]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [53]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (54–59)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 54, "answer": "I think English is easy.", "vi": "Mình nghĩ tiếng Anh dễ."}
+      - {"n": 55, "answer": "I'm not sure. The grammar is difficult.", "vi": "Mình không chắc. Ngữ pháp khó lắm."}
+      - {"n": 56, "answer": "In my opinion, everyone should learn to swim.", "vi": "Theo mình, ai cũng nên học bơi."}
+      - {"n": 57, "answer": "That's true. It's very important.", "vi": "Đúng vậy. Rất quan trọng."}
+      - {"n": 58, "answer": "Some people think money makes you happy.", "vi": "Có người nghĩ tiền làm ta hạnh phúc."}
+      - {"n": 59, "answer": "I disagree. Friends are more important.", "vi": "Mình không đồng ý. Bạn bè quan trọng hơn."}
+    lines:
+      - {"tom": "Fifty-four. I think English is easy. I think English is easy.", "focus": 0}
+      - {"emma": "Fifty-five. I'm not sure. The grammar is difficult. I'm not sure. The grammar is difficult.", "focus": 1, "reveal": [54]}
+      - {"emma": "Fifty-six. In my opinion, everyone should learn to swim. In my opinion, everyone should learn to swim.", "focus": 2, "reveal": [55]}
+      - {"tom": "Fifty-seven. That's true. It's very important. That's true. It's very important.", "focus": 3, "reveal": [56]}
+      - {"tom": "Fifty-eight. Some people think money makes you happy. Some people think money makes you happy.", "focus": 4, "reveal": [57]}
+      - {"emma": "Fifty-nine. I disagree. Friends are more important. I disagree. Friends are more important.", "focus": 5, "reveal": [58]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [59]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (60–65)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 60, "answer": "What did you think of the concert?", "vi": "Bạn thấy buổi hòa nhạc thế nào?"}
+      - {"n": 61, "answer": "It was expensive, but it was worth it.", "vi": "Đắt, nhưng đáng tiền."}
+      - {"n": 62, "answer": "Is the new phone worth the money?", "vi": "Điện thoại mới có đáng tiền không?"}
+      - {"n": 63, "answer": "I don't think so. It's too expensive.", "vi": "Mình không nghĩ vậy. Đắt quá."}
+      - {"n": 64, "answer": "Maybe you're right.", "vi": "Có lẽ bạn đúng."}
+      - {"n": 65, "answer": "I understand your point of view.", "vi": "Mình hiểu quan điểm của bạn."}
+    lines:
+      - {"emma": "Sixty. What did you think of the concert? What did you think of the concert?", "focus": 0}
+      - {"tom": "Sixty-one. It was expensive, but it was worth it. It was expensive, but it was worth it.", "focus": 1, "reveal": [60]}
+      - {"tom": "Sixty-two. Is the new phone worth the money? Is the new phone worth the money?", "focus": 2, "reveal": [61]}
+      - {"emma": "Sixty-three. I don't think so. It's too expensive. I don't think so. It's too expensive.", "focus": 3, "reveal": [62]}
+      - {"tom": "Sixty-four. Maybe you're right. Maybe you're right.", "focus": 4, "reveal": [63]}
+      - {"emma": "Sixty-five. I understand your point of view. I understand your point of view.", "focus": 5, "reveal": [64]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [65]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (66–71)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 66, "answer": "What do you think of the traffic here?", "vi": "Bạn thấy giao thông ở đây thế nào?"}
+      - {"n": 67, "answer": "Personally, I think it's terrible!", "vi": "Riêng mình thấy kinh khủng!"}
+      - {"n": 68, "answer": "I agree. We need more buses.", "vi": "Mình đồng ý. Cần thêm xe buýt."}
+      - {"n": 69, "answer": "Exactly! And more metro lines.", "vi": "Chính xác! Và thêm tuyến metro."}
+      - {"n": 70, "answer": "I prefer living in the city.", "vi": "Mình thích sống ở thành phố hơn."}
+      - {"n": 71, "answer": "Really? I prefer the countryside. It's quieter.", "vi": "Thật à? Mình thích nông thôn hơn. Yên tĩnh hơn."}
+    lines:
+      - {"emma": "Sixty-six. What do you think of the traffic here? What do you think of the traffic here?", "focus": 0}
+      - {"tom": "Sixty-seven. Personally, I think it's terrible! Personally, I think it's terrible!", "focus": 1, "reveal": [66]}
+      - {"emma": "Sixty-eight. I agree. We need more buses. I agree. We need more buses.", "focus": 2, "reveal": [67]}
+      - {"tom": "Sixty-nine. Exactly! And more metro lines. Exactly! And more metro lines.", "focus": 3, "reveal": [68]}
+      - {"tom": "Seventy. I prefer living in the city. I prefer living in the city.", "focus": 4, "reveal": [69]}
+      - {"emma": "Seventy-one. Really? I prefer the countryside. It's quieter. Really? I prefer the countryside. It's quieter.", "focus": 5, "reveal": [70]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [71]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (72–75)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 72, "answer": "Basketball is boring, I think.", "vi": "Mình nghĩ bóng rổ chán."}
+      - {"n": 73, "answer": "I'm not sure about that. I love it!", "vi": "Mình không chắc đâu. Mình mê bóng rổ!"}
+      - {"n": 74, "answer": "What's your opinion? Tell me honestly.", "vi": "Bạn nghĩ sao? Nói thật cho mình nghe."}
+      - {"n": 75, "answer": "Honestly, I think it's excellent.", "vi": "Thật lòng, mình thấy rất tốt."}
+    lines:
+      - {"emma": "Seventy-two. Basketball is boring, I think. Basketball is boring, I think.", "focus": 0}
+      - {"tom": "Seventy-three. I'm not sure about that. I love it! I'm not sure about that. I love it!", "focus": 1, "reveal": [72]}
+      - {"tom": "Seventy-four. What's your opinion? Tell me honestly. What's your opinion? Tell me honestly.", "focus": 2, "reveal": [73]}
+      - {"emma": "Seventy-five. Honestly, I think it's excellent. Honestly, I think it's excellent.", "focus": 3, "reveal": [74]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [75]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (76–79)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 76, "answer": "Which do you prefer, the red one or the blue one?", "vi": "Bạn thích cái đỏ hay cái xanh hơn?"}
+      - {"n": 77, "answer": "I prefer the blue one. It looks nicer.", "vi": "Mình thích cái xanh hơn. Trông đẹp hơn."}
+      - {"n": 78, "answer": "What do you think of the new library?", "vi": "Bạn thấy thư viện mới thế nào?"}
+      - {"n": 79, "answer": "I think it's excellent. It's very quiet.", "vi": "Mình thấy rất tốt. Rất yên tĩnh."}
+    lines:
+      - {"emma": "Seventy-six. Which do you prefer, the red one or the blue one? Which do you prefer, the red one or the blue one?", "focus": 0}
+      - {"tom": "Seventy-seven. I prefer the blue one. It looks nicer. I prefer the blue one. It looks nicer.", "focus": 1, "reveal": [76]}
+      - {"emma": "Seventy-eight. What do you think of the new library? What do you think of the new library?", "focus": 2, "reveal": [77]}
+      - {"tom": "Seventy-nine. I think it's excellent. It's very quiet. I think it's excellent. It's very quiet.", "focus": 3, "reveal": [78]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [79]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 69.", "say": "Well done! See you in Unit sixty-nine.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 69."}
+
