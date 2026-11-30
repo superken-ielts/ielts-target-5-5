@@ -1,0 +1,380 @@
+# Video Oxford Word Skills Basic · Unit 67 — I can say sorry and respond (sách in tr. 164, Answer key tr. 220).
+# Unit thường (đợt 44), một trang: xin lỗi (Sorry… · I'm sorry, I've broken / lost… · I forgot to… · Sorry I'm late.) và đáp lời (That's
+# all right. · That's OK. · Don't worry. · It doesn't matter. · Never mind.), apologize, rude / polite, ba bài. Thêm: ngữ pháp (sorry I'm
+# late, I've broken / lost / forgotten, apologize to someone), ba nghĩa của sorry (xin lỗi, nhờ nhắc lại, I'm sorry to hear that), Nói 1
+# (xin lỗi ở Việt Nam và ở Anh), đóng vai trong lớp, đến lượt bạn, ôn lỗi hay gặp (sorry for be late, Don't mind, I forgot my book at
+# home…), Part 1 "Being on time" (Tom, rồi đến lượt bạn). Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây
+# (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–3 theo Answer key tr. 220 (bài 1: mỗi câu một dòng 1A / 1B…; bài 2: mỗi chỗ trống một dòng, hai cảnh; bài 3 Test
+# yourself: cột trái của bảng, Tom đọc lời xin lỗi, người học đáp, rồi Emma đáp theo cột phải).
+# Hình trong sách: tranh hai bong bóng (apologize, rude), bảng Saying sorry – Responses (khung theo câu), Glossary (hai cảnh), Spotlight
+# (I'm) sorry — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom học đại học, đi học bằng xe buýt hoặc xe máy; Emma dạy ở TP. Hồ Chí Minh
+# ba năm. Mới: Tom đến lớp muộn vì kẹt xe, quên bài tập về nhà; ở Anh người ta nói sorry cả khi người khác va vào mình; Tom thường đến
+# đúng giờ, nhắn tin xin lỗi khi muộn; tuần trước Tom xin lỗi bạn cùng phòng vì làm vỡ cốc.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U67-saying-sorry.yaml
+id: U67-saying-sorry
+activity: U67-words
+title: "Unit 67 · Saying sorry"
+subtitle: "I can say sorry and respond"
+title_vi: "Xin lỗi và đáp lời: Sorry… · I'm (really / very) sorry · Sorry I'm late. · That's all right. · Don't worry. · It doesn't matter. · Never mind. · apologize · rude / polite · break – broke – broken · lose – lost · forget – forgot – forgotten"
+tag: "SOCIAL ENGLISH · UNIT 67"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 67: saying sorry. Today: how to apologize, and how to respond."
+        say: "Welcome to Unit sixty-seven: saying sorry. Today: how to apologize, and how to respond."
+        vi: "Unit 67: xin lỗi và đáp lời xin lỗi."
+      - tom: "In the IELTS speaking test, sorry is useful too: sorry, could you repeat that? No countdown: pause the video whenever you want to answer."
+        say: "In the eye-elts speaking test, sorry is useful too: sorry, could you repeat that? No countdown: pause the video whenever you want to answer."
+        vi: "Trong bài thi Nói: Sorry, could you repeat that?; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Xin lỗi và đáp lời"
+    heading: "He pushed me but didn't apologize."
+    heading_vi: "tr. 164 — apologize: xin lỗi · rude: bất lịch sự"
+    image: {pdf: course-book, page: 165, clip: [105, 56, 450, 108]}
+    items:
+      - {box: [110, 60, 206, 96]}
+      - {box: [300, 81, 446, 106]}
+    lines:
+      - {emma: "Look at page one hundred and sixty-four. He pushed me, but didn't apologize. Apologize means: say sorry.", focus: 0, vi: "apologize: xin lỗi"}
+      - {tom: "Really! That's very rude. Rude is the opposite of polite.", focus: 1, vi: "rude: bất lịch sự · polite: lịch sự"}
+
+  - kind: figure
+    heading: "Saying sorry · Responses"
+    heading_vi: "tr. 164 — I'm sorry, I've broken… · I forgot to… · Sorry I'm late. – That's all right. · Don't worry. · It doesn't matter. · Never mind."
+    image: {pdf: course-book, page: 165, clip: [26, 110.5, 486, 194]}
+    items:
+      - {box: [31, 128, 252, 140.2]}
+      - {box: [31, 140.2, 252, 151.8]}
+      - {box: [31, 151.8, 252, 163.4]}
+      - {box: [31, 163.4, 252, 175]}
+      - {box: [31, 175, 252, 187]}
+      - {box: [258, 129.5, 482, 141.7]}
+      - {box: [258, 141.7, 482, 153.2]}
+      - {box: [258, 153.2, 482, 164.9]}
+      - {box: [258, 164.9, 482, 176]}
+      - {box: [258, 176, 482, 188]}
+    lines:
+      - {emma: "Sorry, I don't speak English very well.", focus: 0}
+      - {tom: "That's all right. I'll speak slowly.", focus: 5, vi: "That's all right.: không sao đâu."}
+      - {emma: "I'm sorry, I've broken a cup.", focus: 1, vi: "break – broke – broken: làm vỡ"}
+      - {tom: "That's OK. Don't worry.", focus: 6}
+      - {emma: "I'm very sorry. I've lost your pen.", focus: 2, vi: "lose – lost: làm mất"}
+      - {tom: "It doesn't matter. I've got lots of pens.", focus: 7, vi: "It doesn't matter.: không quan trọng."}
+      - {emma: "I forgot to post your letter. I'm really sorry.", focus: 3, vi: "forget – forgot: quên"}
+      - {tom: "Never mind. I can post it later.", focus: 8, vi: "Never mind.: thôi, không sao."}
+      - {emma: "Sorry I'm late. The traffic was terrible.", focus: 4, vi: "Sorry I'm late.: xin lỗi tôi đến muộn."}
+      - {tom: "Oh, don't worry about it.", focus: 9}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary (1) · apologize, rude, that's all right…, break"
+    heading_vi: "tr. 164 — that's all right / don't worry / it doesn't matter / never mind = it's not important, it's OK"
+    image: {pdf: course-book, page: 165, clip: [24, 203, 300, 303]}
+    items:
+      - {box: [29, 222, 290, 234.5]}
+      - {box: [29, 234.5, 290, 246]}
+      - {box: [29, 246, 290, 271]}
+      - {box: [29, 271, 290, 301.5]}
+    lines:
+      - {tom: "Look at the glossary. Apologize to someone: say sorry to someone.", focus: 0}
+      - {emma: "Rude. The opposite is polite.", focus: 1}
+      - {tom: "That's all right, don't worry, it doesn't matter, never mind: these phrases all mean: it's not important, it's OK.", focus: 2}
+      - {emma: "Break, past tense broke, past participle broken. Look at the pencil: it's broken.", focus: 3, vi: "broken: bị vỡ, bị gãy"}
+
+  - kind: figure
+    heading: "Glossary (2) · lose, forget, really sorry, sorry I'm late"
+    heading_vi: "tr. 164 — lose – lost – lost · forget – forgot – forgotten (opp remember) · sorry I'm late, không nói sorry for be late"
+    image: {pdf: course-book, page: 165, clip: [24, 303, 300, 357]}
+    items:
+      - {box: [29, 306, 290, 318.5]}
+      - {box: [29, 318.5, 290, 330.5]}
+      - {box: [29, 330.5, 290, 342.5]}
+      - {box: [29, 342.5, 290, 354.5]}
+    lines:
+      - {tom: "Lose, past tense lost, past participle lost. If you lose something, you can't find it.", focus: 0, vi: "lose: làm mất"}
+      - {emma: "Forget, forgot, forgotten. The opposite is remember.", focus: 1, vi: "forget: quên · remember: nhớ"}
+      - {tom: "Really sorry means: very sorry.", focus: 2}
+      - {emma: "Sorry I'm late. Not: sorry for be late.", focus: 3}
+
+  - kind: figure
+    chapter: "Spotlight: sorry để nhờ nhắc lại"
+    heading: "Spotlight · (I'm) sorry"
+    heading_vi: "tr. 164 — (I'm) sorry còn dùng để nhờ người khác nhắc lại"
+    image: {pdf: course-book, page: 165, clip: [316, 203, 486, 303]}
+    items:
+      - {box: [320, 229, 481, 253]}
+      - {box: [320, 253, 481, 277]}
+      - {box: [320, 277, 481, 299]}
+    lines:
+      - {emma: "Look at the spotlight. We can also use sorry, or I'm sorry, to ask someone to repeat something.", say: "Look at the spotlight. We can also yooz sorry, or I'm sorry, to ask someone to repeat something.", focus: 0, vi: "repeat: nhắc lại"}
+      - {tom: "Sorry, could you repeat that, please? Sure, no problem.", focus: 1}
+      - {emma: "I'm sorry, what was your name again? It's Marianne.", focus: 2, vi: "again: (hỏi) lại"}
+
+  - kind: blanks
+    chapter: "Bài 1: sửa lỗi"
+    heading: "Exercise 1 · Correct the mistakes"
+    heading_vi: "Ví dụ: I'm sorry for be late. → I'm sorry I'm late. (Answer key tr. 220)"
+    items:
+      - {n: "1A", q: "I'm really sorry. I've lose your dictionary.  →  ___", answer: "I've lost your dictionary."}
+      - {n: "1B", q: "Don't mind.  →  ___", answer: "Don't worry. / Never mind."}
+      - {n: "2A", q: "I'm sorry, I've forget your book.  →  ___", answer: "I've forgotten your book."}
+      - {n: "2B", q: "No worry.  →  ___", answer: "Don't worry."}
+      - {n: "3A", q: "I've break your cup – I'm very sorry.  →  ___", answer: "I've broken your cup."}
+      - {n: "3B", q: "It isn't matter.  →  ___", answer: "It doesn't matter."}
+    lines:
+      - emma: "Exercise 1. Correct the mistakes. The example is: I'm sorry for be late. No: I'm sorry I'm late. Pause the video and try."
+        say: "Exercise one. Correct the mistakes. The example is: I'm sorry for be late. No: I'm sorry I'm late. Pause the video and try."
+        vi: "Bài 1: sửa lỗi."
+      - {tom: "One. I'm really sorry. I've lost your dictionary. Don't worry. Or: never mind.", reveal: ["1A", "1B"], focus: 1}
+      - {tom: "Two. I'm sorry, I've forgotten your book. Don't worry. Three. I've broken your cup. I'm very sorry. It doesn't matter.", reveal: ["2A", "2B", "3A", "3B"], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành hội thoại"
+    heading: "Exercise 2 · Complete the dialogues (1–4)"
+    heading_vi: "Ví dụ: I'm really sorry. — mỗi chỗ trống một dòng (Answer key tr. 220)"
+    items:
+      - {n: 1, q: "A: I'm really sorry.  B: ___ all right.", answer: "That's"}
+      - {n: 2, q: "A: Sorry I'm late.  B: Don't ___.", answer: "worry"}
+      - {n: "3a", q: "A: I'm ___ sorry.  B: It doesn't …", answer: "very / really"}
+      - {n: "3b", q: "A: I'm … sorry.  B: It doesn't ___.", answer: "matter"}
+      - {n: 4, q: "A: It's broken – I'm very sorry.  B: Oh, never ___.", answer: "mind"}
+    lines:
+      - emma: "Exercise 2. Complete the dialogues. The example is: I'm really sorry. Pause the video and try."
+        say: "Exercise two. Complete the dialogues. The example is: I'm really sorry. Pause the video and try."
+        vi: "Bài 2: hoàn thành hội thoại."
+      - {tom: "One. I'm really sorry. That's all right. Two. Sorry I'm late. Don't worry.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. I'm very sorry, or really sorry. It doesn't matter. Four. It's broken. I'm very sorry. Oh, never mind.", reveal: ["3a", "3b", 4], focus: 4}
+
+  - kind: blanks
+    heading: "Exercise 2 · Complete the dialogues (5–8)"
+    heading_vi: "Hội thoại 5–8 (Answer key tr. 220)"
+    items:
+      - {n: 5, q: "A: I'm sorry ___ late. I missed the bus.  B: That's OK.", answer: "I'm"}
+      - {n: "6a", q: "A: ___, could you repeat that, please?  B: Sure, no …", answer: "Sorry"}
+      - {n: "6b", q: "A: …, could you repeat that, please?  B: Sure, no ___.", answer: "problem"}
+      - {n: 7, q: "A: Did he ___ to you?  B: Yes, he was very sorry.", answer: "apologize"}
+      - {n: 8, q: "A: Did he say sorry?  B: No, he's very ___.", answer: "rude"}
+    lines:
+      - {emma: "Now dialogues five to eight. Pause the video and try.", focus: 0}
+      - {tom: "Five. I'm sorry I'm late. I missed the bus. Six. Sorry, could you repeat that, please? Sure, no problem.", reveal: [5, "6a", "6b"], focus: 2}
+      - {tom: "Seven. Did he apologize to you? Yes, he was very sorry. Eight. Did he say sorry? No, he's very rude.", reveal: [7, 8], focus: 4}
+
+  - kind: figure
+    chapter: "Bài 3: Test yourself"
+    heading: "Exercise 3 · Test yourself: give correct responses"
+    heading_vi: "Che cột Responses, đọc câu bên trái và đáp lời — Tom đọc, bạn tạm dừng video và đáp, rồi nghe Emma"
+    image: {pdf: course-book, page: 165, clip: [26, 110.5, 262, 194]}
+    items:
+      - {box: [31, 128, 252, 140.2]}
+      - {box: [31, 140.2, 252, 151.8]}
+      - {box: [31, 151.8, 252, 163.4]}
+      - {box: [31, 163.4, 252, 175]}
+      - {box: [31, 175, 252, 187]}
+    lines:
+      - emma: "Exercise 3. Test yourself. Cover the responses in the table. Tom reads the sentences on the left. Pause the video and give a correct response."
+        say: "Exercise three. Test yourself. Cover the responses in the table. Tom reads the sentences on the left. Pause the video and give a correct response."
+        focus: 0
+        vi: "Bài 3: che cột Responses — nghe Tom, tạm dừng và đáp lời."
+      - {tom: "Sorry, I don't speak English very well.", focus: 0}
+      - {emma: "That's all right. I'll speak slowly.", focus: 0}
+      - {tom: "I'm sorry, I've broken a cup.", focus: 1}
+      - {emma: "That's OK. Don't worry.", focus: 1}
+      - {tom: "I'm very sorry. I've lost your pen.", focus: 2}
+      - {emma: "It doesn't matter. I've got lots of pens.", focus: 2}
+      - {tom: "I forgot to post your letter. I'm really sorry.", focus: 3}
+      - {emma: "Never mind. I can post it later.", focus: 3}
+      - {tom: "Sorry I'm late. The traffic was terrible.", focus: 4}
+      - {emma: "Oh, don't worry about it.", focus: 4}
+
+  - kind: bullets
+    chapter: "Ngữ pháp và ba nghĩa của sorry"
+    heading: "Sorry: the grammar, and three uses"
+    heading_vi: "Thêm ngoài sách — Sorry I'm late · I've + V3 · apologize to someone · sorry để xin lỗi, nhờ nhắc lại, chia buồn"
+    items:
+      - {en: "Sorry I'm late. · I'm sorry, I've broken / lost / forgotten…", vi: "không nói sorry for be late; have + broken / lost / forgotten"}
+      - {en: "He apologized to me. · She didn't apologize.", vi: "apologize to someone (không nói apologize me)"}
+      - {en: "1 Apologizing: I'm really sorry. I forgot your book.", vi: "xin lỗi"}
+      - {en: "2 Asking someone to repeat: Sorry? · Sorry, could you say that again?", vi: "nhờ nhắc lại"}
+      - {en: "3 Bad news: My grandmother is ill. – Oh, I'm sorry to hear that.", vi: "chia buồn, cảm thông"}
+    lines:
+      - {emma: "Some grammar. Sorry I'm late. And: I'm sorry, I've broken a cup. I've lost your pen. I've forgotten your book.", focus: 0}
+      - {tom: "Apologize to someone. He apologized to me. Not: he apologized me.", focus: 1}
+      - {emma: "Sorry has three uses. One: to apologize. I'm really sorry. I forgot your book.", focus: 2}
+      - {tom: "Two: to ask someone to repeat. Sorry? Or: sorry, could you say that again?", focus: 3}
+      - {emma: "Three: when someone tells you bad news. My grandmother is ill. Oh, I'm sorry to hear that. This is useful in letters, too.", focus: 4, vi: "I'm sorry to hear that.: mình rất tiếc khi nghe vậy."}
+
+  - kind: qa
+    chapter: "Xin lỗi ở Việt Nam và ở Anh"
+    heading: "Saying sorry in Vietnam and in England"
+    heading_vi: "Nói 1 — xin lỗi nhiều hay ít, đến muộn thì làm gì"
+    items:
+      - q: "Tom, do people in Vietnam say sorry a lot?"
+        a: "Not as often as English people. For small things, we often just smile."
+        ask: emma
+        by: tom
+        phrases: ["Not as often as…", "For small things, we often just…"]
+      - q: "Is it true that English people say sorry all the time?"
+        a: "Yes! We even say sorry when someone else walks into us!"
+        ask: tom
+        by: emma
+        phrases: ["Yes! We even say sorry when…"]
+      - q: "What do you do when you're late to meet a friend?"
+        a: "I send a message: sorry, I'm going to be ten minutes late! The traffic in the city is terrible."
+        ask: emma
+        by: tom
+        phrases: ["I send a message:…"]
+    lines:
+      - {emma: "Let's compare Vietnam and England. Tom, do people in Vietnam say sorry a lot?", focus: 0}
+      - {tom: "Not as often as English people. For small things, we often just smile.", reveal: 0, vi: "Không nhiều bằng người Anh; chuyện nhỏ thì thường chỉ cười."}
+      - {tom: "Is it true that English people say sorry all the time?", focus: 1}
+      - {emma: "Yes! We even say sorry when someone else walks into us!", reveal: 1, vi: "Đúng! Người khác va vào mình mà mình cũng nói sorry!"}
+      - {emma: "What do you do when you're late to meet a friend?", focus: 2}
+      - {tom: "I send a message: sorry, I'm going to be ten minutes late! The traffic in the city is terrible.", reveal: 2, vi: "Nhắn tin: xin lỗi, mình muộn mười phút! Kẹt xe kinh khủng."}
+
+  - kind: qa
+    chapter: "Đóng vai: trong lớp học"
+    heading: "Role play · In class: Tom apologizes, Emma responds"
+    heading_vi: "Tạm dừng sau mỗi lời xin lỗi, tự đáp lời trước rồi nghe Emma"
+    items:
+      - q: "Sorry I'm late. The traffic was terrible."
+        a: "Don't worry about it. Come in and sit down."
+        ask: tom
+        by: emma
+        phrases: ["Don't worry about it."]
+      - q: "I'm really sorry, Emma. I've forgotten my homework."
+        a: "That's all right. Can you email it to me tonight?"
+        ask: tom
+        by: emma
+        phrases: ["That's all right.", "Can you … tonight?"]
+      - q: "Sorry, could you repeat that, please?"
+        a: "Sure, no problem. Turn to page one hundred and sixty-four."
+        ask: tom
+        by: emma
+        phrases: ["Sure, no problem."]
+      - q: "Oh no, I'm very sorry. I've broken your pencil."
+        a: "Never mind. I've got lots of pencils."
+        ask: tom
+        by: emma
+        phrases: ["Never mind.", "I've got lots of…"]
+    lines:
+      - {tom: "Now a role play in class. Sorry I'm late. The traffic was terrible.", focus: 0}
+      - {emma: "Don't worry about it. Come in and sit down.", reveal: 0}
+      - {tom: "I'm really sorry, Emma. I've forgotten my homework.", focus: 1}
+      - {emma: "That's all right. Can you email it to me tonight?", reveal: 1, vi: "Không sao. Tối nay em gửi email cho chị nhé?"}
+      - {tom: "Sorry, could you repeat that, please?", focus: 2}
+      - {emma: "Sure, no problem. Turn to page one hundred and sixty-four.", reveal: 2, vi: "turn to page…: mở sang trang…"}
+      - {tom: "Oh no, I'm very sorry. I've broken your pencil.", focus: 3}
+      - {emma: "Never mind. I've got lots of pencils.", reveal: 3}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Apologize, or respond"
+    heading_vi: "Tạm dừng video sau mỗi tình huống và nói"
+    items:
+      - {q: "You're twenty minutes late for class. Apologize to your teacher.", hint: "Sorry I'm late. The bus was … · I'm really sorry, I …"}
+      - {q: "You've lost your friend's book. Say sorry.", hint: "I'm really sorry. I've lost your book."}
+      - {q: "Your friend says: I'm sorry, I've broken your glass. Respond.", hint: "That's OK. Don't worry. · It doesn't matter. · Never mind."}
+      - {q: "You didn't hear the examiner's question.", hint: "Sorry, could you repeat that, please?"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each situation, and speak.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và nói."}
+      - {emma: "You're twenty minutes late for class. Apologize to your teacher.", focus: 0, pause: 0.5}
+      - {emma: "You've lost your friend's book. Say sorry.", focus: 1, pause: 0.5}
+      - {emma: "Your friend says: I'm sorry, I've broken your glass. Respond.", focus: 2, pause: 0.5}
+      - {emma: "You didn't hear the examiner's question.", focus: 3, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi xin lỗi và đáp lời — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Sorry for be late.  →  ___", answer: "Sorry I'm late."}
+      - {n: 2, q: "I'm sorry, I've broke your cup.  →  ___", answer: "I'm sorry, I've broken your cup."}
+      - {n: 3, q: "(someone apologizes) Don't mind.  →  ___", answer: "Never mind. / Don't worry."}
+      - {n: 4, q: "He didn't apologize me.  →  ___", answer: "He didn't apologize to me."}
+      - {n: 5, q: "I forgot my book at home.  →  ___", answer: "I left my book at home."}
+      - {n: 6, q: "It's not matter.  →  ___", answer: "It doesn't matter."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Sorry I'm late. Two. I'm sorry, I've broken your cup. Broken is the past participle.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Never mind, or don't worry. Four. He didn't apologize to me.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. I left my book at home. With a place, we say left, not forgot. Six. It doesn't matter.", reveal: [5, 6], focus: 5, vi: "Có nơi chốn thì dùng leave – left: I left my book at home."}
+
+  - kind: qa
+    chapter: "Luyện nói: Part 1"
+    heading: "IELTS Part 1 · Being on time"
+    heading_vi: "Tom trả lời — tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Are you usually on time?"
+        a: "Yes, usually. But sometimes I'm late for class, because the traffic in the city is terrible."
+        ask: emma
+        by: tom
+        phrases: ["Yes, usually.", "But sometimes I'm late for…, because…"]
+      - q: "How do you feel when other people are late?"
+        a: "It doesn't really matter to me, if they send a message. But it's rude to be very late."
+        ask: emma
+        by: tom
+        phrases: ["It doesn't really matter to me, if…", "But it's rude to…"]
+      - q: "When did you last say sorry to someone?"
+        a: "Last week. I broke my flatmate's favourite cup, so I said: I'm really sorry. He said: never mind!"
+        ask: emma
+        by: tom
+        phrases: ["Last week. I broke…, so I said:…"]
+      - q: "Do you think people should apologize more?"
+        a: "Maybe. A simple sorry can stop a lot of arguments."
+        ask: emma
+        by: tom
+        phrases: ["Maybe.", "A simple … can…"]
+    lines:
+      - {emma: "Now some questions like part one of the IELTS speaking test. The topic is being on time. Tom, are you usually on time?", say: "Now some questions like part one of the eye-elts speaking test. The topic is being on time. Tom, are you usually on time?", focus: 0, vi: "Câu hỏi kiểu Part 1: chủ đề đúng giờ."}
+      - {tom: "Yes, usually. But sometimes I'm late for class, because the traffic in the city is terrible.", reveal: 0, vi: "Thường đúng giờ; đôi khi muộn vì kẹt xe."}
+      - {emma: "How do you feel when other people are late?", focus: 1}
+      - {tom: "It doesn't really matter to me, if they send a message. But it's rude to be very late.", reveal: 1, vi: "Không sao nếu họ nhắn tin; nhưng muộn quá là bất lịch sự."}
+      - {emma: "When did you last say sorry to someone?", focus: 2}
+      - {tom: "Last week. I broke my flatmate's favourite cup, so I said: I'm really sorry. He said: never mind!", reveal: 2, vi: "Tuần trước làm vỡ cốc của bạn cùng phòng; bạn nói never mind!"}
+      - {emma: "Do you think people should apologize more?", focus: 3}
+      - {tom: "Maybe. A simple sorry can stop a lot of arguments.", reveal: 3, vi: "Có lẽ: một lời xin lỗi đơn giản tránh được nhiều cuộc cãi vã."}
+
+  - kind: practice
+    chapter: "Luyện nói: đến lượt bạn"
+    heading: "Your turn · Part 1: being on time"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời bằng hai, ba câu"
+    items:
+      - {q: "Are you usually on time? Why / why not?", hint: "Yes, usually. · Not always, because …"}
+      - {q: "How do you feel when other people are late?", hint: "It doesn't matter to me, if … · I feel a bit annoyed …"}
+      - {q: "When did you last say sorry to someone? What happened?", hint: "Last … I broke / lost / forgot … so I said: …"}
+      - {q: "Is it easy for you to apologize?", hint: "Yes, I usually say sorry quickly. · Not really, because …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "Are you usually on time? Why, or why not?", focus: 0, pause: 0.5}
+      - {emma: "How do you feel when other people are late?", focus: 1, pause: 0.5}
+      - {emma: "When did you last say sorry to someone? What happened?", focus: 2, pause: 0.5}
+      - {emma: "Is it easy for you to apologize?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che đáp án, tự xin lỗi và đáp lời theo các tình huống trong video"
+    items:
+      - {en: "Sorry… · I'm (really / very) sorry, I've broken / lost / forgotten… · Sorry I'm late.", vi: "xin lỗi"}
+      - {en: "That's all right. · That's OK. · Don't worry (about it). · It doesn't matter. · Never mind.", vi: "đáp lời: không sao"}
+      - {en: "apologize to someone · rude (opp polite) · Sorry, could you repeat that? · I'm sorry to hear that.", vi: "xin lỗi · bất lịch sự · nhờ nhắc lại · chia buồn"}
+      - {en: "break – broke – broken · lose – lost – lost · forget – forgot – forgotten (opp remember)", vi: "động từ bất quy tắc"}
+      - {en: "Next: Unit 68 · Opinions", vi: "Tiếp theo: Unit 68 · Ý kiến"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Sorry. I'm really sorry. I've broken, lost, or forgotten something. Sorry I'm late.", focus: 0}
+      - {tom: "That's all right. That's OK. Don't worry about it. It doesn't matter. Never mind.", focus: 1}
+      - {emma: "Apologize to someone. Rude, and polite. Sorry, could you repeat that? I'm sorry to hear that.", focus: 2}
+      - {tom: "Break, broke, broken. Lose, lost, lost. Forget, forgot, forgotten.", focus: 3}
+      - {emma: "Next time, Unit 68: opinions. See you then!", say: "Next time, Unit sixty-eight: opinions. See you then!", focus: 4}
