@@ -1,0 +1,301 @@
+# Video nghe – viết (dictation) Unit 65 · Suggestions — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U65-suggestions-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U65 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 65 có 12 mục: could (= gợi ý; sách in 64, xếp vào Unit 65 theo trang thật — file 09 mục 3.3) đọc trong
+# Maybe we could…, shall we? trong Shall we…?, what about? trong What about going…?, let's trong Let's…, great trong great idea,
+# sure trong I'm not sure about that, well trong Well, I'd prefer to… Phần 1 thêm mười hai từ / cụm trên trang sách.
+id: U65-suggestions-dictation
+activity: U65-words
+title: "Unit 65 · Suggestions"
+subtitle: "Dictation · listen and write: suggestions"
+title_vi: "Nghe – viết 10 phút: gợi ý — từ trong sách, từ thêm, câu giao tiếp"
+tag: "SOCIAL ENGLISH · UNIT 65"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 65: Suggestions. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit sixty-five: Suggestions. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 65: gợi ý. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 24 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 36 useful sentences for conversation.", "say": "There are three parts. First, twenty-four words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-six useful sentences for conversation.", "vi": "Ba phần: 24 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 36 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "What shall we do?", "vi": "mình làm gì đây?", "ex": "What shall we do this weekend?"}
+      - {"n": 2, "answer": "Where shall we go?", "vi": "mình đi đâu đây?", "ex": "Where shall we go this afternoon?"}
+      - {"n": 3, "answer": "Shall we …?", "vi": "mình … nhé?", "ex": "Shall we go to the beach?", "w": ["shall we?"]}
+      - {"n": 4, "answer": "Maybe we could …", "vi": "hay là mình …", "ex": "Maybe we could go out for a meal.", "w": ["could"]}
+      - {"n": 5, "answer": "What about going …?", "vi": "… thì sao?", "ex": "What about going to an exhibition?", "w": ["what about?"]}
+      - {"n": 6, "answer": "Let's …", "vi": "mình … đi", "ex": "Let's go out for a drink.", "w": ["let's"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. What shall we do?. What shall we do?. What shall we do this weekend? What shall we do this weekend?", "focus": 0}
+      - {"emma": "Two. Where shall we go?. Where shall we go?. Where shall we go this afternoon? Where shall we go this afternoon?", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. Shall we …?. Shall we …?. Shall we go to the beach? Shall we go to the beach?", "say": "Three. Shall we. Shall we. Shall we go to the beach? Shall we go to the beach?", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. Maybe we could …. Maybe we could …. Maybe we could go out for a meal. Maybe we could go out for a meal.", "say": "Four. Maybe we could. Maybe we could. Maybe we could go out for a meal. Maybe we could go out for a meal.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. What about going …?. What about going …?. What about going to an exhibition? What about going to an exhibition?", "say": "Five. What about going. What about going. What about going to an exhibition? What about going to an exhibition?", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. Let's …. Let's …. Let's go out for a drink. Let's go out for a drink.", "say": "Six. Let's. Let's. Let's go out for a drink. Let's go out for a drink.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "suggestion", "vi": "lời gợi ý", "ex": "Do you have a suggestion?", "w": ["suggestion"]}
+      - {"n": 8, "answer": "idea", "vi": "ý, ý tưởng", "ex": "Yes, that's a good idea!", "w": ["idea"]}
+      - {"n": 9, "answer": "great idea", "vi": "ý hay", "ex": "Let's go to the beach. – Great idea!", "w": ["great"]}
+      - {"n": 10, "answer": "Let's do that", "vi": "làm vậy đi", "ex": "Shall we eat out? – Yeah, let's do that."}
+      - {"n": 11, "answer": "OK, fine", "vi": "ừ, được", "ex": "Shall we meet at six? – OK, fine."}
+      - {"n": 12, "answer": "I'm not sure about that", "vi": "mình không chắc lắm", "ex": "Shall we go swimming? – I'm not sure about that.", "w": ["sure"]}
+    lines:
+      - {"emma": "Seven. suggestion. suggestion. Do you have a suggestion? Do you have a suggestion?", "focus": 0}
+      - {"emma": "Eight. idea. idea. Yes, that's a good idea! Yes, that's a good idea!", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. great idea. great idea. Let's go to the beach. – Great idea! Let's go to the beach. – Great idea!", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. Let's do that. Let's do that. Shall we eat out? – Yeah, let's do that. Shall we eat out? – Yeah, let's do that.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. OK, fine. OK, fine. Shall we meet at six? – OK, fine. Shall we meet at six? – OK, fine.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. I'm not sure about that. I'm not sure about that. Shall we go swimming? – I'm not sure about that. Shall we go swimming? – I'm not sure about that.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "Well, …", "vi": "ờ, … (khi còn lưỡng lự)", "ex": "Well, I'd prefer to stay at home.", "w": ["well"]}
+      - {"n": 14, "answer": "prefer", "vi": "thích hơn", "ex": "I'd prefer to go by train.", "w": ["prefer"]}
+      - {"n": 15, "answer": "perhaps", "vi": "có lẽ", "ex": "Perhaps we could go to the mountains.", "w": ["perhaps"]}
+      - {"n": 16, "answer": "maybe", "vi": "có lẽ, hay là", "ex": "Maybe we could take the train.", "w": ["maybe"]}
+      - {"n": 17, "answer": "suggest", "vi": "gợi ý (động từ)", "ex": "What do you suggest?"}
+      - {"n": 18, "answer": "possibly", "vi": "có thể", "ex": "Maybe and perhaps mean possibly."}
+    lines:
+      - {"emma": "Thirteen. Well, …. Well, …. Well, I'd prefer to stay at home. Well, I'd prefer to stay at home.", "say": "Thirteen. Well. Well. Well, I'd prefer to stay at home. Well, I'd prefer to stay at home.", "focus": 0}
+      - {"emma": "Fourteen. prefer. prefer. I'd prefer to go by train. I'd prefer to go by train.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. perhaps. perhaps. Perhaps we could go to the mountains. Perhaps we could go to the mountains.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. maybe. maybe. Maybe we could take the train. Maybe we could take the train.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. suggest. suggest. What do you suggest? What do you suggest?", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. possibly. possibly. Maybe and perhaps mean possibly. Maybe and perhaps mean possibly.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "stay in", "vi": "ở nhà", "ex": "Shall we go out? – Well, I'd prefer to stay in."}
+      - {"n": 20, "answer": "exhibition", "vi": "triển lãm", "ex": "What about going to an exhibition?"}
+      - {"n": 21, "answer": "the mountains", "vi": "vùng núi", "ex": "Perhaps we could go to the mountains."}
+      - {"n": 22, "answer": "go by train", "vi": "đi tàu", "ex": "I'd prefer to go by train."}
+      - {"n": 23, "answer": "get the tickets online", "vi": "mua vé trên mạng", "ex": "Shall we get the tickets online?"}
+      - {"n": 24, "answer": "polite", "vi": "lịch sự", "ex": "It isn't very polite to say no."}
+    lines:
+      - {"emma": "Nineteen. stay in. stay in. Shall we go out? – Well, I'd prefer to stay in. Shall we go out? – Well, I'd prefer to stay in.", "focus": 0}
+      - {"emma": "Twenty. exhibition. exhibition. What about going to an exhibition? What about going to an exhibition?", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. the mountains. the mountains. Perhaps we could go to the mountains. Perhaps we could go to the mountains.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. go by train. go by train. I'd prefer to go by train. I'd prefer to go by train.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. get the tickets online. get the tickets online. Shall we get the tickets online? Shall we get the tickets online?", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. polite. polite. It isn't very polite to say no. It isn't very polite to say no.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (25–30)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 25, "answer": "Why don't we …?", "vi": "sao mình không … nhỉ?", "ex": "Why don't we go for a walk?"}
+      - {"n": 26, "answer": "How about …?", "vi": "… thì sao?", "ex": "How about eating out tonight?"}
+      - {"n": 27, "answer": "instead", "vi": "thay vào đó", "ex": "Shall we go to the cinema instead?"}
+      - {"n": 28, "answer": "eat out", "vi": "ăn ngoài", "ex": "Let's eat out tonight."}
+      - {"n": 29, "answer": "a day out", "vi": "chuyến đi chơi trong ngày", "ex": "Let's plan a day out."}
+      - {"n": 30, "answer": "a boat trip", "vi": "chuyến đi thuyền", "ex": "We could take a boat trip on the river."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-five. Why don't we …?. Why don't we …?. Why don't we go for a walk? Why don't we go for a walk?", "say": "Twenty-five. Why don't we. Why don't we. Why don't we go for a walk? Why don't we go for a walk?", "focus": 0}
+      - {"tom": "Twenty-six. How about …?. How about …?. How about eating out tonight? How about eating out tonight?", "say": "Twenty-six. How about. How about. How about eating out tonight? How about eating out tonight?", "focus": 1, "reveal": [25]}
+      - {"tom": "Twenty-seven. instead. instead. Shall we go to the cinema instead? Shall we go to the cinema instead?", "focus": 2, "reveal": [26]}
+      - {"tom": "Twenty-eight. eat out. eat out. Let's eat out tonight. Let's eat out tonight.", "focus": 3, "reveal": [27]}
+      - {"tom": "Twenty-nine. a day out. a day out. Let's plan a day out. Let's plan a day out.", "focus": 4, "reveal": [28]}
+      - {"tom": "Thirty. a boat trip. a boat trip. We could take a boat trip on the river. We could take a boat trip on the river.", "focus": 5, "reveal": [29]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (31–36)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 31, "answer": "plan", "vi": "lên kế hoạch", "ex": "Let's plan our weekend."}
+      - {"n": 32, "answer": "decide", "vi": "quyết định", "ex": "We can't decide where to go."}
+      - {"n": 33, "answer": "karaoke", "vi": "hát karaoke", "ex": "Shall we go to karaoke tonight?"}
+      - {"n": 34, "answer": "picnic", "vi": "buổi dã ngoại", "ex": "What about having a picnic in the park?"}
+      - {"n": 35, "answer": "weather forecast", "vi": "dự báo thời tiết", "ex": "Let's check the weather forecast."}
+      - {"n": 36, "answer": "It depends", "vi": "còn tùy", "ex": "Shall we walk? – It depends on the weather."}
+    lines:
+      - {"tom": "Thirty-one. plan. plan. Let's plan our weekend. Let's plan our weekend.", "focus": 0}
+      - {"tom": "Thirty-two. decide. decide. We can't decide where to go. We can't decide where to go.", "focus": 1, "reveal": [31]}
+      - {"tom": "Thirty-three. karaoke. karaoke. Shall we go to karaoke tonight? Shall we go to karaoke tonight?", "focus": 2, "reveal": [32]}
+      - {"tom": "Thirty-four. picnic. picnic. What about having a picnic in the park? What about having a picnic in the park?", "focus": 3, "reveal": [33]}
+      - {"tom": "Thirty-five. weather forecast. weather forecast. Let's check the weather forecast. Let's check the weather forecast.", "focus": 4, "reveal": [34]}
+      - {"tom": "Thirty-six. It depends. It depends. Shall we walk? – It depends on the weather. Shall we walk? – It depends on the weather.", "focus": 5, "reveal": [35]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [36]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (37–42)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 37, "answer": "I don't mind", "vi": "mình sao cũng được", "ex": "Pizza or pasta? – I don't mind."}
+      - {"n": 38, "answer": "Good thinking!", "vi": "nghĩ hay đấy!", "ex": "Let's take umbrellas. – Good thinking!"}
+      - {"n": 39, "answer": "relax", "vi": "thư giãn", "ex": "Let's just relax at home."}
+      - {"n": 40, "answer": "somewhere", "vi": "một nơi nào đó", "ex": "Let's go somewhere quiet."}
+      - {"n": 41, "answer": "go for a walk", "vi": "đi dạo", "ex": "Let's go for a walk after dinner."}
+      - {"n": 42, "answer": "bowling", "vi": "chơi bowling", "ex": "Why don't we go bowling?"}
+    lines:
+      - {"tom": "Thirty-seven. I don't mind. I don't mind. Pizza or pasta? – I don't mind. Pizza or pasta? – I don't mind.", "focus": 0}
+      - {"tom": "Thirty-eight. Good thinking!. Good thinking!. Let's take umbrellas. – Good thinking! Let's take umbrellas. – Good thinking!", "focus": 1, "reveal": [37]}
+      - {"tom": "Thirty-nine. relax. relax. Let's just relax at home. Let's just relax at home.", "focus": 2, "reveal": [38]}
+      - {"tom": "Forty. somewhere. somewhere. Let's go somewhere quiet. Let's go somewhere quiet.", "focus": 3, "reveal": [39]}
+      - {"tom": "Forty-one. go for a walk. go for a walk. Let's go for a walk after dinner. Let's go for a walk after dinner.", "focus": 4, "reveal": [40]}
+      - {"tom": "Forty-two. bowling. bowling. Why don't we go bowling? Why don't we go bowling?", "focus": 5, "reveal": [41]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [42]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (43–48)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 43, "answer": "What shall we do this evening?", "vi": "Tối nay mình làm gì?"}
+      - {"n": 44, "answer": "Shall we go to the cinema?", "vi": "Đi xem phim nhé?"}
+      - {"n": 45, "answer": "I'm not sure. I'm a bit tired.", "vi": "Mình không chắc. Mình hơi mệt."}
+      - {"n": 46, "answer": "OK. Maybe we could watch a film at home.", "vi": "Thôi, hay mình xem phim ở nhà."}
+      - {"n": 47, "answer": "Yes, good idea!", "vi": "Ừ, ý hay!"}
+      - {"n": 48, "answer": "Where shall we go on Saturday?", "vi": "Thứ Bảy mình đi đâu?"}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-three. What shall we do this evening? What shall we do this evening?", "focus": 0}
+      - {"tom": "Forty-four. Shall we go to the cinema? Shall we go to the cinema?", "focus": 1, "reveal": [43]}
+      - {"emma": "Forty-five. I'm not sure. I'm a bit tired. I'm not sure. I'm a bit tired.", "focus": 2, "reveal": [44]}
+      - {"tom": "Forty-six. OK. Maybe we could watch a film at home. OK. Maybe we could watch a film at home.", "focus": 3, "reveal": [45]}
+      - {"emma": "Forty-seven. Yes, good idea! Yes, good idea!", "focus": 4, "reveal": [46]}
+      - {"tom": "Forty-eight. Where shall we go on Saturday? Where shall we go on Saturday?", "focus": 5, "reveal": [47]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [48]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (49–54)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 49, "answer": "What about going to the beach?", "vi": "Đi biển thì sao?"}
+      - {"n": 50, "answer": "Great idea! Let's take the bus.", "vi": "Ý hay! Mình đi xe buýt nhé."}
+      - {"n": 51, "answer": "Well, I'd prefer to go by motorbike.", "vi": "Ờ, mình thích đi xe máy hơn."}
+      - {"n": 52, "answer": "OK, fine. Let's do that.", "vi": "Ừ, được. Làm vậy đi."}
+      - {"n": 53, "answer": "Let's have lunch together.", "vi": "Mình ăn trưa cùng nhau đi."}
+      - {"n": 54, "answer": "Sure. Where shall we go?", "vi": "Được. Mình đi đâu?"}
+    lines:
+      - {"emma": "Forty-nine. What about going to the beach? What about going to the beach?", "focus": 0}
+      - {"tom": "Fifty. Great idea! Let's take the bus. Great idea! Let's take the bus.", "focus": 1, "reveal": [49]}
+      - {"emma": "Fifty-one. Well, I'd prefer to go by motorbike. Well, I'd prefer to go by motorbike.", "focus": 2, "reveal": [50]}
+      - {"tom": "Fifty-two. OK, fine. Let's do that. OK, fine. Let's do that.", "focus": 3, "reveal": [51]}
+      - {"emma": "Fifty-three. Let's have lunch together. Let's have lunch together.", "focus": 4, "reveal": [52]}
+      - {"tom": "Fifty-four. Sure. Where shall we go? Sure. Where shall we go?", "focus": 5, "reveal": [53]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [54]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (55–60)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 55, "answer": "Why don't we try the new noodle restaurant?", "vi": "Sao mình không thử quán mì mới nhỉ?"}
+      - {"n": 56, "answer": "Perhaps we could go to the market instead.", "vi": "Hay là mình ra chợ ăn."}
+      - {"n": 57, "answer": "Do you have any suggestions?", "vi": "Bạn có gợi ý gì không?"}
+      - {"n": 58, "answer": "How about a picnic in the park?", "vi": "Đi dã ngoại ở công viên thì sao?"}
+      - {"n": 59, "answer": "It's going to rain. Let's stay in.", "vi": "Trời sắp mưa. Ở nhà thôi."}
+      - {"n": 60, "answer": "Good thinking! Shall I make some tea?", "vi": "Nghĩ hay đấy! Để mình pha trà nhé?"}
+    lines:
+      - {"emma": "Fifty-five. Why don't we try the new noodle restaurant? Why don't we try the new noodle restaurant?", "focus": 0}
+      - {"tom": "Fifty-six. Perhaps we could go to the market instead. Perhaps we could go to the market instead.", "focus": 1, "reveal": [55]}
+      - {"emma": "Fifty-seven. Do you have any suggestions? Do you have any suggestions?", "focus": 2, "reveal": [56]}
+      - {"tom": "Fifty-eight. How about a picnic in the park? How about a picnic in the park?", "focus": 3, "reveal": [57]}
+      - {"emma": "Fifty-nine. It's going to rain. Let's stay in. It's going to rain. Let's stay in.", "focus": 4, "reveal": [58]}
+      - {"tom": "Sixty. Good thinking! Shall I make some tea? Good thinking! Shall I make some tea?", "focus": 5, "reveal": [59]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [60]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (61–66)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 61, "answer": "Shall we have pizza or noodles?", "vi": "Mình ăn pizza hay mì?"}
+      - {"n": 62, "answer": "I don't mind. You decide!", "vi": "Sao cũng được. Bạn quyết đi!"}
+      - {"n": 63, "answer": "Shall we meet at seven?", "vi": "Mình gặp lúc bảy giờ nhé?"}
+      - {"n": 64, "answer": "That's a bit early. What about half past seven?", "vi": "Hơi sớm. Bảy rưỡi thì sao?"}
+      - {"n": 65, "answer": "Let's get the tickets online.", "vi": "Mình mua vé trên mạng đi."}
+      - {"n": 66, "answer": "Good idea. It's cheaper.", "vi": "Ý hay. Rẻ hơn."}
+    lines:
+      - {"emma": "Sixty-one. Shall we have pizza or noodles? Shall we have pizza or noodles?", "focus": 0}
+      - {"tom": "Sixty-two. I don't mind. You decide! I don't mind. You decide!", "focus": 1, "reveal": [61]}
+      - {"tom": "Sixty-three. Shall we meet at seven? Shall we meet at seven?", "focus": 2, "reveal": [62]}
+      - {"emma": "Sixty-four. That's a bit early. What about half past seven? That's a bit early. What about half past seven?", "focus": 3, "reveal": [63]}
+      - {"emma": "Sixty-five. Let's get the tickets online. Let's get the tickets online.", "focus": 4, "reveal": [64]}
+      - {"tom": "Sixty-six. Good idea. It's cheaper. Good idea. It's cheaper.", "focus": 5, "reveal": [65]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [66]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (67–72)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 67, "answer": "What do you suggest?", "vi": "Bạn gợi ý gì?"}
+      - {"n": 68, "answer": "Maybe we could ask Khoa. He always has good ideas.", "vi": "Hay mình hỏi Khoa. Khoa lúc nào cũng có ý hay."}
+      - {"n": 69, "answer": "I'd prefer not to go out tonight.", "vi": "Tối nay mình không muốn ra ngoài."}
+      - {"n": 70, "answer": "No problem. Another time.", "vi": "Không sao. Dịp khác nhé."}
+      - {"n": 71, "answer": "Let's plan a day out for the class.", "vi": "Mình lên kế hoạch đi chơi một ngày cho lớp đi."}
+      - {"n": 72, "answer": "That sounds fun! Where shall we go?", "vi": "Nghe vui đấy! Mình đi đâu?"}
+    lines:
+      - {"tom": "Sixty-seven. What do you suggest? What do you suggest?", "focus": 0}
+      - {"emma": "Sixty-eight. Maybe we could ask Khoa. He always has good ideas. Maybe we could ask Khoa. He always has good ideas.", "say": "Sixty-eight. Maybe we could ask Kwah. He always has good ideas. Maybe we could ask Kwah. He always has good ideas.", "focus": 1, "reveal": [67]}
+      - {"emma": "Sixty-nine. I'd prefer not to go out tonight. I'd prefer not to go out tonight.", "focus": 2, "reveal": [68]}
+      - {"tom": "Seventy. No problem. Another time. No problem. Another time.", "focus": 3, "reveal": [69]}
+      - {"tom": "Seventy-one. Let's plan a day out for the class. Let's plan a day out for the class.", "focus": 4, "reveal": [70]}
+      - {"emma": "Seventy-two. That sounds fun! Where shall we go? That sounds fun! Where shall we go?", "focus": 5, "reveal": [71]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [72]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (73–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 73, "answer": "Perhaps we could take a boat trip.", "vi": "Có lẽ mình đi thuyền."}
+      - {"n": 74, "answer": "Yeah, let's do that!", "vi": "Ừ, làm vậy đi!"}
+      - {"n": 75, "answer": "Shall we go to karaoke tonight?", "vi": "Tối nay đi hát karaoke nhé?"}
+      - {"n": 76, "answer": "Hmm, I'm not sure about that. I can't sing!", "vi": "Hừm, mình không chắc. Mình không biết hát!"}
+      - {"n": 77, "answer": "Where shall we go for our holiday?", "vi": "Kỳ nghỉ này mình đi đâu?"}
+      - {"n": 78, "answer": "What about Da Lat? It's cool there.", "vi": "Đà Lạt thì sao? Ở đó mát."}
+    lines:
+      - {"tom": "Seventy-three. Perhaps we could take a boat trip. Perhaps we could take a boat trip.", "focus": 0}
+      - {"emma": "Seventy-four. Yeah, let's do that! Yeah, let's do that!", "focus": 1, "reveal": [73]}
+      - {"emma": "Seventy-five. Shall we go to karaoke tonight? Shall we go to karaoke tonight?", "focus": 2, "reveal": [74]}
+      - {"tom": "Seventy-six. Hmm, I'm not sure about that. I can't sing! Hmm, I'm not sure about that. I can't sing!", "focus": 3, "reveal": [75]}
+      - {"tom": "Seventy-seven. Where shall we go for our holiday? Where shall we go for our holiday?", "focus": 4, "reveal": [76]}
+      - {"emma": "Seventy-eight. What about Da Lat? It's cool there. What about Da Lat? It's cool there.", "say": "Seventy-eight. What about Dah Lot? It's cool there. What about Dah Lot? It's cool there.", "focus": 5, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 66.", "say": "Well done! See you in Unit sixty-six.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 66."}
+

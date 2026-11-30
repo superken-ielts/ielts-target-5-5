@@ -5,10 +5,10 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
-## Đợt 44 — 29/11/2026: Oxford Word Skills Basic — module Social English (Unit 60–64), 10 video
+## Đợt 44 — 29/11/2026: Oxford Word Skills Basic — module Social English (Unit 60–65), 12 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 43 (`6e959a9`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit; đã
-lên: Unit 60 (`472ec94`), Unit 61 (`e29ac67`), Unit 62 (`54ff031`), Unit 63 (`9ed3cb3`).
+lên: Unit 60 (`472ec94`), Unit 61 (`e29ac67`), Unit 62 (`54ff031`), Unit 63 (`9ed3cb3`), Unit 64 (`60e89a1`).
 
 ### Yêu cầu
 
@@ -57,6 +57,11 @@ bốn bước kiểm thử trước mỗi lần).
   có hai bài nên thêm nhận lời, từ chối và hỏi thêm chi tiết, thư mời kiểu General Training Task 1, đóng vai (Tom mời Emma ăn tối
   sinh nhật, Emma mời Tom dự tiệc cuối khóa), lời mời ở Việt Nam và ở Anh, đến lượt bạn, ôn lỗi hay gặp, Part 1 "Going out". Bản
   đầu ước 7:07 nên thêm cảnh lời mời ở Việt Nam và ở Anh. Nghe – viết: phần 1 thêm mười từ / cụm trên trang sách.
+- **Unit 65 Suggestions** (unit thường, một trang, tr. 161, Answer key tr. 220): hỏi ý kiến (*What shall we do…?*), gợi ý (*Shall
+  we…?*, *Maybe we could…*, *What about going…?*, *Let's…*), đồng ý và từ chối khéo (*I'm not sure (about that)*, *Well, I'd
+  prefer to…*, *Perhaps we could…*). Ngoài sách: ngữ pháp của lời gợi ý (*shall we / let's* + động từ nguyên mẫu, *what about* +
+  *-ing*), đóng vai lên kế hoạch chuyến đi của lớp, vấn đề và gợi ý, đến lượt bạn, ôn lỗi hay gặp, Part 1 "Weekends", gợi ý trong
+  Part 3. Bản đầu ước 6:40 nên thêm cảnh vấn đề và gợi ý. Nghe – viết: phần 1 thêm mười hai từ / cụm trên trang sách.
 
 | Unit | Video | Dài | Cảnh có hình | Bài trong sách |
 |---|---|---|---|---|
@@ -65,8 +70,9 @@ bốn bước kiểm thử trước mỗi lần).
 | **62 Asking for information** | `U62-asking-information` | 10:41 | 6 | 1–6 (bài 6: About your town) |
 | **63 Asking for things** | `U63-asking-for-things` | 12:37 | 8 | 1–5 (bài 5: Test yourself) |
 | 64 Invitations | `U64-invitations` | 7:45 | 5 | 1–2 |
+| 65 Suggestions | `U65-suggestions` | 7:14 | 4 | 1–3 |
 
-- **5 video nghe – viết** (47:00), sinh từ `work/dictation/units_60_69.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề,
+- **6 video nghe – viết** (56:27), sinh từ `work/dictation/units_60_69.py`: đủ mọi mục Word list của unit, từ thêm theo chủ đề,
   câu giao tiếp khớp hồ sơ nhân vật; không `pause`.
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
@@ -76,6 +82,7 @@ bốn bước kiểm thử trước mỗi lần).
 | 62 · Asking for information | `U62-asking-information-dictation` | 9:13 | 25 · 25 | 18 | 36 |
 | 63 · Asking for things | `U63-asking-for-things-dictation` | 9:40 | 26 · 25 | 18 | 34 |
 | 64 · Invitations | `U64-invitations-dictation` | 9:28 | 22 · 14 | 18 | 36 |
+| 65 · Suggestions | `U65-suggestions-dictation` | 9:27 | 24 · 12 | 18 | 36 |
 
 Thử và sửa trong lúc làm:
 - **Đọc tọa độ trên lưới** (đợt 44, Unit 60): đọc nhầm số pixel trên ảnh lưới (Z = 2) thành điểm PDF, khung cắt hội thoại phần B
@@ -99,15 +106,17 @@ Thử và sửa trong lúc làm:
 | `books/book_oxford_word_skills_basic/lessons/U62-asking-information.yaml` (+ `.mp4`) | Video bài giảng Unit 62 |
 | `books/book_oxford_word_skills_basic/lessons/U63-asking-for-things.yaml` (+ `.mp4`) | Video bài giảng Unit 63 |
 | `books/book_oxford_word_skills_basic/lessons/U64-invitations.yaml` (+ `.mp4`) | Video bài giảng Unit 64 |
+| `books/book_oxford_word_skills_basic/lessons/U65-suggestions.yaml` (+ `.mp4`) | Video bài giảng Unit 65 |
 | `books/book_oxford_word_skills_basic/lessons/U60-meeting-people-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 60 |
 | `books/book_oxford_word_skills_basic/lessons/U61-special-greetings-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 61 |
 | `books/book_oxford_word_skills_basic/lessons/U62-asking-information-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 62 |
 | `books/book_oxford_word_skills_basic/lessons/U63-asking-for-things-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 63 |
 | `books/book_oxford_word_skills_basic/lessons/U64-invitations-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 64 |
-| `books/book_oxford_word_skills_basic/work/dictation/units_60_69.py` | Dữ liệu nghe – viết Unit 60–64 |
+| `books/book_oxford_word_skills_basic/lessons/U65-suggestions-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 65 |
+| `books/book_oxford_word_skills_basic/work/dictation/units_60_69.py` | Dữ liệu nghe – viết Unit 60–65 |
 | `books/book_oxford_word_skills_basic/work/wordlist.json` | Word list Unit 60–69 (225 mục) |
 | `agents/tests/test_lesson_video.py` | Đợt 44 trong mô tả test; unit khó U60, U62, U63 |
-| `tests/web/book.e2e.mjs` | Thẻ sách 128 video; Unit 1–64 mỗi unit hai nút; unit khó 60, 62, 63 |
+| `tests/web/book.e2e.mjs` | Thẻ sách 130 video; Unit 1–65 mỗi unit hai nút; unit khó 60, 62, 63 |
 | `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 3.3, 5.1, 5.6, 5.7, 5.8, 5.9, 6 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-79; đợt 44 ở P2-59 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 44 |
@@ -117,18 +126,18 @@ Thử và sửa trong lúc làm:
 
 | Lệnh | Kết quả |
 |---|---|
-| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 128 video (64 bài giảng, 64 nghe – viết) |
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 130 video (65 bài giảng, 65 nghe – viết) |
 | `cd agents && python -m pytest -q` | 150 passed, 5 skipped (5 test video tiếng Nhật cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 16 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 128 video, Unit 1–64 mỗi unit hai nút (bài giảng 7–10 phút, unit khó từ 10 phút; nghe – viết 9–10 phút) |
-| `python -m lesson_video check` / `phonemes` (10 kịch bản) | Hợp lệ; ⚠ còn lại là báo nhầm (*lives* danh từ số nhiều, *close* tính từ trong *close friends*) |
-| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U60…U64 --level all` | Cả 5 unit "chưa hiện: 0" |
-| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (10 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,36–2,48 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,02–2,07 giây (cuối video) |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 130 video, Unit 1–65 mỗi unit hai nút (bài giảng 7–10 phút, unit khó từ 10 phút; nghe – viết 9–10 phút) |
+| `python -m lesson_video check` / `phonemes` (12 kịch bản) | Hợp lệ; ⚠ còn lại là báo nhầm (*lives* danh từ số nhiều, *close* tính từ trong *close friends*) |
+| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U60…U65 --level all` | Cả 6 unit "chưa hiện: 0" |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (12 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,36–2,48 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,02–2,07 giây (cuối video) |
 | Xem trước khung hình (`scenepick.py`, thư mục xem thử ngoài repo) và khung hình bản dựng | Khung đỏ đúng dòng, đúng ô; chữ trên hình đủ to; đáp án hiện đúng lúc; mỗi câu một chỗ trống |
 
 ### Còn treo
 
-- Unit 65–69 chưa có video (P2-79): làm tiếp, xong unit nào đưa lên `main` unit đó.
+- Unit 66–69 chưa có video (P2-79): làm tiếp, xong unit nào đưa lên `main` unit đó.
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
 
 ## Đợt 43 — 29/11/2026: Oxford Word Skills Basic — module Holidays (Unit 54–59), 12 video

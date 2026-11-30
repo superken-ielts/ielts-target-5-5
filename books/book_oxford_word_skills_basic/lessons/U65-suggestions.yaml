@@ -1,0 +1,374 @@
+# Video Oxford Word Skills Basic · Unit 65 — I can make suggestions (sách in tr. 161, Answer key tr. 220).
+# Unit thường (đợt 44), một trang: hỏi ý kiến (What shall we do…? · Where shall we go…?), gợi ý (Shall we…? · Maybe we could… · What
+# about going…? · Let's…), đồng ý (Yes, good idea! · Let's do that. · OK, fine.) và từ chối khéo hoặc gợi ý khác (I'm not sure (about
+# that). · Well, I'd prefer to… · Perhaps we could…), ba bài. Thêm: bảng ngữ pháp gợi ý (shall we / let's + động từ nguyên mẫu, what
+# about + -ing, could + động từ) — chỗ người Việt hay sai, đóng vai lên kế hoạch chuyến đi của lớp, vấn đề và gợi ý (bốn tình huống),
+# đến lượt bạn, ôn lỗi hay gặp, Part 1
+# "Weekends" (Tom, rồi đến lượt bạn), gợi ý trong Part 3 (Perhaps the government could…). Khuôn: file 09 mục 5.2. Không `wait` /
+# `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–3 theo Answer key tr. 220 (bài 1: nhãn a–g theo thứ tự in trong sách, đáp án là số thứ tự, rồi đọc lại hội thoại
+# trên hình trong sách; bài 3: mỗi lượt lời một dòng 1b, 1c…).
+# Hình trong sách: sơ đồ hỏi – gợi ý – đồng ý / từ chối (hai cảnh), Glossary và Spotlight Saying no, hội thoại bài 1 (khung theo dòng,
+# đọc theo thứ tự đúng) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom làm thêm ở quán cà phê, ở chung căn hộ với hai bạn; Emma dạy ở TP. Hồ
+# Chí Minh. Mới: lớp của Emma đi chơi một ngày — Tom gợi ý Cần Giờ (biển, rừng ngập mặn), Emma ngại xa, cuối cùng chọn đi thuyền trên
+# sông Sài Gòn rồi ăn trưa; cuối tuần Tom thường ngủ muộn, chiều đi cà phê với bạn, nhóm bạn hay để Khoa quyết định.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U65-suggestions.yaml
+id: U65-suggestions
+activity: U65-words
+title: "Unit 65 · Suggestions"
+subtitle: "I can make suggestions"
+title_vi: "Gợi ý: What shall we do…? · Shall we…? · Maybe we could… · What about going…? · Let's… · Yes, good idea! · Let's do that. · I'm not sure (about that). · Well, I'd prefer to… · perhaps · suggestion"
+tag: "SOCIAL ENGLISH · UNIT 65"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 65: suggestions. Today: how to ask for a suggestion, make one, and say yes, or no, politely."
+        say: "Welcome to Unit sixty-five: suggestions. Today: how to ask for a suggestion, make one, and say yes, or no, politely."
+        vi: "Unit 65: hỏi ý kiến, đưa ra gợi ý, đồng ý hay từ chối khéo."
+      - tom: "In part three of the IELTS speaking test, you often make suggestions. No countdown: pause the video whenever you want to answer."
+        say: "In part three of the eye-elts speaking test, you often make suggestions. No countdown: pause the video whenever you want to answer."
+        vi: "Part 3 bài thi Nói hay cần đưa ra gợi ý; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "Hỏi và gợi ý"
+    heading: "Ask for a suggestion · Make a suggestion"
+    heading_vi: "tr. 161 — What shall we do…? · Shall we…? · Maybe we could… · What about going…? · Let's…"
+    image: {pdf: course-book, page: 162, clip: [22, 68, 486, 163]}
+    items:
+      - {box: [168, 77, 356, 104]}
+      - {box: [140, 132.5, 300, 145.5]}
+      - {box: [140, 145.5, 300, 158]}
+      - {box: [307, 132.5, 477, 145.5]}
+      - {box: [307, 145.5, 477, 158]}
+    lines:
+      - {emma: "Look at page one hundred and sixty-one. To ask for a suggestion: what shall we do this weekend? Or: where shall we go this weekend?", focus: 0, vi: "What shall we do…?: mình làm gì đây?"}
+      - {tom: "To make a suggestion: shall we go to the beach?", focus: 1, vi: "Shall we…?: mình … nhé?"}
+      - {emma: "Maybe we could go out for a meal.", focus: 2, vi: "Maybe we could…: hay là mình…"}
+      - {tom: "What about going to an exhibition? What about, and the i n g form.", say: "What about going to an exhibition? What about, and the eye en jee form.", focus: 3, vi: "What about + V-ing…?: … thì sao?"}
+      - {emma: "Let's go out for a drink. Let's is: let us.", focus: 4, vi: "Let's…: mình … đi"}
+
+  - kind: figure
+    chapter: "Đồng ý hay từ chối khéo"
+    heading: "Say 'yes' · Say 'no', or make another suggestion"
+    heading_vi: "tr. 161 — Yes, good idea! · Let's do that. · OK, fine. · I'm not sure (about that). · Well, I'd prefer to… · perhaps we could…"
+    image: {pdf: course-book, page: 162, clip: [22, 160, 486, 242]}
+    items:
+      - {box: [29, 197.5, 236, 209.5]}
+      - {box: [29, 209.5, 236, 220]}
+      - {box: [29, 220, 236, 231]}
+      - {box: [250, 199.5, 478, 211.2]}
+      - {box: [250, 211.2, 478, 223]}
+      - {box: [250, 223, 478, 235]}
+    lines:
+      - {tom: "To say yes: yes, that's a good idea! Or: great idea!", focus: 0, vi: "good / great idea: ý hay"}
+      - {emma: "Yeah, let's do that.", focus: 1}
+      - {tom: "OK, fine.", focus: 2}
+      - {emma: "To say no: I'm not sure about that.", focus: 3, vi: "I'm not sure (about that).: mình không chắc lắm."}
+      - {tom: "Well, I'd prefer to stay at home.", focus: 4, vi: "I'd prefer to…: mình thích … hơn"}
+      - {emma: "Or make another suggestion: hmm, or perhaps we could go to the mountains.", focus: 5, vi: "perhaps = maybe: có lẽ"}
+
+  - kind: figure
+    chapter: "Glossary · Spotlight"
+    heading: "Glossary · Spotlight: Saying no"
+    heading_vi: "tr. 161 — nói thẳng no với một gợi ý là không lịch sự: nói I'm not sure, hoặc gợi ý cái khác"
+    image: {pdf: course-book, page: 162, clip: [255, 244, 486, 400]}
+    items:
+      - {box: [259, 268, 481, 290]}
+      - {box: [259, 291.5, 481, 304]}
+      - {box: [259, 304, 481, 316.5]}
+      - {box: [259, 347.5, 481, 384]}
+      - {box: [259, 384, 481, 397]}
+    lines:
+      - {tom: "Look at the glossary. A suggestion: an idea that someone gives you to think about.", focus: 0, vi: "suggestion: lời gợi ý"}
+      - {emma: "Maybe and perhaps mean: possibly.", focus: 1, vi: "maybe / perhaps: có lẽ"}
+      - {tom: "What about…? means: what do you think about…?", focus: 2}
+      - {emma: "Look at the spotlight. It isn't very polite to say no to a suggestion in English. It's more polite to say: I'm not sure. Or make another suggestion.", focus: 3, vi: "Không nói thẳng no: nói I'm not sure hoặc gợi ý khác."}
+      - {tom: "Shall we go out? Well, I'd prefer to stay in.", focus: 4, vi: "stay in: ở nhà"}
+
+  - kind: blanks
+    chapter: "Bài 1: sắp xếp hội thoại"
+    heading: "Exercise 1 · Put the dialogue in order"
+    heading_vi: "Nhãn a–g theo thứ tự in trong sách; viết số thứ tự 1–7 (câu 1 cho sẵn) (Answer key tr. 220)"
+    items:
+      - {n: a, q: "I'd prefer to get them at the station.  →  ___", answer: "7"}
+      - {n: b, q: "The weather's nice, so  →  ___", answer: "2"}
+      - {n: c, q: "Yes, good idea.  →  ___", answer: "4"}
+      - {n: d, q: "What shall we do this weekend?  →  ___", answer: "1"}
+      - {n: e, q: "Maybe we could take the train.  →  ___", answer: "5"}
+      - {n: f, q: "Fine. Shall we get the tickets online?  →  ___", answer: "6"}
+      - {n: g, q: "what about going to the beach?  →  ___", answer: "3"}
+    lines:
+      - emma: "Exercise 1. Put the dialogue in order. Number one is: what shall we do this weekend? Pause the video and try."
+        say: "Exercise one. Put the dialogue in order. Number one is: what shall we do this weekend? Pause the video and try."
+        vi: "Bài 1: sắp xếp hội thoại."
+      - {tom: "d is one, b is two, g is three, and c is four.", say: "dee is one, bee is two, jee is three, and see is four.", reveal: [d, b, g, c], focus: 2}
+      - {tom: "e is five, f is six, and a is seven.", say: "ee is five, ef is six, and eigh is seven.", reveal: [e, f, a], focus: 0}
+
+  - kind: figure
+    heading: "Exercise 1 · The dialogue in order"
+    heading_vi: "Đọc lại hội thoại theo thứ tự đúng — khung đỏ đi theo từng câu"
+    image: {pdf: course-book, page: 162, clip: [24, 250, 245, 390]}
+    items:
+      - {box: [44, 279.5, 240, 292.5]}
+      - {box: [44, 295.5, 240, 308]}
+      - {box: [44, 311.5, 240, 324]}
+      - {box: [44, 326.5, 240, 339]}
+      - {box: [44, 343, 240, 356]}
+      - {box: [44, 358.5, 240, 371.5]}
+      - {box: [44, 374.5, 240, 387.5]}
+    lines:
+      - {emma: "Let's read the dialogue in order. What shall we do this weekend?", focus: 3}
+      - {tom: "The weather's nice, so…", focus: 1}
+      - {tom: "…what about going to the beach?", focus: 6}
+      - {emma: "Yes, good idea.", focus: 2}
+      - {tom: "Maybe we could take the train.", focus: 4}
+      - {emma: "Fine. Shall we get the tickets online?", focus: 5}
+      - {tom: "I'd prefer to get them at the station.", focus: 0}
+
+  - kind: blanks
+    chapter: "Bài 2: sửa lỗi"
+    heading: "Exercise 2 · Correct the mistakes"
+    heading_vi: "Ví dụ: We could to have a party this weekend. → We could have a party this weekend. (Answer key tr. 220)"
+    items:
+      - {n: 1, q: "What do we do this evening?  →  ___", answer: "What shall we do this evening?"}
+      - {n: 2, q: "Do you have a suggest?  →  ___", answer: "Do you have a suggestion?"}
+      - {n: 3, q: "What about go to see a film?  →  ___", answer: "What about going to see a film?"}
+      - {n: 4, q: "I'd prefer go by train.  →  ___", answer: "I'd prefer to go by train."}
+      - {n: 5, q: "Yes, that a good idea.  →  ___", answer: "Yes, that's a good idea."}
+    lines:
+      - emma: "Exercise 2. Correct the mistakes. The example is: we could to have a party. No: we could have a party this weekend. Pause the video and try."
+        say: "Exercise two. Correct the mistakes. The example is: we could to have a party. No: we could have a party this weekend. Pause the video and try."
+        vi: "Bài 2: sửa lỗi."
+      - {tom: "One. What shall we do this evening? Two. Do you have a suggestion? Suggest is the verb; suggestion is the noun.", reveal: [1, 2], focus: 1, vi: "suggest (động từ) · suggestion (danh từ)"}
+      - {tom: "Three. What about going to see a film? Four. I'd prefer to go by train. Five. Yes, that's a good idea.", reveal: [3, 4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Bài 3: thêm từ còn thiếu"
+    heading: "Exercise 3 · Write in a word where there is a /"
+    heading_vi: "Ví dụ: What / we do / evening? → What shall we do this evening? — mỗi lượt lời một dòng (Answer key tr. 220)"
+    items:
+      - {n: "1b", q: "B: What / going / the theatre?  →  ___", answer: "What about going to the theatre?"}
+      - {n: "1c", q: "A: I'm / sure / that  →  ___", answer: "I'm not sure about that."}
+      - {n: "2a", q: "A: What / we / on Saturday?  →  ___", answer: "What shall we do on Saturday?"}
+      - {n: "2b", q: "B: Perhaps we / go out for a meal  →  ___", answer: "Perhaps we could go out for a meal."}
+      - {n: "2c", q: "A: OK, let's / that  →  ___", answer: "OK, let's do that."}
+      - {n: "3a", q: "A: Where / we go / afternoon?  →  ___", answer: "Where shall we go this afternoon?"}
+      - {n: "3b", q: "B: / 's go to an exhibition.  →  ___", answer: "Let's go to an exhibition."}
+      - {n: "3c", q: "A: Yeah / 's a good /  →  ___", answer: "Yeah, that's a good idea."}
+    lines:
+      - emma: "Exercise 3. Write in a word where there is a line. The example is: what shall we do this evening? Pause the video and try."
+        say: "Exercise three. Write in a word where there is a line. The example is: what shall we do this evening? Pause the video and try."
+        vi: "Bài 3: điền từ vào chỗ có dấu /."
+      - {tom: "Dialogue one. What shall we do this evening? What about going to the theatre? I'm not sure about that.", reveal: ["1b", "1c"], focus: 1}
+      - {tom: "Dialogue two. What shall we do on Saturday? Perhaps we could go out for a meal. OK, let's do that.", reveal: ["2a", "2b", "2c"], focus: 4}
+      - {tom: "Dialogue three. Where shall we go this afternoon? Let's go to an exhibition. Yeah, that's a good idea.", reveal: ["3a", "3b", "3c"], focus: 7}
+
+  - kind: bullets
+    chapter: "Ngữ pháp của lời gợi ý"
+    heading: "Suggestions: the grammar"
+    heading_vi: "Thêm ngoài sách — mỗi mẫu đi với một dạng động từ"
+    items:
+      - {en: "Shall we + verb? · Let's + verb · Maybe / Perhaps we could + verb", vi: "động từ nguyên mẫu, không có to"}
+      - {en: "What about + verb-ing? · How about + verb-ing?", vi: "động từ thêm -ing"}
+      - {en: "I'd prefer to + verb", vi: "có to"}
+      - {en: "Shall we go? · Let's go. · We could go. · What about going? · I'd prefer to go.", vi: "cùng một động từ go"}
+    lines:
+      - {emma: "Each pattern has its own verb form. Shall we, let's, and maybe we could: then the verb, with no to.", focus: 0}
+      - {tom: "What about, or how about: then the i n g form. What about going? How about eating out?", say: "What about, or how about: then the eye en jee form. What about going? How about eating out?", focus: 1, vi: "eat out: đi ăn ngoài"}
+      - {emma: "I'd prefer: then to, and the verb. I'd prefer to stay in.", focus: 2}
+      - {tom: "So, with the verb go: shall we go? Let's go. We could go. What about going? I'd prefer to go.", focus: 3}
+
+  - kind: qa
+    chapter: "Đóng vai: lên kế hoạch"
+    heading: "Role play · Planning a class trip"
+    heading_vi: "Emma và Tom bàn chuyến đi một ngày của lớp — tạm dừng sau mỗi lượt, tự trả lời trước rồi nghe"
+    items:
+      - q: "Tom, where shall we go for our class trip?"
+        a: "What about going to Can Gio? There's a beach, and a mangrove forest."
+        ask: emma
+        by: tom
+        phrases: ["What about going to…?"]
+      - q: "Hmm, I'm not sure about that. It's quite far."
+        a: "OK. Maybe we could take a boat trip on the Saigon River?"
+        ask: emma
+        by: tom
+        phrases: ["Maybe we could…?"]
+      - q: "Yes, great idea! Shall we have lunch on the boat?"
+        a: "Well, I'd prefer to eat at a restaurant by the river. It's cheaper."
+        ask: emma
+        by: tom
+        phrases: ["Well, I'd prefer to…"]
+      - q: "OK, fine. Let's do that."
+        a: "Great! Shall I find a restaurant?"
+        ask: emma
+        by: tom
+        phrases: ["Shall I…?"]
+    lines:
+      - {emma: "Now a role play. Our class is planning a day out. Tom, where shall we go for our class trip?", focus: 0}
+      - {tom: "What about going to Can Gio? There's a beach, and a mangrove forest.", say: "What about going to Kun Yo? There's a beach, and a mangrove forest.", reveal: 0, vi: "Đi Cần Giờ thì sao? Có biển và rừng ngập mặn."}
+      - {emma: "Hmm, I'm not sure about that. It's quite far.", focus: 1}
+      - {tom: "OK. Maybe we could take a boat trip on the Saigon River?", reveal: 1, vi: "Hay là đi thuyền trên sông Sài Gòn?"}
+      - {emma: "Yes, great idea! Shall we have lunch on the boat?", focus: 2}
+      - {tom: "Well, I'd prefer to eat at a restaurant by the river. It's cheaper.", reveal: 2, vi: "Em thích ăn ở nhà hàng ven sông hơn — rẻ hơn."}
+      - {emma: "OK, fine. Let's do that.", focus: 3}
+      - {tom: "Great! Shall I find a restaurant?", reveal: 3, vi: "Hay quá! Để em tìm nhà hàng nhé?"}
+
+  - kind: qa
+    chapter: "Vấn đề và gợi ý"
+    heading: "What's the problem? · Make a suggestion"
+    heading_vi: "Nghe vấn đề, tạm dừng video và gợi ý; rồi nghe câu gợi ý mẫu"
+    items:
+      - q: "It's raining, and we wanted to go to the park."
+        a: "Shall we go to the cinema instead?"
+        ask: emma
+        by: tom
+        phrases: ["Shall we … instead?"]
+      - q: "I'm hungry, but the canteen is closed."
+        a: "Let's get a banh mi from the shop over the road."
+        ask: tom
+        by: emma
+        phrases: ["Let's get…"]
+      - q: "My cousin is visiting Ho Chi Minh City for just one day."
+        a: "What about taking her to Ben Thanh Market? Or maybe you could go on a boat trip."
+        ask: emma
+        by: tom
+        phrases: ["What about taking her to…?", "Or maybe you could…"]
+      - q: "We've got an exam on Monday."
+        a: "Perhaps we could study together on Sunday afternoon?"
+        ask: tom
+        by: emma
+        phrases: ["Perhaps we could…?"]
+    lines:
+      - {emma: "Now, what's the problem? Pause the video and make a suggestion. It's raining, and we wanted to go to the park.", focus: 0}
+      - {tom: "Shall we go to the cinema instead?", reveal: 0, vi: "instead: thay vào đó"}
+      - {tom: "I'm hungry, but the canteen is closed.", focus: 1}
+      - {emma: "Let's get a banh mi from the shop over the road.", say: "Let's get a bun mee from the shop over the road.", reveal: 1, vi: "Mình mua bánh mì ở cửa hàng bên kia đường đi."}
+      - {emma: "My cousin is visiting Ho Chi Minh City for just one day.", say: "My cousin is visiting Ho Chee Min City for just one day.", focus: 2}
+      - {tom: "What about taking her to Ben Thanh Market? Or maybe you could go on a boat trip.", say: "What about taking her to Ben Tan Market? Or maybe you could go on a boat trip.", reveal: 2, vi: "Đưa chị ấy đi chợ Bến Thành? Hoặc đi thuyền."}
+      - {tom: "We've got an exam on Monday.", focus: 3}
+      - {emma: "Perhaps we could study together on Sunday afternoon?", reveal: 3, vi: "Hay là chiều Chủ nhật mình học cùng nhau?"}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Suggest, agree, or say no politely"
+    heading_vi: "Tạm dừng video sau mỗi tình huống và nói"
+    items:
+      - {q: "Your friend says: what shall we do this evening? Make a suggestion.", hint: "Shall we…? · What about going…? · Maybe we could…"}
+      - {q: "Your friend says: let's go to the beach on Sunday. Say yes.", hint: "Yes, good idea! · Yeah, let's do that."}
+      - {q: "Your friend says: shall we go to a karaoke bar? Say no politely.", hint: "I'm not sure about that. · Well, I'd prefer to…"}
+      - {q: "Your flatmates can't decide where to eat. Suggest two places.", hint: "What about…? Or perhaps we could…"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each situation, and speak.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và nói."}
+      - {emma: "Your friend says: what shall we do this evening? Make a suggestion.", focus: 0, pause: 0.5}
+      - {emma: "Your friend says: let's go to the beach on Sunday. Say yes.", focus: 1, pause: 0.5}
+      - {emma: "Your friend says: shall we go to a karaoke bar? Say no politely.", focus: 2, pause: 0.5}
+      - {emma: "Your flatmates can't decide where to eat. Suggest two places.", focus: 3, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc khi gợi ý — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Let's to go to the cinema.  →  ___", answer: "Let's go to the cinema."}
+      - {n: 2, q: "What about go swimming?  →  ___", answer: "What about going swimming?"}
+      - {n: 3, q: "Shall we going out tonight?  →  ___", answer: "Shall we go out tonight?"}
+      - {n: 4, q: "Maybe we could to take a taxi.  →  ___", answer: "Maybe we could take a taxi."}
+      - {n: 5, q: "I prefer stay at home.  →  ___", answer: "I'd prefer to stay at home."}
+      - {n: 6, q: "(to a friend's suggestion) No.  →  ___", answer: "I'm not sure about that."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. Let's go to the cinema, with no to. Two. What about going swimming?", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Shall we go out tonight? Four. Maybe we could take a taxi.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. I'd prefer to stay at home. Six. Just no isn't very polite. Say: I'm not sure about that, or make another suggestion.", reveal: [5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Luyện nói: Part 1"
+    heading: "IELTS Part 1 · Weekends"
+    heading_vi: "Tom trả lời — tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "What do you usually do at the weekend?"
+        a: "I usually get up late on Saturday. Then in the afternoon, I go out for a coffee with my friends."
+        ask: emma
+        by: tom
+        phrases: ["I usually…", "Then in the afternoon,…"]
+      - q: "When you go out with friends, who decides what to do?"
+        a: "Usually my friend Khoa. He always has good suggestions, so we say: OK, let's do that!"
+        ask: emma
+        by: tom
+        phrases: ["Usually…", "He always has good suggestions,…"]
+      - q: "Do you prefer to stay in or go out at the weekend?"
+        a: "I prefer to go out. I stay in all week to study, so at the weekend I want to see my friends."
+        ask: emma
+        by: tom
+        phrases: ["I prefer to…", "so at the weekend I want to…"]
+    lines:
+      - {emma: "Now some questions like part one of the IELTS speaking test. The topic is weekends. Tom, what do you usually do at the weekend?", say: "Now some questions like part one of the eye-elts speaking test. The topic is weekends. Tom, what do you usually do at the weekend?", focus: 0, vi: "Câu hỏi kiểu Part 1: chủ đề cuối tuần."}
+      - {tom: "I usually get up late on Saturday. Then in the afternoon, I go out for a coffee with my friends.", reveal: 0, vi: "Thứ Bảy dậy muộn; chiều đi cà phê với bạn."}
+      - {emma: "When you go out with friends, who decides what to do?", focus: 1}
+      - {tom: "Usually my friend Khoa. He always has good suggestions, so we say: OK, let's do that!", say: "Usually my friend Kwah. He always has good suggestions, so we say: OK, let's do that!", reveal: 1, vi: "Thường là Khoa: Khoa luôn có ý hay."}
+      - {emma: "Do you prefer to stay in or go out at the weekend?", focus: 2}
+      - {tom: "I prefer to go out. I stay in all week to study, so at the weekend I want to see my friends.", reveal: 2, vi: "Thích ra ngoài: cả tuần ở nhà học rồi."}
+
+  - kind: qa
+    chapter: "Gợi ý trong Part 3"
+    heading: "IELTS Part 3 · Making suggestions about society"
+    heading_vi: "Câu hỏi kiểu Part 3: trả lời bằng perhaps / maybe … could — Emma hỏi, Tom trả lời"
+    items:
+      - q: "How could cities give young people more things to do at the weekend?"
+        a: "Perhaps they could build more sports centres. And maybe museums could be free for students."
+        ask: emma
+        by: tom
+        phrases: ["Perhaps they could…", "And maybe … could…"]
+      - q: "What could families do together at the weekend?"
+        a: "They could go for a walk in the park, or cook a meal together. Maybe they could also turn off their phones!"
+        ask: emma
+        by: tom
+        phrases: ["They could…, or…", "Maybe they could also…"]
+    lines:
+      - {emma: "In part three, you often make suggestions about society. How could cities give young people more things to do at the weekend?", focus: 0}
+      - {tom: "Perhaps they could build more sports centres. And maybe museums could be free for students.", reveal: 0, vi: "Có lẽ nên xây thêm trung tâm thể thao; bảo tàng miễn phí cho sinh viên."}
+      - {emma: "What could families do together at the weekend?", focus: 1}
+      - {tom: "They could go for a walk in the park, or cook a meal together. Maybe they could also turn off their phones!", reveal: 1, vi: "Đi dạo công viên, nấu ăn cùng nhau; có lẽ tắt điện thoại nữa!"}
+
+  - kind: practice
+    chapter: "Luyện nói: đến lượt bạn"
+    heading: "Your turn · Part 1 and Part 3"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời bằng hai, ba câu"
+    items:
+      - {q: "What do you usually do at the weekend?", hint: "I usually … · On Sunday, I …"}
+      - {q: "Do you prefer to stay in or go out at the weekend? Why?", hint: "I prefer to … because …"}
+      - {q: "What could your city do to help tourists?", hint: "Perhaps it could … · Maybe there could be more …"}
+      - {q: "What could young people do to meet new friends?", hint: "They could join a club … · Perhaps they could …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "What do you usually do at the weekend?", focus: 0, pause: 0.5}
+      - {emma: "Do you prefer to stay in or go out at the weekend? Why?", focus: 1, pause: 0.5}
+      - {emma: "What could your city do to help tourists?", focus: 2, pause: 0.5}
+      - {emma: "What could young people do to meet new friends?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che đáp án, tự gợi ý ba việc làm cuối tuần này"
+    items:
+      - {en: "What shall we do…? · Where shall we go…? · Do you have a suggestion?", vi: "hỏi ý kiến"}
+      - {en: "Shall we…? · Maybe / Perhaps we could… · What about going…? · Let's…", vi: "gợi ý"}
+      - {en: "Yes, good idea! · Yeah, let's do that. · OK, fine.", vi: "đồng ý"}
+      - {en: "I'm not sure (about that). · Well, I'd prefer to… · Or perhaps we could…", vi: "từ chối khéo, gợi ý khác"}
+      - {en: "Next: Unit 66 · Offers", vi: "Tiếp theo: Unit 66 · Mời, nhận lời, từ chối"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "What shall we do? Where shall we go? Do you have a suggestion?", focus: 0}
+      - {tom: "Shall we? Maybe we could. What about going? Let's.", focus: 1}
+      - {emma: "To say yes: yes, good idea! Yeah, let's do that. OK, fine.", focus: 2}
+      - {tom: "To say no politely: I'm not sure about that. Well, I'd prefer to. Or perhaps we could.", focus: 3}
+      - {emma: "Next time, Unit 66: offers. See you then!", say: "Next time, Unit sixty-six: offers. See you then!", focus: 4}
