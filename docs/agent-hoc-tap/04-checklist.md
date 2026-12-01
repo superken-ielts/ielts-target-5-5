@@ -569,6 +569,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Không khoảng lặng từ 3 giây: câu cuối cảnh tự trả lời `pause` 1,0. Đo bản dựng: bài giảng dài nhất 2,36–2,48 giây, nghe – viết 2,02–2,08 giây.
   - Word list Unit 60–69 (225 mục) thêm vào `work/wordlist.json` (nay 2084 mục); OCR sót *disagree*, thêm tay; bốn mục in số bản thảo cũ (file 09 mục 3.3); video nghe – viết đủ mọi mục ("chưa hiện: 0").
   - Test: unit khó U60, U62, U63, U66, U69; e2e: thẻ sách 138 video, Unit 1–69 mỗi unit hai nút.
+- [x] **P2-80** **Thẻ từ vựng kiểu Anki cho mỗi module trong tab Sách: Học ngẫu nhiên và Xem tất cả** (đợt 45), theo yêu cầu người học: "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống như anki". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.10.
+  - Thẻ lấy từ kịch bản video: lệnh mới `python -m lesson_video vocab <sách>` ghi `lessons/vocab.json` (cảnh `dictation` phần 1 "Từ trong sách" và phần 2 "Từ thêm", cảnh `words` cuối video Giai đoạn 0); `build` và `prune` tự ghi lại; `web/build.py` nhúng vào trang. Oxford Word Skills Basic: 3254 thẻ, 69 unit (10 module, 227–445 từ một module); English Unlimited A2: 101 thẻ (hai chặng).
+  - Mỗi module có thẻ hiện thanh "Từ vựng · N từ" (số mới / đang học / đến hạn) với hai nút: **Học ngẫu nhiên** (thẻ đến hạn + tối đa 20 từ mới mỗi ngày, trộn ngẫu nhiên; lật thẻ, chấm Lại / Khó / Được / Dễ, nút ghi khoảng ôn kế tiếp) và **Xem tất cả** (danh sách theo unit, trạng thái từng thẻ, ẩn nghĩa để tự kiểm tra, học tất cả trộn ngẫu nhiên). Có 🔊 đọc từ và câu ví dụ, phím tắt cách / Enter, 1–4.
+  - Lịch ôn như Anki mặc định: bước học 1 và 10 phút, tốt nghiệp 1 ngày (Dễ 4 ngày); hệ số dễ ban đầu 250 % — Khó: khoảng × 1,2, hệ số −15 điểm %; Được: khoảng × hệ số; Dễ: khoảng × hệ số × 1,3, hệ số +15 điểm %; quên: học lại 10 phút, hệ số −20 điểm % (thấp nhất 130 %), khoảng ôn về 1 ngày. Trạng thái từng thẻ lưu trong tiến độ sách (`vocab`); trên máy chủ mỗi module một tài liệu `students/<slug>/books/<id>/vocab/<module>` (mỗi tài liệu `db` tối đa 256 KiB, cả bộ Oxford học hết khoảng 440 KB), hợp nhất theo `t` từng thẻ, chỉ ghi tài liệu đổi.
+  - Test: `vocab` gom thẻ đúng (bỏ trùng, bỏ phần 3 câu giao tiếp), file đã commit khớp kịch bản; node: lịch ôn, đến hạn, bộ thẻ module, lượt học, hợp nhất; e2e: 10 thanh Oxford, Social English 426 từ, chấm thẻ lưu vào tiến độ, xem tất cả 426 dòng, ẩn nghĩa; với `db` giả: tiến độ sách không chứa thẻ, chấm một thẻ chỉ ghi tài liệu của module đó, mở lại tab Sách trong 5 phút không đọc lại.
 
 ### Cổng G2
 
@@ -587,6 +592,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
 - [ ] **P3-02** Bảng script trong phiên: tô câu đang phát, chạm để tua, chế độ chép chính tả (ẩn chữ, gõ, so khác), shadowing (lặp câu N lần, có khoảng nghỉ).
 - [ ] **P3-03** Chữa Writing v2: band descriptors công khai + bộ bài mẫu có điểm để hiệu chỉnh, JSON có lỗi kèm vị trí → đề xuất đưa vào sổ lỗi, đường xu hướng; script đo chênh lệch trên 10 bài mẫu.
 - [ ] **P3-04** Thẻ từ FSRS (ts-fsrs vendor): thêm từ từ block 15′ (cụm từ + câu ví dụ tự đặt), hàng ôn đến hạn trong Hôm nay, đồng bộ ở tài liệu riêng có đo cỡ, xuất CSV cho Anki.
+  - *Đợt 45:* đã có thẻ từ của sách theo module, lịch ôn kiểu Anki (SM-2) trong tab Sách, đồng bộ mỗi module một tài liệu riêng (P2-80). Còn: FSRS, thêm từ tự đặt, hàng ôn trong Hôm nay, xuất CSV.
 - [ ] **P3-05** Bản tự host thành PWA: manifest, service worker giữ vỏ app, cài ra màn hình chính; hướng dẫn iOS; cân nhắc OPFS.
 - [ ] **P3-06** Backend FastAPI (tự host): `/grade/writing`, `/speaking/assess`; key chỉ ở server; token đơn giản cho từng học viên; CORS, giới hạn tần suất; hướng dẫn triển khai.
 - [ ] **P3-07** Speaking: ghi âm ở bản tự host → Azure Pronunciation Assessment (đọc theo câu mẫu và nói tự do) + nhận xét LLM; artifact hiện "chỉ có ở bản tự host".

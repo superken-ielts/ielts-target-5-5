@@ -146,6 +146,9 @@ const BookCore = (() => {
       const x = (a.sessions || {})[id], y = (b.sessions || {})[id];
       out.sessions[id] = !x ? y : !y ? x : ((y.t || 0) > (x.t || 0) ? y : x);
     });
+    // thẻ từ vựng (đợt 45): từng thẻ, bản ghi mới hơn thắng
+    const vocab = mergeVocab(a.vocab, b.vocab);
+    if(Object.keys(vocab).length) out.vocab = vocab;
     return out;
   }
 
@@ -287,7 +290,210 @@ const BookCore = (() => {
     return Math.floor(s / 3600) + ":" + String(Math.floor(s % 3600 / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
   }
 
+  /* ---------- Thẻ từ vựng kiểu Anki (đợt 45) ----------
+     BOOKS[id].vocab = {U64: [[tiếng Anh, nghĩa, câu ví dụ, từ loại, loại "b"|"x"], …]} (lessons/vocab.json do
+     `python -m lesson_video vocab` sinh từ video nghe – viết và cảnh words). Mỗi section (module) là một bộ thẻ.
+     Trạng thái ôn nằm trong tiến độ sách: progress.vocab[mã thẻ] = {q, due, ivl, ease, step, reps, lapses, f, t}
+       q "learn" | "review" | "relearn" (chưa có bản ghi = thẻ mới) · due mốc ms tới hạn · ivl khoảng ôn (ngày)
+       ease hệ số ‰ (2500 = 250 %) · step bước học · f ngày học lần đầu (giới hạn từ mới mỗi ngày) · t mốc ghi.
+     Lịch theo mặc định của Anki: bước học 1 rồi 10 phút, tốt nghiệp 1 ngày, Dễ 4 ngày, hệ số 250 %, Khó ×1,2 và −15 %,
+     Dễ ×1,3 và +15 %, quên −20 % (tối thiểu 130 %), học lại 10 phút rồi 1 ngày; 20 từ mới mỗi ngày mỗi bộ. */
+  const SRS = {steps: [1, 10], relearn: [10], gradIvl: 1, easyIvl: 4, ease: 2500, minEase: 1300,
+               easyBonus: 1.3, hardFactor: 1.2, maxIvl: 36500, newPerDay: 20, learnAhead: 20};
+  const MIN = 60000, DAY = 86400000;
+
+  function vocabKey(text){ return String(text).replace(/\s+/g, " ").trim().toLowerCase(); }
+  function cardId(itemId, en){ return itemId + ":" + vocabKey(en); }
+
+  /* Bộ thẻ của một section: các unit theo thứ tự sách; thẻ trùng cả chữ lẫn nghĩa với thẻ đứng trước thì bỏ. */
+  function vocabDeck(entry, sectionId){
+    const book = entry && entry.book, vocab = (entry && entry.vocab) || {};
+    const sec = book && (book.sections || []).find(s => s.id === sectionId);
+    if(!sec) return [];
+    const out = [], seen = new Set();
+    sec.items.forEach(it => (vocab[it.id] || []).forEach(r => {
+      const en = r[0], vi = r[1];
+      const k = vocabKey(en) + "|" + vocabKey(vi);
+      if(!en || !vi || seen.has(k)) return;
+      seen.add(k);
+      out.push({id: cardId(it.id, en), item: it.id, no: it.no, unit: it.title || it.id,
+                en, vi, ex: r[2] || "", pos: r[3] || "", kind: r[4] || "b"});
+    }));
+    return out;
+  }
+
+  function dayOf(ms){
+    const d = new Date(ms);
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+
+  /* Trả lời một thẻ: grade 1 Lại, 2 Khó, 3 Được, 4 Dễ → trạng thái mới (không sửa bản cũ). */
+  function srsAnswer(st, grade, now, cfg){
+    const c = Object.assign({}, SRS, cfg || {});
+    const prev = Object.assign({q: "new", ivl: 0, ease: c.ease, step: 0, reps: 0, lapses: 0}, st || {});
+    const s = Object.assign({}, prev, {reps: prev.reps + 1, t: now, f: prev.f || dayOf(now)});
+    const toStep = (i, minutes) => Object.assign(s, {step: i, due: now + Math.round(minutes * MIN)});
+    const toReview = ivl => {
+      const d = Math.min(c.maxIvl, Math.max(1, Math.round(ivl)));
+      return Object.assign(s, {q: "review", step: 0, ivl: d, due: now + d * DAY});
+    };
+    if(prev.q !== "review"){                     // thẻ mới, đang học hoặc học lại sau khi quên
+      const relearn = prev.q === "relearn";
+      const steps = relearn ? c.relearn : c.steps;
+      if(prev.q === "new") s.q = "learn";
+      const i = prev.q === "new" ? 0 : Math.min(prev.step, steps.length - 1);
+      if(grade <= 1) return toStep(0, steps[0]);
+      if(grade === 2) return toStep(i, i === 0 ? (steps.length > 1 ? (steps[0] + steps[1]) / 2 : steps[0] * 1.5) : steps[i]);
+      if(grade === 3) return i + 1 < steps.length ? toStep(i + 1, steps[i + 1]) : toReview(relearn ? prev.ivl : c.gradIvl);
+      return toReview(relearn ? prev.ivl + 1 : c.easyIvl);
+    }
+    const ivl = Math.max(1, prev.ivl);
+    if(grade <= 1){                              // quên: học lại, khoảng ôn về 1 ngày, hệ số −20 %
+      Object.assign(s, {q: "relearn", lapses: prev.lapses + 1, ease: Math.max(c.minEase, prev.ease - 200), ivl: 1});
+      return toStep(0, c.relearn[0]);
+    }
+    const hard = Math.max(ivl + 1, Math.round(ivl * c.hardFactor));
+    const good = Math.max(hard + 1, Math.round(ivl * prev.ease / 1000));
+    if(grade === 2){ s.ease = Math.max(c.minEase, prev.ease - 150); return toReview(hard); }
+    if(grade === 3) return toReview(good);
+    s.ease = prev.ease + 150;
+    return toReview(Math.max(good + 1, Math.round(ivl * prev.ease / 1000 * c.easyBonus)));
+  }
+
+  /* Đến hạn: thẻ ôn tính theo ngày (đến hạn trong hôm nay là ôn được), thẻ đang học tính theo phút. */
+  function srsDue(st, now){
+    if(!st || !st.q || st.q === "new") return false;
+    return st.q === "review" ? dayOf(st.due) <= dayOf(now) : st.due <= now;
+  }
+
+  /* "Học tất cả": thẻ ôn chưa tới hạn mà quên (Lại) thì tính như quên thật, nhớ thì giữ nguyên lịch cũ. */
+  function srsEarly(st, grade, now, cfg){
+    if(st && st.q === "review" && !srsDue(st, now) && grade > 1) return st;
+    return srsAnswer(st, grade, now, cfg);
+  }
+
+  /* Khoảng thời gian ngắn gọn cho nút và danh sách: "<1 ph", "10 ph", "3 giờ", "4 ngày", "2,5 tháng", "1,2 năm". */
+  function srsFmt(ms){
+    const dec = x => String(Math.round(x * 10) / 10).replace(".", ",");
+    const m = ms / MIN;
+    if(m < 1) return "<1 ph";
+    if(m < 60) return Math.round(m) + " ph";
+    if(m < 1440) return Math.round(m / 60) + " giờ";
+    const d = ms / DAY;
+    if(d < 30) return Math.round(d) + " ngày";
+    if(d < 365) return dec(d / 30) + " tháng";
+    return dec(d / 365) + " năm";
+  }
+
+  /* Khoảng ôn kế tiếp nếu bấm từng nút (như Anki ghi trên nút). */
+  function srsPreview(st, now, cfg){
+    return [1, 2, 3, 4].map(g => srsFmt(srsAnswer(st, g, now, cfg).due - now));
+  }
+
+  /* Trạng thái một thẻ trong danh sách. */
+  function srsStatus(st, now){
+    if(!st || !st.q || st.q === "new") return {k: "new", text: "mới"};
+    if(st.q !== "review") return {k: "learn", text: "đang học"};
+    if(srsDue(st, now)) return {k: "due", text: "đến hạn"};
+    return {k: "ok", text: "ôn sau " + srsFmt(st.due - now)};
+  }
+
+  /* Số liệu một bộ thẻ: còn bao nhiêu từ chưa học (fresh), được học mới hôm nay (newAvail, trừ số đã học lần đầu
+     hôm nay), đang học (learn), thẻ ôn đến hạn (dueRev), đã thuộc (review, mature: khoảng ôn từ 21 ngày như Anki). */
+  function srsStats(deck, states, now, newLimit){
+    const today = dayOf(now), lim = newLimit == null ? SRS.newPerDay : newLimit;
+    const r = {total: deck.length, fresh: 0, newToday: 0, learn: 0, dueRev: 0, review: 0, mature: 0, newAvail: 0};
+    deck.forEach(c => {
+      const s = states && states[c.id];
+      if(!s || !s.q || s.q === "new"){ r.fresh++; return; }
+      if(s.f === today) r.newToday++;
+      if(s.q === "review"){ r.review++; if(s.ivl >= 21) r.mature++; if(srsDue(s, now)) r.dueRev++; }
+      else r.learn++;
+    });
+    r.newAvail = Math.min(r.fresh, Math.max(0, lim - r.newToday));
+    return r;
+  }
+
+  function shuffle(arr, rand){
+    const a = arr.slice(), rnd = rand || Math.random;
+    for(let i = a.length - 1; i > 0; i--){ const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+    return a;
+  }
+
+  /* Một lượt "Học ngẫu nhiên": hàng chờ = thẻ ôn đến hạn + thẻ mới (giới hạn mỗi ngày), trộn ngẫu nhiên; thẻ đang học
+     nằm riêng theo giờ tới hạn. opts: newLimit, ignoreToday (học thêm từ mới quá giới hạn), reviews (false = chỉ từ mới),
+     rand. */
+  function srsSession(deck, states, now, opts){
+    const o = Object.assign({newLimit: SRS.newPerDay, ignoreToday: false, reviews: true, rand: Math.random}, opts || {});
+    const st = id => states && states[id];
+    const stats = srsStats(deck, states, now, o.ignoreToday ? Infinity : o.newLimit);
+    const fresh = shuffle(deck.filter(c => { const s = st(c.id); return !s || !s.q || s.q === "new"; }), o.rand)
+      .slice(0, Math.min(o.newLimit, o.ignoreToday ? Infinity : stats.newAvail)).map(c => c.id);
+    const rev = o.reviews ? deck.filter(c => { const s = st(c.id); return s && s.q === "review" && srsDue(s, now); }).map(c => c.id) : [];
+    const learn = deck.map(c => ({id: c.id, s: st(c.id)})).filter(x => x.s && (x.s.q === "learn" || x.s.q === "relearn"))
+      .map(x => ({id: x.id, due: x.s.due})).sort((a, b) => a.due - b.due);
+    return {queue: shuffle(rev.concat(fresh), o.rand), learn};
+  }
+
+  /* Thẻ tiếp theo của lượt: thẻ đang học đã tới giờ → hàng chờ → thẻ đang học tới giờ trong `aheadMin` phút nữa
+     (như "learn ahead" của Anki). Trả về {id, queue, learn} mới; id null là hết thẻ. */
+  function srsNext(queue, learn, now, aheadMin){
+    const L = (learn || []).slice().sort((a, b) => a.due - b.due), Q = (queue || []).slice();
+    const ahead = (aheadMin == null ? SRS.learnAhead : aheadMin) * MIN;
+    if(L.length && L[0].due <= now) return {id: L.shift().id, queue: Q, learn: L};
+    if(Q.length) return {id: Q.shift(), queue: Q, learn: L};
+    if(L.length && L[0].due <= now + ahead) return {id: L.shift().id, queue: Q, learn: L};
+    return {id: null, queue: Q, learn: L};
+  }
+
+  /* Ghi trạng thái một thẻ vào tiến độ sách (không sửa bản cũ). */
+  function setVocab(progress, id, state){
+    return Object.assign({}, progress, {vocab: Object.assign({}, progress && progress.vocab, {[id]: state})});
+  }
+
+  /* Hợp nhất trạng thái thẻ của hai máy: từng thẻ, bản ghi có t lớn hơn thắng. */
+  function mergeVocab(a, b){
+    const out = Object.assign({}, a || {});
+    Object.keys(b || {}).forEach(id => {
+      const x = out[id], y = b[id];
+      if(y && (!x || (y.t || 0) > (x.t || 0))) out[id] = y;
+    });
+    return out;
+  }
+
+  /* Trên máy chủ, thẻ từ không nằm trong tài liệu tiến độ sách mà mỗi section một tài liệu
+     students/<slug>/books/<id>/vocab/<section>: mỗi tài liệu db tối đa 256 KiB, cả bộ Oxford (~3200 thẻ, ~470 KB khi
+     học hết) để chung thì vượt trần và hỏng luôn đồng bộ phiên. Thẻ thuộc section chứa unit trong mã thẻ
+     "<unit>:<chữ>"; thẻ của unit không còn trong sách thì chỉ giữ trên máy này. */
+  function splitVocab(vocab, book){
+    const secOf = {}, out = {};
+    ((book && book.sections) || []).forEach(sec => (sec.items || []).forEach(it => { secOf[it.id] = sec.id; }));
+    Object.keys(vocab || {}).forEach(id => {
+      const sec = secOf[id.slice(0, id.indexOf(":"))];
+      if(sec) (out[sec] = out[sec] || {})[id] = vocab[id];
+    });
+    return out;
+  }
+  function vocabDoc(bookId, sec, cards){
+    return {schema: "book-vocab/1", bookId, sec, cards: cards || {}};
+  }
+  /* Tài liệu tiến độ sách gửi lên máy chủ: không có thẻ từ. */
+  function serverProgress(progress){
+    const out = Object.assign({}, progress);
+    delete out.vocab;
+    return out;
+  }
+  /* JSON với khóa xếp thứ tự, để so bản trên máy chủ với bản sắp ghi (chỉ ghi khi khác). */
+  function stableJSON(x){
+    if(Array.isArray(x)) return "[" + x.map(stableJSON).join(",") + "]";
+    if(x && typeof x === "object")
+      return "{" + Object.keys(x).sort().filter(k => x[k] !== undefined).map(k => JSON.stringify(k) + ":" + stableJSON(x[k])).join(",") + "}";
+    return JSON.stringify(x === undefined ? null : x);
+  }
+
   return {
+    SRS, vocabKey, cardId, vocabDeck, dayOf, srsAnswer, srsDue, srsEarly, srsFmt, srsPreview, srsStatus, srsStats, shuffle,
+    srsSession, srsNext, setVocab, mergeVocab, splitVocab, vocabDoc, serverProgress, stableJSON,
     emptyProgress, settingsOf, statusOf, focusOf, nextSession, itemSessions, itemCounts, entrySession, duration, counts, plannedWeek, projectFinishWeek,
     courseOf, groupCourses, levelText, paceOptions,
     canSkip, setSession, setSettings, mergeProgress, elapsedSec, activitiesOf, itemsOf,

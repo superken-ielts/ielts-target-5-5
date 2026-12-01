@@ -267,3 +267,171 @@ test("lộ trình N5 (GENKI I): mỗi hoạt động một phiên, trang và tra
     assert.ok(existsSync(new URL(l.file, GENKI)), l.file);
   }
 });
+
+/* ---------- thẻ từ vựng kiểu Anki (đợt 45) ---------- */
+const MIN = 60000, DAY = 86400000;
+const T0 = Date.UTC(2026, 11, 1, 9, 0, 0);   // 1/12/2026 9:00 (giờ máy chạy test)
+
+test("thẻ từ: lịch học như Anki — bước 1 rồi 10 phút, tốt nghiệp 1 ngày, Dễ 4 ngày", () => {
+  assert.deepEqual(C.srsPreview(undefined, T0), ["1 ph", "6 ph", "10 ph", "4 ngày"]);
+  const a = C.srsAnswer(undefined, 3, T0);                              // thẻ mới · Được → bước 2 (10 phút)
+  assert.deepEqual([a.q, a.step, a.due - T0, a.reps, a.ease, a.f], ["learn", 1, 10 * MIN, 1, 2500, C.dayOf(T0)]);
+  const again = C.srsAnswer(a, 1, T0 + MIN);                           // Lại → về bước 1
+  assert.deepEqual([again.q, again.step, again.due - T0 - MIN, again.f], ["learn", 0, MIN, a.f]);
+  const g = C.srsAnswer(a, 3, T0 + 10 * MIN);                          // Được ở bước cuối → thẻ ôn, 1 ngày
+  assert.deepEqual([g.q, g.ivl, g.due - T0 - 10 * MIN, g.reps], ["review", 1, DAY, 2]);
+  const easy = C.srsAnswer(undefined, 4, T0);                          // Dễ ngay từ đầu → 4 ngày
+  assert.deepEqual([easy.q, easy.ivl], ["review", 4]);
+  assert.equal(C.srsAnswer(undefined, 2, T0).due - T0, 5.5 * MIN);     // Khó ở bước đầu: trung bình 1 và 10 phút (nút ghi 6 ph)
+  assert.equal(a.q, "learn");                                          // không sửa bản cũ
+});
+
+test("thẻ từ: thẻ ôn — Khó ×1,2 và −15 %, Được ×hệ số, Dễ ×1,3 và +15 %, quên thì học lại rồi 1 ngày", () => {
+  const r = {q: "review", ivl: 10, ease: 2500, step: 0, reps: 3, lapses: 0, due: T0, f: "2026-11-20", t: 1};
+  assert.deepEqual(C.srsPreview(r, T0), ["10 ph", "12 ngày", "25 ngày", "1,1 tháng"]);
+  const hard = C.srsAnswer(r, 2, T0), good = C.srsAnswer(r, 3, T0), easy = C.srsAnswer(r, 4, T0);
+  assert.deepEqual([hard.ivl, hard.ease, good.ivl, good.ease, easy.ivl, easy.ease], [12, 2350, 25, 2500, 33, 2650]);
+  const lapse = C.srsAnswer(r, 1, T0);
+  assert.deepEqual([lapse.q, lapse.lapses, lapse.ease, lapse.ivl, lapse.due - T0], ["relearn", 1, 2300, 1, 10 * MIN]);
+  const back = C.srsAnswer(lapse, 3, T0 + 10 * MIN);
+  assert.deepEqual([back.q, back.ivl], ["review", 1]);
+  assert.equal(C.srsAnswer(Object.assign({}, r, {ease: 1300}), 1, T0).ease, 1300);     // hệ số không dưới 130 %
+  assert.deepEqual([C.srsAnswer(Object.assign({}, r, {ivl: 1}), 2, T0).ivl, C.srsAnswer(Object.assign({}, r, {ivl: 1}), 3, T0).ivl,
+                    C.srsAnswer(Object.assign({}, r, {ivl: 1}), 4, T0).ivl], [2, 3, 4]);  // luôn tăng ít nhất 1 ngày
+});
+
+test("thẻ từ: đến hạn theo ngày (thẻ ôn) hoặc theo phút (thẻ đang học); học trước hạn mà nhớ thì giữ lịch", () => {
+  const rev = {q: "review", ivl: 3, ease: 2500, due: T0 + 3 * 3600 * 1000, t: 1};
+  assert.ok(C.srsDue(rev, T0));                                        // tới hạn chiều nay → sáng nay đã ôn được
+  assert.ok(!C.srsDue(Object.assign({}, rev, {due: T0 + DAY}), T0));
+  assert.ok(!C.srsDue({q: "learn", due: T0 + MIN}, T0) && C.srsDue({q: "learn", due: T0}, T0) && !C.srsDue(undefined, T0));
+  const later = Object.assign({}, rev, {due: T0 + 5 * DAY});
+  assert.equal(C.srsEarly(later, 3, T0), later);
+  assert.equal(C.srsEarly(later, 1, T0).q, "relearn");
+  assert.equal(C.srsEarly(undefined, 3, T0).q, "learn");
+  assert.deepEqual([C.srsStatus(undefined, T0).k, C.srsStatus({q: "learn", due: T0}, T0).k, C.srsStatus(rev, T0).k,
+                    C.srsStatus(later, T0).text], ["new", "learn", "due", "ôn sau 5 ngày"]);
+  assert.deepEqual([C.srsFmt(30e3), C.srsFmt(90 * MIN), C.srsFmt(45 * DAY), C.srsFmt(400 * DAY)], ["<1 ph", "2 giờ", "1,5 tháng", "1,1 năm"]);
+});
+
+const vocabEntry = {
+  book: {sections: [{id: "M1", items: [{id: "U01", no: 1, title: "Numbers"}, {id: "T1"}, {id: "U02", no: 2, title: "Time"}]},
+                    {id: "M2", items: [{id: "U03", no: 3, title: "Days"}]}]},
+  vocab: {U01: [["one", "một", "One cat.", "", "b"], ["Two ", "hai", "", "n", "x"], ["one", "một", "", "", "b"]],
+          U02: [["one", "một"], ["one", "duy nhất"], ["noon", "trưa", "At noon.", "", "b"]], U03: [["Monday", "thứ Hai"]]}
+};
+
+test("thẻ từ: bộ thẻ theo section, trùng cả chữ lẫn nghĩa thì giữ thẻ đầu, mã thẻ ổn định", () => {
+  const deck = C.vocabDeck(vocabEntry, "M1");
+  assert.deepEqual(deck.map(c => c.id), ["U01:one", "U01:two", "U02:one", "U02:noon"]);
+  assert.deepEqual(deck.map(c => c.vi), ["một", "hai", "duy nhất", "trưa"]);
+  assert.deepEqual([deck[1].pos, deck[1].kind, deck[0].ex, deck[0].no, deck[0].unit, deck[3].kind], ["n", "x", "One cat.", 1, "Numbers", "b"]);
+  assert.equal(C.vocabDeck(vocabEntry, "M2").length, 1);
+  assert.deepEqual([C.vocabDeck(vocabEntry, "nope"), C.vocabDeck({book: vocabEntry.book}, "M1")], [[], []]);
+});
+
+test("thẻ từ: lượt học — thẻ đến hạn và tối đa 20 từ mới mỗi ngày, trộn ngẫu nhiên; thẻ đang học theo giờ tới hạn", () => {
+  const deck = Array.from({length: 30}, (_, i) => ({id: "U01:w" + i}));
+  const today = C.dayOf(T0), states = {
+    "U01:w0": {q: "review", ivl: 2, due: T0 - DAY, f: "2026-11-01"},           // đến hạn
+    "U01:w1": {q: "review", ivl: 9, due: T0 + 5 * DAY, f: "2026-11-01"},       // chưa đến hạn
+    "U01:w2": {q: "learn", step: 1, due: T0 + 5 * MIN, f: today},              // đang học, học lần đầu hôm nay
+    "U01:w3": {q: "relearn", step: 0, due: T0 - MIN, f: "2026-11-01"}
+  };
+  const st = C.srsStats(deck, states, T0);
+  assert.deepEqual([st.total, st.fresh, st.newToday, st.learn, st.dueRev, st.review, st.newAvail], [30, 26, 1, 2, 1, 2, 19]);
+  let n = 0; const rand = () => ((n = (n * 9301 + 49297) % 233280) / 233280);
+  const s = C.srsSession(deck, states, T0, {rand});
+  assert.equal(s.queue.length, 1 + 19);
+  assert.ok(s.queue.includes("U01:w0") && !s.queue.includes("U01:w1") && !s.queue.includes("U01:w2"));
+  assert.deepEqual(s.learn.map(x => x.id), ["U01:w3", "U01:w2"]);
+  assert.notDeepEqual(s.queue.filter(id => id !== "U01:w0"), deck.slice(4, 23).map(c => c.id));   // không theo thứ tự sách
+  const more = C.srsSession(deck, states, T0, {newLimit: 10, ignoreToday: true, reviews: false, rand});
+  assert.ok(more.queue.length === 10 && !more.queue.includes("U01:w0"));
+  assert.equal(C.srsSession(deck, Object.fromEntries(deck.map(c => [c.id, {q: "learn", due: T0, f: today}])), T0).queue.length, 0);
+});
+
+test("thẻ từ: thẻ tiếp theo — thẻ đang học tới giờ, rồi hàng chờ, rồi học trước tối đa 20 phút", () => {
+  const learn = [{id: "b", due: T0 + 15 * MIN}, {id: "a", due: T0 - MIN}];
+  let r = C.srsNext(["q1"], learn, T0);
+  assert.deepEqual([r.id, r.queue, r.learn.map(x => x.id)], ["a", ["q1"], ["b"]]);
+  r = C.srsNext(r.queue, r.learn, T0);
+  assert.equal(r.id, "q1");
+  r = C.srsNext(r.queue, r.learn, T0);
+  assert.equal(r.id, "b");                                               // hết hàng chờ: học trước thẻ còn 15 phút
+  assert.equal(C.srsNext([], [{id: "c", due: T0 + 30 * MIN}], T0).id, null);
+  assert.equal(learn.length, 2);                                         // không sửa mảng cũ
+});
+
+test("thẻ từ: ghi vào tiến độ sách và hợp nhất hai máy theo từng thẻ", () => {
+  const p0 = C.emptyProgress("b");
+  const p1 = C.setVocab(p0, "U01:one", {q: "learn", t: 5});
+  assert.deepEqual([p0.vocab, p1.vocab["U01:one"].t, p1.sessions], [undefined, 5, {}]);
+  let a = C.setVocab(C.setVocab(p0, "U01:one", {q: "learn", t: 5}), "U01:two", {q: "review", t: 9});
+  let b = C.setVocab(C.setVocab(p0, "U01:one", {q: "review", t: 7}), "U01:three", {q: "learn", t: 1});
+  const m = C.mergeProgress(a, b);
+  assert.deepEqual(Object.fromEntries(Object.entries(m.vocab).map(([k, v]) => [k, v.t])), {"U01:one": 7, "U01:two": 9, "U01:three": 1});
+  assert.deepEqual(C.mergeProgress(a, b), C.mergeProgress(b, a));
+  assert.equal(C.mergeProgress(p0, C.emptyProgress("b")).vocab, undefined);
+});
+
+test("thẻ từ trên máy chủ: mỗi section một tài liệu, tiến độ sách không chứa thẻ, chỉ ghi khi khác", () => {
+  const book = {sections: [{id: "M1", items: [{id: "U01"}, {id: "U02"}]}, {id: "M2", items: [{id: "U03"}]}]};
+  const vocab = {"U01:one": {q: "learn", t: 1}, "U03:a.m.": {q: "review", t: 2}, "U02:it's": {q: "learn", t: 3},
+                 "U99:gone": {q: "review", t: 4}};          // unit không còn trong sách: chỉ giữ trên máy này
+  const parts = C.splitVocab(vocab, book);
+  assert.deepEqual(Object.keys(parts).sort(), ["M1", "M2"]);
+  assert.deepEqual(Object.keys(parts.M1).sort(), ["U01:one", "U02:it's"]);
+  assert.deepEqual(Object.keys(parts.M2), ["U03:a.m."]);
+  assert.deepEqual(C.splitVocab(undefined, book), {});
+  assert.deepEqual(C.vocabDoc("b", "M2", parts.M2), {schema: "book-vocab/1", bookId: "b", sec: "M2", cards: parts.M2});
+  const p = C.setVocab(C.setSession(C.emptyProgress("b"), "S1", {st: "done"}, 5), "U01:one", {q: "learn", t: 1});
+  const s = C.serverProgress(p);
+  assert.equal("vocab" in s, false);
+  assert.equal(s.sessions.S1.st, "done");
+  assert.ok(p.vocab["U01:one"]);                             // không đụng bản gốc
+  // so bản trên máy chủ (khóa có thể khác thứ tự) với bản sắp ghi
+  assert.equal(C.stableJSON({b: 1, a: {d: [2, {f: 1, e: 0}], c: null}}), C.stableJSON({a: {c: null, d: [2, {e: 0, f: 1}]}, b: 1}));
+  assert.equal(C.stableJSON({a: 1, b: undefined}), '{"a":1}');
+  assert.deepEqual(JSON.parse(C.stableJSON(p)), JSON.parse(JSON.stringify(p)));
+  // hợp nhất từng thẻ: t lớn hơn thắng, bằng nhau giữ bản trên máy này, không sửa bản vào
+  const mine = {"U01:one": {q: "learn", t: 5}, "U01:two": {q: "learn", t: 5}};
+  const m = C.mergeVocab(mine, {"U01:one": {q: "review", t: 9}, "U01:two": {q: "review", t: 5}, "U02:x": {q: "learn", t: 1}});
+  assert.deepEqual(Object.values(m).map(x => x.q), ["review", "learn", "learn"]);
+  assert.deepEqual(Object.keys(mine), ["U01:one", "U01:two"]);
+  assert.deepEqual(C.mergeVocab(undefined, undefined), {});
+});
+
+const OWS = new URL("../../books/book_oxford_word_skills_basic/", import.meta.url);
+test("thẻ từ của Oxford Word Skills Basic: mỗi module có bộ thẻ từ video nghe – viết", { skip: !existsSync(new URL("lessons/vocab.json", OWS)) }, () => {
+  const book = JSON.parse(readFileSync(new URL("book.json", OWS), "utf8"));
+  const { items } = JSON.parse(readFileSync(new URL("lessons/vocab.json", OWS), "utf8"));
+  const entry = {book, vocab: items};
+  const units = new Set(JSON.parse(readFileSync(new URL("lessons/lessons.json", OWS), "utf8")).lessons
+    .filter(l => l.id.endsWith("-dictation")).map(l => l.item));
+  assert.deepEqual(Object.keys(items).sort(), [...units].sort());       // mỗi unit có video nghe – viết đều có thẻ
+  for(const sec of book.sections){
+    const deck = C.vocabDeck(entry, sec.id);
+    const has = sec.items.some(it => units.has(it.id));
+    assert.equal(deck.length > 0, has, sec.id);
+    assert.equal(new Set(deck.map(c => c.id)).size, deck.length, sec.id);
+    for(const c of deck) assert.ok(c.en && c.vi && ["b", "x"].includes(c.kind), c.id);
+  }
+});
+
+test("thẻ từ: học hết mọi thẻ thì tài liệu của mỗi section trên máy chủ vẫn dưới trần 256 KiB của db", () => {
+  const big = {q: "relearn", step: 1, ivl: 36500, ease: 13000, due: 4102444800000, reps: 9999, lapses: 999, f: "2026-12-01", t: 4102444800000};
+  for(const dir of [OWS, new URL("../../books/book_english_unlimited_a2_elemetary/", import.meta.url)]){
+    if(!existsSync(new URL("lessons/vocab.json", dir))) continue;
+    const book = JSON.parse(readFileSync(new URL("book.json", dir), "utf8"));
+    const entry = {book, vocab: JSON.parse(readFileSync(new URL("lessons/vocab.json", dir), "utf8")).items};
+    const all = {};
+    for(const sec of book.sections) for(const c of C.vocabDeck(entry, sec.id)) all[c.id] = big;
+    const parts = C.splitVocab(all, book);
+    assert.equal(Object.values(parts).reduce((n, x) => n + Object.keys(x).length, 0), Object.keys(all).length);
+    for(const [sec, cards] of Object.entries(parts)){
+      const bytes = Buffer.byteLength(C.stableJSON(C.vocabDoc("book-id-dai-vua-phai", sec, cards)));
+      assert.ok(bytes < 160 * 1024, `${sec}: ${bytes} byte`);   // module lớn nhất (People, 445 thẻ) khoảng 65 KB; cả bộ Oxford chung một tài liệu thì khoảng 440 KB
+    }
+  }
+});

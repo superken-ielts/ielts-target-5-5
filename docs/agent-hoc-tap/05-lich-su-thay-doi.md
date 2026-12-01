@@ -5,11 +5,114 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 45 — 01/12/2026: Thẻ từ vựng kiểu Anki cho mỗi module trong tab Sách
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 44 (Unit 69 `d97fee6`, đã lên `main`). Checklist P2-80; chi tiết ở
+[09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.10.
+
+### Yêu cầu
+
+Người học: "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống như
+anki, xong rồi commit push main luôn".
+
+### Đã làm
+
+- **Nguồn thẻ: lệnh mới `python -m lesson_video vocab <sách>`** (`agents/lesson_video/vocab.py`).
+  - Gom thẻ từ kịch bản video vào `lessons/vocab.json`:
+    - cảnh `dictation`: phần 1 "Từ trong sách" là loại `b`, phần 2 "Từ thêm theo chủ đề" là loại `x`; phần 3 "Câu giao
+      tiếp" là câu nên không lấy;
+    - cảnh `words` cuối video Giai đoạn 0: loại `b`, nghĩa "sức khỏe — health problems" tách thành nghĩa và ví dụ.
+  - Mỗi thẻ gồm chữ tiếng Anh, nghĩa, câu ví dụ, từ loại, loại; gắn với unit của video. Trong một unit, chữ trùng thì giữ
+    thẻ đầu.
+  - `build` và `prune` tự ghi lại. `web/build.py` nhúng file vào trang (`BOOKS[id].vocab`).
+  - Kết quả: Oxford Word Skills Basic 3254 thẻ, 69 unit (1903 từ trong sách, 1351 từ thêm); English Unlimited A2 101 thẻ
+    (Unit 3–5).
+- **Lịch ôn như Anki mặc định** (`web/src/book/core.js`, hàm thuần có test node):
+  - Thẻ mới / đang học: bước 1 và 10 phút; Khó ở bước đầu 5,5 phút; tốt nghiệp 1 ngày, Dễ 4 ngày.
+  - Thẻ ôn: hệ số ban đầu 250 %. Khó: khoảng × 1,2, hệ số −15 điểm %. Được: khoảng × hệ số. Dễ: khoảng × hệ số × 1,3, hệ số
+    +15 điểm %.
+  - Quên: học lại 10 phút, hệ số −20 điểm % (thấp nhất 130 %), khoảng ôn về 1 ngày.
+  - Thẻ ôn đến hạn tính theo ngày, thẻ đang học theo phút; tối đa 20 từ mới mỗi ngày mỗi module; học trước tối đa 20 phút.
+  - Bộ thẻ module: gom theo section của `book.json`, trùng cả chữ lẫn nghĩa thì giữ một thẻ. Mã thẻ `<unit>:<chữ>`.
+  - Oxford: 227–445 từ một module, cả sách 3203 thẻ sau khi bỏ trùng.
+- **Giao diện tab Sách** (`web/src/book/ui.js`, `book.css`). Dưới tiêu đề mỗi module có thẻ là thanh "Từ vựng · N từ · đã
+  học R", kèm số mới / đang học / đến hạn:
+  - **Học ngẫu nhiên**:
+    - lật thẻ (phím cách / Enter), chấm Lại / Khó / Được / Dễ (phím 1–4); mỗi nút ghi khoảng ôn kế tiếp;
+    - thẻ đang học quay lại khi tới giờ;
+    - hết lượt có các nút Học tiếp ngay, Học thêm 10 từ mới, Học tất cả (trộn ngẫu nhiên), Xem tất cả từ.
+  - **Xem tất cả**:
+    - danh sách theo unit: trạng thái từng thẻ ("ôn sau 4 ngày"…), nghĩa, câu ví dụ, nhãn "từ thêm";
+    - ô ẩn nghĩa để tự kiểm tra (chạm vào từ thì hiện);
+    - nút Học ngẫu nhiên và Học tất cả.
+  - 🔊 đọc từ và câu ví dụ bằng giọng của trình duyệt (en-GB).
+  - Dữ liệu sách chỉ hiện bằng `textContent`.
+- **Lưu và đồng bộ.**
+  - Trạng thái thẻ nằm trong tiến độ sách trên máy này (`vocab`, localStorage).
+  - Trên máy chủ, mỗi section một tài liệu `students/<slug>/books/<id>/vocab/<section>`; tiến độ sách gửi lên không có
+    `vocab`.
+  - Hợp nhất hai máy theo `t` từng thẻ.
+  - Chỉ ghi tài liệu khác bản trên máy chủ, mỗi tài liệu một lần ghi một lúc.
+  - Mở tab Sách thì đọc thẻ, mỗi sách tối đa một lần trong 5 phút.
+
+Thử và sửa trong lúc làm:
+- **Đọc kịch bản chậm**: đọc 138 kịch bản Oxford bằng PyYAML mất 17 giây mỗi lần `build`. Lọc trước bằng biểu thức tìm `kind:
+  dictation|words` và dùng `CSafeLoader` thì còn 0,6 giây.
+- **Trần 256 KiB của `db`** (soát trước khi đưa lên `main`): bản đầu để trạng thái thẻ trong tài liệu tiến độ sách. Học hết
+  bộ Oxford thì khoảng 440 KB, vượt trần một tài liệu `db`. Khi đó lần ghi bị từ chối và hỏng luôn đồng bộ tiến độ phiên. Đã
+  tách mỗi module một tài liệu (lớn nhất khoảng 65 KB), có test node đo cỡ và bước e2e với `db` giả.
+- **Đếm "đến hạn" khi học tất cả**: hàng chờ "Học tất cả" có cả thẻ ôn chưa tới hạn nhưng bị đếm là "đến hạn". Đã tách thành
+  bốn nhóm: mới, đang học, đến hạn, chưa đến hạn.
+- **Khó ở bước đầu**: Anki lấy trung bình hai bước đầu, (1 + 10) / 2 = 5,5 phút (nhãn "6 ph"), không phải 6 phút. Test sửa
+  theo.
+
+### File thêm, sửa
+
+| File | Thay đổi |
+|---|---|
+| `agents/lesson_video/vocab.py` | Mới: gom thẻ từ cảnh `dictation` / `words` → `lessons/vocab.json` |
+| `agents/lesson_video/cli.py` | Lệnh `vocab`; `build`, `prune` tự ghi lại `vocab.json` |
+| `books/book_oxford_word_skills_basic/lessons/vocab.json` | Mới: 3254 thẻ, 69 unit |
+| `books/book_english_unlimited_a2_elemetary/lessons/vocab.json` | Mới: 101 thẻ, Unit 3–5 |
+| `web/build.py` | Nhúng `lessons/vocab.json` (`BOOKS[id].vocab`), in số thẻ |
+| `web/src/book/core.js` | Lịch ôn kiểu Anki (`SRS`, `srsAnswer`, `srsDue`, `srsEarly`, `srsPreview`, `srsStatus`, `srsStats`, `srsSession`, `srsNext`), bộ thẻ module (`vocabDeck`, `cardId`), lưu và đồng bộ (`setVocab`, `mergeVocab`, `splitVocab`, `vocabDoc`, `serverProgress`, `stableJSON`); `mergeProgress` hợp nhất thẻ |
+| `web/src/book/ui.js` | Thanh Từ vựng mỗi module, màn hình Học ngẫu nhiên / Học tất cả / Xem tất cả, phím tắt, 🔊; đồng bộ thẻ mỗi module một tài liệu, chỉ ghi khi khác |
+| `web/src/book/book.css` | Kiểu thẻ lật, nút chấm, danh sách từ, ẩn nghĩa |
+| `agents/tests/test_lesson_video.py` | `test_vocab_cards_from_dictation_and_words`, `test_committed_vocab_matches_scripts` |
+| `tests/web/book-core.test.mjs` | Lịch ôn, đến hạn, bộ thẻ, lượt học, hợp nhất, tách tài liệu theo module, cỡ tài liệu với sách thật |
+| `tests/web/book.e2e.mjs` | Thẻ từ Oxford (10 thanh, chấm thẻ, xem tất cả, ẩn nghĩa); đồng bộ với `db` giả |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 5.10 mới, mục 6 |
+| `docs/agent-hoc-tap/02-kien-truc-va-hop-dong-du-lieu.md` | Mục 3.8: tài liệu thẻ từ trên máy chủ |
+| `docs/agent-hoc-tap/08-giai-doan-0-a1-a2.md` | Mục 6.9: từ ở cảnh `words` cũng thành thẻ |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-80; đợt 45 ở P3-04 |
+| `docs/agent-hoc-tap/README.md`, `web/README.md`, `agents/README.md`, `CLAUDE.md` | Đợt 45, lệnh `vocab`, thẻ từ trong tab Sách |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic 92 phiên, 138 video, 3254 thẻ từ; English Unlimited A2 101 thẻ từ |
+| `cd agents && python -m pytest -q -rs` | 154 passed, 6 skipped (5 test video tiếng Nhật cần `misaki[ja]`; 1 test cần model Kokoro, máy dựng mới chưa tải) |
+| `node --test "tests/web/*.test.mjs"` | 26 passed (thêm 10 test thẻ từ) |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thêm bước thẻ từ Oxford và bước đồng bộ với `db` giả |
+| `python -m lesson_video vocab ../books/book_oxford_word_skills_basic` | 3254 thẻ, 69 unit, 0,7 giây; chạy lại không đổi file |
+| Xem bằng Playwright (màn hình 390 px và màn hình rộng, chế độ tối) | Thẻ lật, nút chấm, danh sách, ẩn nghĩa hiện đúng; tải lại trang vẫn còn trạng thái thẻ; học hết 20 từ mới thì thanh ghi "0 mới"; không lỗi JS |
+
+### Còn treo
+
+- Module Language (Unit 70–80) chưa có thẻ: thẻ tự có khi làm video nghe – viết (P2-59).
+- P3-04 còn: FSRS, thêm từ tự đặt, hàng ôn trong tab Hôm nay, xuất CSV cho Anki.
+- Ghi chú phiên Oxford vẫn ghi "chép 5–8 từ vào Anki" (`book.yaml`). Nay có thể ôn thẻ của module ngay trong app; đổi ghi
+  chú nếu người học muốn.
+- "Xóa hẳn học viên" chưa xóa tiến độ sách và thẻ từ (`students/<slug>/books/…`, localStorage `…:book:<id>`); việc này có từ
+  trước đợt 45.
+
 ## Đợt 44 — 29/11/2026: Oxford Word Skills Basic — module Social English (Unit 60–69), 20 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 43 (`6e959a9`, đã lên `main`). Xong unit nào thì đưa lên `main` một commit; đã
 lên: Unit 60 (`472ec94`), Unit 61 (`e29ac67`), Unit 62 (`54ff031`), Unit 63 (`9ed3cb3`), Unit 64 (`60e89a1`), Unit 65 (`0a1da6c`),
-Unit 66 (`99365a1`), Unit 67 (`0afaae1`), Unit 68 (`a389e4e`).
+Unit 66 (`99365a1`), Unit 67 (`0afaae1`), Unit 68 (`a389e4e`), Unit 69 (`d97fee6`).
 
 ### Yêu cầu
 

@@ -62,7 +62,12 @@ python -m lesson_video prune ../books/Genki   # bỏ khỏi lessons.json (và x�
 python -m lesson_video transcribe ../books/book_english_unlimited_a2_elemetary 1.7 1.20   # chép lời audio của sách
 python -m lesson_video phonemes ../books/book_english_unlimited_a2_elemetary/lessons/U02-*.yaml   # soát cách Kokoro đọc
 python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05   # từ A2 của unit cho cảnh `words`
+python -m lesson_video vocab ../books/book_oxford_word_skills_basic   # ghi lessons/vocab.json: thẻ từ cho tab Sách
 ```
+
+`vocab` gom thẻ từ (tiếng Anh, nghĩa, câu ví dụ, từ loại) từ cảnh `dictation` (phần 1 "Từ trong sách", phần 2 "Từ thêm";
+phần 3 là câu nên bỏ) và cảnh `words` của mọi kịch bản, theo unit, ghi `books/<sách>/lessons/vocab.json` cho thẻ từ kiểu Anki
+của tab Sách. `build` và `prune` tự ghi lại; không sửa tay file này (`docs/agent-hoc-tap/09-oxford-word-skills-basic.md` mục 5.10).
 
 `transcribe` dùng cho sách không in lời bài nghe. Lệnh chép lời từng track bằng Parakeet TDT 0.6B v2 qua sherpa-onnx
 (`pip install -e '.[asr]'`; model tải từ GitHub releases của k2-fsa/sherpa-onnx, mục asr-models, giải nén vào
@@ -112,11 +117,12 @@ Chữ cái, tên riêng hay bị đọc sai: viết cách đọc vào `say`, ki�
 | giọng đọc | `tts.py` | Kokoro qua `kokoro-onnx`; Flite qua `ctypes`; `silent` để thử nhanh và để test |
 | dòng thời gian | `timeline.py` | Đọc từng câu, chuẩn hóa âm lượng các giọng, ghép thành một dải tiếng; đoạn `track` cắt file nghe của sách bằng ffmpeg rồi ghép vào cùng dải; mỗi câu một khung hình, đếm ngược mỗi giây một khung; chương theo cảnh. Cảnh `jp` có `step`: câu tiếng Nhật đọc từng phần (mỗi phần một khung, nghỉ `step` giây), file nghe tách theo khoảng lặng (`speech_spans`, mỗi đoạn có tiếng một chữ, chỗ nghỉ giãn ra ≥ `step`) |
 | độ phủ | `coverage.py` | Bảng phần nào của unit đã có video, phần nào chưa, kịch bản chưa dựng (lệnh `coverage`) |
+| thẻ từ | `vocab.py` | Gom thẻ từ của cảnh `dictation` / `words` theo unit → `lessons/vocab.json` cho tab Sách (lệnh `vocab`; `build`, `prune` tự gọi) |
 | slide | `slides.py` | Pillow vẽ 1280×720: thanh đầu, nội dung theo kiểu cảnh (ảnh cắt từ trang sách cho bài nối tranh), phụ đề người nói, thanh tiến độ |
 | video | `video.py` | Chuẩn độ to lời nói (-16 LUFS) ở một lệnh ffmpeg riêng, rồi ghép ảnh + tiếng → H.264/AAC có chương; ghi `books/<sách>/lessons/lessons.json` (id, hoạt động, unit, thời lượng, chương, giọng) |
 | tiếng Nhật | `ja.py`, `jpcard.py` | Furigana, cách đọc, romaji, gọi misaki (âm ghép đọc riêng như みょ đưa thẳng âm vị); chữ của thẻ để tô sáng (`card_tokens`, `romaji_tokens`); vẽ cảnh `jp` (chữ trộn CJK + Latin, furigana, ngắt dòng có kinsoku, nền cam chữ đang đọc / xanh nhạt chữ vừa đọc, vòng đếm ngược) |
 
-Sửa kịch bản `.yaml` rồi chạy lại `build`; không sửa tay `lessons.json` hay file `.mp4`. Thêm video mới: viết
+Sửa kịch bản `.yaml` rồi chạy lại `build`; không sửa tay `lessons.json`, `vocab.json` hay file `.mp4`. Thêm video mới: viết
 `books/<sách>/lessons/<id>.yaml` với `activity` là id hoạt động trong `book.json`, chạy `build`, rồi `python3 web/build.py`.
 Bỏ một video: xóa `.yaml`, chạy `prune`, rồi `python3 web/build.py`.
 

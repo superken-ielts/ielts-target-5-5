@@ -5,13 +5,14 @@
                                  [--model F.onnx] [--voices THƯ_MỤC] [--out THƯ_MỤC] [--work THƯ_MỤC] [--no-cache]
 
     python -m lesson_video coverage <thư mục sách> [--unit U01 …]
+    python -m lesson_video vocab <thư mục sách>      # ghi lessons/vocab.json: thẻ từ cho tab Sách (ôn kiểu Anki theo module)
     python -m lesson_video prune <thư mục sách>      # xóa kịch bản .yaml rồi chạy lệnh này để gỡ video khỏi lessons.json
     python -m lesson_video transcribe <thư mục sách> 1.7 [1.20]   # chép lời audio của sách vào work/transcripts/
     python -m lesson_video phonemes <kịch bản.yaml>… [--all] [--watch từ …]   # soát cách Kokoro đọc trước khi dựng
     python -m lesson_video wordlist <thư mục sách> --unit U05 [--level A2]   # từ A2 của unit (bảng từ English Profile);
                                                                                 # --level all: sách không chia cấp độ (Oxford)
 
-`build` ghi <id>.mp4 cạnh kịch bản và cập nhật lessons.json; có `--out` thì chỉ ghi video vào thư mục đó
+`build` ghi <id>.mp4 cạnh kịch bản, cập nhật lessons.json và vocab.json; có `--out` thì chỉ ghi video vào thư mục đó
 (xem thử), không đụng lessons.json. `--work` giữ lại ảnh từng khung hình và file tiếng để soát.
 Tiếng từng câu được lưu ở ~/.cache/lesson_video/tts nên dựng lại chỉ đọc những câu đã đổi.
 """
@@ -23,7 +24,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from . import coverage, script as sc, timeline, tts, video
+from . import coverage, script as sc, timeline, tts, video, vocab
 from .slides import Slides
 
 
@@ -71,6 +72,9 @@ def _build(args) -> int:
             book = json.loads((bdir / "book.json").read_text(encoding="utf-8"))
             entry = video.manifest_entry(lesson, sc.find_item(book, lesson.activity), tl, out, voices, engine.name)
             print(f"  cập nhật {video.write_manifest(path.parent, entry)}")
+            deck = vocab.write(bdir)
+            if deck:
+                print(f"  cập nhật {deck}")
     return 0
 
 
@@ -105,6 +109,8 @@ def main(argv: list[str] | None = None) -> int:
     w.add_argument("book", help="thư mục sách (có bảng từ *Wordlist.xls hoặc work/wordlist.json)")
     w.add_argument("--unit", required=True, help="unit, ví dụ U05 (Intro = U00)")
     w.add_argument("--level", default="A2", help="cấp độ English Profile: A1, A2, B1… (mặc định A2); all = mọi từ của unit")
+    d = sub.add_parser("vocab", help="ghi lessons/vocab.json: thẻ từ (cảnh dictation, words) cho tab Sách")
+    d.add_argument("book", help="thư mục sách (có book.json và lessons/)")
     v = sub.add_parser("coverage", help="bảng phần nào của unit đã có video, phần nào chưa")
     v.add_argument("book", help="thư mục sách (có book.json)")
     v.add_argument("--unit", action="append", help="chỉ in unit này (lặp lại được), ví dụ --unit U01")
@@ -112,7 +118,10 @@ def main(argv: list[str] | None = None) -> int:
     if args.cmd == "prune":
         gone = video.prune_manifest(Path(args.book) / "lessons")
         print(f"đã bỏ {len(gone)} video không còn kịch bản" + (": " + ", ".join(gone) if gone else ""))
+        vocab.write(Path(args.book))
         return 0
+    if args.cmd == "vocab":
+        return vocab.run(Path(args.book))
     if args.cmd == "transcribe":
         from . import transcribe
         try:

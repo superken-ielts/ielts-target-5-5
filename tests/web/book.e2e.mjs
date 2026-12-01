@@ -531,6 +531,103 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
+  await step("thẻ từ vựng kiểu Anki (đợt 45): mỗi module Oxford có Học ngẫu nhiên và Xem tất cả; chấm thẻ lưu vào tiến độ sách", async () => {
+    const bars = page.locator("#p-book .bk-vocab");
+    assert.equal(await bars.count(), 10);                                // Basic English … Social English (Language chưa có video)
+    const social = bars.nth(9);
+    assert.match(await social.textContent(), /Từ vựng · 426 từ/);
+    assert.match(await social.textContent(), /20 mới/);                  // 20 từ mới mỗi ngày mỗi module, như Anki
+    await social.locator("button", { hasText: "Học ngẫu nhiên" }).click();
+    await page.waitForSelector("#p-book .bk-fcard .bk-show");
+    assert.equal(await page.locator("#p-book .bk-grades").count(), 0);   // chưa hiện đáp án thì chưa chấm
+    await page.keyboard.press("Space");
+    assert.deepEqual(await page.locator("#p-book .bk-grades button").allTextContents(), ["Lại1 ph", "Khó6 ph", "Được10 ph", "Dễ4 ngày"]);
+    await page.keyboard.press("3");                                      // Được: thẻ mới gặp lại sau 10 phút
+    await page.waitForSelector("#p-book .bk-fcard .bk-show");
+    assert.match(await page.locator("#p-book .bk-srs-n").first().textContent(), /18 mới\s*1 đang học/);
+    const saved = await page.evaluate(() => Object.entries(localStorage).filter(([k]) => /:book:oxford-word-skills-basic$/.test(k))
+      .flatMap(([, v]) => Object.values(JSON.parse(v).vocab || {})));
+    assert.deepEqual(saved.map(x => [x.q, x.step]), [["learn", 1]]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    assert.match(await bars.nth(9).textContent(), /19 mới\s*1 đang học/);
+    await bars.nth(9).locator("button", { hasText: "Xem tất cả" }).click();
+    await page.waitForSelector("#p-book .bk-vlist");
+    assert.equal(await page.locator("#p-book .bk-vrow").count(), 426);
+    assert.equal(await page.locator("#p-book .bk-vgrp").count(), 10);    // Unit 60–69
+    assert.equal(await page.locator("#p-book .bk-vrow .bk-st.learn").count(), 1);
+    await page.check("#p-book .bk-vhide input");                         // ẩn nghĩa để tự kiểm tra, chạm vào từ thì hiện
+    const vi = page.locator("#p-book .bk-vrow .bk-vvi").first();
+    assert.equal(await vi.isVisible(), false);
+    await page.locator("#p-book .bk-vrow").first().click();
+    assert.equal(await vi.isVisible(), true);
+    await page.locator("#p-book button", { hasText: "Học tất cả" }).click();
+    await page.waitForSelector("#p-book .bk-fcard .bk-show");
+    assert.match(await page.locator("#p-book .bk-srs-n").first().textContent(), /42\d mới\s*\d đang học/);   // cả 426 từ, trộn ngẫu nhiên
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+  });
+
+  await step("thẻ từ đồng bộ (đợt 45): mỗi module một tài liệu db, tiến độ sách không chứa thẻ, chỉ ghi tài liệu đổi", async () => {
+    // db giả trong trang (như claude.use("db")): ghi lại mọi lần đọc / ghi
+    const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    await ctx2.addInitScript(() => {
+      const store = new Map(), log = [];
+      const doc = path => ({ id: path.split("/").pop(), path,
+        get: async () => { log.push(["get", path]); return { exists: store.has(path), data: () => JSON.parse(store.get(path)), metadata: {} }; },
+        set: async data => { log.push(["set", path]); store.set(path, JSON.stringify(data)); },
+        update: async data => { store.set(path, JSON.stringify(Object.assign(JSON.parse(store.get(path) || "{}"), data))); },
+        delete: async () => { store.delete(path); },
+        onSnapshot: () => () => {} });
+      const db = { doc, collection: () => ({ get: async () => ({ docs: [], empty: true, size: 0, forEach(){} }) }) };
+      window.__db = { store, log };
+      window.claude = { use: async name => name === "db" ? db : null };
+    });
+    const p2 = await ctx2.newPage();
+    p2.on("pageerror", e => errors.push(e.message));
+    try{
+      await p2.goto(URL0);
+      await p2.fill("#suName", "E2E Đồng Bộ");
+      await p2.click("#suSave");
+      // máy khác đã học một thẻ của Social English (Unit 60), ôn sau 4 ngày
+      const base = await p2.evaluate(() => {
+        const id = "oxford-word-skills-basic", sec = "M10";
+        const card = "U60:" + BookCore.vocabKey(BOOKS[id].vocab.U60[0][0]);
+        const st = { q: "review", step: 0, ivl: 4, ease: 2500, reps: 2, lapses: 0, f: "2026-11-27", due: Date.now() + 4 * 86400000, t: Date.now() - 60000 };
+        const path = "students/" + PROFILE.slug + "/books/" + id;
+        window.__db.store.set(path + "/vocab/" + sec, BookCore.stableJSON(BookCore.vocabDoc(id, sec, { [card]: st })));
+        return path;
+      });
+      const count = (op, p) => p2.evaluate(([op, p]) => window.__db.log.filter(x => x[0] === op && x[1] === p).length, [op, p]);
+      await p2.click('nav button[data-go="book"]');
+      await p2.waitForFunction(p => window.__db.log.some(x => x[0] === "set" && x[1] === p), base);
+      assert.equal(await count("get", base + "/vocab/M10"), 1);
+      assert.equal(await count("get", base + "/vocab/M01"), 1);                // mỗi module có thẻ một lần đọc
+      const ox = p2.locator("#p-book .bk-lib", { has: p2.locator("h3", { hasText: /^Oxford Word Skills Basic$/ }) });
+      await ox.locator(".btn-primary").click();
+      const social = p2.locator("#p-book .bk-vocab").nth(9);
+      await p2.waitForFunction(() => { const b = document.querySelectorAll("#p-book .bk-vocab")[9]; return !!b && /đã học 1/.test(b.textContent); });
+      await social.locator("button", { hasText: "Học ngẫu nhiên" }).click();
+      await p2.waitForSelector("#p-book .bk-fcard .bk-show");
+      await p2.keyboard.press("Space");
+      await p2.keyboard.press("3");
+      await p2.waitForFunction(p => window.__db.log.some(x => x[0] === "set" && x[1] === p), base + "/vocab/M10");
+      const docs = await p2.evaluate(() => Object.fromEntries([...window.__db.store].map(([k, v]) => [k, JSON.parse(v)])));
+      assert.equal("vocab" in docs[base], false);                                // tiến độ sách không chứa thẻ
+      assert.equal(Object.keys(docs[base + "/vocab/M10"].cards).length, 2);      // thẻ của máy khác + thẻ vừa học
+      assert.deepEqual(Object.keys(docs).filter(k => k.includes("/vocab/")), [base + "/vocab/M10"]);
+      assert.equal(await count("set", base), 1);                                  // chấm thẻ không ghi lại tiến độ sách
+      assert.equal(await count("set", base + "/vocab/M10"), 1);
+      await p2.click('nav button[data-go="book"]');                              // mở lại tab Sách trong 5 phút: không đọc lại thẻ
+      await p2.waitForFunction(p => window.__db.log.filter(x => x[0] === "get" && x[1] === p).length === 2, base);
+      await p2.waitForTimeout(300);
+      assert.equal(await count("get", base + "/vocab/M10"), 1);
+      assert.equal(await count("set", base), 1);
+    }finally{
+      await ctx2.close();
+    }
+  });
+
   await step("lộ trình N5 (GENKI I): phiên Part B mở trang Textbook qua đoạn PDF của bài, đủ track và video", async () => {
     await page.click('nav button[data-go="book"]');
     await page.waitForSelector("#p-book .bk-lib");
