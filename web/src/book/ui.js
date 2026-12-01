@@ -2,7 +2,7 @@
    SÁCH — GIAO DIỆN (web/src/book/ui.js)
    Tab Sách: menu học theo lộ trình từ book.json + plan.json (BOOKS do build.py nhúng),
    màn hình Phiên học, trình xem PDF (PDF.js), thanh audio, nhập file sách từ máy,
-   thẻ từ vựng ôn kiểu Anki theo từng module (BOOKS[id].vocab, trạng thái ôn trong tiến độ sách: progress.vocab).
+   thẻ từ vựng ôn kiểu Anki theo từng unit (BOOKS[id].vocab, trạng thái ôn trong tiến độ sách: progress.vocab).
    Chỉ đọc biến chung của app (S, save, LS, rootSlug, PROFILE, DB, iso, today, weekNo,
    clampWeek, renderAll) — không sửa mã cũ. Tiến độ sách lưu riêng:
    localStorage <LS>:<slug>:book:<id> và db students/<slug>/books/<id> (thẻ từ: …/books/<id>/vocab/<section>).
@@ -123,7 +123,8 @@ const BookUI = (() => {
     const entry = BOOKS[id], key = slug() + "/" + id;
     if(!entry || !Object.keys(entry.vocab || {}).length || nowMs() - (VPULL[key] || 0) < 300000) return;
     VPULL[key] = nowMs();
-    const secs = (entry.book.sections || []).map(sec => sec.id).filter(sec => BookCore.vocabDeck(entry, sec).length);
+    const secs = (entry.book.sections || []).filter(sec => (sec.items || []).some(it => (entry.vocab[it.id] || []).length))
+      .map(sec => sec.id);
     const snaps = await Promise.all(secs.map(sec => {
       const d = remote(id, sec);
       return d ? d.get().then(s => [sec, s], () => [sec, null]) : [sec, null];
@@ -596,7 +597,9 @@ const BookUI = (() => {
     if(tick){ clearInterval(tick); tick = null; }
     render();
     if(msg && name === "book"){ flash(msg); msg = ""; }
-    window.scrollTo({top: 0, behavior: "instant"});
+    const at = view.at && [...root.querySelectorAll(".bk-unit")].find(el => el.dataset.item === view.at);
+    if(at) at.scrollIntoView({block: "center", behavior: "instant"});
+    else window.scrollTo({top: 0, behavior: "instant"});
   }
 
   function render(){
@@ -612,7 +615,7 @@ const BookUI = (() => {
       return;
     }
     if(view.name === "session" && view.sessionId && BOOKS[view.bookId]) renderSession();
-    else if(view.name === "vocab" && view.sec && BOOKS[view.bookId]) renderVocab();
+    else if(view.name === "vocab" && view.item && BOOKS[view.bookId]) renderVocab();
     else if(view.name === "book" && BOOKS[view.bookId]) renderBook();
     else renderLibrary();
   }
@@ -781,6 +784,7 @@ const BookUI = (() => {
     const cnt = BookCore.itemCounts(plan, p, item.id);
     const isNext = sess.some(s => s.id === nextId);
     const box = h("div", "bk-unit" + (isNext ? " now" : cnt.done === cnt.total && cnt.total ? " past" : ""));
+    box.dataset.item = item.id;
     const top = h("div", "bk-unit-top");
     top.append(h("span", "wk-n", itemLabel(item)));
     const mid = h("div", "bk-unit-mid");
@@ -824,6 +828,8 @@ const BookUI = (() => {
       });
       box.append(vr);
     }
+    const deck = BookCore.unitDeck(BOOKS[bookId], item.id);
+    if(deck.length) box.append(vocabBar(bookId, item, deck));
     const det = document.createElement("details");
     const sm = document.createElement("summary"); sm.className = "tiny"; sm.style.cursor = "pointer";
     sm.textContent = "Chọn từng phiên";
@@ -881,6 +887,8 @@ const BookUI = (() => {
       nc.append(h("p", "small", "Mọi phiên đã xong hoặc bỏ qua. " + (courseMeta(bookId).done || "Tiếp tục với đề Cambridge GT theo lộ trình.")));
     }
     root.append(nc);
+    const vdeck = BookCore.bookDeck(BOOKS[bookId]);
+    if(vdeck.length) root.append(vocabReview(bookId, vdeck));
 
     const pc = card("Tiến độ");
     const stat = h("div", "bk-stat");
@@ -912,8 +920,6 @@ const BookUI = (() => {
       head.append(h("h3", null, sec.title + (units.length ? " · Unit " + units[0].no + "–" + units[units.length - 1].no : "")),
                   h("span", null, secDone + "/" + secSessions.length + " phiên"));
       root.append(head);
-      const deck = BookCore.vocabDeck(BOOKS[bookId], sec.id);
-      if(deck.length) root.append(vocabBar(bookId, sec, deck));
       sec.items.forEach(item => root.append(unitCard(bookId, items[item.id] || item, next && next.id)));
     });
   }
@@ -1244,21 +1250,25 @@ const BookUI = (() => {
     root.append(fc);
   }
 
-  /* ---------- thẻ từ vựng kiểu Anki theo module (đợt 45) ----------
-     Mỗi section có thẻ từ (lessons/vocab.json của sách) hiện thanh "Từ vựng": Học ngẫu nhiên (thẻ đến hạn + tối đa
-     20 từ mới mỗi ngày, trộn ngẫu nhiên, chấm Lại / Khó / Được / Dễ như Anki) và Xem tất cả (danh sách theo unit, ẩn
-     nghĩa để tự kiểm tra, học tất cả). Lịch ôn ở BookCore.srs*; trạng thái từng thẻ lưu và đồng bộ cùng tiến độ sách. */
+  /* ---------- thẻ từ vựng kiểu Anki theo unit (đợt 45; chia theo unit từ đợt 46) ----------
+     Mỗi unit có thẻ từ (lessons/vocab.json của sách) hiện thanh "Từ vựng" trong thẻ unit: Học ngẫu nhiên (thẻ đến hạn +
+     tối đa 20 từ mới mỗi ngày, trộn ngẫu nhiên, chấm Lại / Khó / Được / Dễ như Anki) và Xem tất cả (từ trong sách và từ
+     thêm, ẩn nghĩa để tự kiểm tra, học tất cả). Thẻ "Ôn từ vựng" trên trang sách gom thẻ đến hạn của mọi unit để ôn mỗi
+     ngày. Lịch ôn ở BookCore.srs*; trạng thái từng thẻ lưu và đồng bộ cùng tiến độ sách. view.item: mã unit, "*" = mọi unit. */
   let VS = null;        // lượt học đang mở: {sid, key, mode, queue, learn, cur, shown, done, again, reveal, answer}
   let VHIDE = false;    // danh sách: đang ẩn nghĩa tiếng Việt
   const KIND_TXT = {b: "trong sách", x: "từ thêm"};
+  const KIND_HEAD = {b: "Từ trong sách", x: "Từ thêm theo chủ đề"};
   const GRADES = [[1, "Lại", "bk-g1"], [2, "Khó", "bk-g2"], [3, "Được", "bk-g3"], [4, "Dễ", "bk-g4"]];
 
   function vocabStates(bookId){ return prog(bookId).vocab || {}; }
+  function unitName(item){ return item.kind === "unit" ? "Unit " + item.no + " · " + item.title : item.title; }
 
+  /* Số thẻ theo trạng thái; nhóm truyền null thì không hiện, "chưa đến hạn" chỉ hiện khi có. */
   function srsCounts(fresh, learn, due, later){
     const row = h("div", "bk-srs-n");
-    [["n", fresh, "mới"], ["l", learn, "đang học"], ["d", due, "đến hạn"]].concat(later ? [["o", later, "chưa đến hạn"]] : [])
-      .forEach(([k, v, t]) => {
+    [["n", fresh, "mới"], ["l", learn, "đang học"], ["d", due, "đến hạn"], ["o", later || null, "chưa đến hạn"]]
+      .filter(x => x[1] != null).forEach(([k, v, t]) => {
       const sp = h("span", k);
       sp.append(h("b", null, String(v)), document.createTextNode(" " + t));
       row.append(sp);
@@ -1266,21 +1276,49 @@ const BookUI = (() => {
     return row;
   }
 
-  function vocabBar(bookId, sec, deck){
+  /* Thanh "Từ vựng" trong thẻ unit. */
+  function vocabBar(bookId, item, deck){
     const st = BookCore.srsStats(deck, vocabStates(bookId), nowMs());
     const box = h("div", "bk-vocab");
     const info = h("div", "bk-vocab-info");
     info.append(h("div", "bk-vocab-t", "Từ vựng · " + deck.length + " từ" + (st.review ? " · đã học " + st.review : "")),
                 srsCounts(st.newAvail, st.learn, st.dueRev));
     const row = h("div", "bk-vocab-btns");
-    const study = btn("Học ngẫu nhiên", st.newAvail + st.learn + st.dueRev ? "btn-primary btn-sm" : "btn-sm",
-      () => go("vocab", {bookId, sec: sec.id, mode: "study", sid: nowMs()}));
-    study.setAttribute("aria-label", "Học ngẫu nhiên từ vựng: " + sec.title);
-    const all = btn("Xem tất cả", "btn-sm", () => go("vocab", {bookId, sec: sec.id, mode: "list"}));
-    all.setAttribute("aria-label", "Xem tất cả từ vựng: " + sec.title);
+    const study = btn("Học ngẫu nhiên", "btn-sm", () => vocabGo(bookId, item.id, "study"));
+    study.setAttribute("aria-label", "Học ngẫu nhiên từ vựng: " + unitName(item));
+    const all = btn("Xem tất cả", "btn-sm", () => go("vocab", {bookId, item: item.id, mode: "list"}));
+    all.setAttribute("aria-label", "Xem tất cả từ vựng: " + unitName(item));
     row.append(study, all);
     box.append(info, row);
     return box;
+  }
+
+  /* Thẻ "Ôn từ vựng" trên trang sách: thẻ đến hạn và thẻ đang học của mọi unit, như bấm bộ thẻ cha trong Anki nhưng không
+     lấy từ mới (từ mới học trong từng unit). */
+  function vocabReview(bookId, deck){
+    const now = nowMs(), sts = vocabStates(bookId);
+    const st = BookCore.srsStats(deck, sts, now);
+    const units = new Set(deck.map(c => c.item)).size;
+    const c = card("Ôn từ vựng");
+    c.classList.add("bk-vreview");
+    if(!st.review && !st.learn){
+      c.append(h("p", "small", "Từ vựng chia theo unit: " + deck.length + " từ ở " + units + " unit. Học từ mới bằng nút "
+        + "Học ngẫu nhiên trong từng unit bên dưới; thẻ đến hạn của mọi unit sẽ gom ở đây để ôn mỗi ngày."));
+      return c;
+    }
+    const studied = new Set(deck.filter(x => sts[x.id] && sts[x.id].q).map(x => x.item)).size;
+    c.append(h("p", "small", "Đã học " + (st.review + st.learn) + "/" + deck.length + " từ ở " + studied + "/" + units
+      + " unit. Ôn thẻ đến hạn của mọi unit một lượt, trộn ngẫu nhiên; từ mới thì học trong từng unit."));
+    c.append(srsCounts(null, st.learn, st.dueRev));
+    if(st.dueRev + st.learn){
+      const b = btn("Ôn thẻ đến hạn", "btn-primary btn-sm", () => vocabGo(bookId, "*", "review"));
+      b.style.marginTop = "10px";
+      c.append(b);
+    } else {
+      const next = deck.map(x => sts[x.id]).filter(x => x && x.q === "review").reduce((m, x) => Math.min(m, x.due), Infinity);
+      if(isFinite(next)) c.append(h("p", "tiny", "Hôm nay hết thẻ cần ôn. Thẻ kế tiếp đến hạn sau " + BookCore.srsFmt(next - now) + "."));
+    }
+    return c;
   }
 
   function speakable(){
@@ -1304,38 +1342,44 @@ const BookUI = (() => {
     return b;
   }
 
-  function vocabGo(bookId, sec, mode, extra){
-    go("vocab", Object.assign({bookId, sec: sec.id, mode, sid: nowMs()}, extra || {}));
+  function vocabGo(bookId, item, mode, extra){
+    go("vocab", Object.assign({bookId, item, mode, sid: nowMs()}, extra || {}));
   }
 
   function renderVocab(){
     const bookId = view.bookId, entry = BOOKS[bookId];
-    const sec = entry.book.sections.find(x => x.id === view.sec);
-    const deck = sec ? BookCore.vocabDeck(entry, sec.id) : [];
+    const whole = view.item === "*";
+    const item = whole ? null : BookCore.itemsOf(entry.book)[view.item];
+    const deck = whole ? BookCore.bookDeck(entry) : item ? BookCore.unitDeck(entry, item.id) : [];
     if(!deck.length){ go("book", {bookId}); return; }
+    const scope = {item: view.item, whole, name: whole ? entry.book.title : unitName(item)};
     const top = h("div", "reader-bar");
-    top.append(btn("← Danh sách unit", "btn-sm", () => go("book", {bookId})), h("span", "reader-title", "Từ vựng · " + sec.title));
+    top.append(btn("← Danh sách unit", "btn-sm", () => go("book", {bookId, at: whole ? null : item.id})),
+               h("span", "reader-title", (whole ? "Ôn từ vựng · " : "Từ vựng · ") + scope.name));
     root.append(top);
-    if(view.mode === "list") vocabList(bookId, sec, deck);
-    else vocabStudy(bookId, sec, deck);
+    if(view.mode === "list" && !whole) vocabList(bookId, scope, deck);
+    else vocabStudy(bookId, scope, deck);
   }
 
-  function vocabStudy(bookId, sec, deck){
+  function vocabStudy(bookId, scope, deck){
     const byId = {};
     deck.forEach(c => { byId[c.id] = c; });
-    const key = bookId + ":" + sec.id + ":" + view.mode;
+    const mode = scope.whole ? "review" : view.mode;
+    const key = bookId + ":" + scope.item + ":" + mode;
     if(!VS || VS.sid !== view.sid || VS.key !== key){
-      const base = view.mode === "all" ? {queue: BookCore.shuffle(deck.map(c => c.id)), learn: []}
+      const base = mode === "all" ? {queue: BookCore.shuffle(deck.map(c => c.id)), learn: []}
         : BookCore.srsSession(deck, vocabStates(bookId), nowMs(),
-                              view.mode === "more" ? {newLimit: view.n || 10, ignoreToday: true, reviews: false} : {});
-      VS = Object.assign(base, {sid: view.sid, key, mode: view.mode, cur: null, shown: false, done: 0, again: 0});
+            mode === "more" ? {newLimit: view.n || 10, ignoreToday: true, reviews: false} : mode === "review" ? {newLimit: 0} : {});
+      VS = Object.assign(base, {sid: view.sid, key, mode, cur: null, shown: false, done: 0, again: 0});
     }
-    const head = card(view.mode === "all" ? "Học tất cả · trộn ngẫu nhiên" : view.mode === "more" ? "Học thêm từ mới" : "Học ngẫu nhiên · lịch ôn kiểu Anki");
+    const head = card(mode === "all" ? "Học tất cả · trộn ngẫu nhiên" : mode === "more" ? "Học thêm từ mới"
+      : mode === "review" ? "Ôn thẻ đến hạn · mọi unit" : "Học ngẫu nhiên · lịch ôn kiểu Anki");
     const stat = h("div");
     head.append(stat);
-    head.append(h("p", "tiny", view.mode === "all"
-      ? "Mọi từ của module theo thứ tự ngẫu nhiên. Từ chưa tới hạn mà bấm Lại thì học lại như Anki; nhớ thì giữ lịch ôn cũ."
-      : "Nhìn từ tiếng Anh, tự nhớ nghĩa rồi hiện đáp án và tự chấm: Lại (quên), Khó, Được, Dễ. Từ nhớ tốt thì lâu mới gặp lại, quên thì gặp lại ngay trong lượt này."));
+    head.append(h("p", "tiny", mode === "all"
+      ? "Mọi từ của unit theo thứ tự ngẫu nhiên. Từ chưa tới hạn mà bấm Lại thì học lại như Anki; nhớ thì giữ lịch ôn cũ."
+      : (mode === "review" ? "Thẻ đến hạn của mọi unit đã học, trộn ngẫu nhiên. " : "")
+        + "Nhìn từ tiếng Anh, tự nhớ nghĩa rồi hiện đáp án và tự chấm: Lại (quên), Khó, Được, Dễ. Từ nhớ tốt thì lâu mới gặp lại, quên thì gặp lại ngay trong lượt này."));
     root.append(head);
     const box = card();
     box.classList.add("bk-fcard");
@@ -1362,7 +1406,7 @@ const BookUI = (() => {
       const st = BookCore.srsStats(deck, sts, now);
       box.append(h("h3", "sec-title", VS.done ? "Xong lượt học" : "Lúc này không còn thẻ nào cần học"));
       box.append(h("p", "small", (VS.done ? "Đã trả lời " + VS.done + " thẻ" + (VS.again ? ", bấm Lại " + VS.again + " lần" : "") + ". " : "")
-        + "Module này: đã học " + st.review + "/" + st.total + " từ, còn " + st.fresh + " từ chưa học."));
+        + (scope.whole ? "Cả sách" : "Unit này") + ": đã học " + st.review + "/" + st.total + " từ, còn " + st.fresh + " từ chưa học."));
       const next = deck.map(c => sts[c.id]).filter(x => x && x.q === "review" && !BookCore.srsDue(x, now))
         .reduce((m, x) => Math.min(m, x.due), Infinity);
       if(VS.learn.length){
@@ -1371,9 +1415,12 @@ const BookUI = (() => {
       } else if(isFinite(next)) box.append(h("p", "small", "Thẻ ôn kế tiếp đến hạn sau " + BookCore.srsFmt(next - now) + "."));
       const row = h("div", "rowx bk-fc-acts");
       if(VS.learn.length) row.append(btn("Học tiếp ngay", "btn-primary btn-sm", () => { VS.learn.forEach(x => { x.due = nowMs(); }); paint(); }));
-      if(st.fresh) row.append(btn("Học thêm 10 từ mới", VS.learn.length ? "btn-sm" : "btn-primary btn-sm", () => vocabGo(bookId, sec, "more", {n: 10})));
-      row.append(btn("Học tất cả " + deck.length + " từ (trộn ngẫu nhiên)", "btn-sm", () => vocabGo(bookId, sec, "all")),
-                 btn("Xem tất cả từ", "btn-sm", () => go("vocab", {bookId, sec: sec.id, mode: "list"})));
+      if(scope.whole) row.append(btn("← Danh sách unit", "btn-sm", () => go("book", {bookId})));
+      else {
+        if(st.fresh) row.append(btn("Học thêm 10 từ mới", VS.learn.length ? "btn-sm" : "btn-primary btn-sm", () => vocabGo(bookId, scope.item, "more", {n: 10})));
+        row.append(btn("Học tất cả " + deck.length + " từ (trộn ngẫu nhiên)", "btn-sm", () => vocabGo(bookId, scope.item, "all")),
+                   btn("Xem tất cả từ", "btn-sm", () => go("vocab", {bookId, item: scope.item, mode: "list"})));
+      }
       box.append(row);
     }
 
@@ -1392,7 +1439,7 @@ const BookUI = (() => {
         else if(BookCore.srsDue(x, now)) n.due++;
         else n.later++;
       });
-      stat.append(srsCounts(n.fresh, n.learn, n.due, n.later));
+      stat.append(srsCounts(scope.whole ? null : n.fresh, n.learn, n.due, n.later));
       if(VS.done) stat.append(h("p", "tiny", "Đã trả lời " + VS.done + (VS.again ? " · bấm Lại " + VS.again : "")));
       box.textContent = "";
       box.classList.remove("bk-fc-done");
@@ -1437,17 +1484,18 @@ const BookUI = (() => {
     paint();
   }
 
-  function vocabList(bookId, sec, deck){
+  /* Xem tất cả từ của một unit: từ trong sách rồi từ thêm theo chủ đề, mỗi từ kèm trạng thái ôn. */
+  function vocabList(bookId, scope, deck){
     const sts = vocabStates(bookId), now = nowMs();
     const st = BookCore.srsStats(deck, sts, now);
     const head = card("Tất cả từ vựng · " + deck.length + " từ");
-    head.append(h("h2", "sec-title", sec.title), srsCounts(st.newAvail, st.learn, st.dueRev));
+    head.append(h("h2", "sec-title", scope.name), srsCounts(st.newAvail, st.learn, st.dueRev));
     head.append(h("p", "tiny", "Đã học " + st.review + "/" + st.total + " từ (thuộc lâu " + st.mature + "), "
-      + st.fresh + " từ chưa học. Thẻ lấy từ video của từng unit: từ trong sách và từ thêm theo chủ đề."));
+      + st.fresh + " từ chưa học. Thẻ lấy từ video của unit: từ trong sách và từ thêm theo chủ đề."));
     const row = h("div", "rowx");
     row.style.flexWrap = "wrap"; row.style.marginTop = "10px";
-    row.append(btn("Học ngẫu nhiên", "btn-primary btn-sm", () => vocabGo(bookId, sec, "study")),
-               btn("Học tất cả (trộn ngẫu nhiên)", "btn-sm", () => vocabGo(bookId, sec, "all")));
+    row.append(btn("Học ngẫu nhiên", "btn-primary btn-sm", () => vocabGo(bookId, scope.item, "study")),
+               btn("Học tất cả (trộn ngẫu nhiên)", "btn-sm", () => vocabGo(bookId, scope.item, "all")));
     head.append(row);
     const hideL = h("label", "small bk-vhide");
     const cb = document.createElement("input");
@@ -1461,32 +1509,29 @@ const BookUI = (() => {
       list.classList.toggle("hide", VHIDE);
       list.querySelectorAll(".bk-vrow.open").forEach(r => r.classList.remove("open"));
     };
-    const per = {};
-    deck.forEach(c => { per[c.item] = (per[c.item] || 0) + 1; });
-    let cur = null, group = null;
-    deck.forEach(c => {
-      if(c.item !== cur){
-        cur = c.item;
-        group = card((c.no != null ? "Unit " + c.no + " · " : "") + c.unit + " · " + per[c.item] + " từ");
-        group.classList.add("bk-vgrp");
-        list.append(group);
-      }
-      const r = h("div", "bk-vrow");
-      r.tabIndex = 0;
-      const s = BookCore.srsStatus(sts[c.id], now);
-      const line = h("div", "bk-vline");
-      line.append(h("b", "bk-ven", c.en));
-      if(c.pos) line.append(h("i", "bk-vpos", c.pos));
-      if(c.kind === "x") line.append(h("span", "bk-kind", KIND_TXT.x));
-      line.append(h("span", "bk-st " + s.k, s.text));
-      if(speakable()) line.append(sayBtn(c.en));
-      r.append(line, h("div", "bk-vvi", c.vi));
-      if(c.ex) r.append(h("div", "bk-vex", c.ex));
-      r.append(h("div", "bk-vhint", "chạm để xem nghĩa"));
-      const flip = () => { if(list.classList.contains("hide")) r.classList.toggle("open"); };
-      r.onclick = flip;
-      r.onkeydown = ev => { if(ev.target === r && (ev.key === "Enter" || ev.key === " ")){ ev.preventDefault(); flip(); } };
-      group.append(r);
+    ["b", "x"].forEach(k => {
+      const cards = deck.filter(c => (c.kind === "x" ? "x" : "b") === k);
+      if(!cards.length) return;
+      const group = card(KIND_HEAD[k] + " · " + cards.length + " từ");
+      group.classList.add("bk-vgrp");
+      cards.forEach(c => {
+        const r = h("div", "bk-vrow");
+        r.tabIndex = 0;
+        const s = BookCore.srsStatus(sts[c.id], now);
+        const line = h("div", "bk-vline");
+        line.append(h("b", "bk-ven", c.en));
+        if(c.pos) line.append(h("i", "bk-vpos", c.pos));
+        line.append(h("span", "bk-st " + s.k, s.text));
+        if(speakable()) line.append(sayBtn(c.en));
+        r.append(line, h("div", "bk-vvi", c.vi));
+        if(c.ex) r.append(h("div", "bk-vex", c.ex));
+        r.append(h("div", "bk-vhint", "chạm để xem nghĩa"));
+        const flip = () => { if(list.classList.contains("hide")) r.classList.toggle("open"); };
+        r.onclick = flip;
+        r.onkeydown = ev => { if(ev.target === r && (ev.key === "Enter" || ev.key === " ")){ ev.preventDefault(); flip(); } };
+        group.append(r);
+      });
+      list.append(group);
     });
     root.append(list);
   }

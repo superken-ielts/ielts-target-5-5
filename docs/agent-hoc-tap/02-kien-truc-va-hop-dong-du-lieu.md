@@ -317,7 +317,7 @@ students/<slug>/books/<bookId>/answers/<sessionId>   câu trả lời của từ
   section một tài liệu con `students/<slug>/books/<bookId>/vocab/<sectionId>`:
   `{"schema": "book-vocab/1", "bookId", "sec", "cards": {"U60:nice to meet you": {"q": "review", "ivl": 4, …, "t": …}}}`.
   Lý do: mỗi tài liệu tối đa 256 KiB, cả bộ Oxford học hết khoảng 440 KB. Hợp nhất theo `t` từng thẻ; chỉ ghi tài liệu
-  khác bản trên máy chủ. Chi tiết: file 09 mục 5.10.
+  khác bản trên máy chủ. Từ đợt 46 giao diện chia thẻ theo unit; tài liệu vẫn theo section. Chi tiết: file 09 mục 5.10.
 - `S` hiện tại thêm đúng một trường nhỏ `books: ["ielts-target-5.0"]` để các nút xóa và xuất
   JSON biết phải xử lý những tài liệu nào.
 - Không ghi vào `roster/<slug>`. Tab Lịch sử không hiện tiến độ sách.

@@ -321,13 +321,16 @@ const vocabEntry = {
           U02: [["one", "một"], ["one", "duy nhất"], ["noon", "trưa", "At noon.", "", "b"]], U03: [["Monday", "thứ Hai"]]}
 };
 
-test("thẻ từ: bộ thẻ theo section, trùng cả chữ lẫn nghĩa thì giữ thẻ đầu, mã thẻ ổn định", () => {
-  const deck = C.vocabDeck(vocabEntry, "M1");
-  assert.deepEqual(deck.map(c => c.id), ["U01:one", "U01:two", "U02:one", "U02:noon"]);
-  assert.deepEqual(deck.map(c => c.vi), ["một", "hai", "duy nhất", "trưa"]);
-  assert.deepEqual([deck[1].pos, deck[1].kind, deck[0].ex, deck[0].no, deck[0].unit, deck[3].kind], ["n", "x", "One cat.", 1, "Numbers", "b"]);
-  assert.equal(C.vocabDeck(vocabEntry, "M2").length, 1);
-  assert.deepEqual([C.vocabDeck(vocabEntry, "nope"), C.vocabDeck({book: vocabEntry.book}, "M1")], [[], []]);
+test("thẻ từ: mỗi unit một bộ thẻ (đợt 46), mã thẻ trùng thì giữ thẻ đầu; ôn tập gom mọi unit theo thứ tự sách", () => {
+  const u1 = C.unitDeck(vocabEntry, "U01");
+  assert.deepEqual(u1.map(c => c.id), ["U01:one", "U01:two"]);              // "one" lần hai bỏ
+  assert.deepEqual([u1[1].en, u1[1].pos, u1[1].kind, u1[0].ex, u1[0].no, u1[0].unit, u1[0].kind],
+                   ["Two ", "n", "x", "One cat.", 1, "Numbers", "b"]);
+  const u2 = C.unitDeck(vocabEntry, "U02");                                 // unit khác: thẻ riêng, kể cả chữ đã có ở U01
+  assert.deepEqual(u2.map(c => [c.id, c.vi]), [["U02:one", "một"], ["U02:noon", "trưa"]]);
+  assert.deepEqual([C.unitDeck(vocabEntry, "T1"), C.unitDeck(vocabEntry, "nope"), C.unitDeck({book: vocabEntry.book}, "U01")], [[], [], []]);
+  assert.deepEqual(C.bookDeck(vocabEntry).map(c => c.id), ["U01:one", "U01:two", "U02:one", "U02:noon", "U03:monday"]);
+  assert.deepEqual([C.bookDeck({}), C.bookDeck(undefined)], [[], []]);
 });
 
 test("thẻ từ: lượt học — thẻ đến hạn và tối đa 20 từ mới mỗi ngày, trộn ngẫu nhiên; thẻ đang học theo giờ tới hạn", () => {
@@ -403,20 +406,23 @@ test("thẻ từ trên máy chủ: mỗi section một tài liệu, tiến độ
 });
 
 const OWS = new URL("../../books/book_oxford_word_skills_basic/", import.meta.url);
-test("thẻ từ của Oxford Word Skills Basic: mỗi module có bộ thẻ từ video nghe – viết", { skip: !existsSync(new URL("lessons/vocab.json", OWS)) }, () => {
+test("thẻ từ của Oxford Word Skills Basic: mỗi unit có video nghe – viết có bộ thẻ riêng", { skip: !existsSync(new URL("lessons/vocab.json", OWS)) }, () => {
   const book = JSON.parse(readFileSync(new URL("book.json", OWS), "utf8"));
   const { items } = JSON.parse(readFileSync(new URL("lessons/vocab.json", OWS), "utf8"));
   const entry = {book, vocab: items};
   const units = new Set(JSON.parse(readFileSync(new URL("lessons/lessons.json", OWS), "utf8")).lessons
     .filter(l => l.id.endsWith("-dictation")).map(l => l.item));
   assert.deepEqual(Object.keys(items).sort(), [...units].sort());       // mỗi unit có video nghe – viết đều có thẻ
-  for(const sec of book.sections){
-    const deck = C.vocabDeck(entry, sec.id);
-    const has = sec.items.some(it => units.has(it.id));
-    assert.equal(deck.length > 0, has, sec.id);
-    assert.equal(new Set(deck.map(c => c.id)).size, deck.length, sec.id);
-    for(const c of deck) assert.ok(c.en && c.vi && ["b", "x"].includes(c.kind), c.id);
+  let total = 0;
+  for(const sec of book.sections) for(const it of sec.items){
+    const deck = C.unitDeck(entry, it.id);
+    assert.equal(deck.length > 0, units.has(it.id), it.id);
+    assert.equal(deck.length, (items[it.id] || []).length, it.id);           // vocab.py đã bỏ chữ trùng trong unit
+    assert.equal(new Set(deck.map(c => c.id)).size, deck.length, it.id);
+    for(const c of deck) assert.ok(c.en && c.vi && ["b", "x"].includes(c.kind) && c.item === it.id && c.no === it.no, c.id);
+    total += deck.length;
   }
+  assert.equal(C.bookDeck(entry).length, total);
 });
 
 test("thẻ từ: học hết mọi thẻ thì tài liệu của mỗi section trên máy chủ vẫn dưới trần 256 KiB của db", () => {
@@ -426,12 +432,12 @@ test("thẻ từ: học hết mọi thẻ thì tài liệu của mỗi section t
     const book = JSON.parse(readFileSync(new URL("book.json", dir), "utf8"));
     const entry = {book, vocab: JSON.parse(readFileSync(new URL("lessons/vocab.json", dir), "utf8")).items};
     const all = {};
-    for(const sec of book.sections) for(const c of C.vocabDeck(entry, sec.id)) all[c.id] = big;
+    for(const c of C.bookDeck(entry)) all[c.id] = big;
     const parts = C.splitVocab(all, book);
     assert.equal(Object.values(parts).reduce((n, x) => n + Object.keys(x).length, 0), Object.keys(all).length);
     for(const [sec, cards] of Object.entries(parts)){
       const bytes = Buffer.byteLength(C.stableJSON(C.vocabDoc("book-id-dai-vua-phai", sec, cards)));
-      assert.ok(bytes < 160 * 1024, `${sec}: ${bytes} byte`);   // module lớn nhất (People, 445 thẻ) khoảng 65 KB; cả bộ Oxford chung một tài liệu thì khoảng 440 KB
+      assert.ok(bytes < 160 * 1024, `${sec}: ${bytes} byte`);   // module lớn nhất (People, 450 thẻ) khoảng 65 KB; cả bộ Oxford chung một tài liệu thì khoảng 440–475 KB
     }
   }
 });

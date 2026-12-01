@@ -531,14 +531,17 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("thẻ từ vựng kiểu Anki (đợt 45): mỗi module Oxford có Học ngẫu nhiên và Xem tất cả; chấm thẻ lưu vào tiến độ sách", async () => {
-    const bars = page.locator("#p-book .bk-vocab");
-    assert.equal(await bars.count(), 10);                                // Basic English … Social English (Language chưa có video)
-    const social = bars.nth(9);
-    assert.match(await social.textContent(), /Từ vựng · 426 từ/);
-    assert.match(await social.textContent(), /20 mới/);                  // 20 từ mới mỗi ngày mỗi module, như Anki
-    await social.locator("button", { hasText: "Học ngẫu nhiên" }).click();
+  await step("thẻ từ vựng kiểu Anki chia theo unit (đợt 45–46): mỗi unit Oxford có Học ngẫu nhiên và Xem tất cả; Ôn từ vựng gom thẻ đến hạn", async () => {
+    assert.equal(await page.locator("#p-book > .bk-vocab").count(), 0);          // không còn thanh gộp theo module
+    assert.equal(await page.locator("#p-book .bk-unit .bk-vocab").count(), 69);  // Unit 1–69 (Language chưa có video)
+    assert.match(await page.textContent("#p-book .bk-vreview"), /3254 từ ở 69 unit/);
+    const u60 = page.locator("#p-book .bk-unit", { hasText: "Unit 60 · Meeting people" });
+    const bar = u60.locator(".bk-vocab");
+    assert.match(await bar.textContent(), /Từ vựng · 46 từ/);
+    assert.match(await bar.textContent(), /20 mới/);                             // 20 từ mới mỗi ngày mỗi unit, như Anki
+    await bar.locator("button", { hasText: "Học ngẫu nhiên" }).click();
     await page.waitForSelector("#p-book .bk-fcard .bk-show");
+    assert.match(await page.textContent("#p-book .reader-title"), /Từ vựng · Unit 60 · Meeting people/);
     assert.equal(await page.locator("#p-book .bk-grades").count(), 0);   // chưa hiện đáp án thì chưa chấm
     await page.keyboard.press("Space");
     assert.deepEqual(await page.locator("#p-book .bk-grades button").allTextContents(), ["Lại1 ph", "Khó6 ph", "Được10 ph", "Dễ4 ngày"]);
@@ -546,15 +549,18 @@ try{
     await page.waitForSelector("#p-book .bk-fcard .bk-show");
     assert.match(await page.locator("#p-book .bk-srs-n").first().textContent(), /18 mới\s*1 đang học/);
     const saved = await page.evaluate(() => Object.entries(localStorage).filter(([k]) => /:book:oxford-word-skills-basic$/.test(k))
-      .flatMap(([, v]) => Object.values(JSON.parse(v).vocab || {})));
-    assert.deepEqual(saved.map(x => [x.q, x.step]), [["learn", 1]]);
-    await page.click("#p-book .reader-bar button");
-    await page.waitForSelector("#p-book .bk-next");
-    assert.match(await bars.nth(9).textContent(), /19 mới\s*1 đang học/);
-    await bars.nth(9).locator("button", { hasText: "Xem tất cả" }).click();
+      .flatMap(([, v]) => Object.entries(JSON.parse(v).vocab || {})));
+    assert.deepEqual(saved.map(([id, x]) => [id.split(":")[0], x.q, x.step]), [["U60", "learn", 1]]);
+    await page.click("#p-book .reader-bar button");                      // quay về đúng thẻ Unit 60
+    await page.waitForSelector("#p-book .bk-vreview");
+    const at = await u60.boundingBox();
+    assert.ok(at.y >= 0 && at.y < 844, "Unit 60 nằm trong màn hình: " + at.y);
+    assert.match(await bar.textContent(), /19 mới\s*1 đang học/);
+    assert.match(await page.textContent("#p-book .bk-vreview"), /Đã học 1\/3254 từ ở 1\/69 unit/);
+    await bar.locator("button", { hasText: "Xem tất cả" }).click();
     await page.waitForSelector("#p-book .bk-vlist");
-    assert.equal(await page.locator("#p-book .bk-vrow").count(), 426);
-    assert.equal(await page.locator("#p-book .bk-vgrp").count(), 10);    // Unit 60–69
+    assert.equal(await page.locator("#p-book .bk-vrow").count(), 46);
+    assert.deepEqual(await page.locator("#p-book .bk-vgrp .eyebrow").allTextContents(), ["Từ trong sách · 30 từ", "Từ thêm theo chủ đề · 16 từ"]);
     assert.equal(await page.locator("#p-book .bk-vrow .bk-st.learn").count(), 1);
     await page.check("#p-book .bk-vhide input");                         // ẩn nghĩa để tự kiểm tra, chạm vào từ thì hiện
     const vi = page.locator("#p-book .bk-vrow .bk-vvi").first();
@@ -563,12 +569,19 @@ try{
     assert.equal(await vi.isVisible(), true);
     await page.locator("#p-book button", { hasText: "Học tất cả" }).click();
     await page.waitForSelector("#p-book .bk-fcard .bk-show");
-    assert.match(await page.locator("#p-book .bk-srs-n").first().textContent(), /42\d mới\s*\d đang học/);   // cả 426 từ, trộn ngẫu nhiên
+    assert.match(await page.locator("#p-book .bk-srs-n").first().textContent(), /4\d mới\s*\d đang học/);   // cả 46 từ của unit, trộn ngẫu nhiên
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-vreview");
+    await page.locator("#p-book .bk-vreview button", { hasText: "Ôn thẻ đến hạn" }).click();   // thẻ đang học của mọi unit, không có từ mới
+    await page.waitForSelector("#p-book .bk-fcard .bk-show");
+    assert.match(await page.textContent("#p-book .reader-title"), /Ôn từ vựng · Oxford Word Skills Basic/);
+    assert.doesNotMatch(await page.locator("#p-book .bk-srs-n").first().textContent(), /mới/);
+    assert.match(await page.textContent("#p-book .bk-fc-top"), /Unit 60 · Meeting people/);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("thẻ từ đồng bộ (đợt 45): mỗi module một tài liệu db, tiến độ sách không chứa thẻ, chỉ ghi tài liệu đổi", async () => {
+  await step("thẻ từ đồng bộ (đợt 45): mỗi module một tài liệu db (thẻ chia theo unit), tiến độ sách không chứa thẻ, chỉ ghi tài liệu đổi", async () => {
     // db giả trong trang (như claude.use("db")): ghi lại mọi lần đọc / ghi
     const ctx2 = await browser.newContext({ viewport: { width: 390, height: 844 } });
     await ctx2.addInitScript(() => {
@@ -605,9 +618,12 @@ try{
       assert.equal(await count("get", base + "/vocab/M01"), 1);                // mỗi module có thẻ một lần đọc
       const ox = p2.locator("#p-book .bk-lib", { has: p2.locator("h3", { hasText: /^Oxford Word Skills Basic$/ }) });
       await ox.locator(".btn-primary").click();
-      const social = p2.locator("#p-book .bk-vocab").nth(9);
-      await p2.waitForFunction(() => { const b = document.querySelectorAll("#p-book .bk-vocab")[9]; return !!b && /đã học 1/.test(b.textContent); });
-      await social.locator("button", { hasText: "Học ngẫu nhiên" }).click();
+      const u60 = p2.locator("#p-book .bk-unit", { hasText: "Unit 60 · Meeting people" }).locator(".bk-vocab");
+      await p2.waitForFunction(() => {
+        const u = [...document.querySelectorAll("#p-book .bk-unit")].find(x => x.dataset.item === "U60");
+        return !!u && /đã học 1/.test(u.querySelector(".bk-vocab").textContent);
+      });
+      await u60.locator("button", { hasText: "Học ngẫu nhiên" }).click();
       await p2.waitForSelector("#p-book .bk-fcard .bk-show");
       await p2.keyboard.press("Space");
       await p2.keyboard.press("3");

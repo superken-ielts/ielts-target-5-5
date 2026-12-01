@@ -11,9 +11,10 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   và commit cả hai bản dựng.
 - JS thuần, không framework. Dữ liệu từ người dùng hoặc từ gói sách chỉ hiện bằng `textContent`.
 - Thẻ từ (đợt 45): `books/<sách>/lessons/vocab.json` sinh từ cảnh `dictation` (phần 1–2) và `words` của kịch bản video
-  (`cd agents && python -m lesson_video vocab ../books/<sách>`; `build` và `prune` tự ghi lại), không sửa tay. Tab Sách: module
-  có thẻ hiện thanh "Từ vựng" — Học ngẫu nhiên (lịch ôn kiểu Anki ở `core.js`, 20 từ mới / ngày) và Xem tất cả; trạng thái
-  thẻ ở `vocab` của tiến độ sách — file 09 mục 5.10.
+  (`cd agents && python -m lesson_video vocab ../books/<sách>`; `build` và `prune` tự ghi lại), không sửa tay. Tab Sách (đợt 46,
+  người học: "từ vựng cần chia theo unit"): mỗi unit có thẻ hiện thanh "Từ vựng" trong thẻ unit — Học ngẫu nhiên (lịch ôn kiểu
+  Anki ở `core.js`, 20 từ mới / ngày mỗi unit) và Xem tất cả; thẻ "Ôn từ vựng" trên trang sách gom thẻ đến hạn của mọi unit;
+  trạng thái thẻ ở `vocab` của tiến độ sách (máy chủ: mỗi section một tài liệu) — file 09 mục 5.10.
 - Mã chèn vào trang không được chứa chuỗi đóng thẻ `</` (build sẽ báo lỗi).
 
 ## Agent nhập sách
