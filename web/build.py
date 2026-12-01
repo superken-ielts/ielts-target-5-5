@@ -163,7 +163,7 @@ def collect_docs() -> dict:
 
 
 def collect_books() -> dict:
-    """Gom book.json + plan.json cua moi sach da qua agent nhap sach."""
+    """Gom book.json + plan.json cua moi sach da qua agent nhap sach (kem video bai giang va the tu neu co)."""
     books = {}
     for book_json in sorted(BOOKS_DIR.glob("*/book.json")):
         plan_json = book_json.with_name("plan.json")
@@ -174,7 +174,10 @@ def collect_books() -> dict:
         # Video bai giang do agents/lesson_video sinh (khong bat buoc)
         lessons_json = book_json.parent / "lessons" / "lessons.json"
         lessons = json.loads(lessons_json.read_text(encoding="utf-8"))["lessons"] if lessons_json.exists() else []
-        books[book["id"]] = {"dir": book_json.parent.name, "book": book, "plan": plan, "lessons": lessons}
+        # The tu on kieu Anki theo module (lessons/vocab.json do `python -m lesson_video vocab` sinh, khong bat buoc)
+        vocab_json = book_json.parent / "lessons" / "vocab.json"
+        vocab = json.loads(vocab_json.read_text(encoding="utf-8"))["items"] if vocab_json.exists() else {}
+        books[book["id"]] = {"dir": book_json.parent.name, "book": book, "plan": plan, "lessons": lessons, "vocab": vocab}
     return books
 
 
@@ -240,7 +243,9 @@ def main() -> None:
     for rel in docs:
         print(f"  - {rel}")
     for bid, b in books.items():
-        print(f"Da nhung sach {bid} ({b['dir']}): {len(b['plan']['sessions'])} phien, {len(b['lessons'])} video bai giang.")
+        cards = sum(len(v) for v in b["vocab"].values())
+        print(f"Da nhung sach {bid} ({b['dir']}): {len(b['plan']['sessions'])} phien, {len(b['lessons'])} video bai giang"
+              + (f", {cards} the tu." if cards else "."))
     print()
     print(f"{OUT_ARTIFACT.name:24s} {len(artifact):>9,} bytes  -> dang len Claude Artifact")
     print(f"{OUT_STANDALONE.name:24s} {len(standalone):>9,} bytes  -> tu host")

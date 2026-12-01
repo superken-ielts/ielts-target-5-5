@@ -313,6 +313,11 @@ students/<slug>/books/<bookId>/answers/<sessionId>   câu trả lời của từ
 
 - **Hợp nhất theo từng phiên:** bản ghi nào có `t` lớn hơn thì thắng. Không xóa vật lý —
   bỏ đánh dấu là ghi `st: "todo"` với `t` mới. Nhờ vậy hai thiết bị học song song không đè nhau.
+- **Thẻ từ (đợt 45):** trạng thái ôn từng thẻ (`vocab` trong tiến độ trên máy này) không gửi trong tài liệu trên. Mỗi
+  section một tài liệu con `students/<slug>/books/<bookId>/vocab/<sectionId>`:
+  `{"schema": "book-vocab/1", "bookId", "sec", "cards": {"U60:nice to meet you": {"q": "review", "ivl": 4, …, "t": …}}}`.
+  Lý do: mỗi tài liệu tối đa 256 KiB, cả bộ Oxford học hết khoảng 440 KB. Hợp nhất theo `t` từng thẻ; chỉ ghi tài liệu
+  khác bản trên máy chủ. Chi tiết: file 09 mục 5.10.
 - `S` hiện tại thêm đúng một trường nhỏ `books: ["ielts-target-5.0"]` để các nút xóa và xuất
   JSON biết phải xử lý những tài liệu nào.
 - Không ghi vào `roster/<slug>`. Tab Lịch sử không hiện tiến độ sách.

@@ -32,6 +32,9 @@ unit hai video như đợt 37–38.
 Đợt 44, người học: "tiếp tục xong tới đâu commit push main tới đó" — module Social English (Unit 60–69), mỗi unit hai
 video như đợt 37–43; xong unit nào thì đưa lên `main` unit đó.
 
+Đợt 45, người học: "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống
+như anki" — thẻ từ của mỗi module trong tab Sách, lấy từ video nghe – viết, ôn theo lịch kiểu Anki (mục 5.10).
+
 | Thành phần | Ở đâu |
 |---|---|
 | Sách, hồ sơ lộ trình | `books/book_oxford_word_skills_basic/`: `Oxford_Word_Skills_Bas.pdf` (bản quét, 254 trang), `book.yaml` (mẫu `lessons-v1`), `book.json`, `plan.json`, `report.md`, `web/` (122 đoạn PDF, 83 MB) |
@@ -40,6 +43,7 @@ video như đợt 37–43; xong unit nào thì đưa lên `main` unit đó.
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
 | Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–69 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
+| Thẻ từ trong app (đợt 45) | `lessons/vocab.json` (sinh từ video nghe – viết bằng `python -m lesson_video vocab`); tab Sách: mỗi module có Học ngẫu nhiên (kiểu Anki) và Xem tất cả (mục 5.10) |
 
 ---
 
@@ -1209,9 +1213,99 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 68 · Opinions | `U68-opinions-dictation` | 10:07 | 20 · 10 | 21 | 38 |
 | 69 · Using the phone | `U69-using-the-phone-dictation` | 9:48 | 31 · 34 | 14 | 34 |
 
+### 5.10 Thẻ từ trong app — ôn kiểu Anki theo module (đợt 45)
+
+Người học: "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống như
+anki". Checklist P2-80.
+
+**Nguồn thẻ.** Video nghe – viết (mục 5.9) đã có đủ một thẻ từ: chữ tiếng Anh, nghĩa tiếng Việt, câu ví dụ, từ loại. Lệnh
+`cd agents && python -m lesson_video vocab ../books/<sách>` (`lesson_video/vocab.py`) gom thẻ từ mọi `lessons/*.yaml` vào
+`lessons/vocab.json`:
+
+| Cảnh | Phần (`chapter`) | Thẻ |
+|---|---|---|
+| `dictation` | "1. Từ trong sách" | loại `b` (trong sách): `answer`, `vi`, `ex`, `pos` |
+| `dictation` | "2. Từ thêm theo chủ đề" | loại `x` (nhãn "từ thêm") |
+| `dictation` | "3. Câu giao tiếp" | không lấy — câu, không phải từ |
+| `words` (cuối video Giai đoạn 0, file 08 mục 6.9) | — | loại `b`; `vi` dạng "nghĩa — cụm ví dụ" tách thành nghĩa và ví dụ |
+
+- Thẻ gắn với unit của video (`activity` → mục trong `book.json`); trong một unit, chữ tiếng Anh trùng nhau (không phân
+  biệt hoa thường và khoảng trắng) thì giữ thẻ đầu. File một thẻ một dòng (`[tiếng Anh, nghĩa, ví dụ, từ loại, loại]`) để
+  diff dễ đọc. `build` và `prune` tự ghi lại, nên làm video nghe – viết Unit 70 trở đi thì module Language tự có thẻ.
+- Không sửa tay: sửa `work/dictation/units_*.py`, sinh lại kịch bản rồi `build` (hoặc chạy `vocab`), rồi `python3 web/build.py`
+  (nhúng `vocab.json` cùng `lessons.json`).
+- Test `test_vocab_cards_from_dictation_and_words` (gom đúng, bỏ trùng, bỏ phần 3, ghi lại không đổi thì không ghi file) và
+  `test_committed_vocab_matches_scripts` (file đã commit khớp kịch bản).
+- Đợt 45: Oxford Word Skills Basic 3254 thẻ, 69 unit (1903 từ trong sách, 1351 từ thêm); English Unlimited A2 101 thẻ (Unit 3–5).
+
+**Bộ thẻ module.** Mỗi section của `book.json` (module của sách) gom thẻ của các unit trong đó; thẻ trùng cả chữ lẫn nghĩa ở
+hai unit chỉ còn một. Mã thẻ `<unit>:<chữ tiếng Anh viết thường>` (ví dụ `U60:nice to meet you`): sửa nghĩa hay câu ví dụ
+thì giữ lịch ôn, đổi chữ tiếng Anh thì thành thẻ mới.
+
+| Module | Từ | Module | Từ |
+|---|---|---|---|
+| 1 Basic English | 348 | 6 Places | 375 |
+| 2 People | 445 | 7 Study and work | 274 |
+| 3 Everyday life | 327 | 8 Hobbies and interests | 266 |
+| 4 Food and drink | 253 | 9 Holidays | 262 |
+| 5 Getting around | 227 | 10 Social English | 426 |
+
+Module 11 Language chưa có thẻ (chưa có video). English Unlimited A2: Chặng 1 có 42 từ, Chặng 2 có 59.
+
+**Trong tab Sách.** Trên trang sách, dưới tiêu đề mỗi module có thẻ là thanh "Từ vựng · N từ · đã học R". Thanh ghi số từ
+mới, đang học, đến hạn và có hai nút:
+
+- **Học ngẫu nhiên** — lượt học gồm thẻ ôn đến hạn hôm nay và tối đa 20 từ mới mỗi ngày cho mỗi module, trộn ngẫu nhiên.
+  - Mặt trước: chữ tiếng Anh, từ loại, 🔊. Bấm "Hiện đáp án" (phím cách hoặc Enter) thì hiện nghĩa, câu ví dụ (🔊) và bốn nút
+    chấm Lại / Khó / Được / Dễ (phím 1–4). Mỗi nút ghi khoảng ôn kế tiếp như Anki ("1 ph", "6 ph", "10 ph", "4 ngày").
+  - Thẻ đang học quay lại trong lượt khi tới giờ. Hết thẻ khác thì được học trước tối đa 20 phút.
+  - Hết lượt thì hiện số thẻ đã trả lời, thẻ kế tiếp đến hạn khi nào, và các nút: Học tiếp ngay (khi còn thẻ đang học), Học
+    thêm 10 từ mới (vượt giới hạn ngày), Học tất cả N từ (trộn ngẫu nhiên), Xem tất cả từ.
+- **Xem tất cả** — mọi từ của module, gom theo unit.
+  - Mỗi dòng: chữ tiếng Anh, từ loại, nhãn "từ thêm", trạng thái ("mới", "đang học", "đến hạn", "ôn sau 4 ngày"…), 🔊, nghĩa
+    và câu ví dụ.
+  - Ô "Ẩn nghĩa tiếng Việt — chạm vào từ để xem" để tự kiểm tra.
+  - Nút Học ngẫu nhiên và Học tất cả (trộn ngẫu nhiên, cả bộ). Khi học tất cả, thẻ ôn chưa tới hạn mà nhớ (Khó / Được / Dễ)
+    thì giữ lịch cũ, quên (Lại) thì học lại như Anki.
+
+🔊 dùng giọng đọc của trình duyệt (`speechSynthesis`, en-GB); máy không có giọng thì không có nút.
+
+**Lịch ôn — như Anki mặc định** (`BookCore.SRS`, `srsAnswer`):
+
+| Thẻ | Lại | Khó | Được | Dễ |
+|---|---|---|---|---|
+| Mới / đang học (bước 1 phút, 10 phút) | về bước đầu (1 phút) | ở lại bước (bước đầu: 5,5 phút) | sang bước sau; hết bước thì ôn sau 1 ngày | ôn sau 4 ngày |
+| Ôn (khoảng I ngày, hệ số E) | học lại 10 phút; E −20 điểm % (thấp nhất 130 %); I về 1 ngày | max(I + 1, I × 1,2); E −15 điểm % | max(Khó + 1, I × E) | max(Được + 1, I × E × 1,3); E +15 điểm % |
+
+- Hệ số ban đầu 250 %, khoảng ôn tối đa 100 năm.
+- Thẻ ôn đến hạn tính theo ngày: đến hạn hôm nay thì ôn được từ đầu ngày. Thẻ đang học tính theo phút.
+- "Từ mới hôm nay" đếm thẻ có ngày học đầu tiên (`f`) là hôm nay.
+
+**Lưu và đồng bộ.** Trên máy này, trạng thái thẻ nằm trong tiến độ sách (`vocab`, localStorage
+`ielts-gt-40w-v1:<slug>:book:<id>`):
+
+```json
+"U60:nice to meet you": {"q": "review", "step": 0, "ivl": 4, "ease": 2500, "due": 1765000000000, "reps": 2, "lapses": 0, "f": "2026-12-01", "t": 1764650000000}
+```
+
+`q` là learn / review / relearn. `f` là ngày học lần đầu, để đếm từ mới trong ngày.
+
+Trên máy chủ, mỗi tài liệu `db` tối đa 256 KiB. Học hết bộ Oxford thì trạng thái thẻ khoảng 440 KB, để chung tài liệu
+`students/<slug>/books/<id>` thì vượt trần và hỏng luôn đồng bộ phiên. Vì vậy:
+
+- Tiến độ sách gửi lên không có `vocab` (`BookCore.serverProgress`).
+- Thẻ của mỗi section là một tài liệu con `students/<slug>/books/<id>/vocab/<section>`, dạng
+  `{"schema": "book-vocab/1", "bookId", "sec", "cards": {…}}` (`splitVocab`, `vocabDoc`). Module lớn nhất (People, 445 thẻ)
+  khoảng 65 KB; test node kiểm mọi module dưới 160 KiB.
+- Mở tab Sách thì đọc tài liệu thẻ của từng module, mỗi sách tối đa một lần trong 5 phút. Hai máy hợp nhất theo `t` từng
+  thẻ (`mergeVocab`), như từng phiên (file 02 mục 3.8).
+- Chỉ ghi tài liệu khác bản trên máy chủ (so `stableJSON`, khóa xếp thứ tự): chấm một thẻ chỉ ghi tài liệu của module đó,
+  không ghi lại tiến độ sách. Mỗi tài liệu một lần ghi một lúc; có bản mới trong lúc đang ghi thì ghi xong mới ghi tiếp.
+- E2e có bước chạy với `db` giả trong trang để kiểm những điều trên.
+
 ## 6. Việc tiếp theo
 
 1. Video Unit 70 trở đi theo mục 5 (checklist P2-59), module Language (cuối mục 5.8). Mỗi unit hai video: bài giảng
-   (mục 5) và nghe – viết (mục 5.9).
+   (mục 5) và nghe – viết (mục 5.9). Video nghe – viết của Language tự thêm thẻ từ cho module đó (mục 5.10).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.

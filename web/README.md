@@ -10,7 +10,7 @@ trình được nhúng thẳng vào trang, nên đọc được cả kế hoạc
 |---|---|
 | **Hôm nay** | Bốn block của ngày hôm nay với nội dung cụ thể theo đúng tuần đang học, có ô đánh dấu hoàn thành. Nút chuyển sang khung rút gọn cho ngày bận chỉ có 1 tiếng (ẩn vào Chủ nhật vì Chủ nhật cố định 1 tiếng). Khối **Chi tiết ngày hôm nay** mở ra đủ năm phần kèm link bài học. Nút **Hoàn thành hôm nay** để chốt ngày, và màn chặn buộc đóng sổ những ngày cũ còn treo trước khi sang ngày mới. |
 | **Lộ trình** | Toàn bộ 40 tuần, nhóm theo 4 giai đoạn, tuần hiện tại được đánh dấu. Chạm vào một tuần để xem trọng tâm của cả 4 kỹ năng và các mốc kiểm tra theo tháng. |
-| **Sách** | Danh sách sách theo lộ trình (IELTS 40 tuần; tiếng Nhật JLPT N5 với GENKI I) kèm trình độ, thời lượng, số tháng học xong theo nhịp. Chạm một sách để xem mọi section, unit và chọn học unit bất kỳ (hoặc theo thứ tự lộ trình). Mỗi phiên mở đúng trang sách (PDF), đáp án, tapescript, phát audio có ±5 giây, tốc độ, lặp A–B, video bài giảng (Unit 1–3, mọi phần có trang sách, thêm 4 video luyện nói mỗi unit cho Unit 1–3 — thẻ unit xếp video theo từng phần), **nghe / xem lặp lại** (một bài hoặc cả danh sách, lặp chương video, hẹn giờ dừng), đồng hồ 75 phút, ghi lỗi vào sổ lỗi, và cộng giờ học khi xong. Xem mục *Tab Sách* bên dưới. |
+| **Sách** | Danh sách sách theo lộ trình (IELTS 40 tuần; tiếng Nhật JLPT N5 với GENKI I) kèm trình độ, thời lượng, số tháng học xong theo nhịp. Chạm một sách để xem mọi section, unit và chọn học unit bất kỳ (hoặc theo thứ tự lộ trình). Mỗi phiên mở đúng trang sách (PDF), đáp án, tapescript, phát audio có ±5 giây, tốc độ, lặp A–B, video bài giảng (Unit 1–3, mọi phần có trang sách, thêm 4 video luyện nói mỗi unit cho Unit 1–3 — thẻ unit xếp video theo từng phần), **nghe / xem lặp lại** (một bài hoặc cả danh sách, lặp chương video, hẹn giờ dừng), đồng hồ 75 phút, ghi lỗi vào sổ lỗi, và cộng giờ học khi xong. Mỗi module có **thẻ từ vựng**: học ngẫu nhiên theo lịch ôn kiểu Anki hoặc xem tất cả. Xem mục *Tab Sách* bên dưới. |
 | **Luyện tập** | Bốn kỹ năng tách riêng, chọn kỹ năng nào thì vào thẳng phần luyện của kỹ năng đó. Nội dung lấy theo đúng tuần đang học. Mỗi buổi luyện đều ghi được kết quả vào lịch sử. |
 | **Tài liệu** | Danh sách tài liệu miễn phí bên ngoài, bấm là mở. |
 | **Kế hoạch** | Toàn bộ 16 file markdown, đọc ngay trong trang. Có mục lục cho từng tài liệu, tìm kiếm không dấu trên toàn bộ nội dung, và liên kết giữa các tài liệu bấm được. |
@@ -119,6 +119,19 @@ mục lục video theo từng phần, xếp theo thứ tự phần trong `book.j
 lấy từ máy chủ như PDF (`../books/<sách>/lessons/…`), nên chỉ xem được ở bản tự host; trình duyệt cần phát được
 MP4 H.264 (Chrome, Edge, Safari, Firefox — Chromium trần của Playwright thì không, trang sẽ báo).
 
+**Thẻ từ vựng kiểu Anki** (đợt 45). `books/<sách>/lessons/vocab.json` (do `python -m lesson_video vocab` sinh từ video nghe –
+viết và cảnh từ A2 cuối video) cũng được nhúng. Trên trang sách, mỗi module có thẻ hiện thanh *Từ vựng · N từ* (số mới,
+đang học, đến hạn) và hai nút:
+
+- **Học ngẫu nhiên**: thẻ đến hạn hôm nay và tối đa 20 từ mới mỗi ngày, trộn ngẫu nhiên. Nhìn từ tiếng Anh, tự nhớ nghĩa,
+  bấm *Hiện đáp án* (phím cách / Enter) rồi tự chấm *Lại / Khó / Được / Dễ* (phím 1–4); mỗi nút ghi khoảng ôn kế tiếp.
+  Lịch ôn như Anki mặc định: bước 1 và 10 phút, tốt nghiệp 1 ngày, Dễ 4 ngày, hệ số 250 %.
+- **Xem tất cả**: mọi từ theo unit, kèm trạng thái, nghĩa, câu ví dụ, 🔊 (giọng đọc của trình duyệt); có ô ẩn nghĩa để tự
+  kiểm tra và nút học tất cả (trộn ngẫu nhiên).
+
+Trạng thái thẻ lưu trong tiến độ sách (`vocab`). Trên máy chủ, mỗi module một tài liệu `students/<slug>/books/<id>/vocab/<module>`,
+vì mỗi tài liệu tối đa 256 KiB. Chi tiết: `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` mục 5.10.
+
 **Nghe / xem lặp lại** (để nghe đi nghe lại một bài trong thời gian dài). Thanh audio và danh sách video của mỗi hoạt động
 có hàng *Lặp lại*:
 
@@ -144,7 +157,7 @@ trình duyệt (`localStorage` khóa `ielts-gt-40w-v1:repeat:audio|video`). Th�
 | `vendor/pdfjs/` | PDF.js 4.10.38 (Apache-2.0), tải lười khi mở trang sách. |
 | `serve.py` | Máy chủ chạy thử có hỗ trợ HTTP Range — `python3 -m http.server` không có, PDF.js sẽ phải tải trọn file. |
 | `phase1-days.json` | **Nguồn duy nhất của giáo án từng ngày giai đoạn 1** — 12 tuần × 6 ngày, cộng phần Chủ nhật. Sửa nội dung học ở đây. |
-| `build.py` | Đọc `phase1-days.json`, sinh ra file markdown giáo án, gom mọi file `.md` (trừ `docs/`, `agents/`, `.claude/`, `books/`, `vendor/`), gom `books/*/book.json` + `plan.json` và mã tab Sách, nhúng tất cả vào bản nguồn, rồi xuất hai file dưới. |
+| `build.py` | Đọc `phase1-days.json`, sinh ra file markdown giáo án, gom mọi file `.md` (trừ `docs/`, `agents/`, `.claude/`, `books/`, `vendor/`), gom `books/*/book.json` + `plan.json` (cùng `lessons/lessons.json`, `lessons/vocab.json`) và mã tab Sách, nhúng tất cả vào bản nguồn, rồi xuất hai file dưới. |
 | `ielts-companion.html` | Bản dựng để đăng lên Claude Artifact. Không có thẻ `<!doctype>`/`<html>`/`<head>`/`<body>` vì nền tảng tự bọc. **Sinh ra tự động, đừng sửa tay.** |
 | `index.html` | Bản dựng standalone để tự host hoặc mở trực tiếp bằng trình duyệt. **Sinh ra tự động, đừng sửa tay.** |
 | `../01a-giao-an-tung-ngay-giai-doan-1.md` | Bản markdown của giáo án ngày. **Sinh ra tự động từ file JSON, đừng sửa tay.** |

@@ -1065,3 +1065,56 @@ def test_phoneme_review_flags_known_misreadings():
     assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False] and "yooz" in rows[0].warnings[0]
     assert "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0] and "chữ Việt" in rows[6].warnings[0]
     assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 9
+
+
+def test_vocab_cards_from_dictation_and_words(tmp_path):
+    """Thẻ từ cho tab Sách (đợt 45): cảnh dictation phần 1 → loại "b", phần 2 → "x", phần 3 (câu) bỏ qua; cảnh words tách
+    "nghĩa — ví dụ"; gắn theo unit của hoạt động, theo thứ tự book.json; trùng chữ trong một unit giữ thẻ đầu; vocab.json
+    một thẻ một dòng, ghi lại không đổi gì, sách hết thẻ thì xóa file."""
+    from lesson_video import vocab
+    bdir = tmp_path / "book"
+    (bdir / "lessons").mkdir(parents=True)
+    book = {"files": {}, "sections": [{"id": "M1", "items": [{"id": "U01", "activities": [{"id": "U01-words"}]},
+                                                             {"id": "U02", "activities": [{"id": "U02-a"}]}]}]}
+    (bdir / "book.json").write_text(json.dumps(book), encoding="utf-8")
+    row = lambda n, a, vi, ex="": {"n": n, "answer": a, "vi": vi, "ex": ex}
+    dictation = {"id": "U01-d", "activity": "U01-words", "scenes": [
+        {"kind": "title", "chapter": "Giới thiệu"},
+        {"kind": "dictation", "chapter": "1. Từ trong sách", "items": [row(1, "invite", "mời", "I'd like to invite you."),
+                                                                     row(2, "Invite", "mời (lặp)")]},
+        {"kind": "dictation", "items": [row(3, "busy", "bận", "I'm busy.")]},          # cùng phần 1 (không có chapter)
+        {"kind": "dictation", "chapter": "2. Từ thêm theo chủ đề", "items": [row(4, "guest", "khách")]},
+        {"kind": "dictation", "chapter": "3. Câu giao tiếp", "items": [row(5, "See you!", "Hẹn gặp lại!")]}]}
+    words = {"id": "U02-w", "activity": "U02-a", "scenes": [
+        {"kind": "words", "chapter": "Từ vựng A2 của bài", "items": [{"w": "health", "pos": "n", "vi": "sức khỏe — health problems"},
+                                                                    {"w": "polite", "pos": "adj", "vi": "lịch sự"}]}]}
+    for name, data in (("U02-w.yaml", words), ("U01-d.yaml", dictation)):
+        (bdir / "lessons" / name).write_text(yaml.safe_dump(data, allow_unicode=True), encoding="utf-8")
+    assert vocab.collect(bdir) == {
+        "U01": [["invite", "mời", "I'd like to invite you.", "", "b"], ["busy", "bận", "I'm busy.", "", "b"],
+                ["guest", "khách", "", "", "x"]],
+        "U02": [["health", "sức khỏe", "health problems", "n", "b"], ["polite", "lịch sự", "", "adj", "b"]]}
+    assert cli.main(["vocab", str(bdir)]) == 0
+    path = bdir / "lessons" / "vocab.json"
+    text = path.read_text(encoding="utf-8")
+    assert json.loads(text)["items"] == vocab.collect(bdir) and len(text.splitlines()) == 1 + 2 + 3 + 2 + 2 + 1
+    mtime = path.stat().st_mtime_ns
+    vocab.write(bdir)
+    assert path.stat().st_mtime_ns == mtime                                      # không đổi thì không ghi lại
+    for name in ("U01-d.yaml", "U02-w.yaml"):
+        (bdir / "lessons" / name).unlink()
+    assert vocab.write(bdir) is None and not path.exists()
+
+
+@pytest.mark.parametrize("bdir,has", [(OWS, True), (EU_A2, True), (REAL, False), (GENKI, False)],
+                         ids=["ows", "eu-a2", "ielts", "genki"])
+def test_committed_vocab_matches_scripts(bdir, has):
+    """lessons/vocab.json đã commit đúng bằng bản sinh lại từ kịch bản (build tự cập nhật; quên thì chạy
+    python -m lesson_video vocab <thư mục sách>)."""
+    from lesson_video import vocab
+    path = bdir / "lessons" / vocab.FILE
+    items = vocab.collect(bdir)
+    assert bool(items) == has == path.exists()
+    if has:
+        assert path.read_text(encoding="utf-8") == vocab.dumps(items)
+        assert all(c[0] and c[1] and c[4] in ("b", "x") for rows in items.values() for c in rows)
