@@ -35,6 +35,9 @@ video như đợt 37–43; xong unit nào thì đưa lên `main` unit đó.
 Đợt 45, người học: "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống
 như anki" — thẻ từ của mỗi module trong tab Sách, lấy từ video nghe – viết, ôn theo lịch kiểu Anki (mục 5.10).
 
+Đợt 46, người học: "từ vựng cần chia theo unit đang group lại theo module" — mỗi unit một bộ thẻ (Học ngẫu nhiên, Xem tất
+cả trong thẻ unit), thẻ "Ôn từ vựng" gom thẻ đến hạn của mọi unit (mục 5.10).
+
 | Thành phần | Ở đâu |
 |---|---|
 | Sách, hồ sơ lộ trình | `books/book_oxford_word_skills_basic/`: `Oxford_Word_Skills_Bas.pdf` (bản quét, 254 trang), `book.yaml` (mẫu `lessons-v1`), `book.json`, `plan.json`, `report.md`, `web/` (122 đoạn PDF, 83 MB) |
@@ -43,7 +46,7 @@ như anki" — thẻ từ của mỗi module trong tab Sách, lấy từ video n
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
 | Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–69 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
-| Thẻ từ trong app (đợt 45) | `lessons/vocab.json` (sinh từ video nghe – viết bằng `python -m lesson_video vocab`); tab Sách: mỗi module có Học ngẫu nhiên (kiểu Anki) và Xem tất cả (mục 5.10) |
+| Thẻ từ trong app (đợt 45–46) | `lessons/vocab.json` (sinh từ video nghe – viết bằng `python -m lesson_video vocab`); tab Sách: mỗi unit có Học ngẫu nhiên (kiểu Anki) và Xem tất cả, thẻ "Ôn từ vựng" gom thẻ đến hạn của mọi unit (mục 5.10) |
 
 ---
 
@@ -1213,10 +1216,10 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 68 · Opinions | `U68-opinions-dictation` | 10:07 | 20 · 10 | 21 | 38 |
 | 69 · Using the phone | `U69-using-the-phone-dictation` | 9:48 | 31 · 34 | 14 | 34 |
 
-### 5.10 Thẻ từ trong app — ôn kiểu Anki theo module (đợt 45)
+### 5.10 Thẻ từ trong app — ôn kiểu Anki theo unit (đợt 45–46)
 
-Người học: "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống như
-anki". Checklist P2-80.
+Người học (đợt 45): "cập nhật UI mỗi module có nút show random từng vựng để học or show all luôn, cơ chế hoạt động sẽ giống
+như anki". Đợt 46: "từ vựng cần chia theo unit đang group lại theo module". Checklist P2-80, P2-81.
 
 **Nguồn thẻ.** Video nghe – viết (mục 5.9) đã có đủ một thẻ từ: chữ tiếng Anh, nghĩa tiếng Việt, câu ví dụ, từ loại. Lệnh
 `cd agents && python -m lesson_video vocab ../books/<sách>` (`lesson_video/vocab.py`) gom thẻ từ mọi `lessons/*.yaml` vào
@@ -1231,42 +1234,46 @@ anki". Checklist P2-80.
 
 - Thẻ gắn với unit của video (`activity` → mục trong `book.json`); trong một unit, chữ tiếng Anh trùng nhau (không phân
   biệt hoa thường và khoảng trắng) thì giữ thẻ đầu. File một thẻ một dòng (`[tiếng Anh, nghĩa, ví dụ, từ loại, loại]`) để
-  diff dễ đọc. `build` và `prune` tự ghi lại, nên làm video nghe – viết Unit 70 trở đi thì module Language tự có thẻ.
+  diff dễ đọc. `build` và `prune` tự ghi lại, nên làm video nghe – viết Unit 70 trở đi thì unit đó tự có thẻ.
 - Không sửa tay: sửa `work/dictation/units_*.py`, sinh lại kịch bản rồi `build` (hoặc chạy `vocab`), rồi `python3 web/build.py`
   (nhúng `vocab.json` cùng `lessons.json`).
 - Test `test_vocab_cards_from_dictation_and_words` (gom đúng, bỏ trùng, bỏ phần 3, ghi lại không đổi thì không ghi file) và
   `test_committed_vocab_matches_scripts` (file đã commit khớp kịch bản).
 - Đợt 45: Oxford Word Skills Basic 3254 thẻ, 69 unit (1903 từ trong sách, 1351 từ thêm); English Unlimited A2 101 thẻ (Unit 3–5).
 
-**Bộ thẻ module.** Mỗi section của `book.json` (module của sách) gom thẻ của các unit trong đó; thẻ trùng cả chữ lẫn nghĩa ở
-hai unit chỉ còn một. Mã thẻ `<unit>:<chữ tiếng Anh viết thường>` (ví dụ `U60:nice to meet you`): sửa nghĩa hay câu ví dụ
-thì giữ lịch ôn, đổi chữ tiếng Anh thì thành thẻ mới.
+**Mỗi unit một bộ thẻ** (đợt 46). Đợt 45 gộp thẻ theo module (227–445 từ một bộ, trộn lẫn nhiều unit). Người học: "từ vựng
+cần chia theo unit đang group lại theo module". Nay mỗi unit một bộ `BookCore.unitDeck`, đúng các từ của video nghe – viết
+unit đó (`BookCore.bookDeck` nối mọi unit cho lượt ôn chung).
+- Oxford: 40–56 từ một unit (trung bình 47), ví dụ Unit 60 có 46 từ (30 từ trong sách, 16 từ thêm). Unit 70–80 (module
+  Language) chưa có thẻ vì chưa có video.
+- English Unlimited A2: Unit 3 có 11 từ, Unit 4 có 31, Unit 5 có 59.
+- Mã thẻ `<unit>:<chữ tiếng Anh viết thường>` (ví dụ `U60:nice to meet you`), như đợt 45, nên thẻ đã học giữ nguyên lịch
+  ôn. Sửa nghĩa hay câu ví dụ thì giữ lịch ôn, đổi chữ tiếng Anh thì thành thẻ mới.
+- Cùng một chữ ở hai unit là hai thẻ, như hai bộ thẻ trong Anki.
 
-| Module | Từ | Module | Từ |
-|---|---|---|---|
-| 1 Basic English | 348 | 6 Places | 375 |
-| 2 People | 445 | 7 Study and work | 274 |
-| 3 Everyday life | 327 | 8 Hobbies and interests | 266 |
-| 4 Food and drink | 253 | 9 Holidays | 262 |
-| 5 Getting around | 227 | 10 Social English | 426 |
+**Trong tab Sách.** Trong thẻ mỗi unit có thẻ từ, dưới hàng video, là thanh "Từ vựng · N từ · đã học R". Thanh ghi số từ mới,
+đang học, đến hạn và có hai nút:
 
-Module 11 Language chưa có thẻ (chưa có video). English Unlimited A2: Chặng 1 có 42 từ, Chặng 2 có 59.
-
-**Trong tab Sách.** Trên trang sách, dưới tiêu đề mỗi module có thẻ là thanh "Từ vựng · N từ · đã học R". Thanh ghi số từ
-mới, đang học, đến hạn và có hai nút:
-
-- **Học ngẫu nhiên** — lượt học gồm thẻ ôn đến hạn hôm nay và tối đa 20 từ mới mỗi ngày cho mỗi module, trộn ngẫu nhiên.
+- **Học ngẫu nhiên** — lượt học gồm thẻ ôn đến hạn hôm nay và tối đa 20 từ mới mỗi ngày của unit, trộn ngẫu nhiên.
   - Mặt trước: chữ tiếng Anh, từ loại, 🔊. Bấm "Hiện đáp án" (phím cách hoặc Enter) thì hiện nghĩa, câu ví dụ (🔊) và bốn nút
     chấm Lại / Khó / Được / Dễ (phím 1–4). Mỗi nút ghi khoảng ôn kế tiếp như Anki ("1 ph", "6 ph", "10 ph", "4 ngày").
   - Thẻ đang học quay lại trong lượt khi tới giờ. Hết thẻ khác thì được học trước tối đa 20 phút.
   - Hết lượt thì hiện số thẻ đã trả lời, thẻ kế tiếp đến hạn khi nào, và các nút: Học tiếp ngay (khi còn thẻ đang học), Học
     thêm 10 từ mới (vượt giới hạn ngày), Học tất cả N từ (trộn ngẫu nhiên), Xem tất cả từ.
-- **Xem tất cả** — mọi từ của module, gom theo unit.
-  - Mỗi dòng: chữ tiếng Anh, từ loại, nhãn "từ thêm", trạng thái ("mới", "đang học", "đến hạn", "ôn sau 4 ngày"…), 🔊, nghĩa
-    và câu ví dụ.
+- **Xem tất cả** — mọi từ của unit, hai nhóm: "Từ trong sách" và "Từ thêm theo chủ đề".
+  - Mỗi dòng: chữ tiếng Anh, từ loại, trạng thái ("mới", "đang học", "đến hạn", "ôn sau 4 ngày"…), 🔊, nghĩa và câu ví dụ.
   - Ô "Ẩn nghĩa tiếng Việt — chạm vào từ để xem" để tự kiểm tra.
   - Nút Học ngẫu nhiên và Học tất cả (trộn ngẫu nhiên, cả bộ). Khi học tất cả, thẻ ôn chưa tới hạn mà nhớ (Khó / Được / Dễ)
     thì giữ lịch cũ, quên (Lại) thì học lại như Anki.
+- Nút "← Danh sách unit" quay về trang sách, cuộn tới đúng thẻ unit vừa học.
+
+**Ôn từ vựng** (đợt 46). Thẻ trên trang sách, ngay dưới "Phiên kế tiếp".
+- Chưa học từ nào thì chỉ ghi số từ, số unit và chỗ học từ mới.
+- Đã học thì ghi số từ đã học ở bao nhiêu unit, số thẻ đang học, đến hạn, và nút **Ôn thẻ đến hạn**. Nút mở một lượt gồm thẻ
+  ôn đến hạn và thẻ đang học của mọi unit, trộn ngẫu nhiên, không có từ mới. Giống bấm bộ thẻ cha trong Anki, chỉ khác là từ
+  mới học trong từng unit.
+- Hết thẻ cần ôn thì ghi bao lâu nữa thẻ kế tiếp đến hạn.
+- Có thẻ này để thẻ đến hạn của 69 unit không nằm rải rác, phải mở từng unit mới ôn được.
 
 🔊 dùng giọng đọc của trình duyệt (`speechSynthesis`, en-GB); máy không có giọng thì không có nút.
 
@@ -1277,7 +1284,7 @@ mới, đang học, đến hạn và có hai nút:
 | Mới / đang học (bước 1 phút, 10 phút) | về bước đầu (1 phút) | ở lại bước (bước đầu: 5,5 phút) | sang bước sau; hết bước thì ôn sau 1 ngày | ôn sau 4 ngày |
 | Ôn (khoảng I ngày, hệ số E) | học lại 10 phút; E −20 điểm % (thấp nhất 130 %); I về 1 ngày | max(I + 1, I × 1,2); E −15 điểm % | max(Khó + 1, I × E) | max(Được + 1, I × E × 1,3); E +15 điểm % |
 
-- Hệ số ban đầu 250 %, khoảng ôn tối đa 100 năm.
+- Hệ số ban đầu 250 %, khoảng ôn tối đa 100 năm. Giới hạn 20 từ mới mỗi ngày tính riêng cho từng unit (mỗi unit một bộ thẻ).
 - Thẻ ôn đến hạn tính theo ngày: đến hạn hôm nay thì ôn được từ đầu ngày. Thẻ đang học tính theo phút.
 - "Từ mới hôm nay" đếm thẻ có ngày học đầu tiên (`f`) là hôm nay.
 
@@ -1295,8 +1302,9 @@ Trên máy chủ, mỗi tài liệu `db` tối đa 256 KiB. Học hết bộ Oxf
 
 - Tiến độ sách gửi lên không có `vocab` (`BookCore.serverProgress`).
 - Thẻ của mỗi section là một tài liệu con `students/<slug>/books/<id>/vocab/<section>`, dạng
-  `{"schema": "book-vocab/1", "bookId", "sec", "cards": {…}}` (`splitVocab`, `vocabDoc`). Module lớn nhất (People, 445 thẻ)
-  khoảng 65 KB; test node kiểm mọi module dưới 160 KiB.
+  `{"schema": "book-vocab/1", "bookId", "sec", "cards": {…}}` (`splitVocab`, `vocabDoc`). Từ đợt 46, giao diện chia theo
+  unit nhưng tài liệu trên máy chủ vẫn theo section, để mỗi lần mở tab Sách chỉ đọc 10 tài liệu chứ không phải 69. Module
+  lớn nhất (People, 450 thẻ) khoảng 65 KB; test node kiểm mọi module dưới 160 KiB.
 - Mở tab Sách thì đọc tài liệu thẻ của từng module, mỗi sách tối đa một lần trong 5 phút. Hai máy hợp nhất theo `t` từng
   thẻ (`mergeVocab`), như từng phiên (file 02 mục 3.8).
 - Chỉ ghi tài liệu khác bản trên máy chủ (so `stableJSON`, khóa xếp thứ tự): chấm một thẻ chỉ ghi tài liệu của module đó,
@@ -1306,6 +1314,6 @@ Trên máy chủ, mỗi tài liệu `db` tối đa 256 KiB. Học hết bộ Oxf
 ## 6. Việc tiếp theo
 
 1. Video Unit 70 trở đi theo mục 5 (checklist P2-59), module Language (cuối mục 5.8). Mỗi unit hai video: bài giảng
-   (mục 5) và nghe – viết (mục 5.9). Video nghe – viết của Language tự thêm thẻ từ cho module đó (mục 5.10).
+   (mục 5) và nghe – viết (mục 5.9). Video nghe – viết của mỗi unit tự thêm thẻ từ cho unit đó (mục 5.10).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.

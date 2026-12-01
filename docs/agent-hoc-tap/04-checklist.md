@@ -574,6 +574,12 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Mỗi module có thẻ hiện thanh "Từ vựng · N từ" (số mới / đang học / đến hạn) với hai nút: **Học ngẫu nhiên** (thẻ đến hạn + tối đa 20 từ mới mỗi ngày, trộn ngẫu nhiên; lật thẻ, chấm Lại / Khó / Được / Dễ, nút ghi khoảng ôn kế tiếp) và **Xem tất cả** (danh sách theo unit, trạng thái từng thẻ, ẩn nghĩa để tự kiểm tra, học tất cả trộn ngẫu nhiên). Có 🔊 đọc từ và câu ví dụ, phím tắt cách / Enter, 1–4.
   - Lịch ôn như Anki mặc định: bước học 1 và 10 phút, tốt nghiệp 1 ngày (Dễ 4 ngày); hệ số dễ ban đầu 250 % — Khó: khoảng × 1,2, hệ số −15 điểm %; Được: khoảng × hệ số; Dễ: khoảng × hệ số × 1,3, hệ số +15 điểm %; quên: học lại 10 phút, hệ số −20 điểm % (thấp nhất 130 %), khoảng ôn về 1 ngày. Trạng thái từng thẻ lưu trong tiến độ sách (`vocab`); trên máy chủ mỗi module một tài liệu `students/<slug>/books/<id>/vocab/<module>` (mỗi tài liệu `db` tối đa 256 KiB, cả bộ Oxford học hết khoảng 440 KB), hợp nhất theo `t` từng thẻ, chỉ ghi tài liệu đổi.
   - Test: `vocab` gom thẻ đúng (bỏ trùng, bỏ phần 3 câu giao tiếp), file đã commit khớp kịch bản; node: lịch ôn, đến hạn, bộ thẻ module, lượt học, hợp nhất; e2e: 10 thanh Oxford, Social English 426 từ, chấm thẻ lưu vào tiến độ, xem tất cả 426 dòng, ẩn nghĩa; với `db` giả: tiến độ sách không chứa thẻ, chấm một thẻ chỉ ghi tài liệu của module đó, mở lại tab Sách trong 5 phút không đọc lại.
+- [x] **P2-81** **Thẻ từ chia theo unit, không gộp theo module** (đợt 46), theo yêu cầu người học: "từ vựng cần chia theo unit đang group lại theo module". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.10.
+  - Mỗi unit một bộ thẻ (`BookCore.unitDeck`): thanh "Từ vựng · N từ" (mới / đang học / đến hạn, Học ngẫu nhiên, Xem tất cả) nằm trong thẻ unit, dưới hàng video. Oxford 40–56 từ một unit (Unit 60: 46 từ); English Unlimited A2: Unit 3–5. Bỏ thanh gộp theo module.
+  - Xem tất cả của một unit chia hai nhóm "Từ trong sách" và "Từ thêm theo chủ đề"; nút "← Danh sách unit" quay về đúng thẻ unit.
+  - Thẻ "Ôn từ vựng" dưới "Phiên kế tiếp": số từ đã học ở bao nhiêu unit, nút **Ôn thẻ đến hạn** gom thẻ đến hạn và thẻ đang học của mọi unit (`BookCore.bookDeck`, không có từ mới), như bộ thẻ cha trong Anki.
+  - Mã thẻ `<unit>:<chữ>` giữ nguyên nên thẻ đã học không mất lịch ôn; tài liệu trên máy chủ vẫn mỗi section một tài liệu (10 lần đọc thay vì 69).
+  - Test: node — bộ thẻ unit, ôn tập gom mọi unit, mọi unit Oxford có video nghe – viết đều có bộ thẻ đúng số từ của `vocab.json`; e2e — 69 thanh trong thẻ unit, không còn thanh module, Unit 60 46 từ (30 + 16), quay về đúng unit, Ôn thẻ đến hạn không có từ mới, đồng bộ với `db` giả.
 
 ### Cổng G2
 
@@ -592,7 +598,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
 - [ ] **P3-02** Bảng script trong phiên: tô câu đang phát, chạm để tua, chế độ chép chính tả (ẩn chữ, gõ, so khác), shadowing (lặp câu N lần, có khoảng nghỉ).
 - [ ] **P3-03** Chữa Writing v2: band descriptors công khai + bộ bài mẫu có điểm để hiệu chỉnh, JSON có lỗi kèm vị trí → đề xuất đưa vào sổ lỗi, đường xu hướng; script đo chênh lệch trên 10 bài mẫu.
 - [ ] **P3-04** Thẻ từ FSRS (ts-fsrs vendor): thêm từ từ block 15′ (cụm từ + câu ví dụ tự đặt), hàng ôn đến hạn trong Hôm nay, đồng bộ ở tài liệu riêng có đo cỡ, xuất CSV cho Anki.
-  - *Đợt 45:* đã có thẻ từ của sách theo module, lịch ôn kiểu Anki (SM-2) trong tab Sách, đồng bộ mỗi module một tài liệu riêng (P2-80). Còn: FSRS, thêm từ tự đặt, hàng ôn trong Hôm nay, xuất CSV.
+  - *Đợt 45:* đã có thẻ từ của sách theo module, lịch ôn kiểu Anki (SM-2) trong tab Sách, đồng bộ mỗi module một tài liệu riêng (P2-80); đợt 46 chia bộ thẻ theo unit, có lượt ôn thẻ đến hạn của mọi unit (P2-81). Còn: FSRS, thêm từ tự đặt, hàng ôn trong Hôm nay, xuất CSV.
 - [ ] **P3-05** Bản tự host thành PWA: manifest, service worker giữ vỏ app, cài ra màn hình chính; hướng dẫn iOS; cân nhắc OPFS.
 - [ ] **P3-06** Backend FastAPI (tự host): `/grade/writing`, `/speaking/assess`; key chỉ ở server; token đơn giản cho từng học viên; CORS, giới hạn tần suất; hướng dẫn triển khai.
 - [ ] **P3-07** Speaking: ghi âm ở bản tự host → Azure Pronunciation Assessment (đọc theo câu mẫu và nói tự do) + nhận xét LLM; artifact hiện "chỉ có ở bản tự host".

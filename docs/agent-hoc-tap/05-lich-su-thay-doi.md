@@ -5,6 +5,66 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 46 — 01/12/2026: Thẻ từ chia theo unit, không gộp theo module
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 45 (`e3d7001`, đã lên `main`). Checklist P2-81; chi tiết ở
+[09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.10.
+
+### Yêu cầu
+
+Người học: "từ vựng cần chia theo unit đang group lại theo module". Đợt 45 đặt thanh "Từ vựng" dưới tiêu đề mỗi module: một
+bộ thẻ 227–445 từ, trộn lẫn nhiều unit.
+
+### Đã làm
+
+- **Mỗi unit một bộ thẻ.**
+  - `BookCore.unitDeck(entry, unit)` thay `vocabDeck(entry, section)`: đúng các từ của video nghe – viết unit đó (Oxford 40–56
+    từ, Unit 60 có 46; English Unlimited A2: Unit 3–5).
+  - Cùng một chữ ở hai unit là hai thẻ, như hai bộ trong Anki.
+  - Thanh "Từ vựng · N từ · đã học R" (mới / đang học / đến hạn, Học ngẫu nhiên, Xem tất cả) nằm trong thẻ unit, dưới hàng
+    video; nút thường, không phải nút chính, để trang 69 unit không ngập nút xanh. Bỏ thanh gộp theo module.
+  - Giới hạn 20 từ mới mỗi ngày tính riêng cho từng unit, như mỗi bộ thẻ của Anki.
+- **Xem tất cả của một unit**: hai nhóm "Từ trong sách" và "Từ thêm theo chủ đề" thay cho nhóm theo unit. Nút "← Danh sách
+  unit" quay về trang sách và cuộn tới đúng thẻ unit vừa học (trước đây về đầu trang, mà Unit 60 ở rất xa).
+- **Thẻ "Ôn từ vựng"** dưới "Phiên kế tiếp".
+  - Chưa học thì ghi số từ, số unit và chỗ học từ mới.
+  - Đã học thì có nút **Ôn thẻ đến hạn**: một lượt gồm thẻ ôn đến hạn và thẻ đang học của mọi unit (`BookCore.bookDeck`),
+    trộn ngẫu nhiên, không có từ mới — như bộ thẻ cha trong Anki.
+  - Hết thẻ thì ghi thẻ kế tiếp đến hạn sau bao lâu.
+  - Lý do: chia theo unit thì thẻ đến hạn nằm rải rác ở 69 unit, không có lượt ôn chung thì phải mở từng unit.
+- **Giữ nguyên dữ liệu.** Mã thẻ `<unit>:<chữ>` như đợt 45, nên thẻ đã học giữ lịch ôn. Trên máy chủ vẫn mỗi section một tài
+  liệu, nên mở tab Sách chỉ đọc 10 tài liệu chứ không phải 69.
+
+### File thêm, sửa
+
+| File | Thay đổi |
+|---|---|
+| `web/src/book/core.js` | `unitDeck`, `bookDeck` thay `vocabDeck` |
+| `web/src/book/ui.js` | Thanh Từ vựng trong thẻ unit, thẻ Ôn từ vựng, lượt ôn mọi unit (`view.item = "*"`), Xem tất cả chia nhóm từ trong sách / từ thêm, quay về đúng thẻ unit (`go(…, {at})`); bỏ thanh theo module |
+| `web/src/book/book.css` | Thanh Từ vựng trong thẻ unit |
+| `tests/web/book-core.test.mjs` | Bộ thẻ unit, ôn tập gom mọi unit; mọi unit Oxford có video nghe – viết có bộ thẻ đúng số từ của `vocab.json` |
+| `tests/web/book.e2e.mjs` | Bước thẻ từ theo unit (69 thanh, Unit 60, quay về đúng unit, Ôn thẻ đến hạn); bước đồng bộ chọn thanh Unit 60 |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 5.10, mục 6 |
+| `docs/agent-hoc-tap/02-kien-truc-va-hop-dong-du-lieu.md`, `08-giai-doan-0-a1-a2.md` | Thẻ chia theo unit |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-81; đợt 46 ở P3-04 |
+| `docs/agent-hoc-tap/README.md`, `web/README.md`, `CLAUDE.md` | Đợt 46 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn; thẻ từ như đợt 45 (Oxford 3254, English Unlimited A2 101) |
+| `cd agents && python -m pytest -q -rs` | 154 passed, 6 skipped (5 test video tiếng Nhật cần `misaki[ja]`; 1 test cần model Kokoro) |
+| `node --test "tests/web/*.test.mjs"` | 26 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; bước thẻ từ theo unit và bước đồng bộ với `db` giả |
+| Xem bằng Playwright (màn hình 390 px, chế độ sáng và tối) | Thanh Từ vựng trong thẻ Unit 60, danh sách hai nhóm, quay về đúng unit, thẻ Ôn từ vựng trước và sau khi học; English Unlimited A2 có thanh ở Unit 3, 4, 5; không lỗi JS |
+
+### Còn treo
+
+- Như đợt 45: module Language chưa có thẻ; P3-04 còn FSRS, từ tự đặt, hàng ôn trong tab Hôm nay, xuất CSV; ghi chú phiên
+  Oxford còn "chép 5–8 từ vào Anki"; "Xóa hẳn học viên" chưa xóa tiến độ sách và thẻ từ.
+
 ## Đợt 45 — 01/12/2026: Thẻ từ vựng kiểu Anki cho mỗi module trong tab Sách
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 44 (Unit 69 `d97fee6`, đã lên `main`). Checklist P2-80; chi tiết ở

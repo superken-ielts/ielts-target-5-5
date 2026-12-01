@@ -292,12 +292,12 @@ const BookCore = (() => {
 
   /* ---------- Thẻ từ vựng kiểu Anki (đợt 45) ----------
      BOOKS[id].vocab = {U64: [[tiếng Anh, nghĩa, câu ví dụ, từ loại, loại "b"|"x"], …]} (lessons/vocab.json do
-     `python -m lesson_video vocab` sinh từ video nghe – viết và cảnh words). Mỗi section (module) là một bộ thẻ.
+     `python -m lesson_video vocab` sinh từ video nghe – viết và cảnh words). Mỗi unit là một bộ thẻ (đợt 46).
      Trạng thái ôn nằm trong tiến độ sách: progress.vocab[mã thẻ] = {q, due, ivl, ease, step, reps, lapses, f, t}
        q "learn" | "review" | "relearn" (chưa có bản ghi = thẻ mới) · due mốc ms tới hạn · ivl khoảng ôn (ngày)
        ease hệ số ‰ (2500 = 250 %) · step bước học · f ngày học lần đầu (giới hạn từ mới mỗi ngày) · t mốc ghi.
      Lịch theo mặc định của Anki: bước học 1 rồi 10 phút, tốt nghiệp 1 ngày, Dễ 4 ngày, hệ số 250 %, Khó ×1,2 và −15 %,
-     Dễ ×1,3 và +15 %, quên −20 % (tối thiểu 130 %), học lại 10 phút rồi 1 ngày; 20 từ mới mỗi ngày mỗi bộ. */
+     Dễ ×1,3 và +15 %, quên −20 % (tối thiểu 130 %), học lại 10 phút rồi 1 ngày; 20 từ mới mỗi ngày mỗi bộ (unit). */
   const SRS = {steps: [1, 10], relearn: [10], gradIvl: 1, easyIvl: 4, ease: 2500, minEase: 1300,
                easyBonus: 1.3, hardFactor: 1.2, maxIvl: 36500, newPerDay: 20, learnAhead: 20};
   const MIN = 60000, DAY = 86400000;
@@ -305,20 +305,29 @@ const BookCore = (() => {
   function vocabKey(text){ return String(text).replace(/\s+/g, " ").trim().toLowerCase(); }
   function cardId(itemId, en){ return itemId + ":" + vocabKey(en); }
 
-  /* Bộ thẻ của một section: các unit theo thứ tự sách; thẻ trùng cả chữ lẫn nghĩa với thẻ đứng trước thì bỏ. */
-  function vocabDeck(entry, sectionId){
-    const book = entry && entry.book, vocab = (entry && entry.vocab) || {};
-    const sec = book && (book.sections || []).find(s => s.id === sectionId);
-    if(!sec) return [];
+  /* Bộ thẻ của một unit (mục trong book.json), theo thứ tự trong video; mã thẻ trùng thì giữ thẻ đầu (đợt 46: thẻ chia
+     theo unit, không gộp theo module). */
+  function unitDeck(entry, itemId){
+    const rows = ((entry && entry.vocab) || {})[itemId] || [];
+    if(!rows.length) return [];
+    let it = null;
+    (((entry && entry.book) || {}).sections || []).some(sec => (it = (sec.items || []).find(x => x.id === itemId)));
+    if(!it) return [];
     const out = [], seen = new Set();
-    sec.items.forEach(it => (vocab[it.id] || []).forEach(r => {
+    rows.forEach(r => {
       const en = r[0], vi = r[1];
-      const k = vocabKey(en) + "|" + vocabKey(vi);
-      if(!en || !vi || seen.has(k)) return;
-      seen.add(k);
-      out.push({id: cardId(it.id, en), item: it.id, no: it.no, unit: it.title || it.id,
-                en, vi, ex: r[2] || "", pos: r[3] || "", kind: r[4] || "b"});
-    }));
+      if(!en || !vi) return;
+      const id = cardId(itemId, en);
+      if(seen.has(id)) return;
+      seen.add(id);
+      out.push({id, item: itemId, no: it.no, unit: it.title || itemId, en, vi, ex: r[2] || "", pos: r[3] || "", kind: r[4] || "b"});
+    });
+    return out;
+  }
+  /* Mọi thẻ của sách theo thứ tự unit: lượt "Ôn từ vựng" gom thẻ đến hạn của mọi unit. */
+  function bookDeck(entry){
+    const out = [];
+    (((entry && entry.book) || {}).sections || []).forEach(sec => (sec.items || []).forEach(it => out.push(...unitDeck(entry, it.id))));
     return out;
   }
 
@@ -492,7 +501,7 @@ const BookCore = (() => {
   }
 
   return {
-    SRS, vocabKey, cardId, vocabDeck, dayOf, srsAnswer, srsDue, srsEarly, srsFmt, srsPreview, srsStatus, srsStats, shuffle,
+    SRS, vocabKey, cardId, unitDeck, bookDeck, dayOf, srsAnswer, srsDue, srsEarly, srsFmt, srsPreview, srsStatus, srsStats, shuffle,
     srsSession, srsNext, setVocab, mergeVocab, splitVocab, vocabDoc, serverProgress, stableJSON,
     emptyProgress, settingsOf, statusOf, focusOf, nextSession, itemSessions, itemCounts, entrySession, duration, counts, plannedWeek, projectFinishWeek,
     courseOf, groupCourses, levelText, paceOptions,

@@ -522,5 +522,5 @@ unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ
 4. Lời Emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to
    copy them." rồi đọc từng từ (`focus`); từ đọc khác viết `say` (close → `cloze`). Câu cuối: "Well done!…".
 5. Chạy lại lệnh ở bước 1 tới khi báo `chưa hiện: 0`.
-6. Từ ở cảnh `words` cũng thành thẻ từ của chặng trong tab Sách (đợt 45): `build` tự ghi lại `lessons/vocab.json`, nghĩa
-   dạng "nghĩa — cụm ví dụ" tách thành nghĩa và ví dụ. Học ngẫu nhiên kiểu Anki và Xem tất cả: file 09 mục 5.10.
+6. Từ ở cảnh `words` cũng thành thẻ từ của unit trong tab Sách (đợt 45–46): `build` tự ghi lại `lessons/vocab.json`, nghĩa
+   dạng "nghĩa — cụm ví dụ" tách thành nghĩa và ví dụ. Học ngẫu nhiên kiểu Anki và Xem tất cả trong thẻ unit: file 09 mục 5.10.
