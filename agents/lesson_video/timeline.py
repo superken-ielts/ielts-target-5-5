@@ -223,6 +223,14 @@ def build(lesson: Lesson, engine, say: Callable[[str], None] = print, cache_dir:
                         pad = lesson.gap + ln.pause if last else max(0.0, step - (spans[k + 1][0] - spans[k][1]))
                         add(np.concatenate([data[cuts[k]:cuts[k + 1]], silence(pad)]),
                             Frame(si, focus, frozenset(revealed), None, "", ln.vi, hl=(tok,), done=tuple(seq[:k]), **kw))
+                elif ln.sub:  # phụ đề (đợt 48): mỗi câu một khung, đổi đúng giây câu đó bắt đầu; câu đầu hiện từ đầu đoạn
+                    cuts = [0] + [min(len(data), max(0, int(round((t - ln.start) * rate)))) for t, _ in ln.sub[1:]]
+                    cuts.append(len(data))
+                    for k, (_, text) in enumerate(ln.sub):
+                        piece = data[cuts[k]:max(cuts[k], cuts[k + 1])]
+                        if k == len(ln.sub) - 1:
+                            piece = np.concatenate([piece, silence(lesson.gap + ln.pause)])
+                        add(piece, Frame(si, focus, frozenset(revealed), None, text, ln.vi, hl=tuple(seq), **kw))
                 else:
                     add(np.concatenate([data, silence(lesson.gap + ln.pause)]),
                         Frame(si, focus, frozenset(revealed), None, "", ln.vi, hl=tuple(seq), **kw))

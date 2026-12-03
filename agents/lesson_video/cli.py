@@ -9,6 +9,7 @@
     python -m lesson_video prune <thư mục sách>      # xóa kịch bản .yaml rồi chạy lệnh này để gỡ video khỏi lessons.json
     python -m lesson_video transcribe <thư mục sách> 1.7 [1.20]   # chép lời audio của sách vào work/transcripts/
     python -m lesson_video phonemes <kịch bản.yaml>… [--all] [--watch từ …]   # soát cách Kokoro đọc trước khi dựng
+    python -m lesson_video subs <kịch bản.yaml>… [--write] [--refresh]        # phụ đề cho đoạn nghe của sách (đợt 48)
     python -m lesson_video wordlist <thư mục sách> --unit U05 [--level A2]   # từ A2 của unit (bảng từ English Profile);
                                                                                 # --level all: sách không chia cấp độ (Oxford)
 
@@ -39,6 +40,9 @@ def _check(paths: list[str]) -> int:
         if not problems:
             n = sum(1 for s in lesson.scenes for ln in s.lines if ln.speaker)
             print(f"{p}: OK — {len(lesson.scenes)} cảnh, {n} câu thoại, hoạt động {lesson.activity}")
+        bare = sum(1 for s in lesson.scenes if s.kind != "jp" for ln in s.lines if ln.track and not ln.sub)
+        if bare:  # video mới phải hiện lời cả khi phát audio của sách (đợt 48); kịch bản cũ chưa dựng lại thì chỉ nhắc
+            print(f"{p}: ⚠ {bare} đoạn nghe chưa có phụ đề `sub` — python -m lesson_video subs {p} --write")
     return 3 if bad else 0
 
 
@@ -96,6 +100,10 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--work", help="giữ khung hình và file tiếng ở thư mục này")
     r = sub.add_parser("prune", help="bỏ khỏi lessons.json (và xóa file .mp4) video không còn kịch bản .yaml")
     r.add_argument("book", help="thư mục sách (có lessons/)")
+    u = sub.add_parser("subs", help="phụ đề cho đoạn nghe (`track` + `sub`): từ work/subs.json đã soát, không thì nháp từ lời chép")
+    u.add_argument("lessons", nargs="+")
+    u.add_argument("--write", action="store_true", help="ghi vào kịch bản (không có thì chỉ in)")
+    u.add_argument("--refresh", action="store_true", help="viết lại cả `sub` đã có của các track trong work/subs.json")
     t = sub.add_parser("transcribe", help="chép lời audio của sách (Parakeet qua sherpa-onnx) vào work/transcripts/")
     t.add_argument("book", help="thư mục sách (có book.json)")
     t.add_argument("first", help="mã track đầu, ví dụ 1.7")
@@ -122,6 +130,9 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.cmd == "vocab":
         return vocab.run(Path(args.book))
+    if args.cmd == "subs":
+        from . import subs
+        return subs.main(args.lessons, write=args.write, refresh=args.refresh)
     if args.cmd == "transcribe":
         from . import transcribe
         try:

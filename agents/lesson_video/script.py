@@ -68,8 +68,10 @@ ITEM_KEYS: dict[str, tuple[str, ...]] = {
 # `hl` tô sáng chữ trên thẻ: số thứ tự chữ (xem ja.card_tokens), danh sách số, hoặc `all`. Câu tiếng Nhật, file nghe
 # mặc định tô cả thẻ; `step` (hoặc `step` của bài) > 0 thì câu tiếng Nhật nhiều chữ (か、き、く) đọc từng chữ một, nghỉ
 # `step` giây giữa hai chữ, chữ đang đọc sáng lên; file nghe thì tách theo khoảng lặng và giãn ra như vậy.
+# `sub` (đoạn nghe `track`): phụ đề — các câu [giây trong file, "lời"], mỗi câu hiện ở thanh phụ đề từ giây đó tới câu sau
+# (đợt 48, người học: "kể cả audio nói cũng phải show transcript ra luôn"). Soạn bằng `python -m lesson_video subs`.
 LINE_FIELDS = {"say", "vi", "focus", "reveal", "wait", "pause", "note", "read", "mark", "track", "start", "end", "echo",
-               "speed", "en", "hl", "step"}
+               "speed", "en", "hl", "step", "sub"}
 
 
 class _M(BaseModel):
@@ -134,6 +136,7 @@ class Line(_M):
     en: str = ""          # cảnh jp: nghĩa tiếng Anh của câu tiếng Nhật / file nghe
     hl: Union[Literal["all"], list[int], None] = None   # cảnh jp: chữ trên thẻ được tô sáng (số thứ tự, hoặc all)
     step: Optional[float] = Field(None, ge=0, le=5)     # cảnh jp: nghỉ giữa hai chữ khi đọc từng chữ (0 = đọc liền)
+    sub: list[tuple[float, str]] = []                   # đoạn nghe: phụ đề [[giây trong file, "lời"], …] (đợt 48)
 
     @field_validator("hl", mode="before")
     @classmethod
@@ -169,6 +172,16 @@ class Line(_M):
             raise ValueError("`speed` chỉ dùng cho câu thoại")
         if self.step is not None and not (self.speaker or self.track):
             raise ValueError("`step` chỉ dùng cho câu thoại hoặc file nghe")
+        if self.sub:
+            if not self.track:
+                raise ValueError("`sub` (phụ đề) chỉ dùng cho đoạn nghe `track`")
+            ts = [t for t, _ in self.sub]
+            if any(b <= a for a, b in zip(ts, ts[1:])):
+                raise ValueError(f"đoạn nghe {self.track}: giây của `sub` phải tăng dần ({ts})")
+            if ts[0] < self.start - 0.01 or (self.end is not None and ts[-1] >= self.end):
+                raise ValueError(f"đoạn nghe {self.track} ({self.start}–{self.end}): câu phụ đề phải nằm trong đoạn ({ts[0]}…{ts[-1]})")
+            if any(not text.strip() for _, text in self.sub):
+                raise ValueError(f"đoạn nghe {self.track}: có câu phụ đề trống")
         return self
 
     @property
@@ -191,10 +204,19 @@ class Scene(_M):
     items: list[dict] = []
     options: list[dict] = []
     image: Optional[ImageRef] = None
-    hide_text: bool = False   # bài nghe: thanh phụ đề chỉ hiện người nói, ẩn lời (không lộ đáp án)
     roles: dict[str, str] = {}  # vai trong cảnh này, ví dụ {emma: receptionist} khi đóng bài nghe
     words: Optional[int] = None  # letter chia hai trang: số từ của cả lá thư (mặc định đếm các đoạn trong cảnh)
     lines: list[Line]
+
+    @model_validator(mode="before")
+    @classmethod
+    def _no_hidden_text(cls, data):
+        # Lời thoại luôn hiện ở thanh phụ đề (đợt 48, người học: "ko được ẩn transcript luôn show transcript của người
+        # nói"): bỏ `hide_text` ("Listen carefully…"). Bài nghe muốn người học làm trước thì nhắc tạm dừng video trước khi
+        # nghe và hiện đáp án sau (khuôn đáp án hiện sau, file 06 mục 8.1).
+        if isinstance(data, dict) and "hide_text" in data:
+            raise ValueError("`hide_text` đã bỏ từ đợt 48: lời thoại luôn hiện ở thanh phụ đề — xóa dòng `hide_text`")
+        return data
 
     @model_validator(mode="after")
     def _items(self):
@@ -245,6 +267,8 @@ class Scene(_M):
             raise ValueError("`hl`, `en`, `step` chỉ dùng trong cảnh jp")
         if self.kind == "letter" and any(ln.wait or ln.echo for ln in self.lines):
             raise ValueError("cảnh letter không có khoảng lặng `wait` / `echo` (không có chỗ hiện đếm ngược)")
+        if self.kind == "jp" and any(ln.sub for ln in self.lines):
+            raise ValueError("cảnh jp: file nghe hiện câu ở `en` / `vi` dưới thẻ, chưa dùng `sub`")
         if self.kind == "jp":
             for k, it in enumerate(self.items):
                 if it.get("quiz"):  # thẻ đố: được để chữ Hán không furigana (bài đọc giá tiền, chữ Hán)

@@ -95,6 +95,8 @@ def test_jp_scene_validates():
     (lambda d: d["scenes"][1]["lines"][0].pop("say"), "chữ Latin hoặc chữ số"),
     (lambda d: d["speakers"]["yuki"].update(voice={"kokoro": "af_heart"}), "không phải giọng Nhật"),
     (lambda d: d["scenes"][0]["lines"].append({"wait": 1, "speed": 0.8}), "chỉ dùng cho câu thoại"),
+    # cảnh jp: câu của file nghe hiện ở thẻ / dòng en-vi, phụ đề `sub` (đợt 48) chưa dùng ở đây
+    (lambda d: d["scenes"][0]["lines"].append({"track": "K01-01", "sub": [[0, "x"]]}), "chưa dùng `sub`"),
 ])
 def test_bad_jp_scripts_are_rejected(patch, msg):
     with pytest.raises(ValueError, match=msg):

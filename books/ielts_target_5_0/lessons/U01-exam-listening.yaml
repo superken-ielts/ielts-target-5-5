@@ -1,7 +1,9 @@
 # Video bài giảng Unit 1 · Exam Practice — Listening (sách in trang 20). Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U01-exam-listening.yaml
 # Cách viết: xem đầu file U01-speaking-1.yaml. Bộ sách không kèm file nghe Track 9 nên Emma (lễ tân) và Tom (khách)
-# đọc lại đúng Tapescript Track 9 (sách in trang 278), chia ba đoạn theo nhóm câu hỏi; cảnh nghe đặt hide_text để không lộ đáp án.
+# đọc lại đúng Tapescript Track 9 (sách in trang 278), chia ba đoạn theo nhóm câu hỏi.
 # Đáp án theo Tapescript: 1 Hunt, 2 two, 3 Manchester, 4 104, 5 b, 6 c, 7 b, 8 D, 9 B.
+# Đợt 48: bỏ `hide_text` (công cụ không còn ẩn lời — người học: "ko được ẩn transcript"). Video dựng trước đó
+# chưa dựng lại (người học: chỉ dựng lại từ Unit 4) nên vẫn ẩn lời ở cảnh nghe ("Listen carefully…").
 id: U01-exam-listening
 activity: U01-exam-practice
 title: "Unit 1 · Life"
@@ -67,7 +69,6 @@ scenes:
     chapter: "Nghe đoạn 1: câu 1–4"
     heading: "Listening · Questions 1–4: complete the notes"
     heading_vi: "Write no more than three words or a number — nghe đoạn 1"
-    hide_text: true
     roles: {emma: receptionist, tom: guest}
     items: &notes
       - {n: 1, q: "Name of guest: Charles ___", answer: "Hunt", tip: "Hunt — the guest says it twice: in the name of Hunt … That's Charles Hunt."}
@@ -133,7 +134,6 @@ scenes:
   - kind: mcq
     heading: "Listening · Questions 5–7: choose the correct answer"
     heading_vi: "Nghe đoạn 2"
-    hide_text: true
     roles: {emma: receptionist, tom: guest}
     items: *mcq
     lines:
@@ -168,7 +168,6 @@ scenes:
     chapter: "Nghe đoạn 3: câu 8–9"
     heading: "Listening · Questions 8–9: label the map"
     heading_vi: "Nghe đoạn 3 — viết chữ cái A–F"
-    hide_text: true
     roles: {emma: receptionist, tom: guest}
     image: {pdf: course-book, page: 21, clip: [78, 606, 516, 774]}
     items: &map

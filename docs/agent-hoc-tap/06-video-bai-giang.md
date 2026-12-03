@@ -23,6 +23,21 @@ trong video ko show box này"). Video làm lại theo khuôn Unit 5: hình trong
 không ghi bộ đọc / giọng ("video bỏ những từ Kokoro af_heart ... trên video"); video dựng trước đó còn dòng này cho tới khi
 dựng lại.
 
+**Lời luôn hiện, cả khi phát audio của sách (đợt 48):** người học: "ko được ẩn transcript luôn show transcript của người nói
+kể cả audio nói cũng phải show transcript ra luôn … (bỏ listen carefully)", "chỉ tạo lại video của unit 4 và về sau thôi".
+- Bỏ hẳn trường cảnh `hide_text` (thanh phụ đề "Listen carefully…" giấu lời của bài nghe do các giọng đọc lại): kịch bản còn
+  dòng này thì báo lỗi ngay lúc đọc. Chống lộ đáp án bằng khuôn đáp án hiện sau (làm trước, nghe xong mới mở đáp án), không
+  giấu lời.
+- Dòng `track` (phát file nghe của sách) có `sub` = phụ đề từng câu `[giây trong file, "lời"]`: thanh phụ đề hiện nhãn track
+  và câu đang nói, đổi đúng giây câu đó bắt đầu (mục 6). Phụ đề đã soát của cả sách ở `work/subs.json`; ghi vào kịch bản
+  bằng `python -m lesson_video subs <kịch bản> --write` (mục 5 bước 2, mục 7).
+- Đã dựng lại 10 video Unit 4–5 của sách này: 6 video bỏ `hide_text` (`U04-speaking-1`, `U04-writing-1`, `U04-consolidation`,
+  `U05-speaking-1`, `U05-speaking-2`, `U05-exam-listening`) và 4 video phát audio có phụ đề (`U04-listening-1`, `-2`,
+  `U05-listening-1`, `-2`). Video Unit 1–3 chưa dựng lại: `U01-exam-listening`, `U02-speaking-2`, `U03-exam-listening` vẫn
+  giấu lời (kịch bản đã bỏ `hide_text`, ghi ở đầu kịch bản), các video Unit 1–3 phát audio chưa có phụ đề.
+- Test chặn tái phạm: `test_hidden_captions_are_gone`, `test_unit4_on_book_audio_always_shows_the_words` (mọi dòng `track`
+  từ Unit 4 có `sub` khớp `work/subs.json`), `test_book_audio_shows_the_line_being_said`.
+
 **Phạm vi:** chỉ **Course Book** (Student's Book, `IELTS_Target_5.0.pdf`) và các file nghe đi kèm. Bộ sách không có
 Workbook nên **không làm video Workbook** — các chỗ sách ghi "go to Workbook page …" bỏ qua (người dùng chốt ở đợt 11).
 
@@ -194,7 +209,8 @@ Bảng in bằng lệnh `coverage` sau đợt 31:
 
 **Kết luận:** Unit 4 có video cho mọi phần có trang trong Course Book (6/7 phần), 11 video, mọi video có hình trong sách
 (phần đầu file). Track 41 và 43 có file nên phát thẳng; Track 39, 40, 44, 46 các giọng đọc lại Tapescript. Chưa có 4
-video luyện nói thêm (mục 9, P2-57).
+video luyện nói thêm (mục 9, P2-57). Đợt 48 dựng lại `U04-speaking-1`, `U04-writing-1`, `U04-consolidation` (lời luôn hiện)
+và `U04-listening-1`, `-2` (phụ đề Track 41, 43); thời lượng và số chương như bảng.
 
 ## 3b. Unit 5 · Thoughts — độ phủ video
 
@@ -219,7 +235,9 @@ Bảng in bằng lệnh `coverage` sau đợt 35:
 
 **Kết luận:** Unit 5 có video cho mọi phần có trang trong Course Book (6/7 phần), 11 video, mọi video có hình trong sách và
 theo khuôn đáp án hiện sau (phần đầu file, mục 8.1). Track 52–54 có file nên phát thẳng; Track 48–51, 55, 56 không có file
-nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–5 (mục 9, P2-57).
+nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–5 (mục 9, P2-57). Đợt 48 dựng lại `U05-speaking-1`,
+`U05-speaking-2`, `U05-exam-listening` (lời luôn hiện) và `U05-listening-1`, `-2` (phụ đề Track 52–54); thời lượng và số
+chương như bảng.
 
 ## 4. Lịch sử từng video
 
@@ -232,7 +250,7 @@ nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm 
 | 6 | `U01-writing-3` Writing 3 | Bài A, B (thư của Bruno), C; thư mẫu của Lan 156 từ; cách làm đề Workbook tr. 6 | order, letter, compare | Đọc từ thư trong sách |
 | 7 | `U01-vocabulary` Vocabulary 1–3 | Nghe – chép 10 từ, /ʌ/, các giai đoạn cuộc đời, từ khóa để nói, thêm ví dụ | blanks, match, order, vocab, letter | Tapescript Track 3 + gợi ý |
 | 9 | `U01-consolidation` Consolidation | Speaking A–C (Phần 1 bài thi Nói), Vocabulary A–C (từ gia đình, dạng từ, trọng âm), sửa 8 lỗi | qa, practice, blanks (câu điền từ), bullets, errors | Tapescript Track 8 (trọng âm); còn lại là đáp án gợi ý |
-| 9 | `U01-exam-listening` Exam practice: Listening | Điền ghi chú 1–4, trắc nghiệm 5–7, bản đồ 8–9; Emma (lễ tân) và Tom (khách) **đọc lại Track 9** theo Tapescript, chia 3 đoạn; mẹo nghe từ đồng nghĩa, bẫy | blanks + mcq + match có `hide_text`, `roles` | Tapescript Track 9 |
+| 9 | `U01-exam-listening` Exam practice: Listening | Điền ghi chú 1–4, trắc nghiệm 5–7, bản đồ 8–9; Emma (lễ tân) và Tom (khách) **đọc lại Track 9** theo Tapescript, chia 3 đoạn; mẹo nghe từ đồng nghĩa, bẫy | blanks + mcq + match có `hide_text` (đợt 48: bỏ khỏi kịch bản, video chưa dựng lại), `roles` | Tapescript Track 9 |
 | 9 | `U01-exam-reading` Exam practice: Reading | Đọc lướt chọn chủ đề, Emma đọc bài "Perspectives of work…", từ khóa, nối câu 1–5 với đoạn A–E, mẹo dạng bài | mcq (`keys` 1/2/3), letter, vocab, pairs | Suy ra từ bài đọc, có câu bằng chứng |
 | 11 | `U01-listening-1` Listening 1 | Đoán loại thông tin còn thiếu (nối 10 câu với a–j), viết hoa hay viết số, **phát Track 5** một lần rồi **phát lại từng câu** (`start` / `end`) và chữa ngay | pairs, bullets, blanks + `track` | Tapescript Track 5 + suy ra |
 | 11 | `U01-listening-2` Listening 2 | Phiếu nhân viên Esco Engineering của Peter và Jane, **phát Track 7**, đáp án kèm câu nghe được (đánh vần Austin, Moore, Cedar), tự đánh giá, address / age / marital status | bullets, blanks + `track` | Answer key Listening 2A |
@@ -243,7 +261,7 @@ nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm 
 | 14 | `U01-speaking-practice-3` Speaking practice 3 | Hỏi qua lại **các giai đoạn cuộc đời** (8), **sinh nhật, Tết, lễ hội** (8), **bạn bè** (6), **tương lai** (4); **thi thử 3**: cùng thẻ đề Phần 2 "a family celebration that you enjoyed" — Tom (Tết) và Emma (kỷ niệm 50 năm ngày cưới của ông bà), Phần 3 hỏi hai chiều | title, qa, bullets, letter | Tự viết |
 | 14 | `U01-speaking-practice-4` Speaking practice 4 | Hỏi qua lại **sinh hoạt hằng ngày** (8), **tên gọi** (6), **ảnh** (6); **thi thử 4**: Phần 2 "a friend you have known for a long time" (Tom), Phần 3 hỏi hai chiều | title, qa, bullets, letter | Tự viết |
 | 10 | `U02-speaking-1` Vocabulary 1 & Speaking 1 | Chính tả 8 môn học, đuôi -ics, nối tranh, kể về trường cũ, quá khứ đơn (có / bất quy tắc), *Watch out!*, đuôi -ed /t/ /d/ /ɪd/ | blanks, vocab, match, qa, errors, practice | Chắc chắn (chính tả, dạng quá khứ) + gợi ý (nối tranh); Track 12–13 |
-| 10 | `U02-speaking-2` Speaking 2 & Vocabulary 2 | Track 14 đọc lại với **ba giọng** (Emma giám khảo, Tom, Mai `af_bella`), chọn câu trả lời hay hơn, trả lời + lý do + chi tiết, P/N 10 câu, cụm từ thích / không thích, bài nói mẫu của Mai | mcq + `hide_text` + `roles`, compare, blanks, vocab, letter | Tapescript Track 14 + gợi ý |
+| 10 | `U02-speaking-2` Speaking 2 & Vocabulary 2 | Track 14 đọc lại với **ba giọng** (Emma giám khảo, Tom, Mai `af_bella`), chọn câu trả lời hay hơn, trả lời + lý do + chi tiết, P/N 10 câu, cụm từ thích / không thích, bài nói mẫu của Mai | mcq + `hide_text` (đợt 48: bỏ khỏi kịch bản, video chưa dựng lại) + `roles`, compare, blanks, vocab, letter | Tapescript Track 14 + gợi ý |
 | 10 | `U02-listening-1` Listening 1: numbers | -teen / -ty, số hàng trăm có *and*, số hàng nghìn; **phát Track 15–17 của sách** | compare, blanks (lưới), bullets + `track` | Tapescript Track 16 |
 | 10 | `U02-listening-2` Listening 1: months, ordinals, dates | Sắp chữ thành tên tháng, trọng âm tháng, số thứ tự, hai cách đọc ngày, nghe – viết 4 ngày; **Track 18–21** | blanks, bullets, compare, practice + `track` | Tapescript Track 21 |
 | 10 | `U02-listening-3` Listening 2 | 12 câu hỏi cuộc gọi đăng ký khóa nhiếp ảnh, **phát nguyên Track 22**, đáp án kèm câu nghe được, bẫy 96/69, course / class / lesson | blanks (12 dòng) + `track` | Answer key Listening 2A |
@@ -268,22 +286,22 @@ nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm 
 | 12 | `U03-writing-1` Writing 1: register | Định nghĩa register, VF / QF / INF cho 7 loại thư, nối 8 cách nói trang trọng – thân mật, dấu hiệu văn phong, cùng một tin viết hai kiểu | mcq (`keys` 1–4), blanks, pairs, compare | Suy ra |
 | 12 | `U03-writing-2` Writing 2: letter of application | Quảng cáo B cần người thế nào, **thư nháp của Ahmed** (Emma đọc), vị trí 5 mẹo, sửa 6 chỗ quá thân mật, **thư hoàn chỉnh theo Answer key** (Tom đọc, 2 trang), cụm từ thư xin việc | bullets, letter, order, errors, letter (`words`), vocab | Answer key Writing 2D |
 | 12 | `U03-consolidation` Consolidation | Lời khuyên Phần 2 (B B A A A A), thẻ đề và **cách hỏi giám khảo** (Track 34 đọc lại), nói 1 phút, 6 cụm hai từ, trọng âm 10 từ (Track 36), sửa 8 lỗi | mcq (`keys` A/B), bullets, qa, practice, pairs, errors | Tapescript Track 34, 36 + gợi ý |
-| 12 | `U03-exam-listening` Exam practice: Listening | Làm việc tại nhà — **Track 37 đọc lại bằng bốn giọng** (Mai, Tom = Simon, Jerry), câu 1–2 (b c), chọn 6 trong 10 (A C D E G I) và vì sao loại B F H J | bullets, mcq + `hide_text` + `roles` | Suy ra từ Tapescript |
+| 12 | `U03-exam-listening` Exam practice: Listening | Làm việc tại nhà — **Track 37 đọc lại bằng bốn giọng** (Mai, Tom = Simon, Jerry), câu 1–2 (b c), chọn 6 trong 10 (A C D E G I) và vì sao loại B F H J | bullets, mcq + `hide_text` (đợt 48: bỏ khỏi kịch bản, video chưa dựng lại) + `roles` | Suy ra từ Tapescript |
 | 12 | `U03-exam-reading` Exam practice: Reading | "The Worst Job I Ever Had": câu 1–8 tô cụm diễn đạt lại (C A D A B D B C), câu 9–12 ≤ 2 từ (saved, home, became busier, was late), từ khóa | bullets, passage + `mark`, blanks, vocab | Suy ra từ bài |
 | 25 | `U03-speaking-practice` Speaking practice 1 | Hỏi qua lại **việc làm thêm** (8 cặp) và **công việc mơ ước** (8, would / could); **thi thử 1** (Emma giám khảo, Tom thí sinh): Phần 1 (8 câu), thẻ đề Phần 2 "a part-time job you have or had" + ghi chú + bài nói 123 từ (Tom phục vụ quán cà phê), Phần 3 (4 câu: sinh viên làm thêm, học được gì, lương hay việc thú vị, làm thêm giờ) | title, qa + `ask` / `by` / `roles`, bullets, letter | Tự viết bằng ngữ pháp, từ vựng Unit 3 |
 | 25 | `U03-speaking-practice-2` Speaking practice 2 | Hỏi qua lại **đồng nghiệp, sếp** (8) và **xin việc, phỏng vấn** (8: past experience, personal qualities); **thi thử 2 đổi vai** (Tom giám khảo, Emma thí sinh): Phần 1 (7 câu), Phần 2 "a person you know who has an interesting job" (anh trai Jack, kỹ sư âm thanh ở nhà hát), Phần 3 (4 câu) | title, qa, bullets, letter | Tự viết |
 | 25 | `U03-speaking-practice-3` Speaking practice 3 | Hỏi qua lại **giờ làm, đi làm** (8) và **làm việc ở nhà** (8, nối với Exam practice Listening); **thi thử 3**: cùng thẻ đề Phần 2 "a job you would like to do in the future" — Tom (trưởng phòng marketing công ty cà phê) và Emma (trường ngoại ngữ có quán cà phê ở quê), Phần 3 hỏi hai chiều (2 + 2) | title, qa, bullets, letter | Tự viết |
 | 25 | `U03-speaking-practice-4` Speaking practice 4 | Hỏi qua lại **kỹ năng, phẩm chất** (8: computer literate, past experience) và **nghề nghiệp ở Việt Nam và ở Anh** (6); **thi thử 4**: Phần 2 "a job interview that you had" (Tom phỏng vấn thực tập), Phần 3 hỏi hai chiều (2 + 2), lời kết | title, qa, bullets, letter | Tự viết |
 | 25 | Dựng lại `U03-speaking-1`, `U03-speaking-2`, `U03-consolidation` | Bỏ đếm ngược ở 3 cảnh "Đến lượt bạn" (lượt nói 30–60 giây): Emma nói rõ chuẩn bị, nói bao lâu rồi nhắc tạm dừng video. Sửa câu trả lời của Tom cho khớp hồ sơ nhân vật (nghề của bố, mẹ, chị; nghề muốn làm) | practice (không `wait`), qa, letter | — |
-| 31 | `U04-speaking-1` Speaking 1 & Vocabulary 1 | Sáu ảnh thành tựu (khung đỏ, nhãn tên), **Track 39 đọc lại bằng ba giọng** (Mai, Jerry, Tom; tên bị che bằng "beep"), nối đoạn – ảnh và manh mối, từ vựng 1A (nhãn là ảnh), Grammar check present perfect / past simple (Thatcher mất 2013, Sheikh Khalifa mất 2022), bài nói mẫu về ảnh b, đến lượt bạn | figure, match + `hide_text`, letter, practice | Suy ra từ Tapescript Track 39 |
+| 31 | `U04-speaking-1` Speaking 1 & Vocabulary 1 | Sáu ảnh thành tựu (khung đỏ, nhãn tên), **Track 39 đọc lại bằng ba giọng** (Mai, Jerry, Tom; tên bị che bằng "beep"), nối đoạn – ảnh và manh mối, từ vựng 1A (nhãn là ảnh), Grammar check present perfect / past simple (Thatcher mất 2013, Sheikh Khalifa mất 2022), bài nói mẫu về ảnh b, đến lượt bạn | figure, match + `hide_text` (đợt 48: bỏ, dựng lại), letter, practice | Suy ra từ Tapescript Track 39 |
 | 31 | `U04-speaking-2` Vocabulary 2 & Speaking 2–3 | Collocation have / achieve / overcome (nhãn là cụm sai), Pronunciation check (Track 40: Emma đọc), thẻ đề Phần 2 "someone who has achieved something special", ghi chú và bài nói mẫu của Tom (mẹ mở cửa hàng hoa ở Đà Lạt), Exam tip Phần 3, 4 câu thảo luận | figure, bullets, letter, qa, practice | Suy ra; Tapescript Track 40 |
 | 31 | `U04-listening-1` Listening 1–2 | Đoán nội dung từ lời dẫn, dự đoán của Tom, câu hỏi thuộc chủ đề nào, paraphrase, **phát Track 41** rồi phát lại ba cụm (đáp án a, loại b, loại c) có khung đỏ trên hình Tapescript | figure, compare, mcq + `track` | Suy ra từ Tapescript Track 41 |
 | 31 | `U04-listening-2` Listening 3 | Đọc trước câu hỏi, **phát Track 43** ba đoạn (câu 1–4, 5–9, 10), đáp án có nhãn trên hình, bẫy (business / athletes, married, ý trước "but"), tự đánh giá, 6 từ của bài nói | figure + `track`, vocab | Answer key Listening 3B |
 | 31 | `U04-reading-1` Reading 1–2 | Ảnh Ainan, đoán T / F, bài báo "Prodigy Ready for University?" hai dải, T / F / NG có khung câu bằng chứng, lời bình của học viên 1D, câu đánh lừa | figure | Answer key Reading 1B–D |
 | 31 | `U04-reading-2` Reading 3 | "Who Needs a Degree to Succeed in Business?" (mở đầu, bốn người chia hai dải), nối tiêu đề, 8 câu T / F / NG, câu bằng chứng, từ vựng L / W | figure | Answer key Reading 3B + suy ra |
-| 31 | `U04-writing-1` Writing 1–2 | Bốn ảnh về thành công, đề bài luận đầu tiên, ghi chú từ khóa của học viên, Writing 2A và Exam tip, ý của Tom, **Track 44 đọc lại** (Mai, Jerry) và điền 7 ý | figure, compare, blanks + `hide_text` | Gợi ý; Tapescript Track 44 |
+| 31 | `U04-writing-1` Writing 1–2 | Bốn ảnh về thành công, đề bài luận đầu tiên, ghi chú từ khóa của học viên, Writing 2A và Exam tip, ý của Tom, **Track 44 đọc lại** (Mai, Jerry) và điền 7 ý | figure, compare, blanks + `hide_text` (đợt 48: bỏ, dựng lại) | Gợi ý; Tapescript Track 44 |
 | 31 | `U04-writing-2` Writing 2D–F, 3 | Bài luận mẫu viết tay (Jerry đọc, hai dải), tìm ý của bài 2C trong bài, 2F, sáu bước bố cục, dàn bài bốn đoạn | figure, order, compare | Suy ra từ bài luận |
-| 31 | `U04-consolidation` Consolidation | Tám câu về Phần 3 (nhãn T / F), **Track 46 đọc lại bằng bốn giọng**, người nói nào trả lời tốt, trả lời mẫu, tạo từ, collocation với have, sửa 4 lỗi | figure, bullets + `hide_text`, qa | Suy ra; Tapescript Track 46 |
+| 31 | `U04-consolidation` Consolidation | Tám câu về Phần 3 (nhãn T / F), **Track 46 đọc lại bằng bốn giọng**, người nói nào trả lời tốt, trả lời mẫu, tạo từ, collocation với have, sửa 4 lỗi | figure, bullets + `hide_text` (đợt 48: bỏ, dựng lại), qa | Suy ra; Tapescript Track 46 |
 | 31 | `U04-exam-reading` Exam practice: Reading | Quảng cáo "London History Museum" ba dải, nối ảnh – mục, tìm mục chứa thông tin, 7 câu T / F / NG, câu bằng chứng, 6 từ | figure, vocab | Suy ra, kèm câu bằng chứng |
 | 31 | `U04-exam-writing` Exam practice: Writing | Đề "talent alone" (nhãn là nghĩa từ khóa), ý của Tom, bài luận mẫu Michael Jordan (cắt từ Answer key, ba dải, nhãn vai trò từng đoạn), cụm từ hay, chia 40 phút | figure, compare, vocab, timing | Answer key Exam Practice Writing C |
 | 35 | `U05-speaking-1` Vocabulary 1, Grammar check, Pronunciation check | Sáu ảnh (hai dải), điền động từ rồi **Track 48 đọc lại** (Jerry, Tom, Mai) mới hiện đáp án, have / make / use, động từ trạng thái, Watch out (sửa sau khi tạm dừng), /t/ của don't, can't (Track 49: Tom đọc), luyện nói theo | figure, blanks, errors, practice | Tapescript Track 48; suy ra |
@@ -298,6 +316,8 @@ nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm 
 | 35 | `U05-exam-listening` Exam practice: Listening | Bài nói về mind-mapping — **Track 56 đọc lại bằng giọng giảng viên** (`bf_isabella`), câu 1–6 ghi chú, 7–14 nhãn sơ đồ tư duy (không theo thứ tự số) | blanks, figure | Suy ra theo Tapescript |
 | 35 | `U05-exam-reading` Exam practice: Reading | Trang **What is Mensa?** ba dải (Mai đọc), câu 1–2 a/b/c, 3–5 chọn ba trong sáu, 6–10 T / F / NG, câu bằng chứng | figure, mcq, blanks | Suy ra |
 | 47 | Làm lại `U03-speaking-1` Speaking 1 & Vocabulary 1 | **Khung cụm từ bài 1B** khi giảng (khung đỏ từng cụm) và khi "Đến lượt bạn" (cùng bốn ảnh); hình trong sách ở mọi bài (ảnh 1A, chỗ trống 1A–B, 1C, bài 1D và Exam tip, sáu câu 1E, Watch out); nghe – chép đọc mỗi từ hai lần; đáp án hiện sau; bỏ 12 dòng `wait`; thêm "Đến lượt bạn" cho 1D | figure, letter, blanks, bullets, practice, errors | Tapescript Track 28 + suy ra |
+| 48 | Dựng lại `U04-speaking-1`, `U04-writing-1`, `U04-consolidation`, `U05-speaking-1`, `U05-speaking-2`, `U05-exam-listening` | Bỏ `hide_text`: lời của bài nghe do các giọng đọc lại (Track 39, 44, 46, 48, 50–51, 56) hiện ở thanh phụ đề như mọi câu thoại, không còn "Listen carefully…"; nội dung, thời lượng như cũ | như cũ, không `hide_text` | như cũ |
+| 48 | Dựng lại `U04-listening-1`, `U04-listening-2`, `U05-listening-1`, `U05-listening-2` | Phụ đề khi phát audio của sách: Track 41, 43, 52, 53, 54 hiện từng câu (chữ theo Tapescript, mốc theo lời chép), nhãn track ở trên; nội dung, thời lượng như cũ | `track` + `sub` | Tapescript tr. 284–288 |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -313,8 +333,11 @@ bản Hugging Face; `kokoro-onnx` 0.6.1), giọng và tốc độ như cũ.
 2. **Tìm đáp án**: Answer key và Tapescript ở cuối sách (số trang PDF ở `answer`, `script` của từng hoạt động trong
    `book.json`). Answer key không có đa số bài của Unit 1 — khi đó ghi rõ "đáp án gợi ý" ở đầu kịch bản và nói
    trong video. Bài nghe **có file MP3** trong `book.json › files` (mã `U02-L1B`…) thì phát thẳng bằng dòng
-   `{track: U02-L2A, note: "Track 22 · Listening 2A"}`; **không có file** (ví dụ Track 9, Track 14) thì cho các giọng
-   **đọc lại Tapescript** trong cảnh `hide_text: true`.
+   `{track: U02-L2A, note: "Track 22 · Listening 2A"}` **kèm phụ đề `sub`** (đợt 48): chép lời (`transcribe`), soát từng câu
+   với Tapescript rồi ghi vào `work/subs.json` (`{mã track: [[giây, "lời"], …]}`, giây tính từ đầu file), sau đó
+   `python -m lesson_video subs <kịch bản> --write` thêm `sub` cho mọi dòng `track` (bản nháp từ lời chép nếu track chưa có
+   trong `work/subs.json` — chỉ để soát, đừng dựng với bản nháp). **Không có file** (ví dụ Track 9, Track 14) thì cho các
+   giọng **đọc lại Tapescript**; lời hiện ở thanh phụ đề như mọi câu thoại (không còn `hide_text`).
 3. **Viết kịch bản** `books/<sách>/lessons/<id>.yaml` — chép phần đầu từ một kịch bản cùng dạng (bảng ở mục 4).
    Mỗi video 6–9 phút; một phần sách dài thì tách nhiều video cùng `activity` (ví dụ `U01-exam-listening` +
    `U01-exam-reading` cùng gắn `U01-exam-practice`).
@@ -353,14 +376,15 @@ bản Hugging Face; `kokoro-onnx` 0.6.1), giọng và tốc độ như cũ.
 | `words` | `w`, `vi` (+ `pos`) | **Bảng từ cuối video** (đợt 32): lưới tối đa 18 ô (3 cột × 6 hàng; ít từ thì 1–2 cột), mỗi ô một từ (đậm), từ loại viết tắt (nghiêng), nghĩa tiếng Việt; dòng thoại `focus` vào từ đang đọc thì ô có nền hồng, viền đỏ. Lấy từ bằng lệnh `lesson_video wordlist` (bảng từ English Profile của sách) | Giai đoạn 0 từ Unit 5 — file 08 mục 6.9 |
 | `shadow` | `text` (+ `by`, `vi`, `tip`) | **Nghe – nhắc lại (shadowing)**: câu mẫu chữ to theo màu người nói (`by`), nghĩa, mẹo nối âm / trọng âm; dòng thoại `echo: true` chừa khoảng lặng đếm ngược "Now you!" | Chưa video nào dùng (đợt 14 thử, người học muốn tự tạm dừng) |
 
-Trường của cảnh: `chapter` (tên chương — nút nhảy trong app), `heading`, `heading_vi`, `hide_text` (bài nghe:
-thanh phụ đề chỉ hiện người nói và "Listen carefully…"), `roles` (vai trong cảnh, ví dụ
+Trường của cảnh: `chapter` (tên chương — nút nhảy trong app), `heading`, `heading_vi`, `roles` (vai trong cảnh, ví dụ
 `{emma: receptionist, tom: guest}`), `words` (thư / bài đọc chia hai trang `letter`: số từ của cả bài).
 Trường của dòng thoại: `say`, `vi`, `focus`, `reveal`, `wait` + `note` (đếm ngược), `pause`, `read` (chỉ trong
 `letter`), `mark` (chỉ trong `passage`), `track` + `start` / `end` + `note` (phát file nghe của sách, thanh phụ đề
-hiện nút ▶ và nhãn), `echo: true` (sau câu là khoảng lặng đếm ngược dài ⌈1,3 × độ dài câu + 1⌉ giây, ít nhất 3 giây,
+hiện nút ▶ và nhãn) + `sub` (đợt 48: phụ đề `[[giây trong file, "lời"], …]` — câu đầu hiện từ đầu đoạn, mỗi câu sau đổi
+đúng giây của nó; giây tăng dần, nằm trong `start`…`end`; cảnh `jp` không dùng vì câu đã hiện ở thẻ), `echo: true` (sau câu là khoảng lặng đếm ngược dài ⌈1,3 × độ dài câu + 1⌉ giây, ít nhất 3 giây,
 để người học nhắc lại; `note` thay câu nhắc mặc định "Your turn — repeat after …"; không dùng trong `letter`). Có thể dùng neo YAML (`items: &notes` … `items: *notes`) để cảnh nghe và cảnh đáp án dùng
-chung một danh sách câu. Thêm người nói thứ ba chỉ cần khai trong `speakers` (ví dụ Mai `af_bella`).
+chung một danh sách câu. Thêm người nói thứ ba chỉ cần khai trong `speakers` (ví dụ Mai `af_bella`). Trường cảnh
+`hide_text` đã bỏ ở đợt 48 (kịch bản còn dòng này thì báo lỗi): lời người nói và lời audio luôn hiện.
 
 Mẹo bố cục: thư / bài đọc trên ~170 từ thì chia hai cảnh `letter` (chữ to hơn) và đặt `words`; câu điền từ quá dài
 tự thu nhỏ cho vừa một dòng; đáp án `✓` / `✗` trong cảnh `match` dùng phông có ký hiệu; cụm `mark` được tô cả khi
@@ -419,7 +443,27 @@ Những lỗi đã gặp và cách tránh:
 - **Chữ tràn / quá nhỏ**: câu đáp án dài trong cảnh `errors` bị thu nhỏ tới khó đọc → rút gọn (`I am writing to apply
   for the job …`) và để câu đầy đủ trong lời thoại.
 - **Ô to vô ích**: ô mẹo của `blanks` và thẻ `mcq` từng kéo tới đáy khung → nay cao vừa nội dung (đợt 9).
-- **Lộ đáp án trong bài nghe**: phụ đề hiện lời thoại → đặt `hide_text: true` cho cảnh nghe, tách cảnh đáp án riêng.
+- **Lộ đáp án trong bài nghe**: phụ đề hiện lời thoại. Trước đợt 48 cách sửa là `hide_text: true` (giấu lời); nay **không
+  giấu lời** (mục dưới) — cảnh bài tập hỏi "Pause the video and try" trước khi nghe, nghe xong mới mở tất cả đáp án một lần,
+  không dán nhãn đáp án lên hình lúc đang nghe; cảnh đáp án tách riêng.
+- **Giấu lời khi nghe — "Listen carefully…" (đợt 48)**: người học không theo kịp bài nghe khi thanh phụ đề chỉ có tên người
+  nói ("ko được ẩn transcript luôn show transcript của người nói … bỏ listen carefully"). Đã bỏ `hide_text` khỏi công cụ và
+  mọi kịch bản; viết lại `hide_text` thì `check` / `build` báo lỗi. Video Unit 1–3 dựng trước đợt 48 còn giấu lời (người
+  học chỉ muốn dựng lại từ Unit 4).
+- **Phát audio của sách mà thanh phụ đề chỉ có nhãn track (đợt 48)**: người học không thấy lời của audio ("kể cả audio nói
+  cũng phải show transcript ra luôn"). Mọi dòng `track` có `sub`: soát lời ở `work/subs.json` rồi
+  `python -m lesson_video subs <kịch bản> --write` (sửa phụ đề đã soát thì thêm `--refresh` để viết lại `sub` trong kịch
+  bản). `check` in ⚠ cho đoạn nghe chưa có `sub`; test chặn từ Unit 4. Soát phụ đề:
+  - chữ theo Tapescript / trang sách, mốc giây theo lời chép tự động (`work/transcripts/<track>.json`, mốc từng từ); lời chép
+    hay sai tên riêng, số, chữ hoa đầu đoạn (đã sửa ví dụ: Kafé Kontakt, Cesária Évora, hypothalamus, 1956);
+  - mỗi câu ≤ khoảng 110 ký tự (thanh phụ đề 3 dòng); câu dài chia ở dấu phẩy, câu rất ngắn sát nhau gộp một;
+  - hội thoại ghi tên người nói đầu câu ("Mick: Here's your ticket."), bài giảng một người thì không;
+  - xem trước khung hình lúc phát audio (`build --engine silent --work …`): đúng câu, không tràn.
+- **Khung trong sách mà bài tập dùng không hiện (đợt 47, `U03-speaking-1`)**: bài 1B dựa vào khung cụm từ ở trang sách nhưng
+  video chỉ có ảnh và lời giảng. Trước khi viết kịch bản, với mỗi bài tập ghi lại khung nó dùng (khung cụm từ, Useful
+  language, khung từ để điền, gợi ý, Exam tip, thẻ đề) và cho khung đó lên hình: cảnh `figure` cắt đúng vùng (khung đỏ
+  theo từng cụm khi giảng), hoặc chữ của khung ở `heading_vi` / thẻ khi khung chỉ là danh sách từ; cả ở cảnh "Đến lượt bạn"
+  nếu người học cần khung để nói. Soát Unit 4–5 ở đợt 48: các khung đều đã có.
 - **Mục lục sai thứ tự**: `lessons.json` xếp theo chữ cái (Consolidation trước Speaking) → app xếp nhóm theo thứ tự
   phần trong `book.json` (đợt 9).
 - **Hình trong sách chữ nhỏ (đợt 31)**: trang sách nhiều chữ thu vào khung 1160 × 386 px thì chữ chỉ còn 9–12 px → cắt
@@ -482,8 +526,9 @@ Cách đã làm ở đợt 31:
 - **Bài nghe có file** (U04-L2B = Track 41, U04-L3B = Track 43): chép lời bằng `python -m lesson_video transcribe
   ../books/ielts_target_5_0 U04-L2B U04-L3B` (kết quả ở `work/transcripts/`) để lấy mốc `start` / `end` theo từng câu.
   U04-L2C chỉ có lời dẫn, không có đoạn nghe, nên không phát.
-- **Bài nghe không có file** (Track 39, 40, 44, 46): các giọng đọc lại đúng Tapescript trong cảnh `hide_text` (Mai
-  `af_bella`, Jerry `am_liam` là người nói thứ ba, thứ tư), lỗi ngữ pháp của người nói giữ nguyên khi bài tập cần.
+- **Bài nghe không có file** (Track 39, 40, 44, 46): các giọng đọc lại đúng Tapescript (Mai `af_bella`, Jerry `am_liam` là
+  người nói thứ ba, thứ tư), lỗi ngữ pháp của người nói giữ nguyên khi bài tập cần. Đợt 31 đặt cảnh nghe `hide_text`; đợt 48
+  bỏ, lời hiện như mọi câu thoại, và dựng lại ba video đó.
 - **Answer key** chỉ có Listening 3B, Reading 1B–D, Reading 3B và bài luận mẫu Exam Practice Writing C; đáp án khác suy
   ra, ghi ở đầu kịch bản, có câu bằng chứng (khung đỏ trên hình).
 - **Hình trong sách** ở mọi video (xem phần đầu file). Nhãn đỏ thường là đáp án, nên cảnh hình đặt sau lời nhắc "Pause the
@@ -506,12 +551,13 @@ Cách đã làm ở đợt 35:
 - **Đáp án hiện sau** (khuôn của Giai đoạn 0, file 08 mục 6.9): cảnh bài tập hỏi "Pause the video and try", nghe / đọc xong
   mới hiện tất cả đáp án một lần ("Here are all the answers."), rồi Emma, Tom, Mai đọc lại từng đáp án kèm câu bằng chứng.
   Bài đọc: câu hỏi trước (neo `items: &q`), cảnh hình đọc bài (khung đỏ theo câu, không nhãn), cảnh đáp án (`items: *q`).
-  Bài nghe do các giọng đọc lại thì cảnh nghe đặt `hide_text: true`, cảnh đáp án tách riêng. Test
+  Bài nghe do các giọng đọc lại: lời hiện ở thanh phụ đề (đợt 35 giấu bằng `hide_text`, đợt 48 bỏ), cảnh đáp án tách riêng. Test
   `test_ielts_unit5_videos_book_pictures_and_answers_after` kiểm (dùng chung `_check_answers_after` với test của sách A2).
 - **Bài nghe có file** (U05-L1B = Track 52, U05-L1C = Track 53 chỉ là lời dẫn, U05-L2A = Track 54): chép lời bằng
   `python -m lesson_video transcribe ../books/ielts_target_5_0 U05-L1B U05-L2A` (khoảng mã, gồm cả L1C) để có mốc từng từ;
   đầu / cuối mỗi đoạn cắt ở khoảng lặng. Track 54 chia hai phần cho hai nhóm câu (1–6, 7–14) thay vì phát hai lần cả bài;
-  bài 1C phát lại bốn đoạn của Track 52 có chỗ trống.
+  bài 1C phát lại bốn đoạn của Track 52 có chỗ trống. Đợt 48 thêm phụ đề `sub` theo Tapescript (`work/subs.json`: Track 41,
+  43, 52, 53, 54) và dựng lại hai video Listening của mỗi unit.
 - **Bài nghe không có file** (Track 48–51, 55, 56): đọc lại đúng Tapescript — Jerry `am_liam`, Mai `af_bella` cho người nói,
   Emma cho giám khảo; bài nói Exam practice dùng giọng giảng viên `bf_isabella` để không lẫn với Emma.
 - **Hình trong sách** ở mọi video: ảnh, sơ đồ (Listening 1 chia ba hình cho chữ đủ to), bài đọc và bài luận viết tay cắt dải
@@ -527,8 +573,10 @@ Cách đã làm ở đợt 35:
 ### 8.2 Kế hoạch Unit 6 · Place (sách in tr. 74–85, trang PDF 75–86)
 
 Làm theo khuôn Unit 5 (mục 8.1): 11 video, hình trong sách, đáp án hiện sau. Answer key trang PDF 269–270. Bài nghe có file:
-U06-L1A, L1B, L1C, L1D, L2A, L3A — chép lời trước bằng `transcribe ../books/ielts_target_5_0 U06-L1A U06-L3A`. Sau đó làm
-4 video luyện nói thêm cho Unit 4–6 theo mục 9.
+U06-L1A, L1B, L1C, L1D, L2A, L3A — chép lời trước bằng `transcribe ../books/ielts_target_5_0 U06-L1A U06-L3A`, soát lời
+từng câu với Tapescript vào `work/subs.json` rồi `subs <kịch bản> --write`: mọi dòng `track` có phụ đề `sub` (test chặn).
+Bài nghe không có file thì các giọng đọc lại, lời luôn hiện (không `hide_text`). Đối chiếu từng bài tập với khung nó dùng
+trong sách (mục 7, "Khung trong sách mà bài tập dùng không hiện"). Sau đó làm 4 video luyện nói thêm cho Unit 4–6 theo mục 9.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -666,11 +714,13 @@ chưa có gợi ý: đọc trang sách của unit rồi chọn 6–8 chủ đề
 
 ```bash
 cd agents && python -m lesson_video check ../books/ielts_target_5_0/lessons/*.yaml
-python -m pytest -q                       # kịch bản đã commit khớp lessons.json, video có thật, độ phủ Unit 1–4, Unit 2–4 không đếm ngược, luyện nói thêm Unit 1–3, Unit 4 có hình trong sách
+python -m pytest -q                       # kịch bản đã commit khớp lessons.json, video có thật, độ phủ Unit 1–4, Unit 2–4 không đếm ngược, luyện nói thêm Unit 1–3, Unit 4 có hình trong sách, từ Unit 4 mọi đoạn nghe có phụ đề
 cd .. && python3 web/build.py && git diff --stat
 node --test "tests/web/*.test.mjs"        # mục lục video đúng thứ tự phần trong sách
 node tests/web/book.e2e.mjs               # nút video trên thẻ unit mở đúng phiên
 ```
 
 Soát tay mỗi video: nghe đoạn đầu, một đoạn có tên riêng / số, đoạn đọc thư hoặc bài nghe và một đoạn phát file
-nghe của sách (âm lượng ngang giọng đọc); xem khung hình cảnh mới; thời lượng và số chương trong `lessons.json` hợp lý.
+nghe của sách (âm lượng ngang giọng đọc; thanh phụ đề hiện đúng câu đang nói); xem khung hình cảnh mới; khung trong sách mà
+bài tập dùng có trên hình; thời lượng và số chương trong `lessons.json` hợp lý; không có khoảng lặng từ 3 giây
+(`ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -`).

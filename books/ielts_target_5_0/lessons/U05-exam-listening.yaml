@@ -2,11 +2,13 @@
 # Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U05-exam-listening.yaml
 # Cách viết: xem đầu file U01-exam-listening.yaml; khuôn Unit 4 (đợt 31), đáp án hiện sau (đợt 34): đọc câu hỏi trước, nghe xong
 # mới hiện tất cả đáp án kèm câu trong bài nghe. Track 56 (bài nói về mind-mapping) không có file nghe: giảng viên (giọng
-# bf_isabella, khác giọng Emma) đọc lại đúng Tapescript (sách in trang 287–288) trong cảnh `hide_text`, chia hai phần cho câu
+# bf_isabella, khác giọng Emma) đọc lại đúng Tapescript (sách in trang 287–288) trong cảnh nghe, chia hai phần cho câu
 # 1–6 và câu 7–14 (sách ghi "[Play track 56 again]" cho câu 7–14). Answer key không có trang này: đáp án theo Tapescript —
 # 1 more clearly, 2 problems, 3 fit together, 4 note-taking, 5 important, 6 review, 7 other people, 8 getting up earlier,
 # 9 (a) diary, 10 performance, 11 effectively, 12 wasting, 13 most important, 14 setting goals.
 # Hình trong sách: sơ đồ tư duy Time Management tr. 68, khung đỏ ở chỗ trống 7–14 (không nhãn). Không đếm ngược.
+# Đợt 48 (người học: "ko được ẩn transcript luôn show transcript của người nói … bỏ listen carefully"): bỏ
+# `hide_text`, lời các giọng đọc lại bài nghe hiện ở thanh phụ đề như mọi câu thoại; dựng lại.
 id: U05-exam-listening
 activity: U05-exam-practice
 title: "Unit 5 · Thoughts"
@@ -54,7 +56,6 @@ scenes:
     chapter: "Câu 1–6: nghe"
     heading: "Listening A · Questions 1–6: listen"
     heading_vi: "Nghe phần đầu bài nói — viết đáp án khi nghe"
-    hide_text: true
     items: *q16
     lines:
       - {lecturer: "Good morning. I'm really pleased that so many of you are here. I know you are all busy."}
@@ -117,7 +118,6 @@ scenes:
     heading: "Listening A · Questions 7–14: listen"
     heading_vi: "Nghe phần sau bài nói — khung đỏ theo chỗ người nói đang giảng"
     image: {pdf: course-book, page: 69, clip: [70, 392, 522, 600]}
-    hide_text: true
     items:
       - {box: [74, 396, 200, 428]}
       - {box: [270, 439, 346, 457]}
