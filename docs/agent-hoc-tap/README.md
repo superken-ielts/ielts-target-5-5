@@ -14,7 +14,7 @@ Thư mục này là tài liệu kỹ thuật. Từ đợt 2, `web/build.py` nhú
 | [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md) | 10 quyết định cần chốt, đường găng theo tuần học, 5 giai đoạn với spike và cổng kiểm tra, chiến lược test, rủi ro |
 | [04-checklist.md](04-checklist.md) | Checklist từng task (P0-01 … P4-07) kèm điều kiện đạt và cổng G0–G4 |
 | [05-lich-su-thay-doi.md](05-lich-su-thay-doi.md) | Lịch sử từng đợt triển khai: file thêm/sửa/xóa, chỗ làm khác plan, kết quả kiểm thử, việc còn treo |
-| [06-video-bai-giang.md](06-video-bai-giang.md) | Video bài giảng (chỉ Course Book): Unit 1–3 phần nào có video, lịch sử từng video, quy trình, kiểu cảnh, cách đọc, kế hoạch Unit 4; video luyện nói thêm (khuôn 4 video mỗi unit, hồ sơ nhân vật Tom / Emma, chủ đề đã dùng — Unit 1–3 đã có); "Đến lượt bạn" không đếm ngược |
+| [06-video-bai-giang.md](06-video-bai-giang.md) | Video bài giảng (chỉ Course Book): Unit 1–5 phần nào có video, lịch sử từng video, quy trình, kiểu cảnh, cách đọc và lỗi đã gặp (lời luôn hiện, phụ đề audio — đợt 48; khung trong sách mà bài tập dùng — đợt 47), kế hoạch Unit 6; video luyện nói thêm (khuôn 4 video mỗi unit, hồ sơ nhân vật Tom / Emma, chủ đề đã dùng — Unit 1–3 đã có); "Đến lượt bạn" không đếm ngược |
 | [07-lo-trinh-n5-tieng-nhat.md](07-lo-trinh-n5-tieng-nhat.md) | Lộ trình JLPT N5 với GENKI I: đánh giá bản thiết kế "Genki I × IELTS Target 5.0", chỗ đã sửa, 78 phiên với trang và track của từng phần, video tiếng Nhật (Unit 0: bảy video 7–10 phút có tô sáng chữ đang đọc, không đếm ngược; bài 1–3: bốn video kỹ năng mỗi bài), kế hoạch bài 4–12 |
 | [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) | Giai đoạn 0 trước lộ trình IELTS: vì sao chọn English Unlimited, 79 phiên của cuốn A2, cách dò trang và track (OCR nhãn cam, đối chiếu Teacher's Book), mốc A2 Key, cuốn A1 đang chờ sách, kế hoạch video |
 | [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) | Sách từ vựng A1–A2 học song song: đánh giá sách, 92 phiên (80 unit, 11 module, mỗi phiên 30 phút), dò trang bản quét thiếu hai trang, Answer key in nhầm, khuôn video 7–10 phút không đếm ngược có 1–2 phần nói, unit khó tới 15 phút có ôn tập và luyện nói chung, hình trong sách có khung đỏ (Unit 1–69 đã có), video nghe – viết 10 phút mỗi unit đủ từ của Word list, module Everyday life (đợt 37), Food and drink (đợt 38), Getting around (đợt 39), Places (đợt 40), Study and work (đợt 41), Hobbies and interests (đợt 42, Unit 48–53), Holidays (đợt 43, Unit 54–59), Social English (đợt 44, Unit 60–69), kế hoạch module Language, thẻ từ ôn kiểu Anki trong tab Sách, mỗi unit một bộ (đợt 45–46) |
@@ -180,6 +180,12 @@ vựng" trên trang sách gom thẻ đến hạn của mọi unit để ôn mỗ
 **Đợt 47 (03/12/2026):** Làm lại video IELTS **Unit 3 · Speaking 1** (người học: "review lại unit 3 speaking 1 trong video ko
 show box này"): khung cụm từ bài 1B hiện lúc giảng và lúc "Đến lượt bạn", hình trong sách ở mọi bài, đáp án hiện sau, không
 đếm ngược. Slide mở đầu và dòng chữ dưới video không còn ghi bộ đọc / giọng ("Kokoro af_heart") — file 06 mục 3.
+
+**Đợt 48 (03/12/2026):** Video **luôn hiện lời** (người học: "ko được ẩn transcript luôn show transcript của người nói kể cả
+audio nói cũng phải show transcript ra luôn", "chỉ tạo lại video của unit 4 và về sau thôi"): bỏ chế độ giấu lời "Listen
+carefully…" (`hide_text`); lúc phát audio của sách, thanh phụ đề hiện câu đang nói (`sub`, lệnh `lesson_video subs`, phụ đề
+đã soát ở `work/subs.json`). Dựng lại 17 video Unit 4–5 (IELTS Target 5.0 và English Unlimited A2); mục xử lý lỗi và test
+chặn tái phạm — file 06 mục 7, file 08 mục 6.10.
 
 ## Tóm tắt trong năm dòng
 

@@ -5,6 +5,125 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 48 — 03/12/2026: Lời luôn hiện trên video, phụ đề khi phát audio của sách (dựng lại Unit 4–5)
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 47 (đã lên `main`). Checklist P2-83; chi tiết ở
+[06-video-bai-giang.md](06-video-bai-giang.md) (đầu file, mục 5–7) và [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.10.
+
+### Yêu cầu
+
+Người học: "các video có phần listen carefully ẩn transcript thì fix lại ko được ẩn transcript luôn show transcript của người
+nói kể cả audio nói cũng phải show transcript ra luôn (lỗi này cập nhật từ video của unit 4 trở đi nếu có thấy lỗi) cập
+nhật lại các lỗi vừa nói nhớ cập nhật lỗi troubleshoot để các video từ unit 4 ko bị lỗi lại như unit 3 kể cả phần ko show
+transcript của video (bỏ listen carefully)", rồi thêm: "phần này chỉ tạo lại video của unit 4 và về sau thôi". Bốn việc:
+- bỏ chế độ giấu lời "Listen carefully…": lời người nói luôn hiện;
+- lúc phát audio của sách cũng hiện lời đang nói;
+- chỉ dựng lại video từ Unit 4;
+- ghi vào phần xử lý lỗi để video từ Unit 4 không lặp hai lỗi của Unit 3: lời bị giấu, khung trong sách mà bài tập dùng
+  không hiện (đợt 47).
+
+### Đã làm
+
+- **Bỏ `hide_text`.** Trước đây cảnh nghe có `hide_text: true` thì thanh phụ đề chỉ hiện người nói và "Listen carefully…".
+  - `slides.py` bỏ nhánh này; `script.py` bỏ trường, kịch bản còn dòng `hide_text` thì báo lỗi rõ ("`hide_text` đã bỏ từ
+    đợt 48 … xóa dòng `hide_text`") thay vì âm thầm bỏ qua.
+  - Xóa `hide_text` ở 9 kịch bản IELTS, ghi lý do ở đầu kịch bản. Dựng lại 6 video từ Unit 4: `U04-speaking-1` (Track 39),
+    `U04-writing-1` (Track 44), `U04-consolidation` (Track 46), `U05-speaking-1` (Track 48), `U05-speaking-2` (Track 50–51),
+    `U05-exam-listening` (Track 56). `U01-exam-listening`, `U02-speaking-2`, `U03-exam-listening` không dựng lại theo lời
+    người học, nên video còn giấu lời (đầu kịch bản ghi rõ).
+  - `U04-consolidation`: Mai đọc cả người nói 2 và 3 nhưng vai ghi "speaker 2" (lộ ra khi lời hiện) → "speakers 2 & 3".
+- **Phụ đề khi phát audio của sách.** Trước đây dòng `track` chỉ hiện nút ▶ và nhãn track.
+  - Dòng `track` có `sub` = `[[giây trong file, "lời"], …]` (`script.py`). Kiểm: giây tăng dần, nằm trong `start`…`end`, lời
+    không trống, chỉ dùng cho dòng `track`, không dùng ở cảnh `jp` (câu đã hiện ở thẻ).
+  - `timeline.py` chia đoạn nghe thành từng khung theo câu: câu đầu hiện từ đầu đoạn, mỗi câu sau đổi đúng giây của nó, câu
+    cuối kéo tới hết đoạn và chỗ nghỉ. Âm thanh không đổi, nên thời lượng video như cũ.
+  - `slides.py`: thanh phụ đề có vạch đỏ bên trái, nút ▶, nhãn track (chữ đỏ nhỏ) và câu đang nói (tối đa ba dòng, thu nhỏ
+    nếu dài), dòng `vi` nếu có. Dòng `track` chưa có `sub` (video cũ) vẫn vẽ như trước.
+  - Lệnh mới `python -m lesson_video subs <kịch bản> [--write] [--refresh]` (`subs.py`): lấy câu của `work/subs.json` (phụ đề
+    đã soát của cả file nghe) nằm trong đoạn của từng dòng `track`, cộng câu đang nói dở lúc đoạn bắt đầu, bỏ câu chỉ còn
+    dưới 0,4 giây ở cuối đoạn; track chưa soát thì in bản nháp từ lời chép `work/transcripts/` (chia câu theo dấu câu và chỗ
+    nghỉ, câu dài chia ở dấu phẩy, mẩu ngắn gộp, sửa chữ hoa đầu đoạn và số dính chữ). `check` in ⚠ cho đoạn nghe chưa có
+    phụ đề.
+- **Phụ đề đã soát.**
+  - IELTS Target 5.0 (`work/subs.json`): Track 41, 43, 52, 53, 54 — 137 câu; chữ theo Tapescript (sách in tr. 284–288, OCR
+    sẵn trong `work/ocr-cache.json`), mốc theo lời chép.
+  - English Unlimited A2 (`work/subs.json`): 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10) — 236 câu; chữ theo lời chép đã soát
+    với trang sách, hội thoại ghi tên người nói (Sang-mi, Mick, Mr Donovan, Tom, Carole, Estrella, Alicja, Owner, Mike). Đã
+    sửa: Kafé Kontakt, Cesária Évora, năm viết bằng số, CD, MP3, driving licence, yoghurts.
+  - Ghi vào 11 kịch bản bằng `subs --write`: IELTS `U04-listening-1`, `-2`, `U05-listening-1`, `-2`; A2 `U04-lesson-1`,
+    `U04-lesson-2`, `U04-target`, `U05-explore`, `U05-lesson-1`, `U05-lesson-2`, `U05-target` (74 dòng `track`).
+- **Dựng lại 17 video** bằng Kokoro (6 bỏ `hide_text`, 11 có phụ đề audio), mỗi video đo `silencedetect`: kết quả ở bảng
+  Kiểm thử.
+- **Soát lỗi kiểu Unit 3 ở Unit 4–5 (IELTS).** Kết xuất trang Speaking & Vocabulary và Writing (sách in tr. 46–47, 53–54,
+  58–59, 65–66) và đối chiếu với cảnh của kịch bản: ảnh, thẻ đề, khung từ, Grammar check, Watch out, Pronunciation check,
+  đề bài, ghi chú của học viên, bài luận, Exam tip đều có trên hình (khung từ Vocabulary 1C Unit 5 hiện ở dòng phụ dưới tiêu
+  đề; Exam tip Writing 3 Unit 4 ở lời Emma và phần tổng kết). Không phải làm lại video nào vì lỗi này.
+- **Quy tắc và mục xử lý lỗi** cho video từ Unit 4:
+  - file 06: đầu file, quy trình (mục 5 bước 2), trường của cảnh và dòng (mục 6), ba mục lỗi mới ở mục 7 ("Giấu lời khi
+    nghe", "Phát audio mà thanh phụ đề chỉ có nhãn track", "Khung trong sách mà bài tập dùng không hiện"), mục 8, 8.1,
+    kế hoạch Unit 6 (mục 8.2), soát tay trước khi commit (mục 10), lịch sử từng video (mục 4);
+  - file 08: mục 6.4 (bước phụ đề), 6.7, mục mới 6.10;
+  - `CLAUDE.md`, `agents/README.md` (lệnh `subs`).
+- **Test**:
+  - `test_hidden_captions_are_gone`: kịch bản có `hide_text` bị từ chối.
+  - `test_book_audio_shows_the_line_being_said`: khung theo câu, đúng thời lượng, thanh phụ đề vẽ câu.
+  - `test_bad_subtitles_are_rejected`: giây không tăng, ngoài đoạn, lời trống, `sub` ở câu thoại; cảnh `jp` có `sub`
+    (test tiếng Nhật).
+  - `test_subs_tool_drafts_selects_and_fills`: bản nháp, chọn câu theo đoạn, ghi và viết lại kịch bản.
+  - `test_unit4_on_book_audio_always_shows_the_words`: mọi dòng `track` (trừ cảnh `jp`) của kịch bản từ Unit 4 ở mọi sách
+    có `sub` khớp `work/subs.json`.
+  - Bỏ `hide_text` khỏi kịch bản mẫu của test Exam.
+
+Thử và sửa trong lúc làm:
+- **Xem trước bằng bộ đọc `silent`** các khung lúc phát audio (U04-lesson-2, U05-listening-2) trước khi dựng thật: nhãn
+  track, câu đang nói, câu dài xuống dòng vừa khung.
+- **Câu chỉ lóe lên ở cuối đoạn**: một câu bắt đầu 0,03 giây trước `end` vẫn được chọn → bỏ câu còn dưới 0,4 giây ở cuối đoạn,
+  viết lại bằng `--refresh`.
+- **Bản nháp từ lời chép**: lời chép viết hoa từ đầu mỗi đoạn ("Of course, You must…"), dính số vào chữ ("until1956"), tách
+  mẩu quá ngắn ("Irregular." "Seven.") → hạ chữ thường từ chức năng, tách số, gộp mẩu ngắn sát nhau.
+- **Máy khởi động lại** khi còn một video (`U05-target`): video trước đó (`U05-lesson-2`) đã dựng xong (giải mã hết, khớp
+  `lessons.json`); dựng nốt `U05-target`. Hai hàng dựng chạy song song (file 06 mục 7 khuyên chạy từng video một): không lỗi,
+  nhưng mỗi video lâu hơn.
+
+### File thêm, sửa
+
+| File | Thay đổi |
+|---|---|
+| `agents/lesson_video/subs.py` | Mới: lệnh `subs` (chọn câu theo đoạn, bản nháp từ lời chép, ghi vào kịch bản) |
+| `agents/lesson_video/script.py` | Trường `sub` của dòng và kiểm tra; bỏ `hide_text` (báo lỗi rõ) |
+| `agents/lesson_video/timeline.py` | Đoạn nghe có `sub` chia khung theo câu |
+| `agents/lesson_video/slides.py` | Thanh phụ đề lúc phát audio có lời; bỏ nhánh "Listen carefully…" |
+| `agents/lesson_video/cli.py` | Lệnh `subs`; `check` nhắc đoạn nghe chưa có phụ đề |
+| `agents/tests/test_lesson_video.py`, `agents/tests/test_japanese_video.py` | Test ở trên |
+| `books/ielts_target_5_0/work/subs.json`, `books/book_english_unlimited_a2_elemetary/work/subs.json` | Mới: phụ đề đã soát |
+| `books/ielts_target_5_0/lessons/*.yaml` (13 kịch bản) | Bỏ `hide_text` (9); thêm `sub` (4); vai "speakers 2 & 3" |
+| `books/book_english_unlimited_a2_elemetary/lessons/*.yaml` (7 kịch bản) | Thêm `sub` |
+| `books/*/lessons/*.mp4` (17 video), `lessons.json` | Dựng lại |
+| `docs/agent-hoc-tap/06-video-bai-giang.md`, `08-giai-doan-0-a1-a2.md` | Quy tắc, mục xử lý lỗi, lịch sử |
+| `docs/agent-hoc-tap/04-checklist.md`, `README.md`, `CLAUDE.md`, `agents/README.md` | Đợt 48, P2-83, lệnh `subs` |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python -m lesson_video check` (20 kịch bản đã đổi) | OK; ⚠ "đoạn nghe chưa có phụ đề" chỉ còn ở kịch bản Unit 0–3 |
+| Dựng lại 17 video bằng Kokoro | Thời lượng và chương như bản cũ (chỉ khác số byte). IELTS: `U04-speaking-1` 8:07, `U04-writing-1` 7:49, `U04-consolidation` 6:25, `U04-listening-1` 6:01, `U04-listening-2` 9:36, `U05-speaking-1` 5:10, `U05-speaking-2` 7:18, `U05-exam-listening` 7:38, `U05-listening-1` 9:26, `U05-listening-2` 8:57. A2: `U04-lesson-1` 13:18, `U04-lesson-2` 13:57, `U04-target` 6:32, `U05-lesson-1` 9:35, `U05-lesson-2` 16:35, `U05-target` 7:33, `U05-explore` 11:59 |
+| `ffmpeg … silencedetect=noise=-45dB:d=3` (17 video, so với bản cũ lấy từ git) | 10 video không có khoảng lặng từ 3 giây; 7 video còn khoảng lặng giống hệt bản cũ từng giá trị (âm thanh không đổi): IELTS `U05-speaking-1` 1, `U05-listening-1` 3; A2 `U04-lesson-1` 12, `U04-lesson-2` 9, `U05-explore` 4, `U05-lesson-1` 9, `U05-lesson-2` 18 (3,0–5,4 giây) — P2-71 |
+| Xem khung hình của video mới | Đoạn trước đây giấu lời (Track 39, 46) hiện lời và tên người nói; lúc phát Track 41, 2.1, 2.2, 2.7 thanh phụ đề có nhãn track và đúng câu đang nói |
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn (dựng hai lần không đổi) |
+| `cd agents && python -m pytest -q -rs` | 167 passed, 5 skipped (5 test tiếng Nhật cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước |
+
+### Còn treo
+
+- Video Unit 1–3 không dựng lại (người học: "chỉ tạo lại video của unit 4 và về sau thôi"): `U01-exam-listening`,
+  `U02-speaking-2`, `U03-exam-listening` còn giấu lời; 21 video Unit 0–3 phát audio (IELTS 7, A2 14) chưa có phụ đề audio.
+- Video nghe – viết của Oxford Word Skills Basic (cảnh `dictation`) vẫn hiện "Listen and write…" lúc đọc từ: đây là bài chép
+  chính tả, lời hiện ngay sau khi đọc xong (mở đáp án), không phải giấu hẳn.
+- Video tiếng Nhật (cảnh `jp`) hiện câu của file nghe ở thẻ và dòng `en` / `vi`, không dùng `sub`.
+
 ## Đợt 47 — 03/12/2026: Làm lại video IELTS Unit 3 · Speaking 1 (khung cụm từ 1B), bỏ tên bộ đọc / giọng trên video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 46 (đã lên `main`). Checklist P2-82; chi tiết ở

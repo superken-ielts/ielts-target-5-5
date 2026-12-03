@@ -1,7 +1,9 @@
 # Video bài giảng Unit 2 · Speaking 2 + Vocabulary 2 (sách in trang 23). Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U02-speaking-2.yaml
 # Cách viết: xem đầu file U01-speaking-1.yaml. Bộ sách không có file nghe Track 14 nên Emma (giám khảo), Tom (Speaker 1)
-# và Mai (Speaker 2) đọc lại đúng Tapescript Track 14 (sách in trang 279) trong cảnh hide_text.
+# và Mai (Speaker 2) đọc lại đúng Tapescript Track 14 (sách in trang 279) trong cảnh nghe.
 # Đáp án Speaking 2A (1 Speaker 2, 2 Speaker 1, 3 Speaker 2) và Vocabulary 2A (P/N) là đáp án gợi ý — Answer key không có.
+# Đợt 48: bỏ `hide_text` (công cụ không còn ẩn lời — người học: "ko được ẩn transcript"). Video dựng trước đó
+# chưa dựng lại (người học: chỉ dựng lại từ Unit 4) nên vẫn ẩn lời ở cảnh nghe ("Listen carefully…").
 id: U02-speaking-2
 activity: U02-speaking-vocab
 title: "Unit 2 · Learning"
@@ -68,7 +70,6 @@ scenes:
   - kind: mcq
     heading: "Speaking 2A · Tick the speaker who gives a better answer"
     heading_vi: "Nghe — lời thoại được ẩn"
-    hide_text: true
     roles: {emma: examiner, tom: "Speaker 1", mai: "Speaker 2"}
     items: *better
     lines:

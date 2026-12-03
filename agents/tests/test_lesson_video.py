@@ -1,5 +1,7 @@
 import copy
+import dataclasses
 import json
+import re
 import shutil
 from pathlib import Path
 
@@ -384,7 +386,7 @@ EXAM = {
     "id": "E-1", "activity": "U01-speaking-vocab", "title": "Unit 1", "subtitle": "Exam practice", "tag": "UNIT 1",
     "speakers": WRITING["speakers"],
     "scenes": [
-        {"kind": "blanks", "chapter": "Listen", "hide_text": True, "roles": {"a": "receptionist", "b": "guest"},
+        {"kind": "blanks", "chapter": "Listen", "roles": {"a": "receptionist", "b": "guest"},
          "items": [{"n": 1, "q": "Name of guest: Charles ___", "answer": "Hunt", "tip": "H-U-N-T"},
                    {"n": 2, "q": "One of my uncles has got ten ___.", "answer": "children", "hint": "child"}],
          "lines": [{"a": "Good evening."}, {"b": "That's Charles Hunt."}, {"wait": 2}]},
@@ -401,7 +403,7 @@ EXAM = {
 
 def test_exam_kinds_validate_and_render(tmp_path):
     lesson = sc.Lesson.model_validate(copy.deepcopy(EXAM))
-    assert lesson.scenes[0].hide_text and lesson.scenes[0].roles == {"a": "receptionist", "b": "guest"}
+    assert lesson.scenes[0].roles == {"a": "receptionist", "b": "guest"}
     assert lesson.scenes[2].reveal_keys() == {"5", "A"}
     assert sc.mcq_keys(lesson.scenes[2].items[1]) == ["1", "2", "3"]
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
@@ -917,6 +919,128 @@ def test_bad_reading_scripts_are_rejected(patch):
     patch(data)
     with pytest.raises((ValidationError, ValueError)):
         sc.Lesson.model_validate(data)
+
+
+def test_hidden_captions_are_gone():
+    """`hide_text` ("Listen carefully…", lời ẩn khỏi thanh phụ đề) bỏ từ đợt 48 (người học: "ko được ẩn transcript luôn show
+    transcript của người nói"): kịch bản còn dòng này thì báo lỗi rõ, không âm thầm bỏ qua."""
+    data = copy.deepcopy(EXAM)
+    data["scenes"][0]["hide_text"] = True
+    with pytest.raises(ValueError, match="hide_text"):
+        sc.Lesson.model_validate(data)
+
+
+SUBBED = {"track": "T-1", "note": "Track 1", "start": 0.2, "end": 1.4,
+          "sub": [[0.2, "Hello, I'd like a ticket."], [0.8, "Eighteen, please."]]}
+
+
+def _subbed(line: dict) -> dict:
+    data = copy.deepcopy(READING)
+    data["scenes"][1]["lines"][1] = line
+    return data
+
+
+def test_book_audio_shows_the_line_being_said(tmp_path):
+    """Đợt 48 (người học: "kể cả audio nói cũng phải show transcript ra luôn"): đoạn nghe có `sub` hiện từng câu ở thanh
+    phụ đề, đổi đúng giây câu đó bắt đầu; câu đầu hiện từ đầu đoạn, câu cuối tới hết đoạn."""
+    bdir = _reading_book(tmp_path)
+    lesson = sc.Lesson.model_validate(_subbed(copy.deepcopy(SUBBED)))
+    assert sc.check(lesson, bdir) == []
+    tl = timeline.build(lesson, tts.Silent(), say=quiet, book_dir=bdir)
+    audio = [f for f in tl.frames if f.audio]
+    assert [(f.text, f.note) for f in audio] == [("Hello, I'd like a ticket.", "Track 1"), ("Eighteen, please.", "Track 1")]
+    assert abs(audio[0].dur - 0.6) < 0.01                      # 0,2 → 0,8
+    assert abs(audio[1].dur - (0.6 + lesson.gap)) < 0.01         # 0,8 → 1,4, rồi chỗ nghỉ sau câu
+    assert abs(sum(f.dur for f in tl.frames) - tl.total) < 1e-6
+    slides = Slides(lesson, bdir)
+    box = (40, 562, W - 40, 704)                                  # thanh phụ đề
+    said = [slides.render(f, 0.5).crop(box).tobytes() for f in audio]
+    bare = slides.render(dataclasses.replace(audio[0], text=""), 0.5).crop(box).tobytes()   # kiểu cũ: chỉ nhãn track
+    assert said[0] != said[1] and bare not in said
+
+
+@pytest.mark.parametrize("patch,msg", [
+    (lambda ln: ln.update(sub=[[0.2, "a"], [0.2, "b"]]), "tăng dần"),
+    (lambda ln: ln.update(sub=[[0.1, "a"]]), "nằm trong đoạn"),                    # trước `start`
+    (lambda ln: ln.update(sub=[[0.2, "a"], [1.4, "b"]]), "nằm trong đoạn"),        # từ `end` trở đi
+    (lambda ln: ln.update(sub=[[0.2, " "]]), "trống"),
+    (lambda ln: ln.clear() or ln.update(b="Eighteen.", sub=[[0.2, "a"]]), "chỉ dùng cho đoạn nghe"),
+])
+def test_bad_subtitles_are_rejected(patch, msg):
+    line = copy.deepcopy(SUBBED)
+    patch(line)
+    with pytest.raises(ValueError, match=msg):
+        sc.Lesson.model_validate(_subbed(line))
+
+
+def test_subs_tool_drafts_selects_and_fills(tmp_path):
+    from lesson_video import subs
+    words = [(0.55, 0.8, "Hello."), (1.0, 1.3, "How"), (1.3, 1.5, "are"), (1.5, 1.9, "you?"),
+             (4.05, 4.3, "Fine,"), (4.3, 4.6, "thanks.")]
+    assert subs.draft(words, 0.0, None) == [[0.4, "Hello. How are you?"], [3.9, "Fine, thanks."]]  # mẩu ngắn sát nhau gộp
+    assert subs.draft(words, 3.0, None) == [[3.9, "Fine, thanks."]]
+    assert subs.draft([(0.55, 0.9, "until1956,"), (1.0, 1.3, "the"), (1.3, 1.6, "house.")], 0, None) == [
+        [0.4, "Until 1956, the house."]]                                               # số dính chữ thì tách
+    long = ("we looked at the top view of the brain and the parts it is made of, "
+            "and now we are going to look at a much more complex diagram of the centre").split()
+    cues = subs.draft([(10 + k * 0.3, 10.25 + k * 0.3, w) for k, w in enumerate(long)], 10.0, None)
+    assert [c[1][:7] for c in cues] == ["We look", "and now"] and cues[0][1].endswith("made of,")  # câu dài chia ở dấu phẩy
+    # lời chép chia đoạn giữa câu: từ chức năng đầu đoạn sau viết thường lại
+    got = subs.words_of({"segments": [{"end": 2.0, "words": [[0.55, "Of"], [0.8, "course,"]]},
+                                      {"end": 4.0, "words": [[2.5, "You"], [2.8, "must."]]}]})
+    assert [w for _, _, w in got] == ["Of", "course,", "you", "must."]
+
+    cues = [[0.0, "A."], [2.0, "B."], [5.0, "C."], [9.0, "D."]]
+    assert subs.select(cues, 2.0, 8.0) == [[2.0, "B."], [5.0, "C."]]
+    assert subs.select(cues, 3.0, 8.0) == [[3.0, "B."], [5.0, "C."]]   # câu đang nói dở lúc đoạn bắt đầu
+    assert subs.select(cues, 6.0, 9.2) == [[6.0, "C."]]                # D sát cuối đoạn (chỉ lóe lên): bỏ
+    assert subs.select(cues, 9.5, None) == [[9.5, "D."]]
+
+    bdir = mini_book(tmp_path)
+    (bdir / "work" / "transcripts").mkdir(parents=True)
+    (bdir / "work" / "subs.json").write_text(json.dumps({"T-1": cues}), encoding="utf-8")
+    text = "scenes:\n  - kind: blanks\n    lines:\n      - {track: T-1, note: Track 1, start: 2, end: 8}\n      - {b: Done.}\n"
+    new, notes = subs.fill(text, bdir)
+    assert notes == ["T-1 2–8: 2 câu (đã soát)"]
+    lines = yaml.safe_load(new)["scenes"][0]["lines"]
+    assert lines == [{"track": "T-1", "note": "Track 1", "start": 2, "end": 8, "sub": [[2.0, "B."], [5.0, "C."]]},
+                     {"b": "Done."}]
+    assert subs.fill(new, bdir)[0] == new                               # đã có `sub` thì để nguyên
+    (bdir / "work" / "subs.json").write_text(json.dumps({"T-1": [[2.0, "B!"], [5.0, "C!"]]}), encoding="utf-8")
+    again = yaml.safe_load(subs.fill(new, bdir, refresh=True)[0])["scenes"][0]["lines"]
+    assert again[0]["sub"] == [[2.0, "B!"], [5.0, "C!"]] and again[1] == {"b": "Done."}
+    # track chưa soát: bản nháp từ lời chép; chưa chép thì nhắc chạy transcribe
+    (bdir / "work" / "transcripts" / "T-2.json").write_text(json.dumps({"segments": [
+        {"end": 2.0, "words": [[0.55, "Of"], [0.8, "course,"]]}, {"end": 4.0, "words": [[2.5, "You"], [2.8, "must."]]}]}),
+        encoding="utf-8")
+    new, notes = subs.fill("    - {track: T-2}\n    - {track: T-3}", bdir)
+    assert "NHÁP" in notes[0] and "transcribe" in notes[1]
+    assert yaml.safe_load(new) == [{"track": "T-2", "sub": [[0.4, "Of course, you must."]]}, {"track": "T-3"}]
+
+
+def test_unit4_on_book_audio_always_shows_the_words():
+    """Đợt 48: video từ Unit 4 trở đi không còn đoạn nghe nào chỉ hiện nhãn track — mọi dòng `track` (trừ cảnh jp, nơi câu
+    hiện ở thẻ) có `sub`, và `sub` khớp phụ đề đã soát `work/subs.json` của sách (sửa ở đó rồi chạy
+    `python -m lesson_video subs <kịch bản> --write --refresh`). Unit 1–3 chưa dựng lại (người học: "chỉ tạo lại video của
+    unit 4 và về sau thôi")."""
+    from lesson_video import subs
+    seen = 0
+    for bdir in sorted(p for p in (ROOT / "books").iterdir() if (p / "lessons").is_dir()):
+        reviewed = subs.load_reviewed(bdir)
+        for path in sorted((bdir / "lessons").glob("U*.yaml")):
+            if int(re.match(r"U(\d+)", path.stem).group(1)) < 4:
+                continue
+            for scene in sc.load(path).scenes:
+                for ln in scene.lines:
+                    if not ln.track or scene.kind == "jp":
+                        continue
+                    seen += 1
+                    where = f"{bdir.name}/{path.name}: đoạn nghe {ln.track} {ln.start}–{ln.end}"
+                    assert ln.sub, f"{where} chưa có phụ đề `sub` — python -m lesson_video subs {path} --write"
+                    assert ln.track in reviewed, f"{where}: chưa có trong work/subs.json"
+                    want = subs.select(reviewed[ln.track], ln.start, ln.end)
+                    assert [[t, x] for t, x in ln.sub] == want, f"{where}: `sub` khác work/subs.json — chạy subs --write --refresh"
+    assert seen >= 70
 
 
 def test_split_letter_keeps_total_word_count(tmp_path):

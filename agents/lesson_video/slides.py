@@ -328,15 +328,22 @@ class Slides:
                 d.text((x0, 650), "Nghe rồi viết — tạm dừng video khi cần; đáp án hiện khi sang câu sau",
                        font=font("italic", 19), fill=C["dim"])
                 return
-            if scene.hide_text:  # bài nghe: không hiện lời thoại
-                d.text((x0, 606), "Listen carefully…", font=font("italic", 27), fill=C["muted"])
-                d.text((x0, 650), "Nghe kỹ — lời thoại được ẩn để bạn tự làm bài", font=font("italic", 19), fill=C["dim"])
-                return
+            # Lời thoại luôn hiện, kể cả trong bài nghe (đợt 48, người học: "ko được ẩn transcript … bỏ listen carefully").
             y = block(d, (x0, 600), fr.text, "regular", 27, width, C["ink"], max_lines=2 if fr.vi else 3, min_size=19)
             if fr.vi:
                 f, lines = fit(d, fr.vi, "italic", 19, width, 1)
                 d.text((x0, max(y + 2, 672)), lines[0], font=f, fill=C["muted"])
-        elif fr.audio:  # đang phát file nghe của sách
+        elif fr.audio and fr.text:  # file nghe của sách có phụ đề (`sub`, đợt 48): nhãn track + câu đang nói
+            d.rounded_rectangle((box[0], box[1], box[0] + 8, box[3]), 4, fill=C["red"])
+            d.ellipse((60, 599, 128, 667), fill=C["red"])
+            d.polygon([(85, 615), (85, 651), (114, 633)], fill="#FFFFFF")
+            f, lines = fit(d, fr.note or "Listen to the recording", "bold", 17, width, 1)
+            d.text((x0, 576), lines[0], font=f, fill=C["red"])
+            y = block(d, (x0, 600), fr.text, "regular", 27, width, C["ink"], max_lines=2 if fr.vi else 3, min_size=19)
+            if fr.vi:
+                f, lines = fit(d, fr.vi, "italic", 19, width, 1)
+                d.text((x0, max(y + 2, 672)), lines[0], font=f, fill=C["muted"])
+        elif fr.audio:  # đang phát file nghe của sách (kịch bản cũ chưa có `sub`)
             d.ellipse((60, 599, 128, 667), fill=C["red"])
             d.polygon([(85, 615), (85, 651), (114, 633)], fill="#FFFFFF")
             d.text((x0, 586), fr.note or "Listen to the recording", font=font("bold", 26), fill=C["ink"])

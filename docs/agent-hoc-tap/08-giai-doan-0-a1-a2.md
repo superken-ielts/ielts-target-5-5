@@ -11,6 +11,7 @@ cũng dùng được app từ con số 0. Giai đoạn này đứng **trước t
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: nhãn track theo đĩa `track: "1.{n}"`, một PDF khai hai lần |
 | Video bài giảng | `books/book_english_unlimited_a2_elemetary/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 6 |
 | Lời bài nghe (chép tự động) | `books/book_english_unlimited_a2_elemetary/work/transcripts/<track>.txt` / `.json`; lệnh `lesson_video transcribe` |
+| Phụ đề audio đã soát (đợt 48) | `books/book_english_unlimited_a2_elemetary/work/subs.json`; lệnh `lesson_video subs` ghi `sub` vào kịch bản (mục 6.10) |
 
 ---
 
@@ -245,7 +246,9 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
    từ kịch bản của Unit 1. Đáp án theo mục 6.9; cuối mỗi kịch bản là cảnh `words`:
    `python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit Uxx` in sẵn dòng YAML của các
    từ A2 của unit, chạy lại tới khi báo `chưa hiện: 0`.
-3. `python -m lesson_video check <kịch bản>`.
+3. `python -m lesson_video check <kịch bản>`. Phụ đề cho audio (đợt 48, mục 6.10): `python -m lesson_video subs <kịch bản>`
+   in bản nháp cho mọi dòng `track`; soát với trang sách / Teacher's Book, ghi vào `work/subs.json`, rồi `subs <kịch bản>
+   --write`. `check` in ⚠ khi còn đoạn nghe chưa có phụ đề.
 4. Soát cách đọc: `python -m lesson_video phonemes <kịch bản>` in phiên âm Kokoro của mọi câu có tên riêng, chữ cái,
    số, từ đồng tự (live, read, use, bow, close…) và đánh dấu ⚠ các lỗi đã gặp. Sai thì viết `say` (bảng 6.6). Từ
    riêng của unit thì thêm `--watch từ …`; `--all` in mọi câu.
@@ -315,6 +318,8 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 ### 6.7 Lỗi đã gặp
 
 - Thanh đầu video luôn ghi "IELTS Target 5.0". Nay lấy tên sách từ `book.json` (đợt 19).
+- Phát audio của sách mà thanh phụ đề chỉ có nhãn track ("1.48 · Sang-mi and Mick"), người học không thấy lời (đợt 48:
+  "kể cả audio nói cũng phải show transcript ra luôn"). Mọi dòng `track` có `sub` (mục 6.10); test chặn từ Unit 4.
 - Phụ đề một dòng quá dài bị cắt. Đã tách bài đọc thành từng câu (6.5).
 - Ảnh cắt dính cả chữ của bài tập bên dưới: chấp nhận được khi chữ đó là đề bài (tranh chào hỏi Unit 1).
 - Máy khởi động lại giữa lúc dựng: chạy lại lệnh dựng, các câu đã đọc lấy lại từ bộ nhớ đệm.
@@ -443,7 +448,8 @@ In lại bằng: `cd agents && python -m lesson_video coverage ../books/book_eng
 | Look again · ôn tập và tự đánh giá | sách tr. 41 | không làm video riêng (mục 6.1) | — | — |
 
 Hình trong sách của Unit 4, khung đỏ theo chỗ đang giảng. Đợt 34 bỏ mọi nhãn đáp án hiện lúc đang đọc (mục 6.7) và thêm các
-bài còn thiếu; bản đợt 31 dài 32:45:
+bài còn thiếu; bản đợt 31 dài 32:45. Đợt 48 dựng lại `U04-lesson-1`, `U04-lesson-2`, `U04-target` có phụ đề khi phát audio
+(1.45–1.50, 1.52, 1.53; mục 6.10), thời lượng như cũ:
 - `U04-lesson-1` (8 cảnh có hình, 9 từ A2): ảnh điện thoại, laptop, máy nghe nhạc (Reading 1); đoán đúng / sai (2a) trước khi
   đọc bài báo ba dải (khung đỏ theo câu), đọc xong mới hiện đáp án; ba tờ ghi chú bài 3 làm trên hình rồi hiện tất cả đáp án;
   Reading 4 (mới); bảng singular / plural; Grammar 1 (1.45 nghe kiểm tra, rồi nhắc theo từng động từ, bài 1b mới); hai đoạn
@@ -468,7 +474,8 @@ bài còn thiếu; bản đợt 31 dài 32:45:
 | Explore Speaking · từ khoá và giao tiếp | sách tr. 47–48 | `U05-explore` — Explore Speaking · on, personal space, showing interest | 11:59 | 22 |
 | Look again · ôn tập và tự đánh giá | sách tr. 49 | không làm video riêng (mục 6.1) | — | — |
 
-Hình trong sách và bảng từ của Unit 5 (mục 6.9); đợt 33 thêm mọi bài còn thiếu (mục 6.1):
+Hình trong sách và bảng từ của Unit 5 (mục 6.9); đợt 33 thêm mọi bài còn thiếu (mục 6.1). Đợt 48 dựng lại cả bốn video có
+phụ đề khi phát audio (2.1–2.10; mục 6.10), thời lượng như cũ:
 - `U05-lesson-1` (13 cảnh có hình, 28 từ A2 ở hai cảnh `words`): khung Places; tranh nơi chốn A–D (2.1, đáp án sau khi
   nghe); bài báo "I live here but I work 800 km away" (tiêu đề và sáu khối theo cột, khung đỏ theo câu); câu hỏi bài 4;
   tính từ trái nghĩa (2.2); bảng giới từ, in / on. Đợt 33: Reading 5, Writing 3 (sáu câu của Mai).
@@ -524,3 +531,26 @@ unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ
 5. Chạy lại lệnh ở bước 1 tới khi báo `chưa hiện: 0`.
 6. Từ ở cảnh `words` cũng thành thẻ từ của unit trong tab Sách (đợt 45–46): `build` tự ghi lại `lessons/vocab.json`, nghĩa
    dạng "nghĩa — cụm ví dụ" tách thành nghĩa và ví dụ. Học ngẫu nhiên kiểu Anki và Xem tất cả trong thẻ unit: file 09 mục 5.10.
+
+### 6.10 Phụ đề khi phát audio của sách (Unit 4 trở đi; đợt 48)
+
+Người học: "ko được ẩn transcript luôn show transcript của người nói kể cả audio nói cũng phải show transcript ra luôn",
+"chỉ tạo lại video của unit 4 và về sau thôi". Trước đợt 48, lúc phát audio của sách (dòng `track`) thanh phụ đề chỉ có nút
+▶ và nhãn track. Nay dòng `track` có `sub` = các câu `[giây trong file, "lời"]`: thanh phụ đề hiện nhãn track ở trên và câu
+đang nói, đổi đúng giây câu đó bắt đầu (câu đầu hiện từ đầu đoạn).
+
+1. Lời chép có sẵn ở `work/transcripts/<track>.json` (mục 6.3). `python -m lesson_video subs <kịch bản>` in bản nháp cho mọi
+   dòng `track` chưa có `sub`: mỗi câu một mốc (sớm hơn tiếng 0,15 giây), câu dài chia ở dấu phẩy, mẩu ngắn sát nhau gộp.
+2. Soát bản nháp với trang sách và Teacher's Book rồi ghi vào `work/subs.json` = `{"<track>": [[giây, "lời"], …]}` cho
+   **cả file nghe** (giây tính từ đầu file, như `start` / `end`). Hội thoại ghi tên người nói đầu câu ("Mick: Here's your
+   ticket."), mỗi lượt nói một câu; lời chép hay sai tên riêng và từ nước ngoài (Kafé Kontakt, Cesária Évora), số năm (viết
+   bằng số), CD / MP3, chính tả Anh (driving licence, yoghurts).
+3. `python -m lesson_video subs <kịch bản> --write` thêm `sub` vào mọi dòng `track` viết trên một dòng: lấy các câu của
+   `work/subs.json` nằm trong đoạn `start`…`end` (cộng câu đang nói dở lúc đoạn bắt đầu; bỏ câu chỉ còn dưới 0,4 giây ở cuối
+   đoạn). Sửa `work/subs.json` sau đó thì chạy thêm `--refresh` để viết lại `sub` đã có. Không sửa tay `sub` trong kịch
+   bản: test `test_unit4_on_book_audio_always_shows_the_words` đòi `sub` khớp `work/subs.json`.
+4. Xem trước khung hình lúc phát audio (`build --engine silent --out … --work …`): đúng câu, không tràn ba dòng.
+
+Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
+`U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
+Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại).
