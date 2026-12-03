@@ -177,6 +177,10 @@ thẻ đồng bộ ở mỗi module một tài liệu riêng (file 09 mục 5.10
 lại theo module"): thanh "Từ vựng" (Học ngẫu nhiên, Xem tất cả) nằm trong thẻ từng unit, 40–56 từ một unit; thẻ "Ôn từ
 vựng" trên trang sách gom thẻ đến hạn của mọi unit để ôn mỗi ngày (file 09 mục 5.10).
 
+**Đợt 47 (03/12/2026):** Làm lại video IELTS **Unit 3 · Speaking 1** (người học: "review lại unit 3 speaking 1 trong video ko
+show box này"): khung cụm từ bài 1B hiện lúc giảng và lúc "Đến lượt bạn", hình trong sách ở mọi bài, đáp án hiện sau, không
+đếm ngược. Slide mở đầu và dòng chữ dưới video không còn ghi bộ đọc / giọng ("Kokoro af_heart") — file 06 mục 3.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và

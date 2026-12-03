@@ -104,10 +104,26 @@ def test_slides_render_every_kind(tmp_path):
     bdir = mini_book(tmp_path)
     lesson = sc.Lesson.model_validate(copy.deepcopy(LESSON))
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
-    slides = Slides(lesson, bdir, {"a": "silent", "b": "silent"})
+    slides = Slides(lesson, bdir)
     for fr in tl.frames:
         img = slides.render(fr, fr.start / tl.total)
         assert img.size == (W, H)
+
+
+def test_title_slide_names_speakers_without_engine_or_voice(tmp_path):
+    """Người học (đợt 47): "video bỏ những từ Kokoro af_heart ... trên video đi" — thẻ người nói ở slide mở đầu chỉ có tên
+    và vai, không còn dòng bộ đọc / giọng ("Kokoro af_heart"); bộ đọc và giọng chỉ ghi trong lessons.json."""
+    import inspect
+    from lesson_video.slides import C, _hex
+    lesson = sc.Lesson.model_validate(copy.deepcopy(LESSON))
+    tl = timeline.build(lesson, tts.Silent(), say=quiet)
+    assert list(inspect.signature(Slides).parameters) == ["lesson", "bdir"]
+    im = Slides(lesson, mini_book(tmp_path)).render(next(f for f in tl.frames if f.speaker and f.scene == 0), 0)
+    card, n = _hex(C["card"]), len(lesson.speakers)
+    cw = min(420, (W - 120 - 30 * (n - 1)) // n)
+    for i in range(n):   # dòng thứ ba của thẻ, dưới tên và vai (trước đây ghi bộ đọc và giọng): chỉ còn nền thẻ
+        x = 60 + i * (cw + 30)
+        assert all(im.getpixel((xx, yy)) == card for xx in range(x + 134, x + cw - 12, 2) for yy in range(468, 504, 2)), i
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="cần ffmpeg")
@@ -321,7 +337,7 @@ def test_writing_kinds_validate_and_render(tmp_path):
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
     order = [f for f in tl.frames if f.scene == 0]
     assert sorted(order[-1].revealed) == ["a", "b", "c"]
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     for fr in tl.frames:
         assert slides.render(fr, fr.start / tl.total).size == (W, H)
 
@@ -356,7 +372,7 @@ def test_blanks_and_unlabelled_order(tmp_path):
     assert lesson.scenes[0].reveal_keys() == {"1", "2", "3"}
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
     assert sorted(tl.frames[-2].revealed) == ["1", "2", "3"]
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     for fr in tl.frames:
         assert slides.render(fr, fr.start / tl.total).size == (W, H)
     data["scenes"][0]["lines"].append({"a": "x", "reveal": 9})
@@ -390,7 +406,7 @@ def test_exam_kinds_validate_and_render(tmp_path):
     assert sc.mcq_keys(lesson.scenes[2].items[1]) == ["1", "2", "3"]
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
     assert sorted(tl.frames[-1].revealed) == ["5", "A"]
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     for fr in tl.frames:
         assert slides.render(fr, fr.start / tl.total).size == (W, H)
 
@@ -498,6 +514,37 @@ def test_ielts_unit5_videos_book_pictures_and_answers_after():
     assert tracks == {"U05-L1B", "U05-L1C", "U05-L2A"}
 
 
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_u03_speaking_1_shows_the_phrase_box():
+    """Người học (đợt 47): "review lại unit 3 speaking 1 trong video ko show box này" — khung cụm từ của Speaking 1B (sách in
+    tr. 34, trang PDF 35) hiện trong video: một cảnh hình đóng khung đỏ từng cụm khi Emma giảng, một cảnh "Đến lượt bạn"
+    có cả bốn ảnh và khung cụm từ. Video làm lại theo khuôn Unit 5: hình trong sách ở mọi bài (đủ Exam tip, khung Watch out),
+    đáp án hiện sau, không đếm ngược, đo bằng ffmpeg không có khoảng lặng từ 3 giây — docs/agent-hoc-tap/06 mục 3."""
+    from lesson_video import transcribe
+    built = {x["id"]: x for x in json.loads((REAL / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
+    lesson = sc.load(REAL / "lessons" / "U03-speaking-1.yaml")
+    figs = [s for s in lesson.scenes if s.kind == "figure"]
+
+    def shows(s, page, r):   # hình của cảnh chứa trọn vùng r (điểm PDF) của trang page
+        c = s.image.clip
+        return s.image.page == page and c[0] <= r[0] and c[1] <= r[1] and c[2] >= r[2] and c[3] >= r[3]
+    phrase_box, photos = (79, 389, 425, 443), (59, 220, 530, 351)
+    with_box = [s for s in figs if shows(s, 35, phrase_box)]
+    assert len(with_box) == 2
+    assert len(with_box[0].items) == 7 and all(it.get("box") for it in with_box[0].items)   # lời dẫn, năm cụm, cả khung
+    assert shows(with_box[1], 35, photos) and with_box[1].heading.startswith("Your turn")
+    for page, r in ((35, (58, 479, 376, 497)), (35, (79, 581.5, 240, 650)), (35, (50, 680, 439, 719)),   # 1A, 1C, Exam tip
+                    (36, (80, 84.5, 410, 181.5)), (36, (413, 59, 566, 139))):                           # 1E, Watch out
+        assert any(shows(s, page, r) for s in figs), (page, r)
+    assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines)
+    assert all((ln.pause or 0) + lesson.gap + lesson.scene_gap < 3.0 for s in lesson.scenes for ln in s.lines)
+    assert all(s.self_paced for s in lesson.scenes if s.kind == "practice")
+    _check_answers_after(lesson)
+    assert built[lesson.id]["engine"] == "kokoro"
+    if shutil.which("ffmpeg"):
+        assert transcribe.silences(REAL / built[lesson.id]["file"], noise="-45dB", dur=3.0) == []
+
+
 def _check_answers_after(lesson):
     """Khuôn "đáp án hiện sau" (đợt 32–35): dòng `reveal` đầu tiên của cảnh bài tập mở mọi đáp án; sau đó audio chỉ phát lại
     từng câu để nhắc (`track` có `focus`); đáp án không lướt qua — sau "Here are all the answers." còn dòng đọc lại / nhắc tạm
@@ -567,7 +614,7 @@ def test_words_scene_and_wordlist(tmp_path):
                        "lines": [{"a": "ceiling", "focus": 0}, {"a": "Oh no!", "focus": 1}]}]
     lesson = sc.Lesson.model_validate(data)
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     shot = {fr.focus: slides.render(fr, fr.start / tl.total) for fr in tl.frames if fr.speaker}
     red, rh = _hex(C["red"]), min(78, (BOTTOM - TOP + 14) / 3)   # ba từ: một cột, mỗi ô cao rh − 14
 
@@ -616,7 +663,7 @@ def test_dictation_scene_hides_answers_until_read(tmp_path):
     lesson = sc.Lesson.model_validate(data)
     assert lesson.scenes[0].reveal_keys() == {"1", "2"}
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     shots = [slides.render(fr, fr.start / tl.total) for fr in tl.frames if fr.speaker]
     ink, rh = _hex(C["ink"]), min(86, (BOTTOM - TOP + 10) / 2)
 
@@ -783,7 +830,7 @@ def test_practice_without_wait_is_self_paced(tmp_path):
     assert all(f.countdown is None for f in tl.frames)
     assert [f.focus for f in tl.frames] == [None, 0, 1]
     assert tl.frames[2].dur > tl.frames[1].dur > 0                                     # `pause` giữ khung lâu hơn
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     pics = [slides.render(fr, fr.start / tl.total) for fr in tl.frames]
     assert all(p.size == (W, H) for p in pics)
     row1 = (W - 70, 216 + 84 + 40)   # giữa hàng thứ hai của danh sách (2 câu → mỗi hàng cao 84)
@@ -839,7 +886,7 @@ def test_passage_marks_and_book_tracks(tmp_path):
     audio = [f for f in tl.frames if f.audio]
     assert [f.audio for f in audio] == ["T-1"] and audio[0].note == "Track 1"
     assert 0.75 < audio[0].dur - lesson.gap < 0.85                 # chỉ phát đoạn 0,2–1,0 giây
-    slides = Slides(lesson, bdir, {})
+    slides = Slides(lesson, bdir)
     for fr in tl.frames:
         assert slides.render(fr, fr.start / tl.total).size == (W, H)
     with pytest.raises(tts.TTSError):                              # thiếu thư mục sách thì báo rõ
@@ -878,7 +925,7 @@ def test_split_letter_keeps_total_word_count(tmp_path):
     lesson = sc.Lesson.model_validate(data)
     assert lesson.scenes[2].words == 167 and lesson.scenes[0].words is None
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     assert slides.render(tl.frames[-1], 1.0).size == (W, H)
 
 
@@ -908,7 +955,7 @@ def test_image_grid_mcq_wrap_and_long_passage(tmp_path):
     ]
     lesson = sc.Lesson.model_validate(data)
     assert lesson.scenes[0].image.grid == 4
-    slides = Slides(lesson, bdir, {})
+    slides = Slides(lesson, bdir)
     pic = slides.images[0]
     assert pic.height > pic.width * 0.6                  # 4 tranh nằm ngang → lưới 2 hàng, gần vuông
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
@@ -946,7 +993,7 @@ def test_figure_and_side_pictures_frame_the_focused_box(tmp_path):
          "lines": [{"a": "Paul is Luke's uncle.", "focus": 0, "reveal": 1}]},
     ]
     lesson = sc.Lesson.model_validate(data)
-    slides = Slides(lesson, bdir, {})
+    slides = Slides(lesson, bdir)
     assert set(slides.images) == {0, 1, 2}
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
     shot = {(fr.scene, fr.focus): slides.render(fr, fr.start / tl.total) for fr in tl.frames if fr.speaker}
@@ -1004,7 +1051,7 @@ def test_echo_leaves_room_to_repeat_and_shadow_renders(tmp_path):
     assert abs(sum(f.dur for f in cd) - 6) < 1e-6
     assert all(f.focus == 0 and f.note == "Your turn — repeat after Ben" and "Ben" in f.vi for f in cd)
     assert any(f.countdown and f.note == "Say it!" for f in tl.frames)                # ghi chú riêng thay câu mặc định
-    slides = Slides(lesson, mini_book(tmp_path), {})
+    slides = Slides(lesson, mini_book(tmp_path))
     for fr in tl.frames:                                                          # danh sách câu, câu đang luyện, đếm ngược, bài nói có vai
         assert slides.render(fr, fr.start / tl.total).size == (W, H)
 

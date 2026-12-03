@@ -517,6 +517,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Oxford Word Skills Basic (16 video bài giảng và 16 video nghe – viết): không có.
   - Cách sửa: bỏ `wait`, cắt `pause` để `pause` + `gap` (+ `scene_gap` ở cuối cảnh) dưới 3 giây, cắt bớt khoảng lặng dài trong đoạn file nghe; dựng lại.
   - Đợt 37: người học "ko sửa cái cũ" — giữ nguyên, chỉ video mới tuân theo quy tắc.
+  - Đợt 47: `U03-speaking-1` làm lại theo yêu cầu người học (P2-82) — hết `wait`, đo không còn khoảng lặng từ 3 giây; IELTS Unit 1–3 còn 35 video có đếm ngược.
 - [x] **P2-72** **Oxford Word Skills Basic module Everyday life: 7 video bài giảng và 7 video nghe – viết, Unit 17–23** (đợt 37, bài giảng 1:07:37, nghe – viết 1:06:58), theo yêu cầu người học: "ko sửa cái cũ, tiếp tục làm video bài học unit 17-23 của oxford". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
   - Bài giảng theo khuôn file 09 mục 5: đủ mọi bài tập trong sách (tr. 46–60), hình trong sách ở mọi video (tranh, bảng, đoạn văn, hội thoại — khung theo tranh hoặc theo dòng), không đếm ngược. Unit khó 17 My routine, 19 Buying clothes, 22 Illness (10–15 phút): ôn tập, Part 2 (favourite day of the week, the last time you bought some clothes, a time when you were ill), thảo luận; Unit 22 có email xin nghỉ ốm (thư GT Task 1).
   - Thêm ngoài sách cho unit thường: mặc gì khi…, đọc giá tiền và nghe – viết giá, câu ở chợ, nhiệt độ và dự báo, đọc nhãn thuốc, đóng vai mua đồ / ở hiệu thuốc.
@@ -580,6 +581,12 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Thẻ "Ôn từ vựng" dưới "Phiên kế tiếp": số từ đã học ở bao nhiêu unit, nút **Ôn thẻ đến hạn** gom thẻ đến hạn và thẻ đang học của mọi unit (`BookCore.bookDeck`, không có từ mới), như bộ thẻ cha trong Anki.
   - Mã thẻ `<unit>:<chữ>` giữ nguyên nên thẻ đã học không mất lịch ôn; tài liệu trên máy chủ vẫn mỗi section một tài liệu (10 lần đọc thay vì 69).
   - Test: node — bộ thẻ unit, ôn tập gom mọi unit, mọi unit Oxford có video nghe – viết đều có bộ thẻ đúng số từ của `vocab.json`; e2e — 69 thanh trong thẻ unit, không còn thanh module, Unit 60 46 từ (30 + 16), quay về đúng unit, Ôn thẻ đến hạn không có từ mới, đồng bộ với `db` giả.
+- [x] **P2-82** **Làm lại video `U03-speaking-1` (khung cụm từ Speaking 1B), bỏ tên bộ đọc / giọng trên video** (đợt 47), theo yêu cầu người học: "review lại unit 3 speaking 1 trong video ko show box này" và "video bỏ những từ Kokoro af_heart..... trên video đi nữa". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3, 4.
+  - Khung cụm từ bài 1B (sách tr. 34) hiện ở hai cảnh hình: lúc Emma giảng (khung đỏ theo lời dẫn và từng cụm, rồi cả khung) và lúc "Đến lượt bạn" (cùng bốn ảnh, để người học tạm dừng mà vẫn thấy ảnh và cụm từ).
+  - Làm lại cả video theo khuôn Unit 5: hình trong sách ở mọi bài (bốn ảnh 1A, Vocabulary 1A–B, 1C, bài 1D và Exam tip, sáu câu 1E, khung Watch out), đáp án hiện sau, không đếm ngược (`wait`), khoảng lặng dưới 3 giây. Thêm phần còn thiếu: câu dùng từ điển của Exam tip, câu 4 bài 1E đủ "Not everyone could do it.", "Đến lượt bạn" cho bài 1D. Lời của Tom khớp hồ sơ nhân vật (lớn lên ở Đà Lạt, làm thêm ở quán cà phê, chị là y tá, chú là phi công).
+  - Slide mở đầu không còn dòng "Kokoro af_heart" dưới tên người nói (`Slides` bỏ `voice_label`); dòng chữ dưới video trong app chỉ ghi độ dài và người nói (`BookCore.lessonMeta`). lessons.json vẫn ghi `engine`, `voices`. 255 video cũ còn dòng này ở slide mở đầu cho tới khi dựng lại.
+  - Ô "Spelling tip" của cảnh `blanks` (ô trống không có câu) cao vừa một dòng, không kéo tới đáy khung khi chỉ có một hàng ô.
+  - Test: `test_ielts_u03_speaking_1_shows_the_phrase_box` (khung cụm từ ở hai cảnh, hình đủ các bài, đáp án hiện sau, ffmpeg không có khoảng lặng từ 3 giây), `test_title_slide_names_speakers_without_engine_or_voice`; node — `lessonMeta` không ghi bộ đọc / giọng.
 
 ### Cổng G2
 

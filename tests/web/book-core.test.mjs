@@ -65,6 +65,13 @@ test("đồng hồ tính theo mốc thời gian", () => {
   assert.equal(C.fmtClock(-65), "-1:05");
 });
 
+test("dòng chữ dưới video: độ dài và người nói, không ghi bộ đọc / giọng (đợt 47)", () => {
+  const l = { duration: 388.9, voices: ["Emma (teacher) — Kokoro af_heart", "Tom (student) — Kokoro am_michael"] };
+  assert.equal(C.lessonMeta(l), "6:29 · Emma (teacher) · Tom (student)");
+  assert.ok(!/Kokoro|af_heart|Flite/.test(C.lessonMeta({ duration: 61, voices: ["Yuki — Kokoro jf_alpha", "Emma — Flite cmu_us_slt"] })));
+  assert.equal(C.lessonMeta({ duration: 61 }), "1:01");
+});
+
 test("tìm đoạn PDF chứa trang, ưu tiên đoạn chứa trọn khoảng trang của phiên", () => {
   const f = { kind: "pdf", path: "a.pdf", pages: 40, chunks: [
     { path: "web/a-p0001-0012.pdf", from: 1, to: 12 },

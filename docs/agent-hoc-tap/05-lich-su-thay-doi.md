@@ -5,6 +5,94 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 47 — 03/12/2026: Làm lại video IELTS Unit 3 · Speaking 1 (khung cụm từ 1B), bỏ tên bộ đọc / giọng trên video
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 46 (đã lên `main`). Checklist P2-82; chi tiết ở
+[06-video-bai-giang.md](06-video-bai-giang.md) mục 3, 4.
+
+### Yêu cầu
+
+- Người học gửi ảnh bài Speaking 1B (sách tr. 34) và nhắn: "review lại unit 3 speaking 1 trong video ko show box này". Khung
+  cụm từ của bài ("This picture shows people ... ing. / These people work in / on / for ... / This is a good job because ... /
+  I would / wouldn't like to do this job because ... / This job is easy / difficult / interesting / boring because ...")
+  không có trong video.
+- Sau đó: "video bỏ những từ Kokoro af_heart..... trên video đi nữa".
+- Trong lúc dựng, người học thêm: không ẩn lời thoại ("ko được ẩn transcript"). Video này vì thế cũng hiện lời ở đoạn Emma đọc
+  tên nghề; phần còn lại của yêu cầu đó (bỏ hẳn chế độ ẩn lời, audio của sách có phụ đề) là đợt 48.
+
+### Đã làm
+
+- **Soát video cũ** (dựng đợt 12, sửa đợt 25):
+  - không có hình nào trong sách: bốn ảnh 1A là lưới chữ 2×2;
+  - "Đến lượt bạn" của bài B chỉ ghi câu hỏi, năm cụm từ của khung không hiện ở đâu;
+  - còn 12 dòng `wait` (4–10 giây), đáp án lướt qua theo từng câu;
+  - thiếu câu dùng từ điển của Exam tip; câu 4 bài 1E thiếu "Not everyone could do it.";
+  - Tom "grew up in my village" và "My sister is a lawyer", trong khi hồ sơ nhân vật ghi Đà Lạt và chị là y tá.
+- **Làm lại `U03-speaking-1`** theo khuôn Unit 5 (đáp án hiện sau, hình trong sách ở mọi bài): 22 cảnh, 142 câu, 11:35, 15 chương (bản cũ 6:29, 11 chương).
+  - **Khung cụm từ 1B** ở hai cảnh `figure`. Cảnh `practice` không có hình, nên "Đến lượt bạn" của bài B là cảnh `figure`.
+    - Lúc giảng: khung đỏ theo lời dẫn bài B, rồi từng cụm trong năm cụm (Emma giải thích cách dùng), rồi cả khung.
+    - Lúc "Đến lượt bạn": bốn ảnh và khung cụm từ cùng lúc. Emma gợi ý từng ảnh rồi nhắc tạm dừng video, nói một phút,
+      ghi âm lại.
+  - **Hình trong sách**: bốn ảnh 1A, Vocabulary 1A–B (khung theo từng chỗ trống), 1C, bài 1D và Exam tip, sáu câu 1E
+    (trang PDF 36), khung Watch out.
+  - **Đáp án hiện sau**:
+    - nghe – chép tên nghề: Emma đọc mỗi từ hai lần, phụ đề hiện lời, rồi hiện tất cả đáp án kèm mẹo chính tả;
+    - nghe lại các từ rồi mới hiện trọng âm;
+    - 1C, 1E, 1F làm trước rồi hiện tất cả đáp án.
+  - **Không `wait`**; câu cuối mỗi cảnh `pause` tối đa 1 giây.
+  - **Thêm phần còn thiếu**: câu dùng từ điển của Exam tip, câu 4 bài 1E đủ, "Đến lượt bạn" cho bài 1D (4 câu hỏi), thư
+    mẫu của Tom về nghề muốn làm.
+  - **Tom khớp hồ sơ** (file 06 mục 9.4): lớn lên ở Đà Lạt, làm thêm ở quán cà phê, chị là y tá, chú là phi công.
+- **Bỏ tên bộ đọc / giọng trên video.**
+  - Slide mở đầu: thẻ người nói chỉ còn tên và vai. `Slides(lesson, bdir)` bỏ tham số `voices` và dòng chữ dưới tên.
+  - Dòng chữ dưới video trong app: `BookCore.lessonMeta` chỉ ghi độ dài và người nói, ví dụ "6:29 · Emma (teacher) · Tom
+    (student)". Trước đây dòng này là "… · Emma (teacher) — Kokoro af_heart · …".
+  - `lessons.json` vẫn ghi `engine` và `voices`, để biết video dựng bằng bộ đọc nào.
+  - Chữ ở slide mở đầu đã in vào hình, nên 255 video cũ còn dòng này cho tới khi dựng lại. Không dựng lại vì người học dặn
+    "ko sửa cái cũ" (đợt 37).
+- **Ô "Spelling tip" của cảnh `blanks`** (ô trống không có câu) cao vừa một dòng chữ, tối đa 70 điểm ảnh. Trước đây ô kéo
+  tới đáy khung khi chỉ có một hàng ô (thấy ở bài 1F).
+
+Thử và sửa trong lúc làm:
+- **Container mới không có Kokoro**: cài `kokoro-onnx`, tải model q8 và hai giọng như `agents/README.md`.
+- **Xem trước bằng bộ đọc `silent`** (dựng hình không đọc) để chỉnh khung đỏ trước khi đọc thật:
+  - toạ độ đo bằng hàng / cột điểm ảnh có mực;
+  - năm cụm của khung 1B nằm trên ba dòng in, nên khung đỏ từng cụm dùng nửa dòng;
+  - câu 4 bài 1E dài hơn sau khi thêm câu thiếu, chữ tự thu nhỏ cho vừa khung.
+
+### File thêm, sửa
+
+| File | Thay đổi |
+|---|---|
+| `books/ielts_target_5_0/lessons/U03-speaking-1.yaml` | Viết lại: 22 cảnh, hình trong sách, khung cụm từ 1B ở hai cảnh |
+| `books/ielts_target_5_0/lessons/U03-speaking-1.mp4`, `lessons.json` | Dựng lại bằng Kokoro |
+| `agents/lesson_video/slides.py` | Bỏ dòng bộ đọc / giọng ở slide mở đầu; ô mẹo của `blanks` cao vừa |
+| `agents/lesson_video/cli.py` | `Slides(lesson, bdir)` |
+| `agents/tests/test_lesson_video.py` | `test_ielts_u03_speaking_1_shows_the_phrase_box`, `test_title_slide_names_speakers_without_engine_or_voice`; gọi `Slides` hai tham số |
+| `web/src/book/core.js`, `web/src/book/ui.js` | `BookCore.lessonMeta` cho dòng chữ dưới video |
+| `tests/web/book-core.test.mjs` | Test `lessonMeta` |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Đầu file, mục 3 (đợt 47, bảng độ phủ Unit 3), mục 4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-82; đợt 47 ở P2-71 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 47 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python -m lesson_video check` / `phonemes` (U03-speaking-1) | OK — 22 cảnh, 142 câu; 0 ⚠ |
+| `ffmpeg … silencedetect=noise=-45dB:d=3` (U03-speaking-1.mp4) | Không có khoảng lặng từ 3 giây |
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn; IELTS 70 video, U03 tổng 1:41:05 |
+| `cd agents && python -m pytest -q -rs` | 157 passed, 5 skipped (5 test tiếng Nhật cần `misaki[ja]`); test Kokoro chạy được sau khi tải giọng `bf_emma` |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước |
+| Xem khung hình của video (slide mở đầu, khung 1B, Đến lượt bạn, Vocabulary, 1E, Watch out) | Slide mở đầu không còn dòng bộ đọc / giọng; khung đỏ theo từng cụm trong khung 1B; "Đến lượt bạn" có bốn ảnh và khung cụm từ; nghe – chép hiện lời; đáp án hiện cùng lúc |
+
+### Còn treo
+
+- 255 video dựng trước đợt 47 còn dòng "Kokoro af_heart" ở slide mở đầu cho tới khi dựng lại.
+- Các video IELTS Unit 1–3 khác dựng trước đợt 31 nên chưa có hình trong sách; còn 35 video có đếm ngược (P2-71).
+
 ## Đợt 46 — 01/12/2026: Thẻ từ chia theo unit, không gộp theo module
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 45 (`e3d7001`, đã lên `main`). Checklist P2-81; chi tiết ở

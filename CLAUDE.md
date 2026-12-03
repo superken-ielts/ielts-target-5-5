@@ -36,6 +36,9 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   xem `agents/README.md`); không có model thì công cụ dùng Flite (`libflite1`) — đừng commit video Flite đè video Kokoro.
 - Không sửa tay `lessons.json` / `.mp4`. Chữ trên màn hình ở dòng thoại, cách đọc khác (chữ cái, số, tên riêng) ở `say`.
   Bỏ một video: xóa `.yaml` rồi `python -m lesson_video prune ../books/<sách>`.
+- Slide mở đầu chỉ ghi tên và vai người nói, không ghi bộ đọc / giọng (đợt 47, người học: "video bỏ những từ Kokoro
+  af_heart ... trên video"); dòng chữ dưới video trong app cũng không (`BookCore.lessonMeta`). Video dựng trước đợt 47
+  còn dòng này ở slide mở đầu cho tới khi dựng lại.
 - Làm video mới: theo quy trình và bảng độ phủ ở `docs/agent-hoc-tap/06-video-bai-giang.md`; xong thì cập nhật bảng đó
   (`python -m lesson_video coverage ../books/<sách> --unit U0x`). Video tiếng Nhật (GENKI): quy trình và bảng độ phủ ở
   file 07 mục 4; cần `misaki[ja]` và phông Noto Sans CJK. Video Giai đoạn 0 (English Unlimited A2): sổ tay từng unit
@@ -44,7 +47,9 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - IELTS Target 5.0: 4 video luyện nói thêm mỗi unit (Unit 1–3 đã có) theo khuôn, hồ sơ nhân vật Tom / Emma và danh sách
   chủ đề ở file 06 mục 9. Cảnh "Đến lượt bạn" (`practice`) không dùng `wait`: người học tự tạm dừng video. Từ Unit 5 (đợt
   35), video sách IELTS cũng theo khuôn đáp án hiện sau của Giai đoạn 0 (làm trước, rồi hiện tất cả đáp án và đọc lại;
-  test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; kế hoạch Unit 6 ở mục 8.2.
+  test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; kế hoạch Unit 6 ở mục 8.2. `U03-speaking-1` làm lại theo khuôn
+  này ở đợt 47 (người học: khung cụm từ bài 1B không hiện trong video): khung trong sách mà bài tập dùng (cụm từ, gợi ý)
+  phải hiện trên hình — file 06 mục 3.
 - Từ Unit 4 (đợt 31), video sách IELTS Target 5.0 và Giai đoạn 0 có hình trong sách ở mọi video, như Oxford Word Skills
   Basic: cảnh `figure` / `image` kèm `box` (khung đỏ), trang nhiều chữ cắt thành dải — file 06 mục 8, file 09 mục 5.3a.
 - Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp

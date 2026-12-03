@@ -57,7 +57,7 @@ def _build(args) -> int:
         print(f"{lesson.id}: đọc lời thoại ({engine.name})")
         tl = timeline.build(lesson, engine, cache_dir=cache, book_dir=bdir)
         voices = {k: engine.describe(s.voice_for(engine.name)) for k, s in lesson.speakers.items()}
-        slides = Slides(lesson, bdir, voices)
+        slides = Slides(lesson, bdir)
         out = (Path(args.out).resolve() if args.out else path.parent) / f"{lesson.id}.mp4"
         with tempfile.TemporaryDirectory(prefix="lesson-") as tmp:
             work = Path(args.work).resolve() / lesson.id if args.work else Path(tmp)

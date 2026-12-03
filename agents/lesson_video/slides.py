@@ -120,10 +120,11 @@ def tint(c: str, a: float) -> str:
 
 
 class Slides:
-    def __init__(self, lesson: Lesson, bdir: Path, voice_label: Optional[dict[str, str]] = None):
+    def __init__(self, lesson: Lesson, bdir: Path):
+        # Thẻ người nói ở slide mở đầu chỉ ghi tên và vai, không ghi bộ đọc / giọng (đợt 47, người học: "video bỏ những
+        # từ Kokoro af_heart ... trên video đi"); bộ đọc và giọng vẫn ghi trong lessons.json (`engine`, `voices`).
         self.L = lesson
         self.bdir = Path(bdir)
-        self.voice_label = voice_label or {}
         self.order = list(lesson.speakers)
         bj = self.bdir / "book.json"   # tên sách ở góc phải thanh đầu (IELTS Target 5.0, English Unlimited A2 …)
         self.book_title = str(json.loads(bj.read_text(encoding="utf-8")).get("title") or "") if bj.exists() else ""
@@ -367,8 +368,6 @@ class Slides:
             self._avatar(d, x + 70, 441, 44, key)
             d.text((x + 134, 400), sp.name, font=font("bold", 30), fill=C["ink"])
             d.text((x + 134, 440), sp.role, font=font("regular", 21), fill=sp.color)
-            if key in self.voice_label:
-                d.text((x + 134, 474), self.voice_label[key], font=font("regular", 16), fill=C["muted"])
 
     def _rows(self, n: int, top: int = TOP, bottom: int = BOTTOM, cap: int = 74) -> int:
         return int(min(cap, (bottom - top) / max(n, 1)))
@@ -784,11 +783,13 @@ class Slides:
                 d.line((x0 + 30, y0 + ch / 2 + 18, x0 + cw - 30, y0 + ch / 2 + 18), fill=C["dim"], width=2)
         cur = sc.items[fr.focus] if fr.focus is not None else None
         if cur is not None and str(cur["n"]) in fr.revealed and cur.get("tip"):
+            # ô mẹo cao vừa một dòng chữ: một hàng ô trống (≤ 6 mục) không còn kéo ô tới đáy khung (đợt 47, bài 1F Unit 3)
             ty = TOP + rows * ch + 8
-            d.rounded_rectangle((60, ty, W - 60, BOTTOM - 4), 12, fill=C["card"], outline=C["line"], width=2)
-            d.text((80, ty + (BOTTOM - 4 - ty) / 2), "Spelling tip:", font=font("bold", 19), fill=C["red"], anchor="lm")
+            by = min(BOTTOM - 4, ty + 70)
+            d.rounded_rectangle((60, ty, W - 60, by), 12, fill=C["card"], outline=C["line"], width=2)
+            d.text((80, (ty + by) / 2), "Spelling tip:", font=font("bold", 19), fill=C["red"], anchor="lm")
             f, lines = fit(d, str(cur["tip"]), "regular", 21, W - 260, 1, min_size=15)
-            d.text((220, ty + (BOTTOM - 4 - ty) / 2), lines[0], font=f, fill=C["ink"], anchor="lm")
+            d.text((220, (ty + by) / 2), lines[0], font=f, fill=C["ink"], anchor="lm")
 
     def _blank_sentences(self, d, sc, fr, img=None):
         n = len(sc.items)
