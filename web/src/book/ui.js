@@ -1074,7 +1074,7 @@ const BookUI = (() => {
     const loop = h("div", "bk-ctl bk-vloop");
     loop.append(...ab.els);
     if(rp) rp.attach(v, () => i, ab);
-    const meta = h("p", "tiny", BookCore.fmtClock(l.duration) + " · " + (l.voices || []).join(" · "));
+    const meta = h("p", "tiny", BookCore.lessonMeta(l));   // độ dài và người nói, không ghi bộ đọc / giọng (đợt 47)
     box.append(v, chaps, loop, out, meta);
     if(start){  // mở từ nút trên thẻ unit: cuộn tới video và phát một lần (vẽ lại trang thì không tự phát nữa)
       view.lessonId = null;

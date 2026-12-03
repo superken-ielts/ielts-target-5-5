@@ -17,6 +17,12 @@ giảng và nhãn đỏ là đáp án (cảnh `figure`, `bullets` / `blanks` có
 **Đến lượt bạn không đếm ngược (Unit 2: đợt 24, Unit 3: đợt 25):** cảnh `practice` không dùng `wait` — Emma nhắc "Pause the video, and
 answer these questions out loud", rồi đọc hết các câu hỏi; slide hiện cả danh sách câu hỏi kèm gợi ý (mục 6).
 
+**Unit 3 Speaking 1 làm lại (đợt 47):** người học thấy video không hiện khung cụm từ của bài 1B ("review lại unit 3 speaking 1
+trong video ko show box này"). Video làm lại theo khuôn Unit 5: hình trong sách ở mọi bài, khung cụm từ hiện lúc giảng và lúc
+"Đến lượt bạn", đáp án hiện sau, không đếm ngược (mục 3, 4). Cũng từ đợt 47, slide mở đầu chỉ ghi tên và vai người nói,
+không ghi bộ đọc / giọng ("video bỏ những từ Kokoro af_heart ... trên video"); video dựng trước đó còn dòng này cho tới khi
+dựng lại.
+
 **Phạm vi:** chỉ **Course Book** (Student's Book, `IELTS_Target_5.0.pdf`) và các file nghe đi kèm. Bộ sách không có
 Workbook nên **không làm video Workbook** — các chỗ sách ghi "go to Workbook page …" bỏ qua (người dùng chốt ở đợt 11).
 
@@ -111,11 +117,11 @@ Exercise C–D của Listening/Reading (tự đánh giá cách làm bài) chỉ 
 
 Bảng in bằng lệnh `coverage` sau đợt 25:
 
-### U03 · Work — 6/7 phần có video, 15 video, 1:35:59
+### U03 · Work — 6/7 phần có video, 15 video, 1:41:05
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Speaking & Vocabulary | sách tr. 34–35 | `U03-speaking-1` — Speaking 1 & Vocabulary 1: talking about work, jobs | 6:29 | 11 |
+| Speaking & Vocabulary | sách tr. 34–35 | `U03-speaking-1` — Speaking 1 & Vocabulary 1: talking about work, jobs | 11:35 | 15 |
 | Speaking & Vocabulary | sách tr. 34–35 | `U03-speaking-2` — Speaking 2: talking about jobs, part 2 of the Speaking Module | 5:35 | 12 |
 | Speaking & Vocabulary | sách tr. 34–35 | `U03-speaking-practice` — Speaking practice 1: part-time jobs, dream jobs + mock test | 8:45 | 6 |
 | Speaking & Vocabulary | sách tr. 34–35 | `U03-speaking-practice-2` — Speaking practice 2: colleagues, job interviews + mock test | 8:11 | 6 |
@@ -148,6 +154,22 @@ chỉ có Listening 2A, Reading 2B, Writing 2D; các bài khác là đáp án su
   cho khớp hồ sơ nhân vật (mục 9.4).
 - **Chưa đổi:** nghe – chép tên nghề (7 × 4 giây), nghe – viết trọng âm và các khoảng chờ "Pause the video and …" một
   lần cho mỗi bài tập.
+
+**Đợt 47** (người học: "review lại unit 3 speaking 1 trong video ko show box này"): làm lại `U03-speaking-1` theo khuôn
+Unit 5 (mục 8.1), dựng lại bằng Kokoro.
+- **Khung cụm từ bài 1B** (trang PDF 35, vùng 79–425 × 389–443) hiện ở hai cảnh `figure`: lúc Emma giảng (khung đỏ theo lời
+  dẫn bài B, từng cụm trong năm cụm, rồi cả khung) và lúc "Đến lượt bạn" (cùng bốn ảnh, để khi người học tạm dừng vẫn thấy
+  ảnh và cụm từ). Cảnh `practice` không có hình nên "Đến lượt bạn" của bài B là cảnh `figure`.
+- **Hình trong sách ở mọi bài**: bốn ảnh 1A, Vocabulary 1A–B (khung theo từng chỗ trống), 1C, bài 1D và Exam tip, sáu câu
+  1E (trang PDF 36), khung Watch out. Toạ độ đo bằng hàng / cột điểm ảnh có mực (file 09 mục 5.3a).
+- **Đáp án hiện sau**: nghe – chép tên nghề (Emma đọc mỗi từ hai lần, phụ đề hiện lời như mọi câu thoại), nghe lại đánh trọng âm, 1C, 1E, 1F đều
+  làm trước rồi mới hiện tất cả đáp án và đọc lại.
+- **Không đếm ngược**: bỏ 12 dòng `wait` (4–10 giây); câu cuối mỗi cảnh `pause` tối đa 1 giây. Đo bằng ffmpeg không còn
+  khoảng lặng từ 3 giây.
+- **Phần còn thiếu ở bản cũ**: câu dùng từ điển của Exam tip, câu 4 bài 1E đủ "Not everyone could do it.", "Đến lượt
+  bạn" cho bài 1D. Tom khớp hồ sơ (mục 9.4): lớn lên ở Đà Lạt (bản cũ: "my village"), làm thêm ở quán cà phê, chị là y tá,
+  chú là phi công (bản cũ: "My sister is a lawyer").
+- Slide mở đầu bỏ dòng bộ đọc / giọng (xem phần đầu file).
 
 ## 3a. Unit 4 · Achievements — độ phủ video
 
@@ -275,6 +297,7 @@ nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm 
 | 35 | `U05-consolidation` Consolidation | Lời khuyên từ vựng, câu trả lời tốt hơn, câu trả lời của Tom, chính tả, trọng âm (Track 55: Emma đọc), họ từ, sửa 5 lỗi | mcq, figure, blanks, qa, practice | Suy ra |
 | 35 | `U05-exam-listening` Exam practice: Listening | Bài nói về mind-mapping — **Track 56 đọc lại bằng giọng giảng viên** (`bf_isabella`), câu 1–6 ghi chú, 7–14 nhãn sơ đồ tư duy (không theo thứ tự số) | blanks, figure | Suy ra theo Tapescript |
 | 35 | `U05-exam-reading` Exam practice: Reading | Trang **What is Mensa?** ba dải (Mai đọc), câu 1–2 a/b/c, 3–5 chọn ba trong sáu, 6–10 T / F / NG, câu bằng chứng | figure, mcq, blanks | Suy ra |
+| 47 | Làm lại `U03-speaking-1` Speaking 1 & Vocabulary 1 | **Khung cụm từ bài 1B** khi giảng (khung đỏ từng cụm) và khi "Đến lượt bạn" (cùng bốn ảnh); hình trong sách ở mọi bài (ảnh 1A, chỗ trống 1A–B, 1C, bài 1D và Exam tip, sáu câu 1E, Watch out); nghe – chép đọc mỗi từ hai lần; đáp án hiện sau; bỏ 12 dòng `wait`; thêm "Đến lượt bạn" cho 1D | figure, letter, blanks, bullets, practice, errors | Tapescript Track 28 + suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,

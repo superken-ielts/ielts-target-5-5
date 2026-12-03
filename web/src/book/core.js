@@ -283,6 +283,14 @@ const BookCore = (() => {
     return (sec < 0 ? "-" : "") + Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
   }
 
+  /* Dòng chữ nhỏ dưới video: độ dài và người nói ("6:29 · Emma (teacher) · Tom (student)"). lessons.json ghi cả bộ đọc
+     và giọng ("Emma (teacher) — Kokoro af_heart"); app bỏ phần sau " — " (đợt 47, người học: "bỏ những từ Kokoro
+     af_heart ... trên video"). */
+  function lessonMeta(l){
+    const who = ((l && l.voices) || []).map(v => String(v).split(" — ")[0].trim()).filter(Boolean);
+    return [fmtClock((l && l.duration) || 0)].concat(who).join(" · ");
+  }
+
   /* Như fmtClock nhưng từ 1 giờ trở lên thì có giờ: 1:02:05. */
   function fmtHms(sec){
     const s = Math.max(0, Math.round(Number(sec) || 0));
@@ -507,7 +515,7 @@ const BookCore = (() => {
     courseOf, groupCourses, levelText, paceOptions,
     canSkip, setSession, setSettings, mergeProgress, elapsedSec, activitiesOf, itemsOf,
     printedPage, basename, matchFiles, requiredPaths, chunkFor, checklistStats, fmtClock,
-    lessonsOf, lessonSession, chapterAt, groupLessons, chapterRange, nextOnEnd, sleepLeft, addListen, fmtHms
+    lessonsOf, lessonSession, chapterAt, groupLessons, chapterRange, nextOnEnd, sleepLeft, addListen, fmtHms, lessonMeta
   };
 })();
 if(typeof module !== "undefined" && module.exports) module.exports = BookCore;
