@@ -1,0 +1,290 @@
+# Video nghe – viết (dictation) Unit 73 · Phrasal verbs — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U73-phrasal-verbs-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U73 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 73 có 20 mục (take off hai nghĩa chung một khóa: hai dòng); phần 1 thêm go out for a drink và câu có
+# đại từ trên trang 179 (Take it off, Turn it on, Can I try them on?).
+id: U73-phrasal-verbs-dictation
+activity: U73-words
+title: "Unit 73 · Phrasal verbs"
+subtitle: "Dictation · listen and write: phrasal verbs"
+title_vi: "Nghe – viết 10 phút: cụm động từ — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 73"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 73: Phrasal verbs. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-three: Phrasal verbs. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 73: cụm động từ. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 25 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 30 useful sentences for conversation.", "say": "There are three parts. First, twenty-five words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty useful sentences for conversation.", "vi": "Ba phần: 25 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 30 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "lie down", "vi": "nằm xuống", "ex": "I'm tired. I'd like to lie down for a few minutes.", "w": ["lie down"]}
+      - {"n": 2, "answer": "fall over", "vi": "ngã", "ex": "He fell over when he ran down the road.", "w": ["fall over"]}
+      - {"n": 3, "answer": "sit down", "vi": "ngồi xuống", "ex": "Please come in and sit down.", "w": ["sit down"]}
+      - {"n": 4, "answer": "stand up", "vi": "đứng dậy", "ex": "Everyone stood up when he came into the room.", "w": ["stand up"]}
+      - {"n": 5, "answer": "give something up", "vi": "bỏ (thói quen, việc gì)", "ex": "He had to give up football.", "w": ["give something up"]}
+      - {"n": 6, "answer": "get on with someone", "vi": "hợp nhau", "ex": "I like Sue. We get on well.", "w": ["get on"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. lie down. lie down. I'm tired. I'd like to lie down for a few minutes. I'm tired. I'd like to lie down for a few minutes.", "focus": 0}
+      - {"emma": "Two. fall over. fall over. He fell over when he ran down the road. He fell over when he ran down the road.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. sit down. sit down. Please come in and sit down. Please come in and sit down.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. stand up. stand up. Everyone stood up when he came into the room. Everyone stood up when he came into the room.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. give something up. give something up. He had to give up football. He had to give up football.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. get on with someone. get on with someone. I like Sue. We get on well. I like Sue. We get on well.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "take off", "vi": "cất cánh", "ex": "The plane couldn't take off.", "w": ["take off"]}
+      - {"n": 8, "answer": "take off your jacket", "vi": "cởi áo khoác", "ex": "It's hot in here. Take off your jacket.", "w": ["take off"]}
+      - {"n": 9, "answer": "grow up", "vi": "lớn lên", "ex": "When Ben grows up, he wants to be a vet.", "w": ["grow up"]}
+      - {"n": 10, "answer": "find out", "vi": "tìm ra, hỏi ra", "ex": "I must find out the times of the trains.", "w": ["find out"]}
+      - {"n": 11, "answer": "go out", "vi": "đi chơi", "ex": "Let's go out this evening.", "w": ["go out"]}
+      - {"n": 12, "answer": "go out for a meal", "vi": "đi ăn ở ngoài", "ex": "Let's go out for a meal on Friday.", "w": ["go out for (a meal/a drink)"]}
+    lines:
+      - {"emma": "Seven. take off. take off. The plane couldn't take off. The plane couldn't take off.", "focus": 0}
+      - {"emma": "Eight. take off your jacket. take off your jacket. It's hot in here. Take off your jacket. It's hot in here. Take off your jacket.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. grow up. grow up. When Ben grows up, he wants to be a vet. When Ben grows up, he wants to be a vet.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. find out. find out. I must find out the times of the trains. I must find out the times of the trains.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. go out. go out. Let's go out this evening. Let's go out this evening.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. go out for a meal. go out for a meal. Let's go out for a meal on Friday. Let's go out for a meal on Friday.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "go out for a drink", "vi": "đi uống", "ex": "We sometimes go out for a drink after work."}
+      - {"n": 14, "answer": "go up", "vi": "tăng lên", "ex": "The price of petrol will go up soon.", "w": ["go up"]}
+      - {"n": 15, "answer": "carry on with something", "vi": "tiếp tục", "ex": "Can we carry on with the exercise?", "w": ["carry on"]}
+      - {"n": 16, "answer": "go back", "vi": "quay lại", "ex": "She wants to go back to London.", "w": ["go back"]}
+      - {"n": 17, "answer": "wake up", "vi": "thức dậy", "ex": "I always wake up at seven o'clock.", "w": ["wake up"]}
+      - {"n": 18, "answer": "turn something on", "vi": "bật", "ex": "Could you turn on the light?", "w": ["turn something on"]}
+    lines:
+      - {"emma": "Thirteen. go out for a drink. go out for a drink. We sometimes go out for a drink after work. We sometimes go out for a drink after work.", "focus": 0}
+      - {"emma": "Fourteen. go up. go up. The price of petrol will go up soon. The price of petrol will go up soon.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. carry on with something. carry on with something. Can we carry on with the exercise? Can we carry on with the exercise?", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. go back. go back. She wants to go back to London. She wants to go back to London.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. wake up. wake up. I always wake up at seven o'clock. I always wake up at seven o'clock.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. turn something on. turn something on. Could you turn on the light? Could you turn on the light?", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "put something on", "vi": "mặc, đi (giày)", "ex": "Put on your shoes. We're going out.", "w": ["put something on"]}
+      - {"n": 20, "answer": "try on", "vi": "mặc thử", "ex": "Can I try these shoes on?", "w": ["try on"]}
+      - {"n": 21, "answer": "look something up", "vi": "tra (từ điển)", "ex": "If you don't know a word, look it up.", "w": ["look something up"]}
+      - {"n": 22, "answer": "Take it off.", "vi": "Cởi nó ra.", "ex": "Your coat is wet. Take it off."}
+    lines:
+      - {"emma": "Nineteen. put something on. put something on. Put on your shoes. We're going out. Put on your shoes. We're going out.", "focus": 0}
+      - {"emma": "Twenty. try on. try on. Can I try these shoes on? Can I try these shoes on?", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. look something up. look something up. If you don't know a word, look it up. If you don't know a word, look it up.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. Take it off.. Take it off.. Your coat is wet. Take it off. Your coat is wet. Take it off.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–25)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "Turn it on.", "vi": "Bật nó lên.", "ex": "The TV is off. Can you turn it on?"}
+      - {"n": 24, "answer": "Put your shoes on.", "vi": "Đi giày vào.", "ex": "Put your shoes on. It's time to go."}
+      - {"n": 25, "answer": "Can I try them on?", "vi": "Tôi thử được không?", "ex": "These jeans are nice. Can I try them on?"}
+    lines:
+      - {"emma": "Twenty-three. Turn it on.. Turn it on.. The TV is off. Can you turn it on? The TV is off. Can you turn it on?", "focus": 0}
+      - {"emma": "Twenty-four. Put your shoes on.. Put your shoes on.. Put your shoes on. It's time to go. Put your shoes on. It's time to go.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. Can I try them on?. Can I try them on?. These jeans are nice. Can I try them on? These jeans are nice. Can I try them on?", "focus": 2, "reveal": [24]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [25]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (26–31)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 26, "answer": "turn off", "vi": "tắt", "ex": "Please turn off your phones."}
+      - {"n": 27, "answer": "get up", "vi": "dậy (ra khỏi giường)", "ex": "I get up at half past six."}
+      - {"n": 28, "answer": "come back", "vi": "trở lại", "ex": "I'll come back tomorrow."}
+      - {"n": 29, "answer": "look for", "vi": "tìm kiếm", "ex": "I'm looking for my keys."}
+      - {"n": 30, "answer": "look after", "vi": "chăm sóc", "ex": "Can you look after my cat this weekend?"}
+      - {"n": 31, "answer": "pick up", "vi": "đón", "ex": "Can you pick me up from the station?"}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-six. turn off. turn off. Please turn off your phones. Please turn off your phones.", "focus": 0}
+      - {"tom": "Twenty-seven. get up. get up. I get up at half past six. I get up at half past six.", "focus": 1, "reveal": [26]}
+      - {"tom": "Twenty-eight. come back. come back. I'll come back tomorrow. I'll come back tomorrow.", "focus": 2, "reveal": [27]}
+      - {"tom": "Twenty-nine. look for. look for. I'm looking for my keys. I'm looking for my keys.", "focus": 3, "reveal": [28]}
+      - {"tom": "Thirty. look after. look after. Can you look after my cat this weekend? Can you look after my cat this weekend?", "focus": 4, "reveal": [29]}
+      - {"tom": "Thirty-one. pick up. pick up. Can you pick me up from the station? Can you pick me up from the station?", "focus": 5, "reveal": [30]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [31]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "fill in", "vi": "điền (đơn)", "ex": "Please fill in this form."}
+      - {"n": 33, "answer": "write down", "vi": "ghi lại", "ex": "Write down the new words in your notebook."}
+      - {"n": 34, "answer": "throw away", "vi": "vứt đi", "ex": "Don't throw away that box."}
+      - {"n": 35, "answer": "get off", "vi": "xuống (xe buýt)", "ex": "Get off the bus at the next stop."}
+      - {"n": 36, "answer": "hurry up", "vi": "nhanh lên", "ex": "Hurry up! The film starts in five minutes."}
+      - {"n": 37, "answer": "slow down", "vi": "chậm lại", "ex": "Slow down! You're driving too fast."}
+    lines:
+      - {"tom": "Thirty-two. fill in. fill in. Please fill in this form. Please fill in this form.", "focus": 0}
+      - {"tom": "Thirty-three. write down. write down. Write down the new words in your notebook. Write down the new words in your notebook.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. throw away. throw away. Don't throw away that box. Don't throw away that box.", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. get off. get off. Get off the bus at the next stop. Get off the bus at the next stop.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. hurry up. hurry up. Hurry up! The film starts in five minutes. Hurry up! The film starts in five minutes.", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. slow down. slow down. Slow down! You're driving too fast. Slow down! You're driving too fast.", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "calm down", "vi": "bình tĩnh", "ex": "Calm down. It's only a test."}
+      - {"n": 39, "answer": "put on weight", "vi": "tăng cân", "ex": "I've put on weight this year."}
+      - {"n": 40, "answer": "turn up", "vi": "vặn to", "ex": "Can you turn up the music?"}
+      - {"n": 41, "answer": "turn down", "vi": "vặn nhỏ", "ex": "Please turn the TV down. I'm studying."}
+      - {"n": 42, "answer": "give back", "vi": "trả lại", "ex": "Can you give me back my pen?"}
+      - {"n": 43, "answer": "check in", "vi": "làm thủ tục (khách sạn, sân bay)", "ex": "We checked in at the hotel at three o'clock."}
+    lines:
+      - {"tom": "Thirty-eight. calm down. calm down. Calm down. It's only a test. Calm down. It's only a test.", "focus": 0}
+      - {"tom": "Thirty-nine. put on weight. put on weight. I've put on weight this year. I've put on weight this year.", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. turn up. turn up. Can you turn up the music? Can you turn up the music?", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. turn down. turn down. Please turn the TV down. I'm studying. Please turn the TV down. I'm studying.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. give back. give back. Can you give me back my pen? Can you give me back my pen?", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. check in. check in. We checked in at the hotel at three o'clock. We checked in at the hotel at three o'clock.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (44–49)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 44, "answer": "What time do you usually wake up?", "vi": "Bạn thường thức dậy lúc mấy giờ?"}
+      - {"n": 45, "answer": "I wake up at six, but I get up at half past six.", "vi": "Em thức lúc sáu giờ nhưng sáu rưỡi mới dậy."}
+      - {"n": 46, "answer": "Do you want to go out this evening?", "vi": "Tối nay chị có muốn đi chơi không?"}
+      - {"n": 47, "answer": "Sorry, I can't. Let's go out on Saturday.", "vi": "Xin lỗi, tôi không đi được. Thứ Bảy đi nhé."}
+      - {"n": 48, "answer": "Shall we go out for a meal?", "vi": "Mình đi ăn ngoài nhé?"}
+      - {"n": 49, "answer": "Good idea. I know a great place near the river.", "vi": "Hay đấy. Em biết một chỗ rất ngon gần sông."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-four. What time do you usually wake up? What time do you usually wake up?", "focus": 0}
+      - {"tom": "Forty-five. I wake up at six, but I get up at half past six. I wake up at six, but I get up at half past six.", "focus": 1, "reveal": [44]}
+      - {"tom": "Forty-six. Do you want to go out this evening? Do you want to go out this evening?", "focus": 2, "reveal": [45]}
+      - {"emma": "Forty-seven. Sorry, I can't. Let's go out on Saturday. Sorry, I can't. Let's go out on Saturday.", "focus": 3, "reveal": [46]}
+      - {"emma": "Forty-eight. Shall we go out for a meal? Shall we go out for a meal?", "focus": 4, "reveal": [47]}
+      - {"tom": "Forty-nine. Good idea. I know a great place near the river. Good idea. I know a great place near the river.", "focus": 5, "reveal": [48]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [49]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (50–55)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 50, "answer": "Can I try this shirt on?", "vi": "Tôi mặc thử áo này được không?"}
+      - {"n": 51, "answer": "Of course. The changing room is over there.", "vi": "Được chứ. Phòng thử đồ ở đằng kia."}
+      - {"n": 52, "answer": "It's dark in here. Could you turn the light on?", "vi": "Ở đây tối quá. Bạn bật đèn lên được không?"}
+      - {"n": 53, "answer": "Sure. Is that better?", "vi": "Được. Thế này ổn hơn chưa?"}
+      - {"n": 54, "answer": "I don't know this word.", "vi": "Em không biết từ này."}
+      - {"n": 55, "answer": "Look it up in the dictionary.", "vi": "Tra từ điển đi."}
+    lines:
+      - {"tom": "Fifty. Can I try this shirt on? Can I try this shirt on?", "focus": 0}
+      - {"emma": "Fifty-one. Of course. The changing room is over there. Of course. The changing room is over there.", "focus": 1, "reveal": [50]}
+      - {"emma": "Fifty-two. It's dark in here. Could you turn the light on? It's dark in here. Could you turn the light on?", "focus": 2, "reveal": [51]}
+      - {"tom": "Fifty-three. Sure. Is that better? Sure. Is that better?", "focus": 3, "reveal": [52]}
+      - {"tom": "Fifty-four. I don't know this word. I don't know this word.", "focus": 4, "reveal": [53]}
+      - {"emma": "Fifty-five. Look it up in the dictionary. Look it up in the dictionary.", "focus": 5, "reveal": [54]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [55]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (56–61)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 56, "answer": "Where did you grow up?", "vi": "Chị lớn lên ở đâu?"}
+      - {"n": 57, "answer": "I grew up in a small town by the sea.", "vi": "Tôi lớn lên ở một thị trấn nhỏ ven biển."}
+      - {"n": 58, "answer": "Do you get on well with your flatmates?", "vi": "Bạn có hợp với bạn cùng nhà không?"}
+      - {"n": 59, "answer": "Yes, we get on really well.", "vi": "Có, bọn em rất hợp nhau."}
+      - {"n": 60, "answer": "Can we carry on tomorrow? I'm tired.", "vi": "Mai làm tiếp được không ạ? Em mệt rồi."}
+      - {"n": 61, "answer": "OK. Go home and lie down.", "vi": "Được. Về nhà nằm nghỉ đi."}
+    lines:
+      - {"tom": "Fifty-six. Where did you grow up? Where did you grow up?", "focus": 0}
+      - {"emma": "Fifty-seven. I grew up in a small town by the sea. I grew up in a small town by the sea.", "focus": 1, "reveal": [56]}
+      - {"emma": "Fifty-eight. Do you get on well with your flatmates? Do you get on well with your flatmates?", "focus": 2, "reveal": [57]}
+      - {"tom": "Fifty-nine. Yes, we get on really well. Yes, we get on really well.", "focus": 3, "reveal": [58]}
+      - {"tom": "Sixty. Can we carry on tomorrow? I'm tired. Can we carry on tomorrow? I'm tired.", "focus": 4, "reveal": [59]}
+      - {"emma": "Sixty-one. OK. Go home and lie down. OK. Go home and lie down.", "focus": 5, "reveal": [60]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [61]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (62–67)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 62, "answer": "When does the plane take off?", "vi": "Máy bay cất cánh lúc mấy giờ?"}
+      - {"n": 63, "answer": "At ten thirty. We need to find out the gate number.", "vi": "Mười giờ rưỡi. Mình cần hỏi số cửa ra máy bay."}
+      - {"n": 64, "answer": "Be careful! Don't fall over.", "vi": "Cẩn thận! Đừng để ngã."}
+      - {"n": 65, "answer": "Thanks. The floor is very wet.", "vi": "Cảm ơn. Sàn ướt quá."}
+      - {"n": 66, "answer": "I've given up sugar in my coffee.", "vi": "Tôi bỏ đường trong cà phê rồi."}
+      - {"n": 67, "answer": "Really? I can't give it up!", "vi": "Thật à? Em không bỏ được!"}
+    lines:
+      - {"emma": "Sixty-two. When does the plane take off? When does the plane take off?", "focus": 0}
+      - {"tom": "Sixty-three. At ten thirty. We need to find out the gate number. At ten thirty. We need to find out the gate number.", "focus": 1, "reveal": [62]}
+      - {"tom": "Sixty-four. Be careful! Don't fall over. Be careful! Don't fall over.", "focus": 2, "reveal": [63]}
+      - {"emma": "Sixty-five. Thanks. The floor is very wet. Thanks. The floor is very wet.", "focus": 3, "reveal": [64]}
+      - {"emma": "Sixty-six. I've given up sugar in my coffee. I've given up sugar in my coffee.", "focus": 4, "reveal": [65]}
+      - {"tom": "Sixty-seven. Really? I can't give it up! Really? I can't give it up!", "focus": 5, "reveal": [66]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [67]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (68–73)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 68, "answer": "Could you turn the music down, please?", "vi": "Bạn vặn nhỏ nhạc được không?"}
+      - {"n": 69, "answer": "Sorry! Is that OK now?", "vi": "Xin lỗi! Giờ được chưa ạ?"}
+      - {"n": 70, "answer": "What time did you get up this morning?", "vi": "Sáng nay chị dậy lúc mấy giờ?"}
+      - {"n": 71, "answer": "Very early. I went swimming before work.", "vi": "Rất sớm. Tôi đi bơi trước khi đi làm."}
+      - {"n": 72, "answer": "Please write down your name and phone number.", "vi": "Vui lòng ghi tên và số điện thoại."}
+      - {"n": 73, "answer": "OK. Can I fill in the form later?", "vi": "Vâng. Em điền đơn sau được không ạ?"}
+    lines:
+      - {"emma": "Sixty-eight. Could you turn the music down, please? Could you turn the music down, please?", "focus": 0}
+      - {"tom": "Sixty-nine. Sorry! Is that OK now? Sorry! Is that OK now?", "focus": 1, "reveal": [68]}
+      - {"tom": "Seventy. What time did you get up this morning? What time did you get up this morning?", "focus": 2, "reveal": [69]}
+      - {"emma": "Seventy-one. Very early. I went swimming before work. Very early. I went swimming before work.", "focus": 3, "reveal": [70]}
+      - {"emma": "Seventy-two. Please write down your name and phone number. Please write down your name and phone number.", "focus": 4, "reveal": [71]}
+      - {"tom": "Seventy-three. OK. Can I fill in the form later? OK. Can I fill in the form later?", "focus": 5, "reveal": [72]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [73]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 74.", "say": "Well done! See you in Unit seventy-four.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 74."}
+
