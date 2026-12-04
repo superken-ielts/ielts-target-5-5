@@ -1,0 +1,279 @@
+# Video nghe – viết (dictation) Unit 72 · Irregular verbs — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U72-irregular-verbs-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U72 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 72 chỉ có ever và give; phần 1 thêm 26 động từ của hai bảng tr. 176–177, mỗi dòng ba dạng (nguyên
+# mẫu, quá khứ, quá khứ phân từ); phần 2 là động từ bất quy tắc thông dụng ngoài bảng. read quá khứ đọc "red" (`s`, `se`).
+id: U72-irregular-verbs-dictation
+activity: U72-words
+title: "Unit 72 · Irregular verbs"
+subtitle: "Dictation · listen and write: irregular verbs"
+title_vi: "Nghe – viết 10 phút: động từ bất quy tắc — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 72"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 72: Irregular verbs. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-two: Irregular verbs. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 72: động từ bất quy tắc. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 29 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 24 useful sentences for conversation.", "say": "There are three parts. First, twenty-nine words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and twenty-four useful sentences for conversation.", "vi": "Ba phần: 29 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 24 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "ever", "vi": "đã bao giờ", "ex": "Have you ever been to London?", "w": ["ever"]}
+      - {"n": 2, "answer": "give, gave, given", "vi": "cho, tặng", "ex": "My grandmother gave me this watch.", "w": ["give"]}
+      - {"n": 3, "answer": "be, was / were, been", "vi": "thì, là, ở", "ex": "I've been to Hanoi three times."}
+      - {"n": 4, "answer": "bring, brought, brought", "vi": "mang đến", "ex": "She brought a cake to the party."}
+      - {"n": 5, "answer": "buy, bought, bought", "vi": "mua", "ex": "I bought a new phone last week."}
+      - {"n": 6, "answer": "do, did, done", "vi": "làm", "ex": "Have you done your homework?"}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. ever. ever. Have you ever been to London? Have you ever been to London?", "focus": 0}
+      - {"emma": "Two. give, gave, given. give, gave, given. My grandmother gave me this watch. My grandmother gave me this watch.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. be, was / were, been. be, was / were, been. I've been to Hanoi three times. I've been to Hanoi three times.", "say": "Three. be, was or were, been. be, was or were, been. I've been to Hanoi three times. I've been to Hanoi three times.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. bring, brought, brought. bring, brought, brought. She brought a cake to the party. She brought a cake to the party.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. buy, bought, bought. buy, bought, bought. I bought a new phone last week. I bought a new phone last week.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. do, did, done. do, did, done. Have you done your homework? Have you done your homework?", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "drive, drove, driven", "vi": "lái xe", "ex": "My father drove me to the airport."}
+      - {"n": 8, "answer": "feel, felt, felt", "vi": "cảm thấy", "ex": "I felt tired after the long journey."}
+      - {"n": 9, "answer": "find, found, found", "vi": "tìm thấy", "ex": "I found my keys under the bed."}
+      - {"n": 10, "answer": "fly, flew, flown", "vi": "bay", "ex": "We flew from London to Paris."}
+      - {"n": 11, "answer": "forget, forgot, forgotten", "vi": "quên", "ex": "I've forgotten his name."}
+      - {"n": 12, "answer": "go, went, gone", "vi": "đi", "ex": "She isn't here. She's gone home."}
+    lines:
+      - {"emma": "Seven. drive, drove, driven. drive, drove, driven. My father drove me to the airport. My father drove me to the airport.", "focus": 0}
+      - {"emma": "Eight. feel, felt, felt. feel, felt, felt. I felt tired after the long journey. I felt tired after the long journey.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. find, found, found. find, found, found. I found my keys under the bed. I found my keys under the bed.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. fly, flew, flown. fly, flew, flown. We flew from London to Paris. We flew from London to Paris.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. forget, forgot, forgotten. forget, forgot, forgotten. I've forgotten his name. I've forgotten his name.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. go, went, gone. go, went, gone. She isn't here. She's gone home. She isn't here. She's gone home.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "grow, grew, grown", "vi": "lớn lên, trồng", "ex": "I grew up in a small town."}
+      - {"n": 14, "answer": "keep, kept, kept", "vi": "giữ", "ex": "I kept all her letters."}
+      - {"n": 15, "answer": "know, knew, known", "vi": "biết", "ex": "I've known her for ten years."}
+      - {"n": 16, "answer": "leave, left, left", "vi": "rời đi", "ex": "He left school when he was sixteen."}
+      - {"n": 17, "answer": "lend, lent, lent", "vi": "cho mượn", "ex": "I lent my bike to a friend."}
+      - {"n": 18, "answer": "read, read, read", "vi": "đọc", "ex": "I read an English newspaper yesterday."}
+    lines:
+      - {"emma": "Thirteen. grow, grew, grown. grow, grew, grown. I grew up in a small town. I grew up in a small town.", "focus": 0}
+      - {"emma": "Fourteen. keep, kept, kept. keep, kept, kept. I kept all her letters. I kept all her letters.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. know, knew, known. know, knew, known. I've known her for ten years. I've known her for ten years.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. leave, left, left. leave, left, left. He left school when he was sixteen. He left school when he was sixteen.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. lend, lent, lent. lend, lent, lent. I lent my bike to a friend. I lent my bike to a friend.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. read, read, read. read, read, read. I read an English newspaper yesterday. I read an English newspaper yesterday.", "say": "Eighteen. reed, red, red. reed, red, red. I red an English newspaper yesterday. I red an English newspaper yesterday.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "see, saw, seen", "vi": "nhìn thấy", "ex": "Have you seen my phone?"}
+      - {"n": 20, "answer": "send, sent, sent", "vi": "gửi", "ex": "I sent you an email this morning."}
+      - {"n": 21, "answer": "sleep, slept, slept", "vi": "ngủ", "ex": "I slept for ten hours last night."}
+      - {"n": 22, "answer": "speak, spoke, spoken", "vi": "nói", "ex": "Have you ever spoken to a famous person?"}
+      - {"n": 23, "answer": "spend, spent, spent", "vi": "tiêu, dành (thời gian)", "ex": "I spent all my money on books."}
+      - {"n": 24, "answer": "swim, swam, swum", "vi": "bơi", "ex": "We swam across the river."}
+    lines:
+      - {"emma": "Nineteen. see, saw, seen. see, saw, seen. Have you seen my phone? Have you seen my phone?", "focus": 0}
+      - {"emma": "Twenty. send, sent, sent. send, sent, sent. I sent you an email this morning. I sent you an email this morning.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. sleep, slept, slept. sleep, slept, slept. I slept for ten hours last night. I slept for ten hours last night.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. speak, spoke, spoken. speak, spoke, spoken. Have you ever spoken to a famous person? Have you ever spoken to a famous person?", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. spend, spent, spent. spend, spent, spent. I spent all my money on books. I spent all my money on books.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. swim, swam, swum. swim, swam, swum. We swam across the river. We swam across the river.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–29)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "take, took, taken", "vi": "lấy, đi (xe)", "ex": "We took a taxi to the station."}
+      - {"n": 26, "answer": "teach, taught, taught", "vi": "dạy", "ex": "My grandfather taught maths for forty years."}
+      - {"n": 27, "answer": "think, thought, thought", "vi": "nghĩ", "ex": "I thought the film was boring."}
+      - {"n": 28, "answer": "win, won, won", "vi": "thắng", "ex": "Our team won the game on Saturday."}
+      - {"n": 29, "answer": "write, wrote, written", "vi": "viết", "ex": "Have you ever written a letter in English?"}
+    lines:
+      - {"emma": "Twenty-five. take, took, taken. take, took, taken. We took a taxi to the station. We took a taxi to the station.", "focus": 0}
+      - {"emma": "Twenty-six. teach, taught, taught. teach, taught, taught. My grandfather taught maths for forty years. My grandfather taught maths for forty years.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. think, thought, thought. think, thought, thought. I thought the film was boring. I thought the film was boring.", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. win, won, won. win, won, won. Our team won the game on Saturday. Our team won the game on Saturday.", "focus": 3, "reveal": [27]}
+      - {"emma": "Twenty-nine. write, wrote, written. write, wrote, written. Have you ever written a letter in English? Have you ever written a letter in English?", "focus": 4, "reveal": [28]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 4, "reveal": [29]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (30–35)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 30, "answer": "eat, ate, eaten", "vi": "ăn", "ex": "Have you eaten breakfast?"}
+      - {"n": 31, "answer": "drink, drank, drunk", "vi": "uống", "ex": "I drank three cups of coffee today."}
+      - {"n": 32, "answer": "make, made, made", "vi": "làm, nấu", "ex": "She made a cake for my birthday."}
+      - {"n": 33, "answer": "come, came, come", "vi": "đến", "ex": "He came to the party very late."}
+      - {"n": 34, "answer": "get, got, got", "vi": "nhận được", "ex": "I got a letter from my sister."}
+      - {"n": 35, "answer": "meet, met, met", "vi": "gặp", "ex": "I met my best friend at school."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty. eat, ate, eaten. eat, ate, eaten. Have you eaten breakfast? Have you eaten breakfast?", "focus": 0}
+      - {"tom": "Thirty-one. drink, drank, drunk. drink, drank, drunk. I drank three cups of coffee today. I drank three cups of coffee today.", "focus": 1, "reveal": [30]}
+      - {"tom": "Thirty-two. make, made, made. make, made, made. She made a cake for my birthday. She made a cake for my birthday.", "focus": 2, "reveal": [31]}
+      - {"tom": "Thirty-three. come, came, come. come, came, come. He came to the party very late. He came to the party very late.", "focus": 3, "reveal": [32]}
+      - {"tom": "Thirty-four. get, got, got. get, got, got. I got a letter from my sister. I got a letter from my sister.", "focus": 4, "reveal": [33]}
+      - {"tom": "Thirty-five. meet, met, met. meet, met, met. I met my best friend at school. I met my best friend at school.", "focus": 5, "reveal": [34]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [35]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (36–41)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 36, "answer": "pay, paid, paid", "vi": "trả tiền", "ex": "I paid for the tickets."}
+      - {"n": 37, "answer": "say, said, said", "vi": "nói", "ex": "She said goodbye and left."}
+      - {"n": 38, "answer": "tell, told, told", "vi": "kể, bảo", "ex": "He told me a funny story."}
+      - {"n": 39, "answer": "wear, wore, worn", "vi": "mặc, đội", "ex": "She wore a beautiful dress to the wedding."}
+      - {"n": 40, "answer": "break, broke, broken", "vi": "làm vỡ", "ex": "I've broken my glasses."}
+      - {"n": 41, "answer": "lose, lost, lost", "vi": "đánh mất", "ex": "I lost my wallet on the bus."}
+    lines:
+      - {"tom": "Thirty-six. pay, paid, paid. pay, paid, paid. I paid for the tickets. I paid for the tickets.", "focus": 0}
+      - {"tom": "Thirty-seven. say, said, said. say, said, said. She said goodbye and left. She said goodbye and left.", "focus": 1, "reveal": [36]}
+      - {"tom": "Thirty-eight. tell, told, told. tell, told, told. He told me a funny story. He told me a funny story.", "focus": 2, "reveal": [37]}
+      - {"tom": "Thirty-nine. wear, wore, worn. wear, wore, worn. She wore a beautiful dress to the wedding. She wore a beautiful dress to the wedding.", "focus": 3, "reveal": [38]}
+      - {"tom": "Forty. break, broke, broken. break, broke, broken. I've broken my glasses. I've broken my glasses.", "focus": 4, "reveal": [39]}
+      - {"tom": "Forty-one. lose, lost, lost. lose, lost, lost. I lost my wallet on the bus. I lost my wallet on the bus.", "focus": 5, "reveal": [40]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [41]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (42–47)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 42, "answer": "sell, sold, sold", "vi": "bán", "ex": "They sold their old car."}
+      - {"n": 43, "answer": "begin, began, begun", "vi": "bắt đầu", "ex": "The film began at eight o'clock."}
+      - {"n": 44, "answer": "fall, fell, fallen", "vi": "ngã, rơi", "ex": "He fell off his bike and hurt his arm."}
+      - {"n": 45, "answer": "catch, caught, caught", "vi": "bắt (xe), bắt được", "ex": "I caught the last bus home."}
+      - {"n": 46, "answer": "hear, heard, heard", "vi": "nghe thấy", "ex": "I heard a strange noise last night."}
+      - {"n": 47, "answer": "understand, understood, understood", "vi": "hiểu", "ex": "I didn't understand the question."}
+    lines:
+      - {"tom": "Forty-two. sell, sold, sold. sell, sold, sold. They sold their old car. They sold their old car.", "focus": 0}
+      - {"tom": "Forty-three. begin, began, begun. begin, began, begun. The film began at eight o'clock. The film began at eight o'clock.", "focus": 1, "reveal": [42]}
+      - {"tom": "Forty-four. fall, fell, fallen. fall, fell, fallen. He fell off his bike and hurt his arm. He fell off his bike and hurt his arm.", "focus": 2, "reveal": [43]}
+      - {"tom": "Forty-five. catch, caught, caught. catch, caught, caught. I caught the last bus home. I caught the last bus home.", "focus": 3, "reveal": [44]}
+      - {"tom": "Forty-six. hear, heard, heard. hear, heard, heard. I heard a strange noise last night. I heard a strange noise last night.", "focus": 4, "reveal": [45]}
+      - {"tom": "Forty-seven. understand, understood, understood. understand, understood, understood. I didn't understand the question. I didn't understand the question.", "focus": 5, "reveal": [46]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [47]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (48–53)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 48, "answer": "Have you ever been to Hanoi?", "vi": "Bạn đã bao giờ đến Hà Nội chưa?"}
+      - {"n": 49, "answer": "Yes, I have. I visited my sister there last year.", "vi": "Rồi. Năm ngoái mình thăm chị gái ở đó."}
+      - {"n": 50, "answer": "What did you do at the weekend?", "vi": "Cuối tuần chị làm gì?"}
+      - {"n": 51, "answer": "I went swimming, and then I read a book.", "vi": "Tôi đi bơi, rồi đọc sách."}
+      - {"n": 52, "answer": "Have you seen my keys?", "vi": "Chị có thấy chìa khóa của em không?"}
+      - {"n": 53, "answer": "Yes, you left them on the table.", "vi": "Có, em để trên bàn đấy."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-eight. Have you ever been to Hanoi? Have you ever been to Hanoi?", "focus": 0}
+      - {"tom": "Forty-nine. Yes, I have. I visited my sister there last year. Yes, I have. I visited my sister there last year.", "focus": 1, "reveal": [48]}
+      - {"tom": "Fifty. What did you do at the weekend? What did you do at the weekend?", "focus": 2, "reveal": [49]}
+      - {"emma": "Fifty-one. I went swimming, and then I read a book. I went swimming, and then I read a book.", "say": "Fifty-one. I went swimming, and then I red a book. I went swimming, and then I red a book.", "focus": 3, "reveal": [50]}
+      - {"tom": "Fifty-two. Have you seen my keys? Have you seen my keys?", "focus": 4, "reveal": [51]}
+      - {"emma": "Fifty-three. Yes, you left them on the table. Yes, you left them on the table.", "focus": 5, "reveal": [52]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [53]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (54–59)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 54, "answer": "Did you sleep well?", "vi": "Bạn ngủ ngon không?"}
+      - {"n": 55, "answer": "Not really. I only slept five hours.", "vi": "Không hẳn. Mình chỉ ngủ năm tiếng."}
+      - {"n": 56, "answer": "Where did you buy that bag?", "vi": "Chị mua cái túi đó ở đâu?"}
+      - {"n": 57, "answer": "I bought it at the market. It only cost ten dollars.", "vi": "Tôi mua ở chợ. Chỉ có mười đô."}
+      - {"n": 58, "answer": "I've forgotten my password again!", "vi": "Em lại quên mật khẩu rồi!"}
+      - {"n": 59, "answer": "Don't worry. I've done that too.", "vi": "Đừng lo. Tôi cũng từng bị vậy."}
+    lines:
+      - {"emma": "Fifty-four. Did you sleep well? Did you sleep well?", "focus": 0}
+      - {"tom": "Fifty-five. Not really. I only slept five hours. Not really. I only slept five hours.", "focus": 1, "reveal": [54]}
+      - {"tom": "Fifty-six. Where did you buy that bag? Where did you buy that bag?", "focus": 2, "reveal": [55]}
+      - {"emma": "Fifty-seven. I bought it at the market. It only cost ten dollars. I bought it at the market. It only cost ten dollars.", "focus": 3, "reveal": [56]}
+      - {"tom": "Fifty-eight. I've forgotten my password again! I've forgotten my password again!", "focus": 4, "reveal": [57]}
+      - {"emma": "Fifty-nine. Don't worry. I've done that too. Don't worry. I've done that too.", "focus": 5, "reveal": [58]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [59]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (60–65)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 60, "answer": "Have you ever eaten durian?", "vi": "Chị ăn sầu riêng bao giờ chưa?"}
+      - {"n": 61, "answer": "Yes, once. I didn't like it!", "vi": "Rồi, một lần. Tôi không thích!"}
+      - {"n": 62, "answer": "When did you start learning English?", "vi": "Bạn bắt đầu học tiếng Anh khi nào?"}
+      - {"n": 63, "answer": "I began when I was ten.", "vi": "Em bắt đầu từ năm mười tuổi."}
+      - {"n": 64, "answer": "Who taught you to swim?", "vi": "Ai dạy chị bơi?"}
+      - {"n": 65, "answer": "My father taught me when I was six.", "vi": "Bố tôi dạy khi tôi sáu tuổi."}
+    lines:
+      - {"tom": "Sixty. Have you ever eaten durian? Have you ever eaten durian?", "focus": 0}
+      - {"emma": "Sixty-one. Yes, once. I didn't like it! Yes, once. I didn't like it!", "focus": 1, "reveal": [60]}
+      - {"emma": "Sixty-two. When did you start learning English? When did you start learning English?", "focus": 2, "reveal": [61]}
+      - {"tom": "Sixty-three. I began when I was ten. I began when I was ten.", "focus": 3, "reveal": [62]}
+      - {"tom": "Sixty-four. Who taught you to swim? Who taught you to swim?", "focus": 4, "reveal": [63]}
+      - {"emma": "Sixty-five. My father taught me when I was six. My father taught me when I was six.", "focus": 5, "reveal": [64]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [65]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (66–71)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 66, "answer": "I sent you a message. Did you get it?", "vi": "Em đã nhắn tin cho chị. Chị nhận được chưa?"}
+      - {"n": 67, "answer": "Yes, I got it. Thanks.", "vi": "Rồi, tôi nhận được rồi. Cảm ơn."}
+      - {"n": 68, "answer": "Have you finished the book?", "vi": "Bạn đọc xong cuốn sách chưa?"}
+      - {"n": 69, "answer": "Yes, I've read it twice.", "vi": "Rồi, em đọc hai lần rồi."}
+      - {"n": 70, "answer": "Did you have a good holiday?", "vi": "Kỳ nghỉ của chị vui không?"}
+      - {"n": 71, "answer": "Yes, it was wonderful. We swam every day.", "vi": "Vui lắm. Ngày nào chúng tôi cũng bơi."}
+    lines:
+      - {"tom": "Sixty-six. I sent you a message. Did you get it? I sent you a message. Did you get it?", "focus": 0}
+      - {"emma": "Sixty-seven. Yes, I got it. Thanks. Yes, I got it. Thanks.", "focus": 1, "reveal": [66]}
+      - {"emma": "Sixty-eight. Have you finished the book? Have you finished the book?", "focus": 2, "reveal": [67]}
+      - {"tom": "Sixty-nine. Yes, I've read it twice. Yes, I've read it twice.", "say": "Sixty-nine. Yes, I've red it twice. Yes, I've red it twice.", "focus": 3, "reveal": [68]}
+      - {"tom": "Seventy. Did you have a good holiday? Did you have a good holiday?", "focus": 4, "reveal": [69]}
+      - {"emma": "Seventy-one. Yes, it was wonderful. We swam every day. Yes, it was wonderful. We swam every day.", "focus": 5, "reveal": [70]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [71]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 73.", "say": "Well done! See you in Unit seventy-three.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 73."}
+

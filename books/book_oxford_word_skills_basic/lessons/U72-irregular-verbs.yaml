@@ -1,0 +1,497 @@
+# Video Oxford Word Skills Basic · Unit 72 — I can use irregular verbs (sách in tr. 176–177, Answer key tr. 222).
+# UNIT KHÓ (đợt 49): 35 động từ bất quy tắc với quá khứ (bảng A) và quá khứ phân từ (bảng B), chín bài, ever trong câu hỏi thì
+# hiện tại hoàn thành (Spotlight) — người học phải thuộc ba dạng. Thêm nhóm dễ nhớ (put – put – put, swim – swam – swum, -ought…),
+# Nghe và viết (đánh vần brought, taught, written), Nói 1 (bài 8 ABOUT YOU: Tom và Emma trả lời), Nói 2, ÔN TẬP (lỗi hay gặp: buyed,
+# has went, Yes, I ever have…) và LUYỆN NÓI CHUNG (Part 2 "a journey you remember well": bài mẫu của Tom và Emma, rồi đến lượt bạn).
+# Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–9 theo Answer key tr. 222 (bài 4 và 9 "Test yourself": đọc thử 10 và 8 động từ của bảng; bài 3 có câu hai chỗ
+# trống — màn hình ghi chữ đầu như sách, đáp án ghi cả hai từ).
+# Hình trong sách: bảng A và bảng B (khung theo cột), chuỗi chữ của bài 2 (khung theo từ), khung động từ của bài 5 (khung theo từ, nhãn
+# là đáp án), Spotlight ever — đo bằng máy.
+# Cách đọc: Kokoro đọc read là /riːd/ cả khi là quá khứ / phân từ → `say` ghi "red" (hiện tại để nguyên).
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): em trai Tom là Bao (15 tuổi); Tom làm thêm ở quán cà phê; Emma bơi, đi bộ
+# đường dài, nói tiếng Pháp. Mới: Tom từng dạy toán cho Bao, từng gửi nhầm bài tập cho chủ quán cà phê, chưa đi châu Âu nhưng đã bơi ở
+# biển Vũng Tàu; hai năm trước bố lái xe đưa Tom từ Đà Lạt xuống TP. Hồ Chí Minh nhập học (khoảng bảy tiếng). Emma từng lái chiếc xe cũ
+# của bố ở Anh, trúng năm mươi bảng trong một cuộc thi ở trường, ngủ trên tàu ở vịnh Hạ Long năm ngoái, bơi ở Địa Trung Hải hồi sinh
+# viên ở Pháp, từng nói chuyện với một cầu thủ nổi tiếng ở sân bay London; năm ngoái đi Sa Pa với hai người bạn (bay ra Hà Nội, tàu đêm,
+# đi bộ hai ngày, ngủ nhà một gia đình người địa phương).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U72-irregular-verbs.yaml
+id: U72-irregular-verbs
+activity: U72-words
+title: "Unit 72 · Irregular verbs"
+subtitle: "I can use irregular verbs"
+title_vi: "Động từ bất quy tắc: quá khứ (bring → brought) · quá khứ phân từ (write → written) · Have you ever …?"
+tag: "LANGUAGE · UNIT 72"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 72: irregular verbs. Today: thirty-five common verbs, with their past tense and their past participle."
+        say: "Welcome to Unit seventy-two: irregular verbs. Today: thirty-five common verbs, with their past tense and their past participle."
+        vi: "Unit 72: 35 động từ bất quy tắc — quá khứ và quá khứ phân từ."
+      - tom: "In the IELTS speaking test, you often talk about the past, so you need these verbs every day. No countdown: pause the video whenever you want to answer."
+        say: "In the eye-elts speaking test, you often talk about the past, so you need these verbs every day. No countdown: pause the video whenever you want to answer."
+        vi: "Bài nói IELTS hay hỏi chuyện đã qua; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "A: thì quá khứ"
+    heading: "A · Past tenses"
+    heading_vi: "tr. 176 — động từ bất quy tắc thông dụng và dạng quá khứ (danh sách đầy đủ hơn ở tr. 202)"
+    image: {pdf: course-book, page: 177, clip: [24, 95, 486, 223]}
+    items:
+      - {box: [29.5, 115.2, 121, 219]}
+      - {box: [121.5, 115.2, 205.3, 219]}
+      - {box: [205.8, 115.2, 286, 219]}
+      - {box: [286.6, 115.2, 371.6, 219]}
+      - {box: [372, 115.2, 480.8, 219]}
+    lines:
+      - {emma: "Look at page one hundred and seventy-six. Here are some common irregular verbs with their past tense. Listen and repeat. Be: was or were. Bring: brought. Buy: bought. Cost: cost. Do: did. Drive: drove. Feel: felt.", focus: 0, vi: "Nghe và nhắc lại: nguyên mẫu, quá khứ."}
+      - {tom: "Find: found. Fly: flew. Forget: forgot. Give: gave. Go: went. Grow: grew. Hold: held.", focus: 1}
+      - {emma: "Keep: kept. Know: knew. Leave: left. Lend: lent. Put: put. Read: read. Ring: rang.", say: "Keep: kept. Know: knew. Leave: left. Lend: lent. Put: put. Reed: red. Ring: rang.", focus: 2, vi: "read /riːd/ → read /red/: viết giống, đọc khác"}
+      - {tom: "Run: ran. See: saw. Send: sent. Sit: sat. Sleep: slept. Speak: spoke. Spend: spent.", focus: 3}
+      - {emma: "Stand: stood. Swim: swam. Take: took. Teach: taught. Think: thought. Win: won. Write: wrote.", focus: 4}
+
+  - kind: blanks
+    chapter: "Bài 1: nhóm động từ"
+    heading: "Exercise 1 · Circle the right answers"
+    heading_vi: "Ví dụ: ba động từ đổi 'i' thành 'a' ở quá khứ: sit, ring, swim (không phải bring) — Answer key tr. 222"
+    items:
+      - {n: 1, q: "Same form in the infinitive and the past tense: put · cost · read · run  →  ___", answer: "put, cost, read"}
+      - {n: 2, q: "Change from 'i' to 'o': write · drive · give · win  →  ___", answer: "write, drive, win"}
+      - {n: 3, q: "Change the final 'd' to 't': spend · stand · send · lend  →  ___", answer: "spend, send, lend"}
+      - {n: 4, q: "Change from 'o' to 'e': know · hold · cost · grow  →  ___", answer: "know, hold, grow"}
+      - {n: 5, q: "Past tense with '-ought': teach · buy · bring · think  →  ___", answer: "buy, bring, think"}
+    lines:
+      - emma: "Exercise 1. Circle the right answers. The example is: three verbs which change from i to a in the past tense: sit, sat. Ring, rang. Swim, swam. Not bring. Pause the video and try."
+        say: "Exercise one. Circle the right answers. The example is: three verbs which change from eye to eigh in the past tense: sit, sat. Ring, rang. Swim, swam. Not bring. Pause the video and try."
+        vi: "Bài 1: khoanh ba động từ đúng mỗi nhóm."
+      - {tom: "One. Put, cost and read: put, put. Cost, cost. Read, read. Not run: run, ran.", say: "One. Put, cost and reed: put, put. Cost, cost. Reed, red. Not run: run, ran.", reveal: [1], focus: 0}
+      - {tom: "Two. Write, drive and win: wrote, drove, won. Not give: gave.", reveal: [2], focus: 1}
+      - {tom: "Three. Spend, send and lend: spent, sent, lent. Not stand: stood.", reveal: [3], focus: 2}
+      - {tom: "Four. Know, hold and grow: knew, held, grew. Not cost.", reveal: [4], focus: 3}
+      - {tom: "Five. Buy, bring and think: bought, brought, thought. Teach is taught, with A, U, G, H, T.", say: "Five. Buy, bring and think: bought, brought, thought. Teach is taught, with eigh, you, gee, aitch, tee.", reveal: [5], focus: 4}
+
+  - kind: figure
+    chapter: "Bài 2: tìm động từ"
+    heading: "Exercise 2 · Find eight more past tense verbs"
+    heading_vi: "Ví dụ: flew (fly) — tìm tám động từ quá khứ nữa trong chuỗi chữ (Answer key tr. 222)"
+    image: {pdf: course-book, page: 177, clip: [44.5, 422, 372, 470]}
+    items:
+      - {box: [109.2, 446.5, 130.4, 462.8], label: "left"}
+      - {box: [127.0, 444.5, 162.0, 463.0], label: "spoke"}
+      - {box: [174.2, 443.5, 202.0, 459.8], label: "kept"}
+      - {box: [218.8, 451.0, 244.6, 464.8], label: "won"}
+      - {box: [242.6, 452.2, 262.4, 466.5], label: "did"}
+      - {box: [265.6, 450.6, 301.0, 466.8], label: "found"}
+      - {box: [303.2, 446.8, 326.4, 463.0], label: "felt"}
+      - {box: [329.8, 447.5, 349.0, 460.0], label: "sat"}
+    lines:
+      - emma: "Exercise 2. Find eight more past tense verbs. The example is flew, from fly. Pause the video and try."
+        say: "Exercise two. Find eight more past tense verbs. The example is flew, from fly. Pause the video and try."
+        vi: "Bài 2: tìm tám động từ quá khứ."
+      - {tom: "Left, from leave.", focus: 0}
+      - {tom: "Spoke, from speak.", focus: 1}
+      - {tom: "Kept, from keep.", focus: 2}
+      - {tom: "Won, from win.", focus: 3}
+      - {tom: "Did, from do.", focus: 4}
+      - {tom: "Found, from find.", focus: 5}
+      - {tom: "Felt, from feel.", focus: 6}
+      - {tom: "And sat, from sit.", focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 3: hoàn thành câu"
+    heading: "Exercise 3 · Complete the sentences using the correct verb in the past tense"
+    heading_vi: "Ví dụ: This coat cost more than €500. — chữ đầu cho sẵn như sách (Answer key tr. 222)"
+    items:
+      - {n: 1, q: "I w… so tired, I s… for ten hours.  →  ___", answer: "was, slept"}
+      - {n: 2, q: "We s… across the river.  →  ___", answer: "swam"}
+      - {n: 3, q: "I r… her on my mobile.  →  ___", answer: "rang"}
+      - {n: 4, q: "He w… the email but f… to send it.  →  ___", answer: "wrote, forgot"}
+      - {n: 5, q: "They s… the film last night.  →  ___", answer: "saw"}
+      - {n: 6, q: "She b… a new car yesterday.  →  ___", answer: "bought"}
+      - {n: 7, q: "They s… up when he came in.  →  ___", answer: "stood"}
+      - {n: 8, q: "We t… a taxi, then w… to the cinema.  →  ___", answer: "took, went"}
+    lines:
+      - emma: "Exercise 3. Complete the sentences using the correct verb in the past tense. The first letter is there to help you. The example is: this coat cost more than five hundred euros. Pause the video and try."
+        say: "Exercise three. Complete the sentences using the correct verb in the past tense. The first letter is there to help you. The example is: this coat cost more than five hundred euros. Pause the video and try."
+        vi: "Bài 3: điền động từ ở quá khứ (chữ đầu cho sẵn)."
+      - {tom: "One. I was so tired, I slept for ten hours. Two. We swam across the river.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. I rang her on my mobile. Four. He wrote the email, but forgot to send it.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. They saw the film last night. Six. She bought a new car yesterday.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven. They stood up when he came in. Eight. We took a taxi, then went to the cinema.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 4: tự kiểm tra"
+    heading: "Exercise 4 · Test yourself: what are the past tense forms?"
+    heading_vi: "Che cột quá khứ ở bảng A, nhìn nguyên mẫu và nói dạng quá khứ — tạm dừng video, nói to rồi kiểm tra"
+    items:
+      - {n: 1, q: "think  →  ___", answer: "thought"}
+      - {n: 2, q: "teach  →  ___", answer: "taught"}
+      - {n: 3, q: "fly  →  ___", answer: "flew"}
+      - {n: 4, q: "know  →  ___", answer: "knew"}
+      - {n: 5, q: "leave  →  ___", answer: "left"}
+      - {n: 6, q: "hold  →  ___", answer: "held"}
+      - {n: 7, q: "see  →  ___", answer: "saw"}
+      - {n: 8, q: "sit  →  ___", answer: "sat"}
+      - {n: 9, q: "write  →  ___", answer: "wrote"}
+      - {n: 10, q: "be  →  ___", answer: "was / were"}
+    lines:
+      - emma: "Exercise 4. Test yourself. Cover the past tense forms, and look at the infinitives. What are the past tense forms? Pause the video and say them."
+        say: "Exercise four. Test yourself. Cover the past tense forms, and look at the infinitives. What are the past tense forms? Pause the video and say them."
+        vi: "Bài 4: tự kiểm tra — nói dạng quá khứ."
+      - {tom: "Think, thought. Teach, taught. Fly, flew.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Know, knew. Leave, left. Hold, held.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "See, saw. Sit, sat. Write, wrote. And be: was or were.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: figure
+    chapter: "B: quá khứ phân từ"
+    heading: "B · Past participles"
+    heading_vi: "tr. 177 — cùng các động từ ở bảng A, với dạng quá khứ phân từ (dùng sau have / has)"
+    image: {pdf: course-book, page: 178, clip: [21, 50, 484, 187]}
+    items:
+      - {box: [26.5, 83.8, 115.6, 182.6]}
+      - {box: [116, 83.8, 209, 182.6]}
+      - {box: [209.5, 83.8, 289.6, 182.6]}
+      - {box: [290, 83.8, 375.3, 182.6]}
+      - {box: [375.7, 83.8, 478.8, 182.6]}
+    lines:
+      - {emma: "Part B: past participles. We use them after have and has: I've seen it. Listen and repeat all three forms. Be, was, been. Bring, brought, brought. Buy, bought, bought. Cost, cost, cost. Do, did, done. Drive, drove, driven. Feel, felt, felt.", focus: 0, vi: "Quá khứ phân từ: dùng sau have / has."}
+      - {tom: "Find, found, found. Fly, flew, flown. Forget, forgot, forgotten. Give, gave, given. Go, went, gone. Grow, grew, grown. Hold, held, held.", focus: 1}
+      - {emma: "Keep, kept, kept. Know, knew, known. Leave, left, left. Lend, lent, lent. Put, put, put. Read, read, read. Ring, rang, rung.", say: "Keep, kept, kept. Know, knew, known. Leave, left, left. Lend, lent, lent. Put, put, put. Reed, red, red. Ring, rang, rung.", focus: 2}
+      - {tom: "Run, ran, run. See, saw, seen. Send, sent, sent. Sit, sat, sat. Sleep, slept, slept. Speak, spoke, spoken. Spend, spent, spent.", focus: 3}
+      - {emma: "Stand, stood, stood. Swim, swam, swum. Take, took, taken. Teach, taught, taught. Think, thought, thought. Win, won, won. Write, wrote, written.", focus: 4}
+
+  - kind: figure
+    chapter: "Bài 5: quá khứ = phân từ"
+    heading: "Exercise 5 · Same form in the past tense and past participle"
+    heading_vi: "Ví dụ: find, found, found (giống) · drive, drove, driven (khác) — tìm mười một động từ nữa (Answer key tr. 222)"
+    image: {pdf: course-book, page: 178, clip: [40, 187, 484, 266.5]}
+    items:
+      - {box: [134.6, 233.5, 158.9, 247.3], label: "brought · brought"}
+      - {box: [217.4, 233.5, 240.2, 247.6], label: "kept · kept"}
+      - {box: [296.6, 233.5, 313.7, 248.0], label: "put · put"}
+      - {box: [363.9, 233.5, 382.1, 246.8], label: "felt · felt"}
+      - {box: [403.5, 233.5, 424.5, 247.1], label: "held · held"}
+      - {box: [50.4, 246.4, 78.6, 259.7], label: "spent · spent"}
+      - {box: [89.6, 246.4, 113.5, 258.0], label: "left · left"}
+      - {box: [178.2, 247.0, 198.5, 258.3], label: "cost · cost"}
+      - {box: [257.7, 247.7, 282.7, 259.0], label: "thought · thought"}
+      - {box: [363.9, 248.4, 388.9, 261.5], label: "slept · slept"}
+      - {box: [402.8, 248.4, 443.3, 261.9], label: "stood up · stood up"}
+    lines:
+      - emma: "Exercise 5. Eleven more of these verbs have the same form in the past tense and the past participle. For example: find, found, found. But drive, drove, driven: different. Pause the video and find them."
+        say: "Exercise five. Eleven more of these verbs have the same form in the past tense and the past participle. For example: find, found, found. But drive, drove, driven: different. Pause the video and find them."
+        vi: "Bài 5: tìm 11 động từ có quá khứ và phân từ giống nhau."
+      - {tom: "Bring: brought, brought.", focus: 0}
+      - {tom: "Keep: kept, kept.", focus: 1}
+      - {tom: "Put: put, put.", focus: 2}
+      - {tom: "Feel: felt, felt.", focus: 3}
+      - {tom: "Hold: held, held.", focus: 4}
+      - {tom: "Spend: spent, spent.", focus: 5}
+      - {tom: "Leave: left, left.", focus: 6}
+      - {tom: "Cost: cost, cost.", focus: 7}
+      - {tom: "Think: thought, thought.", focus: 8}
+      - {tom: "Sleep: slept, slept.", focus: 9}
+      - {tom: "And stand up: stood up, stood up.", focus: 10}
+      - {emma: "The others are different. Know, knew, known. Do, did, done. Go, went, gone. Write, wrote, written."}
+
+  - kind: blanks
+    chapter: "Bài 6: phân từ đuôi -n"
+    heading: "Exercise 6 · Write the past participle. What is similar about them?"
+    heading_vi: "Ví dụ: fly → flown (Answer key tr. 222)"
+    items:
+      - {n: 1, q: "forget  →  ___", answer: "forgotten"}
+      - {n: 2, q: "give  →  ___", answer: "given"}
+      - {n: 3, q: "see  →  ___", answer: "seen"}
+      - {n: 4, q: "take  →  ___", answer: "taken"}
+      - {n: 5, q: "write  →  ___", answer: "written"}
+      - {n: 6, q: "know  →  ___", answer: "known"}
+      - {n: 7, q: "speak  →  ___", answer: "spoken"}
+      - {n: 8, q: "drive  →  ___", answer: "driven"}
+      - {n: 9, q: "grow  →  ___", answer: "grown"}
+    lines:
+      - emma: "Exercise 6. Write the past participle of the verbs. What is similar about them? The example is: fly, flown. Pause the video and try."
+        say: "Exercise six. Write the past participle of the verbs. What is similar about them? The example is: fly, flown. Pause the video and try."
+        vi: "Bài 6: viết quá khứ phân từ; chúng giống nhau ở điểm nào?"
+      - {tom: "One. Forgotten, with double T. Two. Given. Three. Seen.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. Taken. Five. Written, also with double T. Six. Known.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven. Spoken. Eight. Driven. Nine. Grown. They all end in N, or E N.", say: "Seven. Spoken. Eight. Driven. Nine. Grown. They all end in en, or ee en.", reveal: [7, 8, 9], focus: 8}
+
+  - kind: blanks
+    chapter: "Bài 7: Have you ever …?"
+    heading: "Exercise 7 · Complete the questions with a past participle"
+    heading_vi: "Từ trong khung: teach · read · swim · sleep · speak · send · drive · lend · win — Ví dụ: Have you ever lent someone a lot of money?"
+    items:
+      - {n: 1, q: "Have you ever ___ an English newspaper?", answer: "read"}
+      - {n: 2, q: "Have you ever ___ a Porsche?", answer: "driven"}
+      - {n: 3, q: "Have you ever ___ a lesson?", answer: "taught"}
+      - {n: 4, q: "Have you ever ___ any money?", answer: "won"}
+      - {n: 5, q: "Have you ever ___ an email to the wrong person?", answer: "sent"}
+      - {n: 6, q: "Have you ever ___ on a boat?", answer: "slept"}
+      - {n: 7, q: "Have you ever ___ in the Mediterranean Sea?", answer: "swum"}
+      - {n: 8, q: "Have you ever ___ to a famous person?", answer: "spoken"}
+    lines:
+      - emma: "Exercise 7. Complete the questions with a past participle of a verb from the box. The example is: have you ever lent someone a lot of money? Pause the video and try."
+        say: "Exercise seven. Complete the questions with a past participle of a verb from the box. The example is: have you ever lent someone a lot of money? Pause the video and try."
+        vi: "Bài 7: hoàn thành câu hỏi Have you ever …?"
+      - {tom: "One. Have you ever read an English newspaper? Two. Have you ever driven a Porsche?", say: "One. Have you ever red an English newspaper? Two. Have you ever driven a Porsche?", reveal: [1, 2], focus: 1}
+      - {tom: "Three. Have you ever taught a lesson? Four. Have you ever won any money?", reveal: [3, 4], focus: 3}
+      - {tom: "Five. Have you ever sent an email to the wrong person? Six. Have you ever slept on a boat?", reveal: [5, 6], focus: 5}
+      - {tom: "Seven. Have you ever swum in the Mediterranean Sea? Eight. Have you ever spoken to a famous person?", reveal: [7, 8], focus: 7}
+
+  - kind: figure
+    chapter: "Spotlight: ever"
+    heading: "Spotlight · ever"
+    heading_vi: "tr. 177 — ever = bất cứ lúc nào trước đây, dùng trong câu hỏi thì hiện tại hoàn thành; trả lời không có ever"
+    image: {pdf: course-book, page: 178, clip: [304, 468, 481, 576]}
+    items:
+      - {box: [311.5, 496.8, 475.5, 522.2]}
+      - {box: [311.5, 521.6, 475.5, 543.6]}
+      - {box: [311.5, 545.2, 475.5, 568.4]}
+    lines:
+      - {emma: "Look at the spotlight. We often use ever, which means at any time before now, in questions in the present perfect.", say: "Look at the spotlight. We often yooz ever, which means at any time before now, in questions in the present perfect.", focus: 0, vi: "ever: đã bao giờ"}
+      - {tom: "Have you ever met Jonathan Mills? No, I haven't.", focus: 1}
+      - {emma: "Has your sister ever been to Cairo? Yes, she has. Not: yes, she ever has.", focus: 2, vi: "Trả lời: Yes, she has. (không nói she ever has)"}
+
+  - kind: qa
+    chapter: "Nói 1: bài 8 ABOUT YOU"
+    heading: "Exercise 8 · About you: Tom and Emma answer"
+    heading_vi: "Bài 8 — nghe Tom và Emma trả lời câu hỏi của bài 7; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Tom, have you ever read an English newspaper?"
+        a: "Yes, I have. I sometimes read English news on my phone."
+        ask: emma
+        by: tom
+        phrases: ["Yes, I have.", "I sometimes …"]
+      - q: "Emma, have you ever driven a Porsche?"
+        a: "No, I haven't! But I've driven my dad's old car in England."
+        ask: tom
+        by: emma
+        phrases: ["No, I haven't.", "But I've driven …"]
+      - q: "Have you ever taught a lesson?"
+        a: "Yes, I have. I taught maths to my brother Bao last summer."
+        ask: emma
+        by: tom
+        phrases: ["Yes, I have.", "I taught … to …"]
+      - q: "Have you ever won any money?"
+        a: "Yes, once. I won fifty pounds in a competition at school."
+        ask: tom
+        by: emma
+        phrases: ["Yes, once.", "I won …"]
+      - q: "Have you ever sent an email to the wrong person?"
+        a: "Yes, I have! I sent my homework to my boss at the café."
+        ask: emma
+        by: tom
+        phrases: ["Yes, I have!", "I sent … to …"]
+      - q: "Have you ever slept on a boat?"
+        a: "Yes, I have. I slept on a boat in Ha Long Bay last year."
+        ask: tom
+        by: emma
+        phrases: ["Yes, I have.", "I slept …"]
+      - q: "Have you ever swum in the Mediterranean Sea?"
+        a: "No, I haven't. I've never been to Europe. But I've swum in the sea at Vung Tau."
+        ask: emma
+        by: tom
+        phrases: ["No, I haven't.", "I've never been to …", "But I've swum …"]
+      - q: "Have you ever spoken to a famous person?"
+        a: "Yes, I have. I once spoke to a famous footballer at the airport in London."
+        ask: tom
+        by: emma
+        phrases: ["Yes, I have.", "I once spoke to …"]
+    lines:
+      - {emma: "Exercise 8. About you. Let's ask and answer the questions in exercise 7. Tom, have you ever read an English newspaper?", say: "Exercise eight. About you. Let's ask and answer the questions in exercise seven. Tom, have you ever red an English newspaper?", focus: 0}
+      - {tom: "Yes, I have. I sometimes read English news on my phone.", reveal: 0, vi: "Có. Thỉnh thoảng em đọc tin tiếng Anh trên điện thoại."}
+      - {tom: "Emma, have you ever driven a Porsche?", focus: 1}
+      - {emma: "No, I haven't! But I've driven my dad's old car in England.", reveal: 1, vi: "Chưa! Nhưng chị từng lái chiếc xe cũ của bố ở Anh."}
+      - {emma: "Have you ever taught a lesson?", focus: 2}
+      - {tom: "Yes, I have. I taught maths to my brother Bao last summer.", reveal: 2, vi: "Có. Hè năm ngoái em dạy toán cho em trai Bảo."}
+      - {tom: "Have you ever won any money?", focus: 3}
+      - {emma: "Yes, once. I won fifty pounds in a competition at school.", reveal: 3, vi: "Có, một lần: năm mươi bảng trong một cuộc thi ở trường."}
+      - {emma: "Have you ever sent an email to the wrong person?", focus: 4}
+      - {tom: "Yes, I have! I sent my homework to my boss at the café.", reveal: 4, vi: "Có! Em gửi bài tập cho ông chủ quán cà phê."}
+      - {tom: "Have you ever slept on a boat?", focus: 5}
+      - {emma: "Yes, I have. I slept on a boat in Ha Long Bay last year.", say: "Yes, I have. I slept on a boat in Hah Long Bay last year.", reveal: 5, vi: "Có. Năm ngoái chị ngủ trên tàu ở vịnh Hạ Long."}
+      - {emma: "Have you ever swum in the Mediterranean Sea?", focus: 6}
+      - {tom: "No, I haven't. I've never been to Europe. But I've swum in the sea at Vung Tau.", reveal: 6, vi: "Chưa. Em chưa đi châu Âu, nhưng em đã bơi ở biển Vũng Tàu."}
+      - {tom: "Have you ever spoken to a famous person?", focus: 7}
+      - {emma: "Yes, I have. I once spoke to a famous footballer at the airport in London.", reveal: 7, vi: "Có. Chị từng nói chuyện với một cầu thủ nổi tiếng ở sân bay London."}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · Have you ever …?"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi; trả lời Yes, I have / No, I haven't và nói thêm một câu ở quá khứ"
+    items:
+      - {q: "Have you ever flown in a plane?", hint: "Yes, I have. I flew to … · No, I haven't."}
+      - {q: "Have you ever won a prize?", hint: "Yes, I have. I won … when I was …"}
+      - {q: "Have you ever forgotten someone's birthday?", hint: "Yes, I have. I forgot … · No, never."}
+      - {q: "Have you ever written a letter in English?", hint: "Yes, I have. I wrote … to …"}
+      - {q: "Have you ever slept in a tent?", hint: "Yes, I have. I slept … · No, I haven't, but …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer. Say yes, I have, or no, I haven't, and then one more sentence in the past.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "Have you ever flown in a plane?", focus: 0, pause: 0.5}
+      - {emma: "Have you ever won a prize?", focus: 1, pause: 0.5}
+      - {emma: "Have you ever forgotten someone's birthday?", focus: 2, pause: 0.5}
+      - {emma: "Have you ever written a letter in English?", focus: 3, pause: 0.5}
+      - {emma: "Have you ever slept in a tent?", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Bài 9: tự kiểm tra"
+    heading: "Exercise 9 · Test yourself: what are the past participle forms?"
+    heading_vi: "Che cột phân từ ở bảng B, nhìn nguyên mẫu và nói dạng quá khứ phân từ — tạm dừng video, nói to rồi kiểm tra"
+    items:
+      - {n: 1, q: "be  →  ___", answer: "been"}
+      - {n: 2, q: "do  →  ___", answer: "done"}
+      - {n: 3, q: "go  →  ___", answer: "gone"}
+      - {n: 4, q: "swim  →  ___", answer: "swum"}
+      - {n: 5, q: "ring  →  ___", answer: "rung"}
+      - {n: 6, q: "run  →  ___", answer: "run"}
+      - {n: 7, q: "win  →  ___", answer: "won"}
+      - {n: 8, q: "sit  →  ___", answer: "sat"}
+    lines:
+      - emma: "Exercise 9. Test yourself again. Cover the past participle forms, and look at the infinitives. What are the past participles? Pause the video and say them."
+        say: "Exercise nine. Test yourself again. Cover the past participle forms, and look at the infinitives. What are the past participles? Pause the video and say them."
+        vi: "Bài 9: tự kiểm tra — nói dạng quá khứ phân từ."
+      - {tom: "Be, been. Do, done. Go, gone. Swim, swum.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Ring, rung. Run, run: the same as the infinitive. Win, won. Sit, sat.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: bullets
+    chapter: "Nhóm dễ nhớ"
+    heading: "Groups to help you remember"
+    heading_vi: "Thêm ngoài sách — học theo nhóm thay vì từng động từ"
+    items:
+      - {en: "same form: put – put – put · cost – cost – cost · read – read – read", vi: "ba dạng giống nhau (read đọc khác)"}
+      - {en: "i – a – u: swim – swam – swum · ring – rang – rung", vi: "đổi nguyên âm"}
+      - {en: "-ought / -aught: bring – brought · buy – bought · think – thought · teach – taught", vi: "quá khứ = phân từ"}
+      - {en: "d → t: send – sent · spend – spent · lend – lent", vi: "quá khứ = phân từ"}
+      - {en: "-n / -en: given · written · taken · spoken · known · flown · forgotten", vi: "phân từ đuôi -n / -en"}
+    lines:
+      - {emma: "Here are some groups to help you remember. Same form: put, put, put. Cost, cost, cost. Read, read, read.", say: "Here are some groups to help you remember. Same form: put, put, put. Cost, cost, cost. Reed, red, red.", focus: 0}
+      - {tom: "I, A, U: swim, swam, swum. Ring, rang, rung.", say: "Eye, eigh, you: swim, swam, swum. Ring, rang, rung.", focus: 1}
+      - {emma: "These past forms all end in the same sound: bring, brought. Buy, bought. Think, thought. Teach, taught.", focus: 2}
+      - {tom: "D to T: send, sent. Spend, spent. Lend, lent.", say: "Dee to tee: send, sent. Spend, spent. Lend, lent.", focus: 3}
+      - {emma: "And participles with N or E N: given, written, taken, spoken, known, flown, forgotten.", say: "And participles with en or ee en: given, written, taken, spoken, known, flown, forgotten.", focus: 4}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write the missing verb"
+    heading_vi: "Thêm ngoài sách — như IELTS Listening: tạm dừng sau mỗi câu, viết động từ còn thiếu (chú ý chính tả)"
+    items:
+      - {n: 1, q: "I ___ a new phone last week.", answer: "bought"}
+      - {n: 2, q: "She ___ a cake to the party.", answer: "brought"}
+      - {n: 3, q: "My grandfather ___ maths for forty years.", answer: "taught"}
+      - {n: 4, q: "We ___ the bus to the airport.", answer: "took"}
+      - {n: 5, q: "Have you ever ___ a letter in English?", answer: "written"}
+      - {n: 6, q: "I've ___ my keys again!", answer: "forgotten"}
+    lines:
+      - {emma: "Now listen, and write the missing verb. Pause the video after each sentence.", vi: "Nghe và viết động từ còn thiếu; tạm dừng sau mỗi câu."}
+      - {emma: "One. I bought a new phone last week.", focus: 0}
+      - {emma: "Two. She brought a cake to the party.", focus: 1}
+      - {emma: "Three. My grandfather taught maths for forty years.", focus: 2}
+      - {emma: "Four. We took the bus to the airport.", focus: 3}
+      - {emma: "Five. Have you ever written a letter in English?", focus: 4}
+      - {emma: "Six. I've forgotten my keys again!", focus: 5}
+      - {tom: "Let's check. One: bought, B, O, U, G, H, T. Two: brought, with an R: B, R, O, U, G, H, T. Three: taught, T, A, U, G, H, T.", say: "Let's check. One: bought, bee, oh, you, gee, aitch, tee. Two: brought, with an ar: bee, ar, oh, you, gee, aitch, tee. Three: taught, tee, eigh, you, gee, aitch, tee.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: took. Five: written, with double T. Six: forgotten, also with double T.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc với động từ bất quy tắc — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I buyed a new phone yesterday.  →  ___", answer: "I bought a new phone yesterday."}
+      - {n: 2, q: "She has went home.  →  ___", answer: "She has gone home."}
+      - {n: 3, q: "He teached me English.  →  ___", answer: "He taught me English."}
+      - {n: 4, q: "Have you ever drove a car?  →  ___", answer: "Have you ever driven a car?"}
+      - {n: 5, q: "Yes, I ever have.  →  ___", answer: "Yes, I have."}
+      - {n: 6, q: "I have wrote three emails today.  →  ___", answer: "I have written three emails today."}
+    lines:
+      - emma: "Let's review. These sentences all have a mistake. Pause the video and correct them."
+        vi: "Ôn tập: mỗi câu có một lỗi — tạm dừng video và sửa."
+      - {tom: "One. I bought a new phone yesterday. Not buyed. Two. She has gone home. After has, we need the past participle: gone.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. He taught me English. Four. Have you ever driven a car?", reveal: [3, 4], focus: 3}
+      - {tom: "Five. Yes, I have. No ever in the answer. Six. I have written three emails today.", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a journey you remember well"
+    heading_vi: "Thẻ đề Part 2: where you went · how you travelled · what happened · why you remember it — bài mẫu của Tom"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about the day I left Da Lat to start university in Ho Chi Minh City. That was two years ago."
+        say: "I'd like to talk about the day I left Dah Lot to start university in Ho Chee Min City. That was two years ago."
+        note: "where you went"
+      - text: "My father drove me there. It took about seven hours, and I brought two enormous bags."
+        note: "how you travelled"
+      - text: "We found my new flat in the evening, and I met my two flatmates. My father gave me some money and went home the next day."
+        note: "what happened"
+      - text: "I remember it well because I felt a bit sad. But I made friends quickly, and now I love the city."
+        note: "why you remember it"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe a journey you remember well. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe a journey you remember well. Tom, can you start speaking now, please?", focus: 0, vi: "Luyện nói chung kiểu Part 2: một chuyến đi bạn nhớ rõ."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma kể chuyến đi bộ ở Sa Pa, Tom làm giám khảo"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about a trip to Sa Pa, in the mountains in the north of Vietnam. I went there last year with two friends."
+        say: "I'd like to talk about a trip to Sah Pah, in the mountains in the north of Vietnam. I went there last year with two friends."
+        note: "where you went"
+      - text: "We flew to Hanoi, and then we took a night train. I didn't sleep much!"
+        note: "how you travelled"
+      - text: "We walked for two days. We slept in a family's house, and they taught us some words in their language."
+        note: "what happened"
+      - text: "I remember it well because the mountains were absolutely beautiful. I took hundreds of photos."
+        note: "why you remember it"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a journey you remember well.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 2)"
+    heading: "Your turn · Part 2: a journey you remember well"
+    heading_vi: "Tạm dừng video: 1 phút ghi từ khóa, rồi nói 1–2 phút theo bốn ý, dùng động từ ở quá khứ"
+    items:
+      - {q: "Where did you go?", hint: "I'd like to talk about … · I went to …"}
+      - {q: "How did you travel?", hint: "We flew / drove / took a bus … · It took … hours."}
+      - {q: "What happened?", hint: "We saw … · We slept … · I met …"}
+      - {q: "Why do you remember it?", hint: "I remember it well because … · I felt …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Use the past tense: went, took, saw, felt."
+        say: "Now it's your turn. Pause the video. Take one minute to write some key words, then talk for one to two minutes. Yooz the past tense: went, took, saw, felt."
+        vi: "Đến lượt bạn: tạm dừng video, 1 phút ghi từ khóa, nói 1–2 phút."
+      - {emma: "Where did you go?", focus: 0, pause: 0.5}
+      - {emma: "How did you travel?", focus: 1, pause: 0.5}
+      - {emma: "What happened?", focus: 2, pause: 0.5}
+      - {emma: "Why do you remember it?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che hai bảng tr. 176–177, tự nói ba dạng của mỗi động từ"
+    items:
+      - {en: "past tense: go – went · buy – bought · write – wrote", vi: "quá khứ"}
+      - {en: "past participle: go – gone · buy – bought · write – written", vi: "quá khứ phân từ (sau have / has)"}
+      - {en: "Have you ever …? ~ Yes, I have. / No, I haven't.", vi: "ever trong câu hỏi, không trong câu trả lời"}
+      - {en: "I bought (not: buyed) · She has gone (not: has went)", vi: "lỗi hay gặp"}
+      - {en: "Next: Unit 73 · Phrasal verbs", vi: "Tiếp theo: Unit 73 · Cụm động từ"}
+    lines:
+      - emma: "Let's review."
+        vi: "Cùng ôn lại."
+      - {emma: "Past tense: go, went. Buy, bought. Write, wrote.", focus: 0}
+      - {tom: "Past participle: gone, bought, written. We use it after have and has.", say: "Past participle: gone, bought, written. We yooz it after have and has.", focus: 1}
+      - {emma: "Have you ever been to London? Yes, I have, or no, I haven't.", focus: 2}
+      - {tom: "I bought, not buyed. She has gone, not has went.", focus: 3}
+      - {emma: "Next time, Unit 73: phrasal verbs. See you then!", say: "Next time, Unit seventy-three: phrasal verbs. See you then!", focus: 4}
