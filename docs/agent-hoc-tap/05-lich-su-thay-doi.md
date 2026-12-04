@@ -5,10 +5,10 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
-## Đợt 49 — 04/12/2026: Oxford Word Skills Basic — module Language (Unit 70–79), 20 video
+## Đợt 49 — 04/12/2026: Oxford Word Skills Basic — module Language (Unit 70–80), 22 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 48 (đã lên `main`). Xong unit nào thì đưa lên `main` một commit (đã lên:
-Unit 70 `14ee42c`, Unit 71 `7bea6a1`, Unit 72 `3117f21`, Unit 73 `d1d8d7a`, Unit 74 `910f58a`, Unit 75 `b543ef1`, Unit 76 `ab38dc8`, Unit 77 `27f9bef`, Unit 78 `5a3a5a5`). Checklist P2-84 (và P2-59); chi tiết ở [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục
+Unit 70 `14ee42c`, Unit 71 `7bea6a1`, Unit 72 `3117f21`, Unit 73 `d1d8d7a`, Unit 74 `910f58a`, Unit 75 `b543ef1`, Unit 76 `ab38dc8`, Unit 77 `27f9bef`, Unit 78 `5a3a5a5`, Unit 79 `0124f22`, Unit 80: commit này). Checklist P2-84 (và P2-59); chi tiết ở [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục
 5.7, 5.9.
 
 ### Yêu cầu
@@ -71,6 +71,11 @@ tới đâu commit push main tới đó"); không sửa video cũ ("ko sửa cá
   ABOUT YOU là Nói 1; bài 6: bưu thiếp, nhãn hiện khi Tom trả lời). Thêm chú ý had / have got, IELTS Part 1 (gia đình, ngoại
   hình, bữa sáng), Nghe và viết, ôn tập 6 lỗi hay gặp, Part 2 "a holiday you enjoyed" (Tom: Nha Trang; Emma: Phan Thiết) và
   thảo luận kiểu Part 3.
+- **Unit 80 'get'** (unit thường, tr. 192, Answer key tr. 224 — unit cuối của sách): sáu nghĩa của get (sơ đồ, khung theo ô:
+  arrive, buy, receive, obtain, become, travel by) và Spotlight get (văn nói). Đủ bài 1–3. Thêm get + nơi chốn (get to + nơi;
+  get home / here / there / back không có to), get + tính từ, cụm get hằng ngày, get nghĩa là gì (thêm 6 câu), một ngày thứ Hai
+  của Tom (thư, ghi chú nghĩa của get bên lề), 6 lỗi hay gặp (got to home, get the station…), Nghe và viết, IELTS Part 1 với get,
+  Nói 2; cuối video ôn nhanh cả module Language (mỗi unit một câu) và kết sách: hẹn ôn tập tr. 193–198.
 
 | Unit | Video | Dài | Cảnh có hình | Bài trong sách |
 |---|---|---|---|---|
@@ -84,8 +89,9 @@ tới đâu commit push main tới đó"); không sửa video cũ ("ko sửa cá
 | 77 Link words (1) | `U77-link-words-1` | 8:19 | 3 | 1–5 |
 | **78 Link words (2)** | `U78-link-words-2` | 11:29 | 4 | 1–6 |
 | **79 'have' and 'have got'** | `U79-have-have-got` | 10:56 | 5 | 1–7 |
+| 80 'get' | `U80-get` | 8:20 | 2 | 1–3 |
 
-- **10 video nghe – viết** (10:13, 10:11, 9:57, 9:31, 10:09, 9:53, 9:41, 10:10, 9:55, 9:39), sinh từ `work/dictation/units_70_80.py` (mới): đủ mọi mục Word list của unit, từ thêm theo
+- **11 video nghe – viết** (10:13, 10:11, 9:57, 9:31, 10:09, 9:53, 9:41, 10:10, 9:55, 9:39, 9:34), sinh từ `work/dictation/units_70_80.py` (mới): đủ mọi mục Word list của unit, từ thêm theo
   chủ đề, câu giao tiếp khớp hồ sơ nhân vật; không `pause`.
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
@@ -100,9 +106,10 @@ tới đâu commit push main tới đó"); không sửa video cũ ("ko sửa cá
 | 77 · Link words (1) | `U77-link-words-1-dictation` | 10:10 | 25 · 13 | 18 | 28 |
 | 78 · Link words (2) | `U78-link-words-2-dictation` | 9:55 | 25 · 11 | 18 | 34 |
 | 79 · 'have' and 'have got' | `U79-have-have-got-dictation` | 9:39 | 26 · 19 | 18 | 26 |
+| 80 · 'get' | `U80-get-dictation` | 9:34 | 26 · 7 | 18 | 34 |
 
 - Thẻ từ: Unit 70 có 44 thẻ (30 từ trong sách, 14 từ thêm), Unit 71 có 43 (25 + 18), Unit 72 có 47
-  (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18), Unit 77 có 43 (25 + 18), Unit 78 có 43 (25 + 18), Unit 79 có 44 (26 + 18); `vocab.json` nay 3695 thẻ, 79 unit. Word list Unit 71 chỉ có 10 mục, Unit 72 có 2 (ever, give), nên phần 1 thêm cụm
+  (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18), Unit 77 có 43 (25 + 18), Unit 78 có 43 (25 + 18), Unit 79 có 44 (26 + 18), Unit 80 có 44 (26 + 18); `vocab.json` nay 3739 thẻ, 80 unit. Word list Unit 71 chỉ có 10 mục, Unit 72 có 2 (ever, give), nên phần 1 thêm cụm
   và câu trên trang (Unit 71: only five minutes, even taller, gradable…; Unit 72: 26 động từ của hai bảng, đọc đủ ba dạng;
   Unit 74 có 5 mục: at six o'clock, on Tuesdays, in the 21st century, at the weekend…).
 
@@ -129,6 +136,12 @@ Thử và sửa trong lúc làm:
   phải lỗi đã biết; thấy khi soát tên riêng lúc video đang dựng → dừng, `say` "Keyoto", "Parra-tee", dựng lại.
 - **Nghe – viết Unit 79 ước dài**: bản đầu ước 10:32 (34 câu giao tiếp, câu dài) → bớt bốn cặp câu, rút gọn ba câu: ước 9:31,
   dựng thật 9:39.
+- **Bài giảng Unit 80 ước ngắn**: một trang, ba bài — bản đầu ước 5:26 → thêm get + nơi chốn / tính từ, cụm get hằng ngày, get
+  nghĩa là gì, một ngày của Tom, lỗi hay gặp và ôn nhanh cả module: ước 8:01, dựng thật 8:20. Nghe – viết ước 8:43 → thêm ba
+  cặp câu: ước 9:19, dựng thật 9:34.
+- **Chi tiết nhân vật Unit 80**: bản dựng đầu cho Emma nói "I get a plane home to London!" — nhưng Emma lớn lên ở thị
+  trấn nhỏ ven biển (file 06 mục 9.4), London là nơi anh Jack ở và là sân bay chị bay về (Unit 75) → sửa thành "home to
+  England", dựng lại trước khi đưa lên `main`.
 - **read quá khứ** (Unit 72): Kokoro đọc /riːd/ cả khi là quá khứ / phân từ → `say` "red"; khi đọc cả ba dạng thì `reed, red,
   red` (viết "read" ở `say` thì `phonemes` báo ⚠ nhầm). **was/were**: dấu / đọc thành "slash" → `say` "was or were".
 - **Hình bài 2, bài 5** (Unit 72): khung cắt dính nửa số thứ tự của bài bên cạnh → dịch mép trái; vết chữ viết tay dưới khung
@@ -151,11 +164,12 @@ Thử và sửa trong lúc làm:
 | `books/book_oxford_word_skills_basic/lessons/U77-link-words-1.yaml`, `U77-link-words-1-dictation.yaml` (+ `.mp4`) | Hai video Unit 77 |
 | `books/book_oxford_word_skills_basic/lessons/U78-link-words-2.yaml`, `U78-link-words-2-dictation.yaml` (+ `.mp4`) | Hai video Unit 78 |
 | `books/book_oxford_word_skills_basic/lessons/U79-have-have-got.yaml`, `U79-have-have-got-dictation.yaml` (+ `.mp4`) | Hai video Unit 79 |
-| `books/book_oxford_word_skills_basic/lessons/vocab.json` | Thẻ từ Unit 70 (44 thẻ), Unit 71 (43), Unit 72 (47), Unit 73 (43), Unit 74 (45), Unit 75 (44), Unit 76 (45), Unit 77 (43), Unit 78 (43), Unit 79 (44) |
-| `books/book_oxford_word_skills_basic/work/dictation/units_70_80.py` | Mới: dữ liệu nghe – viết Unit 70–79 |
+| `books/book_oxford_word_skills_basic/lessons/U80-get.yaml`, `U80-get-dictation.yaml` (+ `.mp4`) | Hai video Unit 80 |
+| `books/book_oxford_word_skills_basic/lessons/vocab.json` | Thẻ từ Unit 70 (44 thẻ), Unit 71 (43), Unit 72 (47), Unit 73 (43), Unit 74 (45), Unit 75 (44), Unit 76 (45), Unit 77 (43), Unit 78 (43), Unit 79 (44), Unit 80 (44) |
+| `books/book_oxford_word_skills_basic/work/dictation/units_70_80.py` | Mới: dữ liệu nghe – viết Unit 70–80 |
 | `books/book_oxford_word_skills_basic/work/wordlist.json` | Word list Unit 70–80 (166 mục) |
 | `agents/tests/test_lesson_video.py` | Đợt 49 trong mô tả test; unit khó 71–73, 75, 76, 78, 79 |
-| `tests/web/book.e2e.mjs` | Thẻ sách 158 video; Unit 1–79 mỗi unit hai nút, unit khó 71–73, 75, 76, 78, 79; 79 thanh từ vựng, 3695 từ |
+| `tests/web/book.e2e.mjs` | Thẻ sách 160 video; Unit 1–80 mỗi unit hai nút, unit khó 71–73, 75, 76, 78, 79; 80 thanh từ vựng, 3739 từ |
 | `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 5.1, 5.5 (bảng `say`), 5.6, 5.7, 5.8, 5.9, 5.10, 6 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-84; đợt 49 ở P2-59 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 49 |
@@ -165,18 +179,18 @@ Thử và sửa trong lúc làm:
 
 | Lệnh | Kết quả |
 |---|---|
-| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 158 video (79 bài giảng, 79 nghe – viết) |
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 160 video (80 bài giảng, 80 nghe – viết) |
 | `cd agents && python -m pytest -q` | 167 passed, 5 skipped (5 test video tiếng Nhật cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 158 video, Unit 1–79 mỗi unit hai nút (bài giảng 7–10 phút, unit khó 10–15; nghe – viết 9–10 phút), 79 thanh từ vựng, 3695 từ |
-| `python -m lesson_video check` / `phonemes` (20 kịch bản) | Hợp lệ, không còn ⚠ |
-| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U70` (… `U79`) `--level all` | "chưa hiện: 0" |
-| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (20 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,36–2,45 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,01–2,09 giây |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 160 video, Unit 1–80 mỗi unit hai nút (bài giảng 7–10 phút, unit khó 10–15; nghe – viết 9–10 phút), 80 thanh từ vựng, 3739 từ |
+| `python -m lesson_video check` / `phonemes` (22 kịch bản) | Hợp lệ, không còn ⚠ |
+| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U70` (… `U80`) `--level all` | "chưa hiện: 0" |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (22 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,36–2,46 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,01–2,09 giây |
 | Xem trước khung hình (`scenepick.py`, thư mục xem thử ngoài repo) và khung hình bản dựng | Khung đỏ đúng tranh, đúng bong bóng; nhãn bài 3 hiện đúng lúc; chữ trên hình đủ to |
 
 ### Còn treo
 
-- Unit 80 chưa có video (P2-84): làm tiếp, xong thì đưa lên `main`.
+- Mười một phiên Review (ôn tập cuối mỗi module) chưa có video: làm nếu người học cần (P2-59 đã xong phần video từng unit).
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
 
 ---

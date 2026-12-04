@@ -711,7 +711,7 @@ def test_word_skills_videos_are_7_to_10_minutes_without_countdown():
     đợt 42: Hobbies and interests (Unit 48–53), unit khó 48, 49, 50, 52, 53;
     đợt 43: Holidays (Unit 54–59), unit khó 55, 56, 59;
     đợt 44: Social English (Unit 60–69), unit khó 60, 62, 63, 66, 69;
-    đợt 49: Language (Unit 70–80, từng unit: Unit 70–79), unit khó 71, 72, 73, 75, 76, 78, 79;
+    đợt 49: Language (Unit 70–80, từng unit: Unit 70–80), unit khó 71, 72, 73, 75, 76, 78, 79;
     câu cuối cảnh `practice` nghỉ tối đa 1 giây để khoảng lặng (pause + gap + scene_gap) dưới 3 giây — người học: "video ko
     nên có pause quá 3 giây"."""
     built = {x["id"]: x for x in json.loads((OWS / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}

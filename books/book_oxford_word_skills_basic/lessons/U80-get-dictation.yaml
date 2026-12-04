@@ -1,0 +1,308 @@
+# Video nghe – viết (dictation) Unit 80 · 'get' — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U80-get-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U80 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 80 có 7 mục: get với sáu nghĩa (mỗi nghĩa một dòng theo sơ đồ trang 192: get to London, get a watch…)
+# và have got; phần 1 thêm từ trên trang (arrive, buy, receive, obtain, become, travel by, các cụm get của bài 1 và 3).
+# Unit cuối của sách: lời kết hẹn gặp ở buổi ôn tập module Language (tr. 193–198).
+id: U80-get-dictation
+activity: U80-words
+title: "Unit 80 · 'get'"
+subtitle: "Dictation · listen and write: get"
+title_vi: "Nghe – viết 10 phút: động từ get — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 80"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 80: 'get'. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit eighty: get. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 80: động từ get. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 26 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 34 useful sentences for conversation.", "say": "There are three parts. First, twenty-six words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-four useful sentences for conversation.", "vi": "Ba phần: 26 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 34 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "get to London", "vi": "đến London (get = arrive)", "ex": "We get to London at six o'clock.", "w": ["get"]}
+      - {"n": 2, "answer": "get a watch", "vi": "mua đồng hồ (get = buy)", "ex": "I got this watch last week.", "w": ["get"]}
+      - {"n": 3, "answer": "get a visa", "vi": "được cấp visa (get = receive)", "ex": "I didn't get a visa.", "w": ["get"]}
+      - {"n": 4, "answer": "get a job", "vi": "kiếm được việc (get = obtain)", "ex": "I have to get a job.", "w": ["get"]}
+      - {"n": 5, "answer": "get hot", "vi": "trở nên nóng (get = become)", "ex": "It's getting hot in here.", "w": ["get"]}
+      - {"n": 6, "answer": "get the bus", "vi": "đi xe buýt (get = travel by)", "ex": "Let's get the bus.", "w": ["get"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. get to London. get to London. We get to London at six o'clock. We get to London at six o'clock.", "focus": 0}
+      - {"emma": "Two. get a watch. get a watch. I got this watch last week. I got this watch last week.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. get a visa. get a visa. I didn't get a visa. I didn't get a visa.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. get a job. get a job. I have to get a job. I have to get a job.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. get hot. get hot. It's getting hot in here. It's getting hot in here.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. get the bus. get the bus. Let's get the bus. Let's get the bus.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "have got", "vi": "có", "ex": "I've got a bad cold.", "w": ["have got"]}
+      - {"n": 8, "answer": "arrive", "vi": "đến nơi", "ex": "What time did you arrive?"}
+      - {"n": 9, "answer": "buy", "vi": "mua", "ex": "I must buy some new clothes."}
+      - {"n": 10, "answer": "receive", "vi": "nhận", "ex": "Did you receive my message?"}
+      - {"n": 11, "answer": "obtain", "vi": "có được (trang trọng)", "ex": "He needs to obtain a job."}
+      - {"n": 12, "answer": "become", "vi": "trở nên", "ex": "He becomes angry if you're late."}
+    lines:
+      - {"emma": "Seven. have got. have got. I've got a bad cold. I've got a bad cold.", "focus": 0}
+      - {"emma": "Eight. arrive. arrive. What time did you arrive? What time did you arrive?", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. buy. buy. I must buy some new clothes. I must buy some new clothes.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. receive. receive. Did you receive my message? Did you receive my message?", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. obtain. obtain. He needs to obtain a job. He needs to obtain a job.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. become. become. He becomes angry if you're late. He becomes angry if you're late.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "travel by", "vi": "đi bằng (phương tiện)", "ex": "Do you want to travel by train?"}
+      - {"n": 14, "answer": "get angry", "vi": "nổi giận", "ex": "He gets angry if you're late."}
+      - {"n": 15, "answer": "get home", "vi": "về đến nhà", "ex": "We got home late last night."}
+      - {"n": 16, "answer": "get cold", "vi": "trở lạnh", "ex": "Could you close the window? It's getting cold."}
+      - {"n": 17, "answer": "get a letter", "vi": "nhận thư", "ex": "I got three letters today."}
+      - {"n": 18, "answer": "get some new clothes", "vi": "mua quần áo mới", "ex": "I must get some new clothes."}
+    lines:
+      - {"emma": "Thirteen. travel by. travel by. Do you want to travel by train? Do you want to travel by train?", "focus": 0}
+      - {"emma": "Fourteen. get angry. get angry. He gets angry if you're late. He gets angry if you're late.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. get home. get home. We got home late last night. We got home late last night.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. get cold. get cold. Could you close the window? It's getting cold. Could you close the window? It's getting cold.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. get a letter. get a letter. I got three letters today. I got three letters today.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. get some new clothes. get some new clothes. I must get some new clothes. I must get some new clothes.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "get a train", "vi": "đi tàu", "ex": "Do you want to get a train?"}
+      - {"n": 20, "answer": "get late", "vi": "muộn rồi", "ex": "I must go now, it's getting late."}
+      - {"n": 21, "answer": "get here", "vi": "đến đây", "ex": "What time did you get here?"}
+      - {"n": 22, "answer": "get a taxi", "vi": "đi taxi", "ex": "I'm going to get a taxi."}
+    lines:
+      - {"emma": "Nineteen. get a train. get a train. Do you want to get a train? Do you want to get a train?", "focus": 0}
+      - {"emma": "Twenty. get late. get late. I must go now, it's getting late. I must go now, it's getting late.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. get here. get here. What time did you get here? What time did you get here?", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. get a taxi. get a taxi. I'm going to get a taxi. I'm going to get a taxi.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–26)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "message", "vi": "tin nhắn", "ex": "Did you get my message?"}
+      - {"n": 24, "answer": "spoken English", "vi": "tiếng Anh nói", "ex": "Get is very common in spoken English."}
+      - {"n": 25, "answer": "formal", "vi": "trang trọng", "ex": "We don't use get a lot in formal written English."}
+      - {"n": 26, "answer": "logical", "vi": "hợp lý", "ex": "Complete the sentences in a logical way."}
+    lines:
+      - {"emma": "Twenty-three. message. message. Did you get my message? Did you get my message?", "focus": 0}
+      - {"emma": "Twenty-four. spoken English. spoken English. Get is very common in spoken English. Get is very common in spoken English.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. formal. formal. We don't use get a lot in formal written English. We don't use get a lot in formal written English.", "say": "Twenty-five. formal. formal. We don't yooz get a lot in formal written English. We don't yooz get a lot in formal written English.", "focus": 2, "reveal": [24]}
+      - {"emma": "Twenty-six. logical. logical. Complete the sentences in a logical way. Complete the sentences in a logical way.", "focus": 3, "reveal": [25]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [26]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (27–32)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 27, "answer": "get up", "vi": "thức dậy", "ex": "I get up at half past six."}
+      - {"n": 28, "answer": "get dressed", "vi": "mặc quần áo", "ex": "I have breakfast, then I get dressed."}
+      - {"n": 29, "answer": "get ready", "vi": "chuẩn bị", "ex": "Get ready! The taxi's here."}
+      - {"n": 30, "answer": "get married", "vi": "kết hôn", "ex": "They got married last year."}
+      - {"n": 31, "answer": "get better", "vi": "khỏe hơn, tiến bộ", "ex": "My English is getting better."}
+      - {"n": 32, "answer": "get lost", "vi": "bị lạc", "ex": "We got lost in the old town."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-seven. get up. get up. I get up at half past six. I get up at half past six.", "focus": 0}
+      - {"tom": "Twenty-eight. get dressed. get dressed. I have breakfast, then I get dressed. I have breakfast, then I get dressed.", "focus": 1, "reveal": [27]}
+      - {"tom": "Twenty-nine. get ready. get ready. Get ready! The taxi's here. Get ready! The taxi's here.", "focus": 2, "reveal": [28]}
+      - {"tom": "Thirty. get married. get married. They got married last year. They got married last year.", "focus": 3, "reveal": [29]}
+      - {"tom": "Thirty-one. get better. get better. My English is getting better. My English is getting better.", "focus": 4, "reveal": [30]}
+      - {"tom": "Thirty-two. get lost. get lost. We got lost in the old town. We got lost in the old town.", "focus": 5, "reveal": [31]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [32]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (33–38)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 33, "answer": "get on", "vi": "lên (xe)", "ex": "Get on the bus at the university."}
+      - {"n": 34, "answer": "get off", "vi": "xuống (xe)", "ex": "Get off at the next stop."}
+      - {"n": 35, "answer": "get back", "vi": "trở về", "ex": "When did you get back from Da Lat?"}
+      - {"n": 36, "answer": "get tired", "vi": "thấy mệt", "ex": "I get tired if I study too late."}
+      - {"n": 37, "answer": "get wet", "vi": "bị ướt", "ex": "Take an umbrella, or you'll get wet."}
+      - {"n": 38, "answer": "get a ticket", "vi": "mua vé", "ex": "Where can I get a ticket?"}
+    lines:
+      - {"tom": "Thirty-three. get on. get on. Get on the bus at the university. Get on the bus at the university.", "focus": 0}
+      - {"tom": "Thirty-four. get off. get off. Get off at the next stop. Get off at the next stop.", "focus": 1, "reveal": [33]}
+      - {"tom": "Thirty-five. get back. get back. When did you get back from Da Lat? When did you get back from Da Lat?", "say": "Thirty-five. get back. get back. When did you get back from Dah Lot? When did you get back from Dah Lot?", "focus": 2, "reveal": [34]}
+      - {"tom": "Thirty-six. get tired. get tired. I get tired if I study too late. I get tired if I study too late.", "focus": 3, "reveal": [35]}
+      - {"tom": "Thirty-seven. get wet. get wet. Take an umbrella, or you'll get wet. Take an umbrella, or you'll get wet.", "focus": 4, "reveal": [36]}
+      - {"tom": "Thirty-eight. get a ticket. get a ticket. Where can I get a ticket? Where can I get a ticket?", "focus": 5, "reveal": [37]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [38]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (39–44)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 39, "answer": "get an email", "vi": "nhận email", "ex": "I got an email from my teacher."}
+      - {"n": 40, "answer": "get a good mark", "vi": "được điểm cao", "ex": "She got a good mark in the test."}
+      - {"n": 41, "answer": "get a cold", "vi": "bị cảm", "ex": "I often get a cold in the rainy season."}
+      - {"n": 42, "answer": "get in touch", "vi": "liên lạc", "ex": "Get in touch when you arrive."}
+      - {"n": 43, "answer": "get dark", "vi": "trời tối", "ex": "In winter it gets dark at five."}
+      - {"n": 44, "answer": "get a haircut", "vi": "cắt tóc", "ex": "I need to get a haircut."}
+    lines:
+      - {"tom": "Thirty-nine. get an email. get an email. I got an email from my teacher. I got an email from my teacher.", "focus": 0}
+      - {"tom": "Forty. get a good mark. get a good mark. She got a good mark in the test. She got a good mark in the test.", "focus": 1, "reveal": [39]}
+      - {"tom": "Forty-one. get a cold. get a cold. I often get a cold in the rainy season. I often get a cold in the rainy season.", "focus": 2, "reveal": [40]}
+      - {"tom": "Forty-two. get in touch. get in touch. Get in touch when you arrive. Get in touch when you arrive.", "focus": 3, "reveal": [41]}
+      - {"tom": "Forty-three. get dark. get dark. In winter it gets dark at five. In winter it gets dark at five.", "focus": 4, "reveal": [42]}
+      - {"tom": "Forty-four. get a haircut. get a haircut. I need to get a haircut. I need to get a haircut.", "focus": 5, "reveal": [43]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [44]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (45–50)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 45, "answer": "What time did you get home last night?", "vi": "Tối qua mấy giờ em về đến nhà?"}
+      - {"n": 46, "answer": "At about half past nine, after my English class.", "vi": "Khoảng chín rưỡi, sau buổi học tiếng Anh ạ."}
+      - {"n": 47, "answer": "How do you get to work?", "vi": "Chị đi làm bằng gì?"}
+      - {"n": 48, "answer": "I get a motorbike taxi. It takes about twenty minutes.", "vi": "Chị đi xe ôm công nghệ, mất khoảng hai mươi phút."}
+      - {"n": 49, "answer": "Did you get my message?", "vi": "Chị nhận được tin nhắn của em chưa?"}
+      - {"n": 50, "answer": "Yes, I did. Thanks!", "vi": "Rồi. Cảm ơn em!"}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-five. What time did you get home last night? What time did you get home last night?", "focus": 0}
+      - {"tom": "Forty-six. At about half past nine, after my English class. At about half past nine, after my English class.", "focus": 1, "reveal": [45]}
+      - {"tom": "Forty-seven. How do you get to work? How do you get to work?", "focus": 2, "reveal": [46]}
+      - {"emma": "Forty-eight. I get a motorbike taxi. It takes about twenty minutes. I get a motorbike taxi. It takes about twenty minutes.", "focus": 3, "reveal": [47]}
+      - {"tom": "Forty-nine. Did you get my message? Did you get my message?", "focus": 4, "reveal": [48]}
+      - {"emma": "Fifty. Yes, I did. Thanks! Yes, I did. Thanks!", "focus": 5, "reveal": [49]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [50]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (51–56)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 51, "answer": "It's getting late. I must go.", "vi": "Muộn rồi. Chị phải đi đây."}
+      - {"n": 52, "answer": "OK. Get home safely!", "vi": "Vâng. Chị về cẩn thận nhé!"}
+      - {"n": 53, "answer": "Where did you get that bag?", "vi": "Chị mua cái túi đó ở đâu thế?"}
+      - {"n": 54, "answer": "At the market. It was really cheap.", "vi": "Ở chợ. Rẻ lắm."}
+      - {"n": 55, "answer": "It's getting cold in here. Can you turn off the air conditioner?", "vi": "Trong này lạnh rồi. Em tắt điều hòa được không?"}
+      - {"n": 56, "answer": "Sure, no problem.", "vi": "Vâng, được ạ."}
+    lines:
+      - {"emma": "Fifty-one. It's getting late. I must go. It's getting late. I must go.", "focus": 0}
+      - {"tom": "Fifty-two. OK. Get home safely! OK. Get home safely!", "focus": 1, "reveal": [51]}
+      - {"tom": "Fifty-three. Where did you get that bag? Where did you get that bag?", "focus": 2, "reveal": [52]}
+      - {"emma": "Fifty-four. At the market. It was really cheap. At the market. It was really cheap.", "focus": 3, "reveal": [53]}
+      - {"emma": "Fifty-five. It's getting cold in here. Can you turn off the air conditioner? It's getting cold in here. Can you turn off the air conditioner?", "focus": 4, "reveal": [54]}
+      - {"tom": "Fifty-six. Sure, no problem. Sure, no problem.", "focus": 5, "reveal": [55]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [56]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (57–62)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 57, "answer": "How do I get to the bus station?", "vi": "Đến bến xe đi thế nào hả em?"}
+      - {"n": 58, "answer": "Get a taxi. It's quite far.", "vi": "Chị đi taxi đi. Khá xa đấy."}
+      - {"n": 59, "answer": "I need to get a new phone.", "vi": "Em cần mua điện thoại mới."}
+      - {"n": 60, "answer": "Why? What's wrong with your old one?", "vi": "Sao thế? Cái cũ bị làm sao?"}
+      - {"n": 61, "answer": "When do you get your test results?", "vi": "Khi nào em có kết quả thi?"}
+      - {"n": 62, "answer": "In about two weeks. I'm getting nervous!", "vi": "Khoảng hai tuần nữa. Em bắt đầu hồi hộp rồi!"}
+    lines:
+      - {"emma": "Fifty-seven. How do I get to the bus station? How do I get to the bus station?", "focus": 0}
+      - {"tom": "Fifty-eight. Get a taxi. It's quite far. Get a taxi. It's quite far.", "focus": 1, "reveal": [57]}
+      - {"tom": "Fifty-nine. I need to get a new phone. I need to get a new phone.", "focus": 2, "reveal": [58]}
+      - {"emma": "Sixty. Why? What's wrong with your old one? Why? What's wrong with your old one?", "focus": 3, "reveal": [59]}
+      - {"emma": "Sixty-one. When do you get your test results? When do you get your test results?", "focus": 4, "reveal": [60]}
+      - {"tom": "Sixty-two. In about two weeks. I'm getting nervous! In about two weeks. I'm getting nervous!", "focus": 5, "reveal": [61]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [62]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (63–68)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 63, "answer": "Let's get a coffee before class.", "vi": "Mình đi uống cà phê trước giờ học đi."}
+      - {"n": 64, "answer": "Good idea. I'll get them!", "vi": "Ý hay đấy. Để chị trả!"}
+      - {"n": 65, "answer": "Is your English getting better?", "vi": "Tiếng Anh của em có tiến bộ không?"}
+      - {"n": 66, "answer": "Yes, slowly. Listening is still difficult.", "vi": "Có ạ, từ từ thôi. Nghe vẫn khó."}
+      - {"n": 67, "answer": "Shall we get a taxi or walk?", "vi": "Mình đi taxi hay đi bộ?"}
+      - {"n": 68, "answer": "Let's walk. It isn't far.", "vi": "Đi bộ đi. Không xa đâu."}
+    lines:
+      - {"tom": "Sixty-three. Let's get a coffee before class. Let's get a coffee before class.", "focus": 0}
+      - {"emma": "Sixty-four. Good idea. I'll get them! Good idea. I'll get them!", "focus": 1, "reveal": [63]}
+      - {"emma": "Sixty-five. Is your English getting better? Is your English getting better?", "focus": 2, "reveal": [64]}
+      - {"tom": "Sixty-six. Yes, slowly. Listening is still difficult. Yes, slowly. Listening is still difficult.", "focus": 3, "reveal": [65]}
+      - {"tom": "Sixty-seven. Shall we get a taxi or walk? Shall we get a taxi or walk?", "focus": 4, "reveal": [66]}
+      - {"emma": "Sixty-eight. Let's walk. It isn't far. Let's walk. It isn't far.", "focus": 5, "reveal": [67]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [68]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (69–74)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 69, "answer": "I got a letter from my grandmother today.", "vi": "Hôm nay chị nhận được thư của bà."}
+      - {"n": 70, "answer": "A real letter? That's lovely!", "vi": "Thư tay ạ? Dễ thương quá!"}
+      - {"n": 71, "answer": "How did you get here?", "vi": "Em đến đây bằng gì?"}
+      - {"n": 72, "answer": "I walked. It only takes fifteen minutes.", "vi": "Em đi bộ. Chỉ mất mười lăm phút."}
+      - {"n": 73, "answer": "Did you get wet?", "vi": "Em có bị ướt không?"}
+      - {"n": 74, "answer": "Yes, I forgot my umbrella!", "vi": "Có ạ, em quên mang ô!"}
+    lines:
+      - {"emma": "Sixty-nine. I got a letter from my grandmother today. I got a letter from my grandmother today.", "focus": 0}
+      - {"tom": "Seventy. A real letter? That's lovely! A real letter? That's lovely!", "focus": 1, "reveal": [69]}
+      - {"emma": "Seventy-one. How did you get here? How did you get here?", "focus": 2, "reveal": [70]}
+      - {"tom": "Seventy-two. I walked. It only takes fifteen minutes. I walked. It only takes fifteen minutes.", "focus": 3, "reveal": [71]}
+      - {"emma": "Seventy-three. Did you get wet? Did you get wet?", "focus": 4, "reveal": [72]}
+      - {"tom": "Seventy-four. Yes, I forgot my umbrella! Yes, I forgot my umbrella!", "focus": 5, "reveal": [73]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [74]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (75–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 75, "answer": "I'm getting hungry. Let's get something to eat.", "vi": "Em đói rồi. Mình đi ăn gì đi."}
+      - {"n": 76, "answer": "OK. There's a good noodle shop near here.", "vi": "Ừ. Gần đây có quán mì ngon."}
+      - {"n": 77, "answer": "Sorry I'm late!", "vi": "Xin lỗi chị, em đến muộn!"}
+      - {"n": 78, "answer": "That's OK. But next time, send me a message.", "vi": "Không sao. Nhưng lần sau nhắn chị nhé."}
+    lines:
+      - {"tom": "Seventy-five. I'm getting hungry. Let's get something to eat. I'm getting hungry. Let's get something to eat.", "focus": 0}
+      - {"emma": "Seventy-six. OK. There's a good noodle shop near here. OK. There's a good noodle shop near here.", "focus": 1, "reveal": [75]}
+      - {"tom": "Seventy-seven. Sorry I'm late! Sorry I'm late!", "focus": 2, "reveal": [76]}
+      - {"emma": "Seventy-eight. That's OK. But next time, send me a message. That's OK. But next time, send me a message.", "focus": 3, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in the Language review.", "say": "Well done! See you in the Language review.", "vi": "Giỏi lắm! Hẹn gặp ở buổi ôn tập module Language."}
+
