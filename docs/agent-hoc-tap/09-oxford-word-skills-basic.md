@@ -38,13 +38,16 @@ như anki" — thẻ từ của mỗi module trong tab Sách, lấy từ video n
 Đợt 46, người học: "từ vựng cần chia theo unit đang group lại theo module" — mỗi unit một bộ thẻ (Học ngẫu nhiên, Xem tất
 cả trong thẻ unit), thẻ "Ôn từ vựng" gom thẻ đến hạn của mọi unit (mục 5.10).
 
+Đợt 49, người học: "complete module cuối của sách oxford basic xong rồi commit push main luôn" — module Language
+(Unit 70–80), mỗi unit hai video như đợt 37–44; xong unit nào thì đưa lên `main` unit đó (như đợt 42–44).
+
 | Thành phần | Ở đâu |
 |---|---|
 | Sách, hồ sơ lộ trình | `books/book_oxford_word_skills_basic/`: `Oxford_Word_Skills_Bas.pdf` (bản quét, 254 trang), `book.yaml` (mẫu `lessons-v1`), `book.json`, `plan.json`, `report.md`, `web/` (122 đoạn PDF, 83 MB) |
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–69 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–70 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 | Thẻ từ trong app (đợt 45–46) | `lessons/vocab.json` (sinh từ video nghe – viết bằng `python -m lesson_video vocab`); tab Sách: mỗi unit có Học ngẫu nhiên (kiểu Anki) và Xem tất cả, thẻ "Ôn từ vựng" gom thẻ đến hạn của mọi unit (mục 5.10) |
 
@@ -547,12 +550,15 @@ khi dựng (trong `agents/`):
   thành 1a / 1b…, chỗ trống khác ghi "…" để không lộ đáp án của dòng khác; chín dòng một cảnh vẫn đọc rõ.
 - **Nghe – viết sát ngưỡng 9 phút** (đợt 44, Unit 66): bản ước 9:20 dựng ra 9:02 (ngắn hơn ước tính, thường dài hơn 2–7 %), chỉ
   hơn ngưỡng 9 phút của test 2 giây; thêm hai từ và bốn câu giao tiếp (ước 10:01), dựng lại 9:41. Nên ước từ 9:30 trở lên.
+- **Dài hơn ước lượng 6–8 %** (đợt 49, Unit 70): bài giảng ước 8:30, dựng thật 9:09 (+7,6 %); nghe – viết ước 9:40, dựng thật
+  10:13 (+5,7 %). Unit thường nhắm ước dưới 9:15 để bản dựng dưới 10 phút; nghe – viết vẫn nhắm ước 9:20–9:40 (bản dựng 9:00–10:59
+  đều qua test 9–11 phút và e2e).
 
 ### 5.7 Độ phủ video và chi tiết nhân vật
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English đủ 10/10 unit, tổng 1:35:28 (đợt 44). Cả sách: 69 video bài giảng, 11:03:51, 454 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English đủ 10/10 unit, tổng 1:35:28 (đợt 44). Module Language có 1/11 unit, tổng 9:09 (đợt 49). Cả sách: 70 video bài giảng, 11:13:00, 464 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -965,6 +971,20 @@ Module Social English (đợt 44) — chào hỏi, chúc mừng, hỏi thông ti
   - bà ở Anh vẫn gọi cho Emma mỗi Chủ nhật; Part 2: ba năm trước phỏng vấn xin việc qua điện thoại với trường ở TP. Hồ Chí Minh,
     đường truyền kém phải nhờ nhắc lại, một tuần sau trường gọi lại nhận (Unit 69).
 
+Module Language (đợt 49, đưa lên `main` từng unit) — **unit khó** in đậm; mọi unit đủ bài tập trong sách:
+
+| Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 / Luyện nói chung | Thêm ngoài sách |
+|---|---|---|---|---|---|---|---|---|
+| 70 Common adjectives | `U70-common-adjectives` | 9:09 | 15 | 10 | 1–5 (bài 1: T / F; bài 3 Test yourself: tám tranh phần A, nhãn hiện khi Tom trả lời; bài 5 có câu hai đáp án) | Học từ mới thế nào (5) | 5 câu về lớp học tiếng Anh của bạn | hai hàng tranh phần A, Spotlight Position of adjectives, tám bong bóng phần B (bốn cảnh), Glossary hai cảnh; tạo từ trái nghĩa un- / im- / -less, Nghe và viết (đánh vần necessary, unusual) |
+
+Module Language (đợt 49) — tính từ, trạng từ, động từ bất quy tắc, cụm động từ, giới từ, từ nối, have, get:
+- **Tom:**
+  - tra từ bằng app, chép vở rồi đưa vào Anki; học từ mới thì đi quanh phòng đọc to, hai bạn cùng phòng thấy hơi "mad"; cho rằng
+    học tiếng Anh không chỉ có một cách nhưng phải luyện mỗi ngày (Unit 70).
+- **Emma:**
+  - bực khi học viên đến muộn mà không nhắn; thấy thanh điệu tiếng Việt khó, ghi từ tiếng Việt bằng bút chì vì hay sai dấu
+    (Unit 70).
+
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
 | Unit | Trang | Có thể khó (tới 15 phút) | Gợi ý phần nói | Hình trong sách (đã xem trang) |
@@ -1047,6 +1067,9 @@ unit. Module tiếp theo: **Language** (Unit 70–80, Review tr. 193–198): 70 
 and 'have got' (190–191), 80 'get' (192); Answer key tr. 221–224; chưa xem trang; ngữ pháp từ vựng nền cho cả bốn kỹ năng (từ nối
 cho Writing, giới từ thời gian cho Listening).
 
+Đợt 49 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 70. Đã xem trang tr. 172–192 và Answer key tr. 221–224 (bản quét
+đủ trang). Còn Unit 71–80.
+
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
 Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu theo chủ đề
@@ -1085,7 +1108,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 - **Word list của sách** (tr. 237–254, tức PDF 236–253; hai cột, mỗi từ kèm số unit):
   - Bản quét không có lớp chữ, nên OCR bằng rapidocr hai lần. Lần đầu lề trên 30 điểm làm mất dòng đầu mỗi cột; lần hai lề
     8 điểm thì đọc "11" thành "1l". Lấy hợp của hai lần rồi soát tay theo ảnh trang.
-  - Kết quả ở `work/wordlist.json`: 2084 mục của Unit 1–69 (1657 từ khác nhau); `level` để trống vì sách không chia cấp độ.
+  - Kết quả ở `work/wordlist.json`: 2250 mục của Unit 1–80 (1742 từ khác nhau); `level` để trống vì sách không chia cấp độ.
   - Đợt 37 thêm 246 mục Unit 17–23 từ cùng hai lần OCR. Soát khoảng hở giữa các dòng OCR (dòng bị bỏ) rồi xem ảnh: sót *get dressed*
     (17); bộ tách bỏ qua dòng *red* (18). Ba mục in số unit của bản thảo cũ (mục 3.3) xếp theo trang thật: *like* vào Unit 21, *have
     got* và *what's the matter?* vào Unit 22; câu chú thích ở `make_wordlist.py` và đầu kịch bản nghe – viết.
@@ -1117,6 +1140,11 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
     *camera* (as in speed camera) 69 là từ của Unit 32, nhưng video nghe – viết Unit 32 chỉ phủ khóa *speed camera* và video cũ
     không sửa, nên để Unit 69 như sách in, video Unit 69 phủ kèm chú thích. *bye bye, bye*, *hi, hi there*, *agree, agree with
     someone* mỗi dòng tách hai khóa; *text* (v, n) thêm loại từ `v, n` vào `make_wordlist.py`.
+  - Đợt 49 thêm 166 mục Unit 70–80 (85 từ chưa có ở Unit 1–69) ngay từ đầu đợt, hết Word list. Soát từng dòng có số unit 70–80
+    bằng tờ ảnh cắt dòng (hợp hai lần OCR) và khoảng hở giữa các dòng: không sót mục nào. Mục nhiều nghĩa giữ chú thích ở `def`
+    và chung một khóa: *get* sáu nghĩa (=arrive, =become, =buy, =obtain, =receive, =travel by), *take off* (=leave the ground,
+    =remove), *at* / *in* / *on* (=time ở Unit 74, =place ở Unit 76). *last night, last week, last year* và *this evening, this
+    weekend* (Unit 75) mỗi dòng tách từng khóa.
   - Soát đủ từ: `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U04 --level all` phải ra
     "chưa hiện: 0" (test kiểm mọi unit có video).
 - **Sinh kịch bản:** dữ liệu từng unit (từ, nghĩa, câu ví dụ, mục Word list, cách đọc `s` / `se`) ở `work/dictation/units_*.py`.
@@ -1142,7 +1170,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**69 video, 11:19:48** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**70 video, 11:30:01** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1215,6 +1243,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 67 · Saying sorry | `U67-saying-sorry-dictation` | 10:11 | 21 · 14 | 21 | 38 |
 | 68 · Opinions | `U68-opinions-dictation` | 10:07 | 20 · 10 | 21 | 38 |
 | 69 · Using the phone | `U69-using-the-phone-dictation` | 9:48 | 31 · 34 | 14 | 34 |
+| 70 · Common adjectives | `U70-common-adjectives-dictation` | 10:13 | 30 · 31 | 14 | 34 |
 
 ### 5.10 Thẻ từ trong app — ôn kiểu Anki theo unit (đợt 45–46)
 
@@ -1240,12 +1269,13 @@ như anki". Đợt 46: "từ vựng cần chia theo unit đang group lại theo 
 - Test `test_vocab_cards_from_dictation_and_words` (gom đúng, bỏ trùng, bỏ phần 3, ghi lại không đổi thì không ghi file) và
   `test_committed_vocab_matches_scripts` (file đã commit khớp kịch bản).
 - Đợt 45: Oxford Word Skills Basic 3254 thẻ, 69 unit (1903 từ trong sách, 1351 từ thêm); English Unlimited A2 101 thẻ (Unit 3–5).
+  Đợt 49 (module Language, từng unit): 3298 thẻ, 70 unit.
 
 **Mỗi unit một bộ thẻ** (đợt 46). Đợt 45 gộp thẻ theo module (227–445 từ một bộ, trộn lẫn nhiều unit). Người học: "từ vựng
 cần chia theo unit đang group lại theo module". Nay mỗi unit một bộ `BookCore.unitDeck`, đúng các từ của video nghe – viết
 unit đó (`BookCore.bookDeck` nối mọi unit cho lượt ôn chung).
-- Oxford: 40–56 từ một unit (trung bình 47), ví dụ Unit 60 có 46 từ (30 từ trong sách, 16 từ thêm). Unit 70–80 (module
-  Language) chưa có thẻ vì chưa có video.
+- Oxford: 40–56 từ một unit (trung bình 47), ví dụ Unit 60 có 46 từ (30 từ trong sách, 16 từ thêm). Module Language (đợt 49)
+  có thẻ ở từng unit đã có video nghe – viết: Unit 70 có 44 từ (30 + 14).
 - English Unlimited A2: Unit 3 có 11 từ, Unit 4 có 31, Unit 5 có 59.
 - Mã thẻ `<unit>:<chữ tiếng Anh viết thường>` (ví dụ `U60:nice to meet you`), như đợt 45, nên thẻ đã học giữ nguyên lịch
   ôn. Sửa nghĩa hay câu ví dụ thì giữ lịch ôn, đổi chữ tiếng Anh thì thành thẻ mới.
@@ -1273,7 +1303,7 @@ unit đó (`BookCore.bookDeck` nối mọi unit cho lượt ôn chung).
   ôn đến hạn và thẻ đang học của mọi unit, trộn ngẫu nhiên, không có từ mới. Giống bấm bộ thẻ cha trong Anki, chỉ khác là từ
   mới học trong từng unit.
 - Hết thẻ cần ôn thì ghi bao lâu nữa thẻ kế tiếp đến hạn.
-- Có thẻ này để thẻ đến hạn của 69 unit không nằm rải rác, phải mở từng unit mới ôn được.
+- Có thẻ này để thẻ đến hạn của mọi unit không nằm rải rác, phải mở từng unit mới ôn được.
 
 🔊 dùng giọng đọc của trình duyệt (`speechSynthesis`, en-GB); máy không có giọng thì không có nút.
 
@@ -1313,7 +1343,8 @@ Trên máy chủ, mỗi tài liệu `db` tối đa 256 KiB. Học hết bộ Oxf
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 70 trở đi theo mục 5 (checklist P2-59), module Language (cuối mục 5.8). Mỗi unit hai video: bài giảng
-   (mục 5) và nghe – viết (mục 5.9). Video nghe – viết của mỗi unit tự thêm thẻ từ cho unit đó (mục 5.10).
+1. Video Unit 71 trở đi theo mục 5 (checklist P2-59, P2-84), module Language (cuối mục 5.8): xong unit nào thì đưa lên
+   `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9). Video nghe – viết của mỗi unit tự thêm
+   thẻ từ cho unit đó (mục 5.10).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.
