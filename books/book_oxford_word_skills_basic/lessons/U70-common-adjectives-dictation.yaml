@@ -1,0 +1,307 @@
+# Video nghe – viết (dictation) Unit 70 · Common adjectives — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U70-common-adjectives-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U70 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 70 có 31 mục, mỗi mục một dòng (đọc theo cặp trái nghĩa như trang sách); only (adj) và way đọc trong
+# it's the only way. Câu ví dụ trung tính (không phải chuyện của Emma hay Tom).
+id: U70-common-adjectives-dictation
+activity: U70-words
+title: "Unit 70 · Common adjectives"
+subtitle: "Dictation · listen and write: common adjectives"
+title_vi: "Nghe – viết 10 phút: tính từ thông dụng — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 70"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 70: Common adjectives. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy: Common adjectives. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 70: tính từ thông dụng. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 30 words from the book. You hear each word twice, and then an example sentence twice. Then 14 more useful words, and 34 useful sentences for conversation.", "say": "There are three parts. First, thirty words from the book. You hear each word twice, and then an example sentence twice. Then fourteen more useful words, and thirty-four useful sentences for conversation.", "vi": "Ba phần: 30 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 14 từ thêm, 34 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "asleep", "vi": "đang ngủ", "ex": "The baby is asleep in her bed.", "w": ["asleep"]}
+      - {"n": 2, "answer": "awake", "vi": "thức", "ex": "Are you still awake? It's midnight!", "w": ["awake"]}
+      - {"n": 3, "answer": "dead", "vi": "chết", "ex": "The bird in the garden is dead.", "w": ["dead"]}
+      - {"n": 4, "answer": "alive", "vi": "còn sống", "ex": "Is the fish still alive?", "w": ["alive"]}
+      - {"n": 5, "answer": "strong", "vi": "khỏe", "ex": "Elephants are very strong animals.", "w": ["strong"]}
+      - {"n": 6, "answer": "weak", "vi": "yếu", "ex": "He felt weak after the flu.", "w": ["weak"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. asleep. asleep. The baby is asleep in her bed. The baby is asleep in her bed.", "focus": 0}
+      - {"emma": "Two. awake. awake. Are you still awake? It's midnight! Are you still awake? It's midnight!", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. dead. dead. The bird in the garden is dead. The bird in the garden is dead.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. alive. alive. Is the fish still alive? Is the fish still alive?", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. strong. strong. Elephants are very strong animals. Elephants are very strong animals.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. weak. weak. He felt weak after the flu. He felt weak after the flu.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "rich", "vi": "giàu", "ex": "She's a rich woman with three houses.", "w": ["rich"]}
+      - {"n": 8, "answer": "poor", "vi": "nghèo", "ex": "Many poor families live in the countryside.", "w": ["poor"]}
+      - {"n": 9, "answer": "common", "vi": "phổ biến", "ex": "Smith is a very common name in England.", "w": ["common"]}
+      - {"n": 10, "answer": "unusual", "vi": "hiếm, lạ", "ex": "That's an unusual name. Where is it from?", "w": ["unusual"]}
+      - {"n": 11, "answer": "useful", "vi": "có ích", "ex": "A good dictionary is very useful.", "w": ["useful"]}
+      - {"n": 12, "answer": "useless", "vi": "vô dụng", "ex": "This old phone is useless. It doesn't work.", "w": ["useless"]}
+    lines:
+      - {"emma": "Seven. rich. rich. She's a rich woman with three houses. She's a rich woman with three houses.", "focus": 0}
+      - {"emma": "Eight. poor. poor. Many poor families live in the countryside. Many poor families live in the countryside.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. common. common. Smith is a very common name in England. Smith is a very common name in England.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. unusual. unusual. That's an unusual name. Where is it from? That's an unusual name. Where is it from?", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. useful. useful. A good dictionary is very useful. A good dictionary is very useful.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. useless. useless. This old phone is useless. It doesn't work. This old phone is useless. It doesn't work.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "wide", "vi": "rộng", "ex": "The river is very wide here.", "w": ["wide"]}
+      - {"n": 14, "answer": "narrow", "vi": "hẹp", "ex": "The streets in the old town are very narrow.", "w": ["narrow"]}
+      - {"n": 15, "answer": "noisy", "vi": "ồn ào", "ex": "The children are very noisy today.", "w": ["noisy"]}
+      - {"n": 16, "answer": "quiet", "vi": "yên lặng", "ex": "The library is always quiet.", "w": ["quiet"]}
+      - {"n": 17, "answer": "helpful", "vi": "có ích, sẵn lòng giúp", "ex": "The woman at the station was very helpful.", "w": ["helpful"]}
+      - {"n": 18, "answer": "annoying", "vi": "gây bực mình", "ex": "It's very annoying when people are late.", "w": ["annoying"]}
+    lines:
+      - {"emma": "Thirteen. wide. wide. The river is very wide here. The river is very wide here.", "focus": 0}
+      - {"emma": "Fourteen. narrow. narrow. The streets in the old town are very narrow. The streets in the old town are very narrow.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. noisy. noisy. The children are very noisy today. The children are very noisy today.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. quiet. quiet. The library is always quiet. The library is always quiet.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. helpful. helpful. The woman at the station was very helpful. The woman at the station was very helpful.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. annoying. annoying. It's very annoying when people are late. It's very annoying when people are late.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "irritating", "vi": "làm bực mình", "ex": "That noise is really irritating.", "w": ["irritating"]}
+      - {"n": 20, "answer": "clear", "vi": "rõ ràng, dễ hiểu", "ex": "The teacher gave us clear instructions.", "w": ["clear"]}
+      - {"n": 21, "answer": "confusing", "vi": "khó hiểu, dễ nhầm", "ex": "English spelling is very confusing.", "w": ["confusing"]}
+      - {"n": 22, "answer": "possible", "vi": "có thể", "ex": "Is it possible to change my ticket?", "w": ["possible"]}
+      - {"n": 23, "answer": "impossible", "vi": "không thể", "ex": "It's impossible to remember everything.", "w": ["impossible"]}
+      - {"n": 24, "answer": "necessary", "vi": "cần thiết", "ex": "Is it necessary to book a table?", "w": ["necessary"]}
+    lines:
+      - {"emma": "Nineteen. irritating. irritating. That noise is really irritating. That noise is really irritating.", "focus": 0}
+      - {"emma": "Twenty. clear. clear. The teacher gave us clear instructions. The teacher gave us clear instructions.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. confusing. confusing. English spelling is very confusing. English spelling is very confusing.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. possible. possible. Is it possible to change my ticket? Is it possible to change my ticket?", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. impossible. impossible. It's impossible to remember everything. It's impossible to remember everything.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. necessary. necessary. Is it necessary to book a table? Is it necessary to book a table?", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–30)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "unnecessary", "vi": "không cần thiết", "ex": "Two dictionaries? One of them is unnecessary.", "w": ["unnecessary"]}
+      - {"n": 26, "answer": "strange", "vi": "lạ", "ex": "He writes new words on his hand. It's a strange habit.", "w": ["strange"]}
+      - {"n": 27, "answer": "odd", "vi": "kỳ quặc", "ex": "Their cat is a bit odd. It likes dog food.", "w": ["odd"]}
+      - {"n": 28, "answer": "mad", "vi": "điên, gàn", "ex": "Some students think Ivan is mad.", "w": ["mad"]}
+      - {"n": 29, "answer": "crazy", "vi": "điên rồ", "ex": "Working every day of the year is crazy!", "w": ["crazy"]}
+      - {"n": 30, "answer": "it's the only way", "vi": "chỉ có cách đó", "ex": "Practise every day. It's the only way to learn.", "w": ["only", "way"]}
+    lines:
+      - {"emma": "Twenty-five. unnecessary. unnecessary. Two dictionaries? One of them is unnecessary. Two dictionaries? One of them is unnecessary.", "focus": 0}
+      - {"emma": "Twenty-six. strange. strange. He writes new words on his hand. It's a strange habit. He writes new words on his hand. It's a strange habit.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. odd. odd. Their cat is a bit odd. It likes dog food. Their cat is a bit odd. It likes dog food.", "focus": 2, "reveal": [26]}
+      - {"emma": "Twenty-eight. mad. mad. Some students think Ivan is mad. Some students think Ivan is mad.", "focus": 3, "reveal": [27]}
+      - {"emma": "Twenty-nine. crazy. crazy. Working every day of the year is crazy! Working every day of the year is crazy!", "focus": 4, "reveal": [28]}
+      - {"emma": "Thirty. it's the only way. it's the only way. Practise every day. It's the only way to learn. Practise every day. It's the only way to learn.", "focus": 5, "reveal": [29]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [30]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (31–36)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 31, "answer": "careful", "vi": "cẩn thận", "ex": "Be careful! The floor is wet."}
+      - {"n": 32, "answer": "careless", "vi": "cẩu thả", "ex": "That was a careless mistake."}
+      - {"n": 33, "answer": "polite", "vi": "lịch sự", "ex": "It's polite to say thank you."}
+      - {"n": 34, "answer": "impolite", "vi": "bất lịch sự", "ex": "It's impolite to talk with your mouth full."}
+      - {"n": 35, "answer": "unhelpful", "vi": "không giúp gì", "ex": "The man at the ticket office was very unhelpful."}
+      - {"n": 36, "answer": "normal", "vi": "bình thường", "ex": "It's normal to feel nervous before an exam."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Thirty-one. careful. careful. Be careful! The floor is wet. Be careful! The floor is wet.", "focus": 0}
+      - {"tom": "Thirty-two. careless. careless. That was a careless mistake. That was a careless mistake.", "focus": 1, "reveal": [31]}
+      - {"tom": "Thirty-three. polite. polite. It's polite to say thank you. It's polite to say thank you.", "focus": 2, "reveal": [32]}
+      - {"tom": "Thirty-four. impolite. impolite. It's impolite to talk with your mouth full. It's impolite to talk with your mouth full.", "focus": 3, "reveal": [33]}
+      - {"tom": "Thirty-five. unhelpful. unhelpful. The man at the ticket office was very unhelpful. The man at the ticket office was very unhelpful.", "focus": 4, "reveal": [34]}
+      - {"tom": "Thirty-six. normal. normal. It's normal to feel nervous before an exam. It's normal to feel nervous before an exam.", "focus": 5, "reveal": [35]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [36]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (37–40)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 37, "answer": "simple", "vi": "đơn giản", "ex": "The instructions are very simple."}
+      - {"n": 38, "answer": "complicated", "vi": "phức tạp", "ex": "This form is too complicated."}
+      - {"n": 39, "answer": "crowded", "vi": "đông đúc", "ex": "The buses are very crowded in the morning."}
+      - {"n": 40, "answer": "empty", "vi": "trống, vắng", "ex": "The streets are empty at night."}
+    lines:
+      - {"tom": "Thirty-seven. simple. simple. The instructions are very simple. The instructions are very simple.", "focus": 0}
+      - {"tom": "Thirty-eight. complicated. complicated. This form is too complicated. This form is too complicated.", "focus": 1, "reveal": [37]}
+      - {"tom": "Thirty-nine. crowded. crowded. The buses are very crowded in the morning. The buses are very crowded in the morning.", "focus": 2, "reveal": [38]}
+      - {"tom": "Forty. empty. empty. The streets are empty at night. The streets are empty at night.", "focus": 3, "reveal": [39]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [40]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (41–44)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 41, "answer": "safe", "vi": "an toàn", "ex": "Is it safe to swim here?"}
+      - {"n": 42, "answer": "dangerous", "vi": "nguy hiểm", "ex": "It's dangerous to drive fast in the rain."}
+      - {"n": 43, "answer": "modern", "vi": "hiện đại", "ex": "The new library is very modern."}
+      - {"n": 44, "answer": "traditional", "vi": "truyền thống", "ex": "Tet is a traditional holiday in Vietnam."}
+    lines:
+      - {"tom": "Forty-one. safe. safe. Is it safe to swim here? Is it safe to swim here?", "focus": 0}
+      - {"tom": "Forty-two. dangerous. dangerous. It's dangerous to drive fast in the rain. It's dangerous to drive fast in the rain.", "focus": 1, "reveal": [41]}
+      - {"tom": "Forty-three. modern. modern. The new library is very modern. The new library is very modern.", "focus": 2, "reveal": [42]}
+      - {"tom": "Forty-four. traditional. traditional. Tet is a traditional holiday in Vietnam. Tet is a traditional holiday in Vietnam.", "focus": 3, "reveal": [43]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [44]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (45–50)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 45, "answer": "Is it possible to come a bit later?", "vi": "Đến muộn một chút được không?"}
+      - {"n": 46, "answer": "Sorry, that's impossible.", "vi": "Xin lỗi, không được đâu."}
+      - {"n": 47, "answer": "Is it necessary to bring a dictionary?", "vi": "Có cần mang từ điển không?"}
+      - {"n": 48, "answer": "No, it's unnecessary. We've got one in class.", "vi": "Không cần đâu. Trong lớp có rồi."}
+      - {"n": 49, "answer": "Thanks, that's really helpful.", "vi": "Cảm ơn, giúp được nhiều lắm."}
+      - {"n": 50, "answer": "You're welcome.", "vi": "Không có gì."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-five. Is it possible to come a bit later? Is it possible to come a bit later?", "focus": 0}
+      - {"tom": "Forty-six. Sorry, that's impossible. Sorry, that's impossible.", "focus": 1, "reveal": [45]}
+      - {"tom": "Forty-seven. Is it necessary to bring a dictionary? Is it necessary to bring a dictionary?", "focus": 2, "reveal": [46]}
+      - {"emma": "Forty-eight. No, it's unnecessary. We've got one in class. No, it's unnecessary. We've got one in class.", "focus": 3, "reveal": [47]}
+      - {"tom": "Forty-nine. Thanks, that's really helpful. Thanks, that's really helpful.", "focus": 4, "reveal": [48]}
+      - {"emma": "Fifty. You're welcome. You're welcome.", "focus": 5, "reveal": [49]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [50]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (51–56)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 51, "answer": "Sorry, that isn't very clear.", "vi": "Xin lỗi, chỗ đó chưa rõ lắm."}
+      - {"n": 52, "answer": "OK, I'll say it again more slowly.", "vi": "Được, tôi nói lại chậm hơn nhé."}
+      - {"n": 53, "answer": "This map is really confusing.", "vi": "Bản đồ này khó hiểu quá."}
+      - {"n": 54, "answer": "Let me help you. We're here.", "vi": "Để tôi giúp. Chúng ta đang ở đây."}
+      - {"n": 55, "answer": "Is the baby asleep?", "vi": "Em bé ngủ chưa?"}
+      - {"n": 56, "answer": "Yes, so please be quiet.", "vi": "Ngủ rồi, nên làm ơn giữ yên lặng."}
+    lines:
+      - {"emma": "Fifty-one. Sorry, that isn't very clear. Sorry, that isn't very clear.", "focus": 0}
+      - {"tom": "Fifty-two. OK, I'll say it again more slowly. OK, I'll say it again more slowly.", "focus": 1, "reveal": [51]}
+      - {"tom": "Fifty-three. This map is really confusing. This map is really confusing.", "focus": 2, "reveal": [52]}
+      - {"emma": "Fifty-four. Let me help you. We're here. Let me help you. We're here.", "focus": 3, "reveal": [53]}
+      - {"emma": "Fifty-five. Is the baby asleep? Is the baby asleep?", "focus": 4, "reveal": [54]}
+      - {"tom": "Fifty-six. Yes, so please be quiet. Yes, so please be quiet.", "focus": 5, "reveal": [55]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [56]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (57–62)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 57, "answer": "Is that name common in England?", "vi": "Tên đó có phổ biến ở Anh không?"}
+      - {"n": 58, "answer": "No, it's quite unusual.", "vi": "Không, khá hiếm."}
+      - {"n": 59, "answer": "It's very noisy here. Let's go somewhere else.", "vi": "Ở đây ồn quá. Đi chỗ khác đi."}
+      - {"n": 60, "answer": "Good idea. There's a quiet café near here.", "vi": "Hay đấy. Gần đây có quán cà phê yên tĩnh."}
+      - {"n": 61, "answer": "Isn't it annoying when the bus is late?", "vi": "Xe buýt đến muộn bực mình nhỉ?"}
+      - {"n": 62, "answer": "Yes, it's really irritating.", "vi": "Ừ, rất bực mình."}
+    lines:
+      - {"tom": "Fifty-seven. Is that name common in England? Is that name common in England?", "focus": 0}
+      - {"emma": "Fifty-eight. No, it's quite unusual. No, it's quite unusual.", "focus": 1, "reveal": [57]}
+      - {"emma": "Fifty-nine. It's very noisy here. Let's go somewhere else. It's very noisy here. Let's go somewhere else.", "focus": 2, "reveal": [58]}
+      - {"tom": "Sixty. Good idea. There's a quiet café near here. Good idea. There's a quiet café near here.", "focus": 3, "reveal": [59]}
+      - {"emma": "Sixty-one. Isn't it annoying when the bus is late? Isn't it annoying when the bus is late?", "focus": 4, "reveal": [60]}
+      - {"tom": "Sixty-two. Yes, it's really irritating. Yes, it's really irritating.", "focus": 5, "reveal": [61]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [62]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (63–68)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 63, "answer": "That's a strange thing to do!", "vi": "Làm thế lạ thật!"}
+      - {"n": 64, "answer": "I know. It's a bit odd, but it works.", "vi": "Biết mà. Hơi kỳ, nhưng có hiệu quả."}
+      - {"n": 65, "answer": "Are you crazy? It's raining!", "vi": "Bạn điên à? Trời đang mưa!"}
+      - {"n": 66, "answer": "Don't worry. I've got an umbrella.", "vi": "Đừng lo. Mình có ô."}
+      - {"n": 67, "answer": "This app is really useful.", "vi": "Ứng dụng này có ích thật."}
+      - {"n": 68, "answer": "Really? I think it's useless.", "vi": "Thật à? Mình thấy nó vô dụng."}
+    lines:
+      - {"tom": "Sixty-three. That's a strange thing to do! That's a strange thing to do!", "focus": 0}
+      - {"emma": "Sixty-four. I know. It's a bit odd, but it works. I know. It's a bit odd, but it works.", "focus": 1, "reveal": [63]}
+      - {"emma": "Sixty-five. Are you crazy? It's raining! Are you crazy? It's raining!", "focus": 2, "reveal": [64]}
+      - {"tom": "Sixty-six. Don't worry. I've got an umbrella. Don't worry. I've got an umbrella.", "focus": 3, "reveal": [65]}
+      - {"emma": "Sixty-seven. This app is really useful. This app is really useful.", "focus": 4, "reveal": [66]}
+      - {"tom": "Sixty-eight. Really? I think it's useless. Really? I think it's useless.", "focus": 5, "reveal": [67]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [68]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (69–74)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 69, "answer": "Is the river wide here?", "vi": "Chỗ này sông có rộng không?"}
+      - {"n": 70, "answer": "No, it's quite narrow.", "vi": "Không, khá hẹp."}
+      - {"n": 71, "answer": "Practise every day. It's the only way.", "vi": "Luyện mỗi ngày. Chỉ có cách đó thôi."}
+      - {"n": 72, "answer": "That's good advice. Thank you.", "vi": "Lời khuyên hay đấy. Cảm ơn."}
+      - {"n": 73, "answer": "Can you carry this box? It's very heavy.", "vi": "Bạn bê hộp này được không? Nặng lắm."}
+      - {"n": 74, "answer": "Sorry, I'm not strong enough.", "vi": "Xin lỗi, tôi không đủ khỏe."}
+    lines:
+      - {"tom": "Sixty-nine. Is the river wide here? Is the river wide here?", "focus": 0}
+      - {"emma": "Seventy. No, it's quite narrow. No, it's quite narrow.", "focus": 1, "reveal": [69]}
+      - {"emma": "Seventy-one. Practise every day. It's the only way. Practise every day. It's the only way.", "focus": 2, "reveal": [70]}
+      - {"tom": "Seventy-two. That's good advice. Thank you. That's good advice. Thank you.", "focus": 3, "reveal": [71]}
+      - {"tom": "Seventy-three. Can you carry this box? It's very heavy. Can you carry this box? It's very heavy.", "focus": 4, "reveal": [72]}
+      - {"emma": "Seventy-four. Sorry, I'm not strong enough. Sorry, I'm not strong enough.", "focus": 5, "reveal": [73]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [74]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (75–78)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 75, "answer": "Is it common to leave a tip in Vietnam?", "vi": "Ở Việt Nam có hay để lại tiền boa không?"}
+      - {"n": 76, "answer": "Not really. It isn't necessary.", "vi": "Không hẳn. Không bắt buộc."}
+      - {"n": 77, "answer": "Be careful! That road is dangerous.", "vi": "Cẩn thận! Đường đó nguy hiểm."}
+      - {"n": 78, "answer": "Don't worry. I'll use the bridge. It's safe.", "vi": "Đừng lo. Tôi đi cầu. An toàn mà."}
+    lines:
+      - {"emma": "Seventy-five. Is it common to leave a tip in Vietnam? Is it common to leave a tip in Vietnam?", "focus": 0}
+      - {"tom": "Seventy-six. Not really. It isn't necessary. Not really. It isn't necessary.", "focus": 1, "reveal": [75]}
+      - {"tom": "Seventy-seven. Be careful! That road is dangerous. Be careful! That road is dangerous.", "focus": 2, "reveal": [76]}
+      - {"emma": "Seventy-eight. Don't worry. I'll use the bridge. It's safe. Don't worry. I'll use the bridge. It's safe.", "focus": 3, "reveal": [77]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [78]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 71.", "say": "Well done! See you in Unit seventy-one.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 71."}
+

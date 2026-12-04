@@ -5,6 +5,84 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 49 — 04/12/2026: Oxford Word Skills Basic — module Language (Unit 70), 2 video
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 48 (đã lên `main`). Xong unit nào thì đưa lên `main` một commit. Checklist
+P2-84 (và P2-59); chi tiết ở [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
+
+### Yêu cầu
+
+Người học: "complete module cuối của sách oxford basic xong rồi commit push main luôn" — module Language (Unit 70–80), module
+cuối của sách. Như đợt 42–44: mỗi unit hai video (bài giảng, nghe – viết), xong unit nào đưa lên `main` unit đó ("tiếp tục xong
+tới đâu commit push main tới đó"); không sửa video cũ ("ko sửa cái cũ"); không khoảng lặng từ 3 giây.
+
+### Đã làm
+
+- **Word list Unit 70–80** (166 mục, 85 từ chưa có ở Unit 1–69) thêm vào `work/wordlist.json` ngay từ đầu đợt, hết Word list
+  cuối sách (nay 2250 mục). Hai lần OCR như đợt 37–44, soát từng dòng bằng tờ ảnh cắt dòng: không sót mục nào. Mục nhiều nghĩa
+  giữ chú thích ở `def` (*get* sáu nghĩa, *at* / *in* / *on* =time và =place, *take off* hai nghĩa); dòng *last night, last
+  week, last year* và *this evening, this weekend* tách từng khóa.
+- **Unit 70 Common adjectives** (unit thường, tr. 172–173, Answer key tr. 221): cặp tính từ trái nghĩa phần A (hai hàng tranh,
+  khung theo tranh), Spotlight Position of adjectives (alive, awake, asleep không đứng trước danh từ), thói quen trong lớp phần B
+  (tám bong bóng, bốn cảnh) và Glossary (hai cảnh). Đủ bài 1–5; bài 3 Test yourself dùng tám tranh, nhãn hiện khi Tom trả lời.
+  Thêm tạo từ trái nghĩa un- / im- / -less, Nghe và viết, Nói 1 (học từ mới thế nào), Nói 2.
+
+| Unit | Video | Dài | Cảnh có hình | Bài trong sách |
+|---|---|---|---|---|
+| 70 Common adjectives | `U70-common-adjectives` | 9:09 | 10 | 1–5 (bài 3: Test yourself) |
+
+- **1 video nghe – viết** (10:13), sinh từ `work/dictation/units_70_80.py` (mới): đủ mọi mục Word list của unit, từ thêm theo
+  chủ đề, câu giao tiếp khớp hồ sơ nhân vật; không `pause`.
+
+| Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
+|---|---|---|---|---|---|
+| 70 · Common adjectives | `U70-common-adjectives-dictation` | 10:13 | 30 · 31 | 14 | 34 |
+
+- Thẻ từ: Unit 70 có 44 thẻ (30 từ trong sách, 14 từ thêm); `vocab.json` nay 3298 thẻ, 70 unit.
+
+Thử và sửa trong lúc làm:
+- **Dài hơn ước lượng** (Unit 70): bài giảng ước 8:30, dựng thật 9:09 (+7,6 %); nghe – viết ước 9:40, dựng thật 10:13 (+5,7 %).
+  Unit thường nhắm ước dưới 9:15 (file 09 mục 5.6).
+- **use (động từ)**: hai câu Kokoro đọc /juːs/ → `say` "yooz" (bảng `say` file 09 mục 5.5).
+- **Dựng song song**: máy 4 nhân, một lần dựng dùng khoảng 2 nhân, nên dựng hai video cùng lúc. Unit sau dựng trong thư mục nháp
+  ngoài repo (liên kết tới sách), xong thì chép kịch bản, video và mục `lessons.json` vào sách, để mỗi commit chỉ có unit đã xong.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_oxford_word_skills_basic/lessons/U70-common-adjectives.yaml` (+ `.mp4`) | Video bài giảng Unit 70 |
+| `books/book_oxford_word_skills_basic/lessons/U70-common-adjectives-dictation.yaml` (+ `.mp4`), `lessons.json` | Video nghe – viết Unit 70 |
+| `books/book_oxford_word_skills_basic/lessons/vocab.json` | Thẻ từ Unit 70 (44 thẻ) |
+| `books/book_oxford_word_skills_basic/work/dictation/units_70_80.py` | Mới: dữ liệu nghe – viết Unit 70 |
+| `books/book_oxford_word_skills_basic/work/wordlist.json` | Word list Unit 70–80 (166 mục) |
+| `agents/tests/test_lesson_video.py` | Đợt 49 trong mô tả test |
+| `tests/web/book.e2e.mjs` | Thẻ sách 140 video; Unit 1–70 mỗi unit hai nút; 70 thanh từ vựng, 3298 từ |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Đầu file, mục 5.6, 5.7, 5.8, 5.9, 5.10, 6 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-84; đợt 49 ở P2-59 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 49 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic có 92 phiên, 140 video (70 bài giảng, 70 nghe – viết) |
+| `cd agents && python -m pytest -q` | 167 passed, 5 skipped (5 test video tiếng Nhật cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK, mọi bước; thẻ Oxford 140 video, Unit 1–70 mỗi unit hai nút (bài giảng 7–10 phút; nghe – viết 9–10 phút), 70 thanh từ vựng, 3298 từ |
+| `python -m lesson_video check` / `phonemes` (2 kịch bản) | Hợp lệ, không còn ⚠ |
+| `python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U70 --level all` | "chưa hiện: 0" |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` (2 video) | Không có khoảng lặng từ 3 giây. Bài giảng: dài nhất 2,40 giây (cuối cảnh tự trả lời); nghe – viết: dài nhất 2,06 giây |
+| Xem trước khung hình (`scenepick.py`, thư mục xem thử ngoài repo) và khung hình bản dựng | Khung đỏ đúng tranh, đúng bong bóng; nhãn bài 3 hiện đúng lúc; chữ trên hình đủ to |
+
+### Còn treo
+
+- Unit 71–80 chưa có video (P2-84): làm tiếp, xong unit nào đưa lên `main` unit đó.
+- Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
+
+---
+
 ## Đợt 48 — 03/12/2026: Lời luôn hiện trên video, phụ đề khi phát audio của sách (dựng lại Unit 4–5)
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 47 (đã lên `main`). Checklist P2-83; chi tiết ở
