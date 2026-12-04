@@ -1,0 +1,301 @@
+# Video nghe – viết (dictation) Unit 71 · Common adverbs — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U71-common-adverbs-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U71 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 71 chỉ có 10 mục; phần 1 thêm cụm và câu trên trang 174–175 (only five minutes, even taller,
+# a bit, very, gradable / ungradable và tính từ không có mức độ trong Spotlight).
+id: U71-common-adverbs-dictation
+activity: U71-words
+title: "Unit 71 · Common adverbs"
+subtitle: "Dictation · listen and write: common adverbs"
+title_vi: "Nghe – viết 10 phút: trạng từ thông dụng — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 71"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 71: Common adverbs. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-one: Common adverbs. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 71: trạng từ thông dụng. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 25 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 32 useful sentences for conversation.", "say": "There are three parts. First, twenty-five words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-two useful sentences for conversation.", "vi": "Ba phần: 25 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 32 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "only", "vi": "chỉ", "ex": "She was only seventeen when she got married.", "w": ["only"]}
+      - {"n": 2, "answer": "only five minutes", "vi": "chỉ năm phút", "ex": "We can walk to the station. It's only five minutes."}
+      - {"n": 3, "answer": "even", "vi": "thậm chí, ngay cả", "ex": "It's cold here, even in summer.", "w": ["even"]}
+      - {"n": 4, "answer": "even taller", "vi": "còn cao hơn nữa", "ex": "My brother is tall, but my sister is even taller."}
+      - {"n": 5, "answer": "still", "vi": "vẫn", "ex": "After twenty-five years, I still love my job.", "w": ["still"]}
+      - {"n": 6, "answer": "still in London", "vi": "vẫn ở London", "ex": "Do they live in Paris now? No, they're still in London."}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. only. only. She was only seventeen when she got married. She was only seventeen when she got married.", "focus": 0}
+      - {"emma": "Two. only five minutes. only five minutes. We can walk to the station. It's only five minutes. We can walk to the station. It's only five minutes.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. even. even. It's cold here, even in summer. It's cold here, even in summer.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. even taller. even taller. My brother is tall, but my sister is even taller. My brother is tall, but my sister is even taller.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. still. still. After twenty-five years, I still love my job. After twenty-five years, I still love my job.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. still in London. still in London. Do they live in Paris now? No, they're still in London. Do they live in Paris now? No, they're still in London.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "especially", "vi": "đặc biệt là", "ex": "It's very hot here, especially in July and August.", "w": ["especially"]}
+      - {"n": 8, "answer": "particularly", "vi": "đặc biệt là", "ex": "We liked the towns in the south, particularly Seville.", "w": ["particularly"]}
+      - {"n": 9, "answer": "a bit", "vi": "hơi, một chút", "ex": "The lesson was a bit boring."}
+      - {"n": 10, "answer": "a little", "vi": "hơi, một chút", "ex": "It's a little warmer than yesterday.", "w": ["little"]}
+      - {"n": 11, "answer": "quite", "vi": "khá", "ex": "The film was quite interesting.", "w": ["quite"]}
+      - {"n": 12, "answer": "very", "vi": "rất", "ex": "The town is very big."}
+    lines:
+      - {"emma": "Seven. especially. especially. It's very hot here, especially in July and August. It's very hot here, especially in July and August.", "focus": 0}
+      - {"emma": "Eight. particularly. particularly. We liked the towns in the south, particularly Seville. We liked the towns in the south, particularly Seville.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. a bit. a bit. The lesson was a bit boring. The lesson was a bit boring.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. a little. a little. It's a little warmer than yesterday. It's a little warmer than yesterday.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. quite. quite. The film was quite interesting. The film was quite interesting.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. very. very. The town is very big. The town is very big.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "extremely", "vi": "cực kỳ", "ex": "I was extremely tired by six o'clock.", "w": ["extremely"]}
+      - {"n": 14, "answer": "extremely busy", "vi": "cực kỳ bận", "ex": "We were extremely busy on Saturday."}
+      - {"n": 15, "answer": "absolutely", "vi": "hoàn toàn, vô cùng", "ex": "The party was absolutely fantastic.", "w": ["absolutely"]}
+      - {"n": 16, "answer": "really", "vi": "thật sự, rất", "ex": "The restaurant was really good.", "w": ["really"]}
+      - {"n": 17, "answer": "I really liked it", "vi": "tôi rất thích nó", "ex": "I saw the film last night. I really liked it."}
+      - {"n": 18, "answer": "gradable", "vi": "có mức độ", "ex": "Good, big and tired are gradable adjectives."}
+    lines:
+      - {"emma": "Thirteen. extremely. extremely. I was extremely tired by six o'clock. I was extremely tired by six o'clock.", "focus": 0}
+      - {"emma": "Fourteen. extremely busy. extremely busy. We were extremely busy on Saturday. We were extremely busy on Saturday.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. absolutely. absolutely. The party was absolutely fantastic. The party was absolutely fantastic.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. really. really. The restaurant was really good. The restaurant was really good.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. I really liked it. I really liked it. I saw the film last night. I really liked it. I saw the film last night. I really liked it.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. gradable. gradable. Good, big and tired are gradable adjectives. Good, big and tired are gradable adjectives.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "ungradable", "vi": "không có mức độ", "ex": "Perfect and delicious are ungradable adjectives."}
+      - {"n": 20, "answer": "delicious", "vi": "ngon", "ex": "This soup is absolutely delicious."}
+      - {"n": 21, "answer": "fantastic", "vi": "tuyệt vời", "ex": "The concert was absolutely fantastic."}
+      - {"n": 22, "answer": "enormous", "vi": "khổng lồ", "ex": "Their new house is absolutely enormous."}
+    lines:
+      - {"emma": "Nineteen. ungradable. ungradable. Perfect and delicious are ungradable adjectives. Perfect and delicious are ungradable adjectives.", "focus": 0}
+      - {"emma": "Twenty. delicious. delicious. This soup is absolutely delicious. This soup is absolutely delicious.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. fantastic. fantastic. The concert was absolutely fantastic. The concert was absolutely fantastic.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. enormous. enormous. Their new house is absolutely enormous. Their new house is absolutely enormous.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–25)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "awful", "vi": "tệ hại", "ex": "The weather was absolutely awful."}
+      - {"n": 24, "answer": "wonderful", "vi": "tuyệt diệu", "ex": "We had a really wonderful holiday."}
+      - {"n": 25, "answer": "perfect", "vi": "hoàn hảo", "ex": "Your English is absolutely perfect!"}
+    lines:
+      - {"emma": "Twenty-three. awful. awful. The weather was absolutely awful. The weather was absolutely awful.", "focus": 0}
+      - {"emma": "Twenty-four. wonderful. wonderful. We had a really wonderful holiday. We had a really wonderful holiday.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. perfect. perfect. Your English is absolutely perfect! Your English is absolutely perfect!", "focus": 2, "reveal": [24]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [25]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (26–31)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 26, "answer": "almost", "vi": "gần như", "ex": "It's almost midnight."}
+      - {"n": 27, "answer": "nearly", "vi": "gần như, suýt", "ex": "I'm nearly ready. Give me two minutes."}
+      - {"n": 28, "answer": "too", "vi": "quá", "ex": "This coffee is too hot to drink."}
+      - {"n": 29, "answer": "enough", "vi": "đủ", "ex": "Is the room big enough for three people?"}
+      - {"n": 30, "answer": "so", "vi": "rất, quá", "ex": "Thank you so much!"}
+      - {"n": 31, "answer": "totally", "vi": "hoàn toàn", "ex": "I totally agree with you."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-six. almost. almost. It's almost midnight. It's almost midnight.", "focus": 0}
+      - {"tom": "Twenty-seven. nearly. nearly. I'm nearly ready. Give me two minutes. I'm nearly ready. Give me two minutes.", "focus": 1, "reveal": [26]}
+      - {"tom": "Twenty-eight. too. too. This coffee is too hot to drink. This coffee is too hot to drink.", "focus": 2, "reveal": [27]}
+      - {"tom": "Twenty-nine. enough. enough. Is the room big enough for three people? Is the room big enough for three people?", "focus": 3, "reveal": [28]}
+      - {"tom": "Thirty. so. so. Thank you so much! Thank you so much!", "focus": 4, "reveal": [29]}
+      - {"tom": "Thirty-one. totally. totally. I totally agree with you. I totally agree with you.", "focus": 5, "reveal": [30]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [31]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "completely", "vi": "hoàn toàn", "ex": "I completely forgot your birthday. Sorry!"}
+      - {"n": 33, "answer": "pretty", "vi": "khá (thân mật)", "ex": "The test was pretty easy."}
+      - {"n": 34, "answer": "fairly", "vi": "khá, tương đối", "ex": "My English is fairly good now."}
+      - {"n": 35, "answer": "hardly", "vi": "hầu như không", "ex": "I could hardly hear you. It was very noisy."}
+      - {"n": 36, "answer": "incredibly", "vi": "cực kỳ, khó tin", "ex": "The exam was incredibly difficult."}
+      - {"n": 37, "answer": "just", "vi": "chỉ", "ex": "I'm just looking, thanks."}
+    lines:
+      - {"tom": "Thirty-two. completely. completely. I completely forgot your birthday. Sorry! I completely forgot your birthday. Sorry!", "focus": 0}
+      - {"tom": "Thirty-three. pretty. pretty. The test was pretty easy. The test was pretty easy.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. fairly. fairly. My English is fairly good now. My English is fairly good now.", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. hardly. hardly. I could hardly hear you. It was very noisy. I could hardly hear you. It was very noisy.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. incredibly. incredibly. The exam was incredibly difficult. The exam was incredibly difficult.", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. just. just. I'm just looking, thanks. I'm just looking, thanks.", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "already", "vi": "đã … rồi", "ex": "I've already finished my homework."}
+      - {"n": 39, "answer": "yet", "vi": "chưa", "ex": "Have you finished your homework yet?"}
+      - {"n": 40, "answer": "rather", "vi": "khá, hơi", "ex": "It's rather cold this morning."}
+      - {"n": 41, "answer": "well", "vi": "tốt, giỏi", "ex": "She speaks English very well."}
+      - {"n": 42, "answer": "quickly", "vi": "nhanh", "ex": "Please come quickly! It's important."}
+      - {"n": 43, "answer": "never", "vi": "không bao giờ", "ex": "I never drink coffee at night."}
+    lines:
+      - {"tom": "Thirty-eight. already. already. I've already finished my homework. I've already finished my homework.", "focus": 0}
+      - {"tom": "Thirty-nine. yet. yet. Have you finished your homework yet? Have you finished your homework yet?", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. rather. rather. It's rather cold this morning. It's rather cold this morning.", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. well. well. She speaks English very well. She speaks English very well.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. quickly. quickly. Please come quickly! It's important. Please come quickly! It's important.", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. never. never. I never drink coffee at night. I never drink coffee at night.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (44–49)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 44, "answer": "How was your weekend?", "vi": "Cuối tuần thế nào?"}
+      - {"n": 45, "answer": "It was really good. We even won our basketball game!", "vi": "Rất vui. Đội mình còn thắng trận bóng rổ!"}
+      - {"n": 46, "answer": "Do you still work at the café?", "vi": "Bạn vẫn làm ở quán cà phê à?"}
+      - {"n": 47, "answer": "Yes, but only on Tuesdays and Thursdays.", "vi": "Vâng, nhưng chỉ thứ Ba và thứ Năm."}
+      - {"n": 48, "answer": "Is the food good here?", "vi": "Đồ ăn ở đây ngon không?"}
+      - {"n": 49, "answer": "It's absolutely delicious, especially the fish.", "vi": "Ngon tuyệt, nhất là món cá."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-four. How was your weekend? How was your weekend?", "focus": 0}
+      - {"tom": "Forty-five. It was really good. We even won our basketball game! It was really good. We even won our basketball game!", "focus": 1, "reveal": [44]}
+      - {"emma": "Forty-six. Do you still work at the café? Do you still work at the café?", "focus": 2, "reveal": [45]}
+      - {"tom": "Forty-seven. Yes, but only on Tuesdays and Thursdays. Yes, but only on Tuesdays and Thursdays.", "focus": 3, "reveal": [46]}
+      - {"tom": "Forty-eight. Is the food good here? Is the food good here?", "focus": 4, "reveal": [47]}
+      - {"emma": "Forty-nine. It's absolutely delicious, especially the fish. It's absolutely delicious, especially the fish.", "focus": 5, "reveal": [48]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [49]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (50–55)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 50, "answer": "Was the test difficult?", "vi": "Bài kiểm tra có khó không?"}
+      - {"n": 51, "answer": "It was quite difficult, especially the listening.", "vi": "Khá khó, nhất là phần nghe."}
+      - {"n": 52, "answer": "Are you tired?", "vi": "Bạn mệt không?"}
+      - {"n": 53, "answer": "A little. I only slept five hours.", "vi": "Hơi mệt. Mình chỉ ngủ năm tiếng."}
+      - {"n": 54, "answer": "The film was absolutely fantastic!", "vi": "Phim hay tuyệt!"}
+      - {"n": 55, "answer": "Really? I thought it was a bit boring.", "vi": "Thật à? Tôi thấy hơi chán."}
+    lines:
+      - {"emma": "Fifty. Was the test difficult? Was the test difficult?", "focus": 0}
+      - {"tom": "Fifty-one. It was quite difficult, especially the listening. It was quite difficult, especially the listening.", "focus": 1, "reveal": [50]}
+      - {"emma": "Fifty-two. Are you tired? Are you tired?", "focus": 2, "reveal": [51]}
+      - {"tom": "Fifty-three. A little. I only slept five hours. A little. I only slept five hours.", "focus": 3, "reveal": [52]}
+      - {"tom": "Fifty-four. The film was absolutely fantastic! The film was absolutely fantastic!", "focus": 4, "reveal": [53]}
+      - {"emma": "Fifty-five. Really? I thought it was a bit boring. Really? I thought it was a bit boring.", "focus": 5, "reveal": [54]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [55]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (56–61)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 56, "answer": "Your English is really good.", "vi": "Tiếng Anh của bạn tốt thật."}
+      - {"n": 57, "answer": "Thanks, but my listening is still quite weak.", "vi": "Cảm ơn, nhưng phần nghe của em vẫn khá yếu."}
+      - {"n": 58, "answer": "Is your flat big?", "vi": "Căn hộ của chị có rộng không?"}
+      - {"n": 59, "answer": "No, it's quite small, but it's very quiet.", "vi": "Không, khá nhỏ, nhưng rất yên tĩnh."}
+      - {"n": 60, "answer": "I love fruit, especially mangoes.", "vi": "Tôi mê trái cây, nhất là xoài."}
+      - {"n": 61, "answer": "Me too. The mangoes in the south are particularly good.", "vi": "Mình cũng vậy. Xoài miền Nam đặc biệt ngon."}
+    lines:
+      - {"emma": "Fifty-six. Your English is really good. Your English is really good.", "focus": 0}
+      - {"tom": "Fifty-seven. Thanks, but my listening is still quite weak. Thanks, but my listening is still quite weak.", "focus": 1, "reveal": [56]}
+      - {"tom": "Fifty-eight. Is your flat big? Is your flat big?", "focus": 2, "reveal": [57]}
+      - {"emma": "Fifty-nine. No, it's quite small, but it's very quiet. No, it's quite small, but it's very quiet.", "focus": 3, "reveal": [58]}
+      - {"emma": "Sixty. I love fruit, especially mangoes. I love fruit, especially mangoes.", "focus": 4, "reveal": [59]}
+      - {"tom": "Sixty-one. Me too. The mangoes in the south are particularly good. Me too. The mangoes in the south are particularly good.", "focus": 5, "reveal": [60]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [61]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (62–67)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 62, "answer": "Do you still speak French?", "vi": "Chị vẫn nói tiếng Pháp chứ?"}
+      - {"n": 63, "answer": "Yes, I still speak it quite well.", "vi": "Có, tôi vẫn nói khá tốt."}
+      - {"n": 64, "answer": "I'm really sorry I'm late.", "vi": "Thật sự xin lỗi vì đến muộn."}
+      - {"n": 65, "answer": "That's OK. You're only five minutes late.", "vi": "Không sao. Bạn chỉ muộn năm phút."}
+      - {"n": 66, "answer": "It's extremely hot in April, even at night.", "vi": "Tháng Tư cực nóng, kể cả ban đêm."}
+      - {"n": 67, "answer": "I know. I still can't sleep without the fan.", "vi": "Ừ. Tôi vẫn không ngủ được nếu không có quạt."}
+    lines:
+      - {"tom": "Sixty-two. Do you still speak French? Do you still speak French?", "focus": 0}
+      - {"emma": "Sixty-three. Yes, I still speak it quite well. Yes, I still speak it quite well.", "focus": 1, "reveal": [62]}
+      - {"tom": "Sixty-four. I'm really sorry I'm late. I'm really sorry I'm late.", "focus": 2, "reveal": [63]}
+      - {"emma": "Sixty-five. That's OK. You're only five minutes late. That's OK. You're only five minutes late.", "focus": 3, "reveal": [64]}
+      - {"tom": "Sixty-six. It's extremely hot in April, even at night. It's extremely hot in April, even at night.", "focus": 4, "reveal": [65]}
+      - {"emma": "Sixty-seven. I know. I still can't sleep without the fan. I know. I still can't sleep without the fan.", "focus": 5, "reveal": [66]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [67]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (68–71)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 68, "answer": "Even my grandfather plays games on his phone!", "vi": "Ngay cả ông mình cũng chơi game trên điện thoại!"}
+      - {"n": 69, "answer": "Really? That's absolutely amazing.", "vi": "Thật à? Tuyệt quá."}
+      - {"n": 70, "answer": "The bus was extremely crowded this morning.", "vi": "Sáng nay xe buýt cực kỳ đông."}
+      - {"n": 71, "answer": "I know. I only got a seat at the last stop.", "vi": "Ừ. Mình chỉ có chỗ ngồi ở trạm cuối."}
+    lines:
+      - {"tom": "Sixty-eight. Even my grandfather plays games on his phone! Even my grandfather plays games on his phone!", "focus": 0}
+      - {"emma": "Sixty-nine. Really? That's absolutely amazing. Really? That's absolutely amazing.", "focus": 1, "reveal": [68]}
+      - {"emma": "Seventy. The bus was extremely crowded this morning. The bus was extremely crowded this morning.", "focus": 2, "reveal": [69]}
+      - {"tom": "Seventy-one. I know. I only got a seat at the last stop. I know. I only got a seat at the last stop.", "focus": 3, "reveal": [70]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [71]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (72–75)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 72, "answer": "Can you speak a bit more slowly, please?", "vi": "Chị nói chậm hơn một chút được không?"}
+      - {"n": 73, "answer": "Of course. Is that better?", "vi": "Được chứ. Thế này ổn hơn chưa?"}
+      - {"n": 74, "answer": "Was the hotel nice?", "vi": "Khách sạn có đẹp không?"}
+      - {"n": 75, "answer": "It was quite nice, but the room was a bit small.", "vi": "Khá đẹp, nhưng phòng hơi nhỏ."}
+    lines:
+      - {"tom": "Seventy-two. Can you speak a bit more slowly, please? Can you speak a bit more slowly, please?", "focus": 0}
+      - {"emma": "Seventy-three. Of course. Is that better? Of course. Is that better?", "focus": 1, "reveal": [72]}
+      - {"tom": "Seventy-four. Was the hotel nice? Was the hotel nice?", "focus": 2, "reveal": [73]}
+      - {"emma": "Seventy-five. It was quite nice, but the room was a bit small. It was quite nice, but the room was a bit small.", "focus": 3, "reveal": [74]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [75]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 72.", "say": "Well done! See you in Unit seventy-two.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 72."}
+
