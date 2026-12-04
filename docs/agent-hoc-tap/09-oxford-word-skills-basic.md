@@ -47,7 +47,7 @@ cả trong thẻ unit), thẻ "Ôn từ vựng" gom thẻ đến hạn của m�
 | Dữ liệu dò trang | `books/book_oxford_word_skills_basic/work/`: `scan.json`, `chunks.json`, `ocr-pages.json` (OCR dải đầu / chân trang), `ocr-answer-key.json` (unit nào ở trang Answer key nào) |
 | Vị trí trong tab Sách | `books/catalog.json`: nhóm `ielts`, sau English Unlimited A2, trước IELTS Target 5.0 |
 | Mẫu lộ trình | `agents/book_ingest/lessons.py`: tên bước dùng được `{title}`, `{no}`… như ghi chú (đợt 26, mục 4) |
-| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–78 đã có (mục 5.7) |
+| Video bài giảng | `books/book_oxford_word_skills_basic/lessons/` (kịch bản `.yaml`, `.mp4`, `lessons.json`); sổ tay ở mục 5; Unit 1–79 đã có (mục 5.7) |
 | Video nghe – viết (đợt 36) | cùng thư mục, `<id>-dictation`; dữ liệu và bộ sinh kịch bản ở `work/dictation/`; Word list cuối sách ở `work/wordlist.json` (mục 5.9) |
 | Thẻ từ trong app (đợt 45–46) | `lessons/vocab.json` (sinh từ video nghe – viết bằng `python -m lesson_video vocab`); tab Sách: mỗi unit có Học ngẫu nhiên (kiểu Anki) và Xem tất cả, thẻ "Ôn từ vựng" gom thẻ đến hạn của mọi unit (mục 5.10) |
 
@@ -209,7 +209,7 @@ lại ra y hệt).
   vẫn trong cùng một video (mục 5.2, hàng 9–10). Unit khó là unit nhiều từ, từ trừu tượng, nhiều cặp dễ nhầm, hay chủ đề
   hay gặp ở IELTS Part 2. Module People có 4 unit khó: 10 My family, 13 Describing people, 14 Character, 16 Feelings;
   Everyday life có 3 (17, 19, 22 — đợt 37); Food and drink có 2 (26, 28 — đợt 38); Getting around có 2 (30, 32 — đợt 39);
-  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43); Social English có 5 (60, 62, 63, 66, 69 — đợt 44); Language tới nay có 6 (71, 72, 73, 75, 76, 78 — đợt 49).
+  Places có 3 (35, 38, 39 — đợt 40); Study and work có 3 (42, 43, 45 — đợt 41); Hobbies and interests có 5 (48, 49, 50, 52, 53 — đợt 42); Holidays có 3 (55, 56, 59 — đợt 43); Social English có 5 (60, 62, 63, 66, 69 — đợt 44); Language tới nay có 7 (71, 72, 73, 75, 76, 78, 79 — đợt 49).
   Đầu kịch bản ghi `# UNIT KHÓ (đợt …)`; test dùng dấu này để cho phép tới 15 phút.
 - **Hình trong sách** (đợt 29, theo góp ý người học): tranh, bảng, đoạn văn của trang sách hiện ngay trong video, kèm
   khung đỏ chỉ đúng chỗ đang nói tới (mục 5.3a). Mọi unit đều có ít nhất một cảnh có hình (test kiểm): module People
@@ -366,14 +366,15 @@ Cách khai:
 | was/were (dấu gạch chéo) | `was or were` | Kokoro đọc dấu / thành "slash" |
 | Maciej | `Mah-chay` | Tên Ba Lan trong bài 2 Unit 73 |
 | Mmm, Mm (thán từ) | không dùng — đổi câu (Wow, …) | Đợt 49 (Unit 78): Kokoro đọc từng chữ cái "em em em"; Hmm đọc /həm/ là nghĩa khác |
+| Kyoto, Parati | `Keyoto`, `Parra-tee` | Đợt 49 (Unit 79): Kokoro đọc Kyoto thành "kai-oh-to", nhấn sai Parati |
 
 Từ thường đúng, không cần `say`: Anki, Mandarin, Cantonese, Australasia, Portuguese, Egypt, comfortable, island,
 Wednesday, umbrella, tomato (Kokoro đọc kiểu Mỹ; muốn kiểu Anh thì `tomahto`). Đợt 38 soát cả 184 mục Word list Unit 24–28
 bằng bộ tách âm của Kokoro: đều đúng (chữ câm trong salmon, lamb; aubergine, croissant, dessert…), kể cả Wi-Fi và café — viết `why-fy`
 thì Kokoro nhấn âm sau, nên đã bỏ. Đợt 40 thêm: Fansipan, Pico da Neblina, Brasilia, Recife, Stonehenge, bidet (chữ t câm),
 washbasin, chest of drawers, toothpaste, saucer, hob, deli, newsagent's, chemist's — đều đúng. Đợt 41: psychology, psychologist (p câm), economist, politician, architecture, Cathay Pacific, PC, webcam, iPod — đều
-đúng. Thử một cách đọc mới trước
-khi dựng (trong `agents/`):
+đúng. Đợt 49: Budapest, Heidelberg, Munich, Vienna, Mozart, Mallorca, Buenos Aires, pizzeria, Coldplay — đều đúng. Thử một cách
+đọc mới trước khi dựng (trong `agents/`):
 `python -c "from lesson_video import phonemes; print(phonemes.tokenizer()('Voong Tau', 'en-us'))"`.
 
 ### 5.6 Lỗi đã gặp
@@ -564,7 +565,7 @@ khi dựng (trong `agents/`):
 
 Module Basic English đủ 7/7 unit, tổng 51:11 (đợt 26, thêm hình ở đợt 30). Module People đủ 9/9 unit, tổng 1:22:54
 (đợt 29). Module Everyday life đủ 7/7 unit, tổng 1:07:37 (đợt 37). Module Food and drink đủ 5/5 unit, tổng
-48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English đủ 10/10 unit, tổng 1:35:28 (đợt 44). Module Language có 9/11 unit, tổng 1:34:13 (đợt 49). Cả sách: 78 video bài giảng, 12:38:04, 508 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
+48:22 (đợt 38). Module Getting around đủ 5/5 unit, tổng 48:26 (đợt 39). Module Places đủ 8/8 unit, tổng 1:17:38 (đợt 40). Module Study and work đủ 6/6 unit, tổng 1:03:57 (đợt 41). Module Hobbies and interests đủ 6/6 unit, tổng 1:06:52 (đợt 42). Module Holidays đủ 6/6 unit, tổng 1:01:25 (đợt 43). Module Social English đủ 10/10 unit, tổng 1:35:28 (đợt 44). Module Language có 10/11 unit, tổng 1:45:09 (đợt 49). Cả sách: 79 video bài giảng, 12:49:00, 513 cảnh có hình. Cột "Hình" là số cảnh có hình trong sách (mục 5.3a).
 
 | Unit | Video | Dài | Chương | Hình | Bài trong sách | Nói 1 (Tom ↔ Emma) | Nói 2 (đến lượt bạn) | Thêm ngoài sách |
 |---|---|---|---|---|---|---|---|---|
@@ -990,6 +991,7 @@ Module Language (đợt 49, đưa lên `main` từng unit) — **unit khó** in 
 | **76 Prepositions of place and movement** | `U76-prepositions-of-place` | 10:48 | 21 | 9 | 1–10 (bài 3 ABOUT YOU là Nói 1; bài 6 ABOUT YOU: người học tự nói; bài 7 và 10 Test yourself: nhìn tranh, nhãn hiện khi Tom trả lời; bài 4, 5 có tranh phố bên cạnh câu) | Bài 3: in, on, at (6 câu, Tom và Emma) | chỉ đường từ căn hộ của Tom ra chợ (khớp Unit 31), rồi đến lượt bạn; ôn tập: 6 lỗi hay gặp (at Ho Chi Minh City, in the bus stop, in the third floor…); Part 2 "the place where you live" (bài mẫu của Tom và Emma) | phần A hai cảnh (khung theo ô: chữ và tranh), tranh phố phần B (nhãn bài 7), tranh phần C hai hàng (nhãn hiện khi nói tới); Nghe và viết kiểu bản đồ IELTS Listening phần 2 |
 | 77 Link words (1) | `U77-link-words-1` | 8:19 | 15 | 3 | 1–5 (bài 1: đúng chỗ chưa, câu sai thì sửa; bài 2: sắp xếp từ; bài 3 ABOUT YOU là Nói 1: câu bài 2 có đúng với Tom, Emma không) | Bài 3: sáu câu bài 2 (Tom và Emma) | IELTS Part 1 câu hỏi Why? (3 câu); đến lượt bạn (4 câu) | bảng A (khung theo hàng), tranh quán cà phê phần B (khung theo bóng thoại, cửa sổ mưa, người), bảng B (khung theo hàng); but và however (Word list); 6 lỗi hay gặp (Because it was raining, so I…, because of + mệnh đề, for + động từ); Nghe và viết |
 | **78 Link words (2)** | `U78-link-words-2` | 11:29 | 19 | 4 | 1–6 (bài 1: chắc hay không chắc; bài 3 có câu cả hai đáp án đều đúng; bài 4: hai đoạn văn, không lặp từ nối; bài 5: sắp xếp câu rồi thêm từ nối — đáp án gợi ý; bài 6 ABOUT YOU là Nói 1, rồi người học — Nói 2) | Bài 6: cuối tuần vừa rồi (Tom và Emma) | IELTS Part 1 when / if / while (3 câu); ôn tập: 6 lỗi hay gặp (I'll call you when I will arrive, at first thay cho first of all, after thay cho after that…); Part 2 "a meal you cooked" (bài mẫu của Tom và Emma), thảo luận kiểu Part 3 (3 câu) | bảng A (khung theo dòng), bảng B hai cảnh có trục thời gian, hai đoạn văn và Glossary phần C; at first ≠ first of all, after ≠ after that; Nghe và viết |
+| **79 'have' and 'have got'** | `U79-have-have-got` | 10:56 | 20 | 5 | 1–7 (bài 2 có hai đáp án; bài 4 ABOUT YOU: Tom và Emma trả lời câu hỏi bài 3 — Nói 1, rồi người học — Nói 2; bài 5: năm nhóm từ; bài 6: tấm bưu thiếp, nhãn hiện khi Tom trả lời) | Bài 4: sáu câu hỏi bài 3 (Tom và Emma) | IELTS Part 1 gia đình, ngoại hình, bữa sáng (3 câu); ôn tập: 6 lỗi hay gặp (Do you have got…?, Yes, I have got, I've got a shower every morning, have the lunch…); Part 2 "a holiday you enjoyed" (bài mẫu của Tom và Emma), thảo luận kiểu Part 3 (3 câu) | bảng A (khung theo hàng), Spotlight have and have got, bảng B hai cảnh, bưu thiếp bài 6 (khung theo chỗ trống); chú ý had cho quá khứ, have got là tiếng Anh – Anh; Nghe và viết |
 
 Module Language (đợt 49) — tính từ, trạng từ, động từ bất quy tắc, cụm động từ, giới từ, từ nối, have, get:
 - **Tom:**
@@ -1014,7 +1016,9 @@ Module Language (đợt 49) — tính từ, trạng từ, động từ bất quy
     tiếng Anh để đạt 5.5 rồi đi học ở Úc năm sau; thích sống ở thành phố lớn nhưng nhớ Đà Lạt, Tết về nhà (Unit 77);
   - mẹ dạy nấu cơm rồi vài món dễ, nay muốn món mới thì gọi mẹ; Part 2: tháng trước nấu canh cá của mẹ (cà chua, dứa) cho hai bạn
     cùng phòng, hai bạn nấu cơm trong lúc canh sôi; học xong đại học sẽ tìm việc marketing cho công ty cà phê (khớp Unit 45);
-    thứ Bảy vừa rồi chơi bóng rổ từ sáng sớm rồi đi chợ (thường sáng thứ Bảy đi chợ — Unit 17) (Unit 78).
+    thứ Bảy vừa rồi chơi bóng rổ từ sáng sớm rồi đi chợ (thường sáng thứ Bảy đi chợ — Unit 17) (Unit 78);
+  - có xe máy nhưng ít đi, laptop hơi cũ, từ điển Oxford Learner's trên điện thoại; bữa sáng ăn mì hoặc bánh mì với trứng, luôn
+    uống cà phê; nhà tắm chỉ có vòi sen (Unit 40); Part 2: chuyến Nha Trang với hai bạn cùng phòng (khớp Unit 30, 55, 57) (Unit 79).
 - **Emma:**
   - bực khi học viên đến muộn mà không nhắn; thấy thanh điệu tiếng Việt khó, ghi từ tiếng Việt bằng bút chì vì hay sai dấu
     (Unit 70);
@@ -1035,7 +1039,9 @@ Module Language (đợt 49) — tính từ, trạng từ, động từ bất quy
   - hay ăn sữa chua bữa sáng, thích kem, nhất là ngày nóng; nói tiếng Anh và tiếng Pháp, không hiểu tiếng Đức; không đá bóng, không
     xem thể thao trên TV, nhưng bơi và đi bộ; sang Việt Nam vì muốn dạy ở châu Á, mê đồ ăn Việt (Unit 77);
   - lúc đầu không thích giao thông ở TP. Hồ Chí Minh, nay đã quen; căng thẳng thì đi bơi, trời mưa thì nghe nhạc ở nhà; nghe Mozart
-    khi chấm bài; Part 2: lần đầu làm gỏi cuốn ở bếp nhà hàng xóm, nay làm cho bạn bè đến chơi (Unit 78).
+    khi chấm bài; Part 2: lần đầu làm gỏi cuốn ở bếp nhà hàng xóm, nay làm cho bạn bè đến chơi (Unit 78);
+  - bố mẹ ở Anh có con chó già tên Biscuit, thích đi dạo trên bãi biển; nay có nhiều bạn Việt; thích kỳ nghỉ thư thả, anh Jack
+    thích đi thành phố; Part 2: chuyến Phan Thiết tháng Tư (khớp Unit 30) (Unit 79).
 
 ### 5.8 Module Everyday life (Unit 17–23, Review tr. 61–64) — kế hoạch đợt 37
 
@@ -1119,14 +1125,15 @@ unit. Module tiếp theo: **Language** (Unit 70–80, Review tr. 193–198): 70 
 and 'have got' (190–191), 80 'get' (192); Answer key tr. 221–224; chưa xem trang; ngữ pháp từ vựng nền cho cả bốn kỹ năng (từ nối
 cho Writing, giới từ thời gian cho Listening).
 
-Đợt 49 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 70–78. Unit khó: 71 Common adverbs (năm bài; trạng từ nhấn mạnh và
+Đợt 49 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 70–79. Unit khó: 71 Common adverbs (năm bài; trạng từ nhấn mạnh và
 mức độ, gradable / ungradable — người Việt hay nói very delicious, a bit good, I very like…; rất cần cho IELTS Speaking); 72
 Irregular verbs (chín bài, 35 động từ ba dạng, ever trong câu hỏi thì hiện tại hoàn thành — người Việt hay nói buyed, has went);
 73 Phrasal verbs (sáu bài, 20 cụm động từ, vị trí tân ngữ — người Việt hay nói Take off it); 75 Time words and phrases (sáu bài,
 cuốn lịch, các cặp dễ nhầm — người Việt hay nói before two days, since five years); 76 Prepositions of place and movement (ba
 trang, mười bài — người Việt hay nói at Ho Chi Minh City, in the bus stop, go in the room); 78 Link words (2) (sáu bài, when / if /
-while và trình tự — người Việt hay nói when I will arrive, at first thay cho first of all). Đã xem trang tr. 172–192 và Answer
-key tr. 221–224 (bản quét đủ trang). Còn Unit 79–80.
+while và trình tự — người Việt hay nói when I will arrive, at first thay cho first of all); 79 'have' and 'have got' (bảy bài —
+người Việt hay nói Do you have got…?, I've got a shower every morning). Đã xem trang tr. 172–192 và Answer key tr. 221–224 (bản
+quét đủ trang). Còn Unit 80.
 
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
@@ -1228,7 +1235,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
   ghi ở đầu kịch bản.
 - Đáp án dài thì chữ tự thu nhỏ. Đã soát: không mục nào bị cắt chữ.
 
-**78 video, 12:49:27** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
+**79 video, 12:59:06** (dòng của phần 1 ghép các mục Word list liền nhau, nên có khi ít hơn số mục):
 
 | Unit | Video | Dài | Từ trong sách (dòng · mục Word list) | Từ thêm | Câu giao tiếp |
 |---|---|---|---|---|---|
@@ -1310,6 +1317,7 @@ phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách r�
 | 76 · Prepositions of place and movement | `U76-prepositions-of-place-dictation` | 9:41 | 27 · 22 | 18 | 32 |
 | 77 · Link words (1) | `U77-link-words-1-dictation` | 10:10 | 25 · 13 | 18 | 28 |
 | 78 · Link words (2) | `U78-link-words-2-dictation` | 9:55 | 25 · 11 | 18 | 34 |
+| 79 · 'have' and 'have got' | `U79-have-have-got-dictation` | 9:39 | 26 · 19 | 18 | 26 |
 
 ### 5.10 Thẻ từ trong app — ôn kiểu Anki theo unit (đợt 45–46)
 
@@ -1335,14 +1343,14 @@ như anki". Đợt 46: "từ vựng cần chia theo unit đang group lại theo 
 - Test `test_vocab_cards_from_dictation_and_words` (gom đúng, bỏ trùng, bỏ phần 3, ghi lại không đổi thì không ghi file) và
   `test_committed_vocab_matches_scripts` (file đã commit khớp kịch bản).
 - Đợt 45: Oxford Word Skills Basic 3254 thẻ, 69 unit (1903 từ trong sách, 1351 từ thêm); English Unlimited A2 101 thẻ (Unit 3–5).
-  Đợt 49 (module Language, từng unit): 3651 thẻ, 78 unit.
+  Đợt 49 (module Language, từng unit): 3695 thẻ, 79 unit.
 
 **Mỗi unit một bộ thẻ** (đợt 46). Đợt 45 gộp thẻ theo module (227–445 từ một bộ, trộn lẫn nhiều unit). Người học: "từ vựng
 cần chia theo unit đang group lại theo module". Nay mỗi unit một bộ `BookCore.unitDeck`, đúng các từ của video nghe – viết
 unit đó (`BookCore.bookDeck` nối mọi unit cho lượt ôn chung).
 - Oxford: 40–56 từ một unit (trung bình 47), ví dụ Unit 60 có 46 từ (30 từ trong sách, 16 từ thêm). Module Language (đợt 49)
   có thẻ ở từng unit đã có video nghe – viết: Unit 70 có 44 từ (30 + 14), Unit 71 có 43
-  (25 + 18), Unit 72 có 47 (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18), Unit 77 có 43 (25 + 18), Unit 78 có 43 (25 + 18).
+  (25 + 18), Unit 72 có 47 (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18), Unit 77 có 43 (25 + 18), Unit 78 có 43 (25 + 18), Unit 79 có 44 (26 + 18).
 - English Unlimited A2: Unit 3 có 11 từ, Unit 4 có 31, Unit 5 có 59.
 - Mã thẻ `<unit>:<chữ tiếng Anh viết thường>` (ví dụ `U60:nice to meet you`), như đợt 45, nên thẻ đã học giữ nguyên lịch
   ôn. Sửa nghĩa hay câu ví dụ thì giữ lịch ôn, đổi chữ tiếng Anh thì thành thẻ mới.
@@ -1410,7 +1418,7 @@ Trên máy chủ, mỗi tài liệu `db` tối đa 256 KiB. Học hết bộ Oxf
 
 ## 6. Việc tiếp theo
 
-1. Video Unit 79 trở đi theo mục 5 (checklist P2-59, P2-84), module Language (cuối mục 5.8): xong unit nào thì đưa lên
+1. Video Unit 80 theo mục 5 (checklist P2-59, P2-84), module Language (cuối mục 5.8): xong unit nào thì đưa lên
    `main` unit đó. Mỗi unit hai video: bài giảng (mục 5) và nghe – viết (mục 5.9). Video nghe – viết của mỗi unit tự thêm
    thẻ từ cho unit đó (mục 5.10).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
