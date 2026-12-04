@@ -1,0 +1,305 @@
+# Video nghe – viết (dictation) Unit 78 · Link words (2) — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U78-link-words-2-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U78 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 78 có 11 mục; first of all và all (as in first of all) đọc chung một dòng; phần 1 thêm từ trên trang
+# 188–189 (post a letter, period of time, at that moment, sequence, recipe, fry, boil, written test, degree…).
+id: U78-link-words-2-dictation
+activity: U78-words
+title: "Unit 78 · Link words (2)"
+subtitle: "Dictation · listen and write: link words"
+title_vi: "Nghe – viết 10 phút: từ nối (2) — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 78"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 78: Link words (2). Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-eight: Link words, part two. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 78: từ nối (2). Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 25 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 34 useful sentences for conversation.", "say": "There are three parts. First, twenty-five words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-four useful sentences for conversation.", "vi": "Ba phần: 25 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 34 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "when", "vi": "khi (chắc chắn sẽ xảy ra)", "ex": "I'll post the letter when I go out.", "w": ["when"]}
+      - {"n": 2, "answer": "if", "vi": "nếu (không chắc)", "ex": "I'll post the letter if I go out.", "w": ["if"]}
+      - {"n": 3, "answer": "while", "vi": "trong khi", "ex": "I phoned the doctor while I was on holiday.", "w": ["while"]}
+      - {"n": 4, "answer": "firstly", "vi": "trước hết, thứ nhất", "ex": "Firstly, we spent a few days in Budapest.", "w": ["firstly"]}
+      - {"n": 5, "answer": "first", "vi": "đầu tiên", "ex": "First, we started our holiday in Heidelberg.", "w": ["first"]}
+      - {"n": 6, "answer": "first of all", "vi": "trước hết", "ex": "First of all, you fry the meat.", "w": ["first of all", "all"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. when. when. I'll post the letter when I go out. I'll post the letter when I go out.", "focus": 0}
+      - {"emma": "Two. if. if. I'll post the letter if I go out. I'll post the letter if I go out.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. while. while. I phoned the doctor while I was on holiday. I phoned the doctor while I was on holiday.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. firstly. firstly. Firstly, we spent a few days in Budapest. Firstly, we spent a few days in Budapest.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. first. first. First, we started our holiday in Heidelberg. First, we started our holiday in Heidelberg.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. first of all. first of all. First of all, you fry the meat. First of all, you fry the meat.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "then", "vi": "rồi, sau đó", "ex": "Then you fry some onions.", "w": ["then"]}
+      - {"n": 8, "answer": "after that", "vi": "sau đó", "ex": "After that, you add some red wine.", "w": ["after that"]}
+      - {"n": 9, "answer": "afterwards", "vi": "sau đó, về sau", "ex": "Afterwards, we went on a tour of the Lakes.", "w": ["afterwards"]}
+      - {"n": 10, "answer": "finally", "vi": "cuối cùng", "ex": "Finally, you add some red pepper.", "w": ["finally"]}
+      - {"n": 11, "answer": "post a letter", "vi": "gửi thư", "ex": "Can you post this letter for me?"}
+      - {"n": 12, "answer": "go out", "vi": "ra ngoài", "ex": "I'm going out later."}
+    lines:
+      - {"emma": "Seven. then. then. Then you fry some onions. Then you fry some onions.", "focus": 0}
+      - {"emma": "Eight. after that. after that. After that, you add some red wine. After that, you add some red wine.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. afterwards. afterwards. Afterwards, we went on a tour of the Lakes. Afterwards, we went on a tour of the Lakes.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. finally. finally. Finally, you add some red pepper. Finally, you add some red pepper.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. post a letter. post a letter. Can you post this letter for me? Can you post this letter for me?", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. go out. go out. I'm going out later. I'm going out later.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "on holiday", "vi": "đi nghỉ", "ex": "They're on holiday in Spain."}
+      - {"n": 14, "answer": "period of time", "vi": "khoảng thời gian", "ex": "A holiday is a period of time."}
+      - {"n": 15, "answer": "at that moment", "vi": "đúng lúc đó", "ex": "At that moment, the phone rang."}
+      - {"n": 16, "answer": "sequence", "vi": "trình tự, chuỗi", "ex": "Put the actions in the correct sequence."}
+      - {"n": 17, "answer": "action", "vi": "hành động", "ex": "Firstly, then and finally show a sequence of actions."}
+      - {"n": 18, "answer": "recipe", "vi": "công thức nấu ăn", "ex": "It's my mum's recipe."}
+    lines:
+      - {"emma": "Thirteen. on holiday. on holiday. They're on holiday in Spain. They're on holiday in Spain.", "focus": 0}
+      - {"emma": "Fourteen. period of time. period of time. A holiday is a period of time. A holiday is a period of time.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. at that moment. at that moment. At that moment, the phone rang. At that moment, the phone rang.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. sequence. sequence. Put the actions in the correct sequence. Put the actions in the correct sequence.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. action. action. Firstly, then and finally show a sequence of actions. Firstly, then and finally show a sequence of actions.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. recipe. recipe. It's my mum's recipe. It's my mum's recipe.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "fry", "vi": "chiên, rán", "ex": "First of all, fry the onions."}
+      - {"n": 20, "answer": "add", "vi": "thêm vào", "ex": "Add some salt and pepper."}
+      - {"n": 21, "answer": "boil", "vi": "luộc, đun sôi", "ex": "Boil the pasta for ten minutes."}
+      - {"n": 22, "answer": "sauce", "vi": "nước sốt", "ex": "She made the pasta sauce."}
+    lines:
+      - {"emma": "Nineteen. fry. fry. First of all, fry the onions. First of all, fry the onions.", "focus": 0}
+      - {"emma": "Twenty. add. add. Add some salt and pepper. Add some salt and pepper.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. boil. boil. Boil the pasta for ten minutes. Boil the pasta for ten minutes.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. sauce. sauce. She made the pasta sauce. She made the pasta sauce.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–25)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "shopping list", "vi": "danh sách đồ cần mua", "ex": "I made a shopping list."}
+      - {"n": 24, "answer": "written test", "vi": "bài thi viết", "ex": "You have to do a written test."}
+      - {"n": 25, "answer": "degree", "vi": "bằng đại học", "ex": "She did a degree in history."}
+    lines:
+      - {"emma": "Twenty-three. shopping list. shopping list. I made a shopping list. I made a shopping list.", "focus": 0}
+      - {"emma": "Twenty-four. written test. written test. You have to do a written test. You have to do a written test.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. degree. degree. She did a degree in history. She did a degree in history.", "focus": 2, "reveal": [24]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [25]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (26–31)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 26, "answer": "as soon as", "vi": "ngay khi", "ex": "Call me as soon as you arrive."}
+      - {"n": 27, "answer": "before", "vi": "trước khi", "ex": "Wash your hands before you eat."}
+      - {"n": 28, "answer": "after", "vi": "sau khi (+ mệnh đề)", "ex": "After I had lunch, I went home."}
+      - {"n": 29, "answer": "at first", "vi": "lúc đầu", "ex": "At first, I didn't like the city, but now I love it."}
+      - {"n": 30, "answer": "in the end", "vi": "cuối cùng, rốt cuộc", "ex": "We waited for an hour. In the end, we took a taxi."}
+      - {"n": 31, "answer": "next", "vi": "tiếp theo", "ex": "Next, add the eggs."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-six. as soon as. as soon as. Call me as soon as you arrive. Call me as soon as you arrive.", "focus": 0}
+      - {"tom": "Twenty-seven. before. before. Wash your hands before you eat. Wash your hands before you eat.", "focus": 1, "reveal": [26]}
+      - {"tom": "Twenty-eight. after. after. After I had lunch, I went home. After I had lunch, I went home.", "focus": 2, "reveal": [27]}
+      - {"tom": "Twenty-nine. at first. at first. At first, I didn't like the city, but now I love it. At first, I didn't like the city, but now I love it.", "focus": 3, "reveal": [28]}
+      - {"tom": "Thirty. in the end. in the end. We waited for an hour. In the end, we took a taxi. We waited for an hour. In the end, we took a taxi.", "focus": 4, "reveal": [29]}
+      - {"tom": "Thirty-one. next. next. Next, add the eggs. Next, add the eggs.", "focus": 5, "reveal": [30]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [31]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "secondly", "vi": "thứ hai là", "ex": "Firstly, it's cheap. Secondly, it's near my flat."}
+      - {"n": 33, "answer": "lastly", "vi": "cuối cùng (trong danh sách)", "ex": "Lastly, don't forget your passport."}
+      - {"n": 34, "answer": "meanwhile", "vi": "trong lúc đó", "ex": "I cooked dinner. Meanwhile, my flatmates set the table."}
+      - {"n": 35, "answer": "during", "vi": "trong suốt", "ex": "I fell asleep during the film."}
+      - {"n": 36, "answer": "until", "vi": "cho đến khi", "ex": "Wait here until I come back."}
+      - {"n": 37, "answer": "unless", "vi": "trừ khi", "ex": "We'll go to the beach unless it rains."}
+    lines:
+      - {"tom": "Thirty-two. secondly. secondly. Firstly, it's cheap. Secondly, it's near my flat. Firstly, it's cheap. Secondly, it's near my flat.", "focus": 0}
+      - {"tom": "Thirty-three. lastly. lastly. Lastly, don't forget your passport. Lastly, don't forget your passport.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. meanwhile. meanwhile. I cooked dinner. Meanwhile, my flatmates set the table. I cooked dinner. Meanwhile, my flatmates set the table.", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. during. during. I fell asleep during the film. I fell asleep during the film.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. until. until. Wait here until I come back. Wait here until I come back.", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. unless. unless. We'll go to the beach unless it rains. We'll go to the beach unless it rains.", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "in case", "vi": "phòng khi", "ex": "Take an umbrella in case it rains."}
+      - {"n": 39, "answer": "whenever", "vi": "bất cứ khi nào", "ex": "Call me whenever you need help."}
+      - {"n": 40, "answer": "once", "vi": "một khi", "ex": "Once you finish, you can go home."}
+      - {"n": 41, "answer": "later", "vi": "sau đó, lát nữa", "ex": "Two hours later, we arrived in Da Lat."}
+      - {"n": 42, "answer": "suddenly", "vi": "đột nhiên", "ex": "Suddenly, it started to rain."}
+      - {"n": 43, "answer": "the next day", "vi": "ngày hôm sau", "ex": "The next day, we flew back to Rome."}
+    lines:
+      - {"tom": "Thirty-eight. in case. in case. Take an umbrella in case it rains. Take an umbrella in case it rains.", "focus": 0}
+      - {"tom": "Thirty-nine. whenever. whenever. Call me whenever you need help. Call me whenever you need help.", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. once. once. Once you finish, you can go home. Once you finish, you can go home.", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. later. later. Two hours later, we arrived in Da Lat. Two hours later, we arrived in Da Lat.", "say": "Forty-one. later. later. Two hours later, we arrived in Dah Lot. Two hours later, we arrived in Dah Lot.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. suddenly. suddenly. Suddenly, it started to rain. Suddenly, it started to rain.", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. the next day. the next day. The next day, we flew back to Rome. The next day, we flew back to Rome.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (44–49)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 44, "answer": "What will you do when you get home?", "vi": "Về nhà em sẽ làm gì?"}
+      - {"n": 45, "answer": "When I get home, I'll cook dinner.", "vi": "Về đến nhà em sẽ nấu bữa tối."}
+      - {"n": 46, "answer": "What will you do if it rains tomorrow?", "vi": "Nếu mai trời mưa chị sẽ làm gì?"}
+      - {"n": 47, "answer": "If it rains, I'll stay at home and read.", "vi": "Nếu mưa, chị sẽ ở nhà đọc sách."}
+      - {"n": 48, "answer": "Call me when you arrive.", "vi": "Đến nơi thì gọi chị nhé."}
+      - {"n": 49, "answer": "OK. I'll text you when I'm on the bus.", "vi": "Vâng. Lên xe buýt em sẽ nhắn chị."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-four. What will you do when you get home? What will you do when you get home?", "focus": 0}
+      - {"tom": "Forty-five. When I get home, I'll cook dinner. When I get home, I'll cook dinner.", "focus": 1, "reveal": [44]}
+      - {"tom": "Forty-six. What will you do if it rains tomorrow? What will you do if it rains tomorrow?", "focus": 2, "reveal": [45]}
+      - {"emma": "Forty-seven. If it rains, I'll stay at home and read. If it rains, I'll stay at home and read.", "focus": 3, "reveal": [46]}
+      - {"emma": "Forty-eight. Call me when you arrive. Call me when you arrive.", "focus": 4, "reveal": [47]}
+      - {"tom": "Forty-nine. OK. I'll text you when I'm on the bus. OK. I'll text you when I'm on the bus.", "focus": 5, "reveal": [48]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [49]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (50–55)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 50, "answer": "Can you help me while I'm cooking?", "vi": "Chị giúp em trong lúc em nấu được không?"}
+      - {"n": 51, "answer": "Sure. What can I do first?", "vi": "Được chứ. Chị làm gì trước?"}
+      - {"n": 52, "answer": "First of all, wash the vegetables.", "vi": "Trước hết, chị rửa rau nhé."}
+      - {"n": 53, "answer": "OK. And then?", "vi": "Được. Rồi sao nữa?"}
+      - {"n": 54, "answer": "Then cut them into small pieces.", "vi": "Rồi thái nhỏ ra."}
+      - {"n": 55, "answer": "Done! What's next?", "vi": "Xong rồi! Tiếp theo là gì?"}
+    lines:
+      - {"tom": "Fifty. Can you help me while I'm cooking? Can you help me while I'm cooking?", "focus": 0}
+      - {"emma": "Fifty-one. Sure. What can I do first? Sure. What can I do first?", "focus": 1, "reveal": [50]}
+      - {"tom": "Fifty-two. First of all, wash the vegetables. First of all, wash the vegetables.", "focus": 2, "reveal": [51]}
+      - {"emma": "Fifty-three. OK. And then? OK. And then?", "focus": 3, "reveal": [52]}
+      - {"tom": "Fifty-four. Then cut them into small pieces. Then cut them into small pieces.", "focus": 4, "reveal": [53]}
+      - {"emma": "Fifty-five. Done! What's next? Done! What's next?", "focus": 5, "reveal": [54]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [55]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (56–61)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 56, "answer": "After that, we put them in the pan.", "vi": "Sau đó mình cho vào chảo."}
+      - {"n": 57, "answer": "Wow, this smells great!", "vi": "Chà, thơm quá!"}
+      - {"n": 58, "answer": "How do I get a library card?", "vi": "Làm thẻ thư viện thế nào ạ?"}
+      - {"n": 59, "answer": "First, fill in this form. Then bring a photo.", "vi": "Trước tiên điền đơn này, rồi mang một tấm ảnh."}
+      - {"n": 60, "answer": "What did you do after class?", "vi": "Tan học em làm gì?"}
+      - {"n": 61, "answer": "I went to the café, and afterwards I studied at home.", "vi": "Em ra quán cà phê, sau đó về nhà học."}
+    lines:
+      - {"tom": "Fifty-six. After that, we put them in the pan. After that, we put them in the pan.", "focus": 0}
+      - {"emma": "Fifty-seven. Wow, this smells great! Wow, this smells great!", "focus": 1, "reveal": [56]}
+      - {"tom": "Fifty-eight. How do I get a library card? How do I get a library card?", "focus": 2, "reveal": [57]}
+      - {"emma": "Fifty-nine. First, fill in this form. Then bring a photo. First, fill in this form. Then bring a photo.", "focus": 3, "reveal": [58]}
+      - {"emma": "Sixty. What did you do after class? What did you do after class?", "focus": 4, "reveal": [59]}
+      - {"tom": "Sixty-one. I went to the café, and afterwards I studied at home. I went to the café, and afterwards I studied at home.", "focus": 5, "reveal": [60]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [61]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (62–67)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 62, "answer": "Did you finish marking the tests?", "vi": "Chị chấm xong bài chưa?"}
+      - {"n": 63, "answer": "Yes, finally! It took all evening.", "vi": "Xong rồi, cuối cùng cũng xong! Mất cả buổi tối."}
+      - {"n": 64, "answer": "Where were you when I called?", "vi": "Lúc chị gọi em đang ở đâu?"}
+      - {"n": 65, "answer": "Sorry, I was in the shower.", "vi": "Xin lỗi, lúc đó em đang tắm."}
+      - {"n": 66, "answer": "Somebody called while you were out.", "vi": "Lúc chị ra ngoài có người gọi đấy."}
+      - {"n": 67, "answer": "Oh, who was it?", "vi": "Ồ, ai thế?"}
+    lines:
+      - {"tom": "Sixty-two. Did you finish marking the tests? Did you finish marking the tests?", "focus": 0}
+      - {"emma": "Sixty-three. Yes, finally! It took all evening. Yes, finally! It took all evening.", "focus": 1, "reveal": [62]}
+      - {"emma": "Sixty-four. Where were you when I called? Where were you when I called?", "focus": 2, "reveal": [63]}
+      - {"tom": "Sixty-five. Sorry, I was in the shower. Sorry, I was in the shower.", "focus": 3, "reveal": [64]}
+      - {"tom": "Sixty-six. Somebody called while you were out. Somebody called while you were out.", "focus": 4, "reveal": [65]}
+      - {"emma": "Sixty-seven. Oh, who was it? Oh, who was it?", "focus": 5, "reveal": [66]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [67]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (68–73)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 68, "answer": "If you need help, just ask.", "vi": "Cần giúp gì thì cứ hỏi nhé."}
+      - {"n": 69, "answer": "Thanks, I will.", "vi": "Cảm ơn chị, em sẽ hỏi."}
+      - {"n": 70, "answer": "I'll do it when I wake up tomorrow.", "vi": "Mai ngủ dậy em sẽ làm."}
+      - {"n": 71, "answer": "Don't forget!", "vi": "Đừng quên đấy!"}
+      - {"n": 72, "answer": "What did you do first when you arrived in Vietnam?", "vi": "Mới sang Việt Nam chị làm gì đầu tiên?"}
+      - {"n": 73, "answer": "First of all, I bought a SIM card. Then I went to the market.", "vi": "Trước hết chị mua SIM, rồi đi chợ."}
+    lines:
+      - {"emma": "Sixty-eight. If you need help, just ask. If you need help, just ask.", "focus": 0}
+      - {"tom": "Sixty-nine. Thanks, I will. Thanks, I will.", "focus": 1, "reveal": [68]}
+      - {"tom": "Seventy. I'll do it when I wake up tomorrow. I'll do it when I wake up tomorrow.", "focus": 2, "reveal": [69]}
+      - {"emma": "Seventy-one. Don't forget! Don't forget!", "focus": 3, "reveal": [70]}
+      - {"tom": "Seventy-two. What did you do first when you arrived in Vietnam? What did you do first when you arrived in Vietnam?", "focus": 4, "reveal": [71]}
+      - {"emma": "Seventy-three. First of all, I bought a SIM card. Then I went to the market. First of all, I bought a SIM card. Then I went to the market.", "focus": 5, "reveal": [72]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [73]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (74–77)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 74, "answer": "Can I use your laptop while you're at lunch?", "vi": "Lúc chị đi ăn trưa em dùng laptop của chị được không?"}
+      - {"n": 75, "answer": "Of course. I'll be back at two.", "vi": "Được chứ. Hai giờ chị về."}
+      - {"n": 76, "answer": "Where did you live when you were a child?", "vi": "Hồi nhỏ em sống ở đâu?"}
+      - {"n": 77, "answer": "In Da Lat. I lived there until I was eighteen.", "vi": "Ở Đà Lạt. Em sống ở đó đến năm mười tám tuổi."}
+    lines:
+      - {"tom": "Seventy-four. Can I use your laptop while you're at lunch? Can I use your laptop while you're at lunch?", "focus": 0}
+      - {"emma": "Seventy-five. Of course. I'll be back at two. Of course. I'll be back at two.", "focus": 1, "reveal": [74]}
+      - {"emma": "Seventy-six. Where did you live when you were a child? Where did you live when you were a child?", "focus": 2, "reveal": [75]}
+      - {"tom": "Seventy-seven. In Da Lat. I lived there until I was eighteen. In Da Lat. I lived there until I was eighteen.", "say": "Seventy-seven. In Dah Lot. I lived there until I was eighteen. In Dah Lot. I lived there until I was eighteen.", "focus": 3, "reveal": [76]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [77]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 79.", "say": "Well done! See you in Unit seventy-nine.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 79."}
+

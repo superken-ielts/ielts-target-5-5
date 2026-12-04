@@ -1,0 +1,423 @@
+# Video Oxford Word Skills Basic · Unit 78 — I can use link words (2) (sách in tr. 188–189, Answer key tr. 223–224).
+# UNIT KHÓ (đợt 49): hai trang, ba phần — when và if nói về tương lai (A: when = chắc chắn, if = không chắc; sau when / if dùng hiện
+# tại đơn, không dùng will), when và while (B: while = trong khoảng thời gian, when = lúc đó), trình tự hành động (C: firstly / first
+# of all, then / after that / afterwards, finally). Người Việt hay nói when I will arrive, at first (thay cho first of all), after
+# (thay cho after that). Thêm at first ≠ first of all, after ≠ after that, Nói (when / if / while kiểu IELTS Part 1), Nghe và viết,
+# ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (Part 2 "a meal you cooked": bài mẫu của Tom và Emma kể theo trình tự, đến lượt bạn, rồi
+# thảo luận ba câu kiểu Part 3).
+# Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–6 theo Answer key tr. 223–224 (bài 5: sắp xếp câu rồi thêm từ nối — đáp án gợi ý; bài 6 ABOUT YOU: Tom và
+# Emma kể cuối tuần vừa rồi — Nói 1, rồi người học — Nói 2).
+# Hình trong sách: bảng A (khung theo dòng), bảng B hai phần có trục thời gian, hai đoạn văn và Glossary phần C (khung theo đoạn, theo
+# mục) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom thường sáng thứ Bảy đi chợ với hai bạn cùng phòng, chiều chơi bóng rổ
+# (Unit 17; bài 6 kể thứ Bảy vừa rồi chơi bóng từ sáng sớm rồi mới đi chợ), Chủ nhật gọi bố mẹ ở Đà Lạt và ôn IELTS; tháng trước nấu
+# canh cá của mẹ cho hai bạn cùng phòng, gọi mẹ xin công thức (Unit 48); Emma bơi buổi sáng, thích đi chợ để tập nói tiếng Việt, nghe
+# Mozart khi chấm bài, Chủ nhật nói chuyện điện thoại với mẹ cả tiếng, hàng xóm thân thiện. Mới: Part 2 — Tom: canh cá nấu với cà chua
+# và dứa, hai bạn nấu cơm trong lúc canh sôi; Emma: lần đầu làm gỏi cuốn ở bếp nhà hàng xóm, nay làm cho bạn bè đến chơi; lúc đầu Emma
+# không thích giao thông ở TP. HCM, nay đã quen; căng thẳng thì đi bơi, trời mưa thì nghe nhạc ở nhà; Tom học xong đại học sẽ tìm việc
+# marketing cho công ty cà phê (khớp Unit 45), mẹ dạy nấu cơm rồi vài món dễ.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U78-link-words-2.yaml
+id: U78-link-words-2
+activity: U78-words
+title: "Unit 78 · Link words (2)"
+subtitle: "I can use link words (2)"
+title_vi: "Từ nối (2): when · if (tương lai) · while · firstly / first of all · then · after that · afterwards · finally"
+tag: "LANGUAGE · UNIT 78"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 78: more link words. When and if for the future, when and while, and words for a sequence of actions: first of all, then, after that and finally."
+        say: "Welcome to Unit seventy-eight: more link words. When and if for the future, when and while, and words for a sequence of actions: first of all, then, after that and finally."
+        vi: "Unit 78: when / if (tương lai), when / while, từ chỉ trình tự."
+      - tom: "These are great for telling a story in part two of the IELTS speaking test. No countdown: pause the video whenever you want to answer."
+        say: "These are great for telling a story in part two of the eye-elts speaking test. No countdown: pause the video whenever you want to answer."
+        vi: "Rất cần khi kể chuyện ở Part 2; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "A: when và if (tương lai)"
+    heading: "A · When and if (future)"
+    heading_vi: "tr. 188 — when: chắc chắn sẽ xảy ra · if: không chắc · sau when / if dùng hiện tại đơn, không dùng will"
+    image: {pdf: course-book, page: 189, clip: [26, 94, 371, 197]}
+    items:
+      - {box: [33, 102, 364, 127.5]}
+      - {box: [33, 128.5, 200, 162]}
+      - {box: [33, 162, 364, 186]}
+    lines:
+      - {emma: "Look at page one hundred and eighty-eight. I'll post the letter when I go out: I'm sure I'm going out later.", focus: 0, vi: "when: chắc chắn sẽ ra ngoài"}
+      - {tom: "I'll post the letter if I go out: I'm not sure I'm going out later.", focus: 0, vi: "if: không chắc có ra ngoài không"}
+      - {emma: "We can also start with when or if: when I go out, I'll post the letter. If I go out, I'll post the letter.", focus: 1, vi: "when / if đứng đầu câu: có dấu phẩy sau mệnh đề"}
+      - {tom: "The verb after when or if is usually in the present simple, not the will form. Don't say: when I will go out.", focus: 2, vi: "when I go out — không nói when I will go out"}
+
+  - kind: blanks
+    chapter: "Bài 1: chắc hay không chắc?"
+    heading: "Exercise 1 · Circle the correct answer: sure or not sure?"
+    heading_vi: "Ví dụ: I'll tell her if I see her. = I'm not sure that I'll see her. (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "He'll be OK when he sees her. = He's ___ that he'll see her.", answer: "sure"}
+      - {n: 2, q: "If I go to Beijing, I'll email you. = I'm ___ that I'll go to Beijing.", answer: "not sure"}
+      - {n: 3, q: "I'll ring you if I can come. = I'm ___ that I can come.", answer: "not sure"}
+      - {n: 4, q: "He'll feel better when he gets home. = It's ___ that he's going home.", answer: "sure"}
+      - {n: 5, q: "When we get on the train, we'll ring you. = It's ___ that we'll get on the train.", answer: "sure"}
+      - {n: 6, q: "You'll find the museum if you take a map. = It's ___ that you'll take a map.", answer: "not sure"}
+    lines:
+      - emma: "Exercise 1. Circle the correct answer: sure or not sure? The example is: I'll tell her if I see her. I'm not sure that I'll see her. Pause the video and try."
+        say: "Exercise one. Circle the correct answer: sure or not sure? The example is: I'll tell her if I see her. I'm not sure that I'll see her. Pause the video and try."
+        vi: "Bài 1: chắc chắn hay không chắc?"
+      - {tom: "One: when, so he's sure. Two: if, so I'm not sure. Three: if, so not sure.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: when, so it's sure. Five: when, so it's sure. Six: if, so it's not sure.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 2: if hay when?"
+    heading: "Exercise 2 · Complete the sentences with if or when"
+    heading_vi: "Ví dụ: If you miss the seven o'clock train, you'll have to walk. (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "___ it's cold tonight, we'll have soup.", answer: "If"}
+      - {n: 2, q: "___ I'm 30, I'll have a party.", answer: "When"}
+      - {n: 3, q: "I'll call you ___ you forget to ring me.", answer: "if"}
+      - {n: 4, q: "We'll leave ___ it stops raining.", answer: "when"}
+      - {n: 5, q: "He'll do it ___ he wakes up tomorrow.", answer: "when"}
+      - {n: 6, q: "___ you lose your key, you can phone me.", answer: "If"}
+    lines:
+      - emma: "Exercise 2. Complete the sentences with if or when. The example is: if you miss the seven o'clock train, you'll have to walk. Pause the video and try."
+        say: "Exercise two. Complete the sentences with if or when. The example is: if you miss the seven o'clock train, you'll have to walk. Pause the video and try."
+        vi: "Bài 2: điền if hoặc when."
+      - {tom: "One: if it's cold tonight: maybe it won't be cold. Two: when I'm 30: I'm sure I'll be 30 one day! Three: I'll call you if you forget to ring me.", say: "One: if it's cold tonight: maybe it won't be cold. Two: when I'm thirty: I'm sure I'll be thirty one day! Three: I'll call you if you forget to ring me.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: we'll leave when it stops raining. Five: when he wakes up tomorrow. Six: if you lose your key, you can phone me.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "B: when và while"
+    heading: "B · When and while (1): in that period of time"
+    heading_vi: "tr. 188 — when, while: trong khoảng thời gian đó (on holiday = một khoảng thời gian)"
+    image: {pdf: course-book, page: 189, clip: [26, 483, 437, 588]}
+    items:
+      - {box: [31, 504.5, 432.5, 533]}
+      - {box: [31, 533, 432.5, 584]}
+    lines:
+      - {emma: "Part B: when and while. When and while both mean in that period of time: I phoned the doctor when I was on holiday, or while I was on holiday.", focus: 0, vi: "when / while: trong khoảng thời gian đó"}
+      - {tom: "On holiday is a period of time, and I phoned the doctor at one moment in that period.", focus: 1, vi: "on holiday: một khoảng thời gian · phoned the doctor: một lúc trong khoảng đó"}
+
+  - kind: figure
+    heading: "B · When and while (2): at that moment"
+    heading_vi: "tr. 188 — chỉ when: đúng lúc đó (got home = một thời điểm) · không nói while he got home"
+    image: {pdf: course-book, page: 189, clip: [26, 582, 437, 685]}
+    items:
+      - {box: [31, 601.5, 432.5, 628]}
+      - {box: [31, 628, 432.5, 680]}
+    lines:
+      - {tom: "When, but not while, also means at that moment: I gave Jack the money when he got home. Not: while he got home.", focus: 0, vi: "chỉ when: đúng lúc đó"}
+      - {emma: "Getting home is a moment, not a period. So while is for a period of time, and when can be a period or a moment.", focus: 1, vi: "while: khoảng thời gian · when: khoảng hoặc thời điểm"}
+
+  - kind: blanks
+    chapter: "Bài 3: when hay while?"
+    heading: "Exercise 3 · Circle the correct answer. Sometimes both answers are correct."
+    heading_vi: "Ví dụ: The lesson started when / while the students sat down. → when (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "Come and see me while / when you arrive.  →  ___", answer: "when"}
+      - {n: 2, q: "I'll help with the children when / while you get home.  →  ___", answer: "when"}
+      - {n: 3, q: "She saw the accident while / when she was shopping.  →  ___", answer: "while / when (both)"}
+      - {n: 4, q: "She met Mr Jacks while / when she got to the station.  →  ___", answer: "when"}
+      - {n: 5, q: "I'll wash the car while / when you're at work.  →  ___", answer: "while / when (both)"}
+      - {n: 6, q: "Shall we go out when / while it stops raining?  →  ___", answer: "when"}
+    lines:
+      - emma: "Exercise 3. Circle the correct answer. Sometimes both answers are correct. The example is: the lesson started when the students sat down. Pause the video and try."
+        say: "Exercise three. Circle the correct answer. Sometimes both answers are correct. The example is: the lesson started when the students sat down. Pause the video and try."
+        vi: "Bài 3: when hay while? Có câu dùng được cả hai."
+      - {tom: "One: come and see me when you arrive: arriving is a moment. Two: when you get home. Three: both, while she was shopping or when she was shopping.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: when she got to the station. Five: both, while you're at work or when you're at work. Six: when it stops raining.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "C: trình tự hành động"
+    heading: "C · A sequence of actions"
+    heading_vi: "tr. 189 — firstly / first / first of all: việc đầu tiên · then / after that / afterwards: việc tiếp theo · finally: việc cuối cùng"
+    image: {pdf: course-book, page: 190, clip: [28, 200, 484, 360]}
+    items:
+      - {box: [31, 207, 243, 272]}
+      - {box: [119, 271, 333, 352]}
+      - {box: [336, 222, 478, 259]}
+      - {box: [336, 259, 478, 307]}
+      - {box: [336, 307, 478, 355]}
+    lines:
+      - {emma: "Part C: a sequence of actions. Listen to the first text: we had a really nice week. Firstly, we spent a few days in Budapest, then we went to Vienna. Afterwards, we went on a tour of the Lakes.", focus: 0, vi: "Firstly → then → Afterwards"}
+      - {tom: "And a recipe: first of all, you fry the meat, and then you fry some onions. After that, you add some red wine and water. Finally, you add some red pepper.", focus: 1, vi: "First of all → then → After that → Finally"}
+      - {emma: "Firstly, first, or first of all: we use them for the first thing in a list.", focus: 2, vi: "firstly / first / first of all: việc đầu tiên"}
+      - {tom: "Then, after that, or afterwards: for the next thing.", focus: 3, vi: "then / after that / afterwards: việc tiếp theo"}
+      - {emma: "And finally: for the last thing, usually in a long list of four or more things.", focus: 4, vi: "finally: việc cuối cùng (danh sách dài, từ bốn việc)"}
+
+  - kind: blanks
+    chapter: "Bài 4: hoàn thành đoạn văn"
+    heading: "Exercise 4 · Complete the texts with link words. Don't use the same word twice."
+    heading_vi: "Text A ví dụ: For this job, firstly, you have to fill in a form. (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "A  (1) ___, you have to go and talk to the boss.", answer: "Then"}
+      - {n: 2, q: "A  (2) ___, you meet other people who work in the company.", answer: "Afterwards / After that"}
+      - {n: 3, q: "A  (3) ___, you have to do a written test.", answer: "Finally"}
+      - {n: 4, q: "B  (4) ___, I checked the train times on the internet,", answer: "First / First of all / Firstly"}
+      - {n: 5, q: "B  and (5) ___ I looked at the flights to see if they were cheaper.", answer: "then / after that / afterwards"}
+    lines:
+      - emma: "Exercise 4. Complete the texts with link words, and don't use the same word twice. Text A starts: for this job, firstly, you have to fill in a form. Pause the video and try."
+        say: "Exercise four. Complete the texts with link words, and don't use the same word twice. Text A starts: for this job, firstly, you have to fill in a form. Pause the video and try."
+        vi: "Bài 4: điền từ nối, không dùng một từ hai lần."
+      - {tom: "One: then, you have to go and talk to the boss. Two: afterwards, or after that, you meet other people. Three: finally, you have to do a written test.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Text B. Four: first, first of all, or firstly, I checked the train times. Five: and then, after that, or afterwards, I looked at the flights.", reveal: [4, 5], focus: 4}
+
+  - kind: qa
+    chapter: "Bài 5: sắp xếp rồi thêm từ nối"
+    heading: "Exercise 5 · Put the sentences in the correct order. Then add link words."
+    heading_vi: "Ví dụ: First of all, I did all the grammar exercises. Then I checked the answers. — đáp án gợi ý (Answer key tr. 223); tạm dừng sau mỗi câu"
+    items:
+      - q: "1. She made the pasta sauce. / She boiled the pasta. / She added the sauce to the pasta."
+        a: "First of all, she made the pasta sauce, and then she boiled the pasta. Finally, she added the sauce to the pasta."
+        ask: emma
+        by: tom
+        phrases: ["First of all, …", "and then …", "Finally, …"]
+      - q: "2. I did a Masters degree. / I did a degree in history. / I got a teaching job in Liverpool."
+        a: "Firstly, I did a degree in history, and then I did a Masters degree. After that, I got a teaching job in Liverpool."
+        ask: emma
+        by: tom
+        phrases: ["Firstly, …", "and then …", "After that, …"]
+      - q: "3. We flew back to Rome. / We stayed in Munich for a few days. / We started our holiday in Heidelberg."
+        a: "First, we started our holiday in Heidelberg, and then we stayed in Munich for a few days. Afterwards, we flew back to Rome."
+        ask: emma
+        by: tom
+        phrases: ["First, …", "and then …", "Afterwards, …"]
+      - q: "4. I came home and had a cup of tea. / I cooked the dinner. / I went to the market. / I made a shopping list."
+        a: "First of all, I made a shopping list, and then I went to the market. After that, I came home and had a cup of tea. Finally, I cooked the dinner."
+        ask: emma
+        by: tom
+        phrases: ["First of all, …", "After that, …", "Finally, …"]
+    lines:
+      - emma: "Exercise 5. Put the sentences in the correct order, then add link words. The example is: first of all, I did all the grammar exercises. Then I checked the answers. Pause the video after each one and try."
+        say: "Exercise five. Put the sentences in the correct order, then add link words. The example is: first of all, I did all the grammar exercises. Then I checked the answers. Pause the video after each one and try."
+        vi: "Bài 5: sắp xếp câu rồi thêm từ nối (nhiều đáp án đúng)."
+      - {emma: "One. She made the pasta sauce. She boiled the pasta. She added the sauce to the pasta.", focus: 0}
+      - {tom: "First of all, she made the pasta sauce, and then she boiled the pasta. Finally, she added the sauce to the pasta.", reveal: 0}
+      - {emma: "Two. I did a Masters degree. I did a degree in history. I got a teaching job in Liverpool.", focus: 1}
+      - {tom: "Firstly, I did a degree in history, and then I did a Masters degree. After that, I got a teaching job in Liverpool.", reveal: 1}
+      - {emma: "Three. We flew back to Rome. We stayed in Munich for a few days. We started our holiday in Heidelberg.", focus: 2}
+      - {tom: "First, we started our holiday in Heidelberg, and then we stayed in Munich for a few days. Afterwards, we flew back to Rome.", reveal: 2}
+      - {emma: "Four. I came home and had a cup of tea. I cooked the dinner. I went to the market. I made a shopping list.", focus: 3}
+      - {tom: "First of all, I made a shopping list, and then I went to the market. After that, I came home and had a cup of tea. Finally, I cooked the dinner. Four things, so we use finally.", reveal: 3}
+
+  - kind: bullets
+    chapter: "Chú ý: at first, after"
+    heading: "Be careful: first of all ≠ at first · after that ≠ after"
+    heading_vi: "Thêm ngoài sách — hai cặp người Việt hay nhầm (đầu tiên / lúc đầu · sau đó / sau khi)"
+    items:
+      - {en: "First of all, I made a shopping list.", vi: "first (of all): việc đầu tiên trong một chuỗi việc"}
+      - {en: "At first, I didn't like the traffic, but now I'm used to it.", vi: "at first: lúc đầu (về sau thì khác đi)"}
+      - {en: "After that, I went home.", vi: "after that: sau đó — đứng đầu câu, có dấu phẩy"}
+      - {en: "After lunch, I went home. · After I had lunch, I went home.", vi: "after + danh từ / mệnh đề: sau (khi)"}
+    lines:
+      - {emma: "Be careful with two pairs. First of all is for the first thing in a list: first of all, I made a shopping list.", focus: 0}
+      - {emma: "At first means in the beginning, when something changes later. At first, I didn't like the traffic here, but now I'm used to it.", focus: 1}
+      - {tom: "After that starts a sentence on its own: after that, I went home.", focus: 2}
+      - {tom: "But after needs a noun or a clause: after lunch, I went home. After I had lunch, I went home.", focus: 3}
+
+  - kind: qa
+    chapter: "Bài 6: About you (Tom và Emma)"
+    heading: "Exercise 6 · About you: what did you do last weekend? Use link words."
+    heading_vi: "Bài 6 (Nói 1) — Tom và Emma kể ba, bốn việc cuối tuần vừa rồi bằng từ nối; tạm dừng để tự kể trước"
+    items:
+      - q: "Tom, what did you do last weekend? Use link words!"
+        a: "First of all, I played basketball early on Saturday morning. Then I went to the market with my flatmates, and afterwards we cooked lunch together. Finally, on Sunday, I phoned my parents and studied for my IELTS test."
+        ask: emma
+        by: tom
+        phrases: ["First of all, …", "Then …", "afterwards …", "Finally, …"]
+      - q: "And you, Emma?"
+        a: "Firstly, I went swimming on Saturday morning. Then I went to the market and practised my Vietnamese. After that, I marked some homework while I listened to Mozart. Finally, on Sunday, I phoned my mum for an hour."
+        ask: tom
+        by: emma
+        phrases: ["Firstly, …", "After that, …", "while I …", "Finally, …"]
+    lines:
+      - {emma: "Exercise 6 is about you: what did you do last weekend? Write or say three or four things, and use link words. Tom, you first.", say: "Exercise six is about you: what did you do last weekend? Write or say three or four things, and yooz link words. Tom, you first.", focus: 0}
+      - {tom: "First of all, I played basketball early on Saturday morning. Then I went to the market with my flatmates, and afterwards we cooked lunch together. Finally, on Sunday, I phoned my parents and studied for my IELTS test.", say: "First of all, I played basketball early on Saturday morning. Then I went to the market with my flatmates, and afterwards we cooked lunch together. Finally, on Sunday, I phoned my parents and studied for my eye-elts test.", reveal: 0, vi: "Sáng thứ Bảy chơi bóng rổ, rồi đi chợ với bạn cùng phòng, sau đó nấu bữa trưa; Chủ nhật gọi bố mẹ và ôn IELTS."}
+      - {tom: "And you, Emma?", focus: 1}
+      - {emma: "Firstly, I went swimming on Saturday morning. Then I went to the market and practised my Vietnamese. After that, I marked some homework while I listened to Mozart. Finally, on Sunday, I phoned my mum for an hour.", reveal: 1, vi: "Sáng thứ Bảy đi bơi, rồi đi chợ tập nói tiếng Việt, sau đó chấm bài trong lúc nghe Mozart; Chủ nhật gọi mẹ một tiếng."}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · Exercise 6 and when / if"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi; dùng first of all, then, after that, finally, when, if, while"
+    items:
+      - {q: "What did you do last weekend? Say three or four things.", hint: "First of all, I … Then I … After that, … Finally, …"}
+      - {q: "What will you do when you get home today?", hint: "When I get home, I'll … (không nói when I will get home)"}
+      - {q: "What will you do if it rains tomorrow?", hint: "If it rains tomorrow, I'll …"}
+      - {q: "What do you usually do while you're on the bus?", hint: "While I'm on the bus, I usually …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer with link words.", vi: "Đến lượt bạn: tạm dừng và trả lời bằng từ nối."}
+      - {emma: "What did you do last weekend? Say three or four things.", focus: 0, pause: 0.5}
+      - {emma: "What will you do when you get home today?", focus: 1, pause: 0.5}
+      - {emma: "What will you do if it rains tomorrow?", focus: 2, pause: 0.5}
+      - {emma: "What do you usually do while you're on the bus?", focus: 3, pause: 1.0}
+
+  - kind: qa
+    chapter: "Nói: when, if, while (IELTS Part 1)"
+    heading: "IELTS Part 1 · when, if and while · Tom and Emma"
+    heading_vi: "Trả lời bằng when / if / while + hiện tại đơn; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Tom, what will you do when you finish university?"
+        a: "When I finish university, I'll look for a job in marketing for a coffee company. If I find a good job, I'll stay in Ho Chi Minh City."
+        ask: emma
+        by: tom
+        phrases: ["When I finish …, I'll …", "If I find …"]
+      - q: "Emma, what do you do when you feel stressed?"
+        a: "When I feel stressed, I go swimming. And if it's raining, I listen to some music at home."
+        ask: tom
+        by: emma
+        phrases: ["When I feel …, I …", "if it's raining"]
+      - q: "Do you listen to music while you study?"
+        a: "Yes, I often listen to music while I study. But not while I'm doing a listening test!"
+        ask: emma
+        by: tom
+        phrases: ["while I study", "not while I'm …"]
+    lines:
+      - {emma: "Now, some questions like part one of the IELTS speaking test. Tom, what will you do when you finish university?", say: "Now, some questions like part one of the eye-elts speaking test. Tom, what will you do when you finish university?", focus: 0}
+      - {tom: "When I finish university, I'll look for a job in marketing for a coffee company. If I find a good job, I'll stay in Ho Chi Minh City.", say: "When I finish university, I'll look for a job in marketing for a coffee company. If I find a good job, I'll stay in Ho Chee Min City.", reveal: 0, vi: "Học xong, em sẽ tìm việc marketing cho một công ty cà phê; nếu tìm được việc tốt, em sẽ ở lại TP. Hồ Chí Minh."}
+      - {tom: "Emma, what do you do when you feel stressed?", focus: 1}
+      - {emma: "When I feel stressed, I go swimming. And if it's raining, I listen to some music at home.", reveal: 1, vi: "Căng thẳng thì chị đi bơi; trời mưa thì chị nghe nhạc ở nhà."}
+      - {emma: "Do you listen to music while you study?", focus: 2}
+      - {tom: "Yes, I often listen to music while I study. But not while I'm doing a listening test!", reveal: 2, vi: "Có, em hay nghe nhạc khi học; nhưng không nghe khi đang làm bài nghe!"}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write the link word"
+    heading_vi: "Thêm ngoài sách — tạm dừng sau mỗi câu, viết từ nối còn thiếu"
+    items:
+      - {n: 1, q: "I'll text you ___ I get to the station.", answer: "when"}
+      - {n: 2, q: "___ it's sunny tomorrow, we'll go to the beach.", answer: "If"}
+      - {n: 3, q: "She phoned ___ I was having a shower.", answer: "while"}
+      - {n: 4, q: "___, read the instructions.", answer: "First of all"}
+      - {n: 5, q: "___, we had lunch in a small café.", answer: "After that"}
+      - {n: 6, q: "___, we took a taxi back to the hotel.", answer: "Finally"}
+    lines:
+      - {emma: "Now listen, and write the link word. Pause the video after each sentence.", vi: "Nghe và viết từ nối; tạm dừng sau mỗi câu."}
+      - {emma: "One. I'll text you when I get to the station.", focus: 0}
+      - {emma: "Two. If it's sunny tomorrow, we'll go to the beach.", focus: 1}
+      - {emma: "Three. She phoned while I was having a shower.", focus: 2}
+      - {emma: "Four. First of all, read the instructions.", focus: 3}
+      - {emma: "Five. After that, we had lunch in a small café.", focus: 4}
+      - {emma: "Six. Finally, we took a taxi back to the hotel.", focus: 5}
+      - {tom: "Let's check. One: when. Two: if, with a capital letter. Three: while.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: first of all. Five: after that. Six: finally. And there's a comma after each one.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc với when, if, while và từ chỉ trình tự — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I'll call you when I will arrive.  →  ___", answer: "I'll call you when I arrive."}
+      - {n: 2, q: "If it will rain tomorrow, we'll stay at home.  →  ___", answer: "If it rains tomorrow, we'll stay at home."}
+      - {n: 3, q: "I gave him the money while he got home.  →  ___", answer: "I gave him the money when he got home."}
+      - {n: 4, q: "I'll phone you if I get home. (I'm sure I'm going home.)  →  ___", answer: "I'll phone you when I get home."}
+      - {n: 5, q: "At first, you fry the meat.  →  ___", answer: "First of all, you fry the meat."}
+      - {n: 6, q: "I went to the bank. After, I went to the market.  →  ___", answer: "… After that, I went to the market."}
+    lines:
+      - {emma: "Let's review. These sentences have common mistakes. Pause the video and correct them.", vi: "Ôn tập: sửa lỗi."}
+      - {tom: "One. I'll call you when I arrive: no will after when. Two. If it rains tomorrow: no will after if. Three. When he got home: getting home is a moment, so we use when.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. I'm sure, so: when I get home. Five. First of all, you fry the meat. Six. After that, I went to the market.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a meal you cooked"
+    heading_vi: "Thẻ đề Part 2: what you cooked · who you cooked it for · how you cooked it · how you felt — bài mẫu của Tom, kể theo trình tự"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about a meal I cooked last month: my mum's fish soup. I cooked it for my two flatmates, because they wanted to try some food from Da Lat."
+        say: "I'd like to talk about a meal I cooked last month: my mum's fish soup. I cooked it for my two flatmates, because they wanted to try some food from Dah Lot."
+        note: "what you cooked · who for"
+      - text: "First of all, I phoned my mum to get the recipe. Then I went to the market and bought a fish, some tomatoes and a pineapple."
+        note: "how you cooked it"
+      - text: "After that, I cooked the tomatoes and the pineapple, and then I added the fish. While the soup was cooking, my flatmates made the rice. Finally, I added some fresh herbs."
+        note: "how you cooked it"
+      - text: "It wasn't as good as my mum's, but my flatmates loved it, so I felt really happy. When I go home at Tet, I'll ask her for another recipe!"
+        note: "how you felt"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe a meal you cooked. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe a meal you cooked. Tom, can you start speaking now, please?", vi: "Part 2: kể về một bữa ăn bạn đã nấu."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma kể lần đầu làm gỏi cuốn với hàng xóm, Tom làm giám khảo: first of all, then, after that, finally, when"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about the first time I made Vietnamese spring rolls. My neighbour showed me how to make them, in her kitchen."
+        note: "what you cooked · who with"
+      - text: "First of all, we cooked some prawns and some pork. Then we washed the herbs and the lettuce."
+        note: "how you cooked it"
+      - text: "After that, we put everything on rice paper and rolled it up. My first ones looked terrible, but they got better! Finally, we made a peanut sauce."
+        note: "how you cooked it"
+      - text: "I felt really proud. Now, when my friends come for dinner, I always make spring rolls."
+        note: "how you felt"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a meal you cooked.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 2)"
+    heading: "Your turn · Part 2: a meal you cooked"
+    heading_vi: "Tạm dừng video: 1 phút ghi ý theo bốn ý trên thẻ, rồi nói 1–2 phút, kể theo trình tự"
+    items:
+      - {q: "What did you cook?", hint: "I'd like to talk about …"}
+      - {q: "Who did you cook it for?", hint: "I cooked it for … because …"}
+      - {q: "How did you cook it?", hint: "First of all, … Then … After that, … While …, … Finally, …"}
+      - {q: "How did you feel?", hint: "I felt … so … · When I …, I'll …"}
+    lines:
+      - {emma: "Now it's your turn. Describe a meal you cooked. Pause the video, make notes for one minute, then talk for one to two minutes.", vi: "Đến lượt bạn: tạm dừng, ghi ý một phút, rồi nói."}
+      - {emma: "What did you cook, and who did you cook it for?", focus: 1, pause: 0.5}
+      - {emma: "How did you cook it? And how did you feel?", focus: 3, pause: 1.0}
+
+  - kind: qa
+    chapter: "Thảo luận (Part 3)"
+    heading: "Discussion · Cooking at home"
+    heading_vi: "Ba câu hỏi kiểu Part 3 — Tom và Emma trả lời bằng when, if, because, first of all, then; tạm dừng để tự trả lời trước"
+    items:
+      - q: "Do young people in Vietnam cook at home?"
+        a: "Not very often. When they're busy, they buy street food, because it's cheap and quick. But if they live with their family, their parents usually cook."
+        ask: emma
+        by: tom
+        phrases: ["When they're busy, …", "But if …"]
+      - q: "Is it important to learn to cook?"
+        a: "Yes, I think so. When you leave home, you have to cook for yourself. And if you cook, you usually eat better."
+        ask: tom
+        by: emma
+        phrases: ["Yes, I think so.", "When you leave home, …"]
+      - q: "Who taught you to cook?"
+        a: "My mum. First of all, she showed me how to cook rice. Then she taught me some easy dishes. Now I phone her when I want a new recipe."
+        ask: emma
+        by: tom
+        phrases: ["First of all, …", "Then …", "when I want …"]
+    lines:
+      - {emma: "Finally, some discussion questions. Pause the video after each question and answer it first. Do young people in Vietnam cook at home?", focus: 0}
+      - {tom: "Not very often. When they're busy, they buy street food, because it's cheap and quick. But if they live with their family, their parents usually cook.", reveal: 0, vi: "Không thường lắm: bận thì mua đồ ăn đường phố vì rẻ và nhanh; ở với gia đình thì bố mẹ thường nấu."}
+      - {tom: "Is it important to learn to cook?", focus: 1}
+      - {emma: "Yes, I think so. When you leave home, you have to cook for yourself. And if you cook, you usually eat better.", reveal: 1, vi: "Có: khi ra ở riêng phải tự nấu; tự nấu thì thường ăn uống tốt hơn."}
+      - {emma: "Who taught you to cook, Tom?", focus: 2}
+      - {tom: "My mum. First of all, she showed me how to cook rice. Then she taught me some easy dishes. Now I phone her when I want a new recipe.", reveal: 2, vi: "Mẹ em: đầu tiên mẹ dạy nấu cơm, rồi vài món dễ; giờ muốn món mới thì em gọi mẹ."}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che trang 188–189 và tự kể ba việc bạn làm hôm qua"
+    items:
+      - {en: "when (sure) · if (not sure) + present simple: when I go out — not when I will go out", vi: "when / if nói về tương lai"}
+      - {en: "while = during a period · when = a period or a moment", vi: "while chỉ dùng cho khoảng thời gian"}
+      - {en: "first of all → then / after that / afterwards → finally", vi: "trình tự — không nói at first, after thay cho after that"}
+      - {en: "Next: Unit 79 · 'have' and 'have got'", vi: "Tiếp theo: Unit 79 · have và have got"}
+    lines:
+      - {emma: "Let's review. When and if for the future, with the present simple: when I go out, if I go out.", focus: 0}
+      - {tom: "While for a period of time. When for a period or a moment.", focus: 1}
+      - {emma: "First of all, then, after that, afterwards, and finally.", focus: 2}
+      - {tom: "Next time, Unit 79: have and have got. See you then!", say: "Next time, Unit seventy-nine: have and have got. See you then!", focus: 3}
