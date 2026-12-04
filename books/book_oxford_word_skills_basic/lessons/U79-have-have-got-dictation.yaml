@@ -1,0 +1,284 @@
+# Video nghe – viết (dictation) Unit 79 · 'have' and 'have got' — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U79-have-have-got-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U79 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 79 có 19 mục; nice và time đọc trong have a nice time, mỗi mục khác một dòng (cụm have + danh từ như
+# trang 191); phần 1 thêm từ trên trang 190–191 (a bad cold, daughter, blonde hair, have a shower, relax, postcard…).
+id: U79-have-have-got-dictation
+activity: U79-words
+title: "Unit 79 · 'have' and 'have got'"
+subtitle: "Dictation · listen and write: have and have got"
+title_vi: "Nghe – viết 10 phút: have và have got — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 79"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 79: 'have' and 'have got'. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-nine: have, and have got. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 79: have và have got. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 26 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 26 useful sentences for conversation.", "say": "There are three parts. First, twenty-six words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and twenty-six useful sentences for conversation.", "vi": "Ba phần: 26 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 26 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "have", "vi": "có", "ex": "My brother has a house in the country.", "w": ["have"]}
+      - {"n": 2, "answer": "have got", "vi": "có (hiện tại, hay dùng trong văn nói)", "ex": "His wife's got an art studio there.", "w": ["have got"]}
+      - {"n": 3, "answer": "a bad cold", "vi": "cảm nặng", "ex": "She's got a bad cold at the moment."}
+      - {"n": 4, "answer": "daughter", "vi": "con gái", "ex": "They've got two young daughters."}
+      - {"n": 5, "answer": "blonde hair", "vi": "tóc vàng hoe", "ex": "Both girls have got blonde hair."}
+      - {"n": 6, "answer": "have breakfast", "vi": "ăn sáng", "ex": "I got up late and didn't have any breakfast.", "w": ["breakfast"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. have. have. My brother has a house in the country. My brother has a house in the country.", "focus": 0}
+      - {"emma": "Two. have got. have got. His wife's got an art studio there. His wife's got an art studio there.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. a bad cold. a bad cold. She's got a bad cold at the moment. She's got a bad cold at the moment.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. daughter. daughter. They've got two young daughters. They've got two young daughters.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. blonde hair. blonde hair. Both girls have got blonde hair. Both girls have got blonde hair.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. have breakfast. have breakfast. I got up late and didn't have any breakfast. I got up late and didn't have any breakfast.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "have lunch", "vi": "ăn trưa", "ex": "We had lunch in a pizzeria.", "w": ["lunch"]}
+      - {"n": 8, "answer": "have dinner", "vi": "ăn tối", "ex": "We had dinner in a nice fish restaurant.", "w": ["dinner"]}
+      - {"n": 9, "answer": "have a wash", "vi": "rửa ráy", "ex": "I had a quick wash and went to bed.", "w": ["wash"]}
+      - {"n": 10, "answer": "have a shower", "vi": "tắm vòi sen", "ex": "I had a quick shower before I left."}
+      - {"n": 11, "answer": "have a bath", "vi": "tắm bồn", "ex": "In winter I prefer to have a bath.", "w": ["bath"]}
+      - {"n": 12, "answer": "have a drink", "vi": "uống chút gì", "ex": "I had a drink with Joe last night.", "w": ["drink"]}
+    lines:
+      - {"emma": "Seven. have lunch. have lunch. We had lunch in a pizzeria. We had lunch in a pizzeria.", "focus": 0}
+      - {"emma": "Eight. have dinner. have dinner. We had dinner in a nice fish restaurant. We had dinner in a nice fish restaurant.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. have a wash. have a wash. I had a quick wash and went to bed. I had a quick wash and went to bed.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. have a shower. have a shower. I had a quick shower before I left. I had a quick shower before I left.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. have a bath. have a bath. In winter I prefer to have a bath. In winter I prefer to have a bath.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. have a drink. have a drink. I had a drink with Joe last night. I had a drink with Joe last night.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "have something to eat", "vi": "ăn chút gì", "ex": "Let's have something to eat."}
+      - {"n": 14, "answer": "have a swim", "vi": "đi bơi", "ex": "We're going to have a swim in the sea.", "w": ["swim"]}
+      - {"n": 15, "answer": "have a walk", "vi": "đi dạo", "ex": "We had a walk round the town.", "w": ["walk"]}
+      - {"n": 16, "answer": "have a run", "vi": "chạy bộ", "ex": "He has a run in the park every morning.", "w": ["run"]}
+      - {"n": 17, "answer": "have a great time", "vi": "chơi rất vui", "ex": "We had a great time in Kyoto.", "w": ["time"]}
+      - {"n": 18, "answer": "have a terrible day", "vi": "một ngày tồi tệ", "ex": "I had a terrible day at work.", "w": ["terrible"]}
+    lines:
+      - {"emma": "Thirteen. have something to eat. have something to eat. Let's have something to eat. Let's have something to eat.", "focus": 0}
+      - {"emma": "Fourteen. have a swim. have a swim. We're going to have a swim in the sea. We're going to have a swim in the sea.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. have a walk. have a walk. We had a walk round the town. We had a walk round the town.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. have a run. have a run. He has a run in the park every morning. He has a run in the park every morning.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. have a great time. have a great time. We had a great time in Kyoto. We had a great time in Kyoto.", "say": "Seventeen. have a great time. have a great time. We had a great time in Keyoto. We had a great time in Keyoto.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. have a terrible day. have a terrible day. I had a terrible day at work. I had a terrible day at work.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "have a nice weekend", "vi": "cuối tuần vui vẻ", "ex": "Have a nice weekend! – Yeah, you too.", "w": ["nice", "weekend"]}
+      - {"n": 20, "answer": "have a good holiday", "vi": "kỳ nghỉ vui vẻ", "ex": "They had a fantastic holiday in Mallorca.", "w": ["holiday"]}
+      - {"n": 21, "answer": "have a good journey", "vi": "đi đường bình an", "ex": "Have a good journey back on Saturday.", "w": ["journey"]}
+      - {"n": 22, "answer": "have a break", "vi": "nghỉ giải lao", "ex": "Let's have a break for ten minutes.", "w": ["break"]}
+    lines:
+      - {"emma": "Nineteen. have a nice weekend. have a nice weekend. Have a nice weekend! – Yeah, you too. Have a nice weekend! – Yeah, you too.", "focus": 0}
+      - {"emma": "Twenty. have a good holiday. have a good holiday. They had a fantastic holiday in Mallorca. They had a fantastic holiday in Mallorca.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. have a good journey. have a good journey. Have a good journey back on Saturday. Have a good journey back on Saturday.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. have a break. have a break. Let's have a break for ten minutes. Let's have a break for ten minutes.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–26)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "have a rest", "vi": "nghỉ ngơi", "ex": "I'm going to have a rest this weekend.", "w": ["rest"]}
+      - {"n": 24, "answer": "relax", "vi": "thư giãn", "ex": "Stop work for a short time and relax."}
+      - {"n": 25, "answer": "postcard", "vi": "bưu thiếp", "ex": "We sent our friends a postcard."}
+      - {"n": 26, "answer": "recommend", "vi": "giới thiệu, gợi ý", "ex": "We had a drink in the bar you recommended."}
+    lines:
+      - {"emma": "Twenty-three. have a rest. have a rest. I'm going to have a rest this weekend. I'm going to have a rest this weekend.", "focus": 0}
+      - {"emma": "Twenty-four. relax. relax. Stop work for a short time and relax. Stop work for a short time and relax.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. postcard. postcard. We sent our friends a postcard. We sent our friends a postcard.", "focus": 2, "reveal": [24]}
+      - {"emma": "Twenty-six. recommend. recommend. We had a drink in the bar you recommended. We had a drink in the bar you recommended.", "focus": 3, "reveal": [25]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [26]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (27–32)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 27, "answer": "have a look", "vi": "xem qua", "ex": "Can I have a look at your photos?"}
+      - {"n": 28, "answer": "have a chat", "vi": "trò chuyện", "ex": "We had a long chat over coffee."}
+      - {"n": 29, "answer": "have a party", "vi": "tổ chức tiệc", "ex": "We're having a party on Saturday."}
+      - {"n": 30, "answer": "have a meeting", "vi": "họp", "ex": "I have a meeting at nine tomorrow."}
+      - {"n": 31, "answer": "have a cup of coffee", "vi": "uống một tách cà phê", "ex": "Let's have a cup of coffee before class."}
+      - {"n": 32, "answer": "have a snack", "vi": "ăn vặt", "ex": "I usually have a snack at four o'clock."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-seven. have a look. have a look. Can I have a look at your photos? Can I have a look at your photos?", "focus": 0}
+      - {"tom": "Twenty-eight. have a chat. have a chat. We had a long chat over coffee. We had a long chat over coffee.", "focus": 1, "reveal": [27]}
+      - {"tom": "Twenty-nine. have a party. have a party. We're having a party on Saturday. We're having a party on Saturday.", "focus": 2, "reveal": [28]}
+      - {"tom": "Thirty. have a meeting. have a meeting. I have a meeting at nine tomorrow. I have a meeting at nine tomorrow.", "focus": 3, "reveal": [29]}
+      - {"tom": "Thirty-one. have a cup of coffee. have a cup of coffee. Let's have a cup of coffee before class. Let's have a cup of coffee before class.", "focus": 4, "reveal": [30]}
+      - {"tom": "Thirty-two. have a snack. have a snack. I usually have a snack at four o'clock. I usually have a snack at four o'clock.", "focus": 5, "reveal": [31]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [32]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (33–38)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 33, "answer": "have a nap", "vi": "chợp mắt, ngủ trưa", "ex": "Many people in Vietnam have a nap after lunch."}
+      - {"n": 34, "answer": "have a good night's sleep", "vi": "ngủ một giấc ngon", "ex": "Have a good night's sleep before the test."}
+      - {"n": 35, "answer": "have fun", "vi": "vui chơi", "ex": "Have fun at the beach!"}
+      - {"n": 36, "answer": "have a try", "vi": "thử xem", "ex": "This game is easy. Have a try!"}
+      - {"n": 37, "answer": "have a problem", "vi": "gặp vấn đề", "ex": "I have a problem with my laptop."}
+      - {"n": 38, "answer": "have a headache", "vi": "đau đầu", "ex": "I've got a headache, so I'm going to bed."}
+    lines:
+      - {"tom": "Thirty-three. have a nap. have a nap. Many people in Vietnam have a nap after lunch. Many people in Vietnam have a nap after lunch.", "focus": 0}
+      - {"tom": "Thirty-four. have a good night's sleep. have a good night's sleep. Have a good night's sleep before the test. Have a good night's sleep before the test.", "focus": 1, "reveal": [33]}
+      - {"tom": "Thirty-five. have fun. have fun. Have fun at the beach! Have fun at the beach!", "focus": 2, "reveal": [34]}
+      - {"tom": "Thirty-six. have a try. have a try. This game is easy. Have a try! This game is easy. Have a try!", "focus": 3, "reveal": [35]}
+      - {"tom": "Thirty-seven. have a problem. have a problem. I have a problem with my laptop. I have a problem with my laptop.", "focus": 4, "reveal": [36]}
+      - {"tom": "Thirty-eight. have a headache. have a headache. I've got a headache, so I'm going to bed. I've got a headache, so I'm going to bed.", "focus": 5, "reveal": [37]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [38]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (39–44)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 39, "answer": "have a temperature", "vi": "bị sốt", "ex": "She's got a temperature. She should stay at home."}
+      - {"n": 40, "answer": "have an idea", "vi": "có ý này", "ex": "I've got an idea! Let's go to the beach."}
+      - {"n": 41, "answer": "have an appointment", "vi": "có hẹn", "ex": "I've got an appointment with the dentist at three."}
+      - {"n": 42, "answer": "have a baby", "vi": "sinh em bé", "ex": "My cousin had a baby last month."}
+      - {"n": 43, "answer": "have a lesson", "vi": "có tiết học", "ex": "We have an English lesson every Monday."}
+      - {"n": 44, "answer": "have time", "vi": "có thời gian", "ex": "Sorry, I haven't got time to talk now."}
+    lines:
+      - {"tom": "Thirty-nine. have a temperature. have a temperature. She's got a temperature. She should stay at home. She's got a temperature. She should stay at home.", "focus": 0}
+      - {"tom": "Forty. have an idea. have an idea. I've got an idea! Let's go to the beach. I've got an idea! Let's go to the beach.", "focus": 1, "reveal": [39]}
+      - {"tom": "Forty-one. have an appointment. have an appointment. I've got an appointment with the dentist at three. I've got an appointment with the dentist at three.", "focus": 2, "reveal": [40]}
+      - {"tom": "Forty-two. have a baby. have a baby. My cousin had a baby last month. My cousin had a baby last month.", "focus": 3, "reveal": [41]}
+      - {"tom": "Forty-three. have a lesson. have a lesson. We have an English lesson every Monday. We have an English lesson every Monday.", "focus": 4, "reveal": [42]}
+      - {"tom": "Forty-four. have time. have time. Sorry, I haven't got time to talk now. Sorry, I haven't got time to talk now.", "focus": 5, "reveal": [43]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [44]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (45–50)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 45, "answer": "Have you got a pen I can borrow?", "vi": "Em có cây bút nào cho chị mượn không?"}
+      - {"n": 46, "answer": "Yes, I have. Here you are.", "vi": "Có ạ. Của chị đây."}
+      - {"n": 47, "answer": "Do you have any brothers or sisters?", "vi": "Chị có anh chị em không?"}
+      - {"n": 48, "answer": "Yes, I do. I've got an older brother, Jack.", "vi": "Có, chị có một anh trai tên Jack."}
+      - {"n": 49, "answer": "What did you have for breakfast?", "vi": "Sáng nay em ăn gì?"}
+      - {"n": 50, "answer": "I had a bowl of noodles and a coffee.", "vi": "Em ăn một bát mì và uống cà phê."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-five. Have you got a pen I can borrow? Have you got a pen I can borrow?", "focus": 0}
+      - {"tom": "Forty-six. Yes, I have. Here you are. Yes, I have. Here you are.", "focus": 1, "reveal": [45]}
+      - {"tom": "Forty-seven. Do you have any brothers or sisters? Do you have any brothers or sisters?", "focus": 2, "reveal": [46]}
+      - {"emma": "Forty-eight. Yes, I do. I've got an older brother, Jack. Yes, I do. I've got an older brother, Jack.", "focus": 3, "reveal": [47]}
+      - {"emma": "Forty-nine. What did you have for breakfast? What did you have for breakfast?", "focus": 4, "reveal": [48]}
+      - {"tom": "Fifty. I had a bowl of noodles and a coffee. I had a bowl of noodles and a coffee.", "focus": 5, "reveal": [49]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [50]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (51–56)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 51, "answer": "Let's have a break. I'm tired.", "vi": "Mình nghỉ giải lao đi. Em mệt rồi."}
+      - {"n": 52, "answer": "Good idea. Ten minutes?", "vi": "Ý hay đấy. Mười phút nhé?"}
+      - {"n": 53, "answer": "Did you have a nice weekend?", "vi": "Cuối tuần em vui không?"}
+      - {"n": 54, "answer": "Yes, thanks. I played basketball on Saturday.", "vi": "Vui ạ, cảm ơn chị. Thứ Bảy em chơi bóng rổ."}
+      - {"n": 55, "answer": "Are you OK? You look tired.", "vi": "Em ổn không? Trông em mệt quá."}
+      - {"n": 56, "answer": "I've got a bad cold. I'm going to have a rest.", "vi": "Em bị cảm nặng. Em sẽ nghỉ ngơi một chút."}
+    lines:
+      - {"tom": "Fifty-one. Let's have a break. I'm tired. Let's have a break. I'm tired.", "focus": 0}
+      - {"emma": "Fifty-two. Good idea. Ten minutes? Good idea. Ten minutes?", "focus": 1, "reveal": [51]}
+      - {"emma": "Fifty-three. Did you have a nice weekend? Did you have a nice weekend?", "focus": 2, "reveal": [52]}
+      - {"tom": "Fifty-four. Yes, thanks. I played basketball on Saturday. Yes, thanks. I played basketball on Saturday.", "focus": 3, "reveal": [53]}
+      - {"emma": "Fifty-five. Are you OK? You look tired. Are you OK? You look tired.", "focus": 4, "reveal": [54]}
+      - {"tom": "Fifty-six. I've got a bad cold. I'm going to have a rest. I've got a bad cold. I'm going to have a rest.", "focus": 5, "reveal": [55]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [56]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (57–62)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 57, "answer": "Do you often have a swim?", "vi": "Chị có hay đi bơi không?"}
+      - {"n": 58, "answer": "Yes. I have a swim twice a week.", "vi": "Có. Chị bơi tuần hai lần."}
+      - {"n": 59, "answer": "Have you got a car?", "vi": "Em có ô tô không?"}
+      - {"n": 60, "answer": "No, I haven't. But I've got a motorbike.", "vi": "Không ạ. Nhưng em có xe máy."}
+      - {"n": 61, "answer": "How was your trip to Phan Thiet?", "vi": "Chuyến đi Phan Thiết của chị thế nào?"}
+      - {"n": 62, "answer": "I had a great time. The train journey was beautiful.", "vi": "Chị chơi rất vui. Đi tàu cảnh đẹp lắm."}
+    lines:
+      - {"tom": "Fifty-seven. Do you often have a swim? Do you often have a swim?", "focus": 0}
+      - {"emma": "Fifty-eight. Yes. I have a swim twice a week. Yes. I have a swim twice a week.", "focus": 1, "reveal": [57]}
+      - {"emma": "Fifty-nine. Have you got a car? Have you got a car?", "focus": 2, "reveal": [58]}
+      - {"tom": "Sixty. No, I haven't. But I've got a motorbike. No, I haven't. But I've got a motorbike.", "focus": 3, "reveal": [59]}
+      - {"tom": "Sixty-one. How was your trip to Phan Thiet? How was your trip to Phan Thiet?", "say": "Sixty-one. How was your trip to Fan Tee-et? How was your trip to Fan Tee-et?", "focus": 4, "reveal": [60]}
+      - {"emma": "Sixty-two. I had a great time. The train journey was beautiful. I had a great time. The train journey was beautiful.", "focus": 5, "reveal": [61]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [62]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (63–66)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 63, "answer": "Can I have a look at your photos?", "vi": "Cho em xem ảnh của chị nhé?"}
+      - {"n": 64, "answer": "Sure. Look, these are dragon fruit farms.", "vi": "Được chứ. Nhìn này, đây là các trang trại thanh long."}
+      - {"n": 65, "answer": "Do you have a shower in the morning or in the evening?", "vi": "Em tắm buổi sáng hay buổi tối?"}
+      - {"n": 66, "answer": "In the evening, after basketball.", "vi": "Buổi tối, sau khi chơi bóng rổ."}
+    lines:
+      - {"tom": "Sixty-three. Can I have a look at your photos? Can I have a look at your photos?", "focus": 0}
+      - {"emma": "Sixty-four. Sure. Look, these are dragon fruit farms. Sure. Look, these are dragon fruit farms.", "focus": 1, "reveal": [63]}
+      - {"emma": "Sixty-five. Do you have a shower in the morning or in the evening? Do you have a shower in the morning or in the evening?", "focus": 2, "reveal": [64]}
+      - {"tom": "Sixty-six. In the evening, after basketball. In the evening, after basketball.", "focus": 3, "reveal": [65]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [66]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (67–70)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 67, "answer": "Who do you look like in your family?", "vi": "Em giống ai trong nhà?"}
+      - {"n": 68, "answer": "My mum. We've got the same eyes and the same smile.", "vi": "Giống mẹ ạ. Hai mẹ con có đôi mắt và nụ cười giống nhau."}
+      - {"n": 69, "answer": "Have a nice weekend!", "vi": "Cuối tuần vui vẻ nhé!"}
+      - {"n": 70, "answer": "Yeah, you too!", "vi": "Em cũng vậy nhé!"}
+    lines:
+      - {"emma": "Sixty-seven. Who do you look like in your family? Who do you look like in your family?", "focus": 0}
+      - {"tom": "Sixty-eight. My mum. We've got the same eyes and the same smile. My mum. We've got the same eyes and the same smile.", "focus": 1, "reveal": [67]}
+      - {"tom": "Sixty-nine. Have a nice weekend! Have a nice weekend!", "focus": 2, "reveal": [68]}
+      - {"emma": "Seventy. Yeah, you too! Yeah, you too!", "focus": 3, "reveal": [69]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [70]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 80.", "say": "Well done! See you in Unit eighty.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 80."}
+
