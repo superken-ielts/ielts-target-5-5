@@ -1,0 +1,294 @@
+# Video nghe – viết (dictation) Unit 74 · Prepositions of time — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U74-prepositions-of-time-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U74 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 74 chỉ có 5 mục (at, in =time; on =preposition of time; century; date); phần 1 thêm cụm giới từ
+# và thời gian trên trang 180 (at midnight, on Tuesdays, in the 21st century, at the weekend, at night…).
+id: U74-prepositions-of-time-dictation
+activity: U74-words
+title: "Unit 74 · Prepositions of time"
+subtitle: "Dictation · listen and write: prepositions of time"
+title_vi: "Nghe – viết 10 phút: giới từ chỉ thời gian — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 74"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 74: Prepositions of time. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-four: Prepositions of time. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 74: giới từ chỉ thời gian. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 27 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 30 useful sentences for conversation.", "say": "There are three parts. First, twenty-seven words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty useful sentences for conversation.", "vi": "Ba phần: 27 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 30 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "at six o'clock", "vi": "lúc sáu giờ", "ex": "The shop opens at six o'clock in the morning.", "w": ["at"]}
+      - {"n": 2, "answer": "at midday", "vi": "lúc giữa trưa", "ex": "We usually have lunch at midday."}
+      - {"n": 3, "answer": "at midnight", "vi": "lúc nửa đêm", "ex": "The party finished at midnight."}
+      - {"n": 4, "answer": "at lunchtime", "vi": "vào giờ ăn trưa", "ex": "We got to the hotel at lunchtime."}
+      - {"n": 5, "answer": "at teatime", "vi": "vào giờ trà chiều", "ex": "The children have a snack at teatime."}
+      - {"n": 6, "answer": "on Tuesday", "vi": "vào thứ Ba", "ex": "I've got an English class on Tuesday.", "w": ["on"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. at six o'clock. at six o'clock. The shop opens at six o'clock in the morning. The shop opens at six o'clock in the morning.", "focus": 0}
+      - {"emma": "Two. at midday. at midday. We usually have lunch at midday. We usually have lunch at midday.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. at midnight. at midnight. The party finished at midnight. The party finished at midnight.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. at lunchtime. at lunchtime. We got to the hotel at lunchtime. We got to the hotel at lunchtime.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. at teatime. at teatime. The children have a snack at teatime. The children have a snack at teatime.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. on Tuesday. on Tuesday. I've got an English class on Tuesday. I've got an English class on Tuesday.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "on Tuesdays", "vi": "vào các thứ Ba (thứ Ba nào cũng vậy)", "ex": "The museum is closed on Tuesdays."}
+      - {"n": 8, "answer": "on Friday evening", "vi": "vào tối thứ Sáu", "ex": "Are you free on Friday evening?"}
+      - {"n": 9, "answer": "on my birthday", "vi": "vào sinh nhật tôi", "ex": "My friends took me out on my birthday."}
+      - {"n": 10, "answer": "on Christmas Day", "vi": "vào ngày Giáng sinh", "ex": "Most shops are closed on Christmas Day."}
+      - {"n": 11, "answer": "date", "vi": "ngày (trong tháng)", "ex": "What's the date today? It's the sixth of May.", "w": ["date"]}
+      - {"n": 12, "answer": "on the sixth of May", "vi": "vào ngày 6 tháng 5", "ex": "The festival starts on the sixth of May."}
+    lines:
+      - {"emma": "Seven. on Tuesdays. on Tuesdays. The museum is closed on Tuesdays. The museum is closed on Tuesdays.", "focus": 0}
+      - {"emma": "Eight. on Friday evening. on Friday evening. Are you free on Friday evening? Are you free on Friday evening?", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. on my birthday. on my birthday. My friends took me out on my birthday. My friends took me out on my birthday.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. on Christmas Day. on Christmas Day. Most shops are closed on Christmas Day. Most shops are closed on Christmas Day.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. date. date. What's the date today? It's the sixth of May. What's the date today? It's the sixth of May.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. on the sixth of May. on the sixth of May. The festival starts on the sixth of May. The festival starts on the sixth of May.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "in the morning", "vi": "vào buổi sáng", "ex": "I always drink coffee in the morning.", "w": ["in"]}
+      - {"n": 14, "answer": "in the afternoon", "vi": "vào buổi chiều", "ex": "We went to the beach in the afternoon."}
+      - {"n": 15, "answer": "in the evening", "vi": "vào buổi tối", "ex": "I usually study in the evening."}
+      - {"n": 16, "answer": "in spring", "vi": "vào mùa xuân", "ex": "The weather can be quite cold in spring."}
+      - {"n": 17, "answer": "in the summer", "vi": "vào mùa hè", "ex": "It's very hot here in the summer."}
+      - {"n": 18, "answer": "in autumn", "vi": "vào mùa thu", "ex": "The trees are beautiful in autumn."}
+    lines:
+      - {"emma": "Thirteen. in the morning. in the morning. I always drink coffee in the morning. I always drink coffee in the morning.", "focus": 0}
+      - {"emma": "Fourteen. in the afternoon. in the afternoon. We went to the beach in the afternoon. We went to the beach in the afternoon.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. in the evening. in the evening. I usually study in the evening. I usually study in the evening.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. in spring. in spring. The weather can be quite cold in spring. The weather can be quite cold in spring.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. in the summer. in the summer. It's very hot here in the summer. It's very hot here in the summer.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. in autumn. in autumn. The trees are beautiful in autumn. The trees are beautiful in autumn.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "in winter", "vi": "vào mùa đông", "ex": "It often snows in winter in my country."}
+      - {"n": 20, "answer": "in July", "vi": "vào tháng Bảy", "ex": "My sister is getting married in July."}
+      - {"n": 21, "answer": "in 1990", "vi": "vào năm 1990", "ex": "My parents met in 1990."}
+      - {"n": 22, "answer": "century", "vi": "thế kỷ", "ex": "This church is from the twelfth century.", "w": ["century"]}
+      - {"n": 23, "answer": "in the 21st century", "vi": "ở thế kỷ 21", "ex": "Life is very different in the 21st century."}
+      - {"n": 24, "answer": "at the weekend", "vi": "vào cuối tuần", "ex": "What are you doing at the weekend?"}
+    lines:
+      - {"emma": "Nineteen. in winter. in winter. It often snows in winter in my country. It often snows in winter in my country.", "focus": 0}
+      - {"emma": "Twenty. in July. in July. My sister is getting married in July. My sister is getting married in July.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. in 1990. in 1990. My parents met in 1990. My parents met in 1990.", "say": "Twenty-one. in nineteen ninety. in nineteen ninety. My parents met in nineteen ninety. My parents met in nineteen ninety.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. century. century. This church is from the twelfth century. This church is from the twelfth century.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. in the 21st century. in the 21st century. Life is very different in the 21st century. Life is very different in the 21st century.", "say": "Twenty-three. in the twenty-first century. in the twenty-first century. Life is very different in the twenty-first century. Life is very different in the twenty-first century.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. at the weekend. at the weekend. What are you doing at the weekend? What are you doing at the weekend?", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–27)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "at night", "vi": "vào ban đêm", "ex": "Some doctors work at night."}
+      - {"n": 26, "answer": "at Christmas", "vi": "dịp Giáng sinh", "ex": "We visit our grandparents at Christmas."}
+      - {"n": 27, "answer": "at New Year", "vi": "dịp năm mới", "ex": "There are fireworks at New Year."}
+    lines:
+      - {"emma": "Twenty-five. at night. at night. Some doctors work at night. Some doctors work at night.", "focus": 0}
+      - {"emma": "Twenty-six. at Christmas. at Christmas. We visit our grandparents at Christmas. We visit our grandparents at Christmas.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. at New Year. at New Year. There are fireworks at New Year. There are fireworks at New Year.", "focus": 2, "reveal": [26]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [27]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (28–33)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 28, "answer": "o'clock", "vi": "giờ đúng", "ex": "It's exactly five o'clock."}
+      - {"n": 29, "answer": "half past", "vi": "rưỡi", "ex": "The film starts at half past eight."}
+      - {"n": 30, "answer": "quarter past", "vi": "hơn mười lăm phút", "ex": "The bus leaves at quarter past seven."}
+      - {"n": 31, "answer": "quarter to", "vi": "kém mười lăm", "ex": "I'll meet you at quarter to nine."}
+      - {"n": 32, "answer": "early", "vi": "sớm", "ex": "I got up early to go swimming."}
+      - {"n": 33, "answer": "late", "vi": "muộn", "ex": "Sorry I'm late. The traffic was terrible."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-eight. o'clock. o'clock. It's exactly five o'clock. It's exactly five o'clock.", "focus": 0}
+      - {"tom": "Twenty-nine. half past. half past. The film starts at half past eight. The film starts at half past eight.", "focus": 1, "reveal": [28]}
+      - {"tom": "Thirty. quarter past. quarter past. The bus leaves at quarter past seven. The bus leaves at quarter past seven.", "focus": 2, "reveal": [29]}
+      - {"tom": "Thirty-one. quarter to. quarter to. I'll meet you at quarter to nine. I'll meet you at quarter to nine.", "focus": 3, "reveal": [30]}
+      - {"tom": "Thirty-two. early. early. I got up early to go swimming. I got up early to go swimming.", "focus": 4, "reveal": [31]}
+      - {"tom": "Thirty-three. late. late. Sorry I'm late. The traffic was terrible. Sorry I'm late. The traffic was terrible.", "focus": 5, "reveal": [32]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [33]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (34–39)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 34, "answer": "on time", "vi": "đúng giờ", "ex": "The train arrived on time."}
+      - {"n": 35, "answer": "in time", "vi": "kịp lúc", "ex": "We got home just in time for dinner."}
+      - {"n": 36, "answer": "weekday", "vi": "ngày thường", "ex": "I get up at half past six on weekdays."}
+      - {"n": 37, "answer": "public holiday", "vi": "ngày lễ", "ex": "Monday is a public holiday, so the banks are closed."}
+      - {"n": 38, "answer": "calendar", "vi": "lịch", "ex": "I wrote the date of the party on the calendar."}
+      - {"n": 39, "answer": "season", "vi": "mùa", "ex": "Summer is my favourite season."}
+    lines:
+      - {"tom": "Thirty-four. on time. on time. The train arrived on time. The train arrived on time.", "focus": 0}
+      - {"tom": "Thirty-five. in time. in time. We got home just in time for dinner. We got home just in time for dinner.", "focus": 1, "reveal": [34]}
+      - {"tom": "Thirty-six. weekday. weekday. I get up at half past six on weekdays. I get up at half past six on weekdays.", "focus": 2, "reveal": [35]}
+      - {"tom": "Thirty-seven. public holiday. public holiday. Monday is a public holiday, so the banks are closed. Monday is a public holiday, so the banks are closed.", "focus": 3, "reveal": [36]}
+      - {"tom": "Thirty-eight. calendar. calendar. I wrote the date of the party on the calendar. I wrote the date of the party on the calendar.", "focus": 4, "reveal": [37]}
+      - {"tom": "Thirty-nine. season. season. Summer is my favourite season. Summer is my favourite season.", "focus": 5, "reveal": [38]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [39]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (40–45)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 40, "answer": "noon", "vi": "buổi trưa (12 giờ)", "ex": "The shop closes at noon on Saturdays."}
+      - {"n": 41, "answer": "fortnight", "vi": "hai tuần", "ex": "We're going on holiday for a fortnight."}
+      - {"n": 42, "answer": "daily", "vi": "hằng ngày", "ex": "I check my email daily."}
+      - {"n": 43, "answer": "the day after tomorrow", "vi": "ngày kia", "ex": "My exam is the day after tomorrow."}
+      - {"n": 44, "answer": "the day before yesterday", "vi": "hôm kia", "ex": "I saw her the day before yesterday."}
+      - {"n": 45, "answer": "timetable", "vi": "lịch chạy, thời gian biểu", "ex": "Check the bus timetable before you leave."}
+    lines:
+      - {"tom": "Forty. noon. noon. The shop closes at noon on Saturdays. The shop closes at noon on Saturdays.", "focus": 0}
+      - {"tom": "Forty-one. fortnight. fortnight. We're going on holiday for a fortnight. We're going on holiday for a fortnight.", "focus": 1, "reveal": [40]}
+      - {"tom": "Forty-two. daily. daily. I check my email daily. I check my email daily.", "focus": 2, "reveal": [41]}
+      - {"tom": "Forty-three. the day after tomorrow. the day after tomorrow. My exam is the day after tomorrow. My exam is the day after tomorrow.", "focus": 3, "reveal": [42]}
+      - {"tom": "Forty-four. the day before yesterday. the day before yesterday. I saw her the day before yesterday. I saw her the day before yesterday.", "focus": 4, "reveal": [43]}
+      - {"tom": "Forty-five. timetable. timetable. Check the bus timetable before you leave. Check the bus timetable before you leave.", "focus": 5, "reveal": [44]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [45]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (46–51)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 46, "answer": "What time is it?", "vi": "Mấy giờ rồi?"}
+      - {"n": 47, "answer": "It's quarter past ten.", "vi": "Mười giờ mười lăm."}
+      - {"n": 48, "answer": "What's the date today?", "vi": "Hôm nay ngày mấy?"}
+      - {"n": 49, "answer": "It's the sixth of May.", "vi": "Ngày 6 tháng 5."}
+      - {"n": 50, "answer": "What time does the class start?", "vi": "Lớp bắt đầu lúc mấy giờ?"}
+      - {"n": 51, "answer": "It starts at seven o'clock.", "vi": "Bắt đầu lúc bảy giờ."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-six. What time is it? What time is it?", "focus": 0}
+      - {"emma": "Forty-seven. It's quarter past ten. It's quarter past ten.", "focus": 1, "reveal": [46]}
+      - {"emma": "Forty-eight. What's the date today? What's the date today?", "focus": 2, "reveal": [47]}
+      - {"tom": "Forty-nine. It's the sixth of May. It's the sixth of May.", "focus": 3, "reveal": [48]}
+      - {"tom": "Fifty. What time does the class start? What time does the class start?", "focus": 4, "reveal": [49]}
+      - {"emma": "Fifty-one. It starts at seven o'clock. It starts at seven o'clock.", "focus": 5, "reveal": [50]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [51]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (52–57)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 52, "answer": "Are you free on Tuesday evening?", "vi": "Tối thứ Ba bạn rảnh không?"}
+      - {"n": 53, "answer": "Sorry, I work at the café on Tuesday evenings.", "vi": "Xin lỗi, tối thứ Ba em làm ở quán cà phê."}
+      - {"n": 54, "answer": "What are you doing at the weekend?", "vi": "Cuối tuần bạn làm gì?"}
+      - {"n": 55, "answer": "I'm playing basketball on Saturday morning.", "vi": "Sáng thứ Bảy em chơi bóng rổ."}
+      - {"n": 56, "answer": "When is your IELTS test?", "vi": "Khi nào bạn thi IELTS?"}
+      - {"n": 57, "answer": "It's in December, on a Saturday.", "vi": "Vào tháng Mười hai, một ngày thứ Bảy."}
+    lines:
+      - {"emma": "Fifty-two. Are you free on Tuesday evening? Are you free on Tuesday evening?", "focus": 0}
+      - {"tom": "Fifty-three. Sorry, I work at the café on Tuesday evenings. Sorry, I work at the café on Tuesday evenings.", "focus": 1, "reveal": [52]}
+      - {"emma": "Fifty-four. What are you doing at the weekend? What are you doing at the weekend?", "focus": 2, "reveal": [53]}
+      - {"tom": "Fifty-five. I'm playing basketball on Saturday morning. I'm playing basketball on Saturday morning.", "focus": 3, "reveal": [54]}
+      - {"emma": "Fifty-six. When is your IELTS test? When is your IELTS test?", "say": "Fifty-six. When is your eye-elts test? When is your eye-elts test?", "focus": 4, "reveal": [55]}
+      - {"tom": "Fifty-seven. It's in December, on a Saturday. It's in December, on a Saturday.", "focus": 5, "reveal": [56]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [57]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (58–63)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 58, "answer": "What do you do at Christmas?", "vi": "Giáng sinh chị làm gì?"}
+      - {"n": 59, "answer": "I go home to England and see my family.", "vi": "Tôi về Anh thăm gia đình."}
+      - {"n": 60, "answer": "What do you do at Tet?", "vi": "Tết bạn làm gì?"}
+      - {"n": 61, "answer": "I go home to Da Lat and visit my relatives.", "vi": "Em về Đà Lạt thăm họ hàng."}
+      - {"n": 62, "answer": "Does the shop open on Sundays?", "vi": "Cửa hàng có mở cửa Chủ nhật không?"}
+      - {"n": 63, "answer": "Yes, but only in the morning.", "vi": "Có, nhưng chỉ buổi sáng."}
+    lines:
+      - {"tom": "Fifty-eight. What do you do at Christmas? What do you do at Christmas?", "focus": 0}
+      - {"emma": "Fifty-nine. I go home to England and see my family. I go home to England and see my family.", "focus": 1, "reveal": [58]}
+      - {"emma": "Sixty. What do you do at Tet? What do you do at Tet?", "focus": 2, "reveal": [59]}
+      - {"tom": "Sixty-one. I go home to Da Lat and visit my relatives. I go home to Da Lat and visit my relatives.", "say": "Sixty-one. I go home to Dah Lot and visit my relatives. I go home to Dah Lot and visit my relatives.", "focus": 3, "reveal": [60]}
+      - {"tom": "Sixty-two. Does the shop open on Sundays? Does the shop open on Sundays?", "focus": 4, "reveal": [61]}
+      - {"emma": "Sixty-three. Yes, but only in the morning. Yes, but only in the morning.", "focus": 5, "reveal": [62]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [63]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (64–69)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 64, "answer": "Is it hot here in the summer?", "vi": "Mùa hè ở đây có nóng không?"}
+      - {"n": 65, "answer": "Yes, especially in April and May.", "vi": "Có, nhất là tháng Tư và tháng Năm."}
+      - {"n": 66, "answer": "What time do you get up?", "vi": "Bạn dậy lúc mấy giờ?"}
+      - {"n": 67, "answer": "At half past six on weekdays.", "vi": "Ngày thường lúc sáu rưỡi."}
+      - {"n": 68, "answer": "Can we meet at lunchtime?", "vi": "Mình gặp nhau giờ ăn trưa được không ạ?"}
+      - {"n": 69, "answer": "Sorry, I'm busy at lunchtime. How about four o'clock?", "vi": "Xin lỗi, giờ trưa tôi bận. Bốn giờ được không?"}
+    lines:
+      - {"emma": "Sixty-four. Is it hot here in the summer? Is it hot here in the summer?", "focus": 0}
+      - {"tom": "Sixty-five. Yes, especially in April and May. Yes, especially in April and May.", "focus": 1, "reveal": [64]}
+      - {"emma": "Sixty-six. What time do you get up? What time do you get up?", "focus": 2, "reveal": [65]}
+      - {"tom": "Sixty-seven. At half past six on weekdays. At half past six on weekdays.", "focus": 3, "reveal": [66]}
+      - {"tom": "Sixty-eight. Can we meet at lunchtime? Can we meet at lunchtime?", "focus": 4, "reveal": [67]}
+      - {"emma": "Sixty-nine. Sorry, I'm busy at lunchtime. How about four o'clock? Sorry, I'm busy at lunchtime. How about four o'clock?", "focus": 5, "reveal": [68]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [69]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (70–75)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 70, "answer": "Do you work at night?", "vi": "Bạn có làm ban đêm không?"}
+      - {"n": 71, "answer": "No, I finish at ten in the evening.", "vi": "Không, em xong lúc mười giờ tối."}
+      - {"n": 72, "answer": "When did you come to Vietnam?", "vi": "Chị sang Việt Nam khi nào?"}
+      - {"n": 73, "answer": "In August, three years ago.", "vi": "Tháng Tám, ba năm trước."}
+      - {"n": 74, "answer": "See you on Monday morning.", "vi": "Hẹn gặp sáng thứ Hai."}
+      - {"n": 75, "answer": "See you then. Have a nice weekend!", "vi": "Hẹn gặp. Cuối tuần vui vẻ!"}
+    lines:
+      - {"emma": "Seventy. Do you work at night? Do you work at night?", "focus": 0}
+      - {"tom": "Seventy-one. No, I finish at ten in the evening. No, I finish at ten in the evening.", "focus": 1, "reveal": [70]}
+      - {"tom": "Seventy-two. When did you come to Vietnam? When did you come to Vietnam?", "focus": 2, "reveal": [71]}
+      - {"emma": "Seventy-three. In August, three years ago. In August, three years ago.", "focus": 3, "reveal": [72]}
+      - {"emma": "Seventy-four. See you on Monday morning. See you on Monday morning.", "focus": 4, "reveal": [73]}
+      - {"tom": "Seventy-five. See you then. Have a nice weekend! See you then. Have a nice weekend!", "focus": 5, "reveal": [74]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [75]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 75.", "say": "Well done! See you in Unit seventy-five.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 75."}
+
