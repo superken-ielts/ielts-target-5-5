@@ -1131,16 +1131,16 @@ unit. Module tiếp theo: **Language** (Unit 70–80, Review tr. 193–198): 70 
 and 'have got' (190–191), 80 'get' (192); Answer key tr. 221–224; chưa xem trang; ngữ pháp từ vựng nền cho cả bốn kỹ năng (từ nối
 cho Writing, giới từ thời gian cho Listening).
 
-Đợt 49 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 70–80 — module đủ 11/11 unit, cả sách đủ video Unit 1–80. Unit khó: 71 Common adverbs (năm bài; trạng từ nhấn mạnh và
-mức độ, gradable / ungradable — người Việt hay nói very delicious, a bit good, I very like…; rất cần cho IELTS Speaking); 72
-Irregular verbs (chín bài, 35 động từ ba dạng, ever trong câu hỏi thì hiện tại hoàn thành — người Việt hay nói buyed, has went);
-73 Phrasal verbs (sáu bài, 20 cụm động từ, vị trí tân ngữ — người Việt hay nói Take off it); 75 Time words and phrases (sáu bài,
-cuốn lịch, các cặp dễ nhầm — người Việt hay nói before two days, since five years); 76 Prepositions of place and movement (ba
-trang, mười bài — người Việt hay nói at Ho Chi Minh City, in the bus stop, go in the room); 78 Link words (2) (sáu bài, when / if /
-while và trình tự — người Việt hay nói when I will arrive, at first thay cho first of all); 79 'have' and 'have got' (bảy bài —
-người Việt hay nói Do you have got…?, I've got a shower every morning). Unit 80 'get' là unit thường (một trang, ba bài — người
-Việt hay nói got to home, get the station); cuối video ôn nhanh cả module và kết sách. Đã xem trang tr. 172–192 và Answer key
-tr. 221–224 (bản quét đủ trang).
+Đợt 49 (đưa lên `main` từng unit, bảng mục 5.7): xong Unit 70–80 — module đủ 11/11 unit, cả sách đủ video Unit 1–80. Unit khó: 71
+Common adverbs (năm bài; trạng từ nhấn mạnh và mức độ, gradable / ungradable — người Việt hay nói very delicious, a bit good, I
+very like…; rất cần cho IELTS Speaking); 72 Irregular verbs (chín bài, 35 động từ ba dạng, ever trong câu hỏi thì hiện tại hoàn
+thành — người Việt hay nói buyed, has went); 73 Phrasal verbs (sáu bài, 20 cụm động từ, vị trí tân ngữ — người Việt hay nói Take
+off it); 75 Time words and phrases (sáu bài, cuốn lịch, các cặp dễ nhầm — người Việt hay nói before two days, since five years);
+76 Prepositions of place and movement (ba trang, mười bài — người Việt hay nói at Ho Chi Minh City, in the bus stop, go in the
+room); 78 Link words (2) (sáu bài, when / if / while và trình tự — người Việt hay nói when I will arrive, at first thay cho first
+of all); 79 'have' and 'have got' (bảy bài — người Việt hay nói Do you have got…?, I've got a shower every morning). Unit 80 'get'
+là unit thường (một trang, ba bài — người Việt hay nói got to home, get the station); cuối video ôn nhanh cả module và kết sách.
+Đã xem trang tr. 172–192 và Answer key tr. 221–224 (bản quét đủ trang).
 
 ### 5.9 Video nghe – viết 10 phút (đợt 36)
 
