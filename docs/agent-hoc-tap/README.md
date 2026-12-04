@@ -17,7 +17,7 @@ Thư mục này là tài liệu kỹ thuật. Từ đợt 2, `web/build.py` nhú
 | [06-video-bai-giang.md](06-video-bai-giang.md) | Video bài giảng (chỉ Course Book): Unit 1–5 phần nào có video, lịch sử từng video, quy trình, kiểu cảnh, cách đọc và lỗi đã gặp (lời luôn hiện, phụ đề audio — đợt 48; khung trong sách mà bài tập dùng — đợt 47), kế hoạch Unit 6; video luyện nói thêm (khuôn 4 video mỗi unit, hồ sơ nhân vật Tom / Emma, chủ đề đã dùng — Unit 1–3 đã có); "Đến lượt bạn" không đếm ngược |
 | [07-lo-trinh-n5-tieng-nhat.md](07-lo-trinh-n5-tieng-nhat.md) | Lộ trình JLPT N5 với GENKI I: đánh giá bản thiết kế "Genki I × IELTS Target 5.0", chỗ đã sửa, 78 phiên với trang và track của từng phần, video tiếng Nhật (Unit 0: bảy video 7–10 phút có tô sáng chữ đang đọc, không đếm ngược; bài 1–3: bốn video kỹ năng mỗi bài), kế hoạch bài 4–12 |
 | [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) | Giai đoạn 0 trước lộ trình IELTS: vì sao chọn English Unlimited, 79 phiên của cuốn A2, cách dò trang và track (OCR nhãn cam, đối chiếu Teacher's Book), mốc A2 Key, cuốn A1 đang chờ sách, kế hoạch video |
-| [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) | Sách từ vựng A1–A2 học song song: đánh giá sách, 92 phiên (80 unit, 11 module, mỗi phiên 30 phút), dò trang bản quét thiếu hai trang, Answer key in nhầm, khuôn video 7–10 phút không đếm ngược có 1–2 phần nói, unit khó tới 15 phút có ôn tập và luyện nói chung, hình trong sách có khung đỏ (Unit 1–73 đã có), video nghe – viết 10 phút mỗi unit đủ từ của Word list, module Everyday life (đợt 37), Food and drink (đợt 38), Getting around (đợt 39), Places (đợt 40), Study and work (đợt 41), Hobbies and interests (đợt 42, Unit 48–53), Holidays (đợt 43, Unit 54–59), Social English (đợt 44, Unit 60–69), Language (đợt 49, từ Unit 70), thẻ từ ôn kiểu Anki trong tab Sách, mỗi unit một bộ (đợt 45–46) |
+| [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) | Sách từ vựng A1–A2 học song song: đánh giá sách, 92 phiên (80 unit, 11 module, mỗi phiên 30 phút), dò trang bản quét thiếu hai trang, Answer key in nhầm, khuôn video 7–10 phút không đếm ngược có 1–2 phần nói, unit khó tới 15 phút có ôn tập và luyện nói chung, hình trong sách có khung đỏ (Unit 1–74 đã có), video nghe – viết 10 phút mỗi unit đủ từ của Word list, module Everyday life (đợt 37), Food and drink (đợt 38), Getting around (đợt 39), Places (đợt 40), Study and work (đợt 41), Hobbies and interests (đợt 42, Unit 48–53), Holidays (đợt 43, Unit 54–59), Social English (đợt 44, Unit 60–69), Language (đợt 49, từ Unit 70), thẻ từ ôn kiểu Anki trong tab Sách, mỗi unit một bộ (đợt 45–46) |
 
 ## Trạng thái
 
@@ -188,10 +188,10 @@ carefully…" (`hide_text`); lúc phát audio của sách, thanh phụ đề hi�
 chặn tái phạm — file 06 mục 7, file 08 mục 6.10.
 
 **Đợt 49 (04/12/2026):** Oxford Word Skills Basic module **Language** (Unit 70–80), module cuối của sách, đưa lên `main` từng
-unit (người học: "complete module cuối của sách oxford basic xong rồi commit push main luôn"): xong Unit 70–73 — mỗi unit một
-video bài giảng (9:09; 12:04; 11:50; 10:42 — Unit 71–73 là unit khó) và một video nghe – viết (10:13; 10:11; 9:57; 9:31); đủ
-mọi bài tập trong sách, hình trong sách, không có khoảng lặng từ 3 giây. Word list thêm 166 mục (hết Word list cuối sách). Sách
-nay có 146 video, 3431 thẻ từ (file 09 mục 5.7, 5.10).
+unit (người học: "complete module cuối của sách oxford basic xong rồi commit push main luôn"): xong Unit 70–74 — mỗi unit một
+video bài giảng (9:09; 12:04; 11:50; 10:42; 8:28 — Unit 71–73 là unit khó) và một video nghe – viết (10:13; 10:11; 9:57; 9:31;
+10:09); đủ mọi bài tập trong sách, hình trong sách, không có khoảng lặng từ 3 giây. Word list thêm 166 mục (hết Word list cuối
+sách). Sách nay có 148 video, 3476 thẻ từ (file 09 mục 5.7, 5.10).
 
 ## Tóm tắt trong năm dòng
 
