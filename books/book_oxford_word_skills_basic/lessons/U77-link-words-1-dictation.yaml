@@ -1,0 +1,286 @@
+# Video nghe – viết (dictation) Unit 77 · Link words (1) — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U77-link-words-1-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U77 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 77 có 13 mục; as well và well (as in as well), in order to và order đọc chung một dòng; phần 1
+# thêm từ trên trang 186–187 (reason, result, clause, comma, auxiliary verb…).
+id: U77-link-words-1-dictation
+activity: U77-words
+title: "Unit 77 · Link words (1)"
+subtitle: "Dictation · listen and write: link words"
+title_vi: "Nghe – viết 10 phút: từ nối (1) — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 77"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 77: Link words (1). Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-seven: Link words, part one. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 77: từ nối (1). Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 25 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 28 useful sentences for conversation.", "say": "There are three parts. First, twenty-five words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and twenty-eight useful sentences for conversation.", "vi": "Ba phần: 25 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 28 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "and", "vi": "và", "ex": "The city centre is dirty and very noisy.", "w": ["and"]}
+      - {"n": 2, "answer": "also", "vi": "cũng (sau be / can, trước động từ chính)", "ex": "It's also very expensive.", "w": ["also"]}
+      - {"n": 3, "answer": "too", "vi": "cũng (cuối câu)", "ex": "It's very expensive too.", "w": ["too"]}
+      - {"n": 4, "answer": "as well", "vi": "cũng (cuối câu)", "ex": "It costs a lot to live there as well.", "w": ["as well", "well"]}
+      - {"n": 5, "answer": "but", "vi": "nhưng", "ex": "I enjoy watching TV, but I go to the cinema a lot too.", "w": ["but"]}
+      - {"n": 6, "answer": "however", "vi": "tuy nhiên", "ex": "The hotel was lovely. However, it was very expensive.", "w": ["however"]}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. and. and. The city centre is dirty and very noisy. The city centre is dirty and very noisy.", "focus": 0}
+      - {"emma": "Two. also. also. It's also very expensive. It's also very expensive.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. too. too. It's very expensive too. It's very expensive too.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. as well. as well. It costs a lot to live there as well. It costs a lot to live there as well.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. but. but. I enjoy watching TV, but I go to the cinema a lot too. I enjoy watching TV, but I go to the cinema a lot too.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. however. however. The hotel was lovely. However, it was very expensive. The hotel was lovely. However, it was very expensive.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "because", "vi": "vì, bởi vì (+ mệnh đề)", "ex": "I went into the café because it was raining.", "w": ["because"]}
+      - {"n": 8, "answer": "because of", "vi": "vì, do (+ danh từ)", "ex": "I went into the café because of the rain.", "w": ["because of"]}
+      - {"n": 9, "answer": "in order to", "vi": "để", "ex": "I went into the café in order to get out of the rain.", "w": ["in order to", "order"]}
+      - {"n": 10, "answer": "to", "vi": "để (+ động từ)", "ex": "We went to Paris to see a friend."}
+      - {"n": 11, "answer": "so", "vi": "nên, vì vậy", "ex": "It was raining, so I went into the café.", "w": ["so"]}
+      - {"n": 12, "answer": "into", "vi": "vào trong", "ex": "Why did you go into the café?", "w": ["into"]}
+    lines:
+      - {"emma": "Seven. because. because. I went into the café because it was raining. I went into the café because it was raining.", "focus": 0}
+      - {"emma": "Eight. because of. because of. I went into the café because of the rain. I went into the café because of the rain.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. in order to. in order to. I went into the café in order to get out of the rain. I went into the café in order to get out of the rain.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. to. to. We went to Paris to see a friend. We went to Paris to see a friend.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. so. so. It was raining, so I went into the café. It was raining, so I went into the café.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. into. into. Why did you go into the café? Why did you go into the café?", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "reason", "vi": "lý do", "ex": "What's the reason for the delay?"}
+      - {"n": 14, "answer": "result", "vi": "kết quả", "ex": "The result was a big surprise."}
+      - {"n": 15, "answer": "link", "vi": "nối, liên kết", "ex": "And links two ideas in one sentence."}
+      - {"n": 16, "answer": "idea", "vi": "ý, ý tưởng", "ex": "That's a good idea!"}
+      - {"n": 17, "answer": "sentence", "vi": "câu", "ex": "Write a sentence with also."}
+      - {"n": 18, "answer": "comma", "vi": "dấu phẩy", "ex": "There's usually a comma before so."}
+    lines:
+      - {"emma": "Thirteen. reason. reason. What's the reason for the delay? What's the reason for the delay?", "focus": 0}
+      - {"emma": "Fourteen. result. result. The result was a big surprise. The result was a big surprise.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. link. link. And links two ideas in one sentence. And links two ideas in one sentence.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. idea. idea. That's a good idea! That's a good idea!", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. sentence. sentence. Write a sentence with also. Write a sentence with also.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. comma. comma. There's usually a comma before so. There's usually a comma before so.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–22)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "auxiliary verb", "vi": "trợ động từ", "ex": "Be and can are auxiliary verbs."}
+      - {"n": 20, "answer": "main verb", "vi": "động từ chính", "ex": "Also goes before the main verb."}
+      - {"n": 21, "answer": "clause", "vi": "mệnh đề", "ex": "After because, we use a clause."}
+      - {"n": 22, "answer": "informal", "vi": "thân mật, không trang trọng", "ex": "Too is more informal than also."}
+    lines:
+      - {"emma": "Nineteen. auxiliary verb. auxiliary verb. Be and can are auxiliary verbs. Be and can are auxiliary verbs.", "focus": 0}
+      - {"emma": "Twenty. main verb. main verb. Also goes before the main verb. Also goes before the main verb.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. clause. clause. After because, we use a clause. After because, we use a clause.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. informal. informal. Too is more informal than also. Too is more informal than also.", "focus": 3, "reveal": [21]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [22]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (23–25)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 23, "answer": "umbrella", "vi": "cái ô, cái dù", "ex": "I took my umbrella because it was raining."}
+      - {"n": 24, "answer": "view", "vi": "quang cảnh", "ex": "I bought the house because of the beautiful view."}
+      - {"n": 25, "answer": "traffic", "vi": "xe cộ, giao thông", "ex": "They were late because of the traffic."}
+    lines:
+      - {"emma": "Twenty-three. umbrella. umbrella. I took my umbrella because it was raining. I took my umbrella because it was raining.", "focus": 0}
+      - {"emma": "Twenty-four. view. view. I bought the house because of the beautiful view. I bought the house because of the beautiful view.", "focus": 1, "reveal": [23]}
+      - {"emma": "Twenty-five. traffic. traffic. They were late because of the traffic. They were late because of the traffic.", "focus": 2, "reveal": [24]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [25]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (26–31)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 26, "answer": "or", "vi": "hoặc", "ex": "Would you like tea or coffee?"}
+      - {"n": 27, "answer": "either", "vi": "cũng không (câu phủ định)", "ex": "I don't like coffee, and my sister doesn't either."}
+      - {"n": 28, "answer": "although", "vi": "mặc dù", "ex": "Although it was raining, we went out."}
+      - {"n": 29, "answer": "so that", "vi": "để mà", "ex": "I left early so that I could catch the bus."}
+      - {"n": 30, "answer": "that's why", "vi": "đó là lý do", "ex": "I love the sea. That's why I live on the coast."}
+      - {"n": 31, "answer": "as a result", "vi": "kết quả là", "ex": "It rained all day. As a result, the match was cancelled."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-six. or. or. Would you like tea or coffee? Would you like tea or coffee?", "focus": 0}
+      - {"tom": "Twenty-seven. either. either. I don't like coffee, and my sister doesn't either. I don't like coffee, and my sister doesn't either.", "focus": 1, "reveal": [26]}
+      - {"tom": "Twenty-eight. although. although. Although it was raining, we went out. Although it was raining, we went out.", "focus": 2, "reveal": [27]}
+      - {"tom": "Twenty-nine. so that. so that. I left early so that I could catch the bus. I left early so that I could catch the bus.", "focus": 3, "reveal": [28]}
+      - {"tom": "Thirty. that's why. that's why. I love the sea. That's why I live on the coast. I love the sea. That's why I live on the coast.", "focus": 4, "reveal": [29]}
+      - {"tom": "Thirty-one. as a result. as a result. It rained all day. As a result, the match was cancelled. It rained all day. As a result, the match was cancelled.", "focus": 5, "reveal": [30]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [31]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (32–37)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 32, "answer": "for example", "vi": "ví dụ", "ex": "I like fruit, for example mangoes and bananas."}
+      - {"n": 33, "answer": "such as", "vi": "chẳng hạn như", "ex": "I enjoy sports such as swimming and tennis."}
+      - {"n": 34, "answer": "besides", "vi": "ngoài ra", "ex": "The flat is too small. Besides, it's too expensive."}
+      - {"n": 35, "answer": "in addition", "vi": "thêm vào đó", "ex": "The hotel has a pool. In addition, it has a gym."}
+      - {"n": 36, "answer": "on the other hand", "vi": "mặt khác", "ex": "The city is exciting. On the other hand, it's very noisy."}
+      - {"n": 37, "answer": "both … and", "vi": "cả … và", "ex": "She can speak both English and French."}
+    lines:
+      - {"tom": "Thirty-two. for example. for example. I like fruit, for example mangoes and bananas. I like fruit, for example mangoes and bananas.", "focus": 0}
+      - {"tom": "Thirty-three. such as. such as. I enjoy sports such as swimming and tennis. I enjoy sports such as swimming and tennis.", "focus": 1, "reveal": [32]}
+      - {"tom": "Thirty-four. besides. besides. The flat is too small. Besides, it's too expensive. The flat is too small. Besides, it's too expensive.", "focus": 2, "reveal": [33]}
+      - {"tom": "Thirty-five. in addition. in addition. The hotel has a pool. In addition, it has a gym. The hotel has a pool. In addition, it has a gym.", "focus": 3, "reveal": [34]}
+      - {"tom": "Thirty-six. on the other hand. on the other hand. The city is exciting. On the other hand, it's very noisy. The city is exciting. On the other hand, it's very noisy.", "focus": 4, "reveal": [35]}
+      - {"tom": "Thirty-seven. both … and. both … and. She can speak both English and French. She can speak both English and French.", "say": "Thirty-seven. both and. both and. She can speak both English and French. She can speak both English and French.", "focus": 5, "reveal": [36]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [37]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (38–43)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 38, "answer": "why", "vi": "tại sao", "ex": "Why are you learning English?"}
+      - {"n": 39, "answer": "the reason why", "vi": "lý do tại sao", "ex": "The reason why I'm learning English is my job."}
+      - {"n": 40, "answer": "explain", "vi": "giải thích", "ex": "Can you explain why you were late?"}
+      - {"n": 41, "answer": "join", "vi": "nối, ghép", "ex": "Join the two sentences with because."}
+      - {"n": 42, "answer": "connect", "vi": "kết nối", "ex": "Link words connect your ideas."}
+      - {"n": 43, "answer": "in order not to", "vi": "để không", "ex": "I left early in order not to be late."}
+    lines:
+      - {"tom": "Thirty-eight. why. why. Why are you learning English? Why are you learning English?", "focus": 0}
+      - {"tom": "Thirty-nine. the reason why. the reason why. The reason why I'm learning English is my job. The reason why I'm learning English is my job.", "focus": 1, "reveal": [38]}
+      - {"tom": "Forty. explain. explain. Can you explain why you were late? Can you explain why you were late?", "focus": 2, "reveal": [39]}
+      - {"tom": "Forty-one. join. join. Join the two sentences with because. Join the two sentences with because.", "focus": 3, "reveal": [40]}
+      - {"tom": "Forty-two. connect. connect. Link words connect your ideas. Link words connect your ideas.", "focus": 4, "reveal": [41]}
+      - {"tom": "Forty-three. in order not to. in order not to. I left early in order not to be late. I left early in order not to be late.", "focus": 5, "reveal": [42]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [43]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (44–49)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 44, "answer": "Why are you learning English?", "vi": "Tại sao em học tiếng Anh?"}
+      - {"n": 45, "answer": "To get a better job, and to study abroad as well.", "vi": "Để có việc tốt hơn, và cũng để đi du học."}
+      - {"n": 46, "answer": "Why were you late this morning?", "vi": "Sao sáng nay em đến muộn?"}
+      - {"n": 47, "answer": "Because of the traffic. There was an accident.", "vi": "Vì kẹt xe. Có một vụ tai nạn."}
+      - {"n": 48, "answer": "It's raining, so let's stay at home.", "vi": "Trời mưa, nên mình ở nhà đi."}
+      - {"n": 49, "answer": "Good idea. I'm tired too.", "vi": "Ý hay. Chị cũng mệt."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"emma": "Forty-four. Why are you learning English? Why are you learning English?", "focus": 0}
+      - {"tom": "Forty-five. To get a better job, and to study abroad as well. To get a better job, and to study abroad as well.", "focus": 1, "reveal": [44]}
+      - {"emma": "Forty-six. Why were you late this morning? Why were you late this morning?", "focus": 2, "reveal": [45]}
+      - {"tom": "Forty-seven. Because of the traffic. There was an accident. Because of the traffic. There was an accident.", "focus": 3, "reveal": [46]}
+      - {"tom": "Forty-eight. It's raining, so let's stay at home. It's raining, so let's stay at home.", "focus": 4, "reveal": [47]}
+      - {"emma": "Forty-nine. Good idea. I'm tired too. Good idea. I'm tired too.", "focus": 5, "reveal": [48]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [49]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (50–55)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 50, "answer": "I'm going to the shop to buy some milk.", "vi": "Chị ra cửa hàng mua ít sữa."}
+      - {"n": 51, "answer": "Can you get some bread as well?", "vi": "Chị mua thêm bánh mì được không?"}
+      - {"n": 52, "answer": "I love Da Lat because it's cool all year.", "vi": "Em thích Đà Lạt vì quanh năm mát mẻ."}
+      - {"n": 53, "answer": "And the flowers are beautiful too.", "vi": "Hoa cũng đẹp nữa."}
+      - {"n": 54, "answer": "I can also speak French.", "vi": "Chị cũng nói được tiếng Pháp."}
+      - {"n": 55, "answer": "Really? I can only speak Vietnamese and English.", "vi": "Thật ạ? Em chỉ nói được tiếng Việt và tiếng Anh."}
+    lines:
+      - {"emma": "Fifty. I'm going to the shop to buy some milk. I'm going to the shop to buy some milk.", "focus": 0}
+      - {"tom": "Fifty-one. Can you get some bread as well? Can you get some bread as well?", "focus": 1, "reveal": [50]}
+      - {"tom": "Fifty-two. I love Da Lat because it's cool all year. I love Da Lat because it's cool all year.", "say": "Fifty-two. I love Dah Lot because it's cool all year. I love Dah Lot because it's cool all year.", "focus": 2, "reveal": [51]}
+      - {"emma": "Fifty-three. And the flowers are beautiful too. And the flowers are beautiful too.", "focus": 3, "reveal": [52]}
+      - {"emma": "Fifty-four. I can also speak French. I can also speak French.", "focus": 4, "reveal": [53]}
+      - {"tom": "Fifty-five. Really? I can only speak Vietnamese and English. Really? I can only speak Vietnamese and English.", "focus": 5, "reveal": [54]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [55]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (56–61)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 56, "answer": "I stayed at home yesterday because I had a headache.", "vi": "Hôm qua em ở nhà vì bị đau đầu."}
+      - {"n": 57, "answer": "Oh no! Are you OK now?", "vi": "Ôi! Giờ em ổn chưa?"}
+      - {"n": 58, "answer": "The hotel was nice. However, it was a long way from the beach.", "vi": "Khách sạn đẹp. Tuy nhiên, nó xa biển."}
+      - {"n": 59, "answer": "So did you take a taxi every day?", "vi": "Vậy ngày nào chị cũng đi taxi ạ?"}
+      - {"n": 60, "answer": "I'd like to come, but I have to work tonight.", "vi": "Em muốn đi lắm, nhưng tối nay em phải làm."}
+      - {"n": 61, "answer": "That's OK. Maybe next time.", "vi": "Không sao. Lần sau nhé."}
+    lines:
+      - {"tom": "Fifty-six. I stayed at home yesterday because I had a headache. I stayed at home yesterday because I had a headache.", "focus": 0}
+      - {"emma": "Fifty-seven. Oh no! Are you OK now? Oh no! Are you OK now?", "focus": 1, "reveal": [56]}
+      - {"emma": "Fifty-eight. The hotel was nice. However, it was a long way from the beach. The hotel was nice. However, it was a long way from the beach.", "focus": 2, "reveal": [57]}
+      - {"tom": "Fifty-nine. So did you take a taxi every day? So did you take a taxi every day?", "focus": 3, "reveal": [58]}
+      - {"tom": "Sixty. I'd like to come, but I have to work tonight. I'd like to come, but I have to work tonight.", "focus": 4, "reveal": [59]}
+      - {"emma": "Sixty-one. That's OK. Maybe next time. That's OK. Maybe next time.", "focus": 5, "reveal": [60]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [61]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (62–67)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 62, "answer": "Why did you choose this university?", "vi": "Sao em chọn trường đại học này?"}
+      - {"n": 63, "answer": "Because it's got a good marketing course, and it's near my flat too.", "vi": "Vì trường có ngành marketing tốt, mà lại gần căn hộ."}
+      - {"n": 64, "answer": "Why do you like swimming?", "vi": "Sao chị thích bơi?"}
+      - {"n": 65, "answer": "Because it's good for my back after a long day.", "vi": "Vì bơi tốt cho lưng sau một ngày dài."}
+      - {"n": 66, "answer": "Is the café open late?", "vi": "Quán cà phê có mở muộn không?"}
+      - {"n": 67, "answer": "Yes, until ten, so you can study there in the evening.", "vi": "Có, đến mười giờ, nên chị học ở đó buổi tối được."}
+    lines:
+      - {"emma": "Sixty-two. Why did you choose this university? Why did you choose this university?", "focus": 0}
+      - {"tom": "Sixty-three. Because it's got a good marketing course, and it's near my flat too. Because it's got a good marketing course, and it's near my flat too.", "focus": 1, "reveal": [62]}
+      - {"tom": "Sixty-four. Why do you like swimming? Why do you like swimming?", "focus": 2, "reveal": [63]}
+      - {"emma": "Sixty-five. Because it's good for my back after a long day. Because it's good for my back after a long day.", "focus": 3, "reveal": [64]}
+      - {"emma": "Sixty-six. Is the café open late? Is the café open late?", "focus": 4, "reveal": [65]}
+      - {"tom": "Sixty-seven. Yes, until ten, so you can study there in the evening. Yes, until ten, so you can study there in the evening.", "focus": 5, "reveal": [66]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [67]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (68–71)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 68, "answer": "I've got a cold, so I can't teach today.", "vi": "Chị bị cảm, nên hôm nay chị không dạy được."}
+      - {"n": 69, "answer": "Oh no. Get well soon!", "vi": "Ôi. Chị mau khỏe nhé!"}
+      - {"n": 70, "answer": "I went to the bank to get some money, but it was closed.", "vi": "Em ra ngân hàng rút tiền, nhưng ngân hàng đóng cửa."}
+      - {"n": 71, "answer": "That's because it's a holiday today!", "vi": "Vì hôm nay là ngày lễ mà!"}
+    lines:
+      - {"emma": "Sixty-eight. I've got a cold, so I can't teach today. I've got a cold, so I can't teach today.", "focus": 0}
+      - {"tom": "Sixty-nine. Oh no. Get well soon! Oh no. Get well soon!", "focus": 1, "reveal": [68]}
+      - {"tom": "Seventy. I went to the bank to get some money, but it was closed. I went to the bank to get some money, but it was closed.", "focus": 2, "reveal": [69]}
+      - {"emma": "Seventy-one. That's because it's a holiday today! That's because it's a holiday today!", "focus": 3, "reveal": [70]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [71]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 78.", "say": "Well done! See you in Unit seventy-eight.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 78."}
+

@@ -452,7 +452,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 42:* module Hobbies and interests, đưa lên `main` từng unit — xong Unit 48–53 (12 video, P2-77). Còn Unit 54 trở đi; module Holidays ở cuối file 09 mục 5.8.
   - *Đợt 43:* module Holidays, đưa lên `main` từng unit — xong Unit 54–59 (12 video, P2-78). Còn Unit 60 trở đi; module Social English ở cuối file 09 mục 5.8.
   - *Đợt 44:* module Social English, đưa lên `main` từng unit — xong Unit 60–69 (20 video, P2-79). Còn Unit 70 trở đi; module Language ở cuối file 09 mục 5.8.
-  - *Đợt 49:* module Language, đưa lên `main` từng unit — xong Unit 70–76 (14 video, P2-84). Còn Unit 77–80.
+  - *Đợt 49:* module Language, đưa lên `main` từng unit — xong Unit 70–77 (16 video, P2-84). Còn Unit 78–80.
 - [x] **P2-60** **GENKI Unit 0: gom thành bảy video 7–10 phút, bỏ đếm ngược** (đợt 27, 7 video, 1:00:10), theo yêu cầu người học. Chi tiết: file 07 mục 4.1, 4.4.
   - 19 video 2,5–5 phút của đợt 23 gom thành 7 video theo thứ tự học: Hiragana 1 (Unit 0 học gì, cách xem video, ba loại chữ, nguyên âm, hàng か さ), Hiragana 2 (hàng た → ん, cả bảng), Hiragana 3 (luyện tập, ゛゜, ゃゅょ), Hiragana 4 & Katakana 1 (っ, trường âm, bảng katakana), Katakana 2 (chữ dễ nhầm, dấu và ー, từ mượn, chữ Hán), Greetings, Numbers.
   - Không còn `wait` / `echo`: nhắc lại trong khoảng nghỉ sau mỗi chữ hoặc đọc cùng Yuki; câu đố nghỉ 3 giây (nghe – viết 2,5 giây) rồi tới đáp án, Emma nhắc "Pause the video if you need more time"; viết tay, tự giới thiệu, đếm 1–20 thì tự tạm dừng video.
@@ -596,12 +596,12 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Mục xử lý lỗi cho video từ Unit 4 (file 06 mục 7): giấu lời khi nghe, phát audio mà thanh phụ đề chỉ có nhãn track, khung trong sách mà bài tập dùng không hiện (lỗi đợt 47). Soát Unit 4–5 IELTS: các khung đều đã có.
   - Test: `test_hidden_captions_are_gone`, `test_book_audio_shows_the_line_being_said`, `test_bad_subtitles_are_rejected`, `test_subs_tool_drafts_selects_and_fills`, `test_unit4_on_book_audio_always_shows_the_words` (mọi dòng `track` từ Unit 4 có `sub` khớp `work/subs.json`), cảnh `jp` từ chối `sub`.
   - Còn: video Unit 1–3 chưa dựng lại (3 video còn giấu lời, 21 video phát audio chưa có phụ đề).
-- [ ] **P2-84** **Oxford Word Skills Basic module Language: bài giảng và nghe – viết Unit 70–80, đưa lên `main` từng unit** (đợt 49; xong Unit 70–76: bài giảng 1:14:25, nghe – viết 1:09:35), theo yêu cầu người học: "complete module cuối của sách oxford basic xong rồi commit push main luôn". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
-  - Bài giảng theo khuôn file 09 mục 5, đủ mọi bài tập trong sách, hình trong sách ở mọi video: Unit 70 Common adjectives (9:09), **71 Common adverbs** (12:04), **72 Irregular verbs** (11:50), **73 Phrasal verbs** (10:42), 74 Prepositions of time (8:28), **75 Time words and phrases** (11:24), **76 Prepositions of place and movement** (10:48) — unit khó (in đậm): ôn tập lỗi hay gặp, Part 2.
+- [ ] **P2-84** **Oxford Word Skills Basic module Language: bài giảng và nghe – viết Unit 70–80, đưa lên `main` từng unit** (đợt 49; xong Unit 70–77: bài giảng 1:22:44, nghe – viết 1:19:45), theo yêu cầu người học: "complete module cuối của sách oxford basic xong rồi commit push main luôn". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.7, 5.9.
+  - Bài giảng theo khuôn file 09 mục 5, đủ mọi bài tập trong sách, hình trong sách ở mọi video: Unit 70 Common adjectives (9:09), **71 Common adverbs** (12:04), **72 Irregular verbs** (11:50), **73 Phrasal verbs** (10:42), 74 Prepositions of time (8:28), **75 Time words and phrases** (11:24), **76 Prepositions of place and movement** (10:48), 77 Link words (1) (8:19) — unit khó (in đậm): ôn tập lỗi hay gặp, Part 2.
   - Không khoảng lặng từ 3 giây: câu cuối cảnh tự trả lời `pause` 1,0. Đo bản dựng: bài giảng dài nhất 2,36–2,45 giây, nghe – viết 2,01–2,06 giây.
   - Word list Unit 70–80 (166 mục) thêm vào `work/wordlist.json` (nay 2250 mục, hết Word list), không sót mục nào; video nghe – viết đủ mọi mục ("chưa hiện: 0").
-  - Thẻ từ: Unit 70 có 44 từ (30 + 14), Unit 71 có 43 (25 + 18), Unit 72 có 47 (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18); `vocab.json` 3565 thẻ, 76 unit.
-  - Test: unit khó 71–73, 75, 76 trong test pytest; e2e — thẻ sách 152 video, Unit 1–76 mỗi unit hai nút, 76 thanh từ vựng, 3565 từ.
+  - Thẻ từ: Unit 70 có 44 từ (30 + 14), Unit 71 có 43 (25 + 18), Unit 72 có 47 (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18), Unit 77 có 43 (25 + 18); `vocab.json` 3608 thẻ, 77 unit.
+  - Test: unit khó 71–73, 75, 76 trong test pytest; e2e — thẻ sách 154 video, Unit 1–77 mỗi unit hai nút, 77 thanh từ vựng, 3608 từ.
 
 ### Cổng G2
 
