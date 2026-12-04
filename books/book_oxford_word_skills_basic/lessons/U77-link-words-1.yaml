@@ -1,0 +1,314 @@
+# Video Oxford Word Skills Basic · Unit 77 — I can use link words (1) (sách in tr. 186–187, Answer key tr. 223).
+# Unit thường (đợt 49), hai trang: and, also, too, as well (A — also sau be / can, trước động từ chính; too, as well ở cuối câu,
+# thân mật hơn also) và lý do – kết quả (B — because + mệnh đề, because of + danh từ, (in order) to + động từ, so + kết quả, có dấu
+# phẩy trước so). Người Việt hay nói "Because it was raining, so I…" (vì… nên…), because of + mệnh đề, for + động từ. Thêm but và
+# however (Word list), lỗi hay gặp, Nghe và viết, Nói 1 (câu hỏi Why? kiểu IELTS Part 1), Nói 2 đến lượt bạn.
+# Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–5 theo Answer key tr. 223 (bài 1: đúng chỗ chưa, sửa câu sai; bài 2: sắp xếp từ; bài 3 ABOUT YOU: Tom và Emma
+# nói câu bài 2 có đúng với mình không — Nói 1; bài 4, 5: because, because of, so, to).
+# Hình trong sách: bảng A (khung theo hàng), tranh quán cà phê phần B (khung theo bóng thoại, cửa sổ mưa, người), bảng B (khung theo
+# hàng) — đo bằng máy.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom không xem TV nhiều (xem phim trên laptop), đi rạp khoảng tháng một lần,
+# ban nhạc yêu thích Coldplay, chơi bóng rổ, em Bao mê bóng đá, cần 5.5 IELTS để đi trao đổi ở Úc năm sau, Tết về Đà Lạt; Emma nói tiếng
+# Anh và tiếng Pháp, không mê thể thao, không xem thể thao trên TV, thích bơi và đi bộ đường dài, sang Việt Nam vì muốn dạy ở châu Á,
+# mê đồ ăn Việt. Mới: Emma hay ăn sữa chua bữa sáng, thích kem những ngày nóng.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U77-link-words-1.yaml
+id: U77-link-words-1
+activity: U77-words
+title: "Unit 77 · Link words (1)"
+subtitle: "I can use link words (1)"
+title_vi: "Từ nối (1): and · also · too · as well · but · however · because · because of · (in order) to · so"
+tag: "LANGUAGE · UNIT 77"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 77: link words. Today: and, also, too and as well, and words for reasons and results: because, because of, so and to."
+        say: "Welcome to Unit seventy-seven: link words. Today: and, also, too and as well, and words for reasons and results: because, because of, so and to."
+        vi: "Unit 77: từ nối — and, also, too, as well; lý do và kết quả."
+      - tom: "Link words join your ideas, so they're really useful for speaking and writing in IELTS."
+        say: "Link words join your ideas, so they're really useful for speaking and writing in eye-elts."
+        vi: "Từ nối giúp nối ý — rất cần cho bài Nói và Viết IELTS."
+
+  - kind: figure
+    chapter: "A: and, also, too, as well"
+    heading: "A · And, also, too, as well"
+    heading_vi: "tr. 186 — and nối hai ý · also sau be / can, trước động từ chính · too, as well ở cuối câu (thân mật hơn also)"
+    image: {pdf: course-book, page: 187, clip: [22, 92, 480, 209]}
+    items:
+      - {box: [27, 98.5, 474.5, 125.5]}
+      - {box: [27, 126.5, 474.5, 153]}
+      - {box: [27, 154, 474.5, 203.5]}
+    lines:
+      - {emma: "Look at page one hundred and eighty-six. And links two ideas in one sentence: the city centre is dirty and very noisy.", focus: 0, vi: "and: nối hai ý trong một câu"}
+      - {tom: "Also goes after auxiliary verbs like be and can, but before the main verb. The centre is dirty, and it's also very expensive. And it also costs a lot to live there.", focus: 1, vi: "also: sau be / can (it's also…), trước động từ chính (it also costs…)"}
+      - {emma: "Too and as well go at the end of the sentence: it's very expensive too. It costs a lot to live there as well.", focus: 2, vi: "too, as well: ở cuối câu"}
+      - {tom: "Too and as well are more informal than also, so we use them a lot when we speak.", focus: 2, vi: "too, as well thân mật hơn also — hay dùng khi nói"}
+
+  - kind: bullets
+    chapter: "but và however"
+    heading: "but and however"
+    heading_vi: "Trong Word list của unit — nối hai ý trái ngược"
+    items:
+      - {en: "I like tea, but I don't like coffee.", vi: "but: nối hai ý trái ngược trong một câu, thường có dấu phẩy trước but"}
+      - {en: "The hotel was lovely. However, it was very expensive.", vi: "however: đứng đầu câu mới, có dấu phẩy sau — trang trọng hơn but"}
+    lines:
+      - {emma: "Two more link words. But joins two different ideas in one sentence: I like tea, but I don't like coffee.", focus: 0}
+      - {tom: "However usually starts a new sentence, with a comma after it: the hotel was lovely. However, it was very expensive.", focus: 1}
+
+  - kind: blanks
+    chapter: "Bài 1: đúng chỗ chưa?"
+    heading: "Exercise 1 · Are also, too or as well in the correct positions?"
+    heading_vi: "Đúng (correct) hay sai (wrong)? Câu sai thì sửa. Ví dụ: You need a dictionary, and as well a grammar book is useful. → wrong (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "The house is beautiful, and it's near the park also.  →  ___", answer: "wrong: … and it's also near the park."}
+      - {n: 2, q: "He speaks German, and he understands too Greek.  →  ___", answer: "wrong: … and he understands Greek too."}
+      - {n: 3, q: "We went out for dinner and Lucy came as well.  →  ___", answer: "correct"}
+      - {n: 4, q: "I cleaned the house and washed also the car.  →  ___", answer: "wrong: … and also washed the car."}
+      - {n: 5, q: "She worked in Rome, and I think she worked in Ravenna too.  →  ___", answer: "correct"}
+      - {n: 6, q: "We've got a big garden and as well a park near the house.  →  ___", answer: "wrong: … and a park near the house as well."}
+    lines:
+      - emma: "Exercise 1. Are also, too or as well in the correct positions? If a sentence is wrong, correct it. The example is: you need a dictionary, and as well a grammar book is useful. That's wrong. Pause the video and try."
+        say: "Exercise one. Are also, too or as well in the correct positions? If a sentence is wrong, correct it. The example is: you need a dictionary, and as well a grammar book is useful. That's wrong. Pause the video and try."
+        vi: "Bài 1: also / too / as well đặt đúng chỗ chưa? Sai thì sửa."
+      - {tom: "One is wrong: the house is beautiful, and it's also near the park. Also goes after is.", reveal: [1], focus: 0}
+      - {tom: "Two is wrong: he understands Greek too. Too goes at the end. Three is correct: Lucy came as well.", reveal: [2, 3], focus: 2}
+      - {tom: "Four is wrong: I cleaned the house and also washed the car. Also goes before the main verb.", reveal: [4], focus: 3}
+      - {tom: "Five is correct. Six is wrong: we've got a big garden and a park near the house as well.", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 2: sắp xếp từ"
+    heading: "Exercise 2 · Put the words in the correct order to make sentences"
+    heading_vi: "Ví dụ: too / and it's good / the weather's / in autumn / nice / in winter → The weather's nice in autumn and it's good in winter too."
+    items:
+      - {n: 1, q: "(yoghurt / also / like / and I)  I often eat ice cream ___", answer: "and I also like yoghurt."}
+      - {n: 2, q: "(but I go / too / watching TV / to the cinema a lot)  I enjoy ___", answer: "watching TV but I go to the cinema a lot too."}
+      - {n: 3, q: "(German / as well / understand / I can / and)  I can speak English ___", answer: "and I can understand German as well."}
+      - {n: 4, q: "(also / but I / music / of books / listen to)  I read a lot ___", answer: "of books but I also listen to music."}
+      - {n: 5, q: "(and / on TV / I watch it / as well / football)  I play ___", answer: "football and I watch it on TV as well."}
+    lines:
+      - emma: "Exercise 2. Put the words in the correct order to make sentences. The example is: the weather's nice in autumn and it's good in winter too. Pause the video and try."
+        say: "Exercise two. Put the words in the correct order to make sentences. The example is: the weather's nice in autumn and it's good in winter too. Pause the video and try."
+        vi: "Bài 2: sắp xếp từ thành câu."
+      - {tom: "One: I often eat ice cream and I also like yoghurt. Two: I enjoy watching TV but I go to the cinema a lot too.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: I can speak English and I can understand German as well. Four: I read a lot of books but I also listen to music.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: I play football and I watch it on TV as well.", reveal: [5], focus: 4}
+
+  - kind: qa
+    chapter: "Bài 3: About you (Tom và Emma)"
+    heading: "Exercise 3 · About you: are the sentences in Exercise 2 true for you?"
+    heading_vi: "Bài 3 (Nói 1) — Tom và Emma nói true / false rồi nói cho đúng với mình; tạm dừng sau mỗi câu để tự trả lời trước"
+    items:
+      - q: "Tom: the weather's nice in autumn and it's good in winter too. True or false?"
+        a: "False for me! In Ho Chi Minh City, we haven't got autumn or winter. We've got a dry season and a rainy season."
+        ask: emma
+        by: tom
+        phrases: ["False for me!", "We've got …"]
+      - q: "Emma: I often eat ice cream and I also like yoghurt."
+        a: "True. I often eat yoghurt for breakfast, and I also like ice cream, especially on hot days."
+        ask: tom
+        by: emma
+        phrases: ["True.", "and I also like …"]
+      - q: "I enjoy watching TV but I go to the cinema a lot too."
+        a: "Not really. I don't watch TV much: I watch films on my laptop. But I go to the cinema about once a month."
+        ask: emma
+        by: tom
+        phrases: ["Not really.", "But I …"]
+      - q: "I can speak English and I can understand German as well."
+        a: "False. I can speak English, and I can speak French as well. But I can't understand German!"
+        ask: tom
+        by: emma
+        phrases: ["False.", "… as well."]
+      - q: "I read a lot of books but I also listen to music."
+        a: "True. I read a lot of books for my IELTS test, but I also listen to music. Coldplay is my favourite band."
+        ask: emma
+        by: tom
+        phrases: ["True.", "but I also …"]
+      - q: "I play football and I watch it on TV as well."
+        a: "False. I don't play football, and I never watch sport on TV. But I swim, and I go walking too."
+        ask: tom
+        by: emma
+        phrases: ["False.", "… too."]
+    lines:
+      - {emma: "Exercise 3 is about you. Are the sentences in exercise 2 true for you? Tom, the first one: the weather's nice in autumn and it's good in winter too.", say: "Exercise three is about you. Are the sentences in exercise two true for you? Tom, the first one: the weather's nice in autumn and it's good in winter too.", focus: 0}
+      - {tom: "False for me! In Ho Chi Minh City, we haven't got autumn or winter. We've got a dry season and a rainy season.", say: "False for me! In Ho Chee Min City, we haven't got autumn or winter. We've got a dry season and a rainy season.", reveal: 0, vi: "Sai với em: TP. Hồ Chí Minh không có thu, đông — chỉ có mùa khô và mùa mưa."}
+      - {tom: "Emma: I often eat ice cream and I also like yoghurt.", focus: 1}
+      - {emma: "True. I often eat yoghurt for breakfast, and I also like ice cream, especially on hot days.", reveal: 1, vi: "Đúng: chị hay ăn sữa chua bữa sáng, và cũng thích kem, nhất là ngày nóng."}
+      - {emma: "I enjoy watching TV but I go to the cinema a lot too.", focus: 2}
+      - {tom: "Not really. I don't watch TV much: I watch films on my laptop. But I go to the cinema about once a month.", reveal: 2, vi: "Không hẳn: em ít xem TV, xem phim trên laptop; khoảng tháng một lần đi rạp."}
+      - {tom: "I can speak English and I can understand German as well.", focus: 3}
+      - {emma: "False. I can speak English, and I can speak French as well. But I can't understand German!", reveal: 3, vi: "Sai: chị nói tiếng Anh, cả tiếng Pháp nữa; nhưng không hiểu tiếng Đức!"}
+      - {emma: "I read a lot of books but I also listen to music.", focus: 4}
+      - {tom: "True. I read a lot of books for my IELTS test, but I also listen to music. Coldplay is my favourite band.", say: "True. I read a lot of books for my eye-elts test, but I also listen to music. Coldplay is my favourite band.", reveal: 4, vi: "Đúng: em đọc nhiều sách ôn IELTS, nhưng cũng nghe nhạc; thích nhất Coldplay."}
+      - {tom: "I play football and I watch it on TV as well.", focus: 5}
+      - {emma: "False. I don't play football, and I never watch sport on TV. But I swim, and I go walking too.", reveal: 5, vi: "Sai: chị không đá bóng, không bao giờ xem thể thao trên TV; nhưng chị bơi, và đi bộ nữa."}
+
+  - kind: figure
+    chapter: "B: lý do và kết quả"
+    heading: "B · Reason and result"
+    heading_vi: "tr. 187 — Why did you go into the café? Vì sao chị ấy vào quán cà phê? · lý do (reason) → kết quả (result)"
+    image: {pdf: course-book, page: 188, clip: [46, 46, 317, 257]}
+    items:
+      - {box: [51, 52, 212, 77]}
+      - {box: [68, 80, 160, 250]}
+      - {box: [186, 80, 302, 250]}
+    lines:
+      - {emma: "Part B: reason and result. Look at the picture on page one hundred and eighty-seven. Why did you go into the café?", focus: 0}
+      - {tom: "Because it was raining! It was raining, so she went into the café.", focus: 1}
+      - {emma: "Right. It was raining: that's the reason. She went into the café: that's the result.", focus: 2, vi: "reason: lý do · result: kết quả"}
+
+  - kind: figure
+    chapter: "B: because, because of, to, so"
+    heading: "B · because, because of, (in order) to, so"
+    heading_vi: "because + mệnh đề · because of + danh từ · (in order) to + động từ · so + kết quả (thường có dấu phẩy trước so)"
+    image: {pdf: course-book, page: 188, clip: [22, 264, 443, 380]}
+    items:
+      - {box: [27, 270, 438, 307.5]}
+      - {box: [27, 309, 438, 335.5]}
+      - {box: [27, 337, 438, 375]}
+    lines:
+      - {emma: "Because comes before the reason. After because, we use a clause: because it was raining. After because of, we use a noun: because of the rain.", focus: 0, vi: "because + mệnh đề (it was raining) · because of + danh từ (the rain)"}
+      - {tom: "In order to, or just to, also comes before the reason, with a verb: I went into the café to get out of the rain.", focus: 1, vi: "(in order) to + động từ: để …"}
+      - {emma: "So comes before the result: it was raining, so I went into the café. There's usually a comma before so.", focus: 2, vi: "so + kết quả: nên …"}
+      - {tom: "And be careful: we don't use because and so in the same sentence.", focus: 2, vi: "Không nói Because it was raining, so I … (kiểu vì … nên …)"}
+
+  - kind: blanks
+    chapter: "Bài 4: chọn từ đúng"
+    heading: "Exercise 4 · Circle the correct word"
+    heading_vi: "Ví dụ: I took my umbrella because / so it was raining. → because (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "I stayed at home because / because of the weather.  →  ___", answer: "because of"}
+      - {n: 2, q: "We went to Paris so / to see a friend.  →  ___", answer: "to"}
+      - {n: 3, q: "I couldn't go out because / because of I had to study.  →  ___", answer: "because"}
+      - {n: 4, q: "It was my birthday, so / because we had a party.  →  ___", answer: "so"}
+      - {n: 5, q: "She went to the market to / because get a book.  →  ___", answer: "to"}
+      - {n: 6, q: "She lost her passport, so / because she couldn't go to China.  →  ___", answer: "so"}
+    lines:
+      - emma: "Exercise 4. Circle the correct word. The example is: I took my umbrella because it was raining. Pause the video and try."
+        say: "Exercise four. Circle the correct word. The example is: I took my umbrella because it was raining. Pause the video and try."
+        vi: "Bài 4: chọn từ đúng."
+      - {tom: "One: because of the weather: the weather is a noun. Two: we went to Paris to see a friend. Three: because I had to study.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: it was my birthday, so we had a party. Five: she went to the market to get a book. Six: she lost her passport, so she couldn't go to China.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 5: because, because of, so hay to?"
+    heading: "Exercise 5 · Write because, because of, so, or to"
+    heading_vi: "Ví dụ: They were late because of the traffic. (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "I'm going to the chemist's ___ get some aspirins.", answer: "to"}
+      - {n: 2, q: "It was a nice day, ___ we went out.", answer: "so"}
+      - {n: 3, q: "I bought the house ___ the beautiful view.", answer: "because of"}
+      - {n: 4, q: "I don't go to the theatre very often ___ it's too expensive.", answer: "because"}
+      - {n: 5, q: "I'm going out now, ___ I'll phone you tomorrow.", answer: "so"}
+      - {n: 6, q: "She went to the centre ___ meet her friend.", answer: "to"}
+      - {n: 7, q: "I think he married her ___ her money.", answer: "because of"}
+      - {n: 8, q: "Are you studying English ___ get a better job?", answer: "to"}
+    lines:
+      - emma: "Exercise 5. Write because, because of, so, or to. The example is: they were late because of the traffic. Pause the video and try."
+        say: "Exercise five. Write because, because of, so, or to. The example is: they were late because of the traffic. Pause the video and try."
+        vi: "Bài 5: điền because, because of, so hoặc to."
+      - {tom: "One: I'm going to the chemist's to get some aspirins. Two: it was a nice day, so we went out. Three: because of the beautiful view. Four: because it's too expensive.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five: I'm going out now, so I'll phone you tomorrow. Six: she went to the centre to meet her friend. Seven: because of her money. Eight: are you studying English to get a better job?", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Lỗi hay gặp"
+    heading: "Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc (vì … nên …, because of + mệnh đề, for + động từ) — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "Because it was raining, so I stayed at home.  →  ___", answer: "It was raining, so I stayed at home."}
+      - {n: 2, q: "I stayed at home because of it was raining.  →  ___", answer: "I stayed at home because it was raining."}
+      - {n: 3, q: "I'm learning English for get a better job.  →  ___", answer: "I'm learning English to get a better job."}
+      - {n: 4, q: "He can speak French and also he can speak Spanish.  →  ___", answer: "He can speak French and he can also speak Spanish."}
+      - {n: 5, q: "I like tea, and I like too coffee.  →  ___", answer: "I like tea, and I like coffee too."}
+      - {n: 6, q: "She was tired, because she went to bed early.  →  ___", answer: "She was tired, so she went to bed early."}
+    lines:
+      - {emma: "Now let's look at some common mistakes. Pause the video and correct the sentences.", vi: "Lỗi hay gặp: tạm dừng và sửa."}
+      - {tom: "One. Don't use because and so together: it was raining, so I stayed at home. Or: because it was raining, I stayed at home.", reveal: [1], focus: 0}
+      - {tom: "Two. After because of we need a noun, so here we use because: because it was raining. Three. I'm learning English to get a better job.", reveal: [2, 3], focus: 2}
+      - {tom: "Four. He can also speak Spanish: also goes after can. Five. I like coffee too. Six. She was tired, so she went to bed early: going to bed is the result.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write the link word"
+    heading_vi: "Thêm ngoài sách — tạm dừng sau mỗi câu, viết từ nối còn thiếu"
+    items:
+      - {n: 1, q: "The bus was late, ___ I took a taxi.", answer: "so"}
+      - {n: 2, q: "We stayed inside ___ the storm.", answer: "because of"}
+      - {n: 3, q: "She's clever, and she's ___ very kind.", answer: "also"}
+      - {n: 4, q: "I went to the bank ___ get some money.", answer: "to"}
+      - {n: 5, q: "I'm tired ___ I worked all day.", answer: "because"}
+      - {n: 6, q: "He plays the guitar, and he sings ___.", answer: "as well"}
+    lines:
+      - {emma: "Now listen, and write the link word. Pause the video after each sentence.", vi: "Nghe và viết từ nối; tạm dừng sau mỗi câu."}
+      - {emma: "One. The bus was late, so I took a taxi.", focus: 0}
+      - {emma: "Two. We stayed inside because of the storm.", focus: 1}
+      - {emma: "Three. She's clever, and she's also very kind.", focus: 2}
+      - {emma: "Four. I went to the bank to get some money.", focus: 3}
+      - {emma: "Five. I'm tired because I worked all day.", focus: 4}
+      - {emma: "Six. He plays the guitar, and he sings as well.", focus: 5}
+      - {tom: "Let's check. One: so. Two: because of, because the storm is a noun. Three: also, after is.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: to. Five: because. Six: as well, at the end of the sentence.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Nói 1: câu hỏi Why? (IELTS Part 1)"
+    heading: "IELTS Part 1 · Why …? · Tom and Emma"
+    heading_vi: "Nói 1 — trả lời câu hỏi Why? bằng because, so, to; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Tom, why are you learning English?"
+        a: "To get 5.5 in IELTS, because I want to study in Australia next year."
+        ask: emma
+        by: tom
+        phrases: ["To get …", "because I want to …"]
+      - q: "Emma, why did you come to Vietnam?"
+        a: "Because I wanted to teach in Asia. And I love Vietnamese food, so it was an easy choice!"
+        ask: tom
+        by: emma
+        phrases: ["Because I wanted to …", "so it was …"]
+      - q: "Do you like living in a big city?"
+        a: "Yes, because there are lots of jobs and things to do. But I miss Da Lat too, so I go home at Tet."
+        ask: emma
+        by: tom
+        phrases: ["Yes, because …", "so I …"]
+    lines:
+      - {emma: "Now, some why questions, like part one of the IELTS speaking test. Tom, why are you learning English?", say: "Now, some why questions, like part one of the eye-elts speaking test. Tom, why are you learning English?", focus: 0}
+      - {tom: "To get 5.5 in IELTS, because I want to study in Australia next year.", say: "To get five point five in eye-elts, because I want to study in Australia next year.", reveal: 0, vi: "Để đạt 5.5 IELTS, vì năm sau em muốn đi học ở Úc."}
+      - {tom: "Emma, why did you come to Vietnam?", focus: 1}
+      - {emma: "Because I wanted to teach in Asia. And I love Vietnamese food, so it was an easy choice!", reveal: 1, vi: "Vì chị muốn dạy ở châu Á; chị lại mê đồ ăn Việt, nên chọn dễ lắm!"}
+      - {emma: "Do you like living in a big city?", focus: 2}
+      - {tom: "Yes, because there are lots of jobs and things to do. But I miss Da Lat too, so I go home at Tet.", say: "Yes, because there are lots of jobs and things to do. But I miss Dah Lot too, so I go home at Tet.", reveal: 2, vi: "Có, vì nhiều việc làm và nhiều thứ để làm; nhưng em cũng nhớ Đà Lạt, nên Tết em về."}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · Answer with because, so, to, also or too"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời bằng một câu có từ nối"
+    items:
+      - {q: "Why are you learning English?", hint: "I'm learning English to … · because …"}
+      - {q: "What did you do last weekend? Why?", hint: "I stayed at home because of the rain. · It was sunny, so …"}
+      - {q: "What do you like about your town? Anything else?", hint: "It's … and it's also … · There are lots of … as well."}
+      - {q: "Why do people go to cafés in your town?", hint: "They go to cafés to … · because …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer with a link word.", vi: "Đến lượt bạn: tạm dừng và trả lời bằng từ nối."}
+      - {emma: "Why are you learning English?", focus: 0, pause: 0.5}
+      - {emma: "What did you do last weekend? Why?", focus: 1, pause: 0.5}
+      - {emma: "What do you like about your town? Is there anything else?", focus: 2, pause: 0.5}
+      - {emma: "Why do people go to cafés in your town?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che trang 186–187 và tự nói câu ví dụ"
+    items:
+      - {en: "and · also (after be / can, before the main verb) · too, as well (at the end)", vi: "nối và thêm ý"}
+      - {en: "but · However, … (a new sentence)", vi: "ý trái ngược"}
+      - {en: "because + clause · because of + noun · (in order) to + verb · , so + result", vi: "lý do và kết quả — không dùng because và so trong cùng một câu"}
+      - {en: "Next: Unit 78 · Link words (2)", vi: "Tiếp theo: Unit 78 · Từ nối (2)"}
+    lines:
+      - {emma: "Let's review. And, also, too, as well. Also goes after be and can, but before the main verb. Too and as well go at the end.", focus: 0}
+      - {tom: "But, and however at the start of a new sentence.", focus: 1}
+      - {emma: "Because with a clause, because of with a noun, to with a verb, and so before the result.", focus: 2}
+      - {tom: "Next time, Unit 78: more link words, like if, when, while, first and then. See you then!", say: "Next time, Unit seventy-eight: more link words, like if, when, while, first and then. See you then!", focus: 3}

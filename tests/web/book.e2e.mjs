@@ -454,13 +454,13 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Oxford Word Skills Basic: 92 phiên 30 phút; Unit 1–76 mỗi unit một video (7–10 phút, unit khó tới 15 phút) và một video nghe – viết 10 phút; phiên Unit 6 mở trang sách và Answer key", async () => {
+  await step("Oxford Word Skills Basic: 92 phiên 30 phút; Unit 1–77 mỗi unit một video (7–10 phút, unit khó tới 15 phút) và một video nghe – viết 10 phút; phiên Unit 6 mở trang sách và Answer key", async () => {
     await page.click('nav button[data-go="book"]');
     await page.waitForSelector("#p-book .bk-lib");
     const card = page.locator("#p-book .bk-lib", { hasText: "Oxford Word Skills Basic" });
     const text = await card.textContent();
     assert.match(text, /Elementary – Pre-intermediate · CEFR A1 → A2/);
-    assert.match(text, /81 unit · 11 test · 152 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM)
+    assert.match(text, /81 unit · 11 test · 154 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM)
     assert.match(text, /92 phiên × 30 phút/);
     await card.locator(".btn-primary").click();
     await page.waitForSelector("#p-book .bk-next");
@@ -498,7 +498,8 @@ try{
                    "Unit 73 · Phrasal verbs",
                    "Unit 74 · Prepositions of time",
                    "Unit 75 · Time words and phrases",
-                   "Unit 76 · Prepositions of place and movement"];                                                 // đợt 49: Language
+                   "Unit 76 · Prepositions of place and movement",
+                   "Unit 77 · Link words (1)"];                                                 // đợt 49: Language
     const hard = ["Unit 10 · My family", "Unit 13 · Describing people", "Unit 14 · Character", "Unit 16 · Feelings",
                   "Unit 17 · My routine", "Unit 19 · Buying clothes", "Unit 22 · Illness", "Unit 26 · Buying food",
                   "Unit 28 · In a restaurant", "Unit 30 · Trains", "Unit 32 · Roads and traffic", "Unit 35 · My town",
@@ -541,8 +542,8 @@ try{
 
   await step("thẻ từ vựng kiểu Anki chia theo unit (đợt 45–46): mỗi unit Oxford có Học ngẫu nhiên và Xem tất cả; Ôn từ vựng gom thẻ đến hạn", async () => {
     assert.equal(await page.locator("#p-book > .bk-vocab").count(), 0);          // không còn thanh gộp theo module
-    assert.equal(await page.locator("#p-book .bk-unit .bk-vocab").count(), 76);  // Unit 1–76 (đợt 49: Language từng unit)
-    assert.match(await page.textContent("#p-book .bk-vreview"), /3565 từ ở 76 unit/);
+    assert.equal(await page.locator("#p-book .bk-unit .bk-vocab").count(), 77);  // Unit 1–77 (đợt 49: Language từng unit)
+    assert.match(await page.textContent("#p-book .bk-vreview"), /3608 từ ở 77 unit/);
     const u60 = page.locator("#p-book .bk-unit", { hasText: "Unit 60 · Meeting people" });
     const bar = u60.locator(".bk-vocab");
     assert.match(await bar.textContent(), /Từ vựng · 46 từ/);
@@ -564,7 +565,7 @@ try{
     const at = await u60.boundingBox();
     assert.ok(at.y >= 0 && at.y < 844, "Unit 60 nằm trong màn hình: " + at.y);
     assert.match(await bar.textContent(), /19 mới\s*1 đang học/);
-    assert.match(await page.textContent("#p-book .bk-vreview"), /Đã học 1\/3565 từ ở 1\/76 unit/);
+    assert.match(await page.textContent("#p-book .bk-vreview"), /Đã học 1\/3608 từ ở 1\/77 unit/);
     await bar.locator("button", { hasText: "Xem tất cả" }).click();
     await page.waitForSelector("#p-book .bk-vlist");
     assert.equal(await page.locator("#p-book .bk-vrow").count(), 46);
