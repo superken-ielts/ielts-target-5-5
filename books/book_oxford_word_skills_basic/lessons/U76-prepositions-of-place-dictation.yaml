@@ -1,0 +1,305 @@
+# Video nghe – viết (dictation) Unit 76 · Prepositions of place and movement — Oxford Word Skills Basic (đợt 36).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U76-prepositions-of-place-dictation.yaml
+# Người học: "mỗi chủ đề thêm 1 video luyện nghe 10 phút ko đứt quãng tôi tự pause lại để viết theo từ vựng câu
+# theo chủ đề phải bao gồm các từ vựng trong sách thuộc chủ đề trong sách rồi tìm thêm các từ vựng câu hay giao tiếp".
+# Khuôn (file 09 mục 5.9): video chạy liền khoảng 10 phút, không đếm ngược, không có `pause` (người học: "video ko nên
+# có pause quá 3 giây nếu có ko có càng tốt" — tự tạm dừng để viết); cảnh `dictation` ẩn chữ, mở đáp án khi sang mục
+# sau; phần 1 = mọi mục Word list của unit (tr. 237–254, `work/wordlist.json`) và từ trên trang unit, mỗi từ đọc hai lần
+# rồi câu ví dụ hai lần; phần 2 = từ thêm theo chủ đề (ngoài sách); phần 3 = câu giao tiếp, mỗi câu đọc hai lần.
+# Soát đủ từ: python -m lesson_video wordlist ../books/book_oxford_word_skills_basic --unit U76 --level all
+# Sinh bằng work/dictation/gen_dictation.py từ dữ liệu work/dictation/units_*.py — sửa dữ liệu rồi sinh lại, không
+# sửa tay file này. Câu ngôi thứ nhất khớp hồ sơ nhân vật (file 06 mục 9.4, file 09 mục 5.7) hoặc viết trung tính.
+# Word list của Unit 76 có 22 mục; at, in, on (chỉ nơi chốn) đọc kèm cụm trên trang 183 (at the bus stop, in a room,
+# on the wall…); down và go down đọc chung một dòng.
+id: U76-prepositions-of-place-dictation
+activity: U76-words
+title: "Unit 76 · Prepositions of place and movement"
+subtitle: "Dictation · listen and write: prepositions of place and movement"
+title_vi: "Nghe – viết 10 phút: giới từ chỉ nơi chốn và chuyển động — từ trong sách, từ thêm, câu giao tiếp"
+tag: "LANGUAGE · UNIT 76"
+scene_gap: 0.4
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {"emma": "Welcome to the dictation for Unit 76: Prepositions of place and movement. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "say": "Welcome to the dictation for Unit seventy-six: Prepositions of place and movement. Listen and write. The video doesn't stop, so pause it whenever you need more time to write.", "vi": "Bài nghe – viết Unit 76: giới từ chỉ nơi chốn và chuyển động. Video chạy liền — bạn tự tạm dừng khi cần thời gian viết."}
+      - {"emma": "There are three parts. First, 27 words from the book. You hear each word twice, and then an example sentence twice. Then 18 more useful words, and 32 useful sentences for conversation.", "say": "There are three parts. First, twenty-seven words from the book. You hear each word twice, and then an example sentence twice. Then eighteen more useful words, and thirty-two useful sentences for conversation.", "vi": "Ba phần: 27 từ trong sách (mỗi từ đọc hai lần, rồi câu ví dụ hai lần), 18 từ thêm, 32 câu giao tiếp."}
+      - {"tom": "There are no breaks, and the answer appears when the next one starts. So pause the video, write, and then check.", "vi": "Không có khoảng nghỉ, đáp án hiện khi sang mục sau: tạm dừng video, viết, rồi kiểm tra."}
+
+  - kind: dictation
+    chapter: "1. Từ trong sách"
+    heading: "Dictation 1 · Words from the book (1–6)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 1, "answer": "at the bus stop", "vi": "ở trạm xe buýt", "ex": "Let's meet at the bus stop.", "w": ["at"]}
+      - {"n": 2, "answer": "at home", "vi": "ở nhà", "ex": "I stayed at home all day."}
+      - {"n": 3, "answer": "at the party", "vi": "ở bữa tiệc", "ex": "I saw him at the party."}
+      - {"n": 4, "answer": "in a room", "vi": "trong phòng", "ex": "There are thirty students in the room.", "w": ["in"]}
+      - {"n": 5, "answer": "in the countryside", "vi": "ở nông thôn", "ex": "My grandparents live in the countryside."}
+      - {"n": 6, "answer": "in London", "vi": "ở London", "ex": "We stayed in a small hotel in London."}
+    lines:
+      - {"emma": "Part one. Words from the book.", "vi": "Phần 1: từ trong sách."}
+      - {"emma": "One. at the bus stop. at the bus stop. Let's meet at the bus stop. Let's meet at the bus stop.", "focus": 0}
+      - {"emma": "Two. at home. at home. I stayed at home all day. I stayed at home all day.", "focus": 1, "reveal": [1]}
+      - {"emma": "Three. at the party. at the party. I saw him at the party. I saw him at the party.", "focus": 2, "reveal": [2]}
+      - {"emma": "Four. in a room. in a room. There are thirty students in the room. There are thirty students in the room.", "focus": 3, "reveal": [3]}
+      - {"emma": "Five. in the countryside. in the countryside. My grandparents live in the countryside. My grandparents live in the countryside.", "focus": 4, "reveal": [4]}
+      - {"emma": "Six. in London. in London. We stayed in a small hotel in London. We stayed in a small hotel in London.", "focus": 5, "reveal": [5]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [6]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (7–12)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 7, "answer": "on the wall", "vi": "trên tường", "ex": "There's a map on the wall.", "w": ["on"]}
+      - {"n": 8, "answer": "on the coast", "vi": "ven biển", "ex": "Barcelona is on the coast."}
+      - {"n": 9, "answer": "on the first floor", "vi": "ở tầng một", "ex": "Our classroom is on the first floor."}
+      - {"n": 10, "answer": "in front of", "vi": "phía trước", "ex": "The children are standing in front of their parents.", "w": ["in front of"]}
+      - {"n": 11, "answer": "between", "vi": "ở giữa", "ex": "The bus stop is between the car and the seat.", "w": ["between"]}
+      - {"n": 12, "answer": "behind", "vi": "phía sau", "ex": "The tree is behind the car.", "w": ["behind"]}
+    lines:
+      - {"emma": "Seven. on the wall. on the wall. There's a map on the wall. There's a map on the wall.", "focus": 0}
+      - {"emma": "Eight. on the coast. on the coast. Barcelona is on the coast. Barcelona is on the coast.", "focus": 1, "reveal": [7]}
+      - {"emma": "Nine. on the first floor. on the first floor. Our classroom is on the first floor. Our classroom is on the first floor.", "focus": 2, "reveal": [8]}
+      - {"emma": "Ten. in front of. in front of. The children are standing in front of their parents. The children are standing in front of their parents.", "focus": 3, "reveal": [9]}
+      - {"emma": "Eleven. between. between. The bus stop is between the car and the seat. The bus stop is between the car and the seat.", "focus": 4, "reveal": [10]}
+      - {"emma": "Twelve. behind. behind. The tree is behind the car. The tree is behind the car.", "focus": 5, "reveal": [11]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [12]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (13–18)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 13, "answer": "near", "vi": "gần", "ex": "Is there a bank near here?", "w": ["near"]}
+      - {"n": 14, "answer": "above", "vi": "ở trên, phía trên", "ex": "The office is above the garage.", "w": ["above"]}
+      - {"n": 15, "answer": "below", "vi": "ở dưới, phía dưới", "ex": "The garage is below the office.", "w": ["below"]}
+      - {"n": 16, "answer": "next to", "vi": "bên cạnh", "ex": "The seat is next to the bus stop.", "w": ["next to"]}
+      - {"n": 17, "answer": "opposite", "vi": "đối diện", "ex": "There's a café opposite my school.", "w": ["opposite"]}
+      - {"n": 18, "answer": "out of", "vi": "ra khỏi", "ex": "She came out of the shop.", "w": ["out of"]}
+    lines:
+      - {"emma": "Thirteen. near. near. Is there a bank near here? Is there a bank near here?", "focus": 0}
+      - {"emma": "Fourteen. above. above. The office is above the garage. The office is above the garage.", "focus": 1, "reveal": [13]}
+      - {"emma": "Fifteen. below. below. The garage is below the office. The garage is below the office.", "focus": 2, "reveal": [14]}
+      - {"emma": "Sixteen. next to. next to. The seat is next to the bus stop. The seat is next to the bus stop.", "focus": 3, "reveal": [15]}
+      - {"emma": "Seventeen. opposite. opposite. There's a café opposite my school. There's a café opposite my school.", "focus": 4, "reveal": [16]}
+      - {"emma": "Eighteen. out of. out of. She came out of the shop. She came out of the shop.", "focus": 5, "reveal": [17]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [18]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (19–24)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 19, "answer": "into", "vi": "vào trong", "ex": "He went into the house.", "w": ["into"]}
+      - {"n": 20, "answer": "across", "vi": "băng qua", "ex": "We walked across the bridge.", "w": ["across"]}
+      - {"n": 21, "answer": "go down", "vi": "đi xuống", "ex": "Go down the stairs and turn left.", "w": ["go down", "down"]}
+      - {"n": 22, "answer": "up", "vi": "lên", "ex": "We walked up the hill.", "w": ["up"]}
+      - {"n": 23, "answer": "along", "vi": "dọc theo", "ex": "We walked along the river.", "w": ["along"]}
+      - {"n": 24, "answer": "past", "vi": "đi ngang qua", "ex": "We drove past the church.", "w": ["past"]}
+    lines:
+      - {"emma": "Nineteen. into. into. He went into the house. He went into the house.", "focus": 0}
+      - {"emma": "Twenty. across. across. We walked across the bridge. We walked across the bridge.", "focus": 1, "reveal": [19]}
+      - {"emma": "Twenty-one. go down. go down. Go down the stairs and turn left. Go down the stairs and turn left.", "focus": 2, "reveal": [20]}
+      - {"emma": "Twenty-two. up. up. We walked up the hill. We walked up the hill.", "focus": 3, "reveal": [21]}
+      - {"emma": "Twenty-three. along. along. We walked along the river. We walked along the river.", "focus": 4, "reveal": [22]}
+      - {"emma": "Twenty-four. past. past. We drove past the church. We drove past the church.", "focus": 5, "reveal": [23]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [24]}
+
+  - kind: dictation
+    heading: "Dictation 1 · Words from the book (25–27)"
+    heading_vi: "Từ trong sách — nghe từ hai lần rồi câu ví dụ; tạm dừng video để viết"
+    items:
+      - {"n": 25, "answer": "through", "vi": "xuyên qua, đi qua", "ex": "Go through the gate.", "w": ["through"]}
+      - {"n": 26, "answer": "under", "vi": "ở dưới, chui qua dưới", "ex": "The cat is under the table.", "w": ["under"]}
+      - {"n": 27, "answer": "over", "vi": "ở trên, bay qua", "ex": "The plane flew over the city.", "w": ["over"]}
+    lines:
+      - {"emma": "Twenty-five. through. through. Go through the gate. Go through the gate.", "focus": 0}
+      - {"emma": "Twenty-six. under. under. The cat is under the table. The cat is under the table.", "focus": 1, "reveal": [25]}
+      - {"emma": "Twenty-seven. over. over. The plane flew over the city. The plane flew over the city.", "focus": 2, "reveal": [26]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 2, "reveal": [27]}
+
+  - kind: dictation
+    chapter: "2. Từ thêm theo chủ đề"
+    heading: "Dictation 2 · More useful words (28–33)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 28, "answer": "on the left", "vi": "ở bên trái", "ex": "The bank is on the left."}
+      - {"n": 29, "answer": "on the right", "vi": "ở bên phải", "ex": "The museum is on your right."}
+      - {"n": 30, "answer": "on the corner", "vi": "ở góc phố", "ex": "There's a café on the corner."}
+      - {"n": 31, "answer": "straight on", "vi": "đi thẳng", "ex": "Go straight on at the traffic lights."}
+      - {"n": 32, "answer": "around", "vi": "vòng quanh", "ex": "We walked around the lake."}
+      - {"n": 33, "answer": "towards", "vi": "về phía", "ex": "He walked towards the door."}
+    lines:
+      - {"tom": "Part two. More useful words.", "vi": "Phần 2: từ thêm theo chủ đề."}
+      - {"tom": "Twenty-eight. on the left. on the left. The bank is on the left. The bank is on the left.", "focus": 0}
+      - {"tom": "Twenty-nine. on the right. on the right. The museum is on your right. The museum is on your right.", "focus": 1, "reveal": [28]}
+      - {"tom": "Thirty. on the corner. on the corner. There's a café on the corner. There's a café on the corner.", "focus": 2, "reveal": [29]}
+      - {"tom": "Thirty-one. straight on. straight on. Go straight on at the traffic lights. Go straight on at the traffic lights.", "focus": 3, "reveal": [30]}
+      - {"tom": "Thirty-two. around. around. We walked around the lake. We walked around the lake.", "focus": 4, "reveal": [31]}
+      - {"tom": "Thirty-three. towards. towards. He walked towards the door. He walked towards the door.", "focus": 5, "reveal": [32]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [33]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (34–39)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 34, "answer": "inside", "vi": "bên trong", "ex": "It's cold outside. Let's go inside."}
+      - {"n": 35, "answer": "outside", "vi": "bên ngoài", "ex": "I'll wait for you outside the cinema."}
+      - {"n": 36, "answer": "upstairs", "vi": "trên lầu", "ex": "My bedroom is upstairs."}
+      - {"n": 37, "answer": "downstairs", "vi": "dưới lầu", "ex": "The kitchen is downstairs."}
+      - {"n": 38, "answer": "at the top of", "vi": "ở trên đỉnh", "ex": "There's a café at the top of the hill."}
+      - {"n": 39, "answer": "at the bottom of", "vi": "ở dưới cùng", "ex": "Write your name at the bottom of the page."}
+    lines:
+      - {"tom": "Thirty-four. inside. inside. It's cold outside. Let's go inside. It's cold outside. Let's go inside.", "focus": 0}
+      - {"tom": "Thirty-five. outside. outside. I'll wait for you outside the cinema. I'll wait for you outside the cinema.", "focus": 1, "reveal": [34]}
+      - {"tom": "Thirty-six. upstairs. upstairs. My bedroom is upstairs. My bedroom is upstairs.", "focus": 2, "reveal": [35]}
+      - {"tom": "Thirty-seven. downstairs. downstairs. The kitchen is downstairs. The kitchen is downstairs.", "focus": 3, "reveal": [36]}
+      - {"tom": "Thirty-eight. at the top of. at the top of. There's a café at the top of the hill. There's a café at the top of the hill.", "focus": 4, "reveal": [37]}
+      - {"tom": "Thirty-nine. at the bottom of. at the bottom of. Write your name at the bottom of the page. Write your name at the bottom of the page.", "focus": 5, "reveal": [38]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [39]}
+
+  - kind: dictation
+    heading: "Dictation 2 · More useful words (40–45)"
+    heading_vi: "Từ thêm theo chủ đề (ngoài sách) — nghe hai lần rồi câu ví dụ"
+    items:
+      - {"n": 40, "answer": "in the middle of", "vi": "ở giữa", "ex": "There's a tree in the middle of the garden."}
+      - {"n": 41, "answer": "far from", "vi": "xa", "ex": "The airport is far from the city centre."}
+      - {"n": 42, "answer": "on foot", "vi": "đi bộ", "ex": "I usually go to work on foot."}
+      - {"n": 43, "answer": "get on", "vi": "lên (xe)", "ex": "We got on the bus outside the hotel."}
+      - {"n": 44, "answer": "get off", "vi": "xuống (xe)", "ex": "Get off the bus at the third stop."}
+      - {"n": 45, "answer": "cross", "vi": "băng qua (động từ)", "ex": "Be careful when you cross the road."}
+    lines:
+      - {"tom": "Forty. in the middle of. in the middle of. There's a tree in the middle of the garden. There's a tree in the middle of the garden.", "focus": 0}
+      - {"tom": "Forty-one. far from. far from. The airport is far from the city centre. The airport is far from the city centre.", "focus": 1, "reveal": [40]}
+      - {"tom": "Forty-two. on foot. on foot. I usually go to work on foot. I usually go to work on foot.", "focus": 2, "reveal": [41]}
+      - {"tom": "Forty-three. get on. get on. We got on the bus outside the hotel. We got on the bus outside the hotel.", "focus": 3, "reveal": [42]}
+      - {"tom": "Forty-four. get off. get off. Get off the bus at the third stop. Get off the bus at the third stop.", "focus": 4, "reveal": [43]}
+      - {"tom": "Forty-five. cross. cross. Be careful when you cross the road. Be careful when you cross the road.", "focus": 5, "reveal": [44]}
+      - {"tom": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [45]}
+
+  - kind: dictation
+    chapter: "3. Câu giao tiếp"
+    heading: "Dictation 3 · Useful sentences (46–51)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 46, "answer": "Excuse me, where's the nearest bank?", "vi": "Xin lỗi, ngân hàng gần nhất ở đâu ạ?"}
+      - {"n": 47, "answer": "It's opposite the post office.", "vi": "Ở đối diện bưu điện."}
+      - {"n": 48, "answer": "Is it far from here?", "vi": "Có xa đây không ạ?"}
+      - {"n": 49, "answer": "No, it's only five minutes on foot.", "vi": "Không xa, đi bộ chỉ năm phút."}
+      - {"n": 50, "answer": "How do I get to the station?", "vi": "Đi đến nhà ga thế nào ạ?"}
+      - {"n": 51, "answer": "Go along this road, and turn left at the traffic lights.", "vi": "Đi dọc đường này, rẽ trái ở đèn giao thông."}
+    lines:
+      - {"emma": "Part three. Useful sentences. You hear each sentence twice.", "vi": "Phần 3: câu giao tiếp — mỗi câu đọc hai lần."}
+      - {"tom": "Forty-six. Excuse me, where's the nearest bank? Excuse me, where's the nearest bank?", "focus": 0}
+      - {"emma": "Forty-seven. It's opposite the post office. It's opposite the post office.", "focus": 1, "reveal": [46]}
+      - {"tom": "Forty-eight. Is it far from here? Is it far from here?", "focus": 2, "reveal": [47]}
+      - {"emma": "Forty-nine. No, it's only five minutes on foot. No, it's only five minutes on foot.", "focus": 3, "reveal": [48]}
+      - {"tom": "Fifty. How do I get to the station? How do I get to the station?", "focus": 4, "reveal": [49]}
+      - {"emma": "Fifty-one. Go along this road, and turn left at the traffic lights. Go along this road, and turn left at the traffic lights.", "focus": 5, "reveal": [50]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [51]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (52–57)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 52, "answer": "Where did you put my keys?", "vi": "Em để chìa khóa của chị ở đâu?"}
+      - {"n": 53, "answer": "They're on the table, next to your phone.", "vi": "Trên bàn, cạnh điện thoại của chị."}
+      - {"n": 54, "answer": "Where do you live, Tom?", "vi": "Tom sống ở đâu?"}
+      - {"n": 55, "answer": "In a flat above a chemist's.", "vi": "Trong một căn hộ phía trên hiệu thuốc."}
+      - {"n": 56, "answer": "Which floor do you live on?", "vi": "Chị sống ở tầng mấy?"}
+      - {"n": 57, "answer": "On the eighth floor, so I take the lift.", "vi": "Tầng tám, nên chị đi thang máy."}
+    lines:
+      - {"emma": "Fifty-two. Where did you put my keys? Where did you put my keys?", "focus": 0}
+      - {"tom": "Fifty-three. They're on the table, next to your phone. They're on the table, next to your phone.", "focus": 1, "reveal": [52]}
+      - {"emma": "Fifty-four. Where do you live, Tom? Where do you live, Tom?", "focus": 2, "reveal": [53]}
+      - {"tom": "Fifty-five. In a flat above a chemist's. In a flat above a chemist's.", "focus": 3, "reveal": [54]}
+      - {"tom": "Fifty-six. Which floor do you live on? Which floor do you live on?", "focus": 4, "reveal": [55]}
+      - {"emma": "Fifty-seven. On the eighth floor, so I take the lift. On the eighth floor, so I take the lift.", "focus": 5, "reveal": [56]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [57]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (58–63)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 58, "answer": "Let's meet in front of the cinema.", "vi": "Mình gặp nhau trước rạp chiếu phim nhé."}
+      - {"n": 59, "answer": "OK. See you there at seven.", "vi": "Được. Bảy giờ gặp ở đó."}
+      - {"n": 60, "answer": "Is this seat free? Can I sit next to you?", "vi": "Ghế này trống không? Em ngồi cạnh chị được không?"}
+      - {"n": 61, "answer": "Of course. Nobody's sitting here.", "vi": "Tất nhiên. Không ai ngồi đây cả."}
+      - {"n": 62, "answer": "Excuse me, where are the toilets?", "vi": "Xin lỗi, nhà vệ sinh ở đâu ạ?"}
+      - {"n": 63, "answer": "Go up the stairs. They're on the left.", "vi": "Lên cầu thang, ở bên trái."}
+    lines:
+      - {"tom": "Fifty-eight. Let's meet in front of the cinema. Let's meet in front of the cinema.", "focus": 0}
+      - {"emma": "Fifty-nine. OK. See you there at seven. OK. See you there at seven.", "focus": 1, "reveal": [58]}
+      - {"tom": "Sixty. Is this seat free? Can I sit next to you? Is this seat free? Can I sit next to you?", "focus": 2, "reveal": [59]}
+      - {"emma": "Sixty-one. Of course. Nobody's sitting here. Of course. Nobody's sitting here.", "focus": 3, "reveal": [60]}
+      - {"tom": "Sixty-two. Excuse me, where are the toilets? Excuse me, where are the toilets?", "focus": 4, "reveal": [61]}
+      - {"emma": "Sixty-three. Go up the stairs. They're on the left. Go up the stairs. They're on the left.", "focus": 5, "reveal": [62]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [63]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (64–69)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 64, "answer": "Is there a shop near your flat?", "vi": "Gần căn hộ của em có cửa hàng không?"}
+      - {"n": 65, "answer": "Yes, there's a convenience store opposite my building.", "vi": "Có, đối diện tòa nhà em có một cửa hàng tiện lợi."}
+      - {"n": 66, "answer": "Is your university far from your flat?", "vi": "Trường đại học có xa căn hộ của em không?"}
+      - {"n": 67, "answer": "No, it's about one kilometre, so I walk there.", "vi": "Không, khoảng một cây số, nên em đi bộ."}
+      - {"n": 68, "answer": "Where's your bag?", "vi": "Túi của em đâu?"}
+      - {"n": 69, "answer": "I think it's under my desk.", "vi": "Em nghĩ nó ở dưới gầm bàn."}
+    lines:
+      - {"emma": "Sixty-four. Is there a shop near your flat? Is there a shop near your flat?", "focus": 0}
+      - {"tom": "Sixty-five. Yes, there's a convenience store opposite my building. Yes, there's a convenience store opposite my building.", "focus": 1, "reveal": [64]}
+      - {"emma": "Sixty-six. Is your university far from your flat? Is your university far from your flat?", "focus": 2, "reveal": [65]}
+      - {"tom": "Sixty-seven. No, it's about one kilometre, so I walk there. No, it's about one kilometre, so I walk there.", "focus": 3, "reveal": [66]}
+      - {"emma": "Sixty-eight. Where's your bag? Where's your bag?", "focus": 4, "reveal": [67]}
+      - {"tom": "Sixty-nine. I think it's under my desk. I think it's under my desk.", "focus": 5, "reveal": [68]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 5, "reveal": [69]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (70–73)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 70, "answer": "Please don't walk across the grass.", "vi": "Xin đừng đi băng qua bãi cỏ."}
+      - {"n": 71, "answer": "Sorry, I didn't see the sign.", "vi": "Xin lỗi, em không thấy biển báo."}
+      - {"n": 72, "answer": "How do you get to Da Lat?", "vi": "Em về Đà Lạt bằng gì?"}
+      - {"n": 73, "answer": "By night bus. It goes up through the mountains.", "vi": "Đi xe khách đêm; xe chạy lên qua núi."}
+    lines:
+      - {"emma": "Seventy. Please don't walk across the grass. Please don't walk across the grass.", "focus": 0}
+      - {"tom": "Seventy-one. Sorry, I didn't see the sign. Sorry, I didn't see the sign.", "focus": 1, "reveal": [70]}
+      - {"emma": "Seventy-two. How do you get to Da Lat? How do you get to Da Lat?", "say": "Seventy-two. How do you get to Dah Lot? How do you get to Dah Lot?", "focus": 2, "reveal": [71]}
+      - {"tom": "Seventy-three. By night bus. It goes up through the mountains. By night bus. It goes up through the mountains.", "focus": 3, "reveal": [72]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [73]}
+
+  - kind: dictation
+    heading: "Dictation 3 · Useful sentences (74–77)"
+    heading_vi: "Câu giao tiếp hay dùng — mỗi câu đọc hai lần; tạm dừng video để viết"
+    items:
+      - {"n": 74, "answer": "Please take off your shoes before you go into the house.", "vi": "Xin cởi giày trước khi vào nhà."}
+      - {"n": 75, "answer": "OK. Where can I put them?", "vi": "Vâng. Chị để giày ở đâu?"}
+      - {"n": 76, "answer": "Just outside the door, next to ours.", "vi": "Ngay bên ngoài cửa, cạnh giày của bọn em."}
+      - {"n": 77, "answer": "Thanks. What a lovely house!", "vi": "Cảm ơn. Nhà đẹp quá!"}
+    lines:
+      - {"tom": "Seventy-four. Please take off your shoes before you go into the house. Please take off your shoes before you go into the house.", "focus": 0}
+      - {"emma": "Seventy-five. OK. Where can I put them? OK. Where can I put them?", "focus": 1, "reveal": [74]}
+      - {"tom": "Seventy-six. Just outside the door, next to ours. Just outside the door, next to ours.", "focus": 2, "reveal": [75]}
+      - {"emma": "Seventy-seven. Thanks. What a lovely house! Thanks. What a lovely house!", "focus": 3, "reveal": [76]}
+      - {"emma": "Check your answers.", "vi": "Kiểm tra bài viết của bạn.", "focus": 3, "reveal": [77]}
+
+  - kind: bullets
+    chapter: "Sau khi nghe – viết"
+    heading: "After the dictation"
+    heading_vi: "Ôn lại"
+    items:
+      - {"en": "Check your spelling with the answers on the screen.", "vi": "Soát chính tả với đáp án trên màn hình"}
+      - {"en": "Cover the English. Read the Vietnamese and say the word.", "vi": "Che tiếng Anh, nhìn nghĩa tiếng Việt, nói lại từ"}
+      - {"en": "Say five of the useful sentences out loud today.", "vi": "Nói to 5 câu giao tiếp trong hôm nay"}
+    lines:
+      - {"emma": "Check your spelling with the answers on the screen.", "focus": 0}
+      - {"emma": "Cover the English. Read the Vietnamese and say the word.", "focus": 1}
+      - {"emma": "Say five of the useful sentences out loud today.", "focus": 2}
+      - {"tom": "Well done! See you in Unit 77.", "say": "Well done! See you in Unit seventy-seven.", "vi": "Giỏi lắm! Hẹn gặp ở Unit 77."}
+
