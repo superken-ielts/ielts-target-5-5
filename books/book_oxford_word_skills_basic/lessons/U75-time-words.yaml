@@ -1,0 +1,461 @@
+# Video Oxford Word Skills Basic · Unit 75 — I can use time words and phrases (sách in tr. 181–182, Answer key tr. 222–223).
+# UNIT KHÓ (đợt 49): mốc thời gian quanh "hôm nay" theo cuốn lịch (last week, ago, yesterday, last night, this evening, tomorrow
+# morning, this weekend, next week, in ten days' time, appointment) và các cặp dễ nhầm (before / after, at the moment / in a minute,
+# soon / later, until, for / since) — người Việt hay nói before two days, in the next week, since five years. Sáu bài; thêm Nghe và
+# viết, Nói 1, Nói 2, ÔN TẬP (lỗi hay gặp) và LUYỆN NÓI CHUNG (Part 2 "a plan you have for the near future": bài mẫu của Tom và
+# Emma, rồi đến lượt bạn).
+# Khuôn: file 09 mục 5.2. Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Bài trong sách: đủ 1–6 theo Answer key tr. 222–223 (bài 3: nay là thứ Tư 17 tháng 4, đáp án trên cuốn lịch, có câu hai đáp án;
+# bài 6: dịch từ in đậm sang tiếng mẹ đẻ — với người học là tiếng Việt, đáp án hiện trên màn hình).
+# Hình trong sách: cuốn lịch phần A (ba cảnh: quá khứ, tương lai, bài 3 — khung theo dòng, nhãn là cụm thời gian / đáp án), Glossary,
+# bảng phần B (ba cảnh: tranh before / after, ba hàng giữa, hàng for / since), Spotlight for and since — đo bằng máy.
+# Cách đọc: ngày tháng và năm viết ra chữ (April the first, two thousand and two); use (động từ) "yooz".
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom học năm hai ở TP. Hồ Chí Minh (rời Đà Lạt hai năm trước), thi IELTS
+# tháng 12, cần 5.5 để đi trao đổi ở Úc; hè vừa rồi thực tập ở Đà Lạt; bạn thân Khoa; chơi bóng rổ sáng thứ Bảy; Emma sang Việt Nam ba
+# năm trước (tháng Tám, khớp Unit 3: 4/8/2023), mỗi năm về Anh một lần dịp Giáng sinh, anh trai Jack ở London. Mới: Part 2 — Tom:
+# tối nào cũng ôn thi, sau kỳ thi nghỉ vài ngày, Tết về Đà Lạt một tuần, năm sau đi Úc một học kỳ nếu đạt 5.5; Emma: Giáng sinh này
+# bay về London ngày 20 tháng 12, ở tới mùng 2 tháng 1, Jack đón ở sân bay, mẹ nấu bữa trưa lớn ngày Giáng sinh, lớp học lại ngày 5
+# tháng 1.
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/U75-time-words.yaml
+id: U75-time-words
+activity: U75-words
+title: "Unit 75 · Time words and phrases"
+subtitle: "I can use time words and phrases"
+title_vi: "Từ và cụm từ chỉ thời gian: last week · ago · yesterday · last night · this evening · tomorrow morning · this weekend · next week · in ten days' time · diary · appointment · before / after · at the moment · in a minute · soon / later · until · for / since"
+tag: "LANGUAGE · UNIT 75"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Unit 75: time words and phrases. Today: words like ago, last night, next week, and pairs that people often confuse, like for and since, and soon and later."
+        say: "Welcome to Unit seventy-five: time words and phrases. Today: words like ago, last night, next week, and pairs that people often confuse, like for and since, and soon and later."
+        vi: "Unit 75: từ và cụm từ chỉ thời gian, các cặp dễ nhầm."
+      - tom: "We use these words in every IELTS speaking test. No countdown: pause the video whenever you want to answer."
+        say: "We use these words in every eye-elts speaking test. No countdown: pause the video whenever you want to answer."
+        vi: "Dùng trong mọi bài thi IELTS Speaking; tự tạm dừng khi muốn trả lời."
+
+  - kind: figure
+    chapter: "A: quá khứ (ago, yesterday, last night)"
+    heading: "A · The diary: the past"
+    heading_vi: "tr. 181 — hôm nay là trưa thứ Năm 11/4: last week (tuần trước) · three days ago (ba ngày trước) · yesterday · last night (tối qua)"
+    image: {pdf: course-book, page: 182, clip: [46, 94, 436, 226]}
+    items:
+      - {box: [61, 124.5, 197, 134.3], label: "three days ago"}
+      - {box: [61, 144.6, 197, 154.6], label: "yesterday"}
+      - {box: [115, 154.6, 197, 164.4], label: "last night"}
+      - {box: [61, 164.4, 197, 174.4], label: "today: Thursday 11 April"}
+    lines:
+      - {emma: "Look at the diary on page one hundred and eighty-one. It's midday on Thursday, the eleventh of April.", say: "Look at the diary on page one hundred and eighty-one. It's midday on Thursday, the eleventh of April.", focus: 3, vi: "diary: sổ / lịch ghi việc · hôm nay: trưa thứ Năm 11/4"}
+      - {tom: "I was in Moscow last week. Last week is April the first to the seventh.", say: "I was in Moscow last week. Last week is April the first to the seventh.", vi: "last week: tuần trước (1–7/4) — không nói the last week"}
+      - {emma: "I saw Jon and Trish three days ago, on Monday. Ago comes after the time: three days ago, two years ago.", focus: 0, vi: "ago đứng sau khoảng thời gian: three days ago (ba ngày trước)"}
+      - {tom: "I had lunch with Liz yesterday.", focus: 1, vi: "yesterday: hôm qua"}
+      - {emma: "I went out with Brian last night. Last night means yesterday evening.", focus: 2, vi: "last night = yesterday evening: tối qua"}
+
+  - kind: figure
+    chapter: "A: tương lai (this evening, next week)"
+    heading: "A · The diary: the future"
+    heading_vi: "tr. 181 — this evening · tomorrow morning · this weekend · next week · next Thursday · in ten days' time (mười ngày nữa)"
+    image: {pdf: course-book, page: 182, clip: [46, 94, 436, 226]}
+    items:
+      - {box: [61, 164.4, 197, 174.4], label: "this evening"}
+      - {box: [61, 174.4, 197, 184.2], label: "tomorrow morning"}
+      - {box: [61, 194, 197, 214.5], label: "this weekend"}
+      - {box: [240, 124.5, 397, 154.6], label: "next week"}
+      - {box: [240, 164.4, 397, 174.4], label: "next Thursday: appointment"}
+      - {box: [240, 204.6, 397, 214.5], label: "in ten days' time"}
+    lines:
+      - {tom: "Now the future. I'm going to the cinema this evening.", focus: 0, vi: "this evening: tối nay"}
+      - {emma: "I've got a meeting tomorrow morning.", focus: 1, vi: "tomorrow morning: sáng mai"}
+      - {tom: "I'm going to stay at Gary's this weekend.", focus: 2, vi: "this weekend: cuối tuần này"}
+      - {emma: "Then I'm in London for three days next week.", focus: 3, vi: "next week: tuần sau — không nói the next week"}
+      - {tom: "I have a doctor's appointment next Thursday. An appointment is a meeting at a fixed time.", focus: 4, vi: "appointment: cuộc hẹn (bác sĩ, nha sĩ, công việc)"}
+      - {emma: "I'm seeing my parents in ten days' time. That's Sunday the twenty-first.", say: "I'm seeing my parents in ten days' time. That's Sunday the twenty-first.", focus: 5, vi: "in ten days' time: mười ngày nữa"}
+
+  - kind: figure
+    chapter: "Glossary"
+    heading: "Glossary · last week, next week, last night, appointment"
+    heading_vi: "tr. 181 — KHÔNG nói the last week, the next week, yesterday night, last evening"
+    image: {pdf: course-book, page: 182, clip: [281, 300, 486, 422]}
+    items:
+      - {box: [286, 323.5, 480, 336]}
+      - {box: [286, 336, 480, 348]}
+      - {box: [286, 348, 480, 360]}
+      - {box: [286, 360, 480, 384.5]}
+      - {box: [286, 384.5, 480, 420]}
+    lines:
+      - {emma: "Look at the glossary. Last week is April the first to the seventh. Not: the last week.", say: "Look at the glossary. Last week is April the first to the seventh. Not: the last week.", focus: 0}
+      - {tom: "This week is April the eighth to the fourteenth. Next week is the fifteenth to the twenty-first. Not: the next week.", say: "This week is April the eighth to the fourteenth. Next week is the fifteenth to the twenty-first. Not: the next week.", focus: 2, vi: "this week: tuần này · next week: tuần sau"}
+      - {emma: "Last night, or yesterday evening. But not yesterday night, and not last evening.", focus: 3, vi: "last night / yesterday evening"}
+      - {tom: "And an appointment is a meeting at a fixed time, often with one person: for work, or with a doctor or a dentist.", focus: 4, vi: "appointment: cuộc hẹn có giờ cố định"}
+
+  - kind: blanks
+    chapter: "Bài 1: đúng hay sai"
+    heading: "Exercise 1 · True or false? Write T or F."
+    heading_vi: "Nhìn cuốn lịch: hôm nay là thứ Năm 11/4. Ví dụ: I was in Moscow last week. → T (Answer key tr. 222)"
+    items:
+      - {n: 1, q: "I got back from Moscow four days ago.  →  ___", answer: "T"}
+      - {n: 2, q: "I saw Jon and Trish this week.  →  ___", answer: "T"}
+      - {n: 3, q: "I paid the phone bill three days ago.  →  ___", answer: "F"}
+      - {n: 4, q: "I met Brian yesterday.  →  ___", answer: "T"}
+      - {n: 5, q: "I was in London last week.  →  ___", answer: "F"}
+      - {n: 6, q: "I'm going to the cinema this afternoon.  →  ___", answer: "F"}
+      - {n: 7, q: "I'm going out tomorrow evening.  →  ___", answer: "T"}
+      - {n: 8, q: "I'm seeing Scott in four days' time.  →  ___", answer: "F"}
+      - {n: 9, q: "I'm seeing the doctor in a week's time.  →  ___", answer: "T"}
+      - {n: 10, q: "I'm going to the theatre next Friday.  →  ___", answer: "T"}
+    lines:
+      - emma: "Exercise 1. Look at the diary again. True or false? Write T or F. Remember: today is Thursday, the eleventh of April. Pause the video and try."
+        say: "Exercise one. Look at the diary again. True or false? Write tee or ef. Remember: today is Thursday, the eleventh of April. Pause the video and try."
+        vi: "Bài 1: đúng (T) hay sai (F)?"
+      - {tom: "One, T: Sunday was four days ago. Two, T: Monday is this week. Three, F: the phone bill was on Tuesday, two days ago.", say: "One, tee: Sunday was four days ago. Two, tee: Monday is this week. Three, ef: the phone bill was on Tuesday, two days ago.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four, T: I met Brian yesterday evening. Five, F: London is next week. Six, F: the cinema is this evening, not this afternoon.", say: "Four, tee: I met Brian yesterday evening. Five, ef: London is next week. Six, ef: the cinema is this evening, not this afternoon.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven, T: Wheeler's Bar, tomorrow evening. Eight, F: dinner with Scott is in five days' time. Nine, T. Ten, T: the theatre is next Friday.", say: "Seven, tee: Wheeler's Bar, tomorrow evening. Eight, ef: dinner with Scott is in five days' time. Nine, tee. Ten, tee: the theatre is next Friday.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Bài 2: hoàn thành câu"
+    heading: "Exercise 2 · Complete the sentences"
+    heading_vi: "Ví dụ: We saw them yesterday evening. (Answer key tr. 222)"
+    items:
+      - {n: 1, q: "She saw Paul about three days ___.", answer: "ago"}
+      - {n: 2, q: "I wrote Pete's birthday in my ___.", answer: "diary"}
+      - {n: 3, q: "She rang me at 10 o'clock last ___.", answer: "night"}
+      - {n: 4, q: "He wants to come in a week's ___.", answer: "time"}
+      - {n: 5, q: "She can't come. She's got a dentist's ___.", answer: "appointment"}
+      - {n: 6, q: "I'm going to Italy ___ week.", answer: "next"}
+    lines:
+      - emma: "Exercise 2. Complete the sentences. The example is: we saw them yesterday evening. Pause the video and try."
+        say: "Exercise two. Complete the sentences. The example is: we saw them yesterday evening. Pause the video and try."
+        vi: "Bài 2: điền một từ."
+      - {tom: "One. She saw Paul about three days ago. Two. I wrote Pete's birthday in my diary. Three. She rang me at ten o'clock last night.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. He wants to come in a week's time. Five. She's got a dentist's appointment. Six. I'm going to Italy next week.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "Bài 3: nhìn lại cuốn lịch"
+    heading: "Exercise 3 · It is now Wednesday, 17 April. Last week and this week"
+    heading_vi: "Ví dụ: I had lunch with Liz a week ago. — tạm dừng video, viết ba việc tuần trước và ba việc tuần này (Answer key tr. 222)"
+    image: {pdf: course-book, page: 182, clip: [46, 94, 436, 226]}
+    items:
+      - {box: [61, 144.6, 197, 154.6], label: "a week ago: I had lunch with Liz"}
+      - {box: [61, 164.4, 197, 174.4], label: "1 · I went to the cinema"}
+      - {box: [61, 174.4, 197, 194], label: "2 · I had a meeting / I went to Wheeler's Bar"}
+      - {box: [61, 194, 197, 214.5], label: "3 · I stayed at Gary's"}
+      - {box: [240, 164.4, 397, 174.4], label: "4 · I've got a doctor's appointment"}
+      - {box: [240, 194, 397, 204.6], label: "5 · It's Pete's birthday"}
+      - {box: [240, 204.6, 397, 214.5], label: "6 · I'm seeing my parents / Mum and Dad"}
+    lines:
+      - emma: "Exercise 3. Look at the diary again. Now it's Wednesday, the seventeenth of April. Write three more things about last week, and three things about this week. The example is: I had lunch with Liz a week ago. Pause the video and try."
+        say: "Exercise three. Look at the diary again. Now it's Wednesday, the seventeenth of April. Write three more things about last week, and three things about this week. The example is: I had lunch with Liz a week ago. Pause the video and try."
+        focus: 0
+        vi: "Bài 3: nay là thứ Tư 17/4 — viết ba việc tuần trước, ba việc tuần này."
+      - {tom: "One. I went to the cinema on Thursday evening.", focus: 1}
+      - {tom: "Two. I had a meeting five days ago. Or: I went to Wheeler's Bar five days ago.", focus: 2}
+      - {tom: "Three. I stayed at Gary's last weekend.", focus: 3}
+      - {tom: "Four. I've got a doctor's appointment tomorrow morning.", focus: 4}
+      - {tom: "Five. It's Pete's birthday in three days' time.", focus: 5}
+      - {tom: "Six. I'm seeing my parents this weekend. Or: I'm seeing Mum and Dad this weekend.", focus: 6}
+
+  - kind: figure
+    chapter: "B: before / after"
+    heading: "B · Words often confused: before / after"
+    heading_vi: "tr. 182 — before lunch: trước bữa trưa · after lunch: sau bữa trưa"
+    image: {pdf: course-book, page: 183, clip: [22, 55, 482, 161]}
+    items:
+      - {box: [112, 61, 235, 144], label: "before lunch"}
+      - {box: [235, 61, 357, 144], label: "lunch"}
+      - {box: [357, 61, 478, 144], label: "after lunch"}
+      - {box: [112, 144, 478, 156.5]}
+    lines:
+      - {emma: "Part B: words and phrases often confused. Before and after. Look at the pictures. We did some shopping before lunch.", focus: 0, vi: "before: trước"}
+      - {tom: "Then they had lunch. And we went for a coffee after lunch.", focus: 2, vi: "after: sau"}
+      - {emma: "You can also use a sentence: I had a shower before I went to bed. We watched TV after we got home.", say: "You can also yooz a sentence: I had a shower before I went to bed. We watched TV after we got home.", focus: 3, vi: "before / after + câu: before I went to bed"}
+
+  - kind: figure
+    chapter: "B: at the moment, soon / later, until"
+    heading: "B · at the moment / in a minute · soon / later · until"
+    heading_vi: "tr. 182 — at the moment = now (KHÔNG nói in this moment) · in a minute: một lát nữa · soon: sắp · later: lát nữa, sau · until: cho đến"
+    image: {pdf: course-book, page: 183, clip: [22, 156.5, 482, 259]}
+    items:
+      - {box: [27, 157.8, 478, 190.6]}
+      - {box: [27, 191.6, 478, 222.3]}
+      - {box: [27, 223.3, 478, 256.1]}
+    lines:
+      - {emma: "I'm very busy at the moment. That means: I'm very busy now. Not: in this moment.", focus: 0, vi: "at the moment = now"}
+      - {tom: "I'll speak to you in a minute. That's one or two minutes from now.", focus: 0, vi: "in a minute: một, hai phút nữa"}
+      - {emma: "I'm going home soon: in a short time from now. Can I talk to you later? That means in the future, but not now.", focus: 1, vi: "soon: sắp, chẳng bao lâu · later: lát nữa (không phải bây giờ)"}
+      - {tom: "We worked until ten o'clock: we stopped work at ten. Not: by ten o'clock.", focus: 2, vi: "until: cho đến (rồi dừng)"}
+      - {emma: "I want to stay here until July. I don't want to go before July.", focus: 2}
+
+  - kind: figure
+    chapter: "B: for / since"
+    heading: "B · for / since"
+    heading_vi: "tr. 182 — I've lived here since Sarah was born (mốc) = I've lived here for five years (khoảng)"
+    image: {pdf: course-book, page: 183, clip: [22, 253, 482, 322]}
+    items:
+      - {box: [112, 259, 300, 317], label: "since: a point in time"}
+      - {box: [300, 259, 478, 317], label: "for: a period of time"}
+    lines:
+      - {tom: "For and since. I moved to this house when Sarah was born. Now Sarah is five years old.", focus: 0, vi: "Chuyển đến khi Sarah ra đời; giờ Sarah năm tuổi."}
+      - {emma: "So: I've lived here since Sarah was born. Since, with a point in time.", say: "So: I've lived here since Sarah was born. Since, with a point in time.", focus: 0, vi: "since + mốc thời gian"}
+      - {tom: "Or: I've lived here for five years. For, with a period of time.", say: "Or: I've lived here for five years. For, with a period of time.", focus: 1, vi: "for + khoảng thời gian"}
+
+  - kind: figure
+    chapter: "Spotlight: for and since"
+    heading: "Spotlight · for and since"
+    heading_vi: "tr. 182 — for two weeks, six months · since 2003, last year, I came to England — thường đi với thì hiện tại hoàn thành"
+    image: {pdf: course-book, page: 183, clip: [331, 338, 488, 473]}
+    items:
+      - {box: [339, 366.5, 480, 391]}
+      - {box: [339, 391, 480, 428]}
+      - {box: [339, 427, 480, 438.5]}
+      - {box: [339, 439, 480, 463]}
+    lines:
+      - {emma: "Spotlight. We use for with a period of time: for two weeks, for six months.", focus: 0}
+      - {tom: "And since with a point in time: since two thousand and three, since last year, since I came to England.", say: "And since with a point in time: since two thousand and three, since last year, since I came to England.", focus: 1}
+      - {emma: "We often use these words with the present perfect. I've been at university for a year. I've known Joe since two thousand and two.", say: "We often yooz these words with the present perfect. I've been at university for a year. I've known Joe since two thousand and two.", focus: 3, vi: "I've been … for … · I've known … since …"}
+
+  - kind: blanks
+    chapter: "Bài 4: chọn từ đúng"
+    heading: "Exercise 4 · Circle the correct answer"
+    heading_vi: "Ví dụ: Dinner will be ready at / in a minute. → in (Answer key tr. 222)"
+    items:
+      - {n: 1, q: "I had a shower before / after I went to bed.  →  ___", answer: "before"}
+      - {n: 2, q: "We went home before / after work and watched TV.  →  ___", answer: "after"}
+      - {n: 3, q: "I usually work until / for one o'clock, and then have a sandwich.  →  ___", answer: "until"}
+      - {n: 4, q: "She's in the library at / in the moment.  →  ___", answer: "at"}
+      - {n: 5, q: "I haven't seen her for / since last week.  →  ___", answer: "since"}
+      - {n: 6, q: "I'm very busy this morning. Can I phone you later / soon?  →  ___", answer: "later"}
+      - {n: 7, q: "She has worked here for / since seven years.  →  ___", answer: "for"}
+      - {n: 8, q: "The taxi will be here later / soon. Are you ready?  →  ___", answer: "soon"}
+    lines:
+      - emma: "Exercise 4. Circle the correct answer. The example is: dinner will be ready in a minute. Pause the video and try."
+        say: "Exercise four. Circle the correct answer. The example is: dinner will be ready in a minute. Pause the video and try."
+        vi: "Bài 4: chọn từ đúng."
+      - {tom: "One. I had a shower before I went to bed. Two. We went home after work. Three. I usually work until one o'clock.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. She's in the library at the moment. Five. I haven't seen her since last week: last week is a point in time.", reveal: [4, 5], focus: 4}
+      - {tom: "Six. Can I phone you later? Seven. She has worked here for seven years: a period. Eight. The taxi will be here soon. Are you ready?", reveal: [6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 5: hoàn thành câu"
+    heading: "Exercise 5 · Use soon, later, before, at, in, until, for or since"
+    heading_vi: "Ví dụ: I had a rest after lunch. (Answer key tr. 223)"
+    items:
+      - {n: 1, q: "She waited ___ 7.00, then went home.", answer: "until"}
+      - {n: 2, q: "He's been here ___ three weeks.", answer: "for"}
+      - {n: 3, q: "I'm getting tired. Can we go home ___?", answer: "soon"}
+      - {n: 4, q: "Can you help me? ~ Yes, I'll be with you ___ a minute.", answer: "in"}
+      - {n: 5, q: "What are you doing ___ the moment?", answer: "at"}
+      - {n: 6, q: "We haven't seen them ___ last summer.", answer: "since"}
+      - {n: 7, q: "I wrote the email ___ I went out.", answer: "before"}
+      - {n: 8, q: "I'm busy tomorrow. Can we go out ___ this week?", answer: "later"}
+    lines:
+      - emma: "Exercise 5. Complete the sentences. Use soon, later, before, at, in, until, for or since. The example is: I had a rest after lunch. Pause the video and try."
+        say: "Exercise five. Complete the sentences. Yooz soon, later, before, at, in, until, for or since. The example is: I had a rest after lunch. Pause the video and try."
+        vi: "Bài 5: điền soon, later, before, at, in, until, for, since."
+      - {tom: "One. She waited until seven o'clock, then went home. Two. He's been here for three weeks. Three. Can we go home soon?", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. I'll be with you in a minute. Five. What are you doing at the moment? Six. We haven't seen them since last summer.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven. I wrote the email before I went out. Eight. I'm busy tomorrow. Can we go out later this week?", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Bài 6: dịch sang tiếng Việt"
+    heading: "Exercise 6 · Translate the words in bold into your own language"
+    heading_vi: "Bài 6 — với bạn là tiếng Việt: tạm dừng video, tự dịch, rồi so với đáp án"
+    items:
+      - {n: 1, q: "diary · appointment  →  ___", answer: "sổ ghi việc · cuộc hẹn"}
+      - {n: 2, q: "last week · this week · next week  →  ___", answer: "tuần trước · tuần này · tuần sau"}
+      - {n: 3, q: "three days ago · in ten days' time  →  ___", answer: "ba ngày trước · mười ngày nữa"}
+      - {n: 4, q: "yesterday · last night  →  ___", answer: "hôm qua · tối qua"}
+      - {n: 5, q: "this evening · tomorrow morning · this weekend  →  ___", answer: "tối nay · sáng mai · cuối tuần này"}
+      - {n: 6, q: "before lunch · after lunch  →  ___", answer: "trước bữa trưa · sau bữa trưa"}
+      - {n: 7, q: "at the moment · in a minute  →  ___", answer: "lúc này · một lát nữa"}
+      - {n: 8, q: "soon · later  →  ___", answer: "sắp, chẳng bao lâu · lát nữa, sau"}
+      - {n: 9, q: "until ten o'clock  →  ___", answer: "cho đến mười giờ"}
+      - {n: 10, q: "for five years · since 2002  →  ___", answer: "(trong) năm năm · từ năm 2002"}
+    lines:
+      - emma: "Exercise 6. Translate the words in bold into your own language. For you, that's Vietnamese. Pause the video and try. Then check with the answers on the screen."
+        say: "Exercise six. Translate the words in bold into your own language. For you, that's Vietnamese. Pause the video and try. Then check with the answers on the screen."
+        vi: "Bài 6: dịch các từ in đậm sang tiếng Việt."
+      - {tom: "One. Diary, appointment. Two. Last week, this week, next week. Three. Three days ago, in ten days' time.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four. Yesterday, last night. Five. This evening, tomorrow morning, this weekend. Six. Before lunch, after lunch.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven. At the moment, in a minute. Eight. Soon, later. Nine. Until ten o'clock. Ten. For five years, since two thousand and two.", say: "Seven. At the moment, in a minute. Eight. Soon, later. Nine. Until ten o'clock. Ten. For five years, since two thousand and two.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write the time phrase"
+    heading_vi: "Thêm ngoài sách — như IELTS Listening: tạm dừng sau mỗi câu, viết cụm thời gian còn thiếu"
+    items:
+      - {n: 1, q: "I saw her ___.", answer: "three weeks ago"}
+      - {n: 2, q: "The shop is open ___.", answer: "until eight o'clock"}
+      - {n: 3, q: "We've lived here ___.", answer: "since 2019"}
+      - {n: 4, q: "I'm seeing the dentist ___.", answer: "in two days' time"}
+      - {n: 5, q: "She's on the phone ___.", answer: "at the moment"}
+      - {n: 6, q: "I've known him ___.", answer: "for ten years"}
+    lines:
+      - {emma: "Now listen, and write the time phrase. Pause the video after each sentence.", vi: "Nghe và viết cụm thời gian; tạm dừng sau mỗi câu."}
+      - {emma: "One. I saw her three weeks ago.", focus: 0}
+      - {emma: "Two. The shop is open until eight o'clock.", focus: 1}
+      - {emma: "Three. We've lived here since twenty nineteen.", say: "Three. We've lived here since twenty nineteen.", focus: 2}
+      - {emma: "Four. I'm seeing the dentist in two days' time.", focus: 3}
+      - {emma: "Five. She's on the phone at the moment.", focus: 4}
+      - {emma: "Six. I've known him for ten years.", focus: 5}
+      - {tom: "Let's check. One: three weeks ago. Two: until eight o'clock. Three: since twenty nineteen.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: in two days' time, with an apostrophe after days. Five: at the moment. Six: for ten years.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Nói 1: for, since, ago"
+    heading: "Time words in conversation · Tom and Emma"
+    heading_vi: "Nói 1 — nghe cách dùng for, since, ago, this weekend, at the moment; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - q: "Tom, how long have you lived in Ho Chi Minh City?"
+        a: "For two years. I've lived here since I started university."
+        ask: emma
+        by: tom
+        phrases: ["For two years.", "since I started…"]
+      - q: "Emma, when did you come to Vietnam?"
+        a: "Three years ago, in August. I've taught at this school since then."
+        ask: tom
+        by: emma
+        phrases: ["Three years ago,", "since then"]
+      - q: "What are you doing this weekend?"
+        a: "On Saturday morning I'm playing basketball, and in the evening I'm going out with Khoa."
+        ask: emma
+        by: tom
+        phrases: ["On Saturday morning I'm…", "in the evening"]
+      - q: "Can you help me with my essay?"
+        a: "Sure, but I'm busy at the moment. Can we look at it later, after lunch?"
+        ask: tom
+        by: emma
+        phrases: ["I'm busy at the moment.", "later, after lunch"]
+      - q: "When is your IELTS test?"
+        a: "In December. I've studied for it every evening since September."
+        ask: emma
+        by: tom
+        phrases: ["In December.", "since September"]
+    lines:
+      - {emma: "Let's use these words in conversation. Tom, how long have you lived in Ho Chi Minh City?", say: "Let's yooz these words in conversation. Tom, how long have you lived in Ho Chee Min City?", focus: 0}
+      - {tom: "For two years. I've lived here since I started university.", say: "For two years. I've lived here since I started university.", reveal: 0, vi: "Hai năm rồi; em sống ở đây từ khi vào đại học."}
+      - {tom: "Emma, when did you come to Vietnam?", focus: 1}
+      - {emma: "Three years ago, in August. I've taught at this school since then.", reveal: 1, vi: "Ba năm trước, vào tháng Tám; từ đó chị dạy ở trường này."}
+      - {emma: "What are you doing this weekend?", focus: 2}
+      - {tom: "On Saturday morning I'm playing basketball, and in the evening I'm going out with Khoa.", say: "On Saturday morning I'm playing basketball, and in the evening I'm going out with Kwah.", reveal: 2, vi: "Sáng thứ Bảy chơi bóng rổ, tối đi chơi với Khoa."}
+      - {tom: "Can you help me with my essay?", focus: 3}
+      - {emma: "Sure, but I'm busy at the moment. Can we look at it later, after lunch?", reveal: 3, vi: "Được, nhưng giờ chị đang bận; lát nữa, sau bữa trưa nhé?"}
+      - {emma: "When is your IELTS test?", say: "When is your eye-elts test?", focus: 4}
+      - {tom: "In December. I've studied for it every evening since September.", reveal: 4, vi: "Tháng Mười hai; từ tháng Chín tối nào em cũng ôn."}
+
+  - kind: practice
+    chapter: "Nói 2: đến lượt bạn"
+    heading: "Your turn · Use the time words"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời bằng ago, for, since, last, next, this, later…"
+    items:
+      - {q: "What did you do last weekend?", hint: "Last weekend I … · On Saturday …"}
+      - {q: "What are you doing this evening?", hint: "This evening I'm … · after dinner …"}
+      - {q: "How long have you studied English?", hint: "For … years. · Since I was … / since 2018."}
+      - {q: "When did you last go to the cinema?", hint: "… days / weeks / months ago."}
+      - {q: "What are you going to do next week?", hint: "Next week I'm … · in a few days' time …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer.", focus: 0, vi: "Đến lượt bạn: tạm dừng video và trả lời."}
+      - {emma: "What did you do last weekend?", focus: 0, pause: 0.5}
+      - {emma: "What are you doing this evening?", focus: 1, pause: 0.5}
+      - {emma: "How long have you studied English?", focus: 2, pause: 0.5}
+      - {emma: "When did you last go to the cinema?", focus: 3, pause: 0.5}
+      - {emma: "What are you going to do next week?", focus: 4, pause: 1.0}
+
+  - kind: blanks
+    chapter: "Ôn tập: lỗi hay gặp"
+    heading: "Review · Common mistakes: correct the sentences"
+    heading_vi: "Lỗi người Việt hay mắc với từ chỉ thời gian — tạm dừng video và sửa"
+    items:
+      - {n: 1, q: "I met him before two days.  →  ___", answer: "I met him two days ago."}
+      - {n: 2, q: "See you in the next week.  →  ___", answer: "See you next week."}
+      - {n: 3, q: "I've lived here since five years.  →  ___", answer: "I've lived here for five years."}
+      - {n: 4, q: "I'm busy in this moment.  →  ___", answer: "I'm busy at the moment."}
+      - {n: 5, q: "We worked by ten o'clock.  →  ___", answer: "We worked until ten o'clock."}
+      - {n: 6, q: "What did you do yesterday night?  →  ___", answer: "What did you do last night?"}
+    lines:
+      - {emma: "Let's review. These sentences have common mistakes. Pause the video and correct them.", vi: "Ôn tập: sửa lỗi."}
+      - {tom: "One. I met him two days ago. Ago comes after the time. Two. See you next week. Not: in the next week.", reveal: [1, 2], focus: 1}
+      - {tom: "Three. I've lived here for five years: five years is a period. Four. I'm busy at the moment.", say: "Three. I've lived here for five years: five years is a period. Four. I'm busy at the moment.", reveal: [3, 4], focus: 3}
+      - {tom: "Five. We worked until ten o'clock. Six. What did you do last night?", reveal: [5, 6], focus: 5}
+
+  - kind: letter
+    chapter: "Luyện nói chung: Part 2"
+    heading: "IELTS Part 2 · Describe a plan you have for the near future"
+    heading_vi: "Thẻ đề Part 2: what the plan is · when you will do it · who you will do it with · why it is important — bài mẫu của Tom"
+    roles: {emma: examiner, tom: candidate}
+    items:
+      - text: "I'd like to talk about my plans for the next few months. My IELTS test is in December, so at the moment I'm studying every evening."
+        say: "I'd like to talk about my plans for the next few months. My eye-elts test is in December, so at the moment I'm studying every evening."
+        note: "what the plan is"
+      - text: "After the test, I'm going to have a rest for a few days! Then at Tet, I'm going home to Da Lat for a week. I haven't seen my family since the summer."
+        say: "After the test, I'm going to have a rest for a few days! Then at Tet, I'm going home to Dah Lot for a week. I haven't seen my family since the summer."
+        note: "when you will do it"
+      - text: "Next year, if I get 5.5, I'm going to study in Australia for a semester, with two students from my class."
+        say: "Next year, if I get five point five, I'm going to study in Australia for a semester, with two students from my class."
+        note: "who you will do it with"
+      - text: "It's important because it's a big chance for me. I'm a bit nervous, but I can't wait!"
+        note: "why it is important"
+    lines:
+      - {emma: "Now, general speaking practice, like part two of the IELTS speaking test. Describe a plan you have for the near future. Tom, can you start speaking now, please?", say: "Now, general speaking practice, like part two of the eye-elts speaking test. Describe a plan you have for the near future. Tom, can you start speaking now, please?", vi: "Part 2: kể về một dự định sắp tới."}
+      - {read: tom, focus: 0}
+      - {read: tom, focus: 1}
+      - {read: tom, focus: 2}
+      - {read: tom, focus: 3}
+
+  - kind: letter
+    heading: "Part 2 · Emma's talk"
+    heading_vi: "Cùng thẻ đề — Emma kể chuyến về Anh dịp Giáng sinh, Tom làm giám khảo: on the twentieth of December, until, for a whole year, soon after"
+    roles: {tom: examiner, emma: candidate}
+    items:
+      - text: "I'd like to talk about my trip home at Christmas. I'm flying to London on the twentieth of December, and I'm staying in England until the second of January."
+        note: "what the plan is · when"
+      - text: "My brother Jack is meeting me at the airport. I haven't seen my family for a whole year, so I'm really excited."
+        note: "who you will do it with"
+      - text: "On Christmas Day, my mum always cooks a big lunch, and in the evening we play games."
+        note: "what you will do"
+      - text: "I'm coming back to Ho Chi Minh City soon after New Year, because my classes start again on the fifth of January."
+        say: "I'm coming back to Ho Chee Min City soon after New Year, because my classes start again on the fifth of January."
+        note: "why it is important"
+    lines:
+      - {tom: "Thank you. Now it's my turn to be the examiner. Emma, please describe a plan you have for the near future.", focus: 0}
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói chung: đến lượt bạn (Part 2)"
+    heading: "Your turn · Part 2: a plan you have for the near future"
+    heading_vi: "Tạm dừng video: 1 phút ghi ý theo bốn ý trên thẻ, rồi nói 1–2 phút, dùng từ chỉ thời gian của unit"
+    items:
+      - {q: "What is the plan?", hint: "I'd like to talk about … · At the moment I'm …"}
+      - {q: "When will you do it?", hint: "next month · in two weeks' time · after the exam · until …"}
+      - {q: "Who will you do it with?", hint: "with my family / friends · I haven't seen them for / since …"}
+      - {q: "Why is it important?", hint: "It's important because … · I can't wait!"}
+    lines:
+      - {emma: "Now it's your turn. Describe a plan you have for the near future. Pause the video, make notes for one minute, then talk for one to two minutes.", vi: "Đến lượt bạn: tạm dừng, ghi ý một phút, rồi nói."}
+      - {emma: "What is the plan?", focus: 0, pause: 0.5}
+      - {emma: "When will you do it?", focus: 1, pause: 0.5}
+      - {emma: "Who will you do it with?", focus: 2, pause: 0.5}
+      - {emma: "Why is it important?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ — rồi che trang 181–182, tự nói lại mỗi cặp từ"
+    items:
+      - {en: "past: last week · three days ago · yesterday · last night", vi: "quá khứ — không nói the last week, yesterday night"}
+      - {en: "future: this evening · tomorrow morning · next week · in ten days' time", vi: "tương lai — không nói the next week"}
+      - {en: "before / after · at the moment / in a minute · soon / later · until", vi: "các cặp dễ nhầm"}
+      - {en: "for + a period: for five years · since + a point: since 2002", vi: "for / since (thường với thì hiện tại hoàn thành)"}
+      - {en: "Next: Unit 76 · Prepositions of place and movement", vi: "Tiếp theo: Unit 76 · Giới từ chỉ nơi chốn và chuyển động"}
+    lines:
+      - {emma: "Let's review. The past: last week, three days ago, yesterday, last night.", focus: 0}
+      - {tom: "The future: this evening, tomorrow morning, next week, in ten days' time.", focus: 1}
+      - {emma: "Pairs we often confuse: before and after, at the moment and in a minute, soon and later. And until.", focus: 2}
+      - {tom: "For with a period of time: for five years. Since with a point in time: since two thousand and two.", say: "For with a period of time: for five years. Since with a point in time: since two thousand and two.", focus: 3}
+      - {emma: "Next time, Unit 76: prepositions of place and movement. See you then!", say: "Next time, Unit seventy-six: prepositions of place and movement. See you then!", focus: 4}
