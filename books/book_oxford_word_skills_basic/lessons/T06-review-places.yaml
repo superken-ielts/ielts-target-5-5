@@ -1,0 +1,397 @@
+# Video Oxford Word Skills Basic · Review: Places (Unit 34–41) — sách in tr. 105–108, Answer key to review units tr. 229–230.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên bốn
+# trang — Unit 34 điền câu về đất nước (10); Unit 35 từ trái nghĩa (8) và hai đoạn văn Granada, New York (12); Unit 36 hai ô
+# chữ (cột A: 8 từ, cột O: 6 từ); Unit 37 tên cửa hàng (9) và ô chữ BOOKSHOP (10 từ, ô xám ra supermarket); Unit 38 định nghĩa
+# phòng (8) và ghép 1–8 với a–i; Unit 39 đồ trong bếp (8) và việc nhà (5); Unit 40 chia 12 từ thành hai nhóm (khung chữ trong
+# sách, khung đỏ nhiều đoạn) và What do you use when you …? (5); Unit 41 mười điểm khác nhau giữa hai tranh phòng khách.
+# Đáp án theo Answer key. Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến lượt bạn) và tổng kết.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom sinh ở Hà Nội, lớn lên ở Đà Lạt; căn hộ ở TP. HCM tầng ba,
+# không thang máy, ba phòng ngủ nhỏ. Emma thích chợ hơn siêu thị; phòng khách có sô-pha, bàn nước, giá sách, bản đồ Việt Nam,
+# không đủ chỗ cho ghế bành.
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T06-review-places.yaml
+id: T06-review-places
+activity: T6-review
+title: "Review · Places"
+subtitle: "Units 34–41 · pages 105–108"
+title_vi: "Ôn tập module Places (Unit 34–41): đất nước, thành phố, nông thôn, cửa hàng, nhà, bếp, phòng ngủ và phòng tắm, phòng khách — đủ bài tr. 105–108"
+tag: "PLACES · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Places module: Units 34 to 41, on pages 105 to 108. There's a lot to check, so let's start.", say: "Welcome to the review of the Places module: Units thirty-four to forty-one, on pages one hundred and five to one hundred and eight. There's a lot to check, so let's start.", vi: "Ôn tập module Places: Unit 34–41, tr. 105–108."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 34: đất nước"
+    heading: "Unit 34 · Complete the sentences. (1–5)"
+    heading_vi: "tr. 105 — Ví dụ: Moscow is in the west of Russia. (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "Milan is in the ___ of Italy.", answer: "north"}
+      - {n: 2, q: "Bangkok is in the ___ of Thailand.", answer: "south"}
+      - {n: 3, q: "San Francisco is on the west … and New York is on the east … of the USA.  →  ___", answer: "coast; coast"}
+      - {n: 4, q: "China is an ___ (very big) country.", answer: "enormous"}
+      - {n: 5, q: "Geneva is near the ___ between Switzerland and France.", answer: "border"}
+    lines:
+      - {emma: "Unit 34. Complete the sentences. The example: Moscow is in the west of Russia. Pause the video and try.", say: "Unit thirty-four. Complete the sentences. The example: Moscow is in the west of Russia. Pause the video and try.", vi: "Unit 34: điền từ về vị trí và địa lý."}
+      - {tom: "One: north. Milan is in the north of Italy. Two: south. Bangkok is in the south of Thailand.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: coast, and coast. San Francisco is on the west coast, and New York is on the east coast of the USA.", reveal: [3], focus: 2}
+      - {tom: "Four: enormous. China is an enormous country. Five: border. Geneva is near the border between Switzerland and France.", reveal: [4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 34: đất nước"
+    heading: "Unit 34 · Complete the sentences. (6–10)"
+    heading_vi: "tr. 105 — the capital of …, the longest river, the highest mountain, famous for …"
+    items:
+      - {n: 6, q: "Paris is the ___ of France.", answer: "capital"}
+      - {n: 7, q: "The Nile is the longest ___ in the world.", answer: "river"}
+      - {n: 8, q: "Fujiyama is the highest ___ in Japan.", answer: "mountain"}
+      - {n: 9, q: "Bondi is a long ___ in Australia.", answer: "beach"}
+      - {n: 10, q: "Brazil is ___ for Samba, football, and Carnival.", answer: "famous"}
+    lines:
+      - {emma: "Now sentences six to ten. Pause the video and try.", vi: "Câu 6–10."}
+      - {tom: "Six: capital. Paris is the capital of France. Seven: river. The Nile is the longest river in the world.", reveal: [6, 7], focus: 1}
+      - {tom: "Eight: mountain. Fujiyama is the highest mountain in Japan. Nine: beach. Bondi is a long beach in Australia. Ten: famous. Brazil is famous for samba, football and Carnival.", say: "Eight: mountain. Foo-jee-yah-mah is the highest mountain in Japan. Nine: beach. Bon-dye is a long beach in Australia. Ten: famous. Brazil is famous for samba, football and Carnival.", reveal: [8, 9, 10], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 35: thành phố"
+    heading: "Unit 35 · 1 Write the opposite."
+    heading_vi: "tr. 105 — Ví dụ: north → south (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "an old city  →  ___", answer: "a modern city"}
+      - {n: 2, q: "under a million  →  ___", answer: "over a million"}
+      - {n: 3, q: "south-west  →  ___", answer: "north-east"}
+      - {n: 4, q: "safe  →  ___", answer: "dangerous"}
+      - {n: 5, q: "there's lots to do  →  ___", answer: "there's nothing to do"}
+      - {n: 6, q: "a busy street  →  ___", answer: "a quiet street"}
+      - {n: 7, q: "polluted  →  ___", answer: "clean"}
+      - {n: 8, q: "opinion  →  ___", answer: "fact"}
+    lines:
+      - {emma: "Unit 35, exercise 1. Write the opposite. The example: north, south. Pause the video and try.", say: "Unit thirty-five, exercise one. Write the opposite. The example: north, south. Pause the video and try.", vi: "Unit 35 bài 1: viết từ trái nghĩa."}
+      - {tom: "One: an old city, a modern city. Two: under a million, over a million. Three: south-west, north-east.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: safe, dangerous. Five: there's lots to do, there's nothing to do. Six: a busy street, a quiet street.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: polluted, clean. Eight: opinion, fact.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 35: thành phố"
+    heading: "Unit 35 · 2 Complete the texts. (A: Granada)"
+    heading_vi: "tr. 105 — Ví dụ: Granada is quite a large town … (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "Granada is quite a large town about 350 km south (1) ___ Madrid.", answer: "of"}
+      - {n: 2, q: "It has a (2) ___ of about 300,000 people.", answer: "population"}
+      - {n: 3, q: "It's an old town with lots of (3) ___ buildings,", answer: "historic"}
+      - {n: 4, q: "and a famous (4) ___ called The Alhambra.", answer: "palace"}
+      - {n: 5, q: "It's a very popular (5) ___ with tourists.", answer: "place"}
+    lines:
+      - {emma: "Exercise 2. Complete the texts. Text A is about Granada, in Spain. The example: Granada is quite a large town. Pause the video and try.", say: "Exercise two. Complete the texts. Text A is about Gra-nah-da, in Spain. The example: Gra-nah-da is quite a large town. Pause the video and try.", vi: "Bài 2: đoạn A về Granada (Tây Ban Nha)."}
+      - {tom: "One: of. About three hundred and fifty kilometres south of Madrid. Two: population. It has a population of about 300,000 people.", say: "One: of. About three hundred and fifty kilometres south of Madrid. Two: population. It has a population of about three hundred thousand people.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: historic. An old town with lots of historic buildings. Four: palace. A famous palace called the Alhambra. Five: place. It's a very popular place with tourists.", say: "Three: historic. An old town with lots of historic buildings. Four: palace. A famous palace called the Al-ham-bra. Five: place. It's a very popular place with tourists.", reveal: [3, 4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 35: thành phố"
+    heading: "Unit 35 · 2 Complete the texts. (B: New York)"
+    heading_vi: "tr. 105 — the Statue of Liberty, Times Square, Central Park; cosmopolitan = có người của nhiều nước"
+    items:
+      - {n: 6, q: "New York is a big (6) ___,", answer: "city"}
+      - {n: 7, q: "which is (7) ___ the Atlantic coast.", answer: "on"}
+      - {n: 8, q: "It's (8) ___ for a number of things:", answer: "famous"}
+      - {n: 9, q: "the (9) ___ of Liberty,", answer: "Statue"}
+      - {n: 10, q: "Times (10) ___,", answer: "Square"}
+      - {n: 11, q: "and Central (11) ___.", answer: "Park"}
+      - {n: 12, q: "It is a (12) ___ city, with people of many nationalities.", answer: "cosmopolitan"}
+    lines:
+      - {emma: "Now text B, about New York. Pause the video and try.", vi: "Đoạn B về New York."}
+      - {tom: "Six: city. New York is a big city. Seven: on. It's on the Atlantic coast. Eight: famous. It's famous for a number of things.", reveal: [6, 7, 8], focus: 2}
+      - {tom: "Nine: Statue. The Statue of Liberty. Ten: Square. Times Square.", reveal: [9, 10], focus: 4}
+      - {tom: "Eleven: Park. Central Park. Twelve: cosmopolitan. A cosmopolitan city, with people of many nationalities.", reveal: [11, 12], focus: 6}
+
+  - kind: figure
+    chapter: "Unit 36: nông thôn"
+    heading: "Unit 36 · 1 Complete the crossword."
+    heading_vi: "tr. 105 — mỗi từ có chữ A ở cột giữa; ví dụ: Part of a town, country or the world. → area (Answer key tr. 229)"
+    image: {pdf: "course-book", page: 106, clip: [316, 494, 470, 686]}
+    items:
+      - {box: [344.8, 522.7, 460.9, 539.5], label: "1 · valley"}
+      - {box: [325.0, 542.5, 460.9, 559.3], label: "2 · healthy"}
+      - {box: [325.0, 562.3, 401.3, 579.3], label: "3 · boat"}
+      - {box: [344.8, 582.3, 460.9, 599.1], label: "4 · farmer"}
+      - {box: [325.0, 602.1, 421.3, 618.9], label: "5 · grass"}
+      - {box: [344.8, 621.9, 421.3, 638.9], label: "6 · path"}
+      - {box: [344.8, 641.9, 421.3, 658.8], label: "7 · lake"}
+      - {box: [364.6, 661.8, 460.9, 678.6], label: "8 · alone"}
+    lines:
+      - {emma: "Unit 36, exercise 1. Complete the crossword. Every word has the letter A in it. The example: part of a town, country or the world, area. Pause the video and try.", say: "Unit thirty-six, exercise one. Complete the crossword. Every word has the letter A in it. The example: part of a town, country or the world, area. Pause the video and try.", vi: "Unit 36 bài 1: ô chữ — mỗi từ có chữ A ở cột giữa."}
+      - {tom: "One: you see this between two hills. A valley.", focus: 0}
+      - {tom: "Two: healthy food is good for you.", focus: 1}
+      - {tom: "Three: you go on this on a river. A boat.", focus: 2}
+      - {tom: "Four: a person who grows crops to sell. A farmer.", focus: 3}
+      - {tom: "Five: horses eat this. Grass.", focus: 4}
+      - {tom: "Six: a place where you walk between fields. A path.", focus: 5}
+      - {tom: "Seven: a large area of water with land around it. A lake.", focus: 6}
+      - {tom: "Eight: not with other people. Alone.", focus: 7}
+
+  - kind: figure
+    chapter: "Unit 36: nông thôn"
+    heading: "Unit 36 · 2 Complete the crossword."
+    heading_vi: "tr. 106 — mỗi từ có chữ O ở cột giữa; ví dụ: A place with a lot of trees. → wood (Answer key tr. 229)"
+    image: {pdf: "course-book", page: 107, clip: [240, 20, 492, 170]}
+    items:
+      - {box: [267.6, 47.4, 363.8, 64.2], label: "1 · horse"}
+      - {box: [247.6, 67.2, 324.0, 84.0], label: "2 · grow"}
+      - {box: [247.6, 87.0, 343.8, 103.8], label: "3 · crops"}
+      - {box: [267.6, 106.8, 383.7, 123.7], label: "4 · lonely"}
+      - {box: [287.4, 126.7, 343.8, 143.9], label: "5 · own"}
+      - {box: [267.6, 146.9, 484.0, 163.7], label: "6 · countryside"}
+    lines:
+      - {emma: "Exercise 2. Another crossword. This time every word has the letter O in it. The example: a place with a lot of trees, wood. Pause the video and try.", say: "Exercise two. Another crossword. This time every word has the letter O in it. The example: a place with a lot of trees, wood. Pause the video and try.", vi: "Bài 2: ô chữ — mỗi từ có chữ O ở cột giữa. Nhớ: alone (một mình) ≠ lonely (cô đơn)."}
+      - {tom: "One: an animal you can ride. A horse.", focus: 0}
+      - {tom: "Two: farmers grow potatoes, rice, etc.", focus: 1}
+      - {tom: "Three: plants that farmers look after and then sell for food. Crops.", focus: 2}
+      - {tom: "Four: unhappy because you are not with other people. Lonely.", focus: 3}
+      - {tom: "Five: if you own something, it is yours.", focus: 4}
+      - {tom: "Six: a place with fields, farms, woods, etc. outside towns and cities. The countryside.", say: "Six: a place with fields, farms, woods, and so on, outside towns and cities. The countryside.", focus: 5}
+      - {emma: "Remember: alone means not with other people, but lonely means unhappy because you are alone.", focus: 3, vi: "alone = một mình (không buồn); lonely = cô đơn, buồn vì một mình."}
+
+  - kind: blanks
+    chapter: "Unit 37: cửa hàng"
+    heading: "Unit 37 · 1 Complete the words."
+    heading_vi: "tr. 106 — Ví dụ: A shop where you get sandwiches, coffee, bread, etc. is a deli. (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "A place with shops which is indoors is a s… c… .  →  ___", answer: "shopping centre"}
+      - {n: 2, q: "A shop where you buy newspapers, chocolates, etc. is a n… .  →  ___", answer: "newsagent's"}
+      - {n: 3, q: "A shop where you get medicine, shampoo, etc. is a c… .  →  ___", answer: "chemist's"}
+      - {n: 4, q: "A large shop which sells food, things for cleaning, etc. is a h… or a s… .  →  ___", answer: "hypermarket, supermarket"}
+      - {n: 5, q: "A shop where you get bread and cakes is a b… .  →  ___", answer: "baker's"}
+      - {n: 6, q: "A place where you buy books is a b… .  →  ___", answer: "bookshop"}
+      - {n: 7, q: "A shop where you buy meat is a b… .  →  ___", answer: "butcher's"}
+      - {n: 8, q: "A large shop where you can buy almost anything: clothes, beds, etc. is a d… s… .  →  ___", answer: "department store"}
+      - {n: 9, q: "A place where you can buy CDs, DVDs, etc. is a m… s… .  →  ___", answer: "music shop"}
+    lines:
+      - {emma: "Unit 37, exercise 1. Complete the words. The first letter is there to help you. The example: a shop where you get sandwiches, coffee and bread is a deli. Pause the video and try.", say: "Unit thirty-seven, exercise one. Complete the words. The first letter is there to help you. The example: a shop where you get sandwiches, coffee and bread is a deli. Pause the video and try.", vi: "Unit 37 bài 1: hoàn thành tên nơi mua sắm (có chữ cái đầu)."}
+      - {tom: "One: shopping centre. Two: newsagent's. Three: chemist's.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: a hypermarket, or a supermarket. Five: baker's. Six: bookshop.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: butcher's. Eight: department store. Nine: music shop.", reveal: [7, 8, 9], focus: 8}
+
+  - kind: figure
+    chapter: "Unit 37: cửa hàng"
+    heading: "Unit 37 · 2 Complete the crossword. The letters in the grey squares make a different word."
+    heading_vi: "tr. 106 — ví dụ: where you buy books → bookshop; cột xám đọc từ trên xuống (Answer key tr. 229)"
+    image: {pdf: "course-book", page: 107, clip: [218, 446, 490, 678]}
+    items:
+      - {box: [346.1, 475.9, 442.4, 492.9], label: "1 · queue"}
+      - {box: [306.1, 495.9, 462.2, 512.5], label: "2 · shopping"}
+      - {box: [286.1, 515.5, 482.0, 532.5], label: "3 · convenient"}
+      - {box: [346.1, 535.5, 462.2, 552.3], label: "4 · prefer"}
+      - {box: [365.9, 555.3, 482.0, 572.3], label: "5 · market"}
+      - {box: [325.9, 575.3, 442.4, 592.1], label: "6 · stalls"}
+      - {box: [266.1, 595.1, 402.5, 611.9], label: "7 · indoors"}
+      - {box: [306.1, 614.9, 422.6, 631.9], label: "8 · basket"}
+      - {box: [346.1, 634.9, 402.5, 651.5], label: "9 · get"}
+      - {box: [226.5, 654.5, 382.7, 671.3], label: "10 · checkout"}
+      - {box: [365.9, 456.1, 382.7, 671.3], label: "supermarket"}
+    lines:
+      - {emma: "Exercise 2. Complete the crossword. The letters in the grey squares make a different word. What is it? The example: where you buy books, bookshop. Pause the video and try.", say: "Exercise two. Complete the crossword. The letters in the grey squares make a different word. What is it? The example: where you buy books, bookshop. Pause the video and try.", vi: "Bài 2: ô chữ; các ô xám ghép thành một từ khác."}
+      - {tom: "One: wait in a line of people. Queue: Q, U, E, U, E.", say: "One: wait in a line of people. Queue: Q. U. E. U. E.", focus: 0}
+      - {tom: "Two: buy the things you need. Do the shopping.", focus: 1}
+      - {tom: "Three: easy and quick to use. Convenient.", focus: 2}
+      - {tom: "Four: like something more than another thing. Prefer.", focus: 3}
+      - {tom: "Five: a shopping place outdoors where different people sell you food, books, etc. A market.", say: "Five: a shopping place outdoors where different people sell you food, books, and so on. A market.", focus: 4}
+      - {tom: "Six: you find these in a market. Stalls.", focus: 5}
+      - {tom: "Seven: the opposite of outdoors. Indoors.", focus: 6}
+      - {tom: "Eight: in a supermarket, you put things in a trolley or a basket.", focus: 7}
+      - {tom: "Nine: buy. Get.", focus: 8}
+      - {tom: "Ten: where you pay for things in a big shop. The checkout.", focus: 9}
+      - {emma: "And the grey squares make the word supermarket: S, U, P, E, R, M, A, R, K, E, T.", say: "And the grey squares make the word supermarket: S. U. P. E. R. M. A. R. K. E. T.", focus: 10}
+
+  - kind: blanks
+    chapter: "Unit 38: nhà của tôi"
+    heading: "Unit 38 · 1 Here are some definitions. What are the words?"
+    heading_vi: "tr. 107 — Ví dụ: The room where you talk and watch TV. → living room (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "The room where you wash and have a shower.  →  ___", answer: "bathroom"}
+      - {n: 2, q: "The room where you cook food.  →  ___", answer: "kitchen"}
+      - {n: 3, q: "The room where you sleep.  →  ___", answer: "bedroom"}
+      - {n: 4, q: "The room where you do work / homework.  →  ___", answer: "study"}
+      - {n: 5, q: "The place where you put the car.  →  ___", answer: "garage"}
+      - {n: 6, q: "The thing that takes you from one floor to another floor.  →  ___", answer: "lift"}
+      - {n: 7, q: "The place outside your house where there are trees and flowers.  →  ___", answer: "garden"}
+      - {n: 8, q: "The place where you live (a flat or a house).  →  ___", answer: "home"}
+    lines:
+      - {emma: "Unit 38, exercise 1. Here are some definitions. What are the words? The example: the room where you talk and watch TV is the living room. Pause the video and try.", say: "Unit thirty-eight, exercise one. Here are some definitions. What are the words? The example: the room where you talk and watch T. V. is the living room. Pause the video and try.", vi: "Unit 38 bài 1: đọc định nghĩa, viết từ."}
+      - {tom: "One: bathroom. Two: kitchen. Three: bedroom. Four: study.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five: garage. Six: lift. Seven: garden. Eight: home.", reveal: [5, 6, 7, 8], focus: 7}
+      - {tom: "In British English it's a lift. In American English, people say elevator.", focus: 5, vi: "lift (Anh) = elevator (Mỹ): thang máy."}
+
+  - kind: blanks
+    chapter: "Unit 38: nhà của tôi"
+    heading: "Unit 38 · 2 Match 1–8 with a–i."
+    heading_vi: "tr. 107 — a floor · b views · c of flats · d village · e centre · f door · g house · h for two cars · i room; ví dụ: quiet → d"
+    items:
+      - {n: 1, q: "front  →  ___", answer: "f · front door"}
+      - {n: 2, q: "lovely  →  ___", answer: "b · lovely views"}
+      - {n: 3, q: "ground  →  ___", answer: "a · ground floor"}
+      - {n: 4, q: "modern  →  ___", answer: "g · modern house"}
+      - {n: 5, q: "dining  →  ___", answer: "i · dining room"}
+      - {n: 6, q: "parking  →  ___", answer: "h · parking for two cars"}
+      - {n: 7, q: "block  →  ___", answer: "c · block of flats"}
+      - {n: 8, q: "town  →  ___", answer: "e · town centre"}
+    lines:
+      - {emma: "Exercise 2. Match one to eight with a to i. The example: quiet village, that's d. Pause the video and try.", say: "Exercise two. Match one to eight with a to i. The example: quiet village, that's d. Pause the video and try.", vi: "Bài 2: ghép 1–8 với a–i (các chữ a–i ở dòng trên)."}
+      - {tom: "One: f, front door. Two: b, lovely views.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: a, ground floor. Four: g, modern house.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: i, dining room. Six: h, parking for two cars.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: c, block of flats. Eight: e, town centre.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 39: nhà bếp"
+    heading: "Unit 39 · 1 Write your answers."
+    heading_vi: "tr. 107 — Ví dụ: You boil vegetables in this. → saucepan (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "You wash plates and cups in this.  →  ___", answer: "dishwasher, sink"}
+      - {n: 2, q: "You wash clothes in this.  →  ___", answer: "washing machine"}
+      - {n: 3, q: "You put rubbish in this.  →  ___", answer: "bin"}
+      - {n: 4, q: "You cook food very quickly in this.  →  ___", answer: "microwave"}
+      - {n: 5, q: "You put clean plates, cups, and saucers here.  →  ___", answer: "cupboard"}
+      - {n: 6, q: "You keep milk and cold drinks in this.  →  ___", answer: "fridge"}
+      - {n: 7, q: "You put ice cream in this.  →  ___", answer: "freezer"}
+      - {n: 8, q: "You cook meat slowly in this.  →  ___", answer: "oven"}
+    lines:
+      - {emma: "Unit 39, exercise 1. Write your answers. The example: you boil vegetables in this, a saucepan. Pause the video and try.", say: "Unit thirty-nine, exercise one. Write your answers. The example: you boil vegetables in this, a saucepan. Pause the video and try.", vi: "Unit 39 bài 1: đồ dùng trong bếp."}
+      - {tom: "One: a dishwasher, or a sink. Two: a washing machine.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: a bin. Four: a microwave.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: a cupboard. Six: a fridge.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: a freezer. Eight: an oven.", reveal: [7, 8], focus: 7}
+      - {emma: "Be careful with cupboard: we don't say the p. It sounds like cubbard.", say: "Be careful with cupboard: we don't say the P. It sounds like cubberd.", focus: 4, vi: "cupboard đọc /ˈkʌbəd/ — không đọc âm p."}
+
+  - kind: blanks
+    chapter: "Unit 39: nhà bếp"
+    heading: "Unit 39 · 2 Complete the sentences."
+    heading_vi: "tr. 107 — Ví dụ: Do the shopping on the way home. (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "Come home and ___ the shopping in the cupboards or the fridge.", answer: "put"}
+      - {n: 2, q: "… the dirty washing in the machine, and … it on.  →  ___", answer: "Put, turn"}
+      - {n: 3, q: "Forty minutes later, … the machine off and take the washing … .  →  ___", answer: "turn, out"}
+      - {n: 4, q: "… the washing-up and … the bin.  →  ___", answer: "Do, empty"}
+      - {n: 5, q: "Finally, ___ lunch.", answer: "cook"}
+    lines:
+      - {emma: "Exercise 2. Complete the sentences. The example: do the shopping on the way home. Pause the video and try.", say: "Exercise two. Complete the sentences. The example: do the shopping on the way home. Pause the video and try.", vi: "Bài 2: việc nhà — put, turn on / off, take out, do the washing-up, empty the bin."}
+      - {tom: "One: put. Come home and put the shopping in the cupboards or the fridge. Two: put, and turn. Put the dirty washing in the machine, and turn it on.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: turn, and out. Forty minutes later, turn the machine off and take the washing out.", reveal: [3], focus: 2}
+      - {tom: "Four: do, and empty. Do the washing-up and empty the bin. Five: cook. Finally, cook lunch.", reveal: [4, 5], focus: 4}
+
+  - kind: figure
+    chapter: "Unit 40: phòng ngủ và phòng tắm"
+    heading: "Unit 40 · 1 Put these words in two groups, and give a name to each group."
+    heading_vi: "tr. 108 — 12 từ trong khung: mỗi nhóm 6 từ (Answer key tr. 229)"
+    image: {pdf: "course-book", page: 109, clip: [38, 66, 388, 196]}
+    items:
+      - {box: [[51, 81, 99, 95], [197.5, 81, 235, 95], [248.5, 81, 279, 95], [291, 81, 368, 95], [165.5, 95.5, 216.5, 109.5], [229, 95.5, 256, 109.5]], label: "1 · Bedroom"}
+      - {box: [[112, 81, 143, 95], [155, 81, 185.5, 95], [51, 95.5, 89.5, 109.5], [101.5, 95.5, 154, 109.5], [269, 95.5, 295.5, 109.5], [308.5, 95.5, 337.5, 109.5]], label: "2 · Bathroom"}
+    lines:
+      - {emma: "Unit 40, exercise 1. Put these words in two groups, and give a name to each group. Pause the video and try.", say: "Unit forty, exercise one. Put these words in two groups, and give a name to each group. Pause the video and try.", vi: "Unit 40 bài 1: chia 12 từ thành hai nhóm và đặt tên nhóm."}
+      - {tom: "Group one is the bedroom: wardrobe, blanket, sheet, chest of drawers, single bed, and desk.", focus: 0}
+      - {tom: "Group two is the bathroom: towel, toilet, shower, washbasin, bath, and bidet.", say: "Group two is the bathroom: towel, toilet, shower, washbasin, bath, and bee-day.", focus: 1}
+
+  - kind: blanks
+    chapter: "Unit 40: phòng ngủ và phòng tắm"
+    heading: "Unit 40 · 2 Complete the questions, then answer them."
+    heading_vi: "tr. 108 — Ví dụ: What do you use when you wash your hair? → shampoo (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "What do you use when you ___ make-up?", answer: "put on → make-up / take off → tissues"}
+      - {n: 2, q: "What do you use when you ___ a shave?", answer: "have → a razor / an electric razor"}
+      - {n: 3, q: "What do you use when you ___ your teeth?", answer: "clean → a toothbrush and toothpaste"}
+      - {n: 4, q: "What do you use when you ___ your hair?", answer: "do / brush → a brush / a comb"}
+      - {n: 5, q: "What do you use when you ___ a wash?", answer: "have → soap"}
+    lines:
+      - {emma: "Exercise 2. Complete the questions, then answer them. The example: what do you use when you wash your hair? Shampoo. Pause the video and try.", say: "Exercise two. Complete the questions, then answer them. The example: what do you yooz when you wash your hair? Shampoo. Pause the video and try.", vi: "Bài 2: điền động từ (have a shave, clean your teeth…) rồi trả lời."}
+      - {tom: "One: put on, or take off. When you put on make-up, you use make-up. When you take it off, you use tissues.", reveal: [1], focus: 0}
+      - {tom: "Two: have. When you have a shave, you use a razor, or an electric razor. Three: clean. When you clean your teeth, you use a toothbrush and toothpaste.", reveal: [2, 3], focus: 2}
+      - {tom: "Four: do, or brush. When you do your hair, you use a brush, or a comb. Five: have. When you have a wash, you use soap.", reveal: [4, 5], focus: 4}
+
+  - kind: figure
+    chapter: "Unit 41: phòng khách"
+    heading: "Unit 41 · Look at the two pictures. Write down ten more differences."
+    heading_vi: "tr. 108 — Ví dụ: Picture 1 has got a sofa, but picture 2 hasn't. (Answer key tr. 230)"
+    image: {pdf: "course-book", page: 109, clip: [26, 374, 488, 575]}
+    items:
+      - {box: [117, 505, 186, 572.5], label: "a sofa"}
+      - {box: [60, 485, 100, 512], label: "1 · cushions"}
+      - {box: [[40, 480, 102, 558], [279, 480, 337, 543], [348, 505, 420, 572.5]], label: "2 · armchairs"}
+      - {box: [28.5, 482, 45, 522], label: "3 · a radiator"}
+      - {box: [[165, 450, 200, 511], [401, 451, 421, 511]], label: "4 · lamps"}
+      - {box: [199, 399, 236, 475], label: "5 · a picture"}
+      - {box: [178, 520, 228, 563], label: "6 · a rug"}
+      - {box: [419, 482, 468, 549], label: "7 · a fireplace"}
+      - {box: [263.5, 540, 349, 572.5], label: "8 · a carpet"}
+      - {box: [351, 378, 380, 403], label: "9 · a light"}
+      - {box: [341, 500, 392, 528], label: "10 · a coffee table"}
+    lines:
+      - {emma: "Unit 41. Look at the two pictures, and write down ten more differences. Use has got, and hasn't. Pause the video and try.", say: "Unit forty-one. Look at the two pictures, and write down ten more differences. Yooz has got, and hasn't. Pause the video and try.", vi: "Unit 41: mười điểm khác nhau — Picture 1 has got …, but picture 2 hasn't."}
+      - {emma: "The example: picture one has got a sofa, but picture two hasn't.", focus: 0}
+      - {tom: "One: picture one has got cushions, but picture two hasn't.", focus: 1}
+      - {tom: "Two: picture one has got one armchair, but picture two has got two.", focus: 2}
+      - {tom: "Three: picture one has got a radiator, but picture two hasn't.", focus: 3}
+      - {tom: "Four: picture one has got two lamps, but picture two has got one.", focus: 4}
+      - {tom: "Five: picture one has got a picture on the wall, but picture two hasn't.", focus: 5}
+      - {tom: "Six: picture one has got a rug on the floor, but picture two hasn't.", focus: 6}
+      - {tom: "Seven: picture two has got a fireplace, but picture one hasn't.", focus: 7}
+      - {tom: "Eight: picture two has got a carpet, but picture one hasn't.", focus: 8}
+      - {tom: "Nine: picture two has got a light, but picture one hasn't.", focus: 9}
+      - {tom: "Ten: picture two has got a coffee table, but picture one hasn't.", focus: 10}
+      - {emma: "A rug is small, and it covers part of the floor. A carpet usually covers all of the floor.", focus: 6, vi: "rug = thảm nhỏ, trải một phần sàn; carpet = thảm trải kín sàn."}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Places"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, where did you grow up?", a: "I was born in Hanoi, but I grew up in Da Lat. It's a cool city in the mountains, and it's famous for its flowers.", ask: "emma", by: "tom", phrases: ["I grew up in …", "It's famous for …"]}
+      - {q: "Emma, do you prefer supermarkets or markets?", a: "Supermarkets are convenient, but I prefer markets. The people at the stalls are friendly, and I can practise my Vietnamese.", ask: "tom", by: "emma", phrases: ["… are convenient, but I prefer …", "the stalls"]}
+      - {q: "What's your flat like, Tom?", a: "It's on the third floor, and there isn't a lift. There are three small bedrooms, a small kitchen, a bathroom and a tiny living room.", ask: "emma", by: "tom", phrases: ["It's on the … floor.", "There are three …"]}
+      - {q: "Emma, what's your living room like?", a: "It's got a sofa, a coffee table and a bookcase, and there's a map of Vietnam on the wall. But there isn't space for an armchair!", ask: "tom", by: "emma", phrases: ["It's got …", "There's a … on the wall."]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, where did you grow up?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "I was born in Hanoi, but I grew up in Da Lat. It's a cool city in the mountains, and it's famous for its flowers.", say: "I was born in Ha-noy, but I grew up in Dah Lot. It's a cool city in the mountains, and it's famous for its flowers.", reveal: ["0"], vi: "Em sinh ở Hà Nội nhưng lớn lên ở Đà Lạt — thành phố mát mẻ trên núi, nổi tiếng về hoa."}
+      - {tom: "Emma, do you prefer supermarkets or markets?", focus: 1}
+      - {emma: "Supermarkets are convenient, but I prefer markets. The people at the stalls are friendly, and I can practise my Vietnamese.", reveal: ["1"], vi: "Siêu thị tiện, nhưng chị thích chợ hơn: người bán ở các sạp thân thiện, chị được tập nói tiếng Việt."}
+      - {emma: "What's your flat like, Tom?", focus: 2}
+      - {tom: "It's on the third floor, and there isn't a lift. There are three small bedrooms, a small kitchen, a bathroom and a tiny living room.", reveal: ["2"], vi: "Căn hộ ở tầng ba, không có thang máy; ba phòng ngủ nhỏ, bếp nhỏ, phòng tắm và phòng khách tí hon."}
+      - {tom: "Emma, what's your living room like?", focus: 3}
+      - {emma: "It's got a sofa, a coffee table and a bookcase, and there's a map of Vietnam on the wall. But there isn't space for an armchair!", reveal: ["3"], vi: "Có sô-pha, bàn nước, giá sách, bản đồ Việt Nam trên tường — nhưng không đủ chỗ cho ghế bành!"}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Places"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "Where is your hometown, and what is it famous for?", hint: "It's in the north of … It's famous for …"}
+      - {q: "Where do you usually do your shopping?", hint: "I usually go to … / I prefer markets because …"}
+      - {q: "Do you live in a flat or a house? How many rooms are there?", hint: "I live in a … There are … rooms."}
+      - {q: "What's your favourite room? Why?", hint: "My favourite room is the … because …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "Where is your hometown, and what is it famous for?", focus: 0, pause: 0.5}
+      - {emma: "Where do you usually do your shopping?", focus: 1, pause: 0.5}
+      - {emma: "Do you live in a flat or a house? How many rooms are there?", focus: 2, pause: 0.5}
+      - {emma: "What's your favourite room? Why?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, pages 229–230", vi: "chữa bài: Answer key tr. 229–230"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Study and work · Unit 42", vi: "Tiếp theo: module Study and work, Unit 42"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages 229 and 230.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages two hundred and twenty-nine and two hundred and thirty.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 229–230."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Study and work module, with Unit 42. See you there!", say: "Next is the Study and work module, with Unit forty-two. See you there!", focus: 3}

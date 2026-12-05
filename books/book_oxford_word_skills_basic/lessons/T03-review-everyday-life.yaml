@@ -1,0 +1,417 @@
+# Video Oxford Word Skills Basic · Review: Everyday life (Unit 17–23) — sách in tr. 61–64, Answer key to review units tr. 227.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên bốn
+# trang — Unit 17 giới từ (8) và ngày của Jana (10, ghép a–k); Unit 18 quần áo (10), màu (10 ô màu trong sách) và a / some
+# / a pair of (8); Unit 19 câu đố theo mũi tên (16 từ — khung từng đoạn theo đường rắn) và hội thoại mua quần (12);
+# Unit 20 đúng / sai (6) và đoạn văn trúng xổ số (12); Unit 21 a lot / a bit (6) và ô chữ thời tiết (14 từ); Unit 22 ô chữ
+# bệnh (9); Unit 23 hội thoại ở hiệu thuốc (9). Đáp án theo Answer key. Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến
+# lượt bạn) và tổng kết (unit nào sai từ hai câu thì xem lại video của unit đó).
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom dậy khoảng 6 giờ 30, lớp đầu 7 giờ 30 (Unit 80), lớn lên
+# ở Đà Lạt (mát, mùa mưa mưa nhiều, sáng hay có sương mù).
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T03-review-everyday-life.yaml
+id: T03-review-everyday-life
+activity: T3-review
+title: "Review · Everyday life"
+subtitle: "Units 17–23 · pages 61–64"
+title_vi: "Ôn tập module Everyday life (Unit 17–23): sinh hoạt hằng ngày, quần áo, màu sắc, mua sắm, tiền, thời tiết, bệnh, hiệu thuốc — đủ bài tr. 61–64"
+tag: "EVERYDAY LIFE · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Everyday life module: Units 17 to 23, on pages 61 to 64.", say: "Welcome to the review of the Everyday life module: Units seventeen to twenty-three, on pages sixty-one to sixty-four.", vi: "Ôn tập module Everyday life: Unit 17–23, tr. 61–64."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 17: sinh hoạt hằng ngày"
+    heading: "Unit 17 · 1 Put the preposition in brackets in the correct place in the sentence."
+    heading_vi: "tr. 61 — Ví dụ: We often go on Saturday night. (out) → We often go out on Saturday night. (Answer key tr. 227)"
+    items:
+      - {n: 1, q: "We sometimes go a walk after lunch. (for)  →  ___", answer: "go for a walk"}
+      - {n: 2, q: "Do you usually play tennis the weekend? (at)  →  ___", answer: "at the weekend"}
+      - {n: 3, q: "I usually go the gym, and then I go home. (to)  →  ___", answer: "go to the gym"}
+      - {n: 4, q: "She listens music on her MP3 player when she goes shopping. (to)  →  ___", answer: "listens to music"}
+      - {n: 5, q: "On Sundays I often stay and watch TV. (in)  →  ___", answer: "stay in"}
+      - {n: 6, q: "I talk my parents every evening. (to)  →  ___", answer: "talk to"}
+      - {n: 7, q: "My sister occasionally comes and we have dinner together. (round)  →  ___", answer: "comes round"}
+      - {n: 8, q: "What time do you get work in the morning? (to)  →  ___", answer: "get to work"}
+    lines:
+      - {emma: "Unit 17, exercise 1. Put the preposition in brackets in the correct place in the sentence. The example: we often go out on Saturday night. Pause the video and try.", say: "Unit seventeen, exercise one. Put the preposition in brackets in the correct place in the sentence. The example: we often go out on Saturday night. Pause the video and try.", vi: "Unit 17 bài 1: đặt giới từ trong ngoặc vào đúng chỗ."}
+      - {tom: "One: We sometimes go for a walk after lunch. Two: Do you usually play tennis at the weekend?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: I usually go to the gym, and then I go home. Four: She listens to music on her MP3 player when she goes shopping.", say: "Three: I usually go to the gym, and then I go home. Four: She listens to music on her M P three player when she goes shopping.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: On Sundays I often stay in and watch TV. Six: I talk to my parents every evening.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: My sister occasionally comes round and we have dinner together. Eight: What time do you get to work in the morning?", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 17: sinh hoạt hằng ngày"
+    heading: "Unit 17 · 2 Complete Jana's daily routine using phrases a – k."
+    heading_vi: "tr. 61 — Ví dụ: I usually get (c) up at 6.30 a.m. — mỗi chữ cái dùng một lần"
+    items:
+      - {n: 1, q: "… and have (1) ___ .", answer: "j · a shower"}
+      - {n: 2, q: "I get dressed (2) ___ ,", answer: "i · before breakfast"}
+      - {n: 3, q: "and Marco always has a shower and (3) ___ .", answer: "e · a shave"}
+      - {n: 4, q: "We have (4) ___ ,", answer: "b · breakfast together"}
+      - {n: 5, q: "then Marco and I leave (5) ___ .", answer: "h · home"}
+      - {n: 6, q: "I go to the town centre and do (6) ___ on my way to work.", answer: "a · the shopping"}
+      - {n: 7, q: "I get (7) ___ .", answer: "d · to work at about 9.30"}
+      - {n: 8, q: "I finish (8) ___ .", answer: "f · work at 6.00 p.m. and go home"}
+      - {n: 9, q: "We have (9) ___ ,", answer: "k · dinner together"}
+      - {n: 10, q: "and I go (10) ___ .", answer: "g · to bed at midnight"}
+    lines:
+      - {emma: "Exercise 2. Complete Jana's daily routine, using phrases a to k. The example: I usually get up at six thirty a.m., that's c. Pause the video and try.", say: "Exercise two. Complete Jana's daily routine, using phrases a to k. The example: I usually get up at six thirty a.m., that's c. Pause the video and try.", vi: "Bài 2: hoàn thành ngày của Jana bằng cụm a–k."}
+      - {tom: "One: j, a shower. Two: i, before breakfast.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: e, a shave. Four: b, breakfast together.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: h, home. Six: a, the shopping.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: d, to work at about 9.30. Eight: f, work at 6.00 p.m. and go home.", say: "Seven: d, to work at about nine thirty. Eight: f, work at six p.m. and go home.", reveal: [7, 8], focus: 7}
+      - {tom: "Nine: k, dinner together. Ten: g, to bed at midnight.", reveal: [9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 18: quần áo"
+    heading: "Unit 18 · 1 Complete the sentences with words from the box."
+    heading_vi: "tr. 61 — tie, watch, hat, socks, T-shirt, belt, jumper, tights, gloves, boots. Ví dụ: You wear them on your feet in summer. → sandals"
+    items:
+      - {n: 1, q: "You wear them inside your shoes.  →  ___", answer: "socks"}
+      - {n: 2, q: "You wear it on your head.  →  ___", answer: "hat"}
+      - {n: 3, q: "You wear them on your hands.  →  ___", answer: "gloves"}
+      - {n: 4, q: "You wear them on your feet.  →  ___", answer: "boots"}
+      - {n: 5, q: "You wear it on your wrist.  →  ___", answer: "watch"}
+      - {n: 6, q: "You wear it round your neck.  →  ___", answer: "tie"}
+      - {n: 7, q: "You wear it over a shirt.  →  ___", answer: "jumper"}
+      - {n: 8, q: "You wear them over your legs and feet.  →  ___", answer: "tights"}
+      - {n: 9, q: "You can wear it under a shirt.  →  ___", answer: "T-shirt"}
+      - {n: 10, q: "You wear it round your waist.  →  ___", answer: "belt"}
+    lines:
+      - {emma: "Unit 18, exercise 1. Complete the sentences with words from the box. The example: you wear them on your feet in summer. Sandals. Pause the video and try.", say: "Unit eighteen, exercise one. Complete the sentences with words from the box. The example: you wear them on your feet in summer. Sandals. Pause the video and try.", vi: "Unit 18 bài 1: đồ mặc, đồ đeo ở đâu?"}
+      - {tom: "One: socks. Two: hat. Three: gloves.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: boots. Five: watch. Six: tie.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: jumper. Eight: tights. Nine: T-shirt. Ten: belt.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: figure
+    chapter: "Unit 18: màu sắc"
+    heading: "Unit 18 · 2 Label the colours."
+    heading_vi: "tr. 62 — viết tên màu cho từng ô (Answer key tr. 227)"
+    image: {pdf: "course-book", page: 63, clip: [36, 44, 420, 212]}
+    items:
+      - {box: [44, 47.9, 191.5, 79.7], label: "yellow"}
+      - {box: [44, 80.3, 191.5, 111.3], label: "green"}
+      - {box: [44, 111.9, 191.5, 143.7], label: "purple"}
+      - {box: [44, 144.3, 191.5, 175.1], label: "pink"}
+      - {box: [44, 176.0, 191.5, 207.5], label: "brown"}
+      - {box: [266, 50.4, 415.5, 81.8], label: "red"}
+      - {box: [266, 82.1, 415.5, 114.2], label: "orange"}
+      - {box: [266, 114.5, 415.5, 145.5], label: "grey"}
+      - {box: [266, 146.9, 415.5, 177.6], label: "pale / light blue"}
+      - {box: [266, 178.5, 415.5, 210.0], label: "dark blue"}
+    lines:
+      - {emma: "Exercise 2. Label the colours. Pause the video and try.", say: "Exercise two. Label the colours. Pause the video and try.", vi: "Bài 2: viết tên màu."}
+      - {tom: "One: yellow.", focus: 0}
+      - {tom: "Two: green.", focus: 1}
+      - {tom: "Three: purple.", focus: 2}
+      - {tom: "Four: pink.", focus: 3}
+      - {tom: "Five: brown.", focus: 4}
+      - {tom: "Six: red.", focus: 5}
+      - {tom: "Seven: orange.", focus: 6}
+      - {tom: "Eight: grey.", focus: 7}
+      - {tom: "Nine: pale blue, or light blue.", focus: 8}
+      - {tom: "Ten: dark blue.", focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 18: quần áo"
+    heading: "Unit 18 · 3 Write a, some or a pair of."
+    heading_vi: "tr. 62 — Ví dụ: a hat · some jumpers · a pair of gloves"
+    items:
+      - {n: 1, q: "___ scarf", answer: "a"}
+      - {n: 2, q: "___ jeans", answer: "a pair of / some"}
+      - {n: 3, q: "___ ties", answer: "some"}
+      - {n: 4, q: "___ trousers", answer: "a pair of / some"}
+      - {n: 5, q: "___ shirts", answer: "some"}
+      - {n: 6, q: "___ jacket", answer: "a"}
+      - {n: 7, q: "___ trainers", answer: "a pair of / some"}
+      - {n: 8, q: "___ sandals", answer: "a pair of / some"}
+    lines:
+      - {emma: "Exercise 3. Write a, some, or a pair of. The examples: a hat, some jumpers, and a pair of gloves. Pause the video and try.", say: "Exercise three. Write a, some, or a pair of. The examples: a hat, some jumpers, and a pair of gloves. Pause the video and try.", vi: "Bài 3: a, some hay a pair of?"}
+      - {tom: "One: a scarf. Two: a pair of jeans, or some jeans.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: some ties. Four: a pair of trousers, or some trousers.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: some shirts. Six: a jacket.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: a pair of trainers, or some trainers. Eight: a pair of sandals, or some sandals.", reveal: [7, 8], focus: 7}
+      - {emma: "Jeans, trousers, trainers and sandals are pairs, so you can say a pair of, or some.", focus: 7, vi: "Đồ đi theo đôi / có hai ống: a pair of hoặc some."}
+
+  - kind: figure
+    chapter: "Unit 19: mua sắm"
+    heading: "Unit 19 · 1 Complete the puzzle. Answer 1 – 16. Follow the arrows."
+    heading_vi: "tr. 62 — Ví dụ: Opposite of comfortable → uncomfortable (xuống cột 1, lên cột 2…); chữ cuối mỗi từ nối sang từ sau"
+    image: {pdf: "course-book", page: 63, clip: [38, 364, 362, 553]}
+    items:
+      - {box: [[76.8, 425.4, 104.9, 493.0]], label: "1 · take"}
+      - {box: [[76.8, 371.8, 104.9, 422.4], [107.9, 371.8, 136.0, 404.4]], label: "2 · loose"}
+      - {box: [[107.9, 407.4, 136.0, 493.0]], label: "3 · cheap"}
+      - {box: [[107.9, 496.0, 136.0, 546.4], [139.0, 531.4, 167.2, 546.4]], label: "4 · size"}
+      - {box: [[139.0, 478.3, 167.2, 528.4]], label: "5 · try"}
+      - {box: [[139.0, 371.8, 167.2, 475.3], [170.2, 371.8, 198.3, 404.4]], label: "6 · changing"}
+      - {box: [[170.2, 407.4, 198.3, 457.5]], label: "7 · pay"}
+      - {box: [[170.2, 460.5, 198.3, 546.4], [201.3, 496.0, 229.6, 546.4]], label: "8 · horrible"}
+      - {box: [[201.3, 371.8, 229.6, 493.0], [232.6, 371.8, 260.8, 386.8]], label: "9 · cash desk"}
+      - {box: [[232.6, 389.8, 260.8, 493.0]], label: "10 · medium"}
+      - {box: [[232.6, 496.0, 260.8, 546.4], [263.8, 531.4, 291.9, 546.4]], label: "11 · help"}
+      - {box: [[263.8, 443.1, 291.9, 528.4]], label: "12 · wrong"}
+      - {box: [[263.8, 371.8, 291.9, 440.1], [294.9, 371.8, 323.1, 404.4]], label: "13 · casual"}
+      - {box: [[294.9, 407.4, 323.1, 546.4], [326.1, 531.4, 354.4, 546.4]], label: "14 · assistant"}
+      - {box: [[326.1, 443.1, 354.4, 528.4]], label: "15 · leave"}
+      - {box: [[326.1, 371.8, 354.4, 440.1]], label: "16 · need"}
+    lines:
+      - {emma: "Unit 19, exercise 1. Complete the puzzle: answer one to sixteen, and follow the arrows. The last letter of each answer is next to the first letter of the next answer. The example: the opposite of comfortable, uncomfortable. Pause the video and try.", say: "Unit nineteen, exercise one. Complete the puzzle: answer one to sixteen, and follow the arrows. The last letter of each answer is next to the first letter of the next answer. The example: the opposite of comfortable, uncomfortable. Pause the video and try.", vi: "Unit 19 bài 1: giải câu đố, đi theo mũi tên."}
+      - {tom: "One: OK, I'll take it.", focus: 0}
+      - {tom: "Two: loose, the opposite of tight.", focus: 1}
+      - {tom: "Three: cheap, the opposite of expensive.", focus: 2}
+      - {tom: "Four: what size are you? I'm a fourteen.", focus: 3}
+      - {tom: "Five: can I try it on?", focus: 4}
+      - {tom: "Six: the changing room is over there.", focus: 5}
+      - {tom: "Seven: I'd like to pay in cash.", focus: 6}
+      - {tom: "Eight: horrible means awful.", focus: 7}
+      - {tom: "Nine: you pay at the cash desk.", focus: 8}
+      - {tom: "Ten: small, medium, or large?", focus: 9}
+      - {tom: "Eleven: can I help you?", focus: 10}
+      - {tom: "Twelve: it's the wrong size. It's too small.", focus: 11}
+      - {tom: "Thirteen: casual, the opposite of smart.", focus: 12}
+      - {tom: "Fourteen: a person who works in a shop is a shop assistant.", focus: 13}
+      - {tom: "Fifteen: no, thanks, I'll leave it. It's too expensive.", focus: 14}
+      - {tom: "Sixteen: do you need any help?", focus: 15}
+
+  - kind: blanks
+    chapter: "Unit 19: mua sắm"
+    heading: "Unit 19 · 2 Complete the conversation between the shop assistant (SA) and the customer (C). (1–6)"
+    heading_vi: "tr. 63 — Ví dụ: SA Hello, do you need any help?"
+    items:
+      - {n: 1, q: "C: Yes, I'm ___ for some brown trousers.", answer: "looking"}
+      - {n: 2, q: "SA: Right. What size do you ___?", answer: "take"}
+      - {n: 3, q: "C: Oh, yes, they're very ___.", answer: "nice"}
+      - {n: 4, q: "C: Where can I try them ___?", answer: "on"}
+      - {n: 5, q: "SA: The changing ___ is over there.", answer: "room"}
+      - {n: 6, q: "SA: Hmm, they ___ really nice.", answer: "look"}
+    lines:
+      - {emma: "Exercise 2. Complete the conversation between the shop assistant and the customer. The example: hello, do you need any help? Pause the video and try.", say: "Exercise two. Complete the conversation between the shop assistant and the customer. The example: hello, do you need any help? Pause the video and try.", vi: "Bài 2: hoàn thành hội thoại giữa người bán hàng và khách."}
+      - {tom: "One: looking. Two: take. Three: nice.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: on. Five: room. Six: look.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 19: mua sắm"
+    heading: "Unit 19 · 2 Complete the conversation. (7–12)"
+    heading_vi: "tr. 63 — Later … (một lúc sau)"
+    items:
+      - {n: 7, q: "C: Yes, but they're ___ small.", answer: "too"}
+      - {n: 8, q: "C: Can I try on a ___ 12, please?", answer: "size"}
+      - {n: 9, q: "C: They're ___!", answer: "lovely / nice"}
+      - {n: 10, q: "C: I'll take ___.", answer: "them"}
+      - {n: 11, q: "C: Where do I ___?", answer: "pay"}
+      - {n: 12, q: "SA: At the ___ desk.", answer: "cash"}
+    lines:
+      - {emma: "Now gaps 7 to 12.", say: "Now gaps seven to twelve.", vi: "Chỗ trống 7–12."}
+      - {tom: "Seven: too. Eight: size. A size twelve. Nine: lovely / nice.", say: "Seven: too. Eight: size. A size twelve. Nine: lovely or nice.", reveal: [7, 8, 9], focus: 2}
+      - {tom: "Ten: them. Eleven: pay. Twelve: cash.", reveal: [10, 11, 12], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 20: tiền"
+    heading: "Unit 20 · 1 True or false? Write T or F."
+    heading_vi: "tr. 63 — Ví dụ: You pay a receipt. → F (Answer key tr. 227)"
+    items:
+      - {n: 1, q: "You can pay for things by cheque or bill.  →  ___", answer: "F"}
+      - {n: 2, q: "You can use a credit card to pay for things you buy online.  →  ___", answer: "T"}
+      - {n: 3, q: "If you pay in cash, you use notes and coins.  →  ___", answer: "T"}
+      - {n: 4, q: "If you buy three things for €60 altogether, they cost €180 each.  →  ___", answer: "F"}
+      - {n: 5, q: "If you use a credit card in a shop, they usually ask you to enter a PIN.  →  ___", answer: "T"}
+      - {n: 6, q: "If you win a car, you don't have to pay for it. It's free.  →  ___", answer: "T"}
+    lines:
+      - {emma: "Unit 20, exercise 1. True or false? Write T or F. The example: you pay a receipt. False. Pause the video and try.", say: "Unit twenty, exercise one. True or false? Write T or F. The example: you pay a receipt. False. Pause the video and try.", vi: "Unit 20 bài 1: đúng (T) hay sai (F)?"}
+      - {tom: "One: false. You pay by cheque or by credit card, and you pay a bill.", reveal: [1], focus: 0}
+      - {tom: "Two: true. Three: true.", reveal: [2, 3], focus: 2}
+      - {tom: "Four: false. They cost twenty euros each.", reveal: [4], focus: 3}
+      - {tom: "Five: true. Six: true.", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 20: tiền"
+    heading: "Unit 20 · 2 Complete the text. (1–6)"
+    heading_vi: "tr. 63 — Ví dụ: Last year, I won €10,000 … (chữ cái đầu đã có)"
+    items:
+      - {n: 1, q: "… on the l… (1)  →  ___", answer: "lottery"}
+      - {n: 2, q: "I went out and s… (2) my old car  →  ___", answer: "sold"}
+      - {n: 3, q: "and b… (3) a new one.  →  ___", answer: "bought"}
+      - {n: 4, q: "It only c… (4) €3000  →  ___", answer: "cost"}
+      - {n: 5, q: "because it was half p… (5)  →  ___", answer: "price"}
+      - {n: 6, q: "and I also s… (6) another 5%  →  ___", answer: "saved"}
+    lines:
+      - {emma: "Exercise 2. Complete the text. The first letters are there. The example: last year, I won ten thousand euros. Pause the video and try.", say: "Exercise two. Complete the text. The first letters are there. The example: last year, I won ten thousand euros. Pause the video and try.", vi: "Bài 2: hoàn thành đoạn văn (đã có chữ cái đầu)."}
+      - {tom: "One: lottery. Two: sold. Three: bought.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: cost. Five: price. Six: saved.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 20: tiền"
+    heading: "Unit 20 · 2 Complete the text. (7–12)"
+    heading_vi: "tr. 63 — pay in cash · earn money · bills · plane fare"
+    items:
+      - {n: 7, q: "because I p… (7)  →  ___", answer: "paid"}
+      - {n: 8, q: "… (8) cash.  →  ___", answer: "in"}
+      - {n: 9, q: "He doesn't e… (9) very much  →  ___", answer: "earn"}
+      - {n: 10, q: "so I p… (10) his electricity  →  ___", answer: "paid"}
+      - {n: 11, q: "and phone b… (11) for him  →  ___", answer: "bills"}
+      - {n: 12, q: "I gave him the plane f… (12) to Lisbon  →  ___", answer: "fare"}
+    lines:
+      - {emma: "Now gaps 7 to 12.", say: "Now gaps seven to twelve.", vi: "Chỗ trống 7–12."}
+      - {tom: "Seven: paid. Eight: in. I paid in cash. Nine: earn.", reveal: [7, 8, 9], focus: 2}
+      - {tom: "Ten: paid. Eleven: bills. Twelve: fare. The plane fare to Lisbon.", reveal: [10, 11, 12], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 21: thời tiết"
+    heading: "Unit 21 · 1 Write a lot, a lot of, a bit, or a bit of."
+    heading_vi: "tr. 63 — Ví dụ: It rained a lot yesterday – I couldn't go out. (Answer key tr. 227)"
+    items:
+      - {n: 1, q: "It's ___ wet today.", answer: "a bit"}
+      - {n: 2, q: "There was ___ fog this morning. I couldn't see where I was driving.", answer: "a lot of"}
+      - {n: 3, q: "It snows ___ in the mountains – sometimes over twenty centimetres a day.", answer: "a lot"}
+      - {n: 4, q: "There's ___ rain, but it's not much. You don't need your umbrella.", answer: "a bit of"}
+      - {n: 5, q: "It snowed ___ last night – only two centimetres.", answer: "a bit"}
+      - {n: 6, q: "We had ___ sun yesterday – from morning to evening. It was lovely.", answer: "a lot of"}
+    lines:
+      - {emma: "Unit 21, exercise 1. Write a lot, a lot of, a bit, or a bit of. The example: it rained a lot yesterday. I couldn't go out. Pause the video and try.", say: "Unit twenty-one, exercise one. Write a lot, a lot of, a bit, or a bit of. The example: it rained a lot yesterday. I couldn't go out. Pause the video and try.", vi: "Unit 21 bài 1: a lot, a lot of, a bit hay a bit of?"}
+      - {tom: "One: a bit. Two: a lot of. Three: a lot.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: a bit of. Five: a bit. Six: a lot of.", reveal: [4, 5, 6], focus: 5}
+      - {emma: "Remember: a lot of and a bit of go before a noun, like a lot of fog. A lot and a bit go after a verb, like it snows a lot.", focus: 5, vi: "a lot of / a bit of + danh từ; động từ + a lot / a bit."}
+
+  - kind: figure
+    chapter: "Unit 21: thời tiết"
+    heading: "Unit 21 · 2 Complete the crossword."
+    heading_vi: "tr. 64 — Across (ngang) rồi Down (dọc)"
+    image: {pdf: "course-book", page: 65, clip: [40, 44, 470, 291]}
+    items:
+      - {box: [95.9, 66.0, 179.1, 81.0], label: "2 · blows"}
+      - {box: [198.2, 100.1, 247.3, 115.1], label: "5 · ice"}
+      - {box: [129.9, 134.2, 213.2, 149.2], label: "8 · humid"}
+      - {box: [44.7, 168.2, 110.9, 183.3], label: "9 · snow"}
+      - {box: [78.8, 202.4, 213.2, 217.4], label: "11 · freezing"}
+      - {box: [147.0, 236.5, 230.2, 251.5], label: "12 · heavy"}
+      - {box: [44.7, 270.6, 93.9, 285.6], label: "13 · dry"}
+      - {box: [129.9, 48.9, 145.0, 98.1], label: "1 · lot"}
+      - {box: [164.1, 66.0, 179.1, 149.2], label: "3 · storm"}
+      - {box: [198.2, 83.0, 213.2, 166.2], label: "4 · windy"}
+      - {box: [95.9, 117.1, 110.9, 217.4], label: "6 · shower"}
+      - {box: [129.9, 117.1, 145.0, 234.5], label: "7 · thunder"}
+      - {box: [164.1, 168.2, 179.1, 268.6], label: "10 · shines"}
+      - {box: [78.8, 202.4, 93.9, 285.6], label: "11 · foggy"}
+    lines:
+      - {emma: "Exercise 2. Complete the crossword. Pause the video and try.", say: "Exercise two. Complete the crossword. Pause the video and try.", vi: "Bài 2: giải ô chữ thời tiết."}
+      - {tom: "Across. Two: the wind blows more in autumn.", focus: 0}
+      - {tom: "Five: ice, the noun from icy.", focus: 1}
+      - {tom: "Eight: warm and damp weather feels humid.", focus: 2}
+      - {tom: "Nine: you need good snow for skiing.", focus: 3}
+      - {tom: "Eleven: freezing means very cold.", focus: 4}
+      - {tom: "Twelve: it rained a lot, we had heavy rain.", focus: 5}
+      - {tom: "Thirteen: dry, the opposite of wet.", focus: 6}
+      - {tom: "Down. One: we had a lot of rain.", focus: 7}
+      - {tom: "Three: heavy rain with black clouds and wind is a storm.", focus: 8}
+      - {tom: "Four: windy, the adjective from wind.", focus: 9}
+      - {tom: "Six: rain for a short time is a shower.", focus: 10}
+      - {tom: "Seven: the noise you hear in storms is thunder.", focus: 11}
+      - {tom: "Ten: the sun shines more in summer.", focus: 12}
+      - {tom: "Eleven: foggy, the adjective from fog.", focus: 13}
+
+  - kind: figure
+    chapter: "Unit 22: bệnh thường gặp"
+    heading: "Unit 22 · Find the illness words in the square. Write them in 1 – 9."
+    heading_vi: "tr. 64 — ngang hoặc dọc. Ví dụ: I've got a cold. (Answer key tr. 227)"
+    image: {pdf: "course-book", page: 65, clip: [28, 358, 455, 512]}
+    items:
+      - {box: [140.1, 367.4, 153.7, 471.3], label: "1 · headache"}
+      - {box: [175.1, 367.4, 188.7, 497.4], label: "2 · sore throat"}
+      - {box: [33.8, 445.6, 170.8, 458.2], label: "3 · toothache"}
+      - {box: [33.8, 380.4, 153.7, 393.0], label: "4 · backache"}
+      - {box: [62.2, 406.5, 105.9, 419.1], label: "5 · flu"}
+      - {box: [47.6, 393.5, 61.2, 445.2], label: "6 · sick"}
+      - {box: [107.7, 484.8, 170.8, 497.4], label: "7 · well"}
+      - {box: [47.6, 471.7, 121.3, 484.3], label: "8 · hurts"}
+      - {box: [77.1, 367.4, 121.3, 380.0], label: "9 · ear"}
+    lines:
+      - {emma: "Unit 22. Find the illness words in the square, and write them in sentences one to nine. The example: I've got a cold. Pause the video and try.", say: "Unit twenty-two. Find the illness words in the square, and write them in sentences one to nine. The example: I've got a cold. Pause the video and try.", vi: "Unit 22: tìm từ chỉ bệnh trong ô chữ, viết vào câu 1–9."}
+      - {tom: "One: I've got a headache.", focus: 0}
+      - {tom: "Two: I've got a sore throat.", focus: 1}
+      - {tom: "Three: I've got toothache.", focus: 2}
+      - {tom: "Four: I've got backache.", focus: 3}
+      - {tom: "Five: I've got flu.", focus: 4}
+      - {tom: "Six: I feel sick.", focus: 5}
+      - {tom: "Seven: I don't feel well.", focus: 6}
+      - {tom: "Eight: my arm hurts.", focus: 7}
+      - {tom: "Nine: I've got a pain in my ear.", focus: 8}
+      - {emma: "Notice: a headache and a sore throat, with a; but toothache, backache and flu, without a.", vi: "a headache, a sore throat — nhưng toothache, backache, flu không cần a."}
+
+  - kind: blanks
+    chapter: "Unit 23: ở hiệu thuốc"
+    heading: "Unit 23 · Complete the conversation between the Chemist (Ch) and customer (C)."
+    heading_vi: "tr. 64 — Ví dụ: Ch Good morning, can I help you? (Answer key tr. 227)"
+    items:
+      - {n: 1, q: "C: I need (1) ___ for a sore throat.", answer: "something"}
+      - {n: 2, q: "Ch: Right. (2) ___ these (3) … – they're excellent.", answer: "Try / Take"}
+      - {n: 3, q: "Ch: … these (3) ___ – they're excellent.", answer: "tablets"}
+      - {n: 4, q: "C: OK, how (4) ___ do I (5) … them?", answer: "often"}
+      - {n: 5, q: "C: … do I (5) ___ them?", answer: "take"}
+      - {n: 6, q: "Ch: (6) ___ one now, and then every two hours.", answer: "Take"}
+      - {n: 7, q: "C: OK, and (7) ___ I have a (8) … of tissues,", answer: "could"}
+      - {n: 8, q: "C: … a (8) ___ of tissues, and some cough (9) … , please?", answer: "box"}
+      - {n: 9, q: "C: … and some cough (9) ___ , please?", answer: "medicine"}
+    lines:
+      - {emma: "Unit 23. Complete the conversation between the chemist and the customer. The example: good morning, can I help you? Pause the video and try.", say: "Unit twenty-three. Complete the conversation between the chemist and the customer. The example: good morning, can I help you? Pause the video and try.", vi: "Unit 23: hoàn thành hội thoại ở hiệu thuốc."}
+      - {tom: "One: something. Two: try, or take. Three: tablets. Try these tablets, they're excellent.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: often. Five: take. How often do I take them? Six: take. Take one now, and then every two hours.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: could. Eight: box. A box of tissues. Nine: medicine. Some cough medicine.", reveal: [7, 8, 9], focus: 8}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Everyday life"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, what's your daily routine like?", a: "I usually get up at about half past six, and my first class is at half past seven.", ask: "emma", by: "tom", phrases: ["I usually get up at …", "my first class is at …"]}
+      - {q: "Emma, what do you usually wear to work?", a: "Something smart but comfortable: trousers, a shirt, and comfortable shoes.", ask: "tom", by: "emma", phrases: ["smart but comfortable", "trousers, a shirt"]}
+      - {q: "What's the weather like in Da Lat, Tom?", a: "It's quite cool. It rains a lot in the rainy season, and it's often foggy in the morning.", ask: "emma", by: "tom", phrases: ["It rains a lot.", "foggy in the morning"]}
+      - {q: "Emma, what do you do when you've got a cold?", a: "I stay in, drink a lot of hot tea, and go to bed early.", ask: "tom", by: "emma", phrases: ["I stay in.", "a lot of hot tea"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, what's your daily routine like?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "I usually get up at about half past six, and my first class is at half past seven.", reveal: ["0"], vi: "Em thường dậy khoảng 6 giờ 30, lớp đầu tiên lúc 7 giờ 30."}
+      - {tom: "Emma, what do you usually wear to work?", focus: 1}
+      - {emma: "Something smart but comfortable: trousers, a shirt, and comfortable shoes.", reveal: ["1"], vi: "Lịch sự nhưng thoải mái: quần dài, áo sơ mi, giày êm."}
+      - {emma: "What's the weather like in Da Lat, Tom?", say: "What's the weather like in Dah Lot, Tom?", focus: 2}
+      - {tom: "It's quite cool. It rains a lot in the rainy season, and it's often foggy in the morning.", reveal: ["2"], vi: "Khá mát; mùa mưa mưa nhiều, buổi sáng hay có sương mù."}
+      - {tom: "Emma, what do you do when you've got a cold?", focus: 3}
+      - {emma: "I stay in, drink a lot of hot tea, and go to bed early.", reveal: ["3"], vi: "Chị ở nhà, uống nhiều trà nóng và đi ngủ sớm."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Everyday life"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "What time do you usually get up?", hint: "I usually get up at …"}
+      - {q: "What do you like wearing at the weekend?", hint: "I like wearing …"}
+      - {q: "What's the weather like today?", hint: "It's a bit … / There's a lot of …"}
+      - {q: "How do you usually pay in shops?", hint: "I usually pay in cash / by card."}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "What time do you usually get up?", focus: 0, pause: 0.5}
+      - {emma: "What do you like wearing at the weekend?", focus: 1, pause: 0.5}
+      - {emma: "What's the weather like today?", focus: 2, pause: 0.5}
+      - {emma: "How do you usually pay in shops?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, page 227", vi: "chữa bài: Answer key tr. 227"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Food and drink · Unit 24", vi: "Tiếp theo: module Food and drink, Unit 24"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on page 227.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on page two hundred and twenty-seven.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 227."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Food and drink module, with Unit 24. See you there!", say: "Next is the Food and drink module, with Unit twenty-four. See you there!", focus: 3}

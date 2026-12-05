@@ -1,0 +1,277 @@
+# Video Oxford Word Skills Basic · Review: Getting around (Unit 29–33) — sách in tr. 87–89, Answer key to review units tr. 228–229.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên ba
+# trang — Unit 29 sửa lỗi câu hỏi về xe buýt (10); Unit 30 ô chữ (9 từ, ô xám ra passenger) và hội thoại mua vé tàu (6,
+# ghi chú vàng trong sách bên trái); Unit 31 từ thiếu (6) và gạch một từ thừa (6); Unit 32 đúng / sai (10) và bản tin
+# giao thông (8); Unit 33 biển báo trong hội thoại (8). Đáp án theo Answer key. Thêm ngoài sách: nghe và viết 8 câu hỏi
+# đường, đi lại. Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến lượt bạn) và tổng kết.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): căn hộ của Tom cách trường khoảng 1 km (đi bộ); Emma không đi xe
+# máy ở TP. Hồ Chí Minh (đi bộ hoặc gọi xe ôm qua ứng dụng), hơi sợ giao thông.
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T05-review-getting-around.yaml
+id: T05-review-getting-around
+activity: T5-review
+title: "Review · Getting around"
+subtitle: "Units 29–33 · pages 87–89"
+title_vi: "Ôn tập module Getting around (Unit 29–33): xe buýt, tàu hỏa, chỉ đường, đường sá và giao thông, biển báo — đủ bài tr. 87–89"
+tag: "GETTING AROUND · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Getting around module: Units 29 to 33, on pages 87 to 89.", say: "Welcome to the review of the Getting around module: Units twenty-nine to thirty-three, on pages eighty-seven to eighty-nine.", vi: "Ôn tập module Getting around: Unit 29–33, tr. 87–89."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 29: xe buýt"
+    heading: "Unit 29 · Correct the mistakes. (1–5)"
+    heading_vi: "tr. 87 — Ví dụ: Where do I get out the bus for the park? → Where do I get off the bus for the park? (Answer key tr. 228)"
+    items:
+      - {n: 1, q: "This bus go to The National Museum?  →  ___", answer: "Does this bus go to The National Museum?"}
+      - {n: 2, q: "How many stopping is it to the railway station?  →  ___", answer: "How many stops is it to the railway station?"}
+      - {n: 3, q: "Excuse, does this bus go to Alfred Road?  →  ___", answer: "Excuse me, does this bus go to Alfred Road?"}
+      - {n: 4, q: "How long does it make to get to the centre?  →  ___", answer: "How long does it take to get to the centre?"}
+      - {n: 5, q: "Does the 31 stop next the post office?  →  ___", answer: "Does the 31 stop next to the post office?"}
+    lines:
+      - {emma: "Unit 29. Correct the mistakes. The example: where do I get off the bus for the park? Pause the video and try.", say: "Unit twenty-nine. Correct the mistakes. The example: where do I get off the bus for the park? Pause the video and try.", vi: "Unit 29: sửa lỗi trong câu hỏi về xe buýt."}
+      - {tom: "One: Does this bus go to The National Museum? Two: How many stops is it to the railway station?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: Excuse me, does this bus go to Alfred Road? Four: How long does it take to get to the centre? Five: Does the 31 stop next to the post office?", say: "Three: Excuse me, does this bus go to Alfred Road? Four: How long does it take to get to the centre? Five: Does the thirty-one stop next to the post office?", reveal: [3, 4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 29: xe buýt"
+    heading: "Unit 29 · Correct the mistakes. (6–10)"
+    heading_vi: "tr. 87 — get off the bus ≠ get out of a car; How long does it take …? How often …?"
+    items:
+      - {n: 6, q: "Does the 9 stop outside from the school?  →  ___", answer: "Does the 9 stop outside the school?"}
+      - {n: 7, q: "The which bus do I get to Queen Street?  →  ___", answer: "Which bus do I get to Queen Street?"}
+      - {n: 8, q: "Do the buses run all ten minutes?  →  ___", answer: "Do the buses run every ten minutes?"}
+      - {n: 9, q: "How long time does it take to the centre?  →  ___", answer: "How long does it take to the centre?"}
+      - {n: 10, q: "What often do the buses run?  →  ___", answer: "How often do the buses run?"}
+    lines:
+      - {emma: "Now sentences 6 to 10.", say: "Now sentences six to ten.", vi: "Câu 6–10."}
+      - {tom: "Six: Does the 9 stop outside the school? Seven: Which bus do I get to Queen Street?", say: "Six: Does the nine stop outside the school? Seven: Which bus do I get to Queen Street?", reveal: [6, 7], focus: 1}
+      - {tom: "Eight: Do the buses run every ten minutes? Nine: How long does it take to the centre? Ten: How often do the buses run?", reveal: [8, 9, 10], focus: 4}
+
+  - kind: figure
+    chapter: "Unit 30: tàu hỏa"
+    heading: "Unit 30 · 1 Complete the crossword. The letters in the grey squares make a different word."
+    heading_vi: "tr. 87 — 9 từ hàng ngang; cột xám đọc từ trên xuống (Answer key tr. 228)"
+    image: {pdf: "course-book", page: 88, clip: [40, 360, 327, 549]}
+    items:
+      - {box: [165.7, 367.3, 321.1, 384.1], label: "1 · platform"}
+      - {box: [145.7, 387.1, 222.3, 403.9], label: "2 · fast"}
+      - {box: [126.1, 406.9, 202.5, 424.0], label: "3 · miss"}
+      - {box: [126.1, 427.0, 261.9, 443.8], label: "4 · reserve"}
+      - {box: [106.1, 446.8, 281.7, 463.6], label: "5 · timetable"}
+      - {box: [86.1, 466.6, 222.3, 483.4], label: "6 · journey"}
+      - {box: [46.5, 486.4, 202.5, 503.4], label: "7 · carriage"}
+      - {box: [86.1, 506.4, 202.5, 523.2], label: "8 · ticket"}
+      - {box: [126.1, 526.2, 202.5, 543.0], label: "9 · fare"}
+      - {box: [165.7, 367.3, 182.3, 543.0], label: "passenger"}
+    lines:
+      - {emma: "Unit 30, exercise 1. Complete the crossword. The letters in the grey squares make a different word. What is it? Pause the video and try.", say: "Unit thirty, exercise one. Complete the crossword. The letters in the grey squares make a different word. What is it? Pause the video and try.", vi: "Unit 30 bài 1: giải ô chữ; cột xám ra một từ khác."}
+      - {tom: "One: the part of the station where you get on or off a train is the platform.", focus: 0}
+      - {tom: "Two: fast, the opposite of slow.", focus: 1}
+      - {tom: "Three: if you get to the station late, you could miss your train.", focus: 2}
+      - {tom: "Four: reserve, or book, a seat.", focus: 3}
+      - {tom: "Five: the timetable tells you when the trains arrive and leave.", focus: 4}
+      - {tom: "Six: a journey is when you travel from one place to another.", focus: 5}
+      - {tom: "Seven: people sit in a carriage.", focus: 6}
+      - {tom: "Eight: a single or return ticket.", focus: 7}
+      - {tom: "Nine: the money you pay to travel is the fare.", focus: 8}
+      - {emma: "And the grey squares make the word passenger: P, A, S, S, E, N, G, E, R.", say: "And the grey squares make the word passenger: P. A. S. S. E. N. G. E. R.", focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 30: tàu hỏa"
+    heading: "Unit 30 · 2 Complete the dialogue between the passenger (P) and the assistant (A)."
+    heading_vi: "tr. 88 — Bristol → Manchester, bây giờ là 9.30. Ví dụ: P Single to Manchester, please. ~ A That's £40, please."
+    image: {pdf: "course-book", page: 89, clip: [330, 30, 490, 158]}
+    items:
+      - {n: 1, q: "P: When's the (1) ___?   A: 9.58.", answer: "next train"}
+      - {n: 2, q: "P: Is it (2) ___?", answer: "direct"}
+      - {n: 3, q: "A: No, you have to (3) ___ at Birmingham.", answer: "change"}
+      - {n: 4, q: "P: And when does the Manchester train (4) ___?   A: At 11.48.", answer: "leave"}
+      - {n: 5, q: "P: And when does it (5) ___ Manchester?   A: 1.23 p.m.", answer: "get to"}
+      - {n: 6, q: "P: Right, and which (6) ___ is that?   A: Four.", answer: "platform"}
+    lines:
+      - {emma: "Exercise 2. Complete the dialogue between the passenger and the assistant, about the train journey from Bristol to Manchester. It's nine thirty, and the passenger is in Bristol. Use the note. Pause the video and try.", say: "Exercise two. Complete the dialogue between the passenger and the assistant, about the train journey from Bristol to Manchester. It's nine thirty, and the passenger is in Bristol. Yooz the note. Pause the video and try.", vi: "Bài 2: hội thoại mua vé tàu, dùng ghi chú màu vàng."}
+      - {tom: "One: next train. When's the next train? Two: direct. Is it direct?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: change. You have to change at Birmingham. Four: leave. When does the Manchester train leave?", say: "Three: change. You have to change at Birming-um. Four: leave. When does the Manchester train leave?", reveal: [3, 4], focus: 3}
+      - {tom: "Five: get to. When does it get to Manchester? Six: platform. Which platform is that?", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 31: chỉ đường"
+    heading: "Unit 31 · 1 A word is missing. Where from? Write it at the end of the sentence."
+    heading_vi: "tr. 88 — Ví dụ: Take the second turning (on) the left. → on (Answer key tr. 228)"
+    items:
+      - {n: 1, q: "The bank is on right.  →  ___", answer: "the"}
+      - {n: 2, q: "How do I get the river?  →  ___", answer: "to"}
+      - {n: 3, q: "Go along and turn left.  →  ___", answer: "here"}
+      - {n: 4, q: "Go straight and turn right.  →  ___", answer: "on"}
+      - {n: 5, q: "Excuse. Do you know the way to the bank?  →  ___", answer: "me"}
+      - {n: 6, q: "Yes, it's the corner of this street.  →  ___", answer: "on"}
+    lines:
+      - {emma: "Unit 31, exercise 1. A word is missing. Where is it from? Write it at the end of the sentence. The example: take the second turning on the left. Pause the video and try.", say: "Unit thirty-one, exercise one. A word is missing. Where is it from? Write it at the end of the sentence. The example: take the second turning on the left. Pause the video and try.", vi: "Unit 31 bài 1: mỗi câu thiếu một từ."}
+      - {tom: "One: the. The bank is on the right. Two: to. How do I get to the river?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: here. Go along here and turn left. Four: on. Go straight on and turn right.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: me. Excuse me, do you know the way to the bank? Six: on. Yes, it's on the corner of this street.", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 31: chỉ đường"
+    heading: "Unit 31 · 2 Cross out one word in each sentence to make the sentences correct."
+    heading_vi: "tr. 88 — Ví dụ: Turn right into the Duke Street. → gạch the (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "The bank is opposite of the hotel.  →  ___", answer: "of"}
+      - {n: 2, q: "Go straight on and keep to going.  →  ___", answer: "to"}
+      - {n: 3, q: "Is there a post office near from here?  →  ___", answer: "from"}
+      - {n: 4, q: "It's on the your left.  →  ___", answer: "the / your"}
+      - {n: 5, q: "Turn to left and go straight on.  →  ___", answer: "to"}
+      - {n: 6, q: "It's the third turning on the right side.  →  ___", answer: "side"}
+    lines:
+      - {emma: "Exercise 2. Cross out one word in each sentence to make the sentences correct. The example: turn right into Duke Street, without the. Pause the video and try.", say: "Exercise two. Cross out one word in each sentence to make the sentences correct. The example: turn right into Duke Street, without the. Pause the video and try.", vi: "Bài 2: gạch một từ thừa trong mỗi câu."}
+      - {tom: "One: of. The bank is opposite the hotel. Two: to. Go straight on and keep going.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: from. Is there a post office near here? Four: the, or your. It's on your left, or it's on the left.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: to. Turn left and go straight on. Six: side. It's the third turning on the right.", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 32: đường sá và giao thông"
+    heading: "Unit 32 · 1 Tick true or false."
+    heading_vi: "tr. 89 — Ví dụ: You put money in a traffic light. → false (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "A motorway is bigger than a main road.  →  ___", answer: "true"}
+      - {n: 2, q: "You walk on a pedestrian crossing.  →  ___", answer: "true"}
+      - {n: 3, q: "You drive your car on the pavement.  →  ___", answer: "false"}
+      - {n: 4, q: "Road signs tell you what to do.  →  ___", answer: "true"}
+      - {n: 5, q: "Roads are quiet in the rush hour.  →  ___", answer: "false"}
+      - {n: 6, q: "You can get a train at a petrol station.  →  ___", answer: "false"}
+      - {n: 7, q: "If there's a traffic jam, the roads are busy.  →  ___", answer: "true"}
+      - {n: 8, q: "Motorways have more than one lane.  →  ___", answer: "true"}
+      - {n: 9, q: "It's a good idea to overtake at a junction.  →  ___", answer: "false"}
+      - {n: 10, q: "Cars drive round a circle at a roundabout.  →  ___", answer: "true"}
+    lines:
+      - {emma: "Unit 32, exercise 1. True or false? The example: you put money in a traffic light. False. Pause the video and try.", say: "Unit thirty-two, exercise one. True or false? The example: you put money in a traffic light. False. Pause the video and try.", vi: "Unit 32 bài 1: đúng hay sai?"}
+      - {tom: "One: true. Two: true.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: false. People walk on the pavement. Four: true.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: false. They're very busy. Six: false. You get petrol there.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: true. Eight: true.", reveal: [7, 8], focus: 7}
+      - {tom: "Nine: false. It's dangerous. Ten: true.", reveal: [9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 32: đường sá và giao thông"
+    heading: "Unit 32 · 2 Complete the radio traffic information."
+    heading_vi: "tr. 89 — Ví dụ: We are getting reports of an accident … (chữ cái đầu đã có)"
+    items:
+      - {n: 1, q: "… on the M40 m… (1) near Oxford.  →  ___", answer: "motorway"}
+      - {n: 2, q: "… a blue Mercedes travelling over the s… l… (2)  →  ___", answer: "speed limit"}
+      - {n: 3, q: "… lost control when it was trying to o… (3) a bus  →  ___", answer: "overtake"}
+      - {n: 4, q: "The police are now at the scene of the a… (4)  →  ___", answer: "accident"}
+      - {n: 5, q: "… the fast l… (5) of the motorway will be closed  →  ___", answer: "lane"}
+      - {n: 6, q: "This will mean long t… j… (6)  →  ___", answer: "traffic jams"}
+      - {n: 7, q: "… during the r… h… (7)  →  ___", answer: "rush hour"}
+      - {n: 8, q: "… and to t… (8) a different route into Oxford.  →  ___", answer: "take"}
+    lines:
+      - {emma: "Exercise 2. Complete the radio traffic information. The first letters are there. The example: we are getting reports of an accident. Pause the video and try.", say: "Exercise two. Complete the radio traffic information. The first letters are there. The example: we are getting reports of an accident. Pause the video and try.", vi: "Bài 2: hoàn thành bản tin giao thông trên đài."}
+      - {tom: "One: motorway. Two: speed limit.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: overtake. Four: accident.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: lane. Six: traffic jams.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: rush hour. Eight: take.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 33: biển báo"
+    heading: "Unit 33 · Complete the dialogues."
+    heading_vi: "tr. 89 — Ví dụ: Do we pay for things here? ~ I think so. It says 'queue here'. (Answer key tr. 229)"
+    items:
+      - {n: 1, q: "Can I leave my car here? ~ No, the sign says ___.", answer: "'no parking'"}
+      - {n: 2, q: "Can we go in here? ~ Yes, that sign says ___.", answer: "'entrance' / 'way in'"}
+      - {n: 3, q: "Let's stay in this hotel. ~ We can't. Look, it says ___.", answer: "'no vacancies'"}
+      - {n: 4, q: "Can we clean this bedroom now? ~ No, it says ___.", answer: "'please do not disturb'"}
+      - {n: 5, q: "Is everything cheaper here this week? ~ Yes, look, it says ___ in the window.", answer: "'sale'"}
+      - {n: 6, q: "Can I use that telephone? ~ No, it says it's ___.", answer: "out of order"}
+      - {n: 7, q: "Can we go out here? ~ No, that sign says ___.", answer: "'no exit'"}
+      - {n: 8, q: "Can I have a cigarette? ~ No. It says ___.", answer: "'no smoking'"}
+    lines:
+      - {emma: "Unit 33. Complete the dialogues with the words on the signs. The example: do we pay for things here? I think so. It says queue here. Pause the video and try.", say: "Unit thirty-three. Complete the dialogues with the words on the signs. The example: do we pay for things here? I think so. It says queue here. Pause the video and try.", vi: "Unit 33: hoàn thành hội thoại bằng chữ trên biển báo."}
+      - {tom: "One: no parking. Two: entrance, or way in.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: no vacancies. The hotel is full. Four: please do not disturb.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: sale. Six: out of order. It doesn't work.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: no exit. Eight: no smoking.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write: asking the way and travelling"
+    heading_vi: "Thêm ngoài sách — tạm dừng sau mỗi câu, viết từ còn thiếu"
+    items:
+      - {n: 1, q: "Excuse me, how do I ___ the station?", answer: "get to"}
+      - {n: 2, q: "Go straight on and take the ___ turning on the left.", answer: "second"}
+      - {n: 3, q: "The next train to Oxford leaves from ___.", answer: "platform 6"}
+      - {n: 4, q: "How often do the buses ___?", answer: "run"}
+      - {n: 5, q: "Is there a ___ near here?", answer: "petrol station"}
+      - {n: 6, q: "The bank is ___ the post office.", answer: "opposite"}
+      - {n: 7, q: "It isn't a direct train, so you have to ___ at the next station.", answer: "change"}
+      - {n: 8, q: "Don't drive at five o'clock. It's the ___ hour.", answer: "rush"}
+    lines:
+      - {emma: "Now listen, and write the missing words. Pause the video after each sentence.", vi: "Nghe và viết; tạm dừng sau mỗi câu."}
+      - {emma: "One. Excuse me, how do I get to the station?", focus: 0}
+      - {emma: "Two. Go straight on and take the second turning on the left.", focus: 1}
+      - {emma: "Three. The next train to Oxford leaves from platform six.", focus: 2}
+      - {emma: "Four. How often do the buses run?", focus: 3}
+      - {emma: "Five. Is there a petrol station near here?", focus: 4}
+      - {emma: "Six. The bank is opposite the post office.", focus: 5}
+      - {emma: "Seven. It isn't a direct train, so you have to change at the next station.", focus: 6}
+      - {emma: "Eight. Don't drive at five o'clock. It's the rush hour.", focus: 7}
+      - {tom: "Let's check. One: get to. Two: second. Three: platform six. Four: run.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five: petrol station. Six: opposite. Seven: change. Eight: rush.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Getting around"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, how do you usually get to class?", a: "My flat is about one kilometre from school, so I usually walk. It takes about fifteen minutes.", ask: "emma", by: "tom", phrases: ["It's about … from …", "It takes about …"]}
+      - {q: "Emma, do you ride a motorbike here?", a: "No, I don't. The traffic scares me a bit, so I walk, or I book a motorbike taxi on an app.", ask: "tom", by: "emma", phrases: ["The traffic scares me.", "a motorbike taxi"]}
+      - {q: "How long does it take to get to Da Lat, Tom?", a: "About seven hours by bus, or under an hour by plane.", ask: "emma", by: "tom", phrases: ["About … by bus", "under an hour"]}
+      - {q: "Emma, what's the traffic like in the rush hour?", a: "Terrible! There are traffic jams everywhere, especially at about six in the evening.", ask: "tom", by: "emma", phrases: ["traffic jams", "the rush hour"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, how do you usually get to class?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "My flat is about one kilometre from school, so I usually walk. It takes about fifteen minutes.", reveal: ["0"], vi: "Căn hộ cách trường khoảng một cây số nên em thường đi bộ, mất khoảng mười lăm phút."}
+      - {tom: "Emma, do you ride a motorbike here?", focus: 1}
+      - {emma: "No, I don't. The traffic scares me a bit, so I walk, or I book a motorbike taxi on an app.", reveal: ["1"], vi: "Không; giao thông làm chị hơi sợ nên chị đi bộ hoặc gọi xe ôm qua ứng dụng."}
+      - {emma: "How long does it take to get to Da Lat, Tom?", say: "How long does it take to get to Dah Lot, Tom?", focus: 2}
+      - {tom: "About seven hours by bus, or under an hour by plane.", reveal: ["2"], vi: "Khoảng bảy tiếng đi xe khách, hoặc chưa đến một tiếng đi máy bay."}
+      - {tom: "Emma, what's the traffic like in the rush hour?", focus: 3}
+      - {emma: "Terrible! There are traffic jams everywhere, especially at about six in the evening.", reveal: ["3"], vi: "Kinh khủng! Tắc đường khắp nơi, nhất là khoảng sáu giờ tối."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Getting around"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "How do you usually get to school or work?", hint: "I usually go by … / I walk."}
+      - {q: "How long does it take?", hint: "It takes about … minutes."}
+      - {q: "What's the traffic like in your town?", hint: "There are a lot of … in the rush hour."}
+      - {q: "How do you get from your home to the nearest shop?", hint: "Go straight on, then turn …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "How do you usually get to school or work?", focus: 0, pause: 0.5}
+      - {emma: "How long does it take?", focus: 1, pause: 0.5}
+      - {emma: "What's the traffic like in your town?", focus: 2, pause: 0.5}
+      - {emma: "How do you get from your home to the nearest shop?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, pages 228–229", vi: "chữa bài: Answer key tr. 228–229"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Places · Unit 34", vi: "Tiếp theo: module Places, Unit 34"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages 228 and 229.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages two hundred and twenty-eight and two hundred and twenty-nine.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 228–229."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Places module, with Unit 34. See you there!", say: "Next is the Places module, with Unit thirty-four. See you there!", focus: 3}

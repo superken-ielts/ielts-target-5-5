@@ -454,6 +454,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 44:* module Social English, đưa lên `main` từng unit — xong Unit 60–69 (20 video, P2-79). Còn Unit 70 trở đi; module Language ở cuối file 09 mục 5.8.
   - *Đợt 49:* module Language, đưa lên `main` từng unit — xong Unit 70–80 (22 video, P2-84). Đủ video Unit 1–80 (160 video);
     phiên Review chưa có video — làm nếu người học cần.
+  - *Đợt 50:* người học yêu cầu video cho các phiên Review (P2-85, file 09 mục 5.11).
 - [x] **P2-60** **GENKI Unit 0: gom thành bảy video 7–10 phút, bỏ đếm ngược** (đợt 27, 7 video, 1:00:10), theo yêu cầu người học. Chi tiết: file 07 mục 4.1, 4.4.
   - 19 video 2,5–5 phút của đợt 23 gom thành 7 video theo thứ tự học: Hiragana 1 (Unit 0 học gì, cách xem video, ba loại chữ, nguyên âm, hàng か さ), Hiragana 2 (hàng た → ん, cả bảng), Hiragana 3 (luyện tập, ゛゜, ゃゅょ), Hiragana 4 & Katakana 1 (っ, trường âm, bảng katakana), Katakana 2 (chữ dễ nhầm, dấu và ー, từ mượn, chữ Hán), Greetings, Numbers.
   - Không còn `wait` / `echo`: nhắc lại trong khoảng nghỉ sau mỗi chữ hoặc đọc cùng Yuki; câu đố nghỉ 3 giây (nghe – viết 2,5 giây) rồi tới đáp án, Emma nhắc "Pause the video if you need more time"; viết tay, tự giới thiệu, đếm 1–20 thì tự tạm dừng video.
@@ -603,6 +604,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Word list Unit 70–80 (166 mục) thêm vào `work/wordlist.json` (nay 2250 mục, hết Word list), không sót mục nào; video nghe – viết đủ mọi mục ("chưa hiện: 0").
   - Thẻ từ: Unit 70 có 44 từ (30 + 14), Unit 71 có 43 (25 + 18), Unit 72 có 47 (29 + 18), Unit 73 có 43 (25 + 18), Unit 74 có 45 (27 + 18), Unit 75 có 44 (26 + 18), Unit 76 có 45 (27 + 18), Unit 77 có 43 (25 + 18), Unit 78 có 43 (25 + 18), Unit 79 có 44 (26 + 18), Unit 80 có 44 (26 + 18); `vocab.json` 3739 thẻ, 80 unit.
   - Test: unit khó 71–73, 75, 76, 78, 79 trong test pytest; e2e — thẻ sách 160 video, Unit 1–80 mỗi unit hai nút, 80 thanh từ vựng, 3739 từ.
+- [ ] **P2-85** **Oxford Word Skills Basic: video cho 11 phiên Review, đưa lên `main` từng đợt nhỏ** (đợt 50), theo yêu cầu người học: "làm luôn video của các phiên review, xong rồi commit push luôn". Chi tiết: [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.11.
+  - Mỗi video chữa đủ mọi bài trên các trang Review của module theo Answer key to review units (tr. 225–234): Emma đọc đề và ví dụ, người học tạm dừng làm, Tom đọc đáp án theo nhóm. Ô chữ, lưới chữ, câu đố, tranh dùng hình trong sách, khung đỏ đúng ô của từng từ. Cuối video: Tom ↔ Emma hỏi đáp bằng từ của cả module, "Đến lượt bạn", tổng kết (unit nào sai từ hai câu thì xem lại video của unit đó). Video ngắn thêm "Nghe và viết" 6–8 câu. Mỗi phiên một video, 7–15 phút (Places 4 trang, 14 bài: 11:37).
+  - Công cụ: `box` của mục hình nhận danh sách khung — từ rẽ góc trong ô chữ, nhóm từ rải rác, hai vật ở hai tranh; nhãn ở đoạn đầu.
+  - Đã lên `main`: T1 Basic English (8:15), T2 People (11:10), T3 Everyday life (9:22), T4 Food and drink (7:17), T5 Getting around (7:05), T6 Places (11:37), T7 Study and work (8:54). Còn T8–T11.
+  - Test: `box` nhiều đoạn (khung đỏ ở mọi đoạn, khung sai bị từ chối); video Review — id và phiên, 7–15 phút, không `wait` / `echo`, ffmpeg không thấy khoảng lặng từ 3 giây, có `qa` / `practice` / tổng kết, ít nhất hai cảnh có hình, chương "Unit n" khớp phụ đề "Units a–b · pages x–y" và trang của phiên, các video của một phiên đủ mọi unit của module; e2e — nút video trên thẻ Review.
 
 ### Cổng G2
 

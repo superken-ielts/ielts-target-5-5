@@ -1,0 +1,465 @@
+# Video Oxford Word Skills Basic · Review: People (Unit 8–16) — sách in tr. 42–45, Answer key to review units tr. 225–226.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên bốn
+# trang — Unit 8 hội thoại (10 chỗ trống, thẻ ghi chú của Helena bên trái); Unit 9 ô chữ (11 từ, có từ rẽ góc: date of
+# birth, e-mail address — khung nhiều đoạn); Unit 10 ô chữ (13 từ gia đình) và sửa lỗi (8 câu); Unit 11 bảng động từ
+# (13 từ) và chọn từ (10); Unit 12 trên / dưới thắt lưng (13) và bộ phận ở giữa (6); Unit 13 tả 4 người (tranh trong
+# sách) và sắp xếp tuổi (8); Unit 14 bảng tính từ (10) và hội thoại (8); Unit 15 đoạn văn về Lucy (9) và câu hỏi (8);
+# Unit 16 sửa chính tả (10) và tích cực / tiêu cực (10). Đáp án theo Answer key; Unit 13 bài 1 là đáp án gợi ý.
+# Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến lượt bạn) và tổng kết (unit nào sai từ hai câu thì xem lại video).
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): nhà Tom 6 người (ông, bố mẹ, chị Hoa — y tá ở Hà Nội, em Bao,
+# Tom); Emma giống mẹ (tóc dài gợn sóng nâu sáng, mắt xanh), sợ nhện, hơi sợ giao thông.
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T02-review-people.yaml
+id: T02-review-people
+activity: T2-review
+title: "Review · People"
+subtitle: "Units 8–16 · pages 42–45"
+title_vi: "Ôn tập module People (Unit 8–16): thông tin cá nhân, form, gia đình, động tác, cơ thể, ngoại hình, tính cách, quan hệ, cảm xúc — đủ bài tr. 42–45"
+tag: "PEOPLE · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the People module: Units 8 to 16, on pages 42 to 45. There's a lot to check, so let's start.", say: "Welcome to the review of the People module: Units eight to sixteen, on pages forty-two to forty-five. There's a lot to check, so let's start.", vi: "Ôn tập module People: Unit 8–16, tr. 42–45."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 8: thông tin cá nhân"
+    heading: "Unit 8 · Complete the dialogue using information in the notes. (1–5)"
+    heading_vi: "tr. 42 — Ví dụ: Hello there. Now, what's your family name? ~ Costa. (Answer key tr. 225)"
+    image: {pdf: "course-book", page: 43, clip: [24, 117, 198, 226]}
+    items:
+      - {n: 1, q: "A: Right, and your first ___?   B: Helena.", answer: "name"}
+      - {n: 2, q: "A: OK, Helena, and where do ___ from?", answer: "you come"}
+      - {n: 3, q: "B: I'm ___ Brazil.", answer: "from"}
+      - {n: 4, q: "A: Oh, where in Brazil ___?   B: São Paulo.", answer: "exactly"}
+      - {n: 5, q: "A: Right, and could ___ your address?", answer: "I have"}
+    lines:
+      - {emma: "Unit 8. Complete the dialogue, using the information in the notes to help you. The example: what's your family name? Costa. Pause the video and try.", say: "Unit eight. Complete the dialogue, using the information in the notes to help you. The example: what's your family name? Costa. Pause the video and try.", vi: "Unit 8: hoàn thành hội thoại theo thẻ ghi chú."}
+      - {tom: "One: name. Your first name? Two: you come. Where do you come from?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: from. I'm from Brazil. Four: exactly. Where in Brazil exactly? Five: I have. Could I have your address?", reveal: [3, 4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 8: thông tin cá nhân"
+    heading: "Unit 8 · Complete the dialogue. (6–10)"
+    heading_vi: "tr. 42 — postcode = mã bưu chính; What do you do? = Bạn làm nghề gì?"
+    image: {pdf: "course-book", page: 43, clip: [24, 117, 198, 226]}
+    items:
+      - {n: 6, q: "A: And the ___?   B: It's 05065–002.", answer: "postcode"}
+      - {n: 7, q: "A: And what do you ___?", answer: "do"}
+      - {n: 8, q: "B: I ___ an art teacher.", answer: "'m / am"}
+      - {n: 9, q: "A: Oh, really? And ___ married?   B: Yes, I am.", answer: "are you"}
+      - {n: 10, q: "A: Oh, ___ is he?   B: He's seven.", answer: "how old"}
+    lines:
+      - {emma: "Now gaps 6 to 10.", say: "Now gaps six to ten.", vi: "Chỗ trống 6–10."}
+      - {tom: "Six: postcode. And the postcode? Seven: do. What do you do? That means: what's your job?", reveal: [6, 7], focus: 1}
+      - {tom: "Eight: am, or I'm. I'm an art teacher. Nine: are you. And are you married? Ten: how old. How old is he?", reveal: [8, 9, 10], focus: 4}
+
+  - kind: figure
+    chapter: "Unit 9: điền form"
+    heading: "Unit 9 · Find 11 more words, phrases, or short words from the unit."
+    heading_vi: "tr. 42 — đi lên, xuống hoặc sang ngang; cụm từ có thể rẽ góc. Ví dụ: mother tongue (xuống rồi sang ngang)"
+    image: {pdf: "course-book", page: 43, clip: [24, 444, 242, 618]}
+    items:
+      - {box: [28.2, 447.8, 234.8, 464.8], label: "marital status"}
+      - {box: [220.4, 447.8, 234.8, 591.0], label: "surname"}
+      - {box: [28.2, 469.1, 184.6, 486.1], label: "occupation"}
+      - {box: [72.3, 490.1, 132.8, 507.1], label: "tick"}
+      - {box: [72.3, 511.0, 201.5, 528.0], label: "forename"}
+      - {box: [152.2, 532.0, 184.6, 549.0], label: "Mr"}
+      - {box: [204.8, 490.1, 219.2, 570.1], label: "Miss"}
+      - {box: [[42.6, 490.1, 57.0, 591.0], [42.6, 595.2, 132.8, 612.2]], label: "date of birth"}
+      - {box: [[57.3, 511.0, 71.8, 549.0], [57.3, 532.0, 117.7, 549.0], [103.3, 553.1, 219.2, 570.1]], label: "e-mail address"}
+      - {box: [118.4, 574.0, 234.8, 591.0], label: "daytime"}
+      - {box: [135.3, 595.2, 234.8, 612.2], label: "single"}
+    lines:
+      - {emma: "Unit 9. Find eleven more words, phrases, or short words from the unit. You can go up, down, or across. The example is mother tongue: it goes down, and then across. Pause the video and try.", say: "Unit nine. Find eleven more words, phrases, or short words from the unit. You can go up, down, or across. The example is mother tongue: it goes down, and then across. Pause the video and try.", vi: "Unit 9: tìm thêm 11 từ / cụm từ trong ô chữ."}
+      - {tom: "Marital status, across the top: are you married or single?", focus: 0}
+      - {tom: "Surname, going down on the right. It's your family name.", focus: 1}
+      - {tom: "Occupation: that means your job.", focus: 2}
+      - {tom: "Tick: you tick a box on a form.", focus: 3}
+      - {tom: "Forename: your first name.", focus: 4}
+      - {tom: "Mr, a short word for a man.", say: "Mister, a short word for a man.", focus: 5}
+      - {tom: "Miss, going down: M, I, S, S.", say: "Miss, going down: M. I. S. S.", focus: 6}
+      - {tom: "Date of birth: date of goes down, then birth goes across.", focus: 7}
+      - {tom: "E-mail address. This one turns: down, across, down, and across again.", focus: 8}
+      - {tom: "Daytime, as in your daytime phone number.", focus: 9}
+      - {tom: "And single: not married.", focus: 10}
+
+  - kind: figure
+    chapter: "Unit 10: gia đình"
+    heading: "Unit 10 · 1 Find 13 more family words in the word-square."
+    heading_vi: "tr. 42 — ngang hoặc dọc. Ví dụ: son (dọc, bên phải)"
+    image: {pdf: "course-book", page: 43, clip: [268, 428, 471, 597]}
+    items:
+      - {box: [317.4, 435.2, 463.6, 447.6], label: "relatives"}
+      - {box: [287.3, 448.3, 301.3, 525.7], label: "sister"}
+      - {box: [302.3, 461.1, 429.6, 473.5], label: "daughter"}
+      - {box: [415.6, 448.3, 429.6, 590.7], label: "grandfather"}
+      - {box: [332.5, 487.2, 446.8, 499.6], label: "husband"}
+      - {box: [273.2, 487.2, 287.2, 538.6], label: "aunt"}
+      - {box: [332.5, 500.3, 346.5, 577.7], label: "cousin"}
+      - {box: [302.3, 513.3, 411.6, 525.7], label: "brother"}
+      - {box: [332.5, 526.2, 411.6, 538.6], label: "uncle"}
+      - {box: [317.4, 526.2, 331.4, 577.7], label: "wife"}
+      - {box: [363.1, 552.3, 463.6, 564.8], label: "nephew"}
+      - {box: [273.2, 565.3, 377.1, 577.7], label: "parents"}
+      - {box: [317.4, 578.2, 394.6, 590.7], label: "niece"}
+    lines:
+      - {emma: "Unit 10, exercise 1. Find thirteen more family words in the word square. The example is son. Pause the video and try.", say: "Unit ten, exercise one. Find thirteen more family words in the word square. The example is son. Pause the video and try.", vi: "Unit 10 bài 1: tìm thêm 13 từ chỉ người trong gia đình."}
+      - {tom: "Relatives, across the top: all the people in your family.", focus: 0}
+      - {tom: "Sister, going down.", focus: 1}
+      - {tom: "Daughter.", focus: 2}
+      - {tom: "Grandfather. That's a long one, going down.", focus: 3}
+      - {tom: "Husband.", focus: 4}
+      - {tom: "Aunt, going down on the left.", focus: 5}
+      - {tom: "Cousin.", focus: 6}
+      - {tom: "Brother.", focus: 7}
+      - {tom: "Uncle.", focus: 8}
+      - {tom: "Wife.", focus: 9}
+      - {tom: "Nephew: your brother's or your sister's son.", focus: 10}
+      - {tom: "Parents: your mother and father.", focus: 11}
+      - {tom: "And niece: your brother's or your sister's daughter.", focus: 12}
+
+  - kind: blanks
+    chapter: "Unit 10: gia đình"
+    heading: "Unit 10 · 2 Correct one mistake in each sentence."
+    heading_vi: "tr. 43 — Ví dụ: He's eighteen years. → He's eighteen. (Answer key tr. 226)"
+    items:
+      - {n: 1, q: "My brother has eighteen years old.  →  ___", answer: "My brother is eighteen years old."}
+      - {n: 2, q: "I born in 1990.  →  ___", answer: "I was born in 1990."}
+      - {n: 3, q: "My sister is younger that me.  →  ___", answer: "My sister is younger than me."}
+      - {n: 4, q: "His parents are divorce.  →  ___", answer: "His parents are divorced."}
+      - {n: 5, q: "There are five of we in my family.  →  ___", answer: "There are five of us in my family."}
+      - {n: 6, q: "She is more old than her brother.  →  ___", answer: "She is older than her brother."}
+      - {n: 7, q: "We spend together a lot of time.  →  ___", answer: "We spend a lot of time together."}
+      - {n: 8, q: "Who is the youngest of the family?  →  ___", answer: "Who is the youngest in the family?"}
+    lines:
+      - {emma: "Exercise 2. Correct one mistake in each sentence. The example: he's eighteen years. The correct sentence is: he's eighteen. Pause the video and try.", say: "Exercise two. Correct one mistake in each sentence. The example: he's eighteen years. The correct sentence is: he's eighteen. Pause the video and try.", vi: "Bài 2: sửa một lỗi trong mỗi câu."}
+      - {tom: "One: My brother is eighteen years old. Two: I was born in 1990.", say: "One: My brother is eighteen years old. Two: I was born in nineteen ninety.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: My sister is younger than me. Four: His parents are divorced.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: There are five of us in my family. Six: She is older than her brother.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: We spend a lot of time together. Eight: Who is the youngest in the family?", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 11: động tác"
+    heading: "Unit 11 · 1 Complete the table: using your hands, or using your feet or legs? (1–7)"
+    heading_vi: "tr. 43 — Ví dụ: push → hands (Answer key tr. 226)"
+    items:
+      - {n: 1, q: "walk  →  ___", answer: "feet / legs"}
+      - {n: 2, q: "pick something up  →  ___", answer: "hands"}
+      - {n: 3, q: "stand up  →  ___", answer: "feet / legs"}
+      - {n: 4, q: "hold  →  ___", answer: "hands"}
+      - {n: 5, q: "pull  →  ___", answer: "hands"}
+      - {n: 6, q: "jump  →  ___", answer: "feet / legs"}
+      - {n: 7, q: "carry  →  ___", answer: "hands"}
+    lines:
+      - {emma: "Unit 11, exercise 1. Complete the table with the verbs in the box. Do you use your hands, or your feet or legs? The example: push. You use your hands. Pause the video and try.", say: "Unit eleven, exercise one. Complete the table with the verbs in the box. Do you use your hands, or your feet or legs? The example: push. You use your hands. Pause the video and try.", vi: "Unit 11 bài 1: động từ dùng tay hay dùng chân?"}
+      - {tom: "One: feet / legs. Two: hands. Three: feet / legs.", say: "One: feet or legs. Two: hands. Three: feet or legs.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: hands. Five: hands. Six: feet / legs. Seven: hands.", say: "Four: hands. Five: hands. Six: feet or legs. Seven: hands.", reveal: [4, 5, 6, 7], focus: 6}
+
+  - kind: blanks
+    chapter: "Unit 11: động tác"
+    heading: "Unit 11 · 1 Complete the table. (8–13)"
+    heading_vi: "tr. 43 — Using your hands: 8 từ · Using your feet or legs: 6 từ"
+    items:
+      - {n: 8, q: "drop  →  ___", answer: "hands"}
+      - {n: 9, q: "turn something off  →  ___", answer: "hands"}
+      - {n: 10, q: "run  →  ___", answer: "feet / legs"}
+      - {n: 11, q: "ride  →  ___", answer: "feet / legs"}
+      - {n: 12, q: "put something down  →  ___", answer: "hands"}
+      - {n: 13, q: "climb  →  ___", answer: "feet / legs"}
+    lines:
+      - {emma: "And the other six verbs.", vi: "Sáu động từ còn lại."}
+      - {tom: "Eight: hands. Nine: hands. Ten: feet / legs.", say: "Eight: hands. Nine: hands. Ten: feet or legs.", reveal: [8, 9, 10], focus: 2}
+      - {tom: "Eleven: feet / legs. Twelve: hands. Thirteen: feet / legs.", say: "Eleven: feet or legs. Twelve: hands. Thirteen: feet or legs.", reveal: [11, 12, 13], focus: 5}
+      - {emma: "So, using your hands: push, pick something up, hold, pull, carry, drop, turn something off, and put something down.", vi: "Dùng tay: 8 động từ."}
+      - {tom: "And using your feet or legs: walk, stand up, jump, run, ride, and climb.", vi: "Dùng chân: 6 động từ."}
+
+  - kind: blanks
+    chapter: "Unit 11: động tác"
+    heading: "Unit 11 · 2 Circle the correct word."
+    heading_vi: "tr. 43 — Ví dụ: You get on a bus / a house. → a bus"
+    items:
+      - {n: 1, q: "You can open a door / a light.  →  ___", answer: "a door"}
+      - {n: 2, q: "You can touch a park / a wall.  →  ___", answer: "a wall"}
+      - {n: 3, q: "You can turn on a radio / a watch.  →  ___", answer: "a radio"}
+      - {n: 4, q: "You can pick up a car / a bicycle.  →  ___", answer: "a bicycle"}
+      - {n: 5, q: "You can ride a car / a bicycle.  →  ___", answer: "a bicycle"}
+      - {n: 6, q: "You can hold a bag / a classroom.  →  ___", answer: "a bag"}
+      - {n: 7, q: "You can break some juice / a pencil.  →  ___", answer: "a pencil"}
+      - {n: 8, q: "You can climb a tree / a bus.  →  ___", answer: "a tree"}
+      - {n: 9, q: "You can close a TV / a book.  →  ___", answer: "a book"}
+      - {n: 10, q: "You can sit down on a bed / the sea.  →  ___", answer: "a bed"}
+    lines:
+      - {emma: "Exercise 2. Circle the correct word. The example: you get on a bus, not a house. Pause the video and try.", say: "Exercise two. Circle the correct word. The example: you get on a bus, not a house. Pause the video and try.", vi: "Bài 2: khoanh từ đúng."}
+      - {tom: "One: a door. Two: a wall. Three: a radio.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: a bicycle. Five: a bicycle. Six: a bag.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: a pencil. Eight: a tree. Nine: a book. Ten: a bed.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 12: cơ thể"
+    heading: "Unit 12 · 1 Above or below the waist? Write A (above) or B (below). (1–7)"
+    heading_vi: "tr. 43 — Ví dụ: foot → B · head → A (Answer key tr. 226)"
+    items:
+      - {n: 1, q: "ears  →  ___", answer: "A"}
+      - {n: 2, q: "ankle  →  ___", answer: "B"}
+      - {n: 3, q: "foot  →  ___", answer: "B"}
+      - {n: 4, q: "chest  →  ___", answer: "A"}
+      - {n: 5, q: "shoulder  →  ___", answer: "A"}
+      - {n: 6, q: "chin  →  ___", answer: "A"}
+      - {n: 7, q: "leg  →  ___", answer: "B"}
+    lines:
+      - {emma: "Unit 12, exercise 1. Above or below the waist? Write A for above, or B for below. The examples: foot, B, and head, A. Pause the video and try.", say: "Unit twelve, exercise one. Above or below the waist? Write A for above, or B for below. The examples: foot, B, and head, A. Pause the video and try.", vi: "Unit 12 bài 1: trên thắt lưng (A) hay dưới thắt lưng (B)?"}
+      - {tom: "One: ears, A, above. Two: ankle, B, below. Three: foot, B.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: chest, A. Five: shoulder, A. Six: chin, A. Seven: leg, B.", reveal: [4, 5, 6, 7], focus: 6}
+
+  - kind: blanks
+    chapter: "Unit 12: cơ thể"
+    heading: "Unit 12 · 1 Write A (above) or B (below). (8–13)"
+    heading_vi: "tr. 43 — waist = thắt lưng, eo"
+    items:
+      - {n: 8, q: "knee  →  ___", answer: "B"}
+      - {n: 9, q: "toes  →  ___", answer: "B"}
+      - {n: 10, q: "nose  →  ___", answer: "A"}
+      - {n: 11, q: "bottom  →  ___", answer: "B"}
+      - {n: 12, q: "neck  →  ___", answer: "A"}
+      - {n: 13, q: "mouth  →  ___", answer: "A"}
+    lines:
+      - {emma: "Now words 8 to 13.", say: "Now words eight to thirteen.", vi: "Từ 8–13."}
+      - {tom: "Eight: knee, B. Nine: toes, B. Ten: nose, A.", reveal: [8, 9, 10], focus: 2}
+      - {tom: "Eleven: bottom, B. Twelve: neck, A. Thirteen: mouth, A.", reveal: [11, 12, 13], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 12: cơ thể"
+    heading: "Unit 12 · 2 Write another part of the body which is between the other two."
+    heading_vi: "tr. 43 — Ví dụ: nose … chin → mouth"
+    items:
+      - {n: 1, q: "hand  ___  shoulder", answer: "arm"}
+      - {n: 2, q: "chest  ___  head", answer: "neck"}
+      - {n: 3, q: "wrist  ___  fingers", answer: "hand"}
+      - {n: 4, q: "ankle  ___  toes", answer: "foot"}
+      - {n: 5, q: "back  ___  leg", answer: "bottom"}
+      - {n: 6, q: "eyes  ___  mouth", answer: "nose"}
+    lines:
+      - {emma: "Exercise 2. Write another part of the body which is between the other two. The example: between your nose and your chin, there's your mouth. Pause the video and try.", say: "Exercise two. Write another part of the body which is between the other two. The example: between your nose and your chin, there's your mouth. Pause the video and try.", vi: "Bài 2: bộ phận cơ thể nằm giữa hai bộ phận kia."}
+      - {tom: "One: arm. Two: neck. Three: hand.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: foot. Five: bottom. Six: nose.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "Unit 13: tả người"
+    heading: "Unit 13 · 1 Write about the people."
+    heading_vi: "tr. 44 — đáp án gợi ý (Answer key tr. 226); câu của bạn có thể khác"
+    image: {pdf: "course-book", page: 45, clip: [40, 77, 484, 228]}
+    items:
+      - {box: [132, 81, 216.5, 202], label: "1 · short, overweight, moustache"}
+      - {box: [220, 81, 304.5, 202], label: "2 · long, blonde, curly hair"}
+      - {box: [308, 81, 392.5, 202], label: "3 · fair, wavy hair, beard"}
+      - {box: [396, 81, 481, 202], label: "4 · short, grey hair, elderly"}
+    lines:
+      - {emma: "Unit 13, exercise 1. Write about the people. The example: she's tall, slim and attractive. She's got medium-length, dark brown hair. She's a teenager. Pause the video and write about people 1 to 4. Then listen to Tom's answers. Yours can be different.", say: "Unit thirteen, exercise one. Write about the people. The example: she's tall, slim and attractive. She's got medium-length, dark brown hair. She's a teenager. Pause the video and write about people one to four. Then listen to Tom's answers. Yours can be different.", vi: "Unit 13 bài 1: tả bốn người trong tranh (đáp án gợi ý)."}
+      - {tom: "One: he's short and overweight. He's got short, brown hair and a moustache. He's middle-aged.", focus: 0}
+      - {tom: "Two: she's average height and average weight. She's got long, blonde, curly hair. She's a teenager, or a young person.", focus: 1}
+      - {tom: "Three: he's got medium-length, fair, wavy hair. He's got brown eyes and a beard. He's an adult.", focus: 2}
+      - {tom: "Four: she's attractive. She's got short, grey hair and brown eyes. She's elderly.", focus: 3}
+
+  - kind: blanks
+    chapter: "Unit 13: tả người"
+    heading: "Unit 13 · 2 Put the words in order from young (1) to old (9)."
+    heading_vi: "tr. 44 — Ví dụ: a baby = 1"
+    items:
+      - {n: 2, q: "___", answer: "a child"}
+      - {n: 3, q: "___", answer: "a teenager"}
+      - {n: 4, q: "___", answer: "in your mid-twenties"}
+      - {n: 5, q: "___", answer: "in your early thirties"}
+      - {n: 6, q: "___", answer: "in your late thirties"}
+      - {n: 7, q: "___", answer: "middle-aged"}
+      - {n: 8, q: "___", answer: "in your early sixties"}
+      - {n: 9, q: "___", answer: "elderly"}
+    lines:
+      - {emma: "Exercise 2. Put the words in order, from young, number one, to old, number nine. Number one is a baby. Pause the video and try.", say: "Exercise two. Put the words in order, from young, number one, to old, number nine. Number one is a baby. Pause the video and try.", vi: "Bài 2: sắp xếp từ trẻ (1) đến già (9)."}
+      - {tom: "Two: a child. Three: a teenager.", reveal: [2, 3], focus: 1}
+      - {tom: "Four: in your mid-twenties. Five: in your early thirties. Six: in your late thirties.", reveal: [4, 5, 6], focus: 4}
+      - {tom: "Seven: middle-aged. Eight: in your early sixties. Nine: elderly.", reveal: [7, 8, 9], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 14: tính cách"
+    heading: "Unit 14 · 1 Complete the table: positive, negative, or positive or negative?"
+    heading_vi: "tr. 44 — Ví dụ: friendly → positive · unfriendly → negative (Answer key tr. 226)"
+    items:
+      - {n: 1, q: "funny  →  ___", answer: "positive"}
+      - {n: 2, q: "stupid  →  ___", answer: "negative"}
+      - {n: 3, q: "quiet  →  ___", answer: "positive or negative"}
+      - {n: 4, q: "clever  →  ___", answer: "positive"}
+      - {n: 5, q: "horrible  →  ___", answer: "negative"}
+      - {n: 6, q: "kind  →  ___", answer: "positive"}
+      - {n: 7, q: "untidy  →  ___", answer: "negative"}
+      - {n: 8, q: "sociable  →  ___", answer: "positive"}
+      - {n: 9, q: "organized  →  ___", answer: "positive or negative"}
+      - {n: 10, q: "serious  →  ___", answer: "positive or negative"}
+    lines:
+      - {emma: "Unit 14, exercise 1. Complete the table with words from the box. Are they positive, negative, or positive or negative? The examples: friendly is positive, and unfriendly is negative. Pause the video and try.", say: "Unit fourteen, exercise one. Complete the table with words from the box. Are they positive, negative, or positive or negative? The examples: friendly is positive, and unfriendly is negative. Pause the video and try.", vi: "Unit 14 bài 1: tính từ tích cực, tiêu cực, hay cả hai?"}
+      - {tom: "One: positive. Two: negative. Three: positive or negative.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: positive. Five: negative. Six: positive.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: negative. Eight: positive. Nine: positive or negative. Ten: positive or negative.", reveal: [7, 8, 9, 10], focus: 9}
+      - {emma: "Quiet, organized and serious can be positive or negative. It depends on the person, and the situation.", focus: 9, vi: "quiet, organized, serious: tốt hay không tùy người, tùy hoàn cảnh."}
+
+  - kind: blanks
+    chapter: "Unit 14: tính cách"
+    heading: "Unit 14 · 2 Complete the dialogues."
+    heading_vi: "tr. 44 — Ví dụ: She's nice. ~ Yes, very pleasant."
+    items:
+      - {n: 1, q: "She doesn't do any work. ~ No, she's very ___.", answer: "lazy"}
+      - {n: 2, q: "Does she meet new people easily? ~ No, she's very ___.", answer: "shy"}
+      - {n: 3, q: "Did you live in the same place? ~ Yes, we ___ a flat.", answer: "shared"}
+      - {n: 4, q: "I really like being with her. ~ Yes, she's great ___.", answer: "fun"}
+      - {n: 5, q: "She's clever, isn't she? ~ Yes, very ___.", answer: "intelligent"}
+      - {n: 6, q: "Were you with other people? ~ No, I was ___.", answer: "on my own"}
+      - {n: 7, q: "She makes me laugh. ~ I know, she's very ___.", answer: "funny"}
+      - {n: 8, q: "She plans everything. ~ Yes, she's very ___.", answer: "organized"}
+    lines:
+      - {emma: "Exercise 2. Complete the dialogues. The example: she's nice. Yes, very pleasant. Pause the video and try.", say: "Exercise two. Complete the dialogues. The example: she's nice. Yes, very pleasant. Pause the video and try.", vi: "Bài 2: hoàn thành hội thoại."}
+      - {tom: "One: No, she's very lazy. Two: No, she's very shy.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: Yes, we shared a flat. Four: Yes, she's great fun.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: Yes, very intelligent. Six: No, I was on my own.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: I know, she's very funny. Eight: Yes, she's very organized.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 15: các mối quan hệ"
+    heading: "Unit 15 · 1 Circle the correct word."
+    heading_vi: "tr. 45 — Ví dụ: Lucy met / knew John at a disco when she was just twenty. → met (Answer key tr. 226)"
+    items:
+      - {n: 1, q: "She (1) got / went out with him for a year.  →  ___", answer: "went"}
+      - {n: 2, q: "… he took her to Paris where they got (2) marry / married.  →  ___", answer: "married"}
+      - {n: 3, q: "They have a very good (3) relation / relationship …  →  ___", answer: "relationship"}
+      - {n: 4, q: "… and they (4) get / go on well with each other's family, too.  →  ___", answer: "get"}
+      - {n: 5, q: "Last year, they (5) got / had a baby girl called Paula.  →  ___", answer: "had"}
+      - {n: 6, q: "They've been (6) together / each other for eight years now.  →  ___", answer: "together"}
+      - {n: 7, q: "I don't think they will ever split (7) off / up …  →  ___", answer: "up"}
+      - {n: 8, q: "… or (8) get / go divorced …  →  ___", answer: "get"}
+      - {n: 9, q: "… because they are a very happy (9) couple / two.  →  ___", answer: "couple"}
+    lines:
+      - {emma: "Unit 15, exercise 1. Circle the correct word in the text about Lucy and John. The example: Lucy met John at a disco when she was just twenty. Pause the video and try.", say: "Unit fifteen, exercise one. Circle the correct word in the text about Lucy and John. The example: Lucy met John at a disco when she was just twenty. Pause the video and try.", vi: "Unit 15 bài 1: khoanh từ đúng trong đoạn văn về Lucy."}
+      - {tom: "One: went. Two: married. Three: relationship.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: get. Five: had. Six: together.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: up. Eight: get. Nine: couple.", reveal: [7, 8, 9], focus: 8}
+      - {emma: "Notice the phrases: go out with someone, get married, get on well, split up, and get divorced.", focus: 7, vi: "Cụm từ: go out with, get married, get on well, split up, get divorced."}
+
+  - kind: blanks
+    chapter: "Unit 15: các mối quan hệ"
+    heading: "Unit 15 · 2 Complete the questions with a verb from the box."
+    heading_vi: "tr. 45 — become (×2), is (×2), give, get (×2), see. Ví dụ: Are they married?"
+    items:
+      - {n: 1, q: "How did you ___ to know Jack?", answer: "get"}
+      - {n: 2, q: "When did you ___ friends with Jana?", answer: "become"}
+      - {n: 3, q: "___ Elena your closest friend?", answer: "Is"}
+      - {n: 4, q: "Do you ___ your ex-boyfriend often?", answer: "see"}
+      - {n: 5, q: "Does your mother ___ you good advice?", answer: "give"}
+      - {n: 6, q: "How did you ___ flatmates?", answer: "become"}
+      - {n: 7, q: "Do you ___ on well with your sister?", answer: "get"}
+      - {n: 8, q: "___ your cousin divorced?", answer: "Is"}
+    lines:
+      - {emma: "Exercise 2. Complete the questions with a verb from the box. The example: are they married? Pause the video and try.", say: "Exercise two. Complete the questions with a verb from the box. The example: are they married? Pause the video and try.", vi: "Bài 2: điền động từ trong khung vào câu hỏi."}
+      - {tom: "One: get. How did you get to know Jack? Two: become. When did you become friends with Jana?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: is. Is Elena your closest friend? Four: see. Do you see your ex-boyfriend often?", reveal: [3, 4], focus: 3}
+      - {tom: "Five: give. Does your mother give you good advice? Six: become. How did you become flatmates?", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: get. Do you get on well with your sister? Eight: is. Is your cousin divorced?", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 16: cảm xúc"
+    heading: "Unit 16 · 1 Correct the spelling mistakes."
+    heading_vi: "tr. 45 — Ví dụ: He's frightend. → frightened (Answer key tr. 226)"
+    items:
+      - {n: 1, q: "Why are they exited?  →  ___", answer: "excited"}
+      - {n: 2, q: "I'm hangry.  →  ___", answer: "hungry"}
+      - {n: 3, q: "She was very suprised.  →  ___", answer: "surprised"}
+      - {n: 4, q: "I think he was embarassed.  →  ___", answer: "embarrassed"}
+      - {n: 5, q: "I'm very worrid.  →  ___", answer: "worried"}
+      - {n: 6, q: "I feel tierd.  →  ___", answer: "tired"}
+      - {n: 7, q: "She's scard of dogs.  →  ___", answer: "scared"}
+      - {n: 8, q: "Is he nervos?  →  ___", answer: "nervous"}
+      - {n: 9, q: "What's the mater?  →  ___", answer: "matter"}
+      - {n: 10, q: "She's thursty.  →  ___", answer: "thirsty"}
+    lines:
+      - {emma: "Unit 16, exercise 1. Correct the spelling mistakes. The example: frightened, F, R, I, G, H, T, E, N, E, D. Pause the video and try.", say: "Unit sixteen, exercise one. Correct the spelling mistakes. The example: frightened, F. R. I. G. H. T. E. N. E. D. Pause the video and try.", vi: "Unit 16 bài 1: sửa lỗi chính tả."}
+      - {tom: "One: excited, with a C after the X. Two: hungry, with a U.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: surprised: S, U, R, P, R, I, S, E, D. Four: embarrassed, with double R and double S.", say: "Three: surprised: S. U. R. P. R. I. S. E. D. Four: embarrassed, with double R and double S.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: worried: W, O, R, R, I, E, D. Six: tired: T, I, R, E, D. Seven: scared: S, C, A, R, E, D.", say: "Five: worried: W. O. double R. I. E. D. Six: tired: T. I. R. E. D. Seven: scared: S. C. A. R. E. D.", reveal: [5, 6, 7], focus: 6}
+      - {tom: "Eight: nervous, with O, U, S at the end. Nine: matter, with double T. Ten: thirsty, with an I.", say: "Eight: nervous, with O. U. S. at the end. Nine: matter, with double T. Ten: thirsty, with an I.", reveal: [8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 16: cảm xúc"
+    heading: "Unit 16 · 2 Are these feelings positive or negative? Write P or N."
+    heading_vi: "tr. 45 — Ví dụ: She's very sad. → N"
+    items:
+      - {n: 1, q: "My daughter's excited about the dog.  →  ___", answer: "P"}
+      - {n: 2, q: "She's really unhappy at the moment.  →  ___", answer: "N"}
+      - {n: 3, q: "He was embarrassed about it.  →  ___", answer: "N"}
+      - {n: 4, q: "I don't feel well.  →  ___", answer: "N"}
+      - {n: 5, q: "It's freezing in this room.  →  ___", answer: "N"}
+      - {n: 6, q: "My brother's in love.  →  ___", answer: "P"}
+      - {n: 7, q: "He's scared of her.  →  ___", answer: "N"}
+      - {n: 8, q: "I was very upset about it.  →  ___", answer: "N"}
+      - {n: 9, q: "I felt nervous before I met him.  →  ___", answer: "N"}
+      - {n: 10, q: "They're all happy.  →  ___", answer: "P"}
+    lines:
+      - {emma: "Exercise 2. Are these feelings positive or negative? Write P or N. The example: she's very sad. N. Pause the video and try.", say: "Exercise two. Are these feelings positive or negative? Write P or N. The example: she's very sad. N. Pause the video and try.", vi: "Bài 2: cảm xúc tích cực (P) hay tiêu cực (N)?"}
+      - {tom: "One: positive. Two: negative.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: negative. Four: negative. Five: negative.", reveal: [3, 4, 5], focus: 4}
+      - {tom: "Six: positive. Seven: negative.", reveal: [6, 7], focus: 6}
+      - {tom: "Eight: negative. Nine: negative. Ten: positive.", reveal: [8, 9, 10], focus: 9}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · People"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, how many people are there in your family?", a: "There are six of us: my grandfather, my parents, my sister Hoa, my younger brother Bao, and me.", ask: "emma", by: "tom", phrases: ["There are … of us.", "my younger brother"]}
+      - {q: "Emma, who do you look like?", a: "I look like my mother. I've got long, wavy, light brown hair, and blue eyes.", ask: "tom", by: "emma", phrases: ["I look like …", "I've got … hair"]}
+      - {q: "What's your sister like, Tom?", a: "Hoa's kind and sociable. She's a nurse in Hanoi, and she calls me almost every evening.", ask: "emma", by: "tom", phrases: ["What's she like?", "kind and sociable"]}
+      - {q: "Emma, what are you scared of?", a: "I'm scared of spiders! And I'm a bit scared of the traffic here.", ask: "tom", by: "emma", phrases: ["I'm scared of …", "a bit"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, how many people are there in your family?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "There are six of us: my grandfather, my parents, my sister Hoa, my younger brother Bao, and me.", say: "There are six of us: my grandfather, my parents, my sister Whah, my younger brother Bao, and me.", reveal: ["0"], vi: "Nhà em có sáu người: ông, bố mẹ, chị Hoa, em trai Bao và em."}
+      - {tom: "Emma, who do you look like?", focus: 1}
+      - {emma: "I look like my mother. I've got long, wavy, light brown hair, and blue eyes.", reveal: ["1"], vi: "Chị giống mẹ: tóc dài gợn sóng màu nâu sáng, mắt xanh."}
+      - {emma: "What's your sister like, Tom?", focus: 2}
+      - {tom: "Hoa's kind and sociable. She's a nurse in Hanoi, and she calls me almost every evening.", say: "Whah's kind and sociable. She's a nurse in Ha-noy, and she calls me almost every evening.", reveal: ["2"], vi: "Chị Hoa tốt bụng, hòa đồng; là y tá ở Hà Nội, tối nào cũng gọi cho em."}
+      - {tom: "Emma, what are you scared of?", focus: 3}
+      - {emma: "I'm scared of spiders! And I'm a bit scared of the traffic here.", reveal: ["3"], vi: "Chị sợ nhện, và hơi sợ giao thông ở đây."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · People"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "How many people are there in your family?", hint: "There are … of us: …"}
+      - {q: "What do you look like?", hint: "I'm … I've got … hair and … eyes."}
+      - {q: "What are you like?", hint: "I'm quite … and very …"}
+      - {q: "How do you feel before an exam?", hint: "I feel … / I get …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "How many people are there in your family?", focus: 0, pause: 0.5}
+      - {emma: "What do you look like?", focus: 1, pause: 0.5}
+      - {emma: "What are you like?", focus: 2, pause: 0.5}
+      - {emma: "How do you feel before an exam?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, pages 225–226", vi: "chữa bài: Answer key tr. 225–226"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Everyday life · Unit 17", vi: "Tiếp theo: module Everyday life, Unit 17"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages 225 and 226.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages two hundred and twenty-five and two hundred and twenty-six.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 225–226."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Everyday life module, with Unit 17. See you there!", say: "Next is the Everyday life module, with Unit seventeen. See you there!", focus: 3}

@@ -454,13 +454,13 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Oxford Word Skills Basic: 92 phiên 30 phút; Unit 1–80 mỗi unit một video (7–10 phút, unit khó tới 15 phút) và một video nghe – viết 10 phút; phiên Unit 6 mở trang sách và Answer key", async () => {
+  await step("Oxford Word Skills Basic: 92 phiên 30 phút; Unit 1–80 mỗi unit một video (7–10 phút, unit khó tới 15 phút) và một video nghe – viết 10 phút; phiên Review có video chữa bài; phiên Unit 6 mở trang sách và Answer key", async () => {
     await page.click('nav button[data-go="book"]');
     await page.waitForSelector("#p-book .bk-lib");
     const card = page.locator("#p-book .bk-lib", { hasText: "Oxford Word Skills Basic" });
     const text = await card.textContent();
     assert.match(text, /Elementary – Pre-intermediate · CEFR A1 → A2/);
-    assert.match(text, /81 unit · 11 test · 160 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM)
+    assert.match(text, /81 unit · 11 test · 167 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM); đợt 50: + video Review
     assert.match(text, /92 phiên × 30 phút/);
     await card.locator(".btn-primary").click();
     await page.waitForSelector("#p-book .bk-next");
@@ -521,6 +521,19 @@ try{
       assert.ok(m && +m[1] >= (hard.includes(unit) ? 10 : 7) && +m[1] < top, unit + ": " + got[0]);
       const d = got[1].match(/^▶ Dictation · listen and write: .* · (\d+):\d\d$/);
       assert.ok(d && +d[1] >= 9 && +d[1] <= 10, unit + ": " + got[1]);
+    }
+    // đợt 50: phiên Review cuối module có một video chữa đủ bài trên các trang Review (7–15 phút)
+    const reviews = [["Review · Basic English", ["Units 1–7 · pages 23–25"]], ["Review · People", ["Units 8–16 · pages 42–45"]],
+                     ["Review · Everyday life", ["Units 17–23 · pages 61–64"]], ["Review · Food and drink", ["Units 24–28 · pages 75–77"]],
+                     ["Review · Getting around", ["Units 29–33 · pages 87–89"]], ["Review · Places", ["Units 34–41 · pages 105–108"]],
+                     ["Review · Study and work", ["Units 42–47 · pages 122–125"]]];
+    for(const [title, labels] of reviews){
+      const got = await page.locator("#p-book .bk-unit", { hasText: title }).locator(".bk-vids button").allTextContents();
+      assert.equal(got.length, labels.length, title);
+      labels.forEach((label, i) => {
+        const m = got[i].match(/^▶ (.*) · (\d+):\d\d$/);
+        assert.ok(m && m[1] === label && +m[2] >= 7 && +m[2] < 15, title + ": " + got[i]);
+      });
     }
     const u6 = page.locator("#p-book .bk-unit", { hasText: "Unit 6 · English language words" });
     assert.match(await u6.textContent(), /Trang 21 · 1 phiên/);         // unit một trang: không ghi "Trang 21–21"
