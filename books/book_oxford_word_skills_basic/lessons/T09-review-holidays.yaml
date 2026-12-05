@@ -1,0 +1,288 @@
+# Video Oxford Word Skills Basic · Review: Holidays (Unit 54–59) — sách in tr. 150–152, Answer key to review units tr. 231–232.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên ba
+# trang — Unit 54 tìm từ trong đoạn văn theo nghĩa (9, khung đôi: dòng nghĩa và từ trong đoạn văn); Unit 55 ghép 1–10 với a–k
+# và hội thoại về khách sạn (8; Answer key in "suite", đúng là en suite — video nói rõ); Unit 56 ghép 1–9 với a–j và câu ở
+# sân bay (10, quá khứ đơn ở 6–10); Unit 57 từ thiếu ở mỗi dòng (8, khung ba đoạn: dòng trả lời, chỗ thiếu, từ trong khung);
+# Unit 58 sửa lỗi (8); Unit 59 từ bắt đầu bằng p và c (13, hai cảnh) và câu hỏi ở bưu điện, ngân hàng (6). Đáp án theo Answer
+# key. Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến lượt bạn) và tổng kết.
+# Chi tiết nhân vật (khớp file 09 mục 5.7, Unit 54–59): Tom chưa từng ra nước ngoài, đạt IELTS 5.5 thì năm sau có thể sang Úc
+# (cần visa du học); thích ghế cạnh cửa sổ, hành lý xách tay chỉ một ba lô. Emma tháng Tư ở một khách sạn nhỏ cạnh biển ở Mũi
+# Né (phòng có phòng tắm riêng, giá gồm bữa sáng); tháng trước gửi thiệp sinh nhật cho bà ở Anh.
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T09-review-holidays.yaml
+id: T09-review-holidays
+activity: T9-review
+title: "Review · Holidays"
+subtitle: "Units 54–59 · pages 150–152"
+title_vi: "Ôn tập module Holidays (Unit 54–59): chuẩn bị đi nghỉ, khách sạn, sân bay, nghỉ ở biển, tham quan, ngân hàng và bưu điện — đủ bài tr. 150–152"
+tag: "HOLIDAYS · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Holidays module: Units 54 to 59, on pages 150 to 152.", say: "Welcome to the review of the Holidays module: Units fifty-four to fifty-nine, on pages one hundred and fifty to one hundred and fifty-two.", vi: "Ôn tập module Holidays: Unit 54–59, tr. 150–152."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: figure
+    chapter: "Unit 54: chuẩn bị đi nghỉ"
+    heading: "Unit 54 · Read the text on the right. Find words in the text to match the meanings."
+    heading_vi: "tr. 150 — Ví dụ: of another country which is not your country → foreign (Answer key tr. 231)"
+    image: {pdf: "course-book", page: 151, clip: [26, 96, 484, 300]}
+    items:
+      - {box: [[34.5, 147.5, 203.1, 161.3], [419.3, 115.9, 454.7, 129.0]], label: "1 · arrange"}
+      - {box: [[34.5, 163.0, 246.7, 176.5], [395.1, 219.6, 433.0, 233.1]], label: "2 · currency"}
+      - {box: [[34.5, 177.8, 294.2, 191.6], [407.0, 232.9, 425.5, 244.2]], label: "3 · hire"}
+      - {box: [[34.5, 192.9, 227.6, 206.7], [384.7, 102.6, 430.9, 116.1]], label: "4 · go abroad"}
+      - {box: [[34.5, 208.0, 289.1, 221.8], [445.5, 102.6, 476.5, 116.1]], label: "5 · holiday"}
+      - {box: [[34.5, 222.8, 313.6, 236.9], [413.9, 141.9, 438.1, 155.3]], label: "6 · book"}
+      - {box: [[34.5, 237.9, 310.0, 251.7], [438.3, 258.9, 460.4, 271.9]], label: "7 · pack"}
+      - {box: [[34.5, 253.0, 212.1, 266.8], [445.5, 141.9, 470.9, 155.3]], label: "8 · flight"}
+      - {box: [[34.5, 267.8, 247.7, 281.9], [378.6, 154.8, 448.5, 167.9]], label: "9 · accommodation"}
+    lines:
+      - {emma: "Unit 54. Read the text on the right, and find words in the text to match the meanings.", say: "Unit fifty-four. Read the text on the right, and find words in the text to match the meanings.", vi: "Unit 54: tìm từ trong đoạn văn bên phải hợp với nghĩa."}
+      - {emma: "The example: of another country, which is not your country: foreign. Pause the video and try.", vi: "Ví dụ: của nước khác, không phải nước mình → foreign."}
+      - {tom: "One: plan or organize: arrange.", focus: 0}
+      - {tom: "Two: money that a country uses: currency.", say: "Two: money that a country yoozes: currency.", focus: 1}
+      - {tom: "Three: pay to use something for a short time: hire. You can hire a car.", focus: 2}
+      - {tom: "Four: go to another country: go abroad.", focus: 3}
+      - {tom: "Five: a time when you don't have to work: a holiday.", focus: 4}
+      - {tom: "Six: arrange and pay for something in advance: book. Book a flight.", focus: 5}
+      - {tom: "Seven: put your things in a bag before you travel: pack. Pack your suitcase.", focus: 6}
+      - {tom: "Eight: a journey by plane: a flight.", focus: 7}
+      - {tom: "Nine: a place to stay, for example a hotel: accommodation.", focus: 8}
+
+  - kind: blanks
+    chapter: "Unit 55: khách sạn"
+    heading: "Unit 55 · 1 Match 1–10 with a–k."
+    heading_vi: "tr. 150 — a conditioning · b a shame · c in the price · d access · e room · f not · g TV · h heating · i mind · j service · k a room; ví dụ: double → e"
+    items:
+      - {n: 1, q: "central  →  ___", answer: "h · central heating"}
+      - {n: 2, q: "air  →  ___", answer: "a · air conditioning"}
+      - {n: 3, q: "internet  →  ___", answer: "d · internet access"}
+      - {n: 4, q: "room  →  ___", answer: "j · room service"}
+      - {n: 5, q: "satellite  →  ___", answer: "g · satellite TV"}
+      - {n: 6, q: "I'm afraid  →  ___", answer: "f · I'm afraid not"}
+      - {n: 7, q: "never  →  ___", answer: "i · never mind"}
+      - {n: 8, q: "book  →  ___", answer: "k · book a room"}
+      - {n: 9, q: "what  →  ___", answer: "b · what a shame"}
+      - {n: 10, q: "included  →  ___", answer: "c · included in the price"}
+    lines:
+      - {emma: "Unit 55, exercise 1. Match one to ten with a to k. The example: double room, that's e. Pause the video and try.", say: "Unit fifty-five, exercise one. Match one to ten with a to k. The example: double room, that's e. Pause the video and try.", vi: "Unit 55 bài 1: ghép 1–10 với a–k (các chữ a–k ở dòng trên)."}
+      - {tom: "One: h, central heating. Two: a, air conditioning. Three: d, internet access.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: j, room service. Five: g, satellite TV. Six: f, I'm afraid not.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: i, never mind. Eight: k, book a room. Nine: b, what a shame. Ten: c, included in the price.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Unit 55: khách sạn"
+    heading: "Unit 55 · 2 Complete the conversation."
+    heading_vi: "tr. 150 — Ví dụ: A Can you recommend a good hotel in New York? (Answer key tr. 231)"
+    items:
+      - {n: 1, q: "B: Yes, we ___ in a great hotel last year – the Excelsior.", answer: "stayed"}
+      - {n: 2, q: "A: Did all the rooms have a bathroom? B: Yes, they were all ___ .", answer: "en suite"}
+      - {n: 3, q: "A: And did it have a minibar, and TV and everything? B: Yes, the room ___ were great.", answer: "facilities"}
+      - {n: 4, q: "B: And the hotel ___ were really friendly and helpful too.", answer: "staff"}
+      - {n: 5, q: "A: How about the food? B: It was really good – in fact, it was ___ .", answer: "delicious"}
+      - {n: 6, q: "B: And the hotel wasn't too expensive – it was about $50 a ___ .", answer: "night"}
+      - {n: 7, q: "A: That's good, isn't it? And has it got ___ ? B: I don't know. We didn't have a car.", answer: "parking"}
+      - {n: 8, q: "A: It sounds perfect. I think I'll ___ a room, then.", answer: "book"}
+    lines:
+      - {emma: "Exercise 2. Complete the conversation. The example: can you recommend a good hotel in New York? Pause the video and try.", say: "Exercise two. Complete the conversation. The example: can you recommend a good hotel in New York? Pause the video and try.", vi: "Bài 2: hoàn thành hội thoại về khách sạn."}
+      - {tom: "One: stayed. We stayed in a great hotel last year. Two: en suite. Yes, they were all en suite.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: facilities. The room facilities were great. Four: staff. The hotel staff were really friendly.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: delicious. In fact, it was delicious. Six: night. It was about $50 a night.", say: "Five: delicious. In fact, it was delicious. Six: night. It was about fifty dollars a night.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: parking. Has it got parking? Eight: book. I think I'll book a room, then.", reveal: [7, 8], focus: 7}
+      - {emma: "Number two: the answer key says suite, but the correct answer is en suite: every room has its own bathroom.", focus: 1, vi: "Answer key tr. 231 in “suite” — đúng là en suite (phòng có phòng tắm riêng)."}
+
+  - kind: blanks
+    chapter: "Unit 56: ở sân bay"
+    heading: "Unit 56 · 1 Match 1–9 with a–j."
+    heading_vi: "tr. 151 — a luggage · b belt · c closed · d seat · e seven · f card · g call · h control · i desk · j board; ví dụ: departures → j"
+    items:
+      - {n: 1, q: "check-in  →  ___", answer: "i · check-in desk"}
+      - {n: 2, q: "gate  →  ___", answer: "e · gate seven"}
+      - {n: 3, q: "last  →  ___", answer: "g · last call"}
+      - {n: 4, q: "passport  →  ___", answer: "h · passport control"}
+      - {n: 5, q: "seat  →  ___", answer: "b · seat belt"}
+      - {n: 6, q: "hand  →  ___", answer: "a · hand luggage"}
+      - {n: 7, q: "aisle  →  ___", answer: "d · aisle seat"}
+      - {n: 8, q: "boarding  →  ___", answer: "f · boarding card"}
+      - {n: 9, q: "flight  →  ___", answer: "c · flight closed"}
+    lines:
+      - {emma: "Unit 56, exercise 1. Match one to nine with a to j. The example: departures board, that's j. Pause the video and try.", say: "Unit fifty-six, exercise one. Match one to nine with a to j. The example: departures board, that's j. Pause the video and try.", vi: "Unit 56 bài 1: ghép 1–9 với a–j (các chữ a–j ở dòng trên)."}
+      - {tom: "One: i, check-in desk. Two: e, gate seven. Three: g, last call.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: h, passport control. Five: b, seat belt. Six: a, hand luggage.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: d, aisle seat. Eight: f, boarding card. Nine: c, flight closed.", reveal: [7, 8, 9], focus: 8}
+
+  - kind: blanks
+    chapter: "Unit 56: ở sân bay"
+    heading: "Unit 56 · 2 Complete the sentences with one word. Use the Past Simple in 6–10."
+    heading_vi: "tr. 151 — câu 6–10 dùng quá khứ đơn (Answer key tr. 231)"
+    items:
+      - {n: 1, q: "I couldn't carry my suitcases, so I put them on a ___ .", answer: "trolley"}
+      - {n: 2, q: "I had to show my passport and ___ at the check-in desk.", answer: "ticket"}
+      - {n: 3, q: "I put my luggage on the ___ and it was 25 kilos.", answer: "scales"}
+      - {n: 4, q: "The check-in person said, 'Have a good ___ '.", answer: "flight"}
+      - {n: 5, q: "I was an hour late because my flight was ___ .", answer: "delayed"}
+      - {n: 6, q: "When I ___ on the plane, somebody was in my seat.", answer: "got"}
+      - {n: 7, q: "I ___ my seat belt and started reading the in-flight magazine.", answer: "fastened"}
+      - {n: 8, q: "It was sunny when we took off, but it was raining when the plane ___ at Manchester Airport.", answer: "landed"}
+      - {n: 9, q: "After we got off the plane, we went and ___ our luggage.", answer: "collected"}
+      - {n: 10, q: "When I ___ through customs, there was nobody there.", answer: "went / walked"}
+    lines:
+      - {emma: "Unit 56, exercise 2. Complete the sentences with one word. Use the past simple in questions six to ten. Pause the video and try.", say: "Unit fifty-six, exercise two. Complete the sentences with one word. Yooz the past simple in questions six to ten. Pause the video and try.", vi: "Unit 56 bài 2: điền một từ; câu 6–10 dùng quá khứ đơn."}
+      - {tom: "One: trolley. I put them on a trolley. Two: ticket. My passport and ticket.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: scales. I put my luggage on the scales. Four: flight. Have a good flight. Five: delayed. My flight was delayed.", reveal: [3, 4, 5], focus: 4}
+      - {tom: "Six: got. When I got on the plane. Seven: fastened. I fastened my seat belt. Eight: landed. When the plane landed.", reveal: [6, 7, 8], focus: 7}
+      - {tom: "Nine: collected. We went and collected our luggage. Ten: went, or walked. When I went through customs.", reveal: [9, 10], focus: 9}
+
+  - kind: figure
+    chapter: "Unit 57: nghỉ ở biển"
+    heading: "Unit 57 · One word is missing in each line of the text. Write a word from the box at the end."
+    heading_vi: "tr. 151 — sunbathed · went · get · perfect · holiday · or · flew · rented · resort; ví dụ: We had a lovely (holiday) in France"
+    image: {pdf: "course-book", page: 152, clip: [26, 390, 470, 594]}
+    items:
+      - {box: [[280.5, 471.2, 361.5, 485.2], [52.1, 474.3, 80.6, 487.3], [323.2, 432.5, 344.2, 445.2]], label: "1 · flew"}
+      - {box: [[280.5, 486.3, 361.5, 500.3], [63.9, 489.4, 82.8, 501.7], [147.9, 432.5, 164.2, 445.2]], label: "2 · get"}
+      - {box: [[280.5, 501.4, 361.5, 515.4], [78.0, 504.1, 123.5, 517.6], [409.6, 432.5, 436.4, 445.2]], label: "3 · resort"}
+      - {box: [[280.5, 516.2, 361.5, 530.2], [29.7, 519.3, 59.4, 532.3], [362.1, 432.5, 391.0, 445.2]], label: "4 · rented"}
+      - {box: [[280.5, 531.3, 361.5, 545.3], [138.1, 534.4, 168.8, 547.5], [106.1, 432.5, 130.4, 445.2]], label: "5 · went"}
+      - {box: [[280.5, 546.4, 361.5, 560.4], [147.1, 549.1, 176.4, 561.5], [41.3, 432.5, 88.3, 445.2]], label: "6 · sunbathed"}
+      - {box: [[280.5, 561.2, 361.5, 575.2], [103.5, 564.3, 140.4, 575.5], [294.4, 432.5, 306.1, 445.2]], label: "7 · or"}
+      - {box: [[280.5, 576.3, 361.5, 590.3], [67.5, 579.4, 102.2, 590.3], [182.1, 432.5, 214.6, 445.2]], label: "8 · perfect"}
+    lines:
+      - {emma: "Unit 57. One word is missing in each line of the text. Where is it from? Write a word from the box at the end of the line.", say: "Unit fifty-seven. One word is missing in each line of the text. Where is it from? Write a word from the box at the end of the line.", vi: "Unit 57: mỗi dòng thiếu một từ — chọn từ trong khung, viết ở cuối dòng."}
+      - {emma: "The example: we had a lovely holiday in France last year. Pause the video and try.", vi: "Ví dụ: We had a lovely holiday in France last year."}
+      - {tom: "One: flew. We flew to Marseille Airport.", say: "One: flew. We flew to Mar-say Airport.", focus: 0}
+      - {tom: "Two: get. We had to get a bus to Cassis.", say: "Two: get. We had to get a bus to Ka-seess.", focus: 1}
+      - {tom: "Three: resort. A very nice holiday resort by the sea.", focus: 2}
+      - {tom: "Four: rented. We rented an apartment in the centre of the town.", focus: 3}
+      - {tom: "Five: went. Every morning we went for a walk round the town.", focus: 4}
+      - {tom: "Six: sunbathed. Then we sunbathed on the beach…", focus: 5}
+      - {tom: "Seven: or. For an hour or so.", focus: 6}
+      - {tom: "Eight: perfect. The weather was perfect for the whole week.", focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 58: tham quan"
+    heading: "Unit 58 · Correct one mistake in each sentence."
+    heading_vi: "tr. 152 — Ví dụ: She went on a guiding tour of the city. → She went on a guided tour of the city."
+    items:
+      - {n: 1, q: "We're going in a tour of the city this afternoon.  →  ___", answer: "going on a tour"}
+      - {n: 2, q: "Did you go seeing in Paris?  →  ___", answer: "go sightseeing"}
+      - {n: 3, q: "We always go lost in a new place.  →  ___", answer: "get lost"}
+      - {n: 4, q: "She made a lot of photos on her holiday.  →  ___", answer: "took a lot of photos"}
+      - {n: 5, q: "Did you visit at the museum?  →  ___", answer: "visit the museum (no 'at')"}
+      - {n: 6, q: "There were lots of typic tourists.  →  ___", answer: "typical"}
+      - {n: 7, q: "There's a good exhibition at the art museum.  →  ___", answer: "art gallery"}
+      - {n: 8, q: "Have you got a guided book about London, please?  →  ___", answer: "guidebook"}
+    lines:
+      - {emma: "Unit 58. Correct one mistake in each sentence. The example: she went on a guided tour of the city, not a guiding tour. Pause the video and try.", say: "Unit fifty-eight. Correct one mistake in each sentence. The example: she went on a guided tour of the city, not a guiding tour. Pause the video and try.", vi: "Unit 58: mỗi câu có một lỗi — sửa lại."}
+      - {tom: "One: We're going on a tour of the city this afternoon. Two: Did you go sightseeing in Paris?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: We always get lost in a new place. Four: She took a lot of photos on her holiday.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: Did you visit the museum? We don't say visit at. Six: There were lots of typical tourists.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: There's a good exhibition at the art gallery. Eight: Have you got a guidebook about London, please?", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 59: ngân hàng và bưu điện"
+    heading: "Unit 59 · 1 Write words beginning with P and C. (1–8)"
+    heading_vi: "tr. 152 — Ví dụ: post a letter = put a letter in a letter box (Answer key tr. 232)"
+    items:
+      - {n: 1, q: "p… …  = where you buy stamps  →  ___", answer: "post office"}
+      - {n: 2, q: "p…  = the numbers and letters at the end of an address  →  ___", answer: "postcode"}
+      - {n: 3, q: "p…  = the person who delivers the letters  →  ___", answer: "postman / postwoman"}
+      - {n: 4, q: "p…  = letter box  →  ___", answer: "postbox"}
+      - {n: 5, q: "p…  = you write these on holiday  →  ___", answer: "postcards"}
+      - {n: 6, q: "p…  = you … a stamp on an envelope  →  ___", answer: "put, put"}
+      - {n: 7, q: "p… …  = %  →  ___", answer: "per cent"}
+      - {n: 8, q: "p…  = you take this to the post office because it's too big for a letter box  →  ___", answer: "parcel"}
+    lines:
+      - {emma: "Unit 59, exercise 1. Write words beginning with p and c. The example: post a letter: put a letter in a letter box. Pause the video and try.", say: "Unit fifty-nine, exercise one. Write words beginning with P. and C. The example: post a letter: put a letter in a letter box. Pause the video and try.", vi: "Unit 59 bài 1: từ bắt đầu bằng p (1–8) và c (9–13)."}
+      - {tom: "One: post office. Two: postcode. Three: postman, or postwoman.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: postbox. Five: postcards. Six: put. You put a stamp on an envelope.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: per cent. Eight: parcel.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 59: ngân hàng và bưu điện"
+    heading: "Unit 59 · 1 Write words beginning with P and C. (9–13)"
+    heading_vi: "tr. 152 — từ bắt đầu bằng c: tiền và ngân hàng"
+    items:
+      - {n: 9, q: "c…  = the money of a country, e.g. dollars, euros  →  ___", answer: "currency"}
+      - {n: 10, q: "c… …  = a place inside or outside a bank where you can get money with a card  →  ___", answer: "cash machine"}
+      - {n: 11, q: "c…  = e.g. give someone dollars and they give you the same amount in pesos  →  ___", answer: "change"}
+      - {n: 12, q: "c…  = you have to pay this to a bank for changing money  →  ___", answer: "commission"}
+      - {n: 13, q: "c…  = a bank can … 1% for changing money  →  ___", answer: "charge, charge"}
+    lines:
+      - {emma: "Now the c words, nine to thirteen.", say: "Now the C. words, nine to thirteen.", vi: "Từ bắt đầu bằng c, câu 9–13."}
+      - {tom: "Nine: currency. Ten: cash machine.", reveal: [9, 10], focus: 1}
+      - {tom: "Eleven: change. You change dollars into pesos. Twelve: commission. Thirteen: charge. A bank can charge 1% for changing money.", say: "Eleven: change. You change dollars into pesos. Twelve: commission. Thirteen: charge. A bank can charge one per cent for changing money.", reveal: [11, 12, 13], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 59: ngân hàng và bưu điện"
+    heading: "Unit 59 · 2 Complete the questions."
+    heading_vi: "tr. 152 — Ví dụ: Can I have five stamps for postcards to Russia, please?"
+    items:
+      - {n: 1, q: "How much is it to ___ a 1 kg parcel to Italy?", answer: "send"}
+      - {n: 2, q: "Did you put a stamp on the ___ ?", answer: "envelope / letter / parcel"}
+      - {n: 3, q: "How many letters did the postman ___ today?", answer: "deliver"}
+      - {n: 4, q: "What's the … … for the Brazilian Real?  →  ___", answer: "exchange rate"}
+      - {n: 5, q: "Can I change dollars ___ pounds sterling here?", answer: "into"}
+      - {n: 6, q: "Is there a … de … in the centre?  →  ___", answer: "bureau, change"}
+    lines:
+      - {emma: "Exercise 2. Complete the questions. The example: can I have five stamps for postcards to Russia, please? Pause the video and try.", say: "Exercise two. Complete the questions. The example: can I have five stamps for postcards to Russia, please? Pause the video and try.", vi: "Bài 2: hoàn thành câu hỏi ở bưu điện, ngân hàng."}
+      - {tom: "One: send. How much is it to send a 1 kg parcel to Italy? Two: envelope, letter, or parcel. Did you put a stamp on the envelope? Three: deliver. How many letters did the postman deliver today?", say: "One: send. How much is it to send a one kilo parcel to Italy? Two: envelope, letter, or parcel. Did you put a stamp on the envelope? Three: deliver. How many letters did the postman deliver today?", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: exchange rate. What's the exchange rate for the Brazilian Real? Five: into. Can I change dollars into pounds sterling here? Six: bureau de change. Is there a bureau de change in the centre?", say: "Four: exchange rate. What's the exchange rate for the Brazilian Real? Five: into. Can I change dollars into pounds sterling here? Six: bureau duh shonzh. Is there a bureau duh shonzh in the centre?", reveal: [4, 5, 6], focus: 5}
+      - {emma: "A bureau de change is a place where you can change money.", say: "A bureau duh shonzh is a place where you can change money.", focus: 5, vi: "bureau de change = quầy đổi tiền."}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Holidays"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, have you ever been abroad?", a: "No, not yet. But if I get IELTS 5.5, I might go to Australia next year. I'll need a student visa.", ask: "emma", by: "tom", phrases: ["not yet", "a student visa"]}
+      - {q: "Emma, tell me about a hotel you stayed in.", a: "In April I stayed in a small hotel by the sea in Mui Ne. My room was en suite, and breakfast was included in the price.", ask: "tom", by: "emma", phrases: ["en suite", "included in the price"]}
+      - {q: "Tom, do you prefer a window seat or an aisle seat?", a: "A window seat. And I only take a backpack as hand luggage.", ask: "emma", by: "tom", phrases: ["a window seat", "hand luggage"]}
+      - {q: "Emma, did you send anything from the post office recently?", a: "Yes, I sent a birthday card to my grandmother in England last month. She loves getting real letters.", ask: "tom", by: "emma", phrases: ["I sent …", "real letters"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, have you ever been abroad?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "No, not yet. But if I get IELTS 5.5, I might go to Australia next year. I'll need a student visa.", say: "No, not yet. But if I get I. E. L. T. S. five point five, I might go to Australia next year. I'll need a student visa.", reveal: ["0"], vi: "Chưa ạ. Nhưng nếu đạt IELTS 5.5, năm sau em có thể sang Úc. Em sẽ cần visa du học."}
+      - {tom: "Emma, tell me about a hotel you stayed in.", focus: 1}
+      - {emma: "In April I stayed in a small hotel by the sea in Mui Ne. My room was en suite, and breakfast was included in the price.", say: "In April I stayed in a small hotel by the sea in Moo-ee Neh. My room was en suite, and breakfast was included in the price.", reveal: ["1"], vi: "Tháng Tư chị ở một khách sạn nhỏ cạnh biển ở Mũi Né. Phòng có phòng tắm riêng, giá đã gồm bữa sáng."}
+      - {emma: "Tom, do you prefer a window seat or an aisle seat?", focus: 2}
+      - {tom: "A window seat. And I only take a backpack as hand luggage.", reveal: ["2"], vi: "Ghế cạnh cửa sổ ạ. Và em chỉ mang một ba lô làm hành lý xách tay."}
+      - {tom: "Emma, did you send anything from the post office recently?", focus: 3}
+      - {emma: "Yes, I sent a birthday card to my grandmother in England last month. She loves getting real letters.", reveal: ["3"], vi: "Có, tháng trước chị gửi thiệp sinh nhật cho bà ở Anh. Bà rất thích nhận thư thật."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Holidays"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "Have you ever been abroad? Where would you like to go?", hint: "I've been to … / I'd like to go to …"}
+      - {q: "What do you usually pack when you go on holiday?", hint: "I always pack … / I never forget my …"}
+      - {q: "Tell me about a hotel you stayed in.", hint: "I stayed in … The room was … The staff were …"}
+      - {q: "What do you like doing when you visit a new city?", hint: "I like going sightseeing … / I take photos of …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "Have you ever been abroad? Where would you like to go?", focus: 0, pause: 0.5}
+      - {emma: "What do you usually pack when you go on holiday?", focus: 1, pause: 0.5}
+      - {emma: "Tell me about a hotel you stayed in.", focus: 2, pause: 0.5}
+      - {emma: "What do you like doing when you visit a new city?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, pages 231–232", vi: "chữa bài: Answer key tr. 231–232 (Unit 55 bài 2: en suite)"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Social English · Unit 60", vi: "Tiếp theo: module Social English, Unit 60"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages 231 and 232.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages two hundred and thirty-one and two hundred and thirty-two.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 231–232."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Social English module, with Unit 60. See you there!", say: "Next is the Social English module, with Unit sixty. See you there!", focus: 3}
