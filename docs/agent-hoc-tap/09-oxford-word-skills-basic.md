@@ -180,6 +180,8 @@ irregular verbs (tr. 202).
 | 36 | 1 | 2 T (*The farmer's in the boat*) | F: trong tranh người nông dân đứng cạnh hàng rào, thuyền trống (video nói rõ — đợt 40) |
 | Word list | — | like *as in* What's he/she/it like? 14, **23**, 62 · have got 10, 13, **21**, … · what's the matter? 16, **21** | Unit 21 (What's the weather like?), Unit 22, Unit 22 — có vẻ số unit của bản thảo cũ; `work/wordlist.json` xếp theo trang thật (mục 5.9) |
 | Word list (đợt 44) | — | many *as in* how many 26, **61** · could (= suggestion) **64** · line **68** · camera *as in* speed camera **69** | Unit 62 (how many, tr. 157), Unit 65 (we could…, tr. 161), Unit 69 (the line is engaged, tr. 166) — `work/wordlist.json` xếp theo trang thật; camera là từ của Unit 32 nhưng video Unit 32 đã có nên để Unit 69 như sách in (mục 5.9) |
+| 55 (Review tr. 150) | 2 | Answer key to review units tr. 231: 2 suite | en suite (phòng có phòng tắm riêng) — video Review nói rõ (đợt 50) |
+| 65 (Review tr. 170) | — | (đề in) dòng cuối hội thoại ghi A: *Yes, that's a good idea. Let's do that.* | Người nói là B (A gợi ý, B đồng ý) — video Review nói rõ (đợt 50) |
 
 Gặp lỗi mới thì thêm vào bảng này. Video phải nói rõ chỗ in nhầm, vì người học chữa bài bằng Answer key.
 
@@ -1465,6 +1467,9 @@ units (sách in tr. 225–234). Video Review chữa đủ mọi bài trên các 
 | T5 Getting around | `T05-review-getting-around` | 7:05 | 87–89 (228–229) | Unit 29–33: 8 bài | ô chữ Unit 30 (ô xám ra passenger), ghi chú vàng hội thoại mua vé | Nghe và viết 8 câu |
 | T6 Places | `T06-review-places` | 11:37 | 105–108 (229–230) | Unit 34–41: 14 bài | ba ô chữ Unit 36, 37, khung chữ Unit 40 (khung nhiều đoạn), hai tranh phòng khách Unit 41 | — |
 | T7 Study and work | `T07-review-study-and-work` | 8:54 | 122–125 (230) | Unit 42–47: 12 bài | bảng Unit 43, ô chữ FOLDER + tranh Unit 46, vòng tròn chữ và ô chữ Unit 47 | Nghe và viết 6 câu |
+| T8 Hobbies and interests | `T08-review-hobbies-and-interests` | 9:50 | 138–140 (230–231) | Unit 48–53: 12 bài | bảng mặt cười Unit 48, bảng kết quả của Chelsea Unit 49 (khung đôi), vòng tròn chữ Unit 51, đoạn văn thiếu từ và sáu tranh Unit 53 | — |
+| T9 Holidays | `T09-review-holidays` | 8:11 | 150–152 (231–232) | Unit 54–59: 9 bài | đoạn văn Unit 54 (khung đôi: dòng nghĩa và từ), đoạn văn và khung từ Unit 57 (khung ba đoạn) | — |
+| T10 Social English | `T10-review-social-english` | 9:21 | 168–171 (232–233) | Unit 60–69: 14 bài | lưới cụm từ Unit 60 (khung từng ô, cụm rẽ góc), khung câu đáp Unit 63, hội thoại điện thoại Unit 69 (khung đôi) | — |
 
 ## 6. Việc tiếp theo
 

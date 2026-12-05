@@ -1,0 +1,354 @@
+# Video Oxford Word Skills Basic · Review: Social English (Unit 60–69) — sách in tr. 168–171, Answer key to review units
+# tr. 232–233.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên bốn
+# trang — Unit 60 cùng / khác nghĩa (10) và chín cụm từ trong lưới (khung từng ô, cụm rẽ góc); Unit 61 câu chúc theo tình huống
+# (8); Unit 62 từ để hỏi (9) và khoanh dạng đúng (6, rồi tự trả lời — ABOUT YOU); Unit 63 I hay you (9) và năm câu đáp trong
+# khung (khung nhiều đoạn); Unit 64 sửa lỗi lời mời (8 câu); Unit 65 hội thoại gợi ý (7; dòng cuối sách in A, đúng là B —
+# video nói rõ); Unit 66 đổi chỗ hai từ (6); Unit 67 viết hội thoại xin lỗi (4, đáp án gợi ý); Unit 68 sắp xếp chữ cái (6);
+# Unit 69 viết lại phần gạch chân (5) và xếp hội thoại điện thoại (7, khung đôi: dòng trả lời và câu). Đáp án theo Answer key.
+# Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến lượt bạn) và tổng kết.
+# Chi tiết nhân vật (khớp file 09 mục 5.7, Unit 60–69): Tom chào bạn bằng hi hay chào, ít bắt tay; thường đúng giờ, muộn thì
+# nhắn tin xin lỗi. Emma: sinh nhật năm ngoái học viên làm bánh có tên Emma bằng tiếng Việt, cả lớp hát mừng; bà ở Anh vẫn
+# gọi cho Emma mỗi Chủ nhật.
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T10-review-social-english.yaml
+id: T10-review-social-english
+activity: T10-review
+title: "Review · Social English"
+subtitle: "Units 60–69 · pages 168–171"
+title_vi: "Ôn tập module Social English (Unit 60–69): chào hỏi, chúc mừng, hỏi thông tin, nhờ và xin phép, mời, gợi ý, đề nghị giúp, xin lỗi, nêu ý kiến, gọi điện — đủ bài tr. 168–171"
+tag: "SOCIAL ENGLISH · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Social English module: Units 60 to 69, on pages 168 to 171. There are a lot of exercises, so let's start.", say: "Welcome to the review of the Social English module: Units sixty to sixty-nine, on pages one hundred and sixty-eight to one hundred and seventy-one. There are a lot of exercises, so let's start.", vi: "Ôn tập module Social English: Unit 60–69, tr. 168–171."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 60: chào hỏi"
+    heading: "Unit 60 · 1 Do these have the same meaning or a different meaning? Write S or D."
+    heading_vi: "tr. 168 — S = same (cùng nghĩa), D = different (khác nghĩa); ví dụ: Afternoon! / Good afternoon! → S (Answer key tr. 232)"
+    items:
+      - {n: 1, q: "Morning! / Good morning!  →  ___", answer: "S"}
+      - {n: 2, q: "Hi! / Bye!  →  ___", answer: "D"}
+      - {n: 3, q: "I'm fine. / I'm very well.  →  ___", answer: "S"}
+      - {n: 4, q: "See you later. / See you tomorrow.  →  ___", answer: "D"}
+      - {n: 5, q: "Good to meet you. / Nice to meet you.  →  ___", answer: "S"}
+      - {n: 6, q: "How are you? / How are things?  →  ___", answer: "S"}
+      - {n: 7, q: "Hello. / Hi, there.  →  ___", answer: "S"}
+      - {n: 8, q: "Bye! / Goodbye!  →  ___", answer: "S"}
+      - {n: 9, q: "How do you do? / How are you?  →  ___", answer: "D"}
+      - {n: 10, q: "I've got to go. / I must go.  →  ___", answer: "S"}
+    lines:
+      - {emma: "Unit 60, exercise 1. Do these have the same meaning, or a different meaning? Write S or D. The example: afternoon, and good afternoon: S, the same. Pause the video and try.", say: "Unit sixty, exercise one. Do these have the same meaning, or a different meaning? Write S. or D. The example: afternoon, and good afternoon: S., the same. Pause the video and try.", vi: "Unit 60 bài 1: cùng nghĩa (S) hay khác nghĩa (D)?"}
+      - {tom: "One: S, same. Two: D, different. Three: S, same.", say: "One: S., same. Two: D., different. Three: S., same.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: D, different. Five: S, same. Six: S, same.", say: "Four: D., different. Five: S., same. Six: S., same.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: S, same. Eight: S, same. Nine: D, different. Ten: S, same.", say: "Seven: S., same. Eight: S., same. Nine: D., different. Ten: S., same.", reveal: [7, 8, 9, 10], focus: 9}
+      - {emma: "How do you do? is very formal, and it isn't a real question. The answer is also: how do you do?", focus: 8, vi: "How do you do? = chào trang trọng khi mới gặp, không phải hỏi thăm; đáp lại cũng là How do you do?"}
+
+  - kind: figure
+    chapter: "Unit 60: chào hỏi"
+    heading: "Unit 60 · 2 Find nine more phrases. You can go up, down, or across."
+    heading_vi: "tr. 168 — Ví dụ: good evening; cụm từ đi lên, xuống, ngang và có thể rẽ góc (số nhỏ trong ô là chữ đầu cụm)"
+    image: {pdf: "course-book", page: 169, clip: [22, 296, 470, 410]}
+    items:
+      - {box: [[175.5, 324.9, 242.5, 337.7], [175.5, 340.7, 242.5, 353.9], [99.9, 340.7, 172.5, 353.9], [99.9, 356.9, 172.5, 369.7], [175.5, 356.9, 242.5, 369.7]]}
+      - {box: [[245.5, 356.9, 312.3, 369.7], [315.3, 356.9, 381.4, 369.7], [315.3, 340.7, 381.4, 353.9]]}
+      - {box: [[245.5, 340.7, 312.3, 353.9], [245.5, 324.9, 312.3, 337.7]]}
+      - {box: [[315.3, 324.9, 381.4, 337.7], [384.4, 324.9, 452.8, 337.7], [384.4, 340.7, 452.8, 353.9], [384.4, 356.9, 452.8, 369.7]]}
+      - {box: [[384.4, 372.7, 452.8, 385.7], [384.4, 388.7, 452.8, 401.7]]}
+      - {box: [[315.3, 388.7, 381.4, 401.7], [315.3, 372.7, 381.4, 385.7], [245.5, 372.7, 312.3, 385.7]]}
+      - {box: [[245.5, 388.7, 312.3, 401.7], [175.5, 388.7, 242.5, 401.7], [175.5, 372.7, 242.5, 385.7], [99.9, 372.7, 172.5, 385.7]]}
+      - {box: [[99.9, 388.7, 172.5, 401.7], [30.1, 388.7, 96.9, 401.7]]}
+      - {box: [[30.1, 372.7, 96.9, 385.7], [30.1, 356.9, 96.9, 369.7], [30.1, 340.7, 96.9, 353.9]]}
+    lines:
+      - {emma: "Exercise 2. Find nine more phrases in the grid. You can go up, down, or across. The example: good evening. Pause the video and try.", say: "Exercise two. Find nine more phrases in the grid. You can go up, down, or across. The example: good evening. Pause the video and try.", vi: "Bài 2: tìm chín cụm từ trong lưới (đi lên, xuống, ngang)."}
+      - {tom: "One: hope to see you again.", focus: 0}
+      - {tom: "Two: how are you?", focus: 1}
+      - {tom: "Three: not bad.", focus: 2}
+      - {tom: "Four: how do you do?", focus: 3}
+      - {tom: "Five: shake hands.", focus: 4}
+      - {tom: "Six: see you soon.", focus: 5}
+      - {tom: "Seven: nice to meet you.", focus: 6}
+      - {tom: "Eight: hi there.", focus: 7}
+      - {tom: "Nine: see you later.", focus: 8}
+
+  - kind: blanks
+    chapter: "Unit 61: chúc mừng"
+    heading: "Unit 61 · What do you say in these situations?"
+    heading_vi: "tr. 168 — Ví dụ: It's Christmas Day. → Happy Christmas!"
+    items:
+      - {n: 1, q: "It's your friend's birthday.  →  ___", answer: "Happy birthday!"}
+      - {n: 2, q: "You say goodbye to a colleague on Friday afternoon.  →  ___", answer: "Have a good weekend!"}
+      - {n: 3, q: "Someone tells you they are getting married.  →  ___", answer: "Congratulations!"}
+      - {n: 4, q: "A friend is going to take an exam.  →  ___", answer: "Good luck!"}
+      - {n: 5, q: "A friend has passed an exam.  →  ___", answer: "Well done!"}
+      - {n: 6, q: "Someone has returned home after a long time.  →  ___", answer: "Welcome home!"}
+      - {n: 7, q: "A friend is starting a holiday tomorrow.  →  ___", answer: "Have a good holiday!"}
+      - {n: 8, q: "It's the first day of January.  →  ___", answer: "Happy New Year!"}
+    lines:
+      - {emma: "Unit 61. What do you say in these situations? The example: it's Christmas Day: happy Christmas! Pause the video and try.", say: "Unit sixty-one. What do you say in these situations? The example: it's Christmas Day: happy Christmas! Pause the video and try.", vi: "Unit 61: nói gì trong mỗi tình huống?"}
+      - {tom: "One: Happy birthday! Two: Have a good weekend!", reveal: [1, 2], focus: 1}
+      - {tom: "Three: Congratulations! Four: Good luck!", reveal: [3, 4], focus: 3}
+      - {tom: "Five: Well done! Six: Welcome home!", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: Have a good holiday! Eight: Happy New Year!", reveal: [7, 8], focus: 7}
+      - {emma: "Congratulations is for good news, like a wedding. Well done is for something you did well, like an exam.", focus: 4, vi: "Congratulations = chúc mừng tin vui · Well done = giỏi lắm (làm tốt việc gì)."}
+
+  - kind: blanks
+    chapter: "Unit 62: hỏi thông tin"
+    heading: "Unit 62 · 1 What is the correct question word or phrase for each answer?"
+    heading_vi: "tr. 169 — Ví dụ: When / What time? ~ 7.30 p.m."
+    items:
+      - {n: 1, q: "___ ~ Fifteen.", answer: "How many?"}
+      - {n: 2, q: "___ ~ Because I like it.", answer: "Why?"}
+      - {n: 3, q: "___ ~ Ten kilometres.", answer: "How far?"}
+      - {n: 4, q: "___ ~ Twice a week.", answer: "How often?"}
+      - {n: 5, q: "___ ~ Next to the bank.", answer: "Where?"}
+      - {n: 6, q: "___ ~ Three hours.", answer: "How long?"}
+      - {n: 7, q: "___ ~ It's mine.", answer: "Whose?"}
+      - {n: 8, q: "___ ~ I prefer this one.", answer: "Which?"}
+      - {n: 9, q: "___ ~ It's John.", answer: "Who?"}
+    lines:
+      - {emma: "Unit 62, exercise 1. What is the correct question word or phrase for each answer? The example: when, or what time? 7.30 p.m. Pause the video and try.", say: "Unit sixty-two, exercise one. What is the correct question word or phrase for each answer? The example: when, or what time? Seven thirty p.m. Pause the video and try.", vi: "Unit 62 bài 1: từ để hỏi hợp với câu trả lời."}
+      - {tom: "One: How many? Fifteen. Two: Why? Because I like it. Three: How far? Ten kilometres.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: How often? Twice a week. Five: Where? Next to the bank. Six: How long? Three hours.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: Whose? It's mine. Eight: Which? I prefer this one. Nine: Who? It's John.", reveal: [7, 8, 9], focus: 8}
+
+  - kind: blanks
+    chapter: "Unit 62: hỏi thông tin"
+    heading: "Unit 62 · 2 Circle the correct form, then write your answers."
+    heading_vi: "tr. 169 — Ví dụ: What's / How's your English like? → What's; rồi tự viết câu trả lời (ABOUT YOU)"
+    items:
+      - {n: 1, q: "I've got one sister. What's / How about you?  →  ___", answer: "How"}
+      - {n: 2, q: "And what do / are you do?  →  ___", answer: "do"}
+      - {n: 3, q: "And what does / is your best friend do?  →  ___", answer: "does"}
+      - {n: 4, q: "How often / many do you study English every week?  →  ___", answer: "often"}
+      - {n: 5, q: "How long / long time have you studied English?  →  ___", answer: "long"}
+      - {n: 6, q: "What kind / kind of games do you like?  →  ___", answer: "kind of"}
+    lines:
+      - {emma: "Exercise 2. Circle the correct form, then write your answers. The example: what's your English like? Pause the video and try.", say: "Exercise two. Circle the correct form, then write your answers. The example: what's your English like? Pause the video and try.", vi: "Bài 2: khoanh dạng đúng, rồi tự trả lời."}
+      - {tom: "One: How. How about you? Two: do. And what do you do?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: does. What does your best friend do? Four: often. How often do you study English every week?", reveal: [3, 4], focus: 3}
+      - {tom: "Five: long. How long have you studied English? Six: kind of. What kind of games do you like?", reveal: [5, 6], focus: 5}
+      - {emma: "Now write your answers. The answer key has answers from a South Korean person, for example: I've got one brother, and I work at a travel agency.", focus: 5, vi: "Tự viết câu trả lời; Answer key có câu trả lời mẫu của một người Hàn Quốc."}
+
+  - kind: blanks
+    chapter: "Unit 63: nhờ và xin phép"
+    heading: "Unit 63 · 1 Complete the sentences with I or you."
+    heading_vi: "tr. 169 — Ví dụ: Can I borrow a dictionary, please?"
+    items:
+      - {n: 1, q: "Do … mind if … go now?  →  ___", answer: "you, I"}
+      - {n: 2, q: "… 'm afraid … need this.  →  ___", answer: "I, I"}
+      - {n: 3, q: "Could ___ possibly carry this for me?", answer: "you"}
+      - {n: 4, q: "Can ___ lend me your bike, please?", answer: "you"}
+      - {n: 5, q: "Is it OK if ___ leave the car here?", answer: "I"}
+      - {n: 6, q: "Could ___ borrow €10, please?", answer: "I"}
+      - {n: 7, q: "Is it all right if ___ use your phone?", answer: "I"}
+      - {n: 8, q: "Could ___ take it to the postbox, please?", answer: "you"}
+      - {n: 9, q: "Dina, could ___ change places with Mia?", answer: "you"}
+    lines:
+      - {emma: "Unit 63, exercise 1. Complete the sentences with I or you. The example: can I borrow a dictionary, please? Pause the video and try.", say: "Unit sixty-three, exercise one. Complete the sentences with I or you. The example: can I borrow a dictionary, please? Pause the video and try.", vi: "Unit 63 bài 1: điền I hay you."}
+      - {tom: "One: you, I. Do you mind if I go now? Two: I, I. I'm afraid I need this. Three: you. Could you possibly carry this for me?", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: you. Can you lend me your bike? Five: I. Is it OK if I leave the car here? Six: I. Could I borrow €10, please?", say: "Four: you. Can you lend me your bike? Five: I. Is it OK if I leave the car here? Six: I. Could I borrow ten euros, please?", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: I. Is it all right if I use your phone? Eight: you. Could you take it to the postbox? Nine: you. Dina, could you change places with Mia?", say: "Seven: I. Is it all right if I yooz your phone? Eight: you. Could you take it to the postbox? Nine: you. Dina, could you change places with Mia?", reveal: [7, 8, 9], focus: 8}
+
+  - kind: figure
+    chapter: "Unit 63: nhờ và xin phép"
+    heading: "Unit 63 · 2 Find five more responses in the box to the request."
+    heading_vi: "tr. 169 — Could I possibly borrow your car tomorrow? Ví dụ: Yes, sure."
+    image: {pdf: "course-book", page: 170, clip: [26, 544, 400, 660]}
+    items:
+      - {box: [[49.5, 574.4, 63.6, 588.0], [170.4, 574.4, 208.6, 588.0]], label: "no problem"}
+      - {box: [[225.9, 574.4, 238.2, 588.0], [205.7, 588.4, 236.7, 601.8]], label: "of course"}
+      - {box: [[80.1, 574.4, 108.9, 588.0], [141.6, 588.4, 156.1, 601.8]], label: "go ahead"}
+      - {box: [[126.2, 574.4, 153.2, 588.0], [254.5, 574.4, 260.3, 588.0], [302.6, 574.4, 326.7, 588.0], [277.0, 574.4, 286.0, 588.0], [173.0, 588.4, 188.8, 601.8]], label: "I'm afraid I need it"}
+      - {box: [[48.8, 588.4, 75.8, 601.8], [253.2, 588.4, 272.7, 601.8]], label: "that's fine"}
+    lines:
+      - {emma: "Exercise 2. Find five more responses in the box to the request: could I possibly borrow your car tomorrow? The example: yes, sure. Pause the video and try.", say: "Exercise two. Find five more responses in the box to the request: could I possibly borrow your car tomorrow? The example: yes, sure. Pause the video and try.", vi: "Bài 2: tìm năm câu đáp trong khung."}
+      - {tom: "One: no problem.", focus: 0}
+      - {tom: "Two: of course.", focus: 1}
+      - {tom: "Three: go ahead.", focus: 2}
+      - {tom: "Four: I'm afraid I need it.", focus: 3}
+      - {tom: "Five: that's fine.", focus: 4}
+      - {emma: "Number four is the only answer that says no: I'm afraid I need it.", focus: 3, vi: "Câu 4 là lời từ chối lịch sự."}
+
+  - kind: blanks
+    chapter: "Unit 64: lời mời"
+    heading: "Unit 64 · Correct one mistake in each sentence."
+    heading_vi: "tr. 170 — Ví dụ: Do you want to come at a party tonight? → Do you want to come to a party tonight? (Answer key tr. 232)"
+    items:
+      - {n: 1, q: "A: Would you want to have lunch tomorrow?  →  ___", answer: "Would you like to … / Do you want to …"}
+      - {n: 2, q: "B: I'm afraid but I can't.  →  ___", answer: "I'm afraid I can't. / I'm sorry but I can't."}
+      - {n: 3, q: "A: Do you like to go skiing this weekend?  →  ___", answer: "Would you like to … / Do you want to …"}
+      - {n: 4, q: "B: Yes, that is fun!  →  ___", answer: "that sounds fun / that would be fun"}
+      - {n: 5, q: "A: Would you like to go round here for a drink tonight?  →  ___", answer: "come round"}
+      - {n: 6, q: "B: Yes, I love to, but I'm busy.  →  ___", answer: "I'd love to"}
+      - {n: 7, q: "A: Do you want come round for a meal at the weekend?  →  ___", answer: "want to come"}
+      - {n: 8, q: "B: I sorry, but I'm busy this weekend.  →  ___", answer: "I'm sorry"}
+    lines:
+      - {emma: "Unit 64. Correct one mistake in each sentence. The example: do you want to come to a party tonight? Not: at a party. Pause the video and try.", say: "Unit sixty-four. Correct one mistake in each sentence. The example: do you want to come to a party tonight? Not: at a party. Pause the video and try.", vi: "Unit 64: mỗi câu có một lỗi — sửa lại."}
+      - {tom: "One: Would you like to have lunch tomorrow? Or: do you want to have lunch tomorrow? Two: I'm afraid I can't. Or: I'm sorry, but I can't.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: Would you like to go skiing this weekend? Or: do you want to go skiing? Four: Yes, that sounds fun! Or: that would be fun.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: Would you like to come round here for a drink tonight? Six: Yes, I'd love to, but I'm busy.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: Do you want to come round for a meal at the weekend? Eight: I'm sorry, but I'm busy this weekend.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 65: gợi ý"
+    heading: "Unit 65 · Complete the dialogue."
+    heading_vi: "tr. 170 — Ví dụ: A Would you like to go out tomorrow? (dòng cuối sách in A — người nói là B)"
+    items:
+      - {n: 1, q: "B: Yes. Where ___ we go?", answer: "shall"}
+      - {n: 2, q: "A: Well, ___ we … go swimming.", answer: "maybe"}
+      - {n: 3, q: "A: Well, maybe we ___ go swimming.", answer: "could"}
+      - {n: 4, q: "B: Mmm. I'm not ___ about that. It's a bit cold for swimming.", answer: "sure"}
+      - {n: 5, q: "A: OK. What ___ going to an exhibition?", answer: "about"}
+      - {n: 6, q: "B: Yes, that's a good ___ . … 's do that.", answer: "idea"}
+      - {n: 7, q: "B: Yes, that's a good idea. ___ 's do that.", answer: "Let"}
+    lines:
+      - {emma: "Unit 65. Complete the dialogue. The example: would you like to go out tomorrow? Pause the video and try.", say: "Unit sixty-five. Complete the dialogue. The example: would you like to go out tomorrow? Pause the video and try.", vi: "Unit 65: hoàn thành hội thoại gợi ý đi chơi."}
+      - {tom: "One: shall. Where shall we go? Two: maybe. Three: could. Well, maybe we could go swimming.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: sure. I'm not sure about that. Five: about. What about going to an exhibition?", reveal: [4, 5], focus: 4}
+      - {tom: "Six: idea. That's a good idea. Seven: Let. Let's do that.", reveal: [6, 7], focus: 6}
+      - {emma: "In the book, the last line says A, but it's B: A makes the suggestion, and B says: yes, that's a good idea.", focus: 5, vi: "Sách in dòng cuối là A — đúng là B (A gợi ý, B đồng ý)."}
+
+  - kind: blanks
+    chapter: "Unit 66: đề nghị giúp"
+    heading: "Unit 66 · Change two words to make the pairs of sentences correct."
+    heading_vi: "tr. 170 — Ví dụ: Yes, thanks. / No, please. → Yes, please. / No, thanks. (đổi chỗ hai từ giữa hai câu)"
+    items:
+      - {n: 1, q: "Would you want a sandwich? / Do you like a drink?  →  ___", answer: "want ↔ like"}
+      - {n: 2, q: "Do you need a help? / Do you want some hand?  →  ___", answer: "help ↔ hand"}
+      - {n: 3, q: "No, I'm worry, thanks. / No, don't fine.  →  ___", answer: "worry ↔ fine"}
+      - {n: 4, q: "Thanks a very. / Thank you lot much.  →  ___", answer: "very ↔ lot"}
+      - {n: 5, q: "Shall me pay for the coffees. / Let I do that for you?  →  ___", answer: "Shall ↔ Let"}
+      - {n: 6, q: "That's much kind of you. / Thank you very very.  →  ___", answer: "much ↔ very"}
+    lines:
+      - {emma: "Unit 66. Change two words to make the pairs of sentences correct. The example: yes, please, and no, thanks. Pause the video and try.", say: "Unit sixty-six. Change two words to make the pairs of sentences correct. The example: yes, please, and no, thanks. Pause the video and try.", vi: "Unit 66: đổi chỗ hai từ để cả hai câu đúng."}
+      - {tom: "One: Would you like a sandwich? Do you want a drink? Two: Do you need a hand? Do you want some help?", reveal: [1, 2], focus: 1}
+      - {tom: "Three: No, I'm fine, thanks. No, don't worry. Four: Thanks a lot. Thank you very much.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: Let me pay for the coffees. Shall I do that for you? Six: That's very kind of you. Thank you very much.", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 67: xin lỗi"
+    heading: "Unit 67 · Read the situations, then write the dialogues."
+    heading_vi: "tr. 171 — Ví dụ: A I'm sorry, I've lost your pen. B That's OK, don't worry. (đáp án gợi ý, Answer key tr. 233)"
+    items:
+      - {n: 1, q: "You forgot to post a letter.  →  ___", answer: "I'm sorry, I forgot to post your letter. ~ Never mind."}
+      - {n: 2, q: "You are late.  →  ___", answer: "I'm sorry I'm late. ~ That's OK. / Don't worry."}
+      - {n: 3, q: "You broke a cup.  →  ___", answer: "I'm really sorry, I've broken a cup. ~ It doesn't matter."}
+      - {n: 4, q: "You can't hear.  →  ___", answer: "Sorry, could you repeat that, please? ~ Sure, no problem."}
+    lines:
+      - {emma: "Unit 67. Read the situations, then write the dialogues. Use as many different phrases as possible. Pause the video and try.", say: "Unit sixty-seven. Read the situations, then write the dialogues. Yooz as many different phrases as possible. Pause the video and try.", vi: "Unit 67: đọc tình huống, viết hội thoại xin lỗi (đáp án gợi ý)."}
+      - {tom: "One: A: I'm sorry, I forgot to post your letter. B: Never mind. Or: it doesn't matter. Two: A: I'm sorry I'm late. B: That's OK. Or: don't worry.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: A: I'm really sorry, I've broken a cup. B: That's OK. Or: it doesn't matter. Four: A: Sorry, could you repeat that, please? B: Sure, no problem.", reveal: [3, 4], focus: 3}
+
+  - kind: blanks
+    chapter: "Unit 68: nêu ý kiến"
+    heading: "Unit 68 · Make words from the letters. Use the definitions to help you."
+    heading_vi: "tr. 171 — Ví dụ: To have an idea about something · hiktn → think"
+    items:
+      - {n: 1, q: "What you think about something · noipoin  →  ___", answer: "opinion"}
+      - {n: 2, q: "Very good · telxecnle  →  ___", answer: "excellent"}
+      - {n: 3, q: "Have a different opinion from someone · gredeasi  →  ___", answer: "disagree"}
+      - {n: 4, q: "Like one thing more than another · rerepf  →  ___", answer: "prefer"}
+      - {n: 5, q: "Used to introduce your opinion · spanerlloy  →  ___", answer: "personally"}
+      - {n: 6, q: "A bad use of money · stofaewa … money  →  ___", answer: "a waste of"}
+    lines:
+      - {emma: "Unit 68. Make words from the letters. Use the definitions to help you. The example: to have an idea about something: think. Pause the video and try.", say: "Unit sixty-eight. Make words from the letters. Yooz the definitions to help you. The example: to have an idea about something: think. Pause the video and try.", vi: "Unit 68: sắp xếp chữ cái thành từ, theo định nghĩa."}
+      - {tom: "One: opinion. Two: excellent. Three: disagree.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: prefer. Five: personally. Six: a waste of money.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 69: gọi điện"
+    heading: "Unit 69 · 1 Rewrite the underlined words but keep the meaning the same."
+    heading_vi: "tr. 171 — từ gạch chân: phone, now · this is Sue · call · wait a minute · texted me; ví dụ: Paul is out → isn't in"
+    items:
+      - {n: 1, q: "I can't phone her now.  →  ___", answer: "ring / call … at the moment"}
+      - {n: 2, q: "Is that Sue? ~ Yes, this is Sue.  →  ___", answer: "speaking"}
+      - {n: 3, q: "I'll call you back later.  →  ___", answer: "ring / phone"}
+      - {n: 4, q: "Can I speak to Anton? ~ Yes, wait a minute.  →  ___", answer: "just a moment"}
+      - {n: 5, q: "She texted me earlier.  →  ___", answer: "sent me a text"}
+    lines:
+      - {emma: "Unit 69, exercise 1. Rewrite the underlined words, but keep the meaning the same. The example: Paul isn't in. Pause the video and try.", say: "Unit sixty-nine, exercise one. Rewrite the underlined words, but keep the meaning the same. The example: Paul isn't in. Pause the video and try.", vi: "Unit 69 bài 1: viết lại phần gạch chân, giữ nghĩa."}
+      - {tom: "One: I can't ring her at the moment. Or: call her. Two: Is that Sue? Yes, speaking.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: I'll ring you back later. Or: phone you back. Four: Yes, just a moment. Five: She sent me a text earlier.", reveal: [3, 4, 5], focus: 4}
+
+  - kind: figure
+    chapter: "Unit 69: gọi điện"
+    heading: "Unit 69 · 2 Write the phone conversation in the right order."
+    heading_vi: "tr. 171 — Ví dụ: A Hello?"
+    image: {pdf: "course-book", page: 172, clip: [24, 542, 410, 688]}
+    items:
+      - {box: [[242, 579.0, 404, 593.0], [37.3, 610.5, 100.4, 624.3]], label: "Is that Cheryl?"}
+      - {box: [[242, 594.1, 404, 608.1], [36.6, 655.9, 99.7, 669.3]], label: "Yes, speaking."}
+      - {box: [[242, 608.9, 404, 622.9], [37.3, 671.0, 92.5, 682.3]], label: "Hi. It's Keira."}
+      - {box: [[242, 624.0, 404, 638.0], [37.3, 595.8, 152.6, 609.6]], label: "Hello, Keira. How are you?"}
+      - {box: [[242, 639.1, 404, 653.1], [37.3, 625.7, 175.7, 638.7]], label: "I'm fine, thanks. Er, is Jessica in?"}
+      - {box: [[242, 654.3, 404, 668.3], [36.6, 565.9, 177.5, 579.7]], label: "Yes. Just a moment – I'll get her."}
+      - {box: [[242, 669.0, 404, 683.0], [36.6, 640.8, 72.3, 652.4]], label: "Thanks."}
+    lines:
+      - {emma: "Exercise 2. Write the phone conversation in the right order. The example: A says: hello? Pause the video and try.", say: "Exercise two. Write the phone conversation in the right order. The example: A says: hello? Pause the video and try.", vi: "Bài 2: xếp hội thoại điện thoại theo thứ tự."}
+      - {tom: "One, B: Is that Cheryl?", say: "One, B.: Is that Cheryl?", focus: 0}
+      - {tom: "Two, A: Yes, speaking.", say: "Two, A.: Yes, speaking.", focus: 1}
+      - {tom: "Three, B: Hi. It's Keira.", say: "Three, B.: Hi. It's Keera.", focus: 2}
+      - {tom: "Four, A: Hello, Keira. How are you?", say: "Four, A.: Hello, Keera. How are you?", focus: 3}
+      - {tom: "Five, B: I'm fine, thanks. Er, is Jessica in?", say: "Five, B.: I'm fine, thanks. Er, is Jessica in?", focus: 4}
+      - {tom: "Six, A: Yes. Just a moment – I'll get her.", say: "Six, A.: Yes. Just a moment – I'll get her.", focus: 5}
+      - {tom: "Seven, B: Thanks.", say: "Seven, B.: Thanks.", focus: 6}
+      - {emma: "On the phone, we say: is that Cheryl? And: yes, speaking. We don't say: are you Cheryl?", focus: 1, vi: "Điện thoại: Is that …? (không nói Are you …?) · Yes, speaking. = Tôi đây."}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Social English"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, how do you greet your friends?", a: "I just say hi, or chào. We don't often shake hands.", ask: "emma", by: "tom", phrases: ["I just say …", "shake hands"]}
+      - {q: "Emma, what did your students do on your birthday last year?", a: "They made a cake with my name on it in Vietnamese, and the whole class sang Happy Birthday!", ask: "tom", by: "emma", phrases: ["Happy Birthday!"]}
+      - {q: "What do you do when you're late, Tom?", a: "I'm usually on time. But if I'm late, I send a message to say sorry.", ask: "emma", by: "tom", phrases: ["on time", "say sorry"]}
+      - {q: "Emma, does your grandmother phone you?", a: "Yes, she still calls me every Sunday from England.", ask: "tom", by: "emma", phrases: ["She calls me …"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, how do you greet your friends?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "I just say hi, or chào. We don't often shake hands.", say: "I just say hi, or chow. We don't often shake hands.", reveal: ["0"], vi: "Em chỉ nói hi hoặc chào. Bọn em ít khi bắt tay."}
+      - {tom: "Emma, what did your students do on your birthday last year?", focus: 1}
+      - {emma: "They made a cake with my name on it in Vietnamese, and the whole class sang Happy Birthday!", reveal: ["1"], vi: "Học viên làm một cái bánh có tên chị bằng tiếng Việt, và cả lớp hát mừng sinh nhật!"}
+      - {emma: "What do you do when you're late, Tom?", focus: 2}
+      - {tom: "I'm usually on time. But if I'm late, I send a message to say sorry.", reveal: ["2"], vi: "Em thường đúng giờ. Nhưng nếu muộn, em nhắn tin xin lỗi."}
+      - {tom: "Emma, does your grandmother phone you?", focus: 3}
+      - {emma: "Yes, she still calls me every Sunday from England.", reveal: ["3"], vi: "Có, bà vẫn gọi cho chị mỗi Chủ nhật từ Anh."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Social English"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "How do people greet each other in your country?", hint: "We usually say … / We shake hands …"}
+      - {q: "What do you say to a friend who has passed an exam?", hint: "Well done! / Congratulations!"}
+      - {q: "Would you like to go out this weekend? Where shall we go?", hint: "I'd love to … / Shall we …? / What about …?"}
+      - {q: "What do you say when you're late for a class?", hint: "I'm sorry I'm late. …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "How do people greet each other in your country?", focus: 0, pause: 0.5}
+      - {emma: "What do you say to a friend who has passed an exam?", focus: 1, pause: 0.5}
+      - {emma: "Would you like to go out this weekend? Where shall we go?", focus: 2, pause: 0.5}
+      - {emma: "What do you say when you're late for a class?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, pages 232–233", vi: "chữa bài: Answer key tr. 232–233"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Language · Unit 70", vi: "Tiếp theo: module Language, Unit 70"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages 232 and 233.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on pages two hundred and thirty-two and two hundred and thirty-three.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 232–233."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Language module, with Unit 70. See you there!", say: "Next is the Language module, with Unit seventy. See you there!", focus: 3}
