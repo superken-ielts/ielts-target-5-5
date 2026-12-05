@@ -1,0 +1,310 @@
+# Video Oxford Word Skills Basic · Review: Food and drink (Unit 24–28) — sách in tr. 75–77, Answer key to review units tr. 228.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên ba
+# trang — Unit 24 xếp 14 từ vào bảng (animal / meat / fish / seafood, có từ vào hai cột); Unit 25 ba ví dụ cho mỗi màu
+# (5 cột màu trong sách, đáp án gợi ý) và ô chữ (14 từ: 4 tính từ, 5 quả, 5 rau); Unit 26 xếp 16 từ theo bao bì (đáp án
+# gợi ý) và 6 câu ở cửa hàng (đáp án gợi ý); Unit 27 sắp xếp từ thành câu (7); Unit 28 hoàn thành câu (8) và từ thiếu
+# trong hội thoại (10). Đáp án theo Answer key. Thêm ngoài sách: nghe và viết 6 câu ở cửa hàng, quán cà phê, nhà hàng (video
+# dưới 7 phút nếu chỉ có bài trong sách). Cuối video: nói ôn cả module (Tom ↔ Emma, rồi đến lượt bạn) và tổng kết.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom thích cà phê sữa đá, chỉ biết nấu mì và trứng; Emma đã học
+# một lớp nấu món Việt (làm được nem / chả giò).
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T04-review-food-and-drink.yaml
+id: T04-review-food-and-drink
+activity: T4-review
+title: "Review · Food and drink"
+subtitle: "Units 24–28 · pages 75–77"
+title_vi: "Ôn tập module Food and drink (Unit 24–28): thịt và cá, rau quả, mua thực phẩm, ở quán cà phê, ở nhà hàng — đủ bài tr. 75–77"
+tag: "FOOD AND DRINK · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Food and drink module: Units 24 to 28, on pages 75 to 77.", say: "Welcome to the review of the Food and drink module: Units twenty-four to twenty-eight, on pages seventy-five to seventy-seven.", vi: "Ôn tập module Food and drink: Unit 24–28, tr. 75–77."}
+      - {tom: "Do each exercise in the book first. Pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 24: thịt và cá"
+    heading: "Unit 24 · Put the words in the correct column. Some words go in two columns. (1–7)"
+    heading_vi: "tr. 75 — Animal · Meat · Fish · Seafood. Ví dụ: chicken → animal và meat (Answer key tr. 228)"
+    items:
+      - {n: 1, q: "squid  →  ___", answer: "seafood"}
+      - {n: 2, q: "crab  →  ___", answer: "seafood"}
+      - {n: 3, q: "beef  →  ___", answer: "meat"}
+      - {n: 4, q: "duck  →  ___", answer: "animal + meat"}
+      - {n: 5, q: "pig  →  ___", answer: "animal"}
+      - {n: 6, q: "tuna  →  ___", answer: "fish"}
+      - {n: 7, q: "mussels  →  ___", answer: "seafood"}
+    lines:
+      - {emma: "Unit 24. Put the words in the correct column: animal, meat, fish, or seafood. Some words go in two columns. The example: chicken is an animal, and it's also meat. Pause the video and try.", say: "Unit twenty-four. Put the words in the correct column: animal, meat, fish, or seafood. Some words go in two columns. The example: chicken is an animal, and it's also meat. Pause the video and try.", vi: "Unit 24: xếp từ vào cột động vật, thịt, cá, hải sản."}
+      - {tom: "One: seafood. Two: seafood. Three: meat.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: animal and meat. Five: animal. Six: fish. Seven: seafood.", reveal: [4, 5, 6, 7], focus: 6}
+
+  - kind: blanks
+    chapter: "Unit 24: thịt và cá"
+    heading: "Unit 24 · Put the words in the correct column. (8–14)"
+    heading_vi: "tr. 75 — con vật ≠ thịt: pig → pork, cow → beef, sheep → lamb (thịt cừu non)"
+    items:
+      - {n: 8, q: "pork  →  ___", answer: "meat"}
+      - {n: 9, q: "sheep  →  ___", answer: "animal"}
+      - {n: 10, q: "lamb  →  ___", answer: "animal + meat"}
+      - {n: 11, q: "salmon  →  ___", answer: "fish"}
+      - {n: 12, q: "cow  →  ___", answer: "animal"}
+      - {n: 13, q: "prawns  →  ___", answer: "seafood"}
+      - {n: 14, q: "ham  →  ___", answer: "meat"}
+    lines:
+      - {emma: "And words 8 to 14.", say: "And words eight to fourteen.", vi: "Từ 8–14."}
+      - {tom: "Eight: meat. Nine: animal. Ten: animal and meat.", reveal: [8, 9, 10], focus: 2}
+      - {tom: "Eleven: fish. Twelve: animal. Thirteen: seafood. Fourteen: meat.", reveal: [11, 12, 13, 14], focus: 6}
+      - {emma: "Notice: the animal is a pig, but the meat is pork or ham. A cow gives us beef, and a sheep gives us lamb.", vi: "Con vật và tên thịt khác nhau: pig → pork, ham; cow → beef; sheep → lamb."}
+
+  - kind: figure
+    chapter: "Unit 25: rau quả"
+    heading: "Unit 25 · 1 Write three examples of a fruit or vegetable for each colour."
+    heading_vi: "tr. 75 — đáp án gợi ý (Answer key tr. 228). Ví dụ: red → red pepper"
+    image: {pdf: "course-book", page: 76, clip: [24, 366, 476, 465]}
+    items:
+      - {box: [27, 369, 109, 462], label: "tomato · cherry · chilli"}
+      - {box: [123, 369, 199, 462], label: "banana · lemon · pineapple"}
+      - {box: [213, 369, 289, 462], label: "orange · carrot · peach"}
+      - {box: [303, 369, 379, 462], label: "garlic · mushroom · potato"}
+      - {box: [396, 369, 472, 462], label: "peas · beans · cabbage"}
+    lines:
+      - {emma: "Unit 25, exercise 1. Write three examples of a fruit or vegetable for each colour. The example: red, red pepper. Pause the video and try. Then compare with Tom's answers.", say: "Unit twenty-five, exercise one. Write three examples of a fruit or vegetable for each colour. The example: red, red pepper. Pause the video and try. Then compare with Tom's answers.", vi: "Unit 25 bài 1: mỗi màu ba ví dụ rau quả (đáp án gợi ý)."}
+      - {tom: "Red: red pepper, tomato, cherry, chilli, or strawberry.", focus: 0}
+      - {tom: "Yellow: banana, lemon, pineapple, or melon.", focus: 1}
+      - {tom: "Orange: orange, carrot, peach, or mango.", focus: 2}
+      - {tom: "White or cream: garlic, mushroom, potato, or cauliflower.", focus: 3}
+      - {tom: "Green: peas, beans, cabbage, lettuce, cucumber, or courgette.", focus: 4}
+
+  - kind: figure
+    chapter: "Unit 25: rau quả"
+    heading: "Unit 25 · 2 Find four more adjectives, five fruits, and five vegetables in the word square."
+    heading_vi: "tr. 75 — ngang hoặc dọc. Ví dụ: fresh (tính từ)"
+    image: {pdf: "course-book", page: 76, clip: [24, 491, 173, 621]}
+    items:
+      - {box: [58.7, 537.6, 117.6, 550.2], label: "adjective · ripe"}
+      - {box: [58.7, 537.6, 71.7, 576.1], label: "adjective · raw"}
+      - {box: [88.6, 602.6, 166.7, 615.2], label: "adjective · sweet"}
+      - {box: [153.7, 511.7, 166.7, 589.1], label: "adjective · cooked"}
+      - {box: [30.2, 511.7, 43.2, 576.1], label: "fruit · mango"}
+      - {box: [30.2, 550.5, 101.6, 563.1], label: "fruit · grape"}
+      - {box: [119.5, 537.6, 132.5, 602.2], label: "fruit · melon"}
+      - {box: [73.6, 576.5, 149.4, 589.1], label: "fruit · lemon"}
+      - {box: [30.2, 602.6, 86.6, 615.2], label: "fruit · pear"}
+      - {box: [43.7, 498.3, 56.7, 615.2], label: "vegetable · aubergine"}
+      - {box: [30.2, 511.7, 149.4, 524.3], label: "vegetable · mushroom"}
+      - {box: [73.6, 524.6, 166.7, 537.2], label: "vegetable · potato"}
+      - {box: [136.4, 537.6, 149.4, 602.2], label: "vegetable · beans"}
+      - {box: [30.2, 589.6, 101.6, 602.2], label: "vegetable · onion"}
+    lines:
+      - {emma: "Exercise 2. Find four more adjectives, five fruits, and five vegetables in the word square. The example is the adjective fresh. Pause the video and try.", say: "Exercise two. Find four more adjectives, five fruits, and five vegetables in the word square. The example is the adjective fresh. Pause the video and try.", vi: "Bài 2: tìm thêm 4 tính từ, 5 loại quả, 5 loại rau."}
+      - {tom: "Adjectives. Ripe, across.", focus: 0}
+      - {tom: "Raw, going down. It starts with the same R.", focus: 1}
+      - {tom: "Sweet, in the bottom row.", focus: 2}
+      - {tom: "And cooked, going down on the right.", focus: 3}
+      - {tom: "Fruits. Mango, going down.", focus: 4}
+      - {tom: "Grape.", focus: 5}
+      - {tom: "Melon, going down.", focus: 6}
+      - {tom: "Lemon.", focus: 7}
+      - {tom: "And pear.", focus: 8}
+      - {tom: "Vegetables. Aubergine, all the way down.", focus: 9}
+      - {tom: "Mushroom.", focus: 10}
+      - {tom: "Potato.", focus: 11}
+      - {tom: "Beans, going down.", focus: 12}
+      - {tom: "And onion.", focus: 13}
+
+  - kind: blanks
+    chapter: "Unit 26: mua thực phẩm"
+    heading: "Unit 26 · 1 Put these foods and drinks into the correct column. (1–8)"
+    heading_vi: "tr. 76 — Packet · Carton · Box · Bottle · Jar · Tin; có từ vào hai cột. Ví dụ: sugar → packet (đáp án gợi ý, Answer key tr. 228)"
+    items:
+      - {n: 1, q: "orange juice  →  ___", answer: "carton / bottle"}
+      - {n: 2, q: "matches  →  ___", answer: "box"}
+      - {n: 3, q: "water  →  ___", answer: "bottle"}
+      - {n: 4, q: "butter  →  ___", answer: "packet"}
+      - {n: 5, q: "olive oil  →  ___", answer: "bottle"}
+      - {n: 6, q: "pasta  →  ___", answer: "packet"}
+      - {n: 7, q: "jam  →  ___", answer: "jar"}
+      - {n: 8, q: "tomatoes  →  ___", answer: "tin"}
+    lines:
+      - {emma: "Unit 26, exercise 1. Put these foods and drinks into the correct column: a packet, a carton, a box, a bottle, a jar, or a tin. Some words can go into more than one column. The example: a packet of sugar. Pause the video and try.", say: "Unit twenty-six, exercise one. Put these foods and drinks into the correct column: a packet, a carton, a box, a bottle, a jar, or a tin. Some words can go into more than one column. The example: a packet of sugar. Pause the video and try.", vi: "Unit 26 bài 1: xếp đồ ăn, đồ uống theo bao bì."}
+      - {tom: "One: carton / bottle. Two: box.", say: "One: carton or bottle. Two: box.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: bottle. Four: packet. Five: bottle.", reveal: [3, 4, 5], focus: 4}
+      - {tom: "Six: packet. Seven: jar. Eight: tin.", reveal: [6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 26: mua thực phẩm"
+    heading: "Unit 26 · 1 Put these foods and drinks into the correct column. (9–16)"
+    heading_vi: "tr. 76 — a carton of milk · a bottle of wine · a jar of olives · a tin of tuna"
+    items:
+      - {n: 9, q: "wine  →  ___", answer: "bottle"}
+      - {n: 10, q: "rice  →  ___", answer: "packet"}
+      - {n: 11, q: "milk  →  ___", answer: "carton / bottle"}
+      - {n: 12, q: "olives  →  ___", answer: "jar"}
+      - {n: 13, q: "chocolates  →  ___", answer: "box"}
+      - {n: 14, q: "biscuits  →  ___", answer: "packet"}
+      - {n: 15, q: "eggs  →  ___", answer: "box"}
+      - {n: 16, q: "tuna  →  ___", answer: "tin"}
+    lines:
+      - {emma: "And words 9 to 16.", say: "And words nine to sixteen.", vi: "Từ 9–16."}
+      - {tom: "Nine: bottle. Ten: packet.", reveal: [9, 10], focus: 1}
+      - {tom: "Eleven: carton / bottle. Twelve: jar. Thirteen: box.", say: "Eleven: carton or bottle. Twelve: jar. Thirteen: box.", reveal: [11, 12, 13], focus: 4}
+      - {tom: "Fourteen: packet. Fifteen: box. Sixteen: tin.", reveal: [14, 15, 16], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 26: mua thực phẩm"
+    heading: "Unit 26 · 2 Complete six more phrases or sentences you say or hear in a shop."
+    heading_vi: "tr. 76–77 — dùng từ trong vòng tròn: like, any, have, I, got, it, please, some, you, much, sugar, else, we, thanks, would. Ví dụ: Yes, we have."
+    items:
+      - {n: 1, q: "Could ___", answer: "I have some sugar, please?"}
+      - {n: 2, q: "I'd ___", answer: "like some sugar, please."}
+      - {n: 3, q: "Have ___", answer: "you got any sugar?"}
+      - {n: 4, q: "Anything ___", answer: "else?"}
+      - {n: 5, q: "That's ___", answer: "it, thanks."}
+      - {n: 6, q: "How ___", answer: "much (sugar) would you like?"}
+    lines:
+      - {emma: "Exercise 2. Complete six more phrases or sentences you say or hear in a shop. Use words from the circle, and you can use the same word more than once. The example: yes, we have. Pause the video and try.", say: "Exercise two. Complete six more phrases or sentences you say or hear in a shop. Yooz words from the circle, and you can yooz the same word more than once. The example: yes, we have. Pause the video and try.", vi: "Bài 2: hoàn thành câu nói ở cửa hàng (đáp án gợi ý)."}
+      - {tom: "One: Could I have some sugar, please? Two: I'd like some sugar, please.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: Have you got any sugar? Four: Anything else?", reveal: [3, 4], focus: 3}
+      - {tom: "Five: That's it, thanks. Six: How much sugar would you like?", reveal: [5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 27: ở quán cà phê"
+    heading: "Unit 27 · Write the words in the correct order in the dialogue between a waiter (W) and a customer (C)."
+    heading_vi: "tr. 76 — Ví dụ: W please / yes / ? → Yes, please? (Answer key tr. 228)"
+    items:
+      - {n: 1, q: "C: sandwich / ham / please / toasted / like / a / I'd  →  ___", answer: "I'd like a toasted ham sandwich, please."}
+      - {n: 2, q: "W: that / eat / is / here / to / away / take / or / ?  →  ___", answer: "Is that to eat here or take away?"}
+      - {n: 3, q: "C: away / please / and / baguette / a / cheese / take  →  ___", answer: "Take away. And a cheese baguette, please."}
+      - {n: 4, q: "W: else / fine / anything / ?  →  ___", answer: "Fine. Anything else?"}
+      - {n: 5, q: "C: coffee / black / yes / two / a / with / lemon / and / teas  →  ___", answer: "Yes, a black coffee and two teas with lemon."}
+      - {n: 6, q: "W: be / OK / will / a / minutes / of / it / couple  →  ___", answer: "OK, it will be a couple of minutes."}
+      - {n: 7, q: "W: seat / a / have  →  ___", answer: "Have a seat."}
+    lines:
+      - {emma: "Unit 27. Write the words in the correct order, in the dialogue between a waiter and a customer. The example: yes, please? Pause the video and try.", say: "Unit twenty-seven. Write the words in the correct order, in the dialogue between a waiter and a customer. The example: yes, please? Pause the video and try.", vi: "Unit 27: sắp xếp từ thành câu trong hội thoại ở quán cà phê."}
+      - {tom: "One: I'd like a toasted ham sandwich, please.", reveal: [1], focus: 0}
+      - {tom: "Two: Is that to eat here or take away?", reveal: [2], focus: 1}
+      - {tom: "Three: Take away. And a cheese baguette, please.", reveal: [3], focus: 2}
+      - {tom: "Four: Fine. Anything else?", reveal: [4], focus: 3}
+      - {tom: "Five: Yes, a black coffee and two teas with lemon.", reveal: [5], focus: 4}
+      - {tom: "Six: OK, it will be a couple of minutes. Seven: Have a seat.", reveal: [6, 7], focus: 6}
+      - {emma: "Take away means you eat it somewhere else, not in the café.", focus: 2, vi: "take away = mua mang đi."}
+
+  - kind: blanks
+    chapter: "Unit 28: ở nhà hàng"
+    heading: "Unit 28 · 1 Complete the sentences."
+    heading_vi: "tr. 77 — Ví dụ: Three meals in the day: breakfast, lunch and dinner. (Answer key tr. 228)"
+    items:
+      - {n: 1, q: "Three things you eat with: knife, ___", answer: "fork, spoon"}
+      - {n: 2, q: "Three parts in a meal: starter, ___", answer: "main course, dessert"}
+      - {n: 3, q: "Three ways to cook food: grilled, ___", answer: "two of: fried / roast / boiled"}
+      - {n: 4, q: "Three ways to cook steak: rare, ___", answer: "medium, well done"}
+      - {n: 5, q: "Two things you find on a restaurant table: salt and ___", answer: "pepper"}
+      - {n: 6, q: "Two things you put on salad: oil and ___", answer: "vinegar"}
+      - {n: 7, q: "Two things people drink: red wine and ___ wine", answer: "white"}
+      - {n: 8, q: "Two types of mineral water: still and ___", answer: "sparkling"}
+    lines:
+      - {emma: "Unit 28, exercise 1. Complete the sentences. The example: three meals in the day: breakfast, lunch, and dinner. Pause the video and try.", say: "Unit twenty-eight, exercise one. Complete the sentences. The example: three meals in the day: breakfast, lunch, and dinner. Pause the video and try.", vi: "Unit 28 bài 1: hoàn thành câu."}
+      - {tom: "One: knife, fork, and spoon. Two: starter, main course, and dessert.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: grilled, and two of these: fried, roast, or boiled. Four: rare, medium, and well done.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: salt and pepper. Six: oil and vinegar.", reveal: [5, 6], focus: 5}
+      - {tom: "Seven: red wine and white wine. Eight: still and sparkling.", reveal: [7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 28: ở nhà hàng"
+    heading: "Unit 28 · 2 A word is missing in each line. Where from? Write it at the end of the sentence."
+    heading_vi: "tr. 77 — Ví dụ: C Could I see the (menu) please? → menu"
+    items:
+      - {n: 1, q: "W: Are you ready to?  →  ___", answer: "order"}
+      - {n: 2, q: "C: Yes, I have the tomato soup.  →  ___", answer: "'ll"}
+      - {n: 3, q: "W: Right. And for your course?  →  ___", answer: "main"}
+      - {n: 4, q: "C: Fillet with chips.  →  ___", answer: "steak"}
+      - {n: 5, q: "W: Do you want red wine or wine?  →  ___", answer: "white"}
+      - {n: 6, q: "C: Red, please.  →  ___", answer: "wine"}
+      - {n: 7, q: "W: OK. Is that a or just a glass?  →  ___", answer: "bottle"}
+      - {n: 8, q: "At the end of the.  →  ___", answer: "meal"}
+      - {n: 9, q: "C: Could I have the, please?  →  ___", answer: "bill"}
+      - {n: 10, q: "W: Yes, of.  →  ___", answer: "course"}
+    lines:
+      - {emma: "Exercise 2. A waiter and a customer are having a conversation. A word is missing in each line. Where is it from? Write it at the end of the sentence. The example: could I see the menu, please? Pause the video and try.", say: "Exercise two. A waiter and a customer are having a conversation. A word is missing in each line. Where is it from? Write it at the end of the sentence. The example: could I see the menu, please? Pause the video and try.", vi: "Bài 2: mỗi dòng thiếu một từ — viết từ đó ở cuối câu."}
+      - {tom: "One: order. Are you ready to order? Two: I'll. Yes, I'll have the tomato soup.", reveal: [1, 2], focus: 1}
+      - {tom: "Three: main. And for your main course? Four: steak. Fillet steak with chips.", reveal: [3, 4], focus: 3}
+      - {tom: "Five: white. Red wine or white wine? Six: wine. Red wine, please. Seven: bottle. Is that a bottle, or just a glass?", reveal: [5, 6, 7], focus: 6}
+      - {tom: "Eight: meal. At the end of the meal. Nine: bill. Could I have the bill, please? Ten: course. Yes, of course.", reveal: [8, 9, 10], focus: 9}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write: in the shop, the café and the restaurant"
+    heading_vi: "Thêm ngoài sách — tạm dừng sau mỗi câu, viết từ còn thiếu"
+    items:
+      - {n: 1, q: "Can I have a bottle of ___, please?", answer: "sparkling water"}
+      - {n: 2, q: "I'd like my steak ___, please.", answer: "medium"}
+      - {n: 3, q: "We need a ___ of milk and a packet of rice.", answer: "carton"}
+      - {n: 4, q: "These bananas aren't ___ yet.", answer: "ripe"}
+      - {n: 5, q: "Is that to eat here or ___?", answer: "take away"}
+      - {n: 6, q: "Could we have the ___, please?", answer: "bill"}
+    lines:
+      - {emma: "Now listen, and write the missing words. Pause the video after each sentence.", vi: "Nghe và viết; tạm dừng sau mỗi câu."}
+      - {emma: "One. Can I have a bottle of sparkling water, please?", focus: 0}
+      - {emma: "Two. I'd like my steak medium, please.", focus: 1}
+      - {emma: "Three. We need a carton of milk and a packet of rice.", focus: 2}
+      - {emma: "Four. These bananas aren't ripe yet.", focus: 3}
+      - {emma: "Five. Is that to eat here or take away?", focus: 4}
+      - {emma: "Six. Could we have the bill, please?", focus: 5}
+      - {tom: "Let's check. One: sparkling water. Two: medium. Three: carton.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: ripe. Five: take away. Six: bill.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Food and drink"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, what do you usually have for breakfast?", a: "Usually a bowl of pho, or some sticky rice, and an iced coffee with milk.", ask: "emma", by: "tom", phrases: ["a bowl of …", "an iced coffee with milk"]}
+      - {q: "Emma, what's your favourite fruit?", a: "Mangoes! The mangoes here are so sweet and ripe.", ask: "tom", by: "emma", phrases: ["sweet and ripe"]}
+      - {q: "Do you cook, Tom?", a: "Not really. I can only cook noodles and eggs.", ask: "emma", by: "tom", phrases: ["Not really.", "I can only cook …"]}
+      - {q: "Emma, can you cook Vietnamese food?", a: "A little. I did a Vietnamese cooking class, so I can make spring rolls.", ask: "tom", by: "emma", phrases: ["a cooking class", "I can make …"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, what do you usually have for breakfast?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "Usually a bowl of pho, or some sticky rice, and an iced coffee with milk.", say: "Usually a bowl of fuh, or some sticky rice, and an iced coffee with milk.", reveal: ["0"], vi: "Thường là một bát phở hoặc xôi, và một ly cà phê sữa đá."}
+      - {tom: "Emma, what's your favourite fruit?", focus: 1}
+      - {emma: "Mangoes! The mangoes here are so sweet and ripe.", reveal: ["1"], vi: "Xoài! Xoài ở đây chín và ngọt lắm."}
+      - {emma: "Do you cook, Tom?", focus: 2}
+      - {tom: "Not really. I can only cook noodles and eggs.", reveal: ["2"], vi: "Không hẳn; em chỉ nấu được mì và trứng."}
+      - {tom: "Emma, can you cook Vietnamese food?", focus: 3}
+      - {emma: "A little. I did a Vietnamese cooking class, so I can make spring rolls.", reveal: ["3"], vi: "Một chút; chị đã học một lớp nấu món Việt nên làm được nem."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Food and drink"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "What do you usually have for breakfast?", hint: "I usually have …"}
+      - {q: "What's your favourite fruit or vegetable?", hint: "My favourite … is …"}
+      - {q: "Can you cook? What can you make?", hint: "I can make … / Not really."}
+      - {q: "What do you usually order in a café?", hint: "I usually have a … with …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "What do you usually have for breakfast?", focus: 0, pause: 0.5}
+      - {emma: "What's your favourite fruit or vegetable?", focus: 1, pause: 0.5}
+      - {emma: "Can you cook? What can you make?", focus: 2, pause: 0.5}
+      - {emma: "What do you usually order in a café?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, page 228", vi: "chữa bài: Answer key tr. 228"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: Getting around · Unit 29", vi: "Tiếp theo: module Getting around, Unit 29"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on page 228.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on page two hundred and twenty-eight.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 228."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the Getting around module, with Unit 29. See you there!", say: "Next is the Getting around module, with Unit twenty-nine. See you there!", focus: 3}

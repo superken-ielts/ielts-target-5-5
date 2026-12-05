@@ -787,6 +787,52 @@ def test_word_skills_dictation_videos_cover_the_word_list():
         assert wordlist.missing(OWS, unit_id[:3], level="all") == [], vid
 
 
+@pytest.mark.skipif(not (OWS / "lessons" / "lessons.json").exists(), reason="chưa có video Oxford Word Skills Basic")
+def test_word_skills_review_videos_cover_every_unit_of_the_module():
+    """Người học yêu cầu (đợt 50): "làm luôn video của các phiên review". Mỗi phiên Review cuối module (T1–T11) có video
+    chữa đủ mọi bài trên các trang Review: id `T0n-review-…`, cùng phiên `Tn-review`, 7–15 phút, không `wait` / `echo`,
+    khoảng lặng dưới 3 giây (đo bằng ffmpeg: không có khoảng lặng nào từ 3 giây); mỗi bài một chương "Unit n: …", phụ đề
+    "Units a–b · pages x–y" khớp chương và nằm trong trang của phiên; các video của một phiên cùng nhau đủ mọi unit của
+    module (mỗi phiên hiện có một video); có hình trong sách (ô chữ, tranh — khung đỏ, từ rẽ góc thì khung
+    nhiều đoạn); cuối video Tom ↔ Emma hỏi đáp (`qa`), "Đến lượt bạn" (`practice`) và tổng kết —
+    docs/agent-hoc-tap/09 mục 5.11."""
+    from lesson_video import transcribe
+    built = {x["id"]: x for x in json.loads((OWS / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
+    book = json.loads((OWS / "book.json").read_text(encoding="utf-8"))
+    module_units, review_pages = {}, {}
+    for sec in book["sections"]:
+        units = {it["no"] for it in sec["items"] if it["kind"] == "unit"}
+        for it in sec["items"]:
+            if it["kind"] == "test":
+                module_units[it["activities"][0]["id"]] = units
+                review_pages[it["activities"][0]["id"]] = it["activities"][0]["printedPages"]
+    assert len(module_units) == 11
+    scripts = sorted((OWS / "lessons").glob("T*.yaml"))
+    assert scripts, "chưa có video Review"
+    covered = {}
+    for path in scripts:
+        lesson = sc.load(path)
+        assert re.fullmatch(r"T\d\d-review-[a-z0-9-]+", lesson.id), lesson.id
+        assert lesson.activity == f"T{int(lesson.id[1:3])}-review", lesson.id
+        assert 7 * 60 <= built[lesson.id]["duration"] <= 15 * 60, (lesson.id, built[lesson.id]["duration"])
+        assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
+        assert all((ln.pause or 0) + lesson.gap + lesson.scene_gap < 3.0 for s in lesson.scenes for ln in s.lines), lesson.id
+        if shutil.which("ffmpeg"):
+            assert transcribe.silences(OWS / built[lesson.id]["file"], noise="-45dB", dur=3.0) == [], lesson.id
+        kinds = [s.kind for s in lesson.scenes]
+        assert kinds[0] == "title" and kinds[-3:] == ["qa", "practice", "bullets"], lesson.id
+        assert all(s.self_paced for s in lesson.scenes if s.kind == "practice"), lesson.id
+        assert sum(1 for s in lesson.scenes if s.image) >= 2, lesson.id                     # hình trong sách
+        units = {int(m[1]) for _, c in lesson.chapters() if (m := re.match(r"Unit (\d+): ", c))}
+        m = re.fullmatch(r"Units (\d+)–(\d+) · pages (\d+)–(\d+)", lesson.subtitle)
+        assert m and units == set(range(int(m[1]), int(m[2]) + 1)), (lesson.id, lesson.subtitle, sorted(units))
+        lo, hi = review_pages[lesson.activity]
+        assert lo <= int(m[3]) < int(m[4]) <= hi, (lesson.id, lesson.subtitle, (lo, hi))
+        covered.setdefault(lesson.activity, set()).update(units)
+    for act, units in covered.items():
+        assert units == module_units[act], (act, sorted(module_units[act] - units))
+
+
 @pytest.mark.skipif(not (GENKI / "lessons" / "lessons.json").exists(), reason="chưa có video N5")
 def test_genki_unit0_videos_are_7_to_10_minutes_without_countdown():
     """Người học yêu cầu (đợt 27): Unit 0 của GENKI gom thành 7 video 7–10 phút, không đếm ngược (không `wait` / `echo`:
@@ -1133,13 +1179,25 @@ def test_figure_and_side_pictures_frame_the_focused_box(tmp_path):
     def reds(im):
         return sum(im.getpixel((x, y)) == red for x in range(box0[0], box0[2]) for y in range(box0[1], box0[3]))
     assert reds(shot[(0, 0)]) > 300 and reds(shot[(0, 1)]) == 0          # khung chỉ hiện khi đang nói tới mục đó
+    # đợt 50: `box` là danh sách khung (từ rẽ góc trong ô chữ) → vẽ mọi đoạn, mỗi đoạn đúng chỗ
+    data["scenes"] = [{"kind": "figure", "image": img, "items": [{"box": [[50, 50, 150, 150], [250, 150, 350, 250]], "label": "date of birth"}],
+                       "lines": [{"a": "Date of birth.", "focus": 0}]}]
+    two = sc.Lesson.model_validate(data)
+    s2 = Slides(two, bdir)
+    fr2 = next(fr for fr in timeline.build(two, tts.Silent(), say=quiet).frames if fr.speaker)
+    im2 = s2.render(fr2, 0.5)
+    box1 = [int(px + 250 * k) - 3, int(py + 150 * k) - 3, int(px + 350 * k) + 3, int(py + 250 * k) + 3]
+    assert reds(im2) > 300
+    assert sum(im2.getpixel((x, y)) == red for x in range(box1[0], box1[2]) for y in range(box1[1], box1[3])) > 300
+    assert sc.box_rects([1, 2, 3, 4]) == [[1, 2, 3, 4]] and len(sc.box_rects([[1, 2, 3, 4], [5, 6, 7, 8]])) == 2
     L = 52 + int(pic.width * min(560 / pic.width, (BOTTOM - 4 - TOP) / pic.height)) + 22
     assert shot[(1, 0)].getpixel((L + 30, TOP + 26)) == red                # số thứ tự của danh sách nằm bên phải hình
     for bad in ({"kind": "figure", "items": [], "lines": [{"a": "x"}]},                       # figure cần image
                 {"kind": "qa", "image": img, "items": [{"q": "a", "a": "b"}], "lines": [{"a": "x"}]},
                 {"kind": "blanks", "image": img, "items": [{"n": 1, "answer": "uncle"}], "lines": [{"a": "x"}]},
                 {"kind": "figure", "image": {**img, "grid": 2}, "items": [{"box": [0, 0, 10, 10]}], "lines": [{"a": "x"}]},
-                {"kind": "figure", "image": img, "items": [{"box": [50, 50, 10, 10]}], "lines": [{"a": "x"}]}):
+                {"kind": "figure", "image": img, "items": [{"box": [50, 50, 10, 10]}], "lines": [{"a": "x"}]},
+                {"kind": "figure", "image": img, "items": [{"box": [[0, 0, 10, 10], [5, 5, 1, 1]]}], "lines": [{"a": "x"}]}):
         data["scenes"] = [bad]
         with pytest.raises((ValidationError, ValueError)):
             sc.Lesson.model_validate(data)

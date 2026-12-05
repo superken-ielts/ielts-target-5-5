@@ -48,7 +48,8 @@ ITEM_KEYS: dict[str, tuple[str, ...]] = {
     "passage": ("text",),               # bài đọc trên màn hình (có phụ đề): mỗi mục một đoạn, `label` đầu đoạn; dòng thoại `mark` tô từ khóa
     "shadow": ("text",),                # nghe – nhắc lại: mỗi mục một câu mẫu chữ to; `by` người nói (màu), `vi` nghĩa, `tip` mẹo phát âm
     "figure": (),                       # hình lớn cắt từ trang sách (`image`); mục (nếu có) mang `box` [x0, y0, x1, y1] = vùng
-                                        # trên hình (điểm PDF như `clip`) đóng khung đỏ khi dòng thoại `focus` vào, `label` = nhãn
+                                        # trên hình (điểm PDF như `clip`) đóng khung đỏ khi dòng thoại `focus` vào, `label` = nhãn;
+                                        # `box` là danh sách khung thì vẽ mọi đoạn (từ rẽ góc trong ô chữ), nhãn ở đoạn đầu
     "words": ("w", "vi"),               # bảng từ cuối video (đợt 32): lưới 3 cột, mỗi ô một từ `w`, từ loại `pos`, nghĩa `vi`;
                                         # dòng thoại `focus` vào từ đang đọc; tối đa WORDS_MAX từ một cảnh
     "dictation": ("n", "answer"),       # nghe – viết liền mạch (đợt 36): mỗi dòng một mục số `n`, ẩn tới khi `reveal`, rồi hiện
@@ -238,12 +239,12 @@ class Scene(_M):
         for it in self.items:
             if "box" not in it:
                 continue
-            b = it["box"]
             if not self.image or self.image.grid > 1:
                 raise ValueError("`box` (khung trên hình) cần `image` một tranh (grid 1)")
-            if not (isinstance(b, (list, tuple)) and len(b) == 4 and all(isinstance(v, (int, float)) for v in b)
-                    and b[0] < b[2] and b[1] < b[3]):
-                raise ValueError(f"`box` phải là [x0, y0, x1, y1] (điểm PDF như `clip`): {b}")
+            for b in box_rects(it["box"]):
+                if not (isinstance(b, (list, tuple)) and len(b) == 4 and all(isinstance(v, (int, float)) for v in b)
+                        and b[0] < b[2] and b[1] < b[3]):
+                    raise ValueError(f"`box` phải là [x0, y0, x1, y1] (điểm PDF như `clip`) hoặc danh sách các khung đó: {b}")
         if self.kind == "dictation":
             if len(self.items) > DICT_MAX:
                 raise ValueError(f"cảnh dictation: tối đa {DICT_MAX} mục một cảnh, có {len(self.items)} — chia thành nhiều cảnh")
@@ -411,6 +412,14 @@ def load(path: Path) -> Lesson:
         return Lesson.model_validate(raw)
     except ValidationError as e:
         raise SystemExit(f"{path}: kịch bản không hợp lệ\n{e}") from None
+
+
+def box_rects(box) -> list:
+    """`box` của mục hình: một khung [x0, y0, x1, y1] hoặc danh sách khung (đợt 50: từ rẽ góc trong ô chữ như date of birth
+    — xuống rồi sang ngang — đóng nhiều đoạn khung, nhãn ở đoạn đầu)."""
+    if isinstance(box, (list, tuple)) and box and all(isinstance(b, (list, tuple)) for b in box):
+        return list(box)
+    return [box]
 
 
 def book_dir(path: Path) -> Path:

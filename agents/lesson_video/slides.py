@@ -10,7 +10,7 @@ from typing import Optional
 
 from PIL import Image, ImageDraw, ImageFont
 
-from .script import Lesson, Scene, mcq_keys
+from .script import Lesson, Scene, box_rects, mcq_keys
 from .timeline import Frame
 
 W, H = 1280, 720
@@ -176,10 +176,11 @@ class Slides:
         if it and it.get("box"):
             k = 200 / 72 * s           # pixmap 200 dpi (px / điểm PDF) × tỉ lệ thu phóng
             cx, cy = sc.image.clip[0], sc.image.clip[1]
-            b = it["box"]
-            r = (max(px, px + (b[0] - cx) * k), max(py, py + (b[1] - cy) * k),
-                 min(px + w, px + (b[2] - cx) * k), min(py + h, py + (b[3] - cy) * k))
-            d.rounded_rectangle(r, 8, outline=C["red"], width=5)
+            rects = [(max(px, px + (b[0] - cx) * k), max(py, py + (b[1] - cy) * k),
+                      min(px + w, px + (b[2] - cx) * k), min(py + h, py + (b[3] - cy) * k)) for b in box_rects(it["box"])]
+            for r in rects:     # từ rẽ góc trong ô chữ: nhiều đoạn khung, nhãn ở đoạn đầu
+                d.rounded_rectangle(r, 8, outline=C["red"], width=5)
+            r = rects[0]
             if it.get("label"):
                 f = font("bold", 20)
                 tw = d.textlength(str(it["label"]), font=f)

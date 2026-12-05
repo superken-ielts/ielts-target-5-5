@@ -1,0 +1,348 @@
+# Video Oxford Word Skills Basic · Review: Basic English (Unit 1–7) — sách in tr. 23–25, Answer key to review units tr. 225.
+# Đợt 50 (người học: "làm luôn video của các phiên review"): một video cho phiên Review của module, đủ mọi bài trên ba
+# trang — Unit 1 làm tính (12 câu); Unit 2 đọc giờ rồi cộng 15 phút (7 đồng hồ); Unit 3 hai bài (5 hội thoại, 8 câu hỏi);
+# Unit 4 hai bài (16 từ, đoạn văn của Magda 12 chỗ trống); Unit 5 (10 câu); Unit 6 ô chữ (12 từ); Unit 7 (8 câu hỏi).
+# Đáp án theo Answer key; người học làm trong sách, tạm dừng video, rồi chữa. Thêm ngoài sách: nghe và viết số, giờ, ngày,
+# cách đánh vần (6 câu). Cuối video: nói ôn cả module (Tom ↔ Emma,
+# rồi đến lượt bạn) và tổng kết (unit nào sai từ hai câu thì xem lại video của unit đó).
+# Hình trong sách: đồng hồ Unit 2 (khung theo hàng, nhãn là đáp án), ô chữ Unit 6 (khung theo từ), chảo và tem Unit 7.
+# Chi tiết nhân vật (khớp file 06 mục 9.4, file 09 mục 5.7): Tom sinh ở Hà Nội, lớn lên ở Đà Lạt, sinh nhật 9/3, dậy
+# khoảng 6 giờ 30, lớp đầu 7 giờ 30 (Unit 80); Emma người Anh, lớn lên ở thị trấn ven biển, nói tiếng Pháp (Unit 77).
+# Không `wait` / `echo`; không khoảng lặng từ 3 giây (câu cuối cảnh tự trả lời `pause: 1.0`).
+# Dựng: cd agents && python -m lesson_video build ../books/book_oxford_word_skills_basic/lessons/T01-review-basic-english.yaml
+id: T01-review-basic-english
+activity: T1-review
+title: "Review · Basic English"
+subtitle: "Units 1–7 · pages 23–25"
+title_vi: "Ôn tập module Basic English (Unit 1–7): số, giờ, ngày tháng, quốc gia, lớp học, từ ngữ, hỏi về từ — đủ bài tr. 23–25"
+tag: "BASIC ENGLISH · REVIEW"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to the review of the Basic English module: Units 1 to 7, on pages 23 to 25. There's an exercise for every unit, and Units 3 and 4 have two.", say: "Welcome to the review of the Basic English module: Units one to seven, on pages twenty-three to twenty-five. There's an exercise for every unit, and Units three and four have two.", vi: "Ôn tập module Basic English: Unit 1–7, tr. 23–25; mỗi unit một bài, Unit 3 và 4 có hai bài."}
+      - {tom: "Do each exercise in the book first. No countdown: pause the video, write your answers, then check them with us.", vi: "Làm trong sách trước; tự tạm dừng video, viết đáp án rồi chữa cùng Tom và Emma."}
+
+  - kind: blanks
+    chapter: "Unit 1: làm tính"
+    heading: "Unit 1 · Do the maths. Write the answer in words. (1–6)"
+    heading_vi: "tr. 23 — Ví dụ: ten plus (+) seven = seventeen · eight minus (−) three = five (Answer key tr. 225)"
+    items:
+      - {n: 1, q: "three plus nine =  ___", answer: "twelve"}
+      - {n: 2, q: "four plus eleven =  ___", answer: "fifteen"}
+      - {n: 3, q: "nineteen minus six =  ___", answer: "thirteen"}
+      - {n: 4, q: "five plus twenty-nine =  ___", answer: "thirty-four"}
+      - {n: 5, q: "sixteen minus five =  ___", answer: "eleven"}
+      - {n: 6, q: "eighty-seven minus eight =  ___", answer: "seventy-nine"}
+    lines:
+      - {emma: "Unit 1. Do the maths, and write the answer in words. The examples are: ten plus seven equals seventeen, and eight minus three equals five. Pause the video and try.", say: "Unit one. Do the maths, and write the answer in words. The examples are: ten plus seven equals seventeen, and eight minus three equals five. Pause the video and try.", vi: "Unit 1: làm tính, viết đáp số bằng chữ."}
+      - {tom: "One: twelve. Two: fifteen. Three: thirteen.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: thirty-four. Five: eleven. Six: seventy-nine.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 1: làm tính"
+    heading: "Unit 1 · Do the maths. Write the answer in words. (7–12)"
+    heading_vi: "tr. 23 — hundred: có and phía sau (a hundred and twelve); 1000 = a / one thousand"
+    items:
+      - {n: 7, q: "ninety-five plus seventeen =  ___", answer: "a / one hundred and twelve"}
+      - {n: 8, q: "thirty-five minus eight =  ___", answer: "twenty-seven"}
+      - {n: 9, q: "a hundred and five plus seventy =  ___", answer: "a / one hundred and seventy-five"}
+      - {n: 10, q: "three hundred minus fourteen =  ___", answer: "two hundred and eighty-six"}
+      - {n: 11, q: "twenty-eight plus thirteen =  ___", answer: "forty-one"}
+      - {n: 12, q: "one thousand minus forty-seven =  ___", answer: "nine hundred and fifty-three"}
+    lines:
+      - {emma: "Now sentences 7 to 12.", say: "Now sentences seven to twelve.", vi: "Câu 7–12."}
+      - {tom: "Seven: a hundred and twelve, or one hundred and twelve. Eight: twenty-seven.", reveal: [7, 8], focus: 1}
+      - {tom: "Nine: a hundred and seventy-five. Ten: two hundred and eighty-six.", reveal: [9, 10], focus: 3}
+      - {tom: "Eleven: forty-one. Twelve: nine hundred and fifty-three.", reveal: [11, 12], focus: 5}
+      - {emma: "Remember: in British English, we say and after hundred. Two hundred and eighty-six, nine hundred and fifty-three.", focus: 5, vi: "Tiếng Anh – Anh: có and sau hundred."}
+
+  - kind: figure
+    chapter: "Unit 2: giờ"
+    heading: "Unit 2 · Write the times. Then add 15 minutes, and write the new time with past or to."
+    heading_vi: "tr. 23 — chọn giờ trong khung cho đồng hồ, rồi cộng 15 phút. Ví dụ: 07:50 ten to eight → five past eight"
+    image: {pdf: "course-book", page: 24, clip: [26, 284, 426, 462]}
+    items:
+      - {box: [28, 359, 224, 392], label: "twenty to two → five to two"}
+      - {box: [28, 391, 224, 424], label: "midnight / midday → quarter past twelve"}
+      - {box: [28, 423, 224, 457], label: "five past eleven → twenty past eleven"}
+      - {box: [264, 330, 424, 363], label: "twenty past two → twenty-five to three"}
+      - {box: [264, 362, 424, 395], label: "five to nine → ten past nine"}
+      - {box: [264, 394, 424, 427], label: "half past six → quarter to seven"}
+      - {box: [264, 426, 424, 459], label: "twenty-five past five → twenty to six"}
+    lines:
+      - {emma: "Unit 2. Write the times from the box under the clocks. Then add fifteen minutes to each time, and write the new time with past or to. The example: seven fifty is ten to eight, and fifteen minutes later, it's five past eight. Pause the video and try.", say: "Unit two. Write the times from the box under the clocks. Then add fifteen minutes to each time, and write the new time with past or to. The example: seven fifty is ten to eight, and fifteen minutes later, it's five past eight. Pause the video and try.", vi: "Unit 2: viết giờ dưới đồng hồ, rồi cộng 15 phút (past / to)."}
+      - {tom: "One: twenty to two, and fifteen minutes later, five to two.", focus: 0}
+      - {tom: "Two: midnight, or midday. Then quarter past twelve.", focus: 1}
+      - {tom: "Three: five past eleven, then twenty past eleven.", focus: 2}
+      - {tom: "Four: twenty past two, then twenty-five to three.", focus: 3}
+      - {tom: "Five: five to nine, then ten past nine.", focus: 4}
+      - {tom: "Six: half past six, then quarter to seven.", focus: 5}
+      - {tom: "Seven: twenty-five past five, then twenty to six.", focus: 6}
+
+  - kind: blanks
+    chapter: "Unit 3: ngày tháng"
+    heading: "Unit 3 · 1 Complete the sentences."
+    heading_vi: "tr. 23 — hội thoại A – B; chỗ trống có thể hai từ (Answer key tr. 225)"
+    items:
+      - {n: 1, q: "A: What's the … today?  B: The fifth … October.  →  ___", answer: "date, of"}
+      - {n: 2, q: "A: Because it's the coldest … of the … .  →  ___", answer: "month, year"}
+      - {n: 3, q: "A: Which … do you like best?  B: Summer.  →  ___", answer: "season"}
+      - {n: 4, q: "A: It's my … today.  B: Really? How old are you?  →  ___", answer: "birthday"}
+      - {n: 5, q: "A: I'm going to California on New … … .  B: Fantastic!  →  ___", answer: "Year's Day"}
+    lines:
+      - {emma: "Unit 3, exercise 1. Complete the sentences. Pause the video and try.", say: "Unit three, exercise one. Complete the sentences. Pause the video and try.", vi: "Unit 3 bài 1: hoàn thành hội thoại."}
+      - {tom: "One: date and of. What's the date today? The fifth of October.", reveal: [1], focus: 0}
+      - {tom: "Two: month and year. It's the coldest month of the year.", reveal: [2], focus: 1}
+      - {tom: "Three: season. Which season do you like best.", reveal: [3], focus: 2}
+      - {tom: "Four: birthday. Five: New Year's Day.", reveal: [4, 5], focus: 4}
+
+  - kind: blanks
+    chapter: "Unit 3: ngày tháng"
+    heading: "Unit 3 · 2 Write the answers."
+    heading_vi: "tr. 24 — Ví dụ: What's the 1st day of the week? → Monday (ở Anh tuần bắt đầu từ thứ Hai)"
+    items:
+      - {n: 1, q: "What's the 3rd month of the year?  →  ___", answer: "March"}
+      - {n: 2, q: "What's the 3rd season of the year in Britain?  →  ___", answer: "autumn"}
+      - {n: 3, q: "What's the 4th day of the week?  →  ___", answer: "Thursday"}
+      - {n: 4, q: "What's the 5th month of the year?  →  ___", answer: "May"}
+      - {n: 5, q: "What's the 6th day of the week?  →  ___", answer: "Saturday"}
+      - {n: 6, q: "What's the 7th month of the year?  →  ___", answer: "July"}
+      - {n: 7, q: "What's the 9th month of the year?  →  ___", answer: "September"}
+      - {n: 8, q: "What's the 11th month of the year?  →  ___", answer: "November"}
+    lines:
+      - {emma: "Exercise 2. Write the answers. The example: what's the first day of the week? Monday. Pause the video and try.", say: "Exercise two. Write the answers. The example: what's the first day of the week? Monday. Pause the video and try.", vi: "Bài 2: trả lời câu hỏi về thứ, tháng, mùa."}
+      - {tom: "One: March. Two: autumn. Three: Thursday. Four: May.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five: Saturday. Six: July. Seven: September. Eight: November.", reveal: [5, 6, 7, 8], focus: 7}
+      - {emma: "The seasons in Britain are spring, summer, autumn and winter, so the third season is autumn.", focus: 1, vi: "Bốn mùa ở Anh: spring, summer, autumn, winter."}
+
+  - kind: blanks
+    chapter: "Unit 4: quốc gia, quốc tịch"
+    heading: "Unit 4 · 1 Write the first letter. Then write C (country) or N (nationality). (1–8)"
+    heading_vi: "tr. 24 — tên nước và quốc tịch viết hoa chữ đầu. Ví dụ: Saudi → N · Britain → C"
+    items:
+      - {n: 1, q: "…taly  →  ___", answer: "Italy · C"}
+      - {n: 2, q: "…ungary  →  ___", answer: "Hungary · C"}
+      - {n: 3, q: "…exico  →  ___", answer: "Mexico · C"}
+      - {n: 4, q: "…wiss  →  ___", answer: "Swiss · N"}
+      - {n: 5, q: "…hina  →  ___", answer: "China · C"}
+      - {n: 6, q: "…zech  →  ___", answer: "Czech · N"}
+      - {n: 7, q: "…gypt  →  ___", answer: "Egypt · C"}
+      - {n: 8, q: "…panish  →  ___", answer: "Spanish · N"}
+    lines:
+      - {emma: "Unit 4, exercise 1. Write the first letter of each word. Remember, countries and nationalities begin with capital letters. Then write C for country, or N for nationality. The examples: Saudi is N, and Britain is C. Pause the video and try.", say: "Unit four, exercise one. Write the first letter of each word. Remember, countries and nationalities begin with capital letters. Then write C for country, or N for nationality. The examples: Saudi is N, and Britain is C. Pause the video and try.", vi: "Unit 4 bài 1: chữ cái đầu (viết hoa), rồi C = nước, N = quốc tịch."}
+      - {tom: "One: Italy, country. Two: Hungary, country. Three: Mexico, country. Four: Swiss, nationality.", reveal: [1, 2, 3, 4], focus: 3}
+      - {tom: "Five: China, country. Six: Czech, nationality. Seven: Egypt, country. Eight: Spanish, nationality.", reveal: [5, 6, 7, 8], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 4: quốc gia, quốc tịch"
+    heading: "Unit 4 · 1 Write the first letter. Then write C or N. (9–16)"
+    heading_vi: "tr. 24 — Greek, French, Argentinian là quốc tịch; Turkey, Germany, Russia, Portugal là tên nước"
+    items:
+      - {n: 9, q: "…razil  →  ___", answer: "Brazil · C"}
+      - {n: 10, q: "…urkey  →  ___", answer: "Turkey · C"}
+      - {n: 11, q: "…reek  →  ___", answer: "Greek · N"}
+      - {n: 12, q: "…rench  →  ___", answer: "French · N"}
+      - {n: 13, q: "…ermany  →  ___", answer: "Germany · C"}
+      - {n: 14, q: "…ussia  →  ___", answer: "Russia · C"}
+      - {n: 15, q: "…rgentinian  →  ___", answer: "Argentinian · N"}
+      - {n: 16, q: "…ortugal  →  ___", answer: "Portugal · C"}
+    lines:
+      - {emma: "And words 9 to 16.", say: "And words nine to sixteen.", vi: "Từ 9–16."}
+      - {tom: "Nine: Brazil, country. Ten: Turkey, country. Eleven: Greek, nationality. Twelve: French, nationality.", reveal: [9, 10, 11, 12], focus: 3}
+      - {tom: "Thirteen: Germany, country. Fourteen: Russia, country. Fifteen: Argentinian, nationality. Sixteen: Portugal, country.", reveal: [13, 14, 15, 16], focus: 7}
+
+  - kind: blanks
+    chapter: "Unit 4: quốc gia, quốc tịch"
+    heading: "Unit 4 · 2 Complete the text. (1–6)"
+    heading_vi: "tr. 24 — Magda: \"My name's Magda, and I'm studying English in London at the moment.\" Viết nốt từ đã có chữ đầu"
+    items:
+      - {n: 1, q: "I'm from Po… (1)  →  ___", answer: "Poland"}
+      - {n: 2, q: "I live with two students: Silvia, who's Br… (2)  →  ___", answer: "Brazilian"}
+      - {n: 3, q: "and Irina, who's from the Cz… Re… (3)  →  ___", answer: "Czech Republic"}
+      - {n: 4, q: "Irina speaks Cz… (4)  →  ___", answer: "Czech"}
+      - {n: 5, q: "and Po… (5)  →  ___", answer: "Polish"}
+      - {n: 6, q: "there are two Ja… (6) students  →  ___", answer: "Japanese"}
+    lines:
+      - {emma: "Exercise 2. Complete the text about Magda. The first letters are there. Pause the video and try.", say: "Exercise two. Complete the text about Magda. The first letters are there. Pause the video and try.", vi: "Bài 2: hoàn thành đoạn văn về Magda (đã có chữ cái đầu)."}
+      - {tom: "One: Poland. Two: Brazilian. Three: Czech Republic.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: Czech. Five: Polish. Six: Japanese.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 4: quốc gia, quốc tịch"
+    heading: "Unit 4 · 2 Complete the text. (7–12)"
+    heading_vi: "tr. 24 — một số người: a Korean, three Turkish women; tên nước sau from: from Spain"
+    items:
+      - {n: 7, q: "a Ko… (7)  →  ___", answer: "Korean"}
+      - {n: 8, q: "three Tu… (8) women  →  ___", answer: "Turkish"}
+      - {n: 9, q: "a young It… (9) girl  →  ___", answer: "Italian"}
+      - {n: 10, q: "a Ch… (10) boy  →  ___", answer: "Chinese"}
+      - {n: 11, q: "four students from Sp… (11)  →  ___", answer: "Spain"}
+      - {n: 12, q: "Our teacher is Dennis, and he's Au… (12)  →  ___", answer: "Australian"}
+    lines:
+      - {emma: "Now gaps 7 to 12.", say: "Now gaps seven to twelve.", vi: "Chỗ trống 7–12."}
+      - {tom: "Seven: Korean. Eight: Turkish. Nine: Italian.", reveal: [7, 8, 9], focus: 2}
+      - {tom: "Ten: Chinese. Eleven: Spain. Twelve: Australian.", reveal: [10, 11, 12], focus: 5}
+
+  - kind: blanks
+    chapter: "Unit 5: lớp học"
+    heading: "Unit 5 · Write your answers."
+    heading_vi: "tr. 24 — Ví dụ: You put your things in this. → a bag (Answer key tr. 225)"
+    items:
+      - {n: 1, q: "The teacher writes on this in the classroom.  →  ___", answer: "board"}
+      - {n: 2, q: "You use this if you make a mistake.  →  ___", answer: "rubber"}
+      - {n: 3, q: "You put notices on this.  →  ___", answer: "noticeboard"}
+      - {n: 4, q: "You find the meaning of words in this.  →  ___", answer: "dictionary"}
+      - {n: 5, q: "You sharpen pencils with this.  →  ___", answer: "pencil sharpener"}
+      - {n: 6, q: "You write new vocabulary in this.  →  ___", answer: "notebook"}
+      - {n: 7, q: "You listen to CDs on this.  →  ___", answer: "CD player"}
+      - {n: 8, q: "You sit on this.  →  ___", answer: "chair"}
+      - {n: 9, q: "You sit at one of these.  →  ___", answer: "table / desk"}
+      - {n: 10, q: "You can put pieces of paper in this.  →  ___", answer: "folder"}
+    lines:
+      - {emma: "Unit 5. Write your answers: what's the classroom word? The example: you put your things in this. A bag. Pause the video and try.", say: "Unit five. Write your answers: what's the classroom word? The example: you put your things in this. A bag. Pause the video and try.", vi: "Unit 5: đồ vật trong lớp học là gì?"}
+      - {tom: "One: board. Two: rubber. Three: noticeboard.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: dictionary. Five: pencil sharpener. Six: notebook.", reveal: [4, 5, 6], focus: 5}
+      - {tom: "Seven: CD player. Eight: chair. Nine: table / desk. Ten: folder.", say: "Seven: CD player. Eight: chair. Nine: table or desk. Ten: folder.", reveal: [7, 8, 9, 10], focus: 9}
+
+  - kind: figure
+    chapter: "Unit 6: từ ngữ"
+    heading: "Unit 6 · Find 12 more English language words in the square."
+    heading_vi: "tr. 25 — từ nằm ngang hoặc dọc; viết từ vào chỗ trống: Walked, went, saw → past simple"
+    image: {pdf: "course-book", page: 26, clip: [28, 72, 232, 240]}
+    items:
+      - {box: [47.2, 91.7, 62.2, 195.3], label: "1 · sentence"}
+      - {box: [63.4, 195.2, 159.0, 208.2], label: "2 · adverb"}
+      - {box: [208.5, 91.7, 223.5, 234.1], label: "3 · preposition"}
+      - {box: [111.8, 208.2, 207.4, 221.2], label: "4 · phrase"}
+      - {box: [79.5, 117.5, 191.3, 130.6], label: "5 · regular (verbs)"}
+      - {box: [79.5, 91.7, 191.3, 104.7], label: "6 · article"}
+      - {box: [79.5, 104.6, 94.5, 195.3], label: "7 · pronoun"}
+      - {box: [63.4, 221.1, 126.8, 234.1], label: "8 · word"}
+      - {box: [192.4, 104.6, 207.4, 221.2], label: "9 · adjective"}
+      - {box: [95.6, 104.6, 223.5, 117.6], label: "10 · singular"}
+      - {box: [31.1, 117.5, 46.1, 234.1], label: "11 · irregular (verbs)"}
+      - {box: [160.1, 156.4, 175.1, 234.1], label: "12 · plural"}
+    lines:
+      - {emma: "Unit 6. Find twelve more English language words in the square. They go across or down. Then write them in the spaces. The example is past simple: walked, went, saw. Pause the video and try.", say: "Unit six. Find twelve more English language words in the square. They go across or down. Then write them in the spaces. The example is past simple: walked, went, saw. Pause the video and try.", vi: "Unit 6: tìm thêm 12 từ trong ô chữ (ngang hoặc dọc), viết vào chỗ trống."}
+      - {tom: "One: I come from France. That's a sentence.", focus: 0}
+      - {tom: "Two: quickly and slowly are adverbs.", focus: 1}
+      - {tom: "Three: in, from and on are prepositions.", focus: 2}
+      - {tom: "Four: good afternoon and at school are phrases.", focus: 3}
+      - {tom: "Five: walked, looked and listened are regular verbs.", focus: 4}
+      - {tom: "Six: a, an and the are articles.", focus: 5}
+      - {tom: "Seven: he, I and they are pronouns.", focus: 6}
+      - {tom: "Eight: table, go and very are words.", focus: 7}
+      - {tom: "Nine: different, old and big are adjectives.", focus: 8}
+      - {tom: "Ten: boy, not boys, is singular.", focus: 9}
+      - {tom: "Eleven: do, did and go, went are irregular verbs.", focus: 10}
+      - {tom: "Twelve: girls, not girl, is plural.", focus: 11}
+
+  - kind: blanks
+    chapter: "Unit 7: hỏi về từ"
+    heading: "Unit 7 · Answer the questions. Use a dictionary if necessary. (1–6)"
+    heading_vi: "tr. 25 — Ví dụ: What does terrible mean? → It means very bad or dreadful. (Answer key tr. 225)"
+    items:
+      - {n: 1, q: "What's the opposite of correct?  →  ___", answer: "Wrong."}
+      - {n: 2, q: "What's the difference between spelling and pronunciation?  →  ___", answer: "Spelling is how you write it; pronunciation is how you say it."}
+      - {n: 3, q: "How do you say hello in your language?  →  ___", answer: "Your own answer: Xin chào."}
+      - {n: 4, q: "How do you pronounce explain?  →  ___", answer: "/ɪkˈspleɪn/"}
+      - {n: 5, q: "What does wrong mean?  →  ___", answer: "It's the opposite of right or correct."}
+      - {n: 6, q: "Tiny means the same as enormous. Is that right?  →  ___", answer: "No, that's wrong."}
+    lines:
+      - {emma: "Unit 7. Answer the questions, and use a dictionary if necessary. The example: what does terrible mean? It means very bad, or dreadful. Pause the video and try.", say: "Unit seven. Answer the questions, and yooz a dictionary if necessary. The example: what does terrible mean? It means very bad, or dreadful. Pause the video and try.", vi: "Unit 7: trả lời câu hỏi về từ (dùng từ điển nếu cần)."}
+      - {tom: "One: Wrong.", reveal: [1], focus: 0}
+      - {tom: "Two: spelling is how you write something, and pronunciation is how you say something.", reveal: [2], focus: 1}
+      - {tom: "Three: your own answer. In Vietnamese, we say xin chào.", say: "Three: your own answer. In Vietnamese, we say sin chow.", reveal: [3], focus: 2}
+      - {tom: "Four: explain, with the stress on the second part: ex-PLAIN.", say: "Four: explain, with the stress on the second part: ex, plain.", reveal: [4], focus: 3}
+      - {tom: "Five: It's the opposite of right or correct. Six: no, that's wrong. Tiny means very, very small; enormous means very, very big.", reveal: [5, 6], focus: 5}
+
+  - kind: figure
+    chapter: "Unit 7: hỏi về từ"
+    heading: "Unit 7 · 7 What's this called in English?  ·  8 How do you spell … ?"
+    heading_vi: "tr. 25 — nhìn tranh: hỏi tên đồ vật, hỏi cách đánh vần"
+    image: {pdf: "course-book", page: 26, clip: [28, 500, 470, 662]}
+    items:
+      - {box: [112, 503, 246, 566], label: "a frying pan"}
+      - {box: [124, 579, 193, 654], label: "S-T-A-M-P"}
+    lines:
+      - {emma: "Questions 7 and 8 have pictures.", say: "Questions seven and eight have pictures.", vi: "Câu 7 và 8 có tranh."}
+      - {tom: "Seven: what's this called in English? A frying pan.", focus: 0}
+      - {tom: "Eight: how do you spell stamp? S, T, A, M, P.", say: "Eight: how do you spell stamp? S. T. A. M. P.", focus: 1}
+
+  - kind: blanks
+    chapter: "Nghe và viết"
+    heading: "Listen and write: numbers, times, dates and spelling"
+    heading_vi: "Thêm ngoài sách — tạm dừng sau mỗi câu, viết số, giờ, ngày, cách đánh vần hoặc quốc tịch"
+    items:
+      - {n: 1, q: "Our class is in room ___.", answer: "13"}
+      - {n: 2, q: "The film starts at ___.", answer: "quarter to nine (8.45)"}
+      - {n: 3, q: "Our exam is on ___.", answer: "the 21st of June"}
+      - {n: 4, q: "There are ___ students in the school.", answer: "340"}
+      - {n: 5, q: "How do you spell Wednesday? ___", answer: "W-E-D-N-E-S-D-A-Y"}
+      - {n: 6, q: "Paolo is from Italy. He's ___.", answer: "Italian"}
+    lines:
+      - {emma: "Now listen, and write the numbers, times, dates and words. Pause the video after each sentence.", vi: "Nghe và viết; tạm dừng sau mỗi câu."}
+      - {emma: "One. Our class is in room thirteen.", focus: 0}
+      - {emma: "Two. The film starts at quarter to nine.", focus: 1}
+      - {emma: "Three. Our exam is on the twenty-first of June.", focus: 2}
+      - {emma: "Four. There are three hundred and forty students in the school.", focus: 3}
+      - {emma: "Five. How do you spell Wednesday? W, E, D, N, E, S, D, A, Y.", say: "Five. How do you spell Wednesday? W. E. D. N. E. S. D. A. Y.", focus: 4}
+      - {emma: "Six. Paolo is from Italy. He's Italian.", focus: 5}
+      - {tom: "Let's check. One: thirteen, one three, not thirty. Two: quarter to nine, that's eight forty-five. Three: the twenty-first of June.", say: "Let's check. One: thirteen: one, three. Not thirty. Two: quarter to nine, that's eight forty-five. Three: the twenty-first of June.", reveal: [1, 2, 3], focus: 2}
+      - {tom: "Four: three hundred and forty. Five: W, E, D, N, E, S, D, A, Y. Don't forget the d. Six: Italian, with a capital I.", say: "Four: three hundred and forty. Five: W. E. D. N. E. S. D. A. Y. Don't forget the D. Six: Italian, with a capital I.", reveal: [4, 5, 6], focus: 5}
+
+  - kind: qa
+    chapter: "Nói: ôn cả module"
+    heading: "Speaking · Basic English"
+    heading_vi: "Tom và Emma hỏi đáp bằng từ của cả module; tạm dừng sau mỗi câu hỏi để tự trả lời trước"
+    items:
+      - {q: "Tom, where are you from?", a: "I'm Vietnamese. I was born in Hanoi, but I grew up in Da Lat.", ask: "emma", by: "tom", phrases: ["I was born in …", "I grew up in …"]}
+      - {q: "Emma, what nationality are you?", a: "I'm British. I grew up in a small town by the sea in England.", ask: "tom", by: "emma", phrases: ["I'm British.", "by the sea"]}
+      - {q: "When's your birthday, Tom?", a: "It's on the ninth of March.", ask: "emma", by: "tom", phrases: ["It's on the … of …"]}
+      - {q: "Emma, how many languages do you speak?", a: "English, French, and a little Vietnamese. I studied French for five years at school.", ask: "tom", by: "emma", phrases: ["a little …", "I studied … for … years"]}
+    lines:
+      - {emma: "Now let's speak, with words from the whole module. Tom, where are you from?", focus: 0, vi: "Nói: dùng từ của cả module."}
+      - {tom: "I'm Vietnamese. I was born in Hanoi, but I grew up in Da Lat.", say: "I'm Vietnamese. I was born in Ha-noy, but I grew up in Dah Lot.", reveal: ["0"], vi: "Em là người Việt; sinh ở Hà Nội, lớn lên ở Đà Lạt."}
+      - {tom: "Emma, what nationality are you?", focus: 1}
+      - {emma: "I'm British. I grew up in a small town by the sea in England.", reveal: ["1"], vi: "Chị là người Anh; lớn lên ở một thị trấn nhỏ ven biển."}
+      - {emma: "When's your birthday, Tom?", focus: 2}
+      - {tom: "It's on the ninth of March.", reveal: ["2"], vi: "Ngày 9 tháng 3."}
+      - {tom: "Emma, how many languages do you speak?", focus: 3}
+      - {emma: "English, French, and a little Vietnamese. I studied French for five years at school.", reveal: ["3"], vi: "Tiếng Anh, tiếng Pháp và một chút tiếng Việt; học tiếng Pháp 5 năm ở trường."}
+
+  - kind: practice
+    chapter: "Nói: đến lượt bạn"
+    heading: "Your turn · Basic English"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời thành câu đầy đủ"
+    items:
+      - {q: "What's the date today?", hint: "It's the … of …"}
+      - {q: "What time do you usually get up?", hint: "At about half past …"}
+      - {q: "Where are you from? What nationality are you?", hint: "I'm from … I'm …"}
+      - {q: "When's your birthday?", hint: "It's on the … of …"}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question, and answer in a full sentence.", vi: "Đến lượt bạn: tạm dừng, trả lời thành câu."}
+      - {emma: "What's the date today?", focus: 0, pause: 0.5}
+      - {emma: "What time do you usually get up?", focus: 1, pause: 0.5}
+      - {emma: "Where are you from? What nationality are you?", focus: 2, pause: 0.5}
+      - {emma: "When's your birthday?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "After the review"
+    heading_vi: "Đếm câu sai từng unit — sai từ hai câu thì xem lại video của unit đó; câu sai ghi vào sổ lỗi"
+    items:
+      - {en: "Check every answer: Answer key to review units, page 225", vi: "chữa bài: Answer key tr. 225"}
+      - {en: "Two or more mistakes in a unit? Watch that unit's video again.", vi: "sai từ 2 câu: xem lại video và trang sách của unit"}
+      - {en: "Write your mistakes in your notebook.", vi: "ghi câu sai vào sổ lỗi"}
+      - {en: "Next: People · Unit 8", vi: "Tiếp theo: module People, Unit 8"}
+    lines:
+      - {emma: "Well done! Now count your mistakes. The answers are in the answer key to review units, on page 225.", say: "Well done! Now count your mistakes. The answers are in the answer key to review units, on page two hundred and twenty-five.", focus: 0, vi: "Đếm câu sai; đáp án ở Answer key tr. 225."}
+      - {tom: "If you made two or more mistakes in a unit, watch the video for that unit again.", focus: 1}
+      - {emma: "And write your mistakes in your notebook, with the correct answer.", focus: 2}
+      - {tom: "Next is the People module, with Unit 8. See you there!", say: "Next is the People module, with Unit eight. See you there!", focus: 3}

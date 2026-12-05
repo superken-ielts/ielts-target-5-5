@@ -294,6 +294,9 @@ Cách khai:
   cảnh `figure` riêng (mục 5.6).
 - `box` không dùng với `grid` > 1. Hình chỉ dùng trong `match`, `figure`, `bullets`, `blanks` câu điền từ; khai sai thì
   `check` báo lỗi.
+- Khung nhiều đoạn (đợt 50): `box` nhận một danh sách khung `[[x0, y0, x1, y1], …]` cho từ rẽ góc trong ô chữ (date of birth
+  đi xuống rồi sang ngang ở Review People, đường rắn của câu đố Unit 19), một nhóm từ trong khung chữ (sáu từ phòng ngủ ở
+  Review Places), hay hai vật ở hai tranh. Mọi đoạn cùng có khung đỏ, nhãn ở đoạn đầu.
 - Bảng đã ghi sẵn chữ thì bỏ `label`, để khung đỏ tự nói. Tranh không có chữ thì ghi `label` ngắn.
 - Hình rộng mà thấp (hàng tranh, dải bảng) thì cắt thành nhiều cảnh nhỏ cho chữ đủ to: bảng tóc và mắt Unit 13 tách
   hai cảnh, 10 tranh cảm xúc Unit 16 tách ba cảnh. Trang có hai hình khác nhau thì mỗi hình một cảnh: Unit 3 tách bảng
@@ -1424,10 +1427,49 @@ Trên máy chủ, mỗi tài liệu `db` tối đa 256 KiB. Học hết bộ Oxf
   không ghi lại tiến độ sách. Mỗi tài liệu một lần ghi một lúc; có bản mới trong lúc đang ghi thì ghi xong mới ghi tiếp.
 - E2e có bước chạy với `db` giả trong trang để kiểm những điều trên.
 
+### 5.11 Video phiên Review (đợt 50)
+
+Người học: "làm luôn video của các phiên review, xong rồi commit push luôn". Mỗi module kết thúc bằng một phiên Review
+(`Tn-review`): các trang "Review: <module>", mỗi bài ứng với một unit (tiêu đề ghi số unit), chữa bằng Answer key to review
+units (sách in tr. 225–234). Video Review chữa đủ mọi bài trên các trang đó.
+
+- Tên và phiên: `T0n-review-<module>`, `activity: Tn-review`. `subtitle` là "Units a–b · pages x–y" — cũng là nhãn nút video
+  trong app. Dài 7–15 phút, mỗi phiên một video — kể cả phiên nhiều bài nhất (Places: 4 trang, 14 bài, 11:37): chia hai
+  thì mỗi phần chưa tới 7 phút (thời lượng thật bằng khoảng 1,04–1,08 lần ước tính bằng `est.py`).
+- Bộ cảnh: `title` → mỗi bài một cảnh, chương "Unit n: <chủ đề>" (bài dài tách hai cảnh 1–5, 6–10) → video còn ngắn (ước
+  tính dưới khoảng 7 phút) thì thêm "Nghe và viết" 6–8 câu ngoài sách → `qa` Tom ↔ Emma bằng từ của cả module (4 câu, khớp
+  hồ sơ nhân vật mục 5.7) → `practice` "Đến lượt bạn" (4 câu, câu cuối `pause: 1.0`) → `bullets` tổng kết (Answer key trang
+  nào; unit nào sai từ hai câu thì xem lại video của unit đó; ghi câu sai vào sổ lỗi; tiếp theo là module nào).
+- Mỗi bài: Emma đọc đề và ví dụ rồi nhắc "Pause the video and try". Tom đọc đáp án theo nhóm 2–4 câu (dòng `reveal` mở đáp án
+  của nhóm); đáp án ngắn thì đọc lại cả câu để người học nghe đáp án trong ngữ cảnh. Mẹo tiếng Việt ở `heading_vi` và `vi`;
+  ghi chú thêm (alone ≠ lonely, rug ≠ carpet, cupboard không đọc p, lift = elevator) là dòng sau phần đáp án, `focus` đúng mục.
+- Câu có hai chỗ trống trở lên: chỗ trống trong câu viết "…", đáp án gộp ở "→ ___" cuối câu — `blanks` chỉ điền chỗ `___`
+  đầu tiên. Bài ghép (1–8 với a–i) ghi các chữ a–i ở `heading_vi`, đáp án dạng "f · front door".
+- Hình trong sách: ô chữ, lưới chữ, câu đố, tranh, ghi chú viết tay dùng cảnh `figure` (khung đỏ đúng các ô của từng từ, nhãn
+  "số · đáp án") hay `blanks` + `image`; mỗi video ít nhất hai cảnh có hình. Đo lưới bằng `vlines.py` (đường kẻ ô) hoặc
+  `axes.py` (tâm chữ của lưới không kẻ ô; chỉ đếm mực đen — chữ viết tay màu xanh, vòng tròn ví dụ làm lệch tâm), rồi tính
+  khung theo hàng / cột. Từ rẽ góc hay một nhóm từ rải rác dùng `box` nhiều đoạn (mục 5.3a).
+- Cách đọc: động từ "use" trong lời dẫn đọc /juːs/ như danh từ — `say: yooz` (lệnh `phonemes` báo ⚠); "China · C" (đáp án
+  quốc gia / quốc tịch) đọc "China, country"; chữ cái đánh vần có dấu chấm ("S. T. A. M. P."); giờ "9.30" và số có dấu phẩy
+  ("300,000") ghi `say` bằng chữ.
+- Sinh kịch bản: dữ liệu gọn mỗi phiên (`rev/data/tNN.py` trong scratchpad, các hàm `blanks`, `figure`, `listen`) → `genrev.py`
+  → `.yaml`. Kịch bản `.yaml` trong `lessons/` là nguồn: sửa trực tiếp rồi dựng lại.
+- Video Review không có cảnh `dictation` / `words` nên không thêm thẻ từ (vẫn 3739 từ ở 80 unit).
+
+| Phiên | Video | Dài | Trang (Answer key) | Bài trong sách | Hình | Thêm |
+|---|---|---|---|---|---|---|
+| T1 Basic English | `T01-review-basic-english` | 8:15 | 23–25 (225) | Unit 1–7: 9 bài | đồng hồ, ô chữ Unit 6, chảo và tem Unit 7 | Nghe và viết 6 câu |
+| T2 People | `T02-review-people` | 11:10 | 42–45 (225–226) | Unit 8–16: 16 bài | thẻ ghi chú Unit 8, hai ô chữ (khung nhiều đoạn), 4 chân dung Unit 13 | — |
+| T3 Everyday life | `T03-review-everyday-life` | 9:22 | 61–64 (227) | Unit 17–23: 13 bài | ô màu Unit 18, câu đố hình rắn Unit 19, ô chữ Unit 21, 22 | — |
+| T4 Food and drink | `T04-review-food-and-drink` | 7:17 | 75–77 (228) | Unit 24–28: 8 bài | năm cột màu và ô chữ Unit 25 | Nghe và viết 6 câu |
+| T5 Getting around | `T05-review-getting-around` | 7:05 | 87–89 (228–229) | Unit 29–33: 8 bài | ô chữ Unit 30 (ô xám ra passenger), ghi chú vàng hội thoại mua vé | Nghe và viết 8 câu |
+| T6 Places | `T06-review-places` | 11:37 | 105–108 (229–230) | Unit 34–41: 14 bài | ba ô chữ Unit 36, 37, khung chữ Unit 40 (khung nhiều đoạn), hai tranh phòng khách Unit 41 | — |
+| T7 Study and work | `T07-review-study-and-work` | 8:54 | 122–125 (230) | Unit 42–47: 12 bài | bảng Unit 43, ô chữ FOLDER + tranh Unit 46, vòng tròn chữ và ô chữ Unit 47 | Nghe và viết 6 câu |
+
 ## 6. Việc tiếp theo
 
 1. Đủ video Unit 1–80 (đợt 49, checklist P2-59, P2-84): mỗi unit hai video, bài giảng (mục 5) và nghe – viết (mục 5.9); video
-   nghe – viết của mỗi unit tự thêm thẻ từ cho unit đó (mục 5.10). Mười một phiên Review (ôn tập cuối mỗi module; module
-   Language là tr. 193–198) chưa có video: làm nếu người học cần, theo khuôn mục 5.
+   nghe – viết của mỗi unit tự thêm thẻ từ cho unit đó (mục 5.10). Phiên Review: đợt 50 làm video theo mục 5.11, đưa lên
+   `main` từng đợt nhỏ (P2-85).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.

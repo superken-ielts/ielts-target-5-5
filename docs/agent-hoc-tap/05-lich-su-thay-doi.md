@@ -5,6 +5,84 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 50 — 05/12/2026: Oxford Word Skills Basic — video cho các phiên Review
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 49 (đã lên `main`). Xong phiên nào thì đưa lên `main` (đã lên: T1–T7:
+commit này). Checklist P2-85 (và P2-59); chi tiết ở [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.11.
+
+### Yêu cầu
+
+Người học: "làm luôn video của các phiên review, xong rồi commit push luôn" — 11 phiên Review cuối mỗi module (P2-59 trước đây
+ghi "làm nếu người học cần"). Vẫn theo các yêu cầu cũ: xong tới đâu đưa lên `main` tới đó, không sửa video cũ, không khoảng
+lặng từ 3 giây.
+
+### Đã làm
+
+- **Khuôn video Review** (file 09 mục 5.11): đủ mọi bài trên các trang Review, đáp án theo Answer key to review units; Emma đọc
+  đề và ví dụ, người học tạm dừng làm, Tom đọc đáp án theo nhóm (đáp án ngắn thì đọc lại cả câu); mẹo tiếng Việt ở dòng phụ.
+  Cuối video: Tom ↔ Emma hỏi đáp bằng từ của cả module (khớp hồ sơ nhân vật), "Đến lượt bạn", tổng kết. Video ngắn thêm "Nghe
+  và viết" 6–8 câu ngoài sách.
+- **T1 Basic English** (tr. 23–25, 8:15): Unit 1–7, 9 bài; đồng hồ Unit 2 (nhãn là giờ sau 15 phút), ô chữ Unit 6 (khung
+  theo từ), chảo và tem Unit 7; Nghe và viết 6 câu.
+- **T2 People** (tr. 42–45, 11:10): Unit 8–16, 16 bài; thẻ ghi chú của Helena bên trái hội thoại Unit 8, hai ô chữ Unit 9, 10
+  (date of birth, e-mail address rẽ góc — khung nhiều đoạn), bốn chân dung Unit 13 (đáp án gợi ý).
+- **T3 Everyday life** (tr. 61–64, 9:22): Unit 17–23, 13 bài; ô màu Unit 18, câu đố theo mũi tên Unit 19 (từ chạy hình rắn —
+  khung từng đoạn), ô chữ thời tiết Unit 21 và bệnh Unit 22.
+- **T4 Food and drink** (tr. 75–77, 7:17): Unit 24–28, 8 bài; năm cột màu Unit 25 (đáp án gợi ý) và ô chữ 9 × 9 (14 từ);
+  Nghe và viết 6 câu.
+- **T5 Getting around** (tr. 87–89, 7:05): Unit 29–33, 8 bài; ô chữ Unit 30 (ô xám ra passenger), hội thoại mua vé kèm ghi chú
+  vàng trong sách; Nghe và viết 8 câu.
+- **T6 Places** (tr. 105–108, 11:37): Unit 34–41, 14 bài — phiên nhiều bài nhất; ba ô chữ Unit 36, 37, khung chữ Unit 40 (12
+  từ, khung nhiều đoạn cho mỗi nhóm), hai tranh phòng khách Unit 41 (mười điểm khác nhau — khung đôi ở hai tranh).
+- **T7 Study and work** (tr. 122–125, 8:54): Unit 42–47, 12 bài; bảng People / Subjects / Phrases Unit 43 (khung từng ô), ô chữ
+  FOLDER kèm tranh Unit 46, vòng tròn chữ (khung hai mảnh của từ ghép) và ô chữ EMAIL ADDRESS Unit 47; Nghe và viết 6 câu.
+- **Mỗi phiên một video:** Places và Study and work có bốn trang nhưng chia hai thì mỗi phần chưa tới 7 phút (thời lượng thật
+  bằng khoảng 1,04–1,08 lần ước tính), nên gộp một video 7–15 phút.
+- **Cách đọc** (lệnh `phonemes`): động từ "use" trong lời dẫn đọc như danh từ → `say: yooz`; câu nhiều chỗ trống viết "…" trong
+  câu, đáp án gộp ở "→ ___" cuối câu (`blanks` chỉ điền chỗ trống đầu); lời dẫn dài tách hai dòng để phụ đề không bị cắt.
+- **Công cụ** (`lesson_video`): `box` của mục hình nhận danh sách khung `[[x0, y0, x1, y1], …]` (`script.box_rects`); mọi đoạn
+  có khung đỏ, nhãn ở đoạn đầu; khung sai bị `check` từ chối.
+- Kịch bản sinh từ dữ liệu gọn bằng bộ sinh trong thư mục nháp (ngoài repo); dựng bằng Kokoro, hai luồng song song. Video
+  Review không có cảnh `dictation` / `words` nên thẻ từ không đổi (3739).
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `agents/lesson_video/script.py`, `agents/lesson_video/slides.py` | `box` nhiều đoạn (`box_rects`) |
+| `books/book_oxford_word_skills_basic/lessons/T01-review-basic-english.yaml` (+ `.mp4`) | Video Review Basic English |
+| `books/book_oxford_word_skills_basic/lessons/T02-review-people.yaml` (+ `.mp4`) | Video Review People |
+| `books/book_oxford_word_skills_basic/lessons/T03-review-everyday-life.yaml` (+ `.mp4`) | Video Review Everyday life |
+| `books/book_oxford_word_skills_basic/lessons/T04-review-food-and-drink.yaml` (+ `.mp4`) | Video Review Food and drink |
+| `books/book_oxford_word_skills_basic/lessons/T05-review-getting-around.yaml` (+ `.mp4`) | Video Review Getting around |
+| `books/book_oxford_word_skills_basic/lessons/T06-review-places.yaml` (+ `.mp4`) | Video Review Places |
+| `books/book_oxford_word_skills_basic/lessons/T07-review-study-and-work.yaml` (+ `.mp4`), `lessons.json` | Video Review Study and work |
+| `agents/tests/test_lesson_video.py` | Test `box` nhiều đoạn; test video Review |
+| `tests/web/book.e2e.mjs` | Thẻ sách 167 video; nút video trên thẻ Review |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Mục 5.3a (khung nhiều đoạn), mục 5.11 mới, mục 6 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-85; đợt 50 ở P2-59 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 50 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic 167 video |
+| `cd agents && python -m pytest -q` | 168 passed, 5 skipped (test video Review: id, 7–15 phút, không khoảng lặng từ 3 giây, chương khớp trang, đủ unit của module) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ sách 167 video; nút video trên 7 thẻ Review) |
+| `python -m lesson_video check` / `phonemes` (7 kịch bản) | Hợp lệ, không còn ⚠ |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
+| Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng ô từng từ, đúng tranh; chữ đủ to |
+
+### Còn treo
+
+- T4–T11 (đang làm, đưa lên `main` từng đợt).
+- Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
+
+---
+
 ## Đợt 49 — 04/12/2026: Oxford Word Skills Basic — module Language (Unit 70–80), 22 video
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 48 (đã lên `main`). Xong unit nào thì đưa lên `main` một commit (đã lên:
