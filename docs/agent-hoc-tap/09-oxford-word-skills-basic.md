@@ -182,6 +182,9 @@ irregular verbs (tr. 202).
 | Word list (đợt 44) | — | many *as in* how many 26, **61** · could (= suggestion) **64** · line **68** · camera *as in* speed camera **69** | Unit 62 (how many, tr. 157), Unit 65 (we could…, tr. 161), Unit 69 (the line is engaged, tr. 166) — `work/wordlist.json` xếp theo trang thật; camera là từ của Unit 32 nhưng video Unit 32 đã có nên để Unit 69 như sách in (mục 5.9) |
 | 55 (Review tr. 150) | 2 | Answer key to review units tr. 231: 2 suite | en suite (phòng có phòng tắm riêng) — video Review nói rõ (đợt 50) |
 | 65 (Review tr. 170) | — | (đề in) dòng cuối hội thoại ghi A: *Yes, that's a good idea. Let's do that.* | Người nói là B (A gợi ý, B đồng ý) — video Review nói rõ (đợt 50) |
+| 72 (Review tr. 194) | ô chữ | Answer key to review units tr. 233: Across 1 been | been là ví dụ, ô 3 ngang (1 là từ dọc went) — video Review nói rõ (đợt 50) |
+| 75 (Review tr. 195–196) | 1, 2 | Answer key tr. 233 đảo số bài: "1" là các cụm trên trục thời gian, "2" là câu về đoạn văn | Bài 1 là đoạn văn (I stayed … until I found an apartment …), bài 2 là trục thời gian — video Review nói rõ (đợt 50) |
+| 80 (Review tr. 198) | 2 (ABOUT YOU) | Answer key tr. 234: câu trả lời mẫu 1–8 ("a Hungarian person") | Ứng với câu hỏi 2–9 của bài 1 (1 No, I'm happy in my current job. là câu hỏi 2) — video Review nói rõ (đợt 50) |
 
 Gặp lỗi mới thì thêm vào bảng này. Video phải nói rõ chỗ in nhầm, vì người học chữa bài bằng Answer key.
 
@@ -1436,8 +1439,11 @@ Người học: "làm luôn video của các phiên review, xong rồi commit pu
 units (sách in tr. 225–234). Video Review chữa đủ mọi bài trên các trang đó.
 
 - Tên và phiên: `T0n-review-<module>`, `activity: Tn-review`. `subtitle` là "Units a–b · pages x–y" — cũng là nhãn nút video
-  trong app. Dài 7–15 phút, mỗi phiên một video — kể cả phiên nhiều bài nhất (Places: 4 trang, 14 bài, 11:37): chia hai
-  thì mỗi phần chưa tới 7 phút (thời lượng thật bằng khoảng 1,04–1,08 lần ước tính bằng `est.py`).
+  trong app. Dài 7–15 phút, mỗi phiên một video — Places (4 trang, 14 bài) vẫn vừa một video 11:37: chia hai thì mỗi phần
+  chưa tới 7 phút (thời lượng thật bằng khoảng 1,04–1,08 lần ước tính bằng `est.py`). Riêng Language (6 trang, 21 bài; gộp
+  một video thì khoảng 19 phút) chia hai video theo unit: `T11-review-language-1` (Unit 70–75, tr. 193–196) và
+  `T11-review-language-2` (Unit 76–80, tr. 196–198), cùng phiên `T11-review`; test kiểm các video của một phiên cùng nhau
+  đủ mọi unit của module. Video 1 kết bằng "Next: part 2", video 2 dùng bài ABOUT YOU của Unit 80 cho phần hỏi đáp.
 - Bộ cảnh: `title` → mỗi bài một cảnh, chương "Unit n: <chủ đề>" (bài dài tách hai cảnh 1–5, 6–10) → video còn ngắn (ước
   tính dưới khoảng 7 phút) thì thêm "Nghe và viết" 6–8 câu ngoài sách → `qa` Tom ↔ Emma bằng từ của cả module (4 câu, khớp
   hồ sơ nhân vật mục 5.7) → `practice` "Đến lượt bạn" (4 câu, câu cuối `pause: 1.0`) → `bullets` tổng kết (Answer key trang
@@ -1470,11 +1476,13 @@ units (sách in tr. 225–234). Video Review chữa đủ mọi bài trên các 
 | T8 Hobbies and interests | `T08-review-hobbies-and-interests` | 9:50 | 138–140 (230–231) | Unit 48–53: 12 bài | bảng mặt cười Unit 48, bảng kết quả của Chelsea Unit 49 (khung đôi), vòng tròn chữ Unit 51, đoạn văn thiếu từ và sáu tranh Unit 53 | — |
 | T9 Holidays | `T09-review-holidays` | 8:11 | 150–152 (231–232) | Unit 54–59: 9 bài | đoạn văn Unit 54 (khung đôi: dòng nghĩa và từ), đoạn văn và khung từ Unit 57 (khung ba đoạn) | — |
 | T10 Social English | `T10-review-social-english` | 9:21 | 168–171 (232–233) | Unit 60–69: 14 bài | lưới cụm từ Unit 60 (khung từng ô, cụm rẽ góc), khung câu đáp Unit 63, hội thoại điện thoại Unit 69 (khung đôi) | — |
+| T11 Language (1) | `T11-review-language-1` | 10:00 | 193–196 (233) | Unit 70–75: 10 bài | sáu tranh và ô chữ NECESSARY Unit 70, ô chữ động từ bất quy tắc Unit 72 (ngang, dọc), bảng in / at / on Unit 74, đoạn văn và trục thời gian Unit 75 | Emma đọc đoạn văn Unit 75 |
+| T11 Language (2) | `T11-review-language-2` | 8:44 | 196–198 (234) | Unit 76–80: 11 bài | bảng in / at / on Unit 76, bảng If / When / While Unit 78 (khung ba đoạn), nghĩa của get Unit 80 (khung theo động từ và câu hỏi) | hỏi đáp = ABOUT YOU Unit 80 |
 
 ## 6. Việc tiếp theo
 
 1. Đủ video Unit 1–80 (đợt 49, checklist P2-59, P2-84): mỗi unit hai video, bài giảng (mục 5) và nghe – viết (mục 5.9); video
-   nghe – viết của mỗi unit tự thêm thẻ từ cho unit đó (mục 5.10). Phiên Review: đợt 50 làm video theo mục 5.11, đưa lên
-   `main` từng đợt nhỏ (P2-85).
+   nghe – viết của mỗi unit tự thêm thẻ từ cho unit đó (mục 5.10). Phiên Review: đủ 11 phiên, 12 video (đợt 50, mục 5.11,
+   P2-85).
 2. Có CD-ROM thì thêm audio phát âm từng từ (khai thư mục audio trong `files`, như sách có track).
 3. Gặp thêm lỗi in trong Answer key thì ghi vào mục 3.3.

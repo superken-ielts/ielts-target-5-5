@@ -70,7 +70,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - Oxford Word Skills Basic: mỗi unit một video 7–10 phút, không `wait` / `echo`, 1–2 phần nói theo chủ đề; khuôn, bảng `say`
   và độ phủ ở file 09 mục 5 (Unit 1–80 đã có, đủ sách; đợt 37 người học: "ko sửa cái cũ"). Phiên Review (đợt 50, người học:
   "làm luôn video của các phiên review"): video `T0n-review-<module>` chữa đủ bài trên các trang Review, 7–15 phút, mỗi phiên
-  một video, `box` nhiều đoạn cho từ rẽ góc trong ô chữ — file 09 mục 5.11. Unit khó (đầu kịch bản ghi `UNIT KHÓ`) tới
+  một video (Language sáu trang: hai video theo unit), `box` nhiều đoạn cho từ rẽ góc trong ô chữ — file 09 mục 5.11. Unit khó (đầu kịch bản ghi `UNIT KHÓ`) tới
   15 phút: thêm ôn tập và luyện nói chung. Đủ mọi bài tập trên trang; câu cuối cảnh `practice` `pause: 1.0`. Mỗi unit có ít nhất một cảnh dùng hình trong sách: cảnh `figure` (khung đỏ theo `box`), `bullets` / `blanks`
   có `image` — file 09 mục 5.3a.
 - Khoảng lặng (đợt 36, người học: "video ko nên có pause quá 3 giây nếu có ko có càng tốt"): video mới không có khoảng lặng từ

@@ -8,7 +8,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 ## Đợt 50 — 05/12/2026: Oxford Word Skills Basic — video cho các phiên Review
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 49 (đã lên `main`). Xong phiên nào thì đưa lên `main` (đã lên: T1–T7;
-T8–T10: commit này). Checklist P2-85 (và P2-59); chi tiết ở [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.11.
+T8–T10; T11: commit này — đủ 11 phiên). Checklist P2-85 (và P2-59); chi tiết ở [09-oxford-word-skills-basic.md](09-oxford-word-skills-basic.md) mục 5.11.
 
 ### Yêu cầu
 
@@ -44,8 +44,15 @@ lặng từ 3 giây.
 - **T10 Social English** (tr. 168–171, 9:21): Unit 60–69, 14 bài; lưới cụm từ Unit 60 (khung từng ô, cụm rẽ góc), khung câu
   đáp Unit 63, hội thoại điện thoại Unit 69 (khung đôi: dòng trả lời và câu). Dòng cuối hội thoại Unit 65 sách in A — người
   nói là B (video nói rõ). Hai lỗi in mới ghi ở file 09 mục 3.3.
+- **T11 Language — hai video** (sáu trang, 21 bài; gộp một video thì khoảng 19 phút, quá 15): `T11-review-language-1` (Unit
+  70–75, tr. 193–196, 10:00, 10 bài: sáu tranh và ô chữ NECESSARY Unit 70, ô chữ động từ bất quy tắc Unit 72 chia hai cảnh ngang /
+  dọc, bảng in / at / on Unit 74 — nhãn In / At / On nằm trên hàng tiêu đề, Emma đọc đoạn văn Unit 75 rồi chữa câu, trục thời
+  gian) và `T11-review-language-2` (Unit 76–80, tr. 196–198, 8:44, 11 bài: bảng in / at / on Unit 76, If / When / While Unit 78
+  — khung ba đoạn, nghĩa của get Unit 80; phần hỏi đáp là bài ABOUT YOU của Unit 80: Tom, Emma trả lời bốn câu, người học năm
+  câu còn lại). Ba lỗi in mới, video nói rõ: Answer key tr. 233 ghi "Across 1 been" (been là ví dụ 3 ngang), đảo số bài 1 và 2
+  của Unit 75; tr. 234 câu trả lời mẫu 1–8 của Unit 80 ứng với câu hỏi 2–9 (file 09 mục 3.3).
 - **Mỗi phiên một video:** Places và Study and work có bốn trang nhưng chia hai thì mỗi phần chưa tới 7 phút (thời lượng thật
-  bằng khoảng 1,04–1,08 lần ước tính), nên gộp một video 7–15 phút.
+  bằng khoảng 1,04–1,08 lần ước tính), nên gộp một video 7–15 phút. Riêng Language chia hai video (trên).
 - **Cách đọc** (lệnh `phonemes`): động từ "use" trong lời dẫn đọc như danh từ → `say: yooz`; câu nhiều chỗ trống viết "…" trong
   câu, đáp án gộp ở "→ ___" cuối câu (`blanks` chỉ điền chỗ trống đầu); lời dẫn dài tách hai dòng để phụ đề không bị cắt.
 - **Công cụ** (`lesson_video`): `box` của mục hình nhận danh sách khung `[[x0, y0, x1, y1], …]` (`script.box_rects`); mọi đoạn
@@ -67,10 +74,11 @@ lặng từ 3 giây.
 | `books/book_oxford_word_skills_basic/lessons/T07-review-study-and-work.yaml` (+ `.mp4`) | Video Review Study and work |
 | `books/book_oxford_word_skills_basic/lessons/T08-review-hobbies-and-interests.yaml` (+ `.mp4`) | Video Review Hobbies and interests |
 | `books/book_oxford_word_skills_basic/lessons/T09-review-holidays.yaml` (+ `.mp4`) | Video Review Holidays |
-| `books/book_oxford_word_skills_basic/lessons/T10-review-social-english.yaml` (+ `.mp4`), `lessons.json` | Video Review Social English |
-| `agents/tests/test_lesson_video.py` | Test `box` nhiều đoạn; test video Review |
-| `tests/web/book.e2e.mjs` | Thẻ sách 170 video; nút video trên thẻ Review |
-| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Mục 3.3 (lỗi in Unit 55, 65), mục 5.3a (khung nhiều đoạn), mục 5.11 mới, mục 6 |
+| `books/book_oxford_word_skills_basic/lessons/T10-review-social-english.yaml` (+ `.mp4`) | Video Review Social English |
+| `books/book_oxford_word_skills_basic/lessons/T11-review-language-1.yaml`, `T11-review-language-2.yaml` (+ `.mp4`), `lessons.json` | Hai video Review Language |
+| `agents/tests/test_lesson_video.py` | Test `box` nhiều đoạn; test video Review (một phiên có thể nhiều video) |
+| `tests/web/book.e2e.mjs` | Thẻ sách 172 video; nút video trên 11 thẻ Review (Language hai nút) |
+| `docs/agent-hoc-tap/09-oxford-word-skills-basic.md` | Mục 3.3 (lỗi in Unit 55, 65, 72, 75, 80), mục 5.3a (khung nhiều đoạn), mục 5.11 mới, mục 6 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-85; đợt 50 ở P2-59 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 50 |
 | `web/index.html`, `web/ielts-companion.html` | Dựng lại |
@@ -79,17 +87,16 @@ lặng từ 3 giây.
 
 | Lệnh | Kết quả |
 |---|---|
-| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic 170 video |
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn: Oxford Word Skills Basic 172 video |
 | `cd agents && python -m pytest -q` | 168 passed, 5 skipped (test video Review: id, 7–15 phút, không khoảng lặng từ 3 giây, chương khớp trang, đủ unit của module) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ sách 170 video; nút video trên 10 thẻ Review) |
-| `python -m lesson_video check` / `phonemes` (10 kịch bản) | Hợp lệ, không còn ⚠ |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ sách 172 video; nút video trên 11 thẻ Review) |
+| `python -m lesson_video check` / `phonemes` (12 kịch bản) | Hợp lệ, không còn ⚠ |
 | `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
 | Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng ô từng từ, đúng tranh; chữ đủ to |
 
 ### Còn treo
 
-- T11 Language (đang dựng, đưa lên `main` khi xong).
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) — người học không muốn sửa.
 
 ---

@@ -197,7 +197,8 @@ hình trong sách, không có khoảng lặng từ 3 giây. Word list thêm 166 
 **Đợt 50 (05/12/2026):** Oxford Word Skills Basic: **video cho các phiên Review** cuối mỗi module (người học: "làm luôn video của
 các phiên review, xong rồi commit push luôn"), đưa lên `main` từng đợt nhỏ. Mỗi video chữa đủ mọi bài trên các trang Review theo
 Answer key to review units, có hình trong sách (ô chữ, lưới chữ, tranh — khung đỏ, từ rẽ góc thì khung nhiều đoạn), cuối video
-Tom ↔ Emma hỏi đáp và "Đến lượt bạn"; mỗi phiên một video 7–15 phút, không có khoảng lặng từ 3 giây — file 09 mục 5.11.
+Tom ↔ Emma hỏi đáp và "Đến lượt bạn"; mỗi phiên một video 7–15 phút (Language sáu trang: hai video), không có khoảng lặng
+từ 3 giây — đủ 11 phiên, 12 video — file 09 mục 5.11.
 
 ## Tóm tắt trong năm dòng
 
