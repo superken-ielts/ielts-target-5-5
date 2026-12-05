@@ -460,7 +460,7 @@ try{
     const card = page.locator("#p-book .bk-lib", { hasText: "Oxford Word Skills Basic" });
     const text = await card.textContent();
     assert.match(text, /Elementary – Pre-intermediate · CEFR A1 → A2/);
-    assert.match(text, /81 unit · 11 test · 170 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM); đợt 50: + video Review
+    assert.match(text, /81 unit · 11 test · 172 video bài giảng/);       // sách không kèm audio (thiếu CD-ROM); đợt 50: + video Review
     assert.match(text, /92 phiên × 30 phút/);
     await card.locator(".btn-primary").click();
     await page.waitForSelector("#p-book .bk-next");
@@ -522,13 +522,14 @@ try{
       const d = got[1].match(/^▶ Dictation · listen and write: .* · (\d+):\d\d$/);
       assert.ok(d && +d[1] >= 9 && +d[1] <= 10, unit + ": " + got[1]);
     }
-    // đợt 50: phiên Review cuối module có một video chữa đủ bài trên các trang Review (7–15 phút)
+    // đợt 50: phiên Review cuối module có video chữa đủ bài trên các trang Review (7–15 phút; Language hai video)
     const reviews = [["Review · Basic English", ["Units 1–7 · pages 23–25"]], ["Review · People", ["Units 8–16 · pages 42–45"]],
                      ["Review · Everyday life", ["Units 17–23 · pages 61–64"]], ["Review · Food and drink", ["Units 24–28 · pages 75–77"]],
                      ["Review · Getting around", ["Units 29–33 · pages 87–89"]], ["Review · Places", ["Units 34–41 · pages 105–108"]],
                      ["Review · Study and work", ["Units 42–47 · pages 122–125"]],
                      ["Review · Hobbies and interests", ["Units 48–53 · pages 138–140"]], ["Review · Holidays", ["Units 54–59 · pages 150–152"]],
-                     ["Review · Social English", ["Units 60–69 · pages 168–171"]]];
+                     ["Review · Social English", ["Units 60–69 · pages 168–171"]],
+                     ["Review · Language", ["Units 70–75 · pages 193–196", "Units 76–80 · pages 196–198"]]];   // sáu trang: hai video
     for(const [title, labels] of reviews){
       const got = await page.locator("#p-book .bk-unit", { hasText: title }).locator(".bk-vids button").allTextContents();
       assert.equal(got.length, labels.length, title);

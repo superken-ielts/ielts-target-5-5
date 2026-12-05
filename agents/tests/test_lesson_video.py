@@ -793,7 +793,7 @@ def test_word_skills_review_videos_cover_every_unit_of_the_module():
     chữa đủ mọi bài trên các trang Review: id `T0n-review-…`, cùng phiên `Tn-review`, 7–15 phút, không `wait` / `echo`,
     khoảng lặng dưới 3 giây (đo bằng ffmpeg: không có khoảng lặng nào từ 3 giây); mỗi bài một chương "Unit n: …", phụ đề
     "Units a–b · pages x–y" khớp chương và nằm trong trang của phiên; các video của một phiên cùng nhau đủ mọi unit của
-    module (mỗi phiên hiện có một video); có hình trong sách (ô chữ, tranh — khung đỏ, từ rẽ góc thì khung
+    module (Language sáu trang: hai video theo unit); có hình trong sách (ô chữ, tranh — khung đỏ, từ rẽ góc thì khung
     nhiều đoạn); cuối video Tom ↔ Emma hỏi đáp (`qa`), "Đến lượt bạn" (`practice`) và tổng kết —
     docs/agent-hoc-tap/09 mục 5.11."""
     from lesson_video import transcribe
