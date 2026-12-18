@@ -1,0 +1,421 @@
+# Video bài giảng Unit 6 · Vocabulary 2: describing places, Grammar check, Speaking 2: talking about towns and cities
+# (sách in trang 75).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U06-speaking-2.yaml
+# Cách viết: khuôn Unit 5 (đợt 35, file 06 mục 8.1): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; không đếm ngược, khoảng lặng dưới 3 giây.
+# Answer key không có trang này — đáp án suy ra: 2A 1 c, 2 d, 3 a, 4 e, 5 b; 2B 1 b, 2 c, 3 d, 4 e, 5 a; Grammar check
+# oldest, hottest, ugliest, most modern, most exciting; Watch out sửa theo khung Grammar check. Track 60 (Pronunciation
+# check) không có file nghe: Tom đọc lại đúng Tapescript (sách in trang 288).
+# Bài nói mẫu Phần 2 theo hồ sơ nhân vật (file 06 mục 9.4): thẻ A — Tom nói về Đà Lạt (nơi lớn lên, gia đình còn ở đó, về
+# quê dịp Tết và mùa hè); thẻ B — Emma nói về London (anh trai Jack làm ở một nhà hát lớn ở London; Emma lớn lên ở thị trấn
+# nhỏ ven biển). Chi tiết mới: hè năm ngoái Emma sang London thăm Jack một tuần.
+# Hình trong sách: hai danh sách 2A, 2B, khung Grammar check và Watch out, khung Pronunciation check, hai thẻ đề Speaking 2
+# tr. 75 (khung đỏ theo từng ý trên thẻ khi nói). Không đếm ngược.
+id: U06-speaking-2
+activity: U06-speaking-vocab
+title: "Unit 6 · Place"
+subtitle: "Vocabulary 2: describing places, Speaking 2: a town or city"
+title_vi: "Tính từ mô tả nơi chốn (crowded, historic, polluted …), so sánh nhất, very / too, much / many; bài nói Phần 2 về một thành phố (Track 60)"
+tag: "UNIT 6 · PLACE"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 6. In this lesson, we learn adjectives to describe places, we use superlatives, very and too, and then we give a two-minute talk about a town or city."
+        say: "Welcome back to Unit six. In this lesson, we learn adjectives to describe places, we yooz superlatives, very and too, and then we give a two-minute talk about a town or city."
+        vi: "Bài này: tính từ mô tả nơi chốn, so sánh nhất, very và too, rồi nói hai phút về một thành phố."
+      - tom: "Two minutes? That's part two of the Speaking test, right?"
+        vi: "Hai phút? Đó là Phần 2 bài thi Nói phải không?"
+      - emma: "That's right. But first, the words. Remember: try each exercise first. The answers come at the end of the exercise."
+        vi: "Đúng vậy. Nhưng trước hết là từ vựng. Nhớ: làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Vocabulary 2A: từ trái nghĩa"
+    heading: "Vocabulary 2A · Match the adjectives 1–5 with their opposites a–e"
+    heading_vi: "Hai cột tính từ tr. 75 — tìm cặp trái nghĩa"
+    image: {pdf: course-book, page: 76, clip: [54, 56, 304, 171]}
+    items:
+      - {box: [70, 82, 302, 96]}
+      - {box: [71, 100, 130, 170]}
+      - {box: [186, 100, 244, 170]}
+    lines:
+      - emma: "Vocabulary 2: describing places. Exercise A. Match the adjectives one to five with their opposites, a to e."
+        say: "Vocabulary two: describing places. Exercise eigh. Match the adjectives one to five with their opposites, eigh to E."
+        focus: 0
+        vi: "Bài A: nối tính từ 1–5 với từ trái nghĩa a–e."
+      - {emma: "One to five: big, busy, old, beautiful, exciting.", focus: 1}
+      - {emma: "a to e: modern, boring, small, quiet, ugly.", say: "eigh to E: modern, boring, small, quiet, ugly.", focus: 2}
+      - emma: "Pause the video and match them."
+        vi: "Tạm dừng video và nối."
+        pause: 1.5
+
+  - kind: pairs
+    chapter: "Vocabulary 2A: đáp án"
+    heading: "Vocabulary 2A · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — năm cặp tính từ trái nghĩa"
+    items:
+      - {n: 1, q: "big", answer: c}
+      - {n: 2, q: "busy", answer: d}
+      - {n: 3, q: "old", answer: a}
+      - {n: 4, q: "beautiful", answer: e}
+      - {n: 5, q: "exciting", answer: b}
+    options:
+      - {k: a, text: "modern"}
+      - {k: b, text: "boring"}
+      - {k: c, text: "small"}
+      - {k: d, text: "quiet"}
+      - {k: e, text: "ugly"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: [1, 2, 3, 4, 5]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "Big and small. Ho Chi Minh City is big, but Da Lat is quite small.", say: "Big and small. Ho Chee Min City is big, but Dah Lot is quite small.", focus: 0, vi: "big ↔ small: lớn ↔ nhỏ"}
+      - {mai: "Busy and quiet. The market is busy in the morning, and quiet at night.", focus: 1, vi: "busy ↔ quiet: đông đúc, nhộn nhịp ↔ yên tĩnh"}
+      - {tom: "Old and modern. Hue is an old city, but my university is very modern.", say: "Old and modern. Whey is an old city, but my university is very modern.", focus: 2, vi: "old ↔ modern: cũ, cổ ↔ hiện đại"}
+      - {mai: "Beautiful and ugly. The old town is beautiful, but some new buildings are ugly.", focus: 3, vi: "beautiful ↔ ugly: đẹp ↔ xấu"}
+      - {tom: "Exciting and boring. A big city is exciting. A town with nothing to do is boring.", focus: 4, vi: "exciting ↔ boring: thú vị, sôi động ↔ nhàm chán"}
+
+  - kind: figure
+    chapter: "Vocabulary 2B: nghĩa của tính từ"
+    heading: "Vocabulary 2B · Match the adjectives 1–5 with their meanings a–e"
+    heading_vi: "Năm câu và năm nghĩa tr. 75 — từ in đậm có nghĩa gì?"
+    image: {pdf: course-book, page: 76, clip: [54, 175, 380, 266]}
+    items:
+      - {box: [70, 178, 302, 193]}
+      - {box: [72, 197, 246, 265]}
+      - {box: [270, 197, 372, 265]}
+    lines:
+      - emma: "Exercise B. Match the adjectives one to five with their meanings, a to e."
+        say: "Exercise B. Match the adjectives one to five with their meanings, eigh to E."
+        focus: 0
+        vi: "Bài B: nối tính từ in đậm 1–5 với nghĩa a–e."
+      - {emma: "One. It's a very impressive sight. Two. The centre is very crowded. Three. The city centre is quite historic. Four. The city centre is so congested. Five. The air in the city centre is polluted.", focus: 1}
+      - {emma: "a: too dirty. b: very nice to look at. c: too many people. d: very old. e: too much traffic.", say: "eigh: too dirty. B: very nice to look at. C: too many people. D: very old. E: too much traffic.", focus: 2}
+      - emma: "Pause the video and match them."
+        vi: "Tạm dừng video và nối."
+        pause: 1.5
+
+  - kind: pairs
+    chapter: "Vocabulary 2B: đáp án"
+    heading: "Vocabulary 2B · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — impressive, crowded, historic, congested, polluted"
+    items:
+      - {n: 1, q: "It's a very impressive sight.", answer: b}
+      - {n: 2, q: "The centre is very crowded.", answer: c}
+      - {n: 3, q: "The city centre is quite historic.", answer: d}
+      - {n: 4, q: "The city centre is so congested.", answer: e}
+      - {n: 5, q: "The air in the city centre is polluted.", answer: a}
+    options:
+      - {k: a, text: "too dirty"}
+      - {k: b, text: "very nice to look at"}
+      - {k: c, text: "too many people"}
+      - {k: d, text: "very old"}
+      - {k: e, text: "too much traffic"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: [1, 2, 3, 4, 5]
+        vi: "Đây là toàn bộ đáp án."
+      - {emma: "Impressive means very nice to look at. It's a very impressive sight.", focus: 0, vi: "impressive = ấn tượng, rất đẹp mắt"}
+      - {emma: "Crowded means too many people. The centre is very crowded.", focus: 1, vi: "crowded = đông nghịt người"}
+      - {emma: "Historic means very old, and important in history. The city centre is quite historic.", focus: 2, vi: "historic = cổ, có giá trị lịch sử"}
+      - {emma: "Congested means too much traffic. The city centre is so congested.", focus: 3, vi: "congested = tắc nghẽn (quá nhiều xe)"}
+      - {emma: "Polluted means too dirty. The air in the city centre is polluted.", focus: 4, vi: "polluted = ô nhiễm"}
+      - mai: "So crowded is about people, and congested is about traffic."
+        focus: 3
+        vi: "Vậy crowded là đông người, còn congested là tắc xe."
+
+  - kind: figure
+    chapter: "Grammar check: so sánh nhất"
+    heading: "Grammar check · Superlative adjectives"
+    heading_vi: "Khung Grammar check tr. 75 — so sánh một vật với mọi vật cùng loại: the biggest city in the world"
+    image: {pdf: course-book, page: 76, clip: [64, 270, 560, 434]}
+    items:
+      - {box: [70, 284, 432, 312]}
+      - {box: [70, 312, 300, 343]}
+      - {box: [70, 343, 330, 370]}
+    lines:
+      - emma: "Grammar check. We use superlative adjectives to compare one thing with all the other things of its type. The biggest city in the world."
+        focus: 0
+        vi: "So sánh nhất: so một vật với tất cả các vật cùng loại — the biggest city in the world (thành phố lớn nhất thế giới)."
+      - emma: "What are the rules for forming superlative adjectives? Write the superlative form of these adjectives: old, hot, ugly, modern, exciting."
+        focus: 1
+        vi: "Quy tắc tạo so sánh nhất là gì? Viết dạng so sánh nhất của năm tính từ."
+      - emma: "Pause the video and write them."
+        focus: 2
+        vi: "Tạm dừng video và viết."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "So sánh nhất: đáp án và quy tắc"
+    heading: "Grammar check · Answers and rules"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — luôn có the trước so sánh nhất"
+    items:
+      - {n: 1, q: "old → the ___", answer: "oldest", tip: "1 âm tiết: + est"}
+      - {n: 2, q: "hot → the ___", answer: "hottest", tip: "phụ âm – nguyên âm – phụ âm: gấp đôi phụ âm cuối"}
+      - {n: 3, q: "ugly → the ___", answer: "ugliest", tip: "tận cùng -y: đổi y thành i + est"}
+      - {n: 4, q: "modern → the ___", answer: "most modern", tip: "2 âm tiết trở lên: most + tính từ"}
+      - {n: 5, q: "exciting → the ___", answer: "most exciting", tip: "3 âm tiết: most + tính từ"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án."
+      - {emma: "Old, the oldest. Short adjectives with one syllable add e, s, t.", say: "Old, the oldest. Short adjectives with one syllable add E, S, T.", focus: 0}
+      - {emma: "Hot, the hottest. Consonant, vowel, consonant at the end: double the last letter.", focus: 1}
+      - {emma: "Ugly, the ugliest. Change y to i, and add e, s, t.", say: "Ugly, the ugliest. Change Y to I, and add E, S, T.", focus: 2}
+      - {emma: "Modern, the most modern. Exciting, the most exciting. Longer adjectives use most.", say: "Modern, the most modern. Exciting, the most exciting. Longer adjectives yooz most.", focus: 3}
+      - {tom: "And we always say the: the oldest, the most exciting.", focus: 4, vi: "Luôn có the trước so sánh nhất."}
+
+  - kind: figure
+    chapter: "very, too, much, many"
+    heading: "Grammar check · very and too, much and many"
+    heading_vi: "very làm tính từ mạnh hơn; too = quá, có vấn đề; much + danh từ không đếm được, many + danh từ đếm được"
+    image: {pdf: course-book, page: 76, clip: [64, 270, 560, 434]}
+    items:
+      - {box: [70, 372, 384, 386]}
+      - {box: [70, 387, 400, 402]}
+      - {box: [70, 403, 362, 417]}
+      - {box: [70, 416, 362, 430]}
+      - {box: [409, 306, 556, 401]}
+    lines:
+      - emma: "We use very before an adjective to make it more extreme. It's a very nice city."
+        focus: 0
+        vi: "very + tính từ: rất (nhấn mạnh). It's a very nice city."
+      - emma: "We use too when we don't like something, or there is a problem. It's too dirty."
+        focus: 1
+        vi: "too + tính từ: quá — khi không thích hoặc có vấn đề. It's too dirty."
+      - emma: "We use much before an uncountable noun. There's too much traffic."
+        focus: 2
+        vi: "much + danh từ không đếm được: too much traffic."
+      - emma: "We use many before a countable noun. There are too many people."
+        focus: 3
+        vi: "many + danh từ đếm được số nhiều: too many people."
+      - emma: "Now look at the Watch out box. These are typical errors. Can you correct them? Pause the video and try."
+        focus: 4
+        vi: "Khung Watch out: năm lỗi hay gặp. Bạn sửa được không? Tạm dừng video và làm."
+        pause: 1.5
+
+  - kind: errors
+    chapter: "Watch out: lỗi hay gặp"
+    heading: "Watch out · Typical errors"
+    heading_vi: "Câu sai — câu đúng"
+    items:
+      - {wrong: "It is the most big city in my country.", right: "It is the biggest city in my country.", note: "big: 1 âm tiết → the biggest"}
+      - {wrong: "It is the bigger city in my country.", right: "It is the biggest city in my country.", note: "so với tất cả: so sánh nhất"}
+      - {wrong: "It is biggest city in my country.", right: "It is the biggest city in my country.", note: "phải có the"}
+      - {wrong: "My city is too beautiful.", right: "My city is very beautiful.", note: "too = quá, có vấn đề"}
+      - {wrong: "There are too much people.", right: "There are too many people.", note: "people đếm được → many"}
+    lines:
+      - {emma: "Not: it is the most big city in my country. Say: it is the biggest city in my country.", focus: 0}
+      - {emma: "Not: the bigger city. We compare it with all the other cities, so: the biggest city.", focus: 1}
+      - {emma: "Don't forget the: it is the biggest city in my country.", focus: 2}
+      - {emma: "My city is too beautiful sounds like a problem. Say: my city is very beautiful.", focus: 3}
+      - {emma: "And people is countable, so: there are too many people.", focus: 4}
+      - mai: "So too beautiful is not a compliment!"
+        focus: 3
+        vi: "Vậy too beautiful không phải lời khen!"
+
+  - kind: figure
+    chapter: "Pronunciation check: -est, most"
+    heading: "Pronunciation check · The /t/ in -est and most"
+    heading_vi: "Khung Pronunciation check tr. 75 — Track 60 không có file, Tom đọc lại"
+    image: {pdf: course-book, page: 76, clip: [64, 450, 436, 564]}
+    items:
+      - {box: [70, 465, 432, 501]}
+      - {box: [70, 501, 358, 514]}
+      - {box: [70, 512, 420, 548]}
+      - {box: [70, 548, 244, 560]}
+    lines:
+      - emma: "Pronunciation check. The e, s, t at the end of superlatives is pronounced ist. The t is not pronounced clearly in fast natural speech, especially when the following noun begins with a consonant."
+        say: "Pronunciation check. The E, S, T at the end of superlatives is pronounced ist. The T is not pronounced clearly in fast natural speech, especially when the following noun begins with a consonant."
+        focus: 0
+        vi: "Đuôi -est đọc /ɪst/; âm /t/ gần như không nghe rõ khi nói nhanh, nhất là khi danh từ sau bắt đầu bằng phụ âm."
+      - emma: "The recording isn't in our audio files, so Tom reads the phrases."
+        focus: 1
+        vi: "Track 60 không có file nên Tom đọc."
+      - {tom: "One. The biggest city. Two. The tallest building. Three. The busiest street.", focus: 1}
+      - emma: "The t at the end of most is not pronounced clearly either, especially when the following adjective begins with a consonant."
+        say: "The T at the end of most is not pronounced clearly either, especially when the following adjective begins with a consonant."
+        focus: 2
+        vi: "Âm /t/ cuối most cũng gần như không nghe rõ khi tính từ sau bắt đầu bằng phụ âm."
+      - {tom: "One. Most beautiful. Two. Most congested.", focus: 3}
+
+  - kind: practice
+    chapter: "Luyện nói theo"
+    heading: "Pronunciation check · Listen and practise these phrases"
+    heading_vi: "Tạm dừng video sau mỗi cụm và nói theo"
+    items:
+      - {q: "the biggest city", hint: "biggest + c: /t/ rất nhẹ"}
+      - {q: "the tallest building", hint: "tallest + b"}
+      - {q: "the busiest street", hint: "busy /ˈbɪzi/ → busiest"}
+      - {q: "most beautiful", hint: "most + b: /t/ rất nhẹ"}
+      - {q: "most congested", hint: "most + c"}
+    lines:
+      - emma: "Practise the phrases. Pause the video after each one, and say it out loud."
+        vi: "Luyện các cụm. Tạm dừng sau mỗi cụm và nói thành tiếng."
+      - {tom: "the biggest city", focus: 0, pause: 0.8}
+      - {tom: "the tallest building", focus: 1, pause: 0.8}
+      - {tom: "the busiest street", focus: 2, pause: 0.8}
+      - {tom: "most beautiful", focus: 3, pause: 0.8}
+      - {tom: "most congested", focus: 4, pause: 1.5}
+
+  - kind: figure
+    chapter: "Speaking 2A: thẻ đề Phần 2"
+    heading: "Speaking 2A · Two typical cards for part 2"
+    heading_vi: "Thẻ A và thẻ B tr. 75 — một phút ghi chú, rồi nói khoảng hai phút (bài B)"
+    image: {pdf: course-book, page: 76, clip: [54, 576, 490, 776]}
+    items:
+      - {box: [56, 578, 356, 594]}
+      - {box: [70, 602, 434, 628]}
+      - {box: [78, 630, 274, 746]}
+      - {box: [290, 628, 486, 748]}
+      - {box: [70, 758, 396, 773]}
+    lines:
+      - emma: "Speaking 2: talking about towns and cities. Exercise A. Here are two typical cards for part two of the Speaking Module."
+        say: "Speaking two: talking about towns and cities. Exercise eigh. Here are two typical cards for part two of the Speaking Module."
+        focus: 0
+        vi: "Speaking 2: nói về thị trấn và thành phố. Bài A: hai thẻ đề điển hình của Phần 2."
+      - emma: "Work with a partner. One of you is A, the other is B. You have a minute to think about it and make notes."
+        focus: 1
+        vi: "Làm theo cặp: một người thẻ A, người kia thẻ B. Bạn có một phút để nghĩ và ghi chú."
+      - emma: "Card A. Describe a town or city that you really like. Say which town or city it is, where it is, when you went there, and why you like it so much."
+        say: "Card eigh. Describe a town or city that you really like. Say which town or city it is, where it is, when you went there, and why you like it so much."
+        focus: 2
+        vi: "Thẻ A: tả một thị trấn / thành phố bạn rất thích — đó là đâu, ở đâu, bạn đến khi nào, vì sao bạn thích."
+      - emma: "Card B. Describe a town or city that you don't like. Say which town or city it is, where it is, when you went there, and what you don't like about it."
+        focus: 3
+        vi: "Thẻ B: tả một thị trấn / thành phố bạn không thích — đó là đâu, ở đâu, bạn đến khi nào, bạn không thích điều gì."
+      - emma: "Exercise B. Take it in turns to speak about what's on your card for about two minutes. First, listen to Tom and me."
+        focus: 4
+        vi: "Bài B: lần lượt nói về thẻ của mình khoảng hai phút. Trước hết, nghe Tom và cô."
+
+  - kind: bullets
+    chapter: "Thẻ A: ghi chú của Tom"
+    heading: "Card A · Tom's notes: a town or city that he really likes"
+    heading_vi: "Một phút ghi chú: mỗi ý trên thẻ vài từ khóa"
+    image: {pdf: course-book, page: 76, clip: [76, 628, 276, 748]}
+    items:
+      - {en: "Da Lat, where I grew up", vi: "which town or city it is", box: [98, 676, 206, 694]}
+      - {en: "Central Highlands, 300 km from HCMC", vi: "where it is", box: [99, 690, 156, 705]}
+      - {en: "until 18; last Tet; every summer", vi: "when you went there", box: [99, 700, 200, 717]}
+      - {en: "fresh air, lakes, flowers, my family", vi: "why you like it so much", box: [99, 711, 209, 729]}
+    lines:
+      - emma: "Card A. Here are Tom's notes. Just a few key words for each point on the card."
+        say: "Card eigh. Here are Tom's notes. Just a few key words for each point on the card."
+        vi: "Thẻ A: ghi chú của Tom — vài từ khóa cho mỗi ý."
+      - {tom: "Which city? Da Lat, where I grew up.", say: "Which city? Dah Lot, where I grew up.", focus: 0}
+      - {tom: "Where is it? In the Central Highlands, about three hundred kilometres from Ho Chi Minh City.", say: "Where is it? In the Central Highlands, about three hundred kilometres from Ho Chee Min City.", focus: 1}
+      - {tom: "When did I go there? I lived there until I was eighteen, and I went back last Tet.", focus: 2}
+      - {tom: "Why do I like it? The fresh air, the lakes and the flowers. And my family is there.", focus: 3}
+
+  - kind: letter
+    chapter: "Bài nói mẫu thẻ A"
+    heading: "Tom's talk · Describe a town or city that you really like"
+    heading_vi: "Mỗi ý trên thẻ một đoạn — so sánh nhất, very, too"
+    roles: {tom: candidate}
+    words: 165
+    items:
+      - text: "I'd like to talk about Da Lat. It's the city where I grew up, and I really like it."
+        note: "which city"
+      - text: "Da Lat is in the Central Highlands of Vietnam, about three hundred kilometres from Ho Chi Minh City. It's in the mountains, so it's much cooler than the rest of the south."
+        note: "where it is"
+      - text: "I lived there until I was eighteen. Now I study in Ho Chi Minh City, but I went back last Tet, and I go home every summer too."
+        note: "when you went there"
+      - text: "Why do I like it so much? First, the air is very fresh, and it's cool all year. Second, it's a very beautiful city, with lakes, pine forests and flowers everywhere. It's one of the most popular tourist destinations in Vietnam, but it isn't too crowded, except at weekends. And of course, my family lives there. For me, it's the most relaxing place in the world."
+        note: "why you like it"
+    lines:
+      - emma: "Now listen to Tom's talk."
+        vi: "Nghe bài nói của Tom."
+      - {read: tom, focus: 0, say: "I'd like to talk about Dah Lot. It's the city where I grew up, and I really like it."}
+      - {read: tom, focus: 1, say: "Dah Lot is in the Central Highlands of Vietnam, about three hundred kilometres from Ho Chee Min City. It's in the mountains, so it's much cooler than the rest of the south."}
+      - {read: tom, focus: 2, say: "I lived there until I was eighteen. Now I study in Ho Chee Min City, but I went back last Tet, and I go home every summer too."}
+      - {read: tom, focus: 3, say: "Why do I like it so much? First, the air is very fresh, and it's cool all year. Second, it's a very beautiful city, with lakes, pine forests and flowers everywhere. It's one of the most popular tourist destinations in Vietnam, but it isn't too crowded, except at weekends. And of course, my family livz there. For me, it's the most relaxing place in the world."}
+      - emma: "Very good. Tom answers every point on the card, and uses superlatives: the most popular, the most relaxing. And too in the right place: it isn't too crowded."
+        say: "Very good. Tom answers every point on the card, and yoozes superlatives: the most popular, the most relaxing. And too in the right place: it isn't too crowded."
+        vi: "Tom trả lời đủ mọi ý trên thẻ, dùng so sánh nhất (the most popular, the most relaxing) và too đúng chỗ (it isn't too crowded)."
+
+  - kind: bullets
+    chapter: "Thẻ B: ghi chú của Emma"
+    heading: "Card B · Emma's notes: a town or city that she doesn't like"
+    heading_vi: "Một phút ghi chú: mỗi ý trên thẻ vài từ khóa"
+    image: {pdf: course-book, page: 76, clip: [288, 626, 488, 750]}
+    items:
+      - {en: "London: capital, biggest city", vi: "which town or city it is", box: [312, 678, 420, 695]}
+      - {en: "south-east England; Jack lives there", vi: "where it is", box: [312, 689, 370, 705]}
+      - {en: "last summer, one week", vi: "when you went there", box: [312, 702, 412, 718]}
+      - {en: "too crowded, too much traffic, expensive", vi: "what you don't like about it", box: [312, 713, 436, 730]}
+    lines:
+      - emma: "Card B. These are my notes."
+        vi: "Thẻ B: đây là ghi chú của cô."
+      - {emma: "Which city? London, the biggest city in Britain.", focus: 0}
+      - {emma: "Where is it? In the south-east of England, on the River Thames. My brother lives there.", say: "Where is it? In the south-east of England, on the River Temz. My brother livz there.", focus: 1}
+      - {emma: "When did I go there? Last summer, for a week, to visit him.", focus: 2}
+      - {emma: "What don't I like? It's too crowded, there's too much traffic, and it's very expensive.", focus: 3}
+
+  - kind: letter
+    chapter: "Bài nói mẫu thẻ B"
+    heading: "Emma's talk · Describe a town or city that you don't like"
+    heading_vi: "too crowded, too much traffic, one of the most expensive cities — nêu cả điểm tốt cho cân bằng"
+    roles: {emma: candidate}
+    words: 158
+    items:
+      - text: "I'm going to talk about London. It's the capital of the UK, and the biggest city in Britain."
+        note: "which city"
+      - text: "London is in the south-east of England, on the River Thames. My brother Jack lives there, because he works at a big theatre."
+        note: "where it is"
+      - text: "I went there last summer to visit him, and I stayed for a week."
+        note: "when you went there"
+      - text: "So, what don't I like about it? Well, there are some very impressive buildings and museums, so it's a great place to visit. But I wouldn't like to live there. It's too crowded, and there's too much traffic."
+        note: "what you don't like"
+      - text: "The underground is very busy in the morning, and it's really stressful. It's also one of the most expensive cities in the world. Jack pays a lot of money for a tiny flat! I grew up in a small seaside town, so I prefer quieter places."
+        note: "more reasons"
+    lines:
+      - emma: "And here is my talk about card B."
+        vi: "Còn đây là bài nói của cô với thẻ B."
+      - {read: emma, focus: 0}
+      - {read: emma, focus: 1, say: "London is in the south-east of England, on the River Temz. My brother Jack livz there, because he works at a big theatre."}
+      - {read: emma, focus: 2}
+      - {read: emma, focus: 3}
+      - {read: emma, focus: 4}
+      - tom: "You used too crowded and too much traffic, because they're problems. And very impressive, because it's a good thing."
+        vi: "Cô dùng too crowded, too much traffic vì đó là vấn đề; còn very impressive vì đó là điều tốt."
+      - emma: "Exactly. And I said something good about London too, so the talk sounds balanced."
+        vi: "Đúng vậy. Cô cũng nói một điểm tốt của London để bài nói cân bằng."
+
+  - kind: practice
+    chapter: "Đến lượt bạn: nói hai phút"
+    heading: "Your turn · Speak about your card for about two minutes"
+    heading_vi: "Tạm dừng video: một phút ghi chú, rồi nói khoảng hai phút — chọn thẻ A hoặc thẻ B"
+    items:
+      - {q: "Card A: Describe a town or city that you really like.", hint: "which · where · when you went there · why you like it so much"}
+      - {q: "Card B: Describe a town or city that you don't like.", hint: "which · where · when you went there · what you don't like about it"}
+      - {q: "Use the new words.", hint: "historic · impressive · crowded · congested · polluted · the most …"}
+    lines:
+      - emma: "Now it's your turn. Choose card A or card B. Pause the video, take one minute to make notes, and then speak for about two minutes."
+        say: "Now it's your turn. Choose card eigh or card B. Pause the video, take one minute to make notes, and then speak for about two minutes."
+        vi: "Đến lượt bạn: chọn thẻ A hoặc B, tạm dừng video, ghi chú một phút, rồi nói khoảng hai phút."
+      - {emma: "Card A: describe a town or city that you really like.", say: "Card eigh: describe a town or city that you really like.", focus: 0, pause: 0.5}
+      - {emma: "Card B: describe a town or city that you don't like.", focus: 1, pause: 0.5}
+      - {emma: "And try to use the new words from this lesson.", focus: 2, pause: 1.5}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "big – small · busy – quiet · old – modern · beautiful – ugly · exciting – boring", vi: "Cặp tính từ trái nghĩa"}
+      - {en: "impressive · crowded · historic · congested · polluted", vi: "Tính từ mô tả thành phố"}
+      - {en: "the oldest · the hottest · the ugliest · the most modern", vi: "So sánh nhất — luôn có the"}
+      - {en: "very beautiful · too crowded · too much traffic · too many people", vi: "very / too; much / many"}
+      - {en: "Part 2: one minute to make notes, two minutes to speak — answer every point on the card.", vi: "Phần 2 bài thi Nói"}
+    lines:
+      - {emma: "Let's review. Opposites: big and small, busy and quiet, old and modern, beautiful and ugly, exciting and boring.", focus: 0}
+      - {emma: "Adjectives for cities: impressive, crowded, historic, congested, polluted.", focus: 1}
+      - {emma: "Superlatives: the oldest, the hottest, the ugliest, the most modern.", focus: 2}
+      - {emma: "Very for a strong adjective. Too for a problem. Much traffic, many people.", focus: 3}
+      - {tom: "And in part two, make notes for one minute, then talk about every point on the card. Da Lat is still the most relaxing place in the world!", say: "And in part two, make notes for one minute, then talk about every point on the card. Dah Lot is still the most relaxing place in the world!", focus: 4}

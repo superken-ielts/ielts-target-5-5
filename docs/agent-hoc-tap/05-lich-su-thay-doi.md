@@ -5,6 +5,74 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 51 — 18/12/2026: IELTS Target 5.0 Unit 6 · Place — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 50 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &
+Vocabulary, Listening — commit này). Checklist P2-86 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md)
+mục 3c, 4, 8.2.
+
+### Yêu cầu
+
+Người học: "tiếp tục video cho ielts 5 book unit tiếp theo, xong rồi push main luôn" — Unit 6 · Place (sách in tr. 74–85),
+theo kế hoạch file 06 mục 8.2. Vẫn theo các yêu cầu cũ: xong tới đâu đưa lên `main` tới đó, không sửa video cũ, không khoảng
+lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hình trong sách ở mọi video, đáp án hiện sau.
+
+### Đã làm
+
+- **`U06-speaking-1`** (tr. 74, 9:36): bản đồ và bốn ảnh 1A, Track 59 đọc lại bằng bốn giọng (Ubaid `am_liam`, Gulay
+  `af_sarah`, Cinzia `bf_emma`, Mohammed `bm_george`), khung từ 1B, nối người nói – từ 1C, Grammar check present perfect
+  (all / whole / always / since) và nói theo, Exam tip, câu trả lời mẫu của Tom và Mai, đến lượt bạn. Bản đồ của sách chỉ
+  Bodrum mà Gulay nói Fethiye — video nói rõ.
+- **`U06-speaking-2`** (tr. 75, 9:49): tính từ 2A, 2B, so sánh nhất, very / too, much / many, Watch out, Pronunciation check
+  (Track 60: Tom đọc), hai thẻ đề Phần 2 — Tom nói về Đà Lạt, Emma về London (khung đỏ theo từng ý trên thẻ).
+- **`U06-listening-1`** (tr. 76, 11:42): Track 61 phát theo ba đoạn (mỗi đoạn một lần cho bài A và bài B / C / D), phụ đề từng
+  câu; bản đồ miền nam nước Anh cắt riêng cho chữ cái đủ to, dải chữ Tunbridge Wells, Ronda; đường đi của Leo (khung đỏ từng
+  chặng); Exam tip và Tapescript tr. 289 (chỗ người nói nhắc lại).
+- **`U06-listening-2`** (tr. 77, 13:02): Track 66 chia hai phần (lời dẫn câu 5–10 ở cuối file phát trước phần hai), câu 1–4
+  đúng / sai kèm câu nghe được, bản đồ khu khách sạn, đi lại theo lời chỉ đường, tự đánh giá, giới từ chỉ vị trí, Watch out.
+- **Phụ đề audio** (đợt 48): chép lời U06-L1A, L3A bằng `transcribe` (`work/transcripts/`), soát từng câu với Tapescript vào
+  `work/subs.json` (U06-L1A, L1B, L1C, L1D, L2A, L3A), ghi `sub` bằng `subs --write`.
+- **Khung lời dưới video cắt "…"**: xem khung hình bản dựng thấy ba câu dài ở hai video Speaking bị cắt mà không báo. Thêm
+  `slides.caption_cut` (đo bằng phông và bề rộng thật của khung lời) và ⚠ trong `check` cho câu thoại, dòng `read`, câu phụ
+  đề; tách đôi các câu, dựng lại. Kịch bản cũ còn 8 câu bị cắt (file 06 mục 7) — không sửa video cũ.
+- **Slide mở đầu bảy người nói**: thẻ hẹp làm tên bị cắt ("En", "To") → từ 5 người nói dùng thẻ dọc gọn (hình tròn ở trên,
+  tên và vai ở dưới); 4 người trở xuống như cũ.
+- Hồ sơ nhân vật thêm chi tiết (file 06 mục 9.4); bảng `say` thêm tên riêng Unit 6 (file 06 mục 7).
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `agents/lesson_video/slides.py` | Slide mở đầu từ 5 người nói: thẻ dọc gọn; `CAPTION_W`, `caption_cut` |
+| `agents/lesson_video/cli.py` | `check` báo câu bị cắt "…" ở khung lời |
+| `books/ielts_target_5_0/lessons/U06-speaking-1.yaml`, `U06-speaking-2.yaml`, `U06-listening-1.yaml`, `U06-listening-2.yaml` (+ `.mp4`), `lessons.json` | Bốn video Unit 6 |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U06-L1A…L3A.json`, `.txt` | Phụ đề Track 61–66 |
+| `agents/tests/test_lesson_video.py` | Test slide bảy người nói; test video Unit 6 |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 6: bốn nút video, hai nhóm, từ 5 phút; nút Listening 3 mở phiên Listening |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3c mới, mục 4, mục 7 (bảng `say`, hai lỗi mới), mục 8.2 (cách đã làm), mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-86; đợt 51 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 51 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 170 passed, 5 skipped (thêm 2 test: slide mở đầu bảy người nói; video Unit 6 — khung đỏ, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt "…", lặng dưới 3 giây, từ 5 phút; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 6: bốn nút video, nút Listening 3 mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không còn ⚠ |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
+| Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng chỗ, chữ đủ to, không câu nào bị cắt |
+
+### Còn treo
+
+- Unit 6 còn 7 video: Reading (hai), Writing (hai), Consolidation, Exam practice Listening (hai) — đang làm.
+- Video cũ còn khoảng lặng từ 3 giây (P2-71) và câu bị cắt "…" (file 06 mục 7) — người học không muốn sửa video cũ.
+
+---
+
 ## Đợt 50 — 05/12/2026: Oxford Word Skills Basic — video cho các phiên Review
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 49 (đã lên `main`). Xong phiên nào thì đưa lên `main` (đã lên: T1–T7;

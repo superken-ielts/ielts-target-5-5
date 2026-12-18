@@ -102,6 +102,22 @@ def block(d, xy, text: str, kind: str, size: int, width: float, fill: str, max_l
     return y
 
 
+CAPTION_W = W - 40 - 146 - 26   # bề rộng chữ trong khung lời dưới video (_caption)
+
+
+def caption_cut(text: str, vi: str = "") -> list[str]:
+    """Phần của khung lời dưới video sẽ bị cắt "…" (đợt 51, U06-speaking-1: câu dài mất đuôi "Pause the video and…"):
+    "lời" khi câu quá ba dòng (hai dòng khi có `vi`) ở cỡ chữ nhỏ nhất 19, "vi" khi nghĩa quá một dòng ở cỡ 15.
+    Lệnh check cảnh báo để tách câu trước khi dựng."""
+    d = ImageDraw.Draw(Image.new("RGB", (1, 1)))
+    out = []
+    if text and len(wrap(d, text, font("regular", 19), CAPTION_W)) > (2 if vi else 3):
+        out.append("lời")
+    if vi and len(wrap(d, vi, font("italic", 15), CAPTION_W)) > 1:
+        out.append("vi")
+    return out
+
+
 def _hex(c: str) -> tuple[int, int, int]:
     return tuple(int(c[i:i + 2], 16) for i in (1, 3, 5))
 
@@ -315,7 +331,7 @@ class Slides:
     def _caption(self, d, fr: Frame):
         box = (40, 562, W - 40, 704)
         d.rounded_rectangle(box, 16, fill=C["card"], outline=C["line"], width=2)
-        x0, width = 146, W - 40 - 146 - 26
+        x0, width = 146, CAPTION_W
         if fr.speaker:
             sp = self.L.speakers[fr.speaker]
             d.rounded_rectangle((box[0], box[1], box[0] + 8, box[3]), 4, fill=sp.color)
@@ -367,12 +383,23 @@ class Slides:
             block(d, (60, y + 8), self.L.title_vi, "italic", 24, W - 120, C["muted"], max_lines=1)
         n = len(self.order)
         cw = min(420, (W - 120 - 30 * (n - 1)) // max(n, 1))
+        # Từ 5 người nói (đợt 51, Unit 6 IELTS: bảy giọng) thẻ hẹp hơn 240 px: thẻ dọc — hình tròn ở trên, tên và vai căn giữa
+        # bên dưới, thu chữ cho vừa thẻ — để tên không tràn sang thẻ sau ("En", "To"). Tới 4 người nói giữ nguyên bố cục cũ.
+        compact = cw < 240
         for i, key in enumerate(self.order):
             sp = self.L.speakers[key]
             x = 60 + i * (cw + 30)
             on = fr.speaker == key
             d.rounded_rectangle((x, 362, x + cw, 520), 18, fill=C["card"],
                                 outline=sp.color if on else C["line"], width=4 if on else 2)
+            if compact:
+                cx = x + cw / 2
+                self._avatar(d, cx, 412, 34, key)
+                f, lines = fit(d, sp.name, "bold", 26, cw - 20, 1, min_size=14)
+                d.text((cx, 467), lines[0], font=f, fill=C["ink"], anchor="mm")
+                f, lines = fit(d, sp.role, "regular", 19, cw - 20, 1, min_size=12)
+                d.text((cx, 497), lines[0], font=f, fill=sp.color, anchor="mm")
+                continue
             self._avatar(d, x + 70, 441, 44, key)
             d.text((x + 134, 400), sp.name, font=font("bold", 30), fill=C["ink"])
             d.text((x + 134, 440), sp.role, font=font("regular", 21), fill=sp.color)

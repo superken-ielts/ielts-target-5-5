@@ -1,0 +1,362 @@
+# Video bài giảng Unit 6 · Listening 1: maps and plans, Listening 2: listening for specific information (sách in trang 76).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U06-listening-1.yaml
+# Cách viết: khuôn Unit 5 (đợt 35, file 06 mục 8.1): hình trong sách ở mọi bài, làm trước, nghe xong mới hiện tất cả đáp án
+# một lần rồi đọc lại; lời luôn hiện — mọi dòng `track` có phụ đề `sub` theo work/subs.json (đợt 48); khoảng lặng dưới 3 giây.
+# Bài nghe có file: Track 61 (U06-L1A, ba đoạn trích, 4:13), Track 62–65 (U06-L1B, L1C, L1D, L2A — chỉ là lời dẫn, sách ghi
+# "[Play track 61 again]"). Mỗi đoạn trích phát một lần cho cả bài A và bài B / C / D của nó (thay vì phát cả Track 61 bốn
+# lần): A + B đoạn 1 (8–95 s), A + C đoạn 2 (97–199 s), A + D đoạn 3 (201–250 s); bài 2A phát lại phần Leo chỉ đường
+# (212–250 s), nơi người nói nhắc lại thông tin. Mốc theo bản chép lời work/transcripts/U06-L1A.json.
+# Answer key không có trang này — đáp án theo Tapescript Track 61 (sách in trang 289) và bản đồ: 1A đoạn 1 → bản đồ 2,
+# đoạn 2 → bản đồ 3, đoạn 3 → bản đồ 1; 1B 1 a, 2 b, 3 c, 4 d, 5 e, 6 f (bài nghe chỉ nói Eastbourne và Hastings ở phía
+# đông Brighton; Eastbourne gần Brighton hơn nên là f, Hastings xa hơn về phía đông là a — video nói rõ); 1C Palace, Roman
+# (bài nghe: the Roman Aqueduct, the viaduct — cầu dẫn nước), mountain, forest, lakes; 1D C (rẽ phải ở tháp đồng hồ, lối rẽ
+# trái thứ ba có bến taxi ở góc, nhà bên phải).
+# Hình trong sách: ba bản đồ 1A, bản đồ 2 cho 1B, bản đồ 1 cho 1D và đường đi của Leo (khung đỏ từng chặng), Exam tip
+# Listening 2, Tapescript tr. 289 (khung đỏ ở chỗ nhắc lại). Không đếm ngược.
+id: U06-listening-1
+activity: U06-listening
+title: "Unit 6 · Place"
+subtitle: "Listening 1–2: maps and plans, specific information"
+title_vi: "Nghe và theo dõi bản đồ: nối địa danh, điền một từ, tìm nhà theo lời chỉ đường; người nói thường nhắc lại thông tin (Track 61–65)"
+tag: "UNIT 6 · PLACE"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to Listening for Unit 6. Today's skill: maps and plans. In the exam, you often follow a map while you listen."
+        say: "Welcome to Listening for Unit six. Today's skill: maps and plans. In the exam, you often follow a map while you listen."
+        vi: "Kỹ năng hôm nay: bản đồ và sơ đồ. Trong bài thi, bạn thường vừa nghe vừa theo dõi bản đồ."
+      - tom: "I'm terrible with maps. I always get lost!"
+        vi: "Mình đọc bản đồ dở lắm, lúc nào cũng lạc!"
+      - emma: "Then this lesson is for you. Remember: look at the map before you listen, try each exercise, and all the answers come after the listening."
+        vi: "Vậy bài này dành cho bạn. Nhớ: xem bản đồ trước khi nghe, làm bài, đáp án hiện sau khi nghe."
+
+  - kind: figure
+    chapter: "Listening 1A: ba bản đồ"
+    heading: "Listening 1A · Listen and match the extracts with the maps"
+    heading_vi: "Ba bản đồ tr. 76 — trước khi nghe: mỗi bản đồ cho thấy gì?"
+    image: {pdf: course-book, page: 77, clip: [58, 186, 530, 392]}
+    items:
+      - {box: [61, 214, 209, 389]}
+      - {box: [220, 214, 369, 389]}
+      - {box: [380, 214, 528, 389]}
+    lines:
+      - emma: "Listening 1: maps and plans. Exercise A. Listen and match the extracts with the maps. Before you listen, look at the maps. What can you see?"
+        say: "Listening one: maps and plans. Exercise eigh. Listen and match the extracts with the maps. Before you listen, look at the maps. What can you see?"
+        vi: "Bài A: nghe và nối các đoạn trích với bản đồ. Trước khi nghe, xem bản đồ có gì."
+      - tom: "Map one is a plan of a town. There's a station, a cinema and a clock tower. Maybe someone is giving directions."
+        focus: 0
+        vi: "Bản đồ 1 là sơ đồ một thị trấn: nhà ga, rạp chiếu phim, tháp đồng hồ — có lẽ ai đó đang chỉ đường."
+      - mai: "Map two is the south of England: London, Southampton, Portsmouth, and letters a to f near the coast."
+        say: "Map two is the south of England: London, Southampton, Portsmouth, and letters eigh to F near the coast."
+        focus: 1
+        vi: "Bản đồ 2 là miền nam nước Anh, có các chữ a–f gần bờ biển."
+      - tom: "And map three is the south of Spain: Seville, Granada, Ronda and the Sierra Nevada."
+        focus: 2
+        vi: "Bản đồ 3 là miền nam Tây Ban Nha."
+      - emma: "Good. There are three extracts, and each one has another exercise: B, C or D. We listen to each extract once, and do both exercises. Here's the start of the recording."
+        vi: "Có ba đoạn trích, mỗi đoạn có thêm một bài (B, C hoặc D). Ta nghe mỗi đoạn một lần và làm cả hai bài."
+      - {track: U06-L1A, start: 0.0, end: 7.6, note: "Track 61 · Listening 1A", sub: [
+          [0.24, "Unit 6, Listening 1A. Listen and match the extracts with the maps."]]}
+
+  - kind: figure
+    chapter: "Listening 1B: đoạn 1"
+    heading: "Listening 1B · Match the letters on the map with the places"
+    heading_vi: "Hastings · Isle of Wight · Brighton · Bournemouth · Tunbridge Wells · Eastbourne — nghe đoạn 1 (Track 62, 61)"
+    image: {pdf: course-book, page: 77, clip: [226, 300, 368, 366]}
+    items:
+      - {box: [335.5, 335, 344.5, 344]}
+      - {box: [287.5, 350, 296.5, 359]}
+      - {box: [314.5, 344.5, 323, 353]}
+      - {box: [268, 347.5, 277, 356.5]}
+      - {box: [324.5, 328, 333, 337]}
+      - {box: [326, 345.5, 335, 354.5]}
+    lines:
+      - emma: "Exercise B. Listen to the first extract, and match the letters on the map with the places: Hastings, Isle of Wight, Brighton, Bournemouth, Tunbridge Wells, Eastbourne. And for exercise A: which map is it?"
+        vi: "Bài B: nghe đoạn 1, nối chữ trên bản đồ với địa danh. Và bài A: đó là bản đồ nào?"
+      - {track: U06-L1B, start: 0.0, end: 10.6, note: "Track 62 · Listening 1B", sub: [
+          [0.49, "Unit 6, Listening 1B. Listen to the first extract and match the letters on the map with the places below."]]}
+      - {track: U06-L1A, start: 8.0, end: 95.0, note: "Track 61 · extract 1", sub: [
+          [8.32, "One."],
+          [9.76, "The south of England is a very popular part of the world for students to come to learn English."],
+          [16.25, "London is, of course, the most popular destination."],
+          [20.57, "Hundreds of thousands of students study at one of the capital's many language schools every year."],
+          [27.29, "Brighton is a busy city on the south coast."],
+          [31.05, "It, too, has a large number of schools, and many attractions that young visitors can enjoy."],
+          [38.07, "Brighton is about an hour away from London by train."],
+          [42.63, "Eastbourne and Hastings are smaller seaside towns to the east of Brighton."],
+          [48.15, "Hastings is the larger of the two, and has a few more study options."],
+          [54.15, "Another seaside resort – this time further west, in Hampshire – is Bournemouth."],
+          [60.8, "Bournemouth is a large town with several popular schools, and a busy student scene."],
+          [67.18, "For a quieter stay, students come to the Isle of Wight, an island just off the south coast."],
+          [74.54, "A ferry service connects the island with the mainland."],
+          [78.74, "Inland, the best option is Tunbridge Wells, a small but historic town between the coast and London."],
+          [86.9, "Students like to stay in Tunbridge Wells because it is quieter than London,"],
+          [91.62, "but close enough to London to visit easily."]]}
+      - emma: "Which map is it? And which letter is each place? Pause the video and decide."
+        vi: "Bản đồ nào? Mỗi địa danh là chữ nào? Tạm dừng video và chọn."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1B: đáp án"
+    heading: "Listening 1B · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — đoạn 1 nói về bản đồ 2 (miền nam nước Anh)"
+    items:
+      - {n: 1, q: "Hastings: letter ___", answer: "a"}
+      - {n: 2, q: "Isle of Wight: letter ___", answer: "b"}
+      - {n: 3, q: "Brighton: letter ___", answer: "c"}
+      - {n: 4, q: "Bournemouth: letter ___", answer: "d"}
+      - {n: 5, q: "Tunbridge Wells: letter ___", answer: "e"}
+      - {n: 6, q: "Eastbourne: letter ___", answer: "f"}
+    lines:
+      - emma: "Here are all the answers. Extract one is about map two, the south of England. Let's find each place on the map."
+        reveal: ["1", "2", "3", "4", "5", "6"]
+        vi: "Đây là toàn bộ đáp án. Đoạn 1 nói về bản đồ 2 — miền nam nước Anh. Ta tìm từng nơi trên bản đồ."
+
+  - kind: figure
+    heading: "Listening 1B · The places on the map"
+    heading_vi: "Bản đồ 2 tr. 76 — vị trí từng nơi theo lời trong bài nghe"
+    image: {pdf: course-book, page: 77, clip: [226, 300, 368, 366]}
+    items:
+      - {box: [335.5, 335, 344.5, 344], label: "Hastings"}
+      - {box: [287.5, 350, 296.5, 359], label: "Isle of Wight"}
+      - {box: [314.5, 344.5, 323, 353], label: "Brighton"}
+      - {box: [268, 347.5, 277, 356.5], label: "Bournemouth"}
+      - {box: [324.5, 328, 333, 337], label: "Tunbridge Wells"}
+      - {box: [326, 345.5, 335, 354.5], label: "Eastbourne"}
+    lines:
+      - {tom: "Brighton is c: a busy city on the south coast, about an hour from London.", say: "Brighton is C: a busy city on the south coast, about an hour from London.", focus: 2}
+      - {mai: "Eastbourne and Hastings are smaller seaside towns to the east of Brighton.", focus: 5}
+      - emma: "The recording doesn't say which one is further east. On a real map, Eastbourne is closer to Brighton, so it's f, and Hastings is further east, so it's a."
+        say: "The recording doesn't say which one is further east. On a real map, Eastbourne is closer to Brighton, so it's F, and Hastings is further east, so it's eigh."
+        focus: 0
+        vi: "Bài nghe không nói thị trấn nào xa hơn về phía đông. Trên bản đồ thật, Eastbourne gần Brighton hơn (f), Hastings xa hơn về phía đông (a)."
+      - {tom: "Bournemouth is d: another seaside resort, further west, in Hampshire.", say: "Bournemouth is D: another seaside resort, further west, in Hampshire.", focus: 3}
+      - {mai: "The Isle of Wight is b: an island just off the south coast. You take a ferry.", say: "The Isle of Wight is B: an island just off the south coast. You take a ferry.", focus: 1}
+      - {tom: "And Tunbridge Wells is e: inland, a small historic town between the coast and London.", say: "And Tunbridge Wells is E: inland, a small historic town between the coast and London.", focus: 4}
+
+  - kind: blanks
+    chapter: "Listening 1C: đoạn 2"
+    heading: "Listening 1C · Complete each space with one word"
+    heading_vi: "Nghe đoạn 2 (Track 63, 61): mỗi chỗ trống MỘT từ — đoạn này nói về bản đồ nào?"
+    items:
+      - {n: 1, q: "The Alhambra ___ is in the city of Granada.", answer: "Palace"}
+      - {n: 2, q: "The town of Ronda has a famous ___ bridge.", answer: "Roman"}
+      - {n: 3, q: "The Sierra Nevada is a ___ range and popular ski resort.", answer: "mountain"}
+      - {n: 4a, q: "Much of the north of Andalusia is a National Park and ___.", answer: "forest"}
+      - {n: 4b, q: "There are some large ___ in the area.", answer: "lakes"}
+    lines:
+      - emma: "Exercise C. Listen to the second extract, and complete each space with one word. Read the sentences first. Then listen."
+        vi: "Bài C: nghe đoạn 2, điền MỘT từ vào mỗi chỗ trống. Đọc câu trước, rồi nghe."
+      - {track: U06-L1C, start: 0.0, end: 10.2, note: "Track 63 · Listening 1C", sub: [
+          [0.46, "Unit 6, Listening 1C. Listen to the second extract and complete each space with one word."]]}
+      - {track: U06-L1A, start: 96.8, end: 199.4, note: "Track 61 · extract 2", sub: [
+          [97.71, "Two."],
+          [98.83, "Andalusia is the largest region in Spain, stretching from the border with Portugal in the west,"],
+          [105.07, "to the south-east coast of Almeria."],
+          [108.18, "Most tourists come to Andalusia for the sandy beaches and nightlife,"],
+          [112.98, "and know very little about the fantastic sights that the region offers."],
+          [117.69, "Seville and Cordoba are both historic cities with much to see,"],
+          [122.89, "but Granada is perhaps the most impressive of the bigger cities."],
+          [127.53, "It is only an hour from the coast, and is the home of the Alhambra Palace,"],
+          [132.49, "one of the most famous buildings in Europe."],
+          [135.46, "The palace was built over 800 years ago, but remains largely in one piece."],
+          [141.38, "Ronda is a smaller town, but the Roman Aqueduct brings visitors from all over the world."],
+          [147.92, "Ronda is a pretty town, and the viaduct is one of the most important examples of Roman architecture in Spain."],
+          [155.92, "Andalusia also offers other forms of relaxation and adventure."],
+          [161.73, "South of Granada is the Sierra Nevada,"],
+          [164.77, "a mountain range that offers some of the best skiing in western Europe."],
+          [169.41, "Many skiers stay in Granada and drive up into the mountains each day,"],
+          [174.45, "but the mountain range now has a number of resorts with excellent accommodation."],
+          [180.61, "Much of the north of Andalusia is forest, and much of that is national park."],
+          [186.29, "The area also has some of the largest lakes in the country."],
+          [190.85, "Cazorla is probably the most popular village"],
+          [194.21, "from which you can explore the forest and lakes by car or on foot."]]}
+      - emma: "Which map is it? And what are the missing words? Pause the video and complete the sentences."
+        vi: "Bản đồ nào? Từ còn thiếu là gì? Tạm dừng video và điền."
+        pause: 1.5
+      - emma: "Here are all the answers. Extract two is about map three: Andalusia, in the south of Spain."
+        reveal: ["1", "2", "3", "4a", "4b"]
+        vi: "Đây là toàn bộ đáp án. Đoạn 2 nói về bản đồ 3 — vùng Andalusia, miền nam Tây Ban Nha."
+      - {tom: "One: palace. Granada is the home of the Alhambra Palace.", focus: 0}
+      - {mai: "Two: Roman. The recording says the Roman aqueduct, and the viaduct. They're old bridges.", focus: 1, vi: "aqueduct, viaduct: cầu dẫn nước / cầu cạn — một loại cầu."}
+      - {tom: "Three: mountain. The Sierra Nevada is a mountain range with some of the best skiing in Europe.", focus: 2}
+      - {mai: "Four: forest, and lakes. Much of the north is forest, and the area has some of the largest lakes in the country.", focus: 3}
+      - emma: "Remember the instructions: one word. So forest, not a forest."
+        focus: 3
+        vi: "Nhớ yêu cầu: MỘT từ — forest, không phải a forest."
+
+  - kind: match
+    chapter: "Listening 1D: đoạn 3"
+    heading: "Listening 1D · Circle Leo's apartment on the map"
+    heading_vi: "Nghe đoạn 3 (Track 64, 61): đi theo lời Leo chỉ đường trên bản đồ 1 — nhà Leo là chữ nào?"
+    image: {pdf: course-book, page: 77, clip: [60, 213, 210, 390]}
+    items:
+      - {n: 1, q: "Leo's apartment", answer: C}
+    lines:
+      - emma: "Exercise D. Listen to the third extract, and circle Leo's apartment on the map. Start at the station, at the bottom of the map."
+        vi: "Bài D: nghe đoạn 3, khoanh nhà của Leo. Bắt đầu từ nhà ga ở cuối bản đồ."
+      - {track: U06-L1D, start: 0.0, end: 9.9, note: "Track 64 · Listening 1D", sub: [
+          [0, "Unit 6, Listening 1D. Listen to the third extract and circle Leo's apartment on the map."]]}
+      - {track: U06-L1A, start: 200.9, end: 250.0, note: "Track 61 · extract 3", sub: [
+          [201.53, "Three."],
+          [203.19, "Hi, Leo speaking."],
+          [206.11, "Hi, Tony."],
+          [208.44, "Didn't you bring a map with you?"],
+          [212.17, "Oh, well, never mind – it's very easy."],
+          [215.13, "Come out of the station and walk straight down Queen's Road."],
+          [221.01, "Yeah, straight down – don't turn left or right."],
+          [224.45, "Walk past the cinema on the right, and then after three or four minutes,"],
+          [228.37, "you'll come to a crossroads with a small clock tower in the middle of it."],
+          [232.69, "Turn right at the clock tower and walk up the hill."],
+          [237.17, "Take the third on the left – there's a taxi rank on the corner."],
+          [243.2, "No, on the left – the third turning."],
+          [245.9, "My apartment is on the right, about a hundred metres up the road."]]}
+      - emma: "Which letter is Leo's apartment? Pause the video and decide."
+        vi: "Nhà Leo là chữ nào? Tạm dừng video và chọn."
+        pause: 1.5
+      - emma: "Here's the answer. Extract three is about map one, and Leo's apartment is C. Let's follow the directions."
+        reveal: [1]
+        vi: "Đáp án: đoạn 3 nói về bản đồ 1, nhà Leo là C. Ta đi lại theo lời chỉ đường."
+
+  - kind: figure
+    chapter: "Đường đến nhà Leo"
+    heading: "Listening 1D · Follow Leo's directions"
+    heading_vi: "Từng chặng trên bản đồ 1: thẳng Queen's Road → qua rạp phim → tháp đồng hồ rẽ phải → lối trái thứ ba → C"
+    image: {pdf: course-book, page: 77, clip: [60, 213, 210, 390]}
+    items:
+      - {box: [110, 361, 155, 384]}
+      - {box: [120, 282, 142, 362]}
+      - {box: [125, 311, 161, 329]}
+      - {box: [103, 261, 152, 283]}
+      - {box: [136, 241, 209, 283]}
+      - {box: [168, 226, 204, 248]}
+      - {box: [175, 216, 193, 234], label: "Leo"}
+    lines:
+      - {emma: "Come out of the station,", focus: 0}
+      - {emma: "and walk straight down Queen's Road. Don't turn left or right.", focus: 1}
+      - {emma: "Walk past the cinema on the right.", focus: 2}
+      - {emma: "After three or four minutes, there's a crossroads with a small clock tower.", focus: 3}
+      - {emma: "Turn right at the clock tower, and walk up the hill.", focus: 4}
+      - {emma: "Take the third on the left. There's a taxi rank on the corner.", focus: 5}
+      - {emma: "Leo's apartment is on the right, about a hundred metres up the road. That's C.", focus: 6}
+      - tom: "So the taxi rank is a landmark. It tells Tony he's in the right street."
+        focus: 5
+        vi: "Vậy bến taxi là mốc nhận biết — cho Tony biết đã đúng đường."
+
+  - kind: match
+    chapter: "Listening 1A: đáp án"
+    heading: "Listening 1A · Answers: which map is each extract?"
+    heading_vi: "Tóm lại bài A"
+    image: {pdf: course-book, page: 77, clip: [58, 212, 530, 392]}
+    items:
+      - {n: 1, q: "Extract 1 · students in the south of England", answer: "2"}
+      - {n: 2, q: "Extract 2 · sights in Andalusia, Spain", answer: "3"}
+      - {n: 3, q: "Extract 3 · Leo's directions from the station", answer: "1"}
+    lines:
+      - emma: "So here are the answers to exercise A."
+        reveal: [1, 2, 3]
+        vi: "Đáp án bài A."
+      - {emma: "Extract one: map two, the south of England.", focus: 0}
+      - {emma: "Extract two: map three, Andalusia.", focus: 1}
+      - {emma: "Extract three: map one, the town plan.", focus: 2}
+
+  - kind: figure
+    chapter: "Listening 2: Exam tip"
+    heading: "Listening 2 · Listening for specific information"
+    heading_vi: "Exam tip, bài A và B tr. 76 — người nói thường nhắc lại thông tin bạn cần"
+    image: {pdf: course-book, page: 77, clip: [58, 584, 432, 722]}
+    items:
+      - {box: [77, 606, 430, 659]}
+      - {box: [82, 670, 394, 687]}
+      - {box: [77, 694, 408, 721]}
+    lines:
+      - emma: "Listening 2: listening for specific information. Exam tip: when you are listening for specific information, the speaker will often repeat information you need to answer a question."
+        say: "Listening two: listening for specific information. Exam tip: when you are listening for specific information, the speaker will often repeat information you need to answer a question."
+        focus: 0
+        vi: "Mẹo thi: khi nghe để lấy thông tin cụ thể, người nói thường nhắc lại thông tin bạn cần để trả lời."
+      - emma: "If you don't catch something, listen carefully to see if the speaker repeats the word or phrase you need."
+        focus: 0
+        vi: "Nếu lỡ một chỗ, hãy nghe tiếp — người nói có thể nhắc lại đúng từ, cụm từ bạn cần."
+      - emma: "Exercise A. Listen again. Notice examples of a speaker repeating information. We'll listen to Leo again. Listen for the information he says twice."
+        say: "Exercise eigh. Listen again. Notice examples of a speaker repeating information. We'll listen to Leo again. Listen for the information he says twice."
+        focus: 1
+        vi: "Bài A: nghe lại, để ý chỗ người nói nhắc lại thông tin. Ta nghe lại phần Leo chỉ đường."
+      - {track: U06-L2A, start: 0.0, end: 10.2, note: "Track 65 · Listening 2A", sub: [
+          [0, "Unit 6, Listening 2A. Listen again. Notice examples of a speaker repeating information."]]}
+      - {track: U06-L1A, start: 211.8, end: 250.0, note: "Track 61 · extract 3 again", sub: [
+          [212.17, "Oh, well, never mind – it's very easy."],
+          [215.13, "Come out of the station and walk straight down Queen's Road."],
+          [221.01, "Yeah, straight down – don't turn left or right."],
+          [224.45, "Walk past the cinema on the right, and then after three or four minutes,"],
+          [228.37, "you'll come to a crossroads with a small clock tower in the middle of it."],
+          [232.69, "Turn right at the clock tower and walk up the hill."],
+          [237.17, "Take the third on the left – there's a taxi rank on the corner."],
+          [243.2, "No, on the left – the third turning."],
+          [245.9, "My apartment is on the right, about a hundred metres up the road."]]}
+      - emma: "Exercise B. Look at the tapescript, and highlight examples of a speaker repeating information. Pause the video and find them in the recording you just heard."
+        focus: 2
+        vi: "Bài B: xem Tapescript và đánh dấu chỗ người nói nhắc lại thông tin. Tạm dừng video và tìm."
+        pause: 1.5
+
+  - kind: figure
+    chapter: "Listening 2B: chỗ nhắc lại"
+    heading: "Listening 2B · Examples of a speaker repeating information"
+    heading_vi: "Tapescript Track 61 (sách in tr. 289), đoạn 3 — Leo nhắc lại hướng đi vì Tony không mang bản đồ"
+    image: {pdf: course-book, page: 290, clip: [298, 150, 532, 292]}
+    items:
+      - {box: [[408.5, 181.5, 513, 192.5], [327.5, 193.5, 351, 204.5]]}
+      - {box: [352, 193.5, 427, 204.5]}
+      - {box: [[471.5, 242.5, 523, 252.5], [327.5, 254.5, 366, 264.5]]}
+      - {box: [[494.5, 254.5, 520.5, 264.5], [327, 266.5, 423, 277]]}
+    lines:
+      - {emma: "Leo says: walk straight down Queen's Road.", focus: 0}
+      - {emma: "Then he repeats it: yeah, straight down. Don't turn left or right.", focus: 1}
+      - {emma: "He says: take the third on the left.", focus: 2}
+      - {emma: "And Tony isn't sure, so Leo repeats it again: no, on the left, the third turning.", focus: 3}
+      - mai: "So if I miss the third on the left the first time, I have another chance."
+        focus: 3
+        vi: "Vậy nếu lần đầu mình nghe sót the third on the left thì vẫn còn cơ hội nghe lại."
+
+  - kind: figure
+    heading: "Listening 2B · More examples in extracts 1 and 2"
+    heading_vi: "Tapescript tr. 289: tên nơi chốn được nhắc lại — Tunbridge Wells (đoạn 1)"
+    image: {pdf: course-book, page: 290, clip: [84, 463.5, 292, 500.5]}
+    items:
+      - {box: [87.5, 464.5, 150.5, 474.5]}
+      - {box: [87.5, 488.5, 148.5, 499]}
+    lines:
+      - {emma: "In extract one: inland, the best option is Tunbridge Wells.", focus: 0}
+      - {emma: "And again: students like to stay in Tunbridge Wells because it is quieter than London.", focus: 1}
+
+  - kind: figure
+    heading: "Listening 2B · More examples in extracts 1 and 2"
+    heading_vi: "Tapescript tr. 289: Ronda được nhắc lại (đoạn 2)"
+    image: {pdf: course-book, page: 290, clip: [84, 658, 292, 694.5]}
+    items:
+      - {box: [211.5, 658.5, 238, 669]}
+      - {box: [157, 682.5, 183, 693.5]}
+    lines:
+      - {emma: "In extract two: Ronda is a smaller town.", focus: 0}
+      - {emma: "And again: Ronda is a pretty town. The name comes twice, so it's easy to follow.", focus: 1}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Look at the map before you listen: places, landmarks, letters.", vi: "Xem bản đồ trước khi nghe"}
+      - {en: "Follow directions: straight down, past the cinema on the right, turn right at the clock tower, the third on the left.", vi: "Theo lời chỉ đường"}
+      - {en: "Write ONE word when the instructions say one word: forest, not a forest.", vi: "Đúng số từ yêu cầu"}
+      - {en: "The speaker often repeats the information you need.", vi: "Lỡ một chỗ? Nghe tiếp — người nói hay nhắc lại"}
+    lines:
+      - {emma: "Let's review. Look at the map before you listen: the places, the landmarks and the letters.", focus: 0}
+      - {emma: "Follow directions step by step: straight down, past the cinema, turn right at the clock tower, the third on the left.", focus: 1}
+      - {emma: "Write the number of words the instructions ask for.", focus: 2}
+      - {tom: "And if I miss something, I keep listening, because the speaker often says it again. Maybe I won't get lost next time!", focus: 3}
