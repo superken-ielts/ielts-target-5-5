@@ -243,22 +243,24 @@ chương như bảng.
 
 Bảng in bằng lệnh `coverage` trong đợt 51 (đang làm, đưa lên `main` từng phần):
 
-### U06 · Place — 2/7 phần có video, 4 video, 44:10
+### U06 · Place — 4/7 phần có video, 8 video, 1:15:11
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Speaking & Vocabulary | sách tr. 74–75 | `U06-speaking-1` — Vocabulary 1: places, Speaking 1: describing where you live | 9:36 | 13 |
 | Speaking & Vocabulary | sách tr. 74–75 | `U06-speaking-2` — Vocabulary 2: describing places, Speaking 2: a town or city | 9:49 | 18 |
 | Listening | Listening tr. 76–77 | `U06-listening-1` — Listening 1–2: maps and plans, specific information | 11:42 | 11 |
-| Listening | Listening tr. 76–77 | `U06-listening-2` — Listening 3: listening for specific information | 13:02 | 12 |
-| Reading | sách tr. 78–80 | **chưa có video** | — | — |
-| Writing | sách tr. 81–82 | **chưa có video** | — | — |
+| Listening | Listening tr. 76–77 | `U06-listening-2` — Listening 3: listening for specific information | 13:03 | 12 |
+| Reading | sách tr. 78–80 | `U06-reading-1` — Reading 1–2: paragraphs and topic sentences | 10:35 | 14 |
+| Reading | sách tr. 78–80 | `U06-reading-2` — Reading 3: practice with paragraphs and topic sentences | 7:24 | 10 |
+| Writing | sách tr. 81–82 | `U06-writing-1` — Writing 1: preparing for the task | 5:36 | 8 |
+| Writing | sách tr. 81–82 | `U06-writing-2` — Writing 2: paragraphs and topic sentences | 7:24 | 11 |
 | Consolidation | sách tr. 83 | **chưa có video** | — | — |
 | Exam practice | sách tr. 84–85 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Tình hình:** đã có Speaking & Vocabulary và Listening (4 video, mọi bài tập trên trang). Còn Reading, Writing, Consolidation,
-Exam practice (7 video, mục 8.2). Video Unit 6 dài hơn Unit 5 vì bài nghe dài (Track 61: 4:13, Track 66: 5:21) và bài đọc hai
+**Tình hình:** đã có Speaking & Vocabulary, Listening, Reading, Writing (8 video, mọi bài tập trên trang). Còn Consolidation,
+Exam practice (3 video, mục 8.2). Video Unit 6 dài hơn Unit 5 vì bài nghe dài (Track 61: 4:13, Track 66: 5:21) và bài đọc hai
 trang — quy ước "đủ mọi bài tập, cần dài hơn thì dài hơn" (CLAUDE.md, đợt 33).
 
 ## 4. Lịch sử từng video
@@ -344,6 +346,10 @@ trang — quy ước "đủ mọi bài tập, cần dài hơn thì dài hơn" (C
 | 51 | `U06-speaking-2` Vocabulary 2, Grammar check, Speaking 2 | Hai danh sách tính từ 2A, 2B (nối nghĩa, trái nghĩa), so sánh nhất (oldest, ugliest, most modern), very / too, much / many và Watch out, Pronunciation check /ɪst/ (Track 60: Tom đọc), hai thẻ đề Phần 2 — Tom nói về Đà Lạt (thẻ A), Emma nói về London (thẻ B), khung đỏ theo từng ý trên thẻ | figure, blanks, errors, letter, practice | Suy ra; Tapescript Track 60 |
 | 51 | `U06-listening-1` Listening 1–2 | Ba bản đồ 1A, **phát Track 61 theo ba đoạn** (mỗi đoạn một lần cho bài A và bài B / C / D của nó, phụ đề từng câu), nối địa danh – chữ cái trên bản đồ miền nam nước Anh (cắt bản đồ và dải chữ cho đủ to), một từ cho Granada, đường đi của Leo tới nhà C (khung đỏ từng chặng), Exam tip: người nói nhắc lại thông tin (Tapescript tr. 289) | figure, blanks, match + `track` | Suy ra từ Tapescript Track 61 và bản đồ |
 | 51 | `U06-listening-2` Listening 3, Key vocabulary | Đề 3A, tám câu về khách sạn, **Track 66 chia hai phần** (câu 1–4, rồi lời dẫn câu 5–10 ở cuối file phát trước phần nói về thị trấn), đáp án đúng / sai kèm câu nghe được, nối địa điểm – chữ cái trên bản đồ rồi đi lại theo lời chỉ đường (B, E, G không dùng), tự đánh giá 3B–C, giới từ chỉ vị trí (in, on, off, to, at), Watch out: opposite | figure, blanks, match + `track`, practice | Answer key Listening 3A; Key vocabulary suy ra |
+| 51 | `U06-reading-1` Reading 1–2 | Đề 1A–D (Tom và Mai trả lời mẫu), bài **Barcelona** (Mai đọc, khung đỏ từng đoạn), 1E bốn đoạn, 1F chọn đáp án đúng về đoạn văn, 1G, bài **Venice – Queen of the Adriatic** cắt theo cột (khung đỏ ở chỗ trống đầu đoạn), 2A điền câu chủ đề cho năm đoạn, 2B và Exam tip | figure, blanks, bullets | Suy ra từ bài |
+| 51 | `U06-reading-2` Reading 3 | Exam tip, 3A chỉ đọc năm câu chủ đề (khung đỏ), 3B đoán đoạn, bài **Dubai** (Mai đọc, khung đỏ theo đoạn), câu 1–5 tìm đoạn, câu 6–11 điền tối đa ba từ hoặc một số (đáp án kèm câu bằng chứng), tự đánh giá 3D–E | figure, blanks, bullets | Answer key Reading 3C (câu 11: Answer key in "custom duties", bài viết "customs duties" — video dùng chữ trong bài) |
+| 51 | `U06-writing-1` Writing 1 | Hai ảnh 1A (thành phố, nông thôn), tám lời bình 1B–C (CL / CO, P / N, đáp án hiện sau), 1D lời bình nào đúng với bạn (Tom, Mai), đề bài viết 1E và hai câu hỏi, đến lượt bạn nói về thành phố và nông thôn | figure, blanks, practice | Suy ra (khớp bài luận mẫu 2B) |
+| 51 | `U06-writing-2` Writing 2 | Sáu ý 2A xếp thứ tự, **bài luận của học viên 2B** (Tom đọc, hai dải, khung đỏ ở chỗ trống), sáu câu chủ đề 2C điền vào đoạn, đoạn 2–6 với câu chủ đề, Exam tip câu chủ đề và câu bổ trợ, 2D câu bổ trợ giải thích hay nêu ví dụ, đến lượt bạn lập dàn ý | figure, blanks, practice | Suy ra từ bài luận |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -621,8 +627,8 @@ Người học: "tiếp tục video cho ielts 5 book unit tiếp theo, xong rồ
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U06-speaking-vocab`) | 74–75 | `U06-speaking-1` (Vocabulary 1, Grammar check, Speaking 1), `U06-speaking-2` (Vocabulary 2, Grammar check, Pronunciation check, Speaking 2) | Track 59, 60 không có file → đọc lại; suy ra từ Tapescript | đã lên `main` |
 | Listening (`U06-listening`) | 76–77 | `U06-listening-1` (Listening 1–2, Track 61–65), `U06-listening-2` (Listening 3, Track 66; Key vocabulary) | Answer key Listening 3A; Listening 1–2 theo Tapescript và bản đồ | đã lên `main` |
-| Reading (`U06-reading`) | 78–80 | `U06-reading-1` (Reading 1–2: Barcelona, Venice), `U06-reading-2` (Reading 3: Dubai) | Answer key Reading 3 (câu 1–11); Reading 1–2 suy ra từ bài | đang làm |
-| Writing (`U06-writing`) | 81–82 | `U06-writing-1` (Writing 1), `U06-writing-2` (Writing 2: bố cục bài luận) | Answer key không có — suy ra; 2A, 2C theo bài luận 2B | đang làm |
+| Reading (`U06-reading`) | 78–80 | `U06-reading-1` (Reading 1–2: Barcelona, Venice), `U06-reading-2` (Reading 3: Dubai) | Answer key Reading 3C (câu 1–11); Reading 1–2 suy ra từ bài | đã lên `main` |
+| Writing (`U06-writing`) | 81–82 | `U06-writing-1` (Writing 1), `U06-writing-2` (Writing 2: bố cục bài luận) | Answer key không có — suy ra; 2A, 2C theo bài luận 2B | đã lên `main` |
 | Consolidation (`U06-consolidation`) | 83 | `U06-consolidation` | Track 67–68 không có file → đọc lại; suy ra | đang làm |
 | Exam practice (`U06-exam-practice`) | 84–85 | `U06-exam-listening-1` (câu 1–12, Track 69), `U06-exam-listening-2` (câu 13–20, Track 70) | Track 69–70 không có file → đọc lại; suy ra theo Tapescript | đang làm |
 
@@ -641,6 +647,13 @@ Cách đã làm ở đợt 51:
   báo ⚠ (mục 7), các câu đã tách đôi, dựng lại.
 - **Sách không khớp, video nói rõ**: bản đồ 1A vẽ mũi tên của Gulay chỉ Bodrum, còn trong Track 59 Gulay nói quê ở Fethiye;
   bài nghe Listening 1 chỉ nói Eastbourne và Hastings ở phía đông Brighton (Eastbourne gần hơn → f, Hastings → a).
+- **Bài đọc dài**: bài đọc cắt thành dải theo đoạn (Barcelona, Dubai) hoặc theo cột (Venice), Mai đọc, khung đỏ đi theo đoạn
+  đang đọc; bài 3A (chỉ đọc câu chủ đề) khung đỏ từng câu chủ đề, rồi đọc cả bài ở 3C. Đáp án câu 1–5 và câu 6–11 hiện cùng
+  lúc theo nhóm, đọc lại kèm câu bằng chứng trong bài.
+- **Bài luận mẫu 2B** (Writing 2): Tom đọc, chỗ trống hiện "___" và giọng đọc bỏ qua; đáp án 2C hiện sau rồi đọc lại từng
+  đoạn với câu chủ đề đã điền.
+- **Answer key in sai một chữ**: câu 11 Reading 3C in "low custom duties", bài đọc viết "Low customs duties" — video dùng chữ
+  trong bài và nói rõ (chép đúng chữ trong bài).
 - **Hồ sơ nhân vật**: chi tiết mới ở mục 9.4 (Emma thăm Jack ở London, Mai ở Huế, Tom muốn về Đà Lạt).
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
