@@ -8,8 +8,8 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 ## Đợt 51 — 18/12/2026: IELTS Target 5.0 Unit 6 · Place — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 50 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &
-Vocabulary, Listening; Reading, Writing — commit này). Checklist P2-86 (và P2-33); chi tiết ở
-[06-video-bai-giang.md](06-video-bai-giang.md) mục 3c, 4, 8.2.
+Vocabulary, Listening; Reading, Writing; Consolidation, Exam practice — commit này, đủ 11 video). Checklist
+P2-86 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3c, 4, 8.2.
 
 ### Yêu cầu
 
@@ -40,6 +40,15 @@ lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hìn
   bài viết 1E, đến lượt bạn.
 - **`U06-writing-2`** (tr. 82, 7:24): sáu ý 2A, bài luận của học viên 2B (Tom đọc, hai dải), sáu câu chủ đề 2C, Exam
   tip câu chủ đề và câu bổ trợ, 2D, đến lượt bạn lập dàn ý. Answer key không có Writing 1–2: đáp án suy ra từ bài luận.
+- **`U06-consolidation`** (tr. 83, 9:35): Speaking A–B, Track 67 đọc lại bằng bốn giọng học viên (slide mở đầu bảy người
+  nói), Speaking D điền bảy cụm từ, câu trả lời mẫu của Tom và Mai, đến lượt bạn, Vocabulary A–B, sửa sáu lỗi. Học viên 3 nói
+  thủ đô Thổ Nhĩ Kỳ là Istanbul — Emma nói rõ là Ankara.
+- **`U06-exam-listening-1`** (tr. 84–85, 9:52): câu 1–12, Track 69 đọc lại bằng ba giọng (người môi giới nhà đất dẫn hai vợ
+  chồng xem nhà): ghi chú câu 1–5, bản đồ câu 6–8, bản vẽ ngôi nhà câu 9–12. Tapescript có câu "the kitchen is to the
+  right of the back of the house" không khớp bản vẽ — đáp án câu 12 theo manh mối rõ, video nói rõ.
+- **`U06-exam-listening-2`** (tr. 85, 7:58): câu 13–20, Track 70 (bài giảng về điều làm nên một thành phố tốt) đọc lại bằng
+  giọng giảng viên, đáp án a / b / c và Exam tip về cách nói khác (paraphrase). Answer key không có Consolidation và Exam
+  practice: đáp án suy ra theo Tapescript.
 - **Phụ đề audio** (đợt 48): chép lời U06-L1A, L3A bằng `transcribe` (`work/transcripts/`), soát từng câu với Tapescript vào
   `work/subs.json` (U06-L1A, L1B, L1C, L1D, L2A, L3A), ghi `sub` bằng `subs --write`.
 - **Khung lời dưới video cắt "…"**: xem khung hình bản dựng thấy ba câu dài ở hai video Speaking bị cắt mà không báo. Thêm
@@ -57,9 +66,10 @@ lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hìn
 | `agents/lesson_video/cli.py` | `check` báo câu bị cắt "…" ở khung lời |
 | `books/ielts_target_5_0/lessons/U06-speaking-1.yaml`, `U06-speaking-2.yaml`, `U06-listening-1.yaml`, `U06-listening-2.yaml` (+ `.mp4`), `lessons.json` | Bốn video Unit 6 (Speaking & Vocabulary, Listening) |
 | `books/ielts_target_5_0/lessons/U06-reading-1.yaml`, `U06-reading-2.yaml`, `U06-writing-1.yaml`, `U06-writing-2.yaml` (+ `.mp4`) | Bốn video Unit 6 (Reading, Writing) |
+| `books/ielts_target_5_0/lessons/U06-consolidation.yaml`, `U06-exam-listening-1.yaml`, `U06-exam-listening-2.yaml` (+ `.mp4`) | Ba video Unit 6 (Consolidation, Exam practice) |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U06-L1A…L3A.json`, `.txt` | Phụ đề Track 61–66 |
-| `agents/tests/test_lesson_video.py` | Test slide bảy người nói; test video Unit 6 |
-| `tests/web/book.e2e.mjs` | Thẻ Unit 6: tám nút video, bốn nhóm, từ 5 phút; nút Writing 2 mở phiên Writing |
+| `agents/tests/test_lesson_video.py` | Test slide bảy người nói; test video Unit 6 (đủ 11 video, sáu track của sách) |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 6: 11 nút video, sáu nhóm, từ 5 phút; nút Exam practice: Listening mở phiên Consolidation & Exam practice |
 | `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3c mới, mục 4, mục 7 (bảng `say`, hai lỗi mới), mục 8.2 (cách đã làm), mục 9.4 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-86; đợt 51 ở P2-33 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 51 |
@@ -72,14 +82,14 @@ lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hìn
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 170 passed, 5 skipped (thêm 2 test: slide mở đầu bảy người nói; video Unit 6 — khung đỏ, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt "…", lặng dưới 3 giây, từ 5 phút; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 6: tám nút video, nút Writing 2 mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (8 kịch bản) | Hợp lệ, không còn ⚠ |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 6: 11 nút video, nút Exam practice: Listening mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (11 kịch bản) | Hợp lệ; ⚠ còn lại là "close" (tính từ) và "working lives" (danh từ), ghi ở đầu kịch bản |
 | `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
 | Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng chỗ, chữ đủ to, không câu nào bị cắt |
 
 ### Còn treo
 
-- Unit 6 còn 3 video: Consolidation, Exam practice Listening (hai: Track 69, Track 70) — đang làm.
+- 4 video luyện nói thêm mỗi unit cho Unit 4–6 (file 06 mục 9, P2-57).
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) và câu bị cắt "…" (file 06 mục 7) — người học không muốn sửa video cũ.
 
 ---
