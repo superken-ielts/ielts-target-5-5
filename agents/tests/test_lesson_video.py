@@ -128,6 +128,26 @@ def test_title_slide_names_speakers_without_engine_or_voice(tmp_path):
         assert all(im.getpixel((xx, yy)) == card for xx in range(x + 134, x + cw - 12, 2) for yy in range(468, 504, 2)), i
 
 
+def test_title_slide_fits_many_speakers(tmp_path):
+    """Đợt 51 (Unit 6 IELTS, bảy giọng ở U06-speaking-1): thẻ người nói hẹp thì tên không tràn sang thẻ sau — khe giữa
+    hai thẻ chỉ có màu nền; tới 4 người nói bố cục cũ giữ nguyên (test trên)."""
+    from lesson_video.slides import C, _hex
+    data = copy.deepcopy(LESSON)
+    for k, name in zip("cdefg", ["Mohammed", "Cinzia", "Gulay", "Ubaid", "Estate agent"]):
+        data["speakers"][k] = {"name": name, "role": "speaker", "voice": "rms"}
+    lesson = sc.Lesson.model_validate(data)
+    tl = timeline.build(lesson, tts.Silent(), say=quiet)
+    im = Slides(lesson, mini_book(tmp_path)).render(next(f for f in tl.frames if f.speaker and f.scene == 0), 0)
+    n, bg, card = 7, _hex(C["bg"]), _hex(C["card"])
+    cw = min(420, (W - 120 - 30 * (n - 1)) // n)
+    assert cw < 240
+    for i in range(n):
+        x = 60 + i * (cw + 30)
+        assert any(im.getpixel((xx, yy)) != card for xx in range(x + 10, x + cw - 10, 2) for yy in range(455, 480, 2)), i
+        if i < n - 1:   # khe giữa thẻ i và thẻ i + 1
+            assert all(im.getpixel((xx, yy)) == bg for xx in range(x + cw + 6, x + cw + 25, 2) for yy in range(370, 512, 3)), i
+
+
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="cần ffmpeg")
 def test_build_writes_video_and_manifest(tmp_path):
     bdir = mini_book(tmp_path)
@@ -514,6 +534,39 @@ def test_ielts_unit5_videos_book_pictures_and_answers_after():
         _check_answers_after(lesson)
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
     assert tracks == {"U05-L1B", "U05-L1C", "U05-L2A"}
+
+
+U06_VIDEOS = ["U06-consolidation", "U06-exam-listening-1", "U06-exam-listening-2", "U06-listening-1", "U06-listening-2",
+              "U06-reading-1", "U06-reading-2", "U06-speaking-1", "U06-speaking-2", "U06-writing-1", "U06-writing-2"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit6_videos_book_pictures_and_answers_after():
+    """Người học (đợt 51): "tiếp tục video cho ielts 5 book unit tiếp theo, xong rồi push main luôn". Unit 6 · Place theo
+    khuôn Unit 5: 11 video cho sáu phần có trang, hình trong sách có khung đỏ ở mọi video, đáp án hiện sau, không đếm ngược,
+    khoảng lặng dưới 3 giây; phát đủ sáu file nghe có trong bộ (Track 61–66), mọi dòng `track` có phụ đề; không câu nào dài
+    quá khung lời (bị cắt "…" — đợt 51 thêm cảnh báo ở lệnh check); video từ 5 phút — docs/agent-hoc-tap/06 mục 3c, 8.2."""
+    from lesson_video.slides import caption_cut
+    built = {x["id"]: x for x in json.loads((REAL / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
+    paths = sorted((REAL / "lessons").glob("U06-*.yaml"))
+    stems = [p.stem for p in paths]
+    assert stems and set(stems) <= set(U06_VIDEOS)   # đợt 51 đẩy lên main theo từng phần; đủ 11 video thì so cả danh sách
+    tracks = set()
+    for path in paths:
+        lesson = sc.load(path)
+        assert any(it.get("box") for s in lesson.scenes if s.image for it in s.items), lesson.id
+        assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
+        assert all(s.self_paced for s in lesson.scenes if s.kind == "practice"), lesson.id
+        assert all((ln.pause or 0) + lesson.gap + lesson.scene_gap < 3.0 for s in lesson.scenes for ln in s.lines), lesson.id
+        assert built[lesson.id]["duration"] >= 5 * 60, lesson.id
+        _check_answers_after(lesson)
+        for s in lesson.scenes:
+            for ln in s.lines:
+                assert not ln.track or ln.sub, (lesson.id, ln.track)
+                for t in [ln.text] if ln.speaker else [t for _, t in ln.sub]:
+                    assert not caption_cut(t, ln.vi), (lesson.id, t[:50])
+        tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
+    assert tracks <= {"U06-L1A", "U06-L1B", "U06-L1C", "U06-L1D", "U06-L2A", "U06-L3A"}
 
 
 @pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")

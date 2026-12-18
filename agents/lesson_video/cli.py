@@ -26,7 +26,7 @@ import tempfile
 from pathlib import Path
 
 from . import coverage, script as sc, timeline, tts, video, vocab
-from .slides import Slides
+from .slides import Slides, caption_cut
 
 
 def _check(paths: list[str]) -> int:
@@ -43,6 +43,15 @@ def _check(paths: list[str]) -> int:
         bare = sum(1 for s in lesson.scenes if s.kind != "jp" for ln in s.lines if ln.track and not ln.sub)
         if bare:  # video mới phải hiện lời cả khi phát audio của sách (đợt 48); kịch bản cũ chưa dựng lại thì chỉ nhắc
             print(f"{p}: ⚠ {bare} đoạn nghe chưa có phụ đề `sub` — python -m lesson_video subs {p} --write")
+        for i, s in enumerate(lesson.scenes):  # khung lời dưới video cắt "…" câu quá dài (đợt 51): tách câu trước khi dựng
+            if s.kind in ("jp", "dictation"):
+                continue
+            for ln in s.lines:
+                texts = [ln.text] if ln.speaker else [t for _, t in ln.sub] if ln.track else []
+                for t in texts:
+                    cut = caption_cut(t, ln.vi)
+                    if cut:
+                        print(f"{p}: ⚠ cảnh {i}: {' và '.join(cut)} dài quá khung lời, bị cắt \"…\" — tách câu: {t[:70]}")
     return 3 if bad else 0
 
 
