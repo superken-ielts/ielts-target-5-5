@@ -1,7 +1,7 @@
 # 06 — Video bài giảng: hồ sơ Unit 1–6, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24),
-Unit 3 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35) và Unit 6 (đợt 51, mục 8.2 — đang làm, đưa lên `main` từng phần): phần
+Unit 3 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35) và Unit 6 (đợt 51, mục 8.2): phần
 nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm
 căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–6 chưa làm) làm tiếp theo
 khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
@@ -241,9 +241,9 @@ chương như bảng.
 
 ## 3c. Unit 6 · Place — độ phủ video
 
-Bảng in bằng lệnh `coverage` trong đợt 51 (đang làm, đưa lên `main` từng phần):
+Bảng in bằng lệnh `coverage` sau đợt 51:
 
-### U06 · Place — 4/7 phần có video, 8 video, 1:15:11
+### U06 · Place — 6/7 phần có video, 11 video, 1:42:36
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -255,13 +255,16 @@ Bảng in bằng lệnh `coverage` trong đợt 51 (đang làm, đưa lên `main
 | Reading | sách tr. 78–80 | `U06-reading-2` — Reading 3: practice with paragraphs and topic sentences | 7:24 | 10 |
 | Writing | sách tr. 81–82 | `U06-writing-1` — Writing 1: preparing for the task | 5:36 | 8 |
 | Writing | sách tr. 81–82 | `U06-writing-2` — Writing 2: paragraphs and topic sentences | 7:24 | 11 |
-| Consolidation | sách tr. 83 | **chưa có video** | — | — |
-| Exam practice | sách tr. 84–85 | **chưa có video** | — | — |
+| Consolidation | sách tr. 83 | `U06-consolidation` — Consolidation: Speaking, Vocabulary, Errors | 9:35 | 14 |
+| Exam practice | sách tr. 84–85 | `U06-exam-listening-1` — Exam practice: Listening — an estate agent shows a house (questions 1–12) | 9:52 | 11 |
+| Exam practice | sách tr. 84–85 | `U06-exam-listening-2` — Exam practice: Listening — a lecture about what makes a good city (questions 13–20) | 7:58 | 6 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Tình hình:** đã có Speaking & Vocabulary, Listening, Reading, Writing (8 video, mọi bài tập trên trang). Còn Consolidation,
-Exam practice (3 video, mục 8.2). Video Unit 6 dài hơn Unit 5 vì bài nghe dài (Track 61: 4:13, Track 66: 5:21) và bài đọc hai
-trang — quy ước "đủ mọi bài tập, cần dài hơn thì dài hơn" (CLAUDE.md, đợt 33).
+**Kết luận:** Unit 6 có video cho mọi phần có trang trong Course Book (6/7 phần), 11 video, mọi video có hình trong sách và
+theo khuôn đáp án hiện sau (phần đầu file, mục 8.2). Track 61 và 66 có file nên phát thẳng, có phụ đề từng câu; Track 59, 60,
+67–70 không có file nên các giọng đọc lại Tapescript. Video Unit 6 dài hơn Unit 5 vì bài nghe dài (Track 61: 4:13, Track 66:
+5:21), bài đọc hai trang và Exam practice chỉ có phần Nghe (20 câu, chia hai video) — quy ước "đủ mọi bài tập, cần dài hơn
+thì dài hơn" (CLAUDE.md, đợt 33). Chưa có 4 video luyện nói thêm Unit 4–6 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -350,14 +353,20 @@ trang — quy ước "đủ mọi bài tập, cần dài hơn thì dài hơn" (C
 | 51 | `U06-reading-2` Reading 3 | Exam tip, 3A chỉ đọc năm câu chủ đề (khung đỏ), 3B đoán đoạn, bài **Dubai** (Mai đọc, khung đỏ theo đoạn), câu 1–5 tìm đoạn, câu 6–11 điền tối đa ba từ hoặc một số (đáp án kèm câu bằng chứng), tự đánh giá 3D–E | figure, blanks, bullets | Answer key Reading 3C (câu 11: Answer key in "custom duties", bài viết "customs duties" — video dùng chữ trong bài) |
 | 51 | `U06-writing-1` Writing 1 | Hai ảnh 1A (thành phố, nông thôn), tám lời bình 1B–C (CL / CO, P / N, đáp án hiện sau), 1D lời bình nào đúng với bạn (Tom, Mai), đề bài viết 1E và hai câu hỏi, đến lượt bạn nói về thành phố và nông thôn | figure, blanks, practice | Suy ra (khớp bài luận mẫu 2B) |
 | 51 | `U06-writing-2` Writing 2 | Sáu ý 2A xếp thứ tự, **bài luận của học viên 2B** (Tom đọc, hai dải, khung đỏ ở chỗ trống), sáu câu chủ đề 2C điền vào đoạn, đoạn 2–6 với câu chủ đề, Exam tip câu chủ đề và câu bổ trợ, 2D câu bổ trợ giải thích hay nêu ví dụ, đến lượt bạn lập dàn ý | figure, blanks, practice | Suy ra từ bài luận |
+| 51 | `U06-consolidation` Consolidation | Speaking A–B (nhớ lại thẻ đề Speaking 2, câu hỏi tiếp theo dễ hay khó), **Track 67 đọc lại bằng bốn giọng học viên** (Emma làm giám khảo), Speaking D nghe lại điền bảy cụm từ (Track 68 = Track 67), câu trả lời mẫu của Tom (Barcelona) và Mai (Huế), đến lượt bạn, Vocabulary A (từ chỉ nơi chốn) và B (tạo từ: history → historic), sửa sáu lỗi | figure, blanks, qa, practice, bullets | Suy ra; Tapescript Track 67 |
+| 51 | `U06-exam-listening-1` Exam practice: Listening, câu 1–12 | **Track 69 đọc lại bằng ba giọng** (người môi giới nhà đất, hai vợ chồng), câu 1–5 điền ghi chú (tên đánh vần, giờ, số nhà), câu 6–8 chọn nhà trên bản đồ (khung đỏ theo ngôi nhà, nhãn ở cảnh đáp án), câu 9–12 tên phòng trên bản vẽ ngôi nhà (khung đỏ theo phòng) | figure, blanks, match | Suy ra theo Tapescript |
+| 51 | `U06-exam-listening-2` Exam practice: Listening, câu 13–20 | Đọc trước tám câu a / b / c (bốn hình, mỗi hình hai câu), **Track 70 đọc lại bằng giọng giảng viên** (`bf_isabella`) theo bốn đoạn, đáp án hiện sau kèm câu trong bài giảng, Exam tip: đáp án là cách nói khác (paraphrase) | figure, blanks, bullets | Suy ra theo Tapescript |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
 `U04-consolidation` và Jerry `am_liam` trong `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`, `U04-writing-2`,
 `U04-consolidation`, giảng viên `bf_isabella` trong `U05-exam-listening`), tốc độ 0,9. Đợt 24 cài lại Kokoro trên máy mới từ npm (`kokoro-q8-shards@1.0.0`, sha256 khớp
 bản Hugging Face; `kokoro-onnx` 0.6.1), giọng và tốc độ như cũ.
-Unit 6 (đợt 51): Mai có trong mọi video; bốn người nói của Track 59 trong `U06-speaking-1` là Ubaid `am_liam`, Gulay
-`af_sarah`, Cinzia `bf_emma`, Mohammed `bm_george`.
+Unit 6 (đợt 51): Mai có trong mọi video trừ hai video Exam practice; bốn người nói của Track 59 trong `U06-speaking-1` là
+Ubaid `am_liam`, Gulay `af_sarah`, Cinzia `bf_emma`, Mohammed `bm_george`; bốn học viên của Track 67 (`U06-consolidation`)
+dùng lại bốn giọng đó (Student 1 `af_sarah`, 2 `am_liam`, 3 `bf_emma`, 4 `bm_george`); Track 69: người môi giới `bm_george`,
+người chồng `am_liam`, người vợ `af_sarah` (nhãn Man / Woman như Tapescript, để lời dẫn không lộ đáp án câu 1); Track 70:
+giảng viên `bf_isabella` như Unit 5.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -474,6 +483,7 @@ dùng cho bài nói mẫu trong thi thử.
 | Bedouin, dhow, oases, Juman, Ghurair | `Bed-oo-in`, `dow`, `oh-ay-seez`, `Joo-mahn`, `Ghoo-rair` | Bài đọc Dubai (đợt 51) |
 | produce (danh từ: "local people and produce"), 100 sq km | `prod-yoos`, `a hundred square kilometres` | Từ đồng tự; đơn vị viết tắt |
 | H, I (chữ cái trên bản đồ: "H is the restaurant", "On the other side of the road means I") | `aitch`, `eye` | Chữ cái đứng một mình, nhất là I — Kokoro đọc như đại từ |
+| Havelock Road, St Anne's School, C-L-A-R-K-E (đánh vần), with an E | `Havlock`, `Saint Anne's`, `See. Ell. Eigh. Ar. Kay. Ee.`, `with an ee` | Track 69 (đợt 51): Kokoro đọc Havelock /heɪvlɑːk/; chữ cái đánh vần tách bằng dấu chấm để đọc rời từng chữ |
 
 Những lỗi đã gặp và cách tránh:
 
@@ -629,8 +639,8 @@ Người học: "tiếp tục video cho ielts 5 book unit tiếp theo, xong rồ
 | Listening (`U06-listening`) | 76–77 | `U06-listening-1` (Listening 1–2, Track 61–65), `U06-listening-2` (Listening 3, Track 66; Key vocabulary) | Answer key Listening 3A; Listening 1–2 theo Tapescript và bản đồ | đã lên `main` |
 | Reading (`U06-reading`) | 78–80 | `U06-reading-1` (Reading 1–2: Barcelona, Venice), `U06-reading-2` (Reading 3: Dubai) | Answer key Reading 3C (câu 1–11); Reading 1–2 suy ra từ bài | đã lên `main` |
 | Writing (`U06-writing`) | 81–82 | `U06-writing-1` (Writing 1), `U06-writing-2` (Writing 2: bố cục bài luận) | Answer key không có — suy ra; 2A, 2C theo bài luận 2B | đã lên `main` |
-| Consolidation (`U06-consolidation`) | 83 | `U06-consolidation` | Track 67–68 không có file → đọc lại; suy ra | đang làm |
-| Exam practice (`U06-exam-practice`) | 84–85 | `U06-exam-listening-1` (câu 1–12, Track 69), `U06-exam-listening-2` (câu 13–20, Track 70) | Track 69–70 không có file → đọc lại; suy ra theo Tapescript | đang làm |
+| Consolidation (`U06-consolidation`) | 83 | `U06-consolidation` | Track 67–68 không có file → đọc lại; suy ra | đã lên `main` |
+| Exam practice (`U06-exam-practice`) | 84–85 | `U06-exam-listening-1` (câu 1–12, Track 69), `U06-exam-listening-2` (câu 13–20, Track 70) | Track 69–70 không có file → đọc lại; suy ra theo Tapescript | đã lên `main` |
 
 Cách đã làm ở đợt 51:
 - **Bài nghe có file** (U06-L1A = Track 61, ba đoạn trích 4:13; L1B, L1C, L1D, L2A = Track 62–65 chỉ là lời dẫn "[Play track
@@ -654,6 +664,13 @@ Cách đã làm ở đợt 51:
   đoạn với câu chủ đề đã điền.
 - **Answer key in sai một chữ**: câu 11 Reading 3C in "low custom duties", bài đọc viết "Low customs duties" — video dùng chữ
   trong bài và nói rõ (chép đúng chữ trong bài).
+- **Consolidation và Exam practice không có trong Answer key**: đáp án suy ra theo Tapescript (tr. 290–292), ghi ở đầu kịch
+  bản. Ba dòng Tapescript của Track 69 và hai dòng của Track 70 OCR bỏ sót — chép lại từ ảnh trang trước khi viết lời đọc.
+- **Bài nghe có chỗ không khớp, video giữ nguyên lời và nói rõ**: Track 67 học viên nói thủ đô Thổ Nhĩ Kỳ là Istanbul (là
+  Ankara); Track 69 có câu "the kitchen is to the right of the back of the house" không khớp bản vẽ — đáp án câu 12 dựa vào
+  manh mối rõ ("out of the dining room and to the left").
+- **Bài thi Nghe hai phần**: câu 1–12 (Track 69) và 13–20 (Track 70) mỗi phần một video; bản đồ và bản vẽ ngôi nhà cắt riêng
+  khỏi câu hỏi cho chữ đủ to, câu 9–12 dùng cảnh `blanks` có `image` với khung theo phòng (`items: &rooms` / `*rooms`).
 - **Hồ sơ nhân vật**: chi tiết mới ở mục 9.4 (Emma thăm Jack ở London, Mai ở Huế, Tom muốn về Đà Lạt).
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
@@ -753,10 +770,12 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 Đợt 51 (video sách Unit 6) thêm:
 - Tom sống ở TP. Hồ Chí Minh khoảng hai năm, thích vì lúc nào cũng có việc để làm (quán cà phê, chợ, cửa hàng); một ngày muốn
   về lại Đà Lạt vì yên tĩnh, không khí trong lành (`U06-speaking-1`); bài nói Phần 2 về Đà Lạt — về quê dịp Tết và mùa hè
-  (`U06-speaking-2`); chưa từng đến Barcelona, London, Venice (`U06-reading-1`).
+  (`U06-speaking-2`); chưa từng đến Barcelona, London, Venice (`U06-reading-1`); thấy đi lại bằng phương tiện công cộng ở
+  TP. Hồ Chí Minh rất mệt, nhất là trời mưa, muốn ở lại thành phố sau khi tốt nghiệp vì nhiều việc, lương cao hơn
+  (`U06-writing-1`); thành phố muốn đến nhất là Barcelona vì hồi bé mơ làm kiến trúc sư (`U06-consolidation`).
 - Emma: hè năm ngoái sang London thăm anh trai Jack một tuần; thấy London quá đông, quá nhiều xe và rất đắt (`U06-speaking-2`).
 - Mai (người học Việt Nam, giáo viên tiếng Anh ở Huế — file 08 mục 6.2): sống ở Huế cả đời; mùa thu mưa nhiều, sông có khi
-  ngập; yêu những công trình cổ (`U06-speaking-1`).
+  ngập; yêu những công trình cổ (`U06-speaking-1`); thích nơi yên tĩnh hơn thành phố lớn (`U06-consolidation`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

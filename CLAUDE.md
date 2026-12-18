@@ -47,7 +47,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - IELTS Target 5.0: 4 video luyện nói thêm mỗi unit (Unit 1–3 đã có) theo khuôn, hồ sơ nhân vật Tom / Emma và danh sách
   chủ đề ở file 06 mục 9. Cảnh "Đến lượt bạn" (`practice`) không dùng `wait`: người học tự tạm dừng video. Từ Unit 5 (đợt
   35), video sách IELTS cũng theo khuôn đáp án hiện sau của Giai đoạn 0 (làm trước, rồi hiện tất cả đáp án và đọc lại;
-  test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; Unit 6 (đợt 51, đưa lên `main` từng phần) ở mục 3c, 8.2.
+  test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; Unit 6 (đợt 51, 11 video) ở mục 3c, 8.2.
   `U03-speaking-1` làm lại theo khuôn này ở đợt 47 (người học: khung cụm từ bài 1B không hiện trong video): khung trong
   sách mà bài tập dùng (cụm từ, gợi ý) phải hiện trên hình — file 06 mục 3.
 - Lời luôn hiện (đợt 48, người học: "ko được ẩn transcript … kể cả audio nói cũng phải show transcript", "chỉ tạo lại video

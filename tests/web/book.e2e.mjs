@@ -216,17 +216,18 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 6 (đợt 51, đang làm: Speaking & Vocabulary, Listening, Reading, Writing), từ 5 phút; nút Writing 2 mở phiên Writing", async () => {
+  await step("Unit 6 có 11 video đủ sáu phần (đợt 51: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút Exam practice: Listening mở phiên Consolidation & Exam practice", async () => {
     const u6 = page.locator("#p-book .bk-unit", { hasText: "Unit 6 · Place" });
-    assert.equal(await u6.locator(".bk-vids button").count(), 8);
-    assert.deepEqual(await u6.locator(".bk-vgroup-t").allTextContents(), ["Speaking & Vocabulary", "Listening", "Reading", "Writing"]);
+    assert.equal(await u6.locator(".bk-vids button").count(), 11);
+    assert.deepEqual(await u6.locator(".bk-vgroup-t").allTextContents(),
+      ["Speaking & Vocabulary", "Listening", "Reading", "Writing", "Consolidation", "Exam practice"]);
     const labels = await u6.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 6 từ 5 phút: " + labels);
-    await u6.locator(".bk-vids button", { hasText: "Writing 2" }).click();
+    await u6.locator(".bk-vids button", { hasText: "Exam practice: Listening — a lecture" }).click();
     await page.waitForSelector("#p-book .bk-video");
-    assert.match(await page.textContent("#p-book .reader-title"), /Unit 6 · Writing/);
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 6 · Consolidation & Exam practice/);
     const srcs = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
-    assert.deepEqual(srcs, ["U06-writing-1.mp4", "U06-writing-2.mp4"]);
+    assert.deepEqual(srcs, ["U06-consolidation.mp4", "U06-exam-listening-1.mp4", "U06-exam-listening-2.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });

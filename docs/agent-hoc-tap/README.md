@@ -200,11 +200,12 @@ Answer key to review units, có hình trong sách (ô chữ, lưới chữ, tran
 Tom ↔ Emma hỏi đáp và "Đến lượt bạn"; mỗi phiên một video 7–15 phút (Language sáu trang: hai video), không có khoảng lặng
 từ 3 giây — đủ 11 phiên, 12 video — file 09 mục 5.11.
 
-**Đợt 51 (18/12/2026):** IELTS Target 5.0 **Unit 6 · Place** (người học: "tiếp tục video cho ielts 5 book unit tiếp theo, xong
-rồi push main luôn"), đưa lên `main` từng phần, theo khuôn Unit 5: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện
-(phụ đề Track 61–66), không có khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (9:36; 9:49), Listening (11:42; 13:03),
-Reading (10:35; 7:24), Writing (5:36; 7:24).
-Công cụ: `check` báo câu bị cắt "…" ở khung lời dưới video; slide mở đầu nhiều người nói không cắt tên — file 06 mục 3c, 7, 8.2.
+**Đợt 51 (18/12/2026):** IELTS Target 5.0 **Unit 6 · Place** (người học: "tiếp tục video cho ielts 5 book unit tiếp theo,
+xong rồi push main luôn"): 11 video, đưa lên `main` từng phần, theo khuôn Unit 5: hình trong sách ở mọi video, đáp án hiện
+sau, lời luôn hiện (phụ đề Track 61–66), không có khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (9:36; 9:49),
+Listening (11:42; 13:03), Reading (10:35; 7:24), Writing (5:36; 7:24), Consolidation (9:35), Exam practice: Listening (9:52;
+7:58). Công cụ: `check` báo câu bị cắt "…" ở khung lời dưới video; slide mở đầu nhiều người nói không cắt tên — file 06 mục
+3c, 7, 8.2.
 
 ## Tóm tắt trong năm dòng
 

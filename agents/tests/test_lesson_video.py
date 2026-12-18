@@ -550,7 +550,7 @@ def test_ielts_unit6_videos_book_pictures_and_answers_after():
     built = {x["id"]: x for x in json.loads((REAL / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
     paths = sorted((REAL / "lessons").glob("U06-*.yaml"))
     stems = [p.stem for p in paths]
-    assert stems and set(stems) <= set(U06_VIDEOS)   # đợt 51 đẩy lên main theo từng phần; đủ 11 video thì so cả danh sách
+    assert stems == U06_VIDEOS
     tracks = set()
     for path in paths:
         lesson = sc.load(path)
@@ -566,7 +566,7 @@ def test_ielts_unit6_videos_book_pictures_and_answers_after():
                 for t in [ln.text] if ln.speaker else [t for _, t in ln.sub]:
                     assert not caption_cut(t, ln.vi), (lesson.id, t[:50])
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
-    assert tracks <= {"U06-L1A", "U06-L1B", "U06-L1C", "U06-L1D", "U06-L2A", "U06-L3A"}
+    assert tracks == {"U06-L1A", "U06-L1B", "U06-L1C", "U06-L1D", "U06-L2A", "U06-L3A"}
 
 
 @pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
