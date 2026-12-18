@@ -282,7 +282,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 25:* thêm 4 video luyện nói Unit 3 (P2-56). IELTS Target 5.0 có 48 video: 36 video theo trang sách và 12 video luyện nói thêm (Unit 1–3).
   - *Đợt 31:* xong **toàn bộ Unit 4** — 11 video có hình trong sách (P2-65). IELTS Target 5.0 có 59 video.
   - *Đợt 35:* xong **toàn bộ Unit 5** — 11 video (1:16:34), có hình trong sách, đáp án hiện sau (P2-69). IELTS Target 5.0 có 70 video: 58 video theo trang sách và 12 video luyện nói thêm (Unit 1–3). Còn: Unit 6 trở đi (kế hoạch ở file 06 mục 8.2), 4 video luyện nói thêm mỗi unit từ Unit 4 (P2-57).
-  - *Đợt 51:* Unit 6 · Place, đưa lên `main` từng phần (P2-86): đã có Speaking & Vocabulary và Listening (4 video); còn Reading, Writing, Consolidation, Exam practice (7 video).
+  - *Đợt 51:* Unit 6 · Place, đưa lên `main` từng phần (P2-86): đã có Speaking & Vocabulary, Listening, Reading, Writing (8 video); còn Consolidation, Exam practice (3 video).
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -612,11 +612,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Test: `box` nhiều đoạn (khung đỏ ở mọi đoạn, khung sai bị từ chối); video Review — id và phiên, 7–15 phút, không `wait` / `echo`, ffmpeg không thấy khoảng lặng từ 3 giây, có `qa` / `practice` / tổng kết, ít nhất hai cảnh có hình, chương "Unit n" khớp phụ đề "Units a–b · pages x–y" và trang của phiên, các video của một phiên đủ mọi unit của module; e2e — nút video trên thẻ Review.
 
 - [ ] **P2-86** **IELTS Target 5.0 Unit 6 · Place: 11 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 51), theo yêu cầu người học: "tiếp tục video cho ielts 5 book unit tiếp theo, xong rồi push main luôn". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3c, 4, 8.2.
-  - Đã lên `main`: `U06-speaking-1` (9:36), `U06-speaking-2` (9:49), `U06-listening-1` (11:42), `U06-listening-2` (13:02) — mọi bài tập trên sách in tr. 74–77, không có khoảng lặng từ 3 giây.
+  - Đã lên `main`: `U06-speaking-1` (9:36), `U06-speaking-2` (9:49), `U06-listening-1` (11:42), `U06-listening-2` (13:03); `U06-reading-1` (10:35), `U06-reading-2` (7:24), `U06-writing-1` (5:36), `U06-writing-2` (7:24) — mọi bài tập trên sách in tr. 74–82, không có khoảng lặng từ 3 giây.
   - Phát Track 61 theo ba đoạn và Track 66 hai phần, phụ đề từng câu (`work/subs.json`: U06-L1A, L1B, L1C, L1D, L2A, L3A); Track 59–60 không có file: các giọng đọc lại (Track 59 bốn người nói).
   - Công cụ: `check` báo câu dài bị cắt "…" ở khung lời dưới video (`slides.caption_cut`); slide mở đầu từ 5 người nói dùng thẻ dọc gọn.
-  - Test: video Unit 6 (có hình với `box`, không `wait` / `echo`, khoảng lặng dưới 3 giây, từ 5 phút, đáp án hiện sau, mọi dòng `track` có `sub`, không câu nào bị cắt); slide mở đầu bảy người nói; e2e — thẻ Unit 6 và nút Listening 3.
-  - Còn 7 video: Reading (hai video), Writing (hai video), Consolidation, Exam practice Listening (hai video: Track 69, Track 70).
+  - Test: video Unit 6 (có hình với `box`, không `wait` / `echo`, khoảng lặng dưới 3 giây, từ 5 phút, đáp án hiện sau, mọi dòng `track` có `sub`, không câu nào bị cắt); slide mở đầu bảy người nói; e2e — thẻ Unit 6 và nút Writing 2.
+  - Còn 3 video: Consolidation, Exam practice Listening (hai video: Track 69, Track 70).
 
 ### Cổng G2
 

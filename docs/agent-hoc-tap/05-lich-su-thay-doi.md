@@ -8,8 +8,8 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 ## Đợt 51 — 18/12/2026: IELTS Target 5.0 Unit 6 · Place — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 50 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &
-Vocabulary, Listening — commit này). Checklist P2-86 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md)
-mục 3c, 4, 8.2.
+Vocabulary, Listening; Reading, Writing — commit này). Checklist P2-86 (và P2-33); chi tiết ở
+[06-video-bai-giang.md](06-video-bai-giang.md) mục 3c, 4, 8.2.
 
 ### Yêu cầu
 
@@ -28,8 +28,18 @@ lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hìn
 - **`U06-listening-1`** (tr. 76, 11:42): Track 61 phát theo ba đoạn (mỗi đoạn một lần cho bài A và bài B / C / D), phụ đề từng
   câu; bản đồ miền nam nước Anh cắt riêng cho chữ cái đủ to, dải chữ Tunbridge Wells, Ronda; đường đi của Leo (khung đỏ từng
   chặng); Exam tip và Tapescript tr. 289 (chỗ người nói nhắc lại).
-- **`U06-listening-2`** (tr. 77, 13:02): Track 66 chia hai phần (lời dẫn câu 5–10 ở cuối file phát trước phần hai), câu 1–4
+- **`U06-listening-2`** (tr. 77, 13:03): Track 66 chia hai phần (lời dẫn câu 5–10 ở cuối file phát trước phần hai), câu 1–4
   đúng / sai kèm câu nghe được, bản đồ khu khách sạn, đi lại theo lời chỉ đường, tự đánh giá, giới từ chỉ vị trí, Watch out.
+- **`U06-reading-1`** (tr. 78–79, 10:35): đề 1A–D, bài Barcelona (Mai đọc, khung đỏ từng đoạn), 1E–G chức năng của đoạn
+  văn, bài Venice cắt theo cột, 2A điền câu chủ đề cho năm đoạn, 2B và Exam tip. Answer key không có Reading 1–2: đáp án suy
+  ra từ bài, ghi ở đầu kịch bản.
+- **`U06-reading-2`** (tr. 79–80, 7:24): Exam tip, 3A chỉ đọc câu chủ đề, 3B đoán đoạn, bài Dubai, câu 1–5 tìm đoạn, câu
+  6–11 điền tối đa ba từ (đáp án theo Answer key Reading 3C, kèm câu bằng chứng), tự đánh giá 3D–E. Answer key in "low
+  custom duties" mà bài viết "Low customs duties" — video dùng chữ trong bài.
+- **`U06-writing-1`** (tr. 81, 5:36): hai ảnh 1A, tám lời bình 1B–C (thành phố / nông thôn, tích cực / tiêu cực), 1D, đề
+  bài viết 1E, đến lượt bạn.
+- **`U06-writing-2`** (tr. 82, 7:24): sáu ý 2A, bài luận của học viên 2B (Tom đọc, hai dải), sáu câu chủ đề 2C, Exam
+  tip câu chủ đề và câu bổ trợ, 2D, đến lượt bạn lập dàn ý. Answer key không có Writing 1–2: đáp án suy ra từ bài luận.
 - **Phụ đề audio** (đợt 48): chép lời U06-L1A, L3A bằng `transcribe` (`work/transcripts/`), soát từng câu với Tapescript vào
   `work/subs.json` (U06-L1A, L1B, L1C, L1D, L2A, L3A), ghi `sub` bằng `subs --write`.
 - **Khung lời dưới video cắt "…"**: xem khung hình bản dựng thấy ba câu dài ở hai video Speaking bị cắt mà không báo. Thêm
@@ -45,10 +55,11 @@ lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hìn
 |---|---|
 | `agents/lesson_video/slides.py` | Slide mở đầu từ 5 người nói: thẻ dọc gọn; `CAPTION_W`, `caption_cut` |
 | `agents/lesson_video/cli.py` | `check` báo câu bị cắt "…" ở khung lời |
-| `books/ielts_target_5_0/lessons/U06-speaking-1.yaml`, `U06-speaking-2.yaml`, `U06-listening-1.yaml`, `U06-listening-2.yaml` (+ `.mp4`), `lessons.json` | Bốn video Unit 6 |
+| `books/ielts_target_5_0/lessons/U06-speaking-1.yaml`, `U06-speaking-2.yaml`, `U06-listening-1.yaml`, `U06-listening-2.yaml` (+ `.mp4`), `lessons.json` | Bốn video Unit 6 (Speaking & Vocabulary, Listening) |
+| `books/ielts_target_5_0/lessons/U06-reading-1.yaml`, `U06-reading-2.yaml`, `U06-writing-1.yaml`, `U06-writing-2.yaml` (+ `.mp4`) | Bốn video Unit 6 (Reading, Writing) |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U06-L1A…L3A.json`, `.txt` | Phụ đề Track 61–66 |
 | `agents/tests/test_lesson_video.py` | Test slide bảy người nói; test video Unit 6 |
-| `tests/web/book.e2e.mjs` | Thẻ Unit 6: bốn nút video, hai nhóm, từ 5 phút; nút Listening 3 mở phiên Listening |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 6: tám nút video, bốn nhóm, từ 5 phút; nút Writing 2 mở phiên Writing |
 | `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3c mới, mục 4, mục 7 (bảng `say`, hai lỗi mới), mục 8.2 (cách đã làm), mục 9.4 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-86; đợt 51 ở P2-33 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 51 |
@@ -61,14 +72,14 @@ lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hìn
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 170 passed, 5 skipped (thêm 2 test: slide mở đầu bảy người nói; video Unit 6 — khung đỏ, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt "…", lặng dưới 3 giây, từ 5 phút; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 6: bốn nút video, nút Listening 3 mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không còn ⚠ |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 6: tám nút video, nút Writing 2 mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (8 kịch bản) | Hợp lệ, không còn ⚠ |
 | `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
 | Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng chỗ, chữ đủ to, không câu nào bị cắt |
 
 ### Còn treo
 
-- Unit 6 còn 7 video: Reading (hai), Writing (hai), Consolidation, Exam practice Listening (hai) — đang làm.
+- Unit 6 còn 3 video: Consolidation, Exam practice Listening (hai: Track 69, Track 70) — đang làm.
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) và câu bị cắt "…" (file 06 mục 7) — người học không muốn sửa video cũ.
 
 ---
