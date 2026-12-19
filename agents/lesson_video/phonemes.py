@@ -21,6 +21,9 @@ KNOWN = [
     (re.compile(r"\breads?\b", re.I), "ɹˈɛd", "read (hiện tại) đọc /rɛd/ như quá khứ → say: reed"),
     (re.compile(r"\bcloses?\b", re.I), "klˈoʊs", "close (động từ: đóng cửa) đọc /kloʊs/ như tính từ → say: cloze, clozes"),
     (re.compile(r"\bChi Minh\b"), "kˈaɪ", "Ho Chi Minh: Chi đọc /kaɪ/ như chữ Hy Lạp → say: Ho Chee Min (đợt 33)"),
+    # Chữ cái A đứng riêng giữa câu (A G V, B A A, Exercise A, Airbus A380): đọc /ɐ/ như mạo từ a. Đầu câu thì là mạo từ thật.
+    (re.compile(r"(?<=[A-Za-z0-9,] )A\b(?![-'])"), "ɐ",
+     "chữ cái A đọc /ɐ/ như mạo từ → say: Eigh G V, B Eigh Eigh, Exercise eigh, Airbus Eigh three eighty (đợt 52)"),
     # Chữ Việt có dấu trong câu tiếng Anh (Tết, tầng mười): Kokoro đánh vần từng chữ cái, mọi lần ("" luôn khớp).
     # Chỉ các chữ riêng của tiếng Việt, để José, Léon, café không bị báo.
     (re.compile("[ăâđêôơưảãạẻẽẹỉĩịỏõọủũụỳỷỹỵấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữự]", re.I), "",

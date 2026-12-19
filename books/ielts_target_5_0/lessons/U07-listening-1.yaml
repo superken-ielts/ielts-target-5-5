@@ -1,0 +1,419 @@
+# Video bài giảng Unit 7 · Listening 1: completing a summary, Listening 2: making sure answers fit (sách in trang 88–89).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U07-listening-1.yaml
+# Cách viết: khuôn Unit 6 (đợt 51, file 06 mục 8.2): hình trong sách ở mọi bài, làm trước, nghe xong mới hiện tất cả đáp án
+# một lần rồi nghe lại từng câu để nhắc; lời luôn hiện — mọi dòng `track` có phụ đề `sub` theo work/subs.json (đợt 48);
+# khoảng lặng dưới 3 giây (lời dẫn và bài nói của Track 76 phát thành hai dòng vì giữa hai phần có 3 giây lặng).
+# Bài nghe có file: Track 76 (U07-L1C: lời dẫn 0–12,6 s, bài nói về car club 15,6–117,5 s) và Track 77 (U07-L1D — chỉ là lời
+# dẫn, sách ghi "[Play track 76 again]"). Mốc theo bản chép lời work/transcripts/U07-L1C.json.
+# Đáp án Listening 1D theo Answer key (sách in trang 269): 1 own car, 2 the weekend, 3 parking, 4 2,000 / 2,000 pounds, 5 the
+# same place. Bài 1C (trả lời ba câu hỏi bài B) theo Tapescript Track 76 (sách in trang 293): xe của car club, ai là hội viên
+# cũng dùng được 24 giờ; người ở thành phố tham gia car club; rẻ hơn nhiều so với nuôi xe riêng. Listening 2B suy ra từ bài
+# nói và bản tóm tắt: 1 a car of their own → your own car (đổi trật tự), 2 at + the weekend (không nói at once a week), 3 pay
+# for + danh từ → parking (on top = additional), 4 worth … less (bài nói: falls in value by £2,000) — chỗ khó, 5 end their
+# journey (động từ) → the end of their journey (danh từ).
+# Tom và Mai trả lời bài 1A theo hồ sơ file 06 mục 9.4 (Tom đi xe máy, Mai đi xe đạp, không ai có ô tô; Emma học lái xe ở
+# Anh năm 17 tuổi). Hình trong sách: bài A–D Listening 1 (khung từ 1A, ảnh xe car club 1B, bản tóm tắt 1D), Question-type
+# tip, Exam tip, bài A Listening 2 tr. 88; bài B và Exam tip tr. 89; Tapescript Track 76 tr. 293 (khung đỏ ở chỗ đổi từ).
+id: U07-listening-1
+activity: U07-listening
+title: "Unit 7 · Movement"
+subtitle: "Listening 1–2: completing a summary, making sure answers fit"
+title_vi: "Nghe bài nói về câu lạc bộ xe (car club), điền bản tóm tắt tối đa ba từ hoặc một số, và xem đáp án phải khớp ngữ pháp thế nào (Track 76–77)"
+tag: "UNIT 7 · MOVEMENT"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 7. In this lesson, we listen to a talk about car clubs, and we complete a summary of the talk."
+        say: "Welcome back to Unit seven. In this lesson, we listen to a talk about car clubs, and we complete a summary of the talk."
+        vi: "Bài này: nghe bài nói về câu lạc bộ xe (car club) và điền vào bản tóm tắt bài nói."
+      - tom: "A car club? Is that a club for people who love cars?"
+        vi: "Car club? Câu lạc bộ cho người mê xe à?"
+      - emma: "Not exactly. Let's find out. Remember: try each exercise first. The answers come at the end of the exercise."
+        vi: "Không hẳn. Ta nghe sẽ rõ. Nhớ: làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Listening 1A: chi phí nuôi xe"
+    heading: "Listening 1A · Talk with a partner. Answer the questions"
+    heading_vi: "Bài A tr. 88 — bạn có ô tô riêng không? Nuôi một chiếc ô tô tốn những gì?"
+    image: {pdf: course-book, page: 89, clip: [40, 158, 432, 274]}
+    items:
+      - {box: [58, 186, 330, 204]}
+      - {box: [80, 205, 222, 220]}
+      - {box: [80, 219, 420, 247]}
+      - {box: [78, 250, 398, 270]}
+      - {box: [83, 252, 131, 268]}
+      - {box: [146, 252, 189, 268]}
+      - {box: [205, 252, 272, 268]}
+      - {box: [288, 252, 324, 268]}
+      - {box: [340, 252, 394, 268]}
+    lines:
+      - emma: "Listening 1: completing a summary. Exercise A. Talk with a partner. Answer the questions."
+        say: "Listening one: completing a summary. Exercise eigh. Talk with a partner. Answer the questions."
+        focus: 0
+        vi: "Listening 1: điền bản tóm tắt. Bài A: nói với bạn học, trả lời hai câu hỏi."
+      - emma: "One. Do you drive your own car?"
+        focus: 1
+      - tom: "No, I don't have a car. I ride my motorbike everywhere."
+        focus: 1
+        vi: "Không, mình không có ô tô. Đi đâu mình cũng đi xe máy."
+      - mai: "Me neither. I ride my bicycle. And you, Emma?"
+        focus: 1
+        vi: "Mình cũng không. Mình đi xe đạp. Còn cô Emma?"
+      - emma: "I learned to drive in England, but I don't have a car here. Two. Add up how much it costs to keep a car on the road."
+        focus: 2
+        vi: "Cô học lái xe ở Anh, nhưng ở đây cô không có ô tô. Câu 2: cộng xem nuôi một chiếc ô tô tốn bao nhiêu."
+      - emma: "Check the meaning of these words and phrases."
+        focus: 3
+        vi: "Xem nghĩa các từ và cụm từ này."
+      - emma: "Insurance: you pay every year, and the insurance company pays if you have an accident."
+        focus: 4
+        vi: "insurance: bảo hiểm"
+      - emma: "Road tax: money you pay to the government, so you can drive your car on the road."
+        focus: 5
+        vi: "road tax: thuế đường bộ"
+      - emma: "An annual service: a garage checks your car once a year. Annual means every year."
+        focus: 6
+        vi: "annual service: bảo dưỡng xe hằng năm (annual = yearly)"
+      - emma: "Repairs: you pay a garage to fix your car when something is broken."
+        focus: 7
+        vi: "repairs: sửa chữa"
+      - emma: "And fall in value: every year, your car is worth less money."
+        focus: 8
+        vi: "fall in value: mất giá — mỗi năm xe đáng giá ít tiền hơn"
+      - tom: "So a car costs a lot of money, even when you don't drive it!"
+        focus: 3
+        vi: "Vậy ô tô tốn nhiều tiền, kể cả khi không lái!"
+
+  - kind: figure
+    chapter: "Listening 1B: đoán trước"
+    heading: "Listening 1B · Look at the picture and guess the answers"
+    heading_vi: "Bài B tr. 88 — xem ảnh và đoán câu trả lời với bạn học"
+    image: {pdf: course-book, page: 89, clip: [40, 278, 534, 390]}
+    items:
+      - {box: [58, 282, 348, 310]}
+      - {box: [80, 312, 230, 326]}
+      - {box: [80, 326, 180, 340]}
+      - {box: [80, 339, 292, 353]}
+      - {box: [381, 285, 530, 383]}
+    lines:
+      - emma: "Exercise B. Look at the picture and guess the answers to the questions with a partner."
+        focus: 0
+        vi: "Bài B: xem ảnh và đoán câu trả lời với bạn học."
+      - {emma: "One. What is special about the car?", focus: 1}
+      - {emma: "Two. Who uses the car?", focus: 2}
+      - {emma: "Three. Why do people choose to use a car like this?", focus: 3}
+      - emma: "Pause the video and make your guesses."
+        focus: 4
+        vi: "Tạm dừng video và đoán."
+        pause: 1.5
+      - tom: "It says car club on the door. So maybe the car belongs to a club, not to one person."
+        focus: 4
+        vi: "Trên cửa xe có chữ car club. Có lẽ xe thuộc về một câu lạc bộ, không phải của một người."
+      - mai: "Maybe the members share it. And maybe it's cheaper than buying your own car."
+        focus: 4
+        vi: "Có lẽ hội viên dùng chung. Và có lẽ rẻ hơn mua xe riêng."
+      - emma: "Good guesses. Now let's listen and check."
+        focus: 4
+        vi: "Đoán hay lắm. Giờ nghe để kiểm tra."
+
+  - kind: figure
+    chapter: "Listening 1C: nghe (Track 76)"
+    heading: "Listening 1C · Listen to the first part of a talk about belonging to a car club"
+    heading_vi: "Bài C tr. 88 — nghe phần đầu bài nói (Track 76), trả lời ba câu hỏi bài B"
+    image: {pdf: course-book, page: 89, clip: [40, 278, 534, 426]}
+    items:
+      - {box: [58, 360, 376, 389]}
+      - {box: [80, 312, 292, 353]}
+      - {box: [40, 394, 425, 423]}
+    lines:
+      - emma: "Exercise C. Listen to the first part of a talk about belonging to a car club. Answer the questions in Exercise B."
+        focus: 0
+        vi: "Bài C: nghe phần đầu bài nói về việc tham gia car club, trả lời ba câu hỏi bài B."
+      - {track: U07-L1C, start: 0.0, end: 12.9, note: "Track 76 · Listening 1C", focus: 0, sub: [
+          [0.48, "Unit 7, Listening 1C. Listen to the first part of a talk about belonging to a car club."],
+          [9.92, "Answer the questions in Exercise B."]]}
+      - {track: U07-L1C, start: 15.4, end: 117.6, note: "Track 76 · the talk", focus: 1, sub: [
+          [15.5, "More and more people in cities are joining car clubs."],
+          [20.14, "They are doing this because belonging to a car club, and using a car club car, is much more economical than running a car of their own."],
+          [31.25, "People in cities use public transport to get to work."],
+          [36.2, "They walk their children to school and they walk to the supermarket."],
+          [40.68, "They may only use their car once or twice a week – perhaps only at the weekend."],
+          [47.48, "Why pay so much to keep a car on the road when you so rarely use it?"],
+          [53.31, "If you add up the cost of keeping a car on the road, it is frightening."],
+          [58.67, "There is insurance and road tax, which goes up every year."],
+          [64.39, "Then, there is the cost of a yearly service – expensive, even if your car is new."],
+          [71.7, "If you drive an older car, of course, you will have to pay for repairs and new parts, too."],
+          [78.66, "For many people, there is the additional cost of parking."],
+          [83.22, "Finally, there is the fall in the value of your car –"],
+          [88.09, "the average car falls in value by £2,000 a year."],
+          [94.9, "People who belong to a car club don't need to worry about any of this."],
+          [100.1, "They can use a car club car twenty-four hours a day, seven days a week."],
+          [105.3, "They can pick up a car from close to their home and leave it in the same place when they end their journey."],
+          [112.22, "Anyone can belong to a car club and save thousands of pounds every year …"]]}
+      - emma: "Pause the video and answer the three questions."
+        focus: 1
+        vi: "Tạm dừng video và trả lời ba câu hỏi."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1C: đáp án"
+    heading: "Listening 1C · Answers to the questions in Exercise B"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — theo bài nói Track 76"
+    items:
+      - {n: 1, q: "What is special about the car? ___", answer: "it's a car club car: members share it"}
+      - {n: 2, q: "Who uses the car? ___", answer: "people in cities who join a car club"}
+      - {n: 3, q: "Why do people choose to use a car like this? ___", answer: "it's much more economical than their own car"}
+    lines:
+      - emma: "Here are all the answers. Let's listen to each part again."
+        reveal: ["1", "2", "3"]
+        vi: "Đây là toàn bộ đáp án. Ta nghe lại từng đoạn."
+      - {track: U07-L1C, start: 100.0, end: 105.2, note: "Track 76 · again", focus: 0, sub: [
+          [100.1, "They can use a car club car twenty-four hours a day, seven days a week."]]}
+      - tom: "One. It's a car club car, so it doesn't belong to one person. Members can use it twenty-four hours a day."
+        focus: 0
+        vi: "Xe của car club, không phải của một người; hội viên dùng được 24 giờ một ngày."
+      - {track: U07-L1C, start: 15.4, end: 20.0, note: "Track 76 · again", focus: 1, sub: [
+          [15.5, "More and more people in cities are joining car clubs."]]}
+      - mai: "Two. People in cities who join a car club. And anyone can join."
+        focus: 1
+      - {track: U07-L1C, start: 20.0, end: 29.6, note: "Track 76 · again", focus: 2, sub: [
+          [20.14, "They are doing this because belonging to a car club, and using a car club car, is much more economical than running a car of their own."]]}
+      - tom: "Three. It's much more economical than running a car of their own. So your guess was right, Mai!"
+        focus: 2
+        vi: "Rẻ hơn nhiều so với nuôi xe riêng. Mai đoán đúng rồi!"
+
+  - kind: figure
+    chapter: "Listening 1D: điền bản tóm tắt"
+    heading: "Question-type tip · Completing a summary"
+    heading_vi: "Question-type tip tr. 88 — từ điền câu, ghi chú tới điền bản tóm tắt"
+    image: {pdf: course-book, page: 89, clip: [40, 392, 440, 426]}
+    items:
+      - {box: [40, 394, 425, 423]}
+    lines:
+      - emma: "Question-type tip. You have practised completing sentences or notes as you listen. Sometimes you will complete a summary of a talk or part of a talk."
+        focus: 0
+        vi: "Bạn đã luyện điền câu, ghi chú khi nghe; có khi phải điền bản tóm tắt cả bài nói hay một phần."
+
+  - kind: figure
+    heading: "Listening 1D · Complete the summary of the talk"
+    heading_vi: "Bài D tr. 88 — mỗi chỗ trống TỐI ĐA BA TỪ hoặc MỘT SỐ"
+    image: {pdf: course-book, page: 89, clip: [40, 427, 446, 570]}
+    items:
+      - {box: [58, 430, 422, 457]}
+      - {box: [78, 460, 442, 568]}
+      - {box: [244, 474, 332, 488]}
+      - {box: [289, 487, 378, 501]}
+      - {box: [78, 515, 168, 529]}
+      - {box: [305, 515, 394, 529]}
+      - {box: [78, 554, 180, 569]}
+    lines:
+      - emma: "Exercise D. Listen again and complete the summary of the talk. Use no more than three words or a number in each space."
+        say: "Exercise D. Listen again and complete the summary of the talk. Yooz no more than three words or a number in each space."
+        focus: 0
+        vi: "Bài D: nghe lại và điền bản tóm tắt — mỗi chỗ trống tối đa ba từ hoặc một số."
+      - emma: "Read the summary first. Look at the words before and after each space. What kind of word do you need?"
+        focus: 1
+        vi: "Đọc bản tóm tắt trước. Nhìn từ đứng trước và sau mỗi chỗ trống: cần loại từ gì?"
+      - mai: "Space four is before the word less. The average car is worth something less. So maybe it's an amount of money."
+        focus: 5
+        vi: "Chỗ 4 đứng trước less: xe đáng giá … ít hơn — có lẽ là một số tiền."
+      - emma: "Good thinking. Now listen."
+        focus: 1
+      - {track: U07-L1D, start: 0.0, end: 13.5, note: "Track 77 · Listening 1D", focus: 0, sub: [
+          [0, "Unit 7, Listening 1D. Listen again and complete the summary of the talk below."],
+          [9.2, "Use no more than three words or a number in each space."]]}
+      - {track: U07-L1C, start: 15.4, end: 117.6, note: "Track 76 again", focus: 1, sub: [
+          [15.5, "More and more people in cities are joining car clubs."],
+          [20.14, "They are doing this because belonging to a car club, and using a car club car, is much more economical than running a car of their own."],
+          [31.25, "People in cities use public transport to get to work."],
+          [36.2, "They walk their children to school and they walk to the supermarket."],
+          [40.68, "They may only use their car once or twice a week – perhaps only at the weekend."],
+          [47.48, "Why pay so much to keep a car on the road when you so rarely use it?"],
+          [53.31, "If you add up the cost of keeping a car on the road, it is frightening."],
+          [58.67, "There is insurance and road tax, which goes up every year."],
+          [64.39, "Then, there is the cost of a yearly service – expensive, even if your car is new."],
+          [71.7, "If you drive an older car, of course, you will have to pay for repairs and new parts, too."],
+          [78.66, "For many people, there is the additional cost of parking."],
+          [83.22, "Finally, there is the fall in the value of your car –"],
+          [88.09, "the average car falls in value by £2,000 a year."],
+          [94.9, "People who belong to a car club don't need to worry about any of this."],
+          [100.1, "They can use a car club car twenty-four hours a day, seven days a week."],
+          [105.3, "They can pick up a car from close to their home and leave it in the same place when they end their journey."],
+          [112.22, "Anyone can belong to a car club and save thousands of pounds every year …"]]}
+      - emma: "Pause the video and complete the summary."
+        focus: 1
+        vi: "Tạm dừng video và điền bản tóm tắt."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1D: đáp án"
+    heading: "Listening 1D · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — Answer key tr. 269"
+    items:
+      - {n: 1, q: "Using a club car costs much less each year than running your ___.", answer: "own car"}
+      - {n: 2, q: "… you may only use it at ___.", answer: "the weekend"}
+      - {n: 3, q: "… many people have to pay for ___ on top.", answer: "parking"}
+      - {n: 4, q: "The average car is worth ___ less at the end of each year.", answer: "£2,000", tip: "cũng đúng: 2,000 pounds"}
+      - {n: 5, q: "… at the end of their journey, leave it in ___.", answer: "the same place"}
+    lines:
+      - emma: "Here are all the answers. Let's listen to each part again."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án. Ta nghe lại từng đoạn."
+      - {track: U07-L1C, start: 20.0, end: 29.6, note: "Track 76 · again", focus: 0, sub: [
+          [20.14, "They are doing this because belonging to a car club, and using a car club car, is much more economical than running a car of their own."]]}
+      - {tom: "One: own car. Running your own car.", focus: 0}
+      - {track: U07-L1C, start: 40.6, end: 47.4, note: "Track 76 · again", focus: 1, sub: [
+          [40.68, "They may only use their car once or twice a week – perhaps only at the weekend."]]}
+      - {mai: "Two: the weekend. They may only use it at the weekend.", focus: 1}
+      - {track: U07-L1C, start: 78.6, end: 83.1, note: "Track 76 · again", focus: 2, sub: [
+          [78.66, "For many people, there is the additional cost of parking."]]}
+      - {tom: "Three: parking. Many people have to pay for parking.", focus: 2}
+      - {track: U07-L1C, start: 83.2, end: 92.9, note: "Track 76 · again", focus: 3, sub: [
+          [83.22, "Finally, there is the fall in the value of your car –"],
+          [88.09, "the average car falls in value by £2,000 a year."]]}
+      - {mai: "Four: two thousand pounds. You can write it as a number, with the pound sign.", focus: 3, vi: "£2,000: viết bằng số, có ký hiệu bảng Anh (hoặc 2,000 pounds)."}
+      - {track: U07-L1C, start: 105.2, end: 111.5, note: "Track 76 · again", focus: 4, sub: [
+          [105.3, "They can pick up a car from close to their home and leave it in the same place when they end their journey."]]}
+      - {tom: "And five: the same place. You leave the car in the same place.", focus: 4}
+      - emma: "How many did you get? Now let's see why some spaces are difficult."
+        focus: 3
+        vi: "Bạn đúng mấy câu? Giờ ta xem vì sao có chỗ khó."
+
+  - kind: figure
+    chapter: "Exam tip, Listening 2A"
+    heading: "Exam tip · Make sure the words you write fit"
+    heading_vi: "Exam tip và Listening 2A tr. 88 — từ điền phải khớp nghĩa và ngữ pháp"
+    image: {pdf: course-book, page: 89, clip: [40, 570, 440, 680]}
+    items:
+      - {box: [40, 574, 436, 613]}
+      - {box: [58, 647, 400, 676]}
+    lines:
+      - emma: "Exam tip. As you know, you will not always hear the exact words and phrases that you see in the summary."
+        focus: 0
+        vi: "Bạn sẽ không luôn nghe đúng những từ in trong bản tóm tắt."
+      - emma: "You need to look at the words before and after the space, to make sure that the words you write fit logically and grammatically."
+        focus: 0
+        vi: "Nhìn từ trước và sau chỗ trống để từ bạn viết khớp về nghĩa và ngữ pháp."
+      - emma: "Listening 2: making sure answers fit. Exercise A. Look at the correct answers to Listening 1D, and read the tapescript on page 293."
+        say: "Listening two: making sure answers fit. Exercise eigh. Look at the correct answers to Listening one D, and read the tapescript on page two ninety-three."
+        focus: 1
+        vi: "Listening 2: đáp án phải khớp. Bài A: xem đáp án bài 1D và đọc Tapescript tr. 293."
+
+  - kind: figure
+    chapter: "Listening 2B: đổi gì?"
+    heading: "Listening 2B · Answer these questions about the changes"
+    heading_vi: "Bài B tr. 89 — bản tóm tắt đã đổi gì so với bài nói?"
+    image: {pdf: course-book, page: 90, clip: [40, 50, 440, 162]}
+    items:
+      - {box: [58, 55, 418, 71]}
+      - {box: [78, 75, 345, 90]}
+      - {box: [78, 88, 363, 102]}
+      - {box: [78, 102, 407, 116]}
+      - {box: [78, 116, 433, 143]}
+      - {box: [78, 144, 308, 158]}
+    lines:
+      - emma: "Exercise B. Now answer these questions about the changes that you needed to make."
+        focus: 0
+        vi: "Bài B: trả lời các câu hỏi về những chỗ bạn phải đổi."
+      - {emma: "One. The speaker uses the words you need, but what changes?", say: "One. The speaker yoozes the words you need, but what changes?", focus: 1}
+      - {emma: "Two. Why is the correct answer the weekend, and not once a week?", focus: 2}
+      - {emma: "Three. How does the preposition before the space help you predict the answer?", focus: 3}
+      - {emma: "Four. Which words are used in the summary that are not used in the talk? Was this a difficult space to fill?", focus: 4}
+      - {emma: "Five. How does the word end change in the summary?", focus: 5}
+      - emma: "Compare the summary with the talk. Pause the video and answer the questions."
+        focus: 0
+        vi: "So bản tóm tắt với bài nói. Tạm dừng video và trả lời."
+        pause: 1.5
+
+  - kind: figure
+    chapter: "Listening 2B: đáp án"
+    heading: "Listening 2B · Tapescript Track 76: spaces 1–2"
+    heading_vi: "Tapescript tr. 293 — chỗ 1 đổi trật tự từ; chỗ 2 at + the weekend"
+    image: {pdf: course-book, page: 294, clip: [58, 109.5, 292, 220]}
+    items:
+      - {box: [180, 146, 248, 159]}
+      - {box: [[240.5, 183.5, 272, 195], [87, 195, 255, 208]]}
+    lines:
+      - emma: "One. The speaker says: a car of their own. The summary says: running your own car. The words are the same, but the order changes."
+        focus: 0
+        vi: "a car of their own → your own car: cùng từ, đổi trật tự (và their → your)."
+      - emma: "Two. The speaker says: once or twice a week, perhaps only at the weekend. But the summary says: you may only use it at."
+        focus: 1
+        vi: "Bài nói có cả once a week và at the weekend; bản tóm tắt: you may only use it at …"
+      - tom: "And we can't say at once a week. But we can say at the weekend. So the answer is the weekend."
+        focus: 1
+        vi: "Không nói at once a week; at the weekend thì đúng — đáp án the weekend."
+      - emma: "Exactly. And that's question three. The preposition before the space tells you what comes next: at plus a time."
+        focus: 1
+        vi: "Câu 3: giới từ trước chỗ trống cho biết từ đi sau: at + thời gian."
+
+  - kind: figure
+    heading: "Listening 2B · Tapescript Track 76: spaces 3–5"
+    heading_vi: "Tapescript tr. 293 — pay for + danh từ; worth … less; end (động từ) → the end (danh từ)"
+    image: {pdf: course-book, page: 294, clip: [58, 268, 292, 390.5]}
+    items:
+      - {box: [95, 292, 206, 305]}
+      - {box: [[238, 304, 284.5, 317], [86, 316.5, 153, 329]]}
+      - {box: [139, 365, 198.5, 377]}
+      - {box: [[238, 365, 273, 377], [87, 377, 118, 388.5]]}
+    lines:
+      - emma: "Space three. The summary says: pay for something on top. After pay for, you need a noun: parking."
+        focus: 0
+        vi: "pay for + danh từ → parking. On top = additional (thêm vào)."
+      - mai: "And the speaker says additional cost, but the summary says on top. They mean the same."
+        focus: 0
+        vi: "additional = on top: thêm vào."
+      - emma: "Question four. The summary uses worth and less, and the speaker doesn't. The speaker says: the average car falls in value by two thousand pounds a year."
+        say: "Question four. The summary yoozes worth and less, and the speaker doesn't. The speaker says: the average car falls in value by two thousand pounds a year."
+        focus: 1
+        vi: "Bản tóm tắt dùng worth … less; bài nói: falls in value by £2,000 — từ khác hẳn."
+      - tom: "So that was a difficult space. You need to understand that falls in value means it's worth less."
+        focus: 1
+        vi: "Chỗ này khó: phải hiểu falls in value nghĩa là đáng giá ít hơn."
+      - emma: "Question five. The speaker says: when they end their journey. End is a verb."
+        focus: 3
+        vi: "Bài nói: end their journey — end là động từ."
+      - emma: "The summary says: at the end of their journey. Now end is a noun. And they leave it in the same place."
+        focus: 2
+        vi: "Bản tóm tắt: at the end of their journey — end là danh từ."
+
+  - kind: figure
+    chapter: "Exam tip: chính tả, ngữ pháp"
+    heading: "Exam tip · Spelling and grammar"
+    heading_vi: "Exam tip tr. 89 — điền chỗ trống kiểm tra cả chính tả và ngữ pháp"
+    image: {pdf: course-book, page: 90, clip: [40, 160, 440, 206]}
+    items:
+      - {box: [42, 164, 436, 203]}
+    lines:
+      - emma: "Exam tip. There are tasks which ask you to fill spaces in notes and summaries in both the Listening and Reading Modules of the exam."
+        focus: 0
+        vi: "Cả bài Nghe và bài Đọc đều có dạng điền chỗ trống trong ghi chú, bản tóm tắt."
+      - emma: "These tasks test your ability to listen and read, but also test your spelling and grammar."
+        focus: 0
+        vi: "Dạng bài này kiểm tra cả kỹ năng nghe, đọc lẫn chính tả và ngữ pháp."
+      - mai: "So I must spell the words correctly, too. Economical, journey, parking."
+        focus: 0
+        vi: "Vậy phải viết đúng chính tả nữa."
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "insurance · road tax · annual service · repairs · fall in value · parking", vi: "Chi phí nuôi một chiếc ô tô"}
+      - {en: "A car club car: members share it, 24 hours a day — much more economical.", vi: "Câu lạc bộ xe: dùng chung xe"}
+      - {en: "Look at the words before and after the space.", vi: "Exam tip: từ điền phải khớp nghĩa và ngữ pháp"}
+      - {en: "a car of their own → your own car · end (verb) → the end (noun)", vi: "Bản tóm tắt thường đổi từ, đổi trật tự"}
+    lines:
+      - {emma: "Let's review. The costs of a car: insurance, road tax, an annual service, repairs, parking, and the fall in value.", focus: 0}
+      - {emma: "A car club car is shared by the members, so it's much more economical.", focus: 1}
+      - {emma: "Before you listen, look at the words before and after each space.", focus: 2}
+      - {emma: "And remember: the summary often changes the words, or the word order.", focus: 3}
+      - {tom: "I still prefer my motorbike. It's cheap, and it's easy to park!", focus: 0}

@@ -5,6 +5,80 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 52 — 19/12/2026: IELTS Target 5.0 Unit 7 · Movement — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 51 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &
+Vocabulary, Listening, Reading — commit này). Checklist P2-87 (và P2-33); chi tiết ở
+[06-video-bai-giang.md](06-video-bai-giang.md) mục 3d, 4, 8.3.
+
+### Yêu cầu
+
+Người học: "tiếp tục xong rồi push luôn" (trả lời câu hỏi có làm tiếp video Unit 7 không) — Unit 7 · Movement (sách in
+tr. 86–97). Vẫn theo các yêu cầu cũ: xong tới đâu đưa lên `main` tới đó, không sửa video cũ, không khoảng lặng từ 3 giây, lời
+luôn hiện (cả khi phát audio của sách), hình trong sách ở mọi video, đáp án hiện sau.
+
+### Đã làm
+
+- **`U07-speaking-1`** (tr. 86–87, 8:27): khung cụm từ và bảy ảnh Vocabulary 1A (ride / drive / fly / travel by / take),
+  Speaking 1A nối cụm chỉ tần suất với lời giải thích, 1B (sách ghi có hơn một đáp án đúng — video nêu các đáp án hợp lý),
+  Grammar check vị trí trạng từ tần suất, Pronunciation check (Track 73 không có file: Emma đọc), Tom và Mai trả lời 1C–D, đến
+  lượt bạn.
+- **`U07-speaking-2`** (tr. 86–87, 14:01): bảy từ Vocabulary 2A với bảy ảnh, Speaking 2B và 3B (Track 74–75 không có file: năm
+  người nói A–E đọc lại Tapescript, hình tròn ghi chữ A–E), Watch out (enjoy + V-ing), Exam tip nêu ý kiến bằng câu đơn giản
+  (Tapescript Track 75 tr. 292 có khung đỏ), Tom và Mai trả lời mẫu 2C, 3D, đến lượt bạn.
+- **`U07-listening-1`** (tr. 88–89, 11:43): đề 1A–B, Track 76 phát có phụ đề (lời dẫn và bài nói về car club hai dòng `track`),
+  ba câu hỏi 1C, Question-type tip, điền tóm tắt 1D (Answer key), Exam tip, 2B: chữ điền phải hợp ngữ pháp (Tapescript tr. 293
+  có khung đỏ ở chỗ đổi từ).
+- **`U07-listening-2`** (tr. 89, 13:06): Track 78 (phần còn lại của bài nói), đoán từ loại 3B, nghe lại 3C theo hai đoạn, đáp
+  án theo Answer key — câu 3 key in "allowed to" mà đáp án đúng là "not allowed": video hiện trang key và nói rõ; 3D–E, Exam tip.
+- **`U07-reading-1`** (tr. 90–91, 8:35): bài báo AGV (Mai đọc, hai dải), sự thật hay ý kiến 1D, Question-type tip nối người –
+  ý kiến 1E, khung đỏ ở câu trả lời 1F. Answer key không có Reading 1: đáp án suy ra từ bài, ghi ở đầu kịch bản.
+- **`U07-reading-2`** (tr. 91–92, 12:42): 2A–B, đọc lướt câu chủ đề 2C, bài Heathrow (Mai đọc, hai dải có chú thích), câu 1–6
+  ai nói, 7–10 T / F / NG (Answer key Reading 2D) kèm câu bằng chứng, 2E–F, Key vocabulary (suy ra).
+- **Phụ đề audio** (đợt 48): chép lời U07-L1C, L1D, L3A, L3C bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
+  `work/subs.json`, ghi `sub` bằng `subs --write`.
+- **Chữ cái A đọc như mạo từ**: bản dựng đầu `U07-reading-1` đọc "A G V" thành /ɐ dʒiː viː/ → dừng, sửa `say` (`Eigh G V`,
+  `Airbus Eigh three eighty`), dựng lại; `U07-speaking-2` dựng lại vì "Speaker A". Thêm luật vào bảng KNOWN của `phonemes`
+  (chữ A đứng riêng giữa câu, phiên âm /ɐ/ → ⚠), soát lại cả 11 kịch bản Unit 7.
+- **`badge`** của người nói: chữ trong hình tròn (Speaker A–E đều là chữ S trước đó).
+- **Soát chéo hồ sơ nhân vật**: hai câu trong kịch bản chưa dựng trái với video đã dựng (Tom đi bộ tới lớp, đi xe buýt; Mai đi
+  xe buýt hằng ngày) — sửa trước khi dựng: Tom đi xe máy tới trường, Mai đạp xe đi dạy (file 06 mục 9.4).
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `agents/lesson_video/script.py`, `slides.py` | Người nói có `badge` (chữ trong hình tròn) |
+| `agents/lesson_video/phonemes.py` | Luật KNOWN: chữ cái A đứng riêng giữa câu đọc /ɐ/ |
+| `books/ielts_target_5_0/lessons/U07-speaking-1.yaml`, `U07-speaking-2.yaml`, `U07-listening-1.yaml`, `U07-listening-2.yaml`, `U07-reading-1.yaml`, `U07-reading-2.yaml` (+ `.mp4`), `lessons.json` | Sáu video Unit 7 (Speaking & Vocabulary, Listening, Reading) |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U07-L1C…L3C.json`, `.txt` | Phụ đề Track 76–79 |
+| `agents/tests/test_lesson_video.py` | Test `badge`; `phonemes` bắt chữ cái A; test video Unit 7 |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 7: 6 nút video, ba nhóm, từ 5 phút; nút Reading 2 mở phiên Reading |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3d mới, mục 4, mục 7 (bảng `say`, bốn lỗi mới), mục 8.3, mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-87; đợt 52 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md`, `agents/README.md` | Đợt 52 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 172 passed, 5 skipped (thêm 2 test: chữ trong hình tròn theo `badge`; video Unit 7 — khung đỏ, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt "…", không câu còn ⚠ ở `phonemes`, lặng dưới 3 giây, từ 5 phút, Kokoro, năm người nói `badge` A–E; test `phonemes` thêm hai câu chữ cái A; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 7: 6 nút video, nút Reading 2 mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (11 kịch bản) | Hợp lệ, không câu nào có ⚠ |
+| `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
+| Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng chỗ, chữ đủ to, không câu nào bị cắt |
+
+### Còn treo
+
+- Writing (2 video), Consolidation, Exam practice: Reading (2 video) của Unit 7 — đang dựng, đưa lên ở phần sau.
+- 4 video luyện nói thêm mỗi unit cho Unit 4–7 (file 06 mục 9, P2-57).
+- Video cũ còn khoảng lặng từ 3 giây (P2-71) và câu bị cắt "…" (file 06 mục 7) — người học không muốn sửa video cũ.
+
+---
+
 ## Đợt 51 — 18/12/2026: IELTS Target 5.0 Unit 6 · Place — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 50 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &
