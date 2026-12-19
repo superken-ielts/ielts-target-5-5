@@ -84,6 +84,7 @@ class Speaker(_M):
     role: str = ""
     voice: Union[str, dict[str, str]]   # một giọng, hoặc giọng theo bộ đọc: {kokoro: bf_emma, flite: slt}
     color: str = "#C8102E"
+    badge: str = Field("", max_length=2)  # chữ trong hình tròn; mặc định chữ cái đầu của tên (đợt 52: "Speaker A" → A)
     lang: Literal["en", "ja"] = "en"    # ja: đọc tiếng Nhật (giọng Kokoro jf_*, jm_*)
     speed: Optional[float] = Field(None, ge=0.5, le=2.0)  # tốc độ riêng của người nói (mặc định --speed của lệnh build)
 

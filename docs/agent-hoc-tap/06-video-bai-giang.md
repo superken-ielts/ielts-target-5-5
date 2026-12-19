@@ -1,9 +1,9 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–6, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–7, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24),
-Unit 3 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35) và Unit 6 (đợt 51, mục 8.2): phần
+Unit 3 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2) và Unit 7 (đợt 52, mục 8.3): phần
 nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm
-căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–6 chưa làm) làm tiếp theo
+căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–7 chưa làm) làm tiếp theo
 khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
@@ -47,7 +47,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07
 ```
 
 ---
@@ -266,6 +266,25 @@ theo khuôn đáp án hiện sau (phần đầu file, mục 8.2). Track 61 và 6
 5:21), bài đọc hai trang và Exam practice chỉ có phần Nghe (20 câu, chia hai video) — quy ước "đủ mọi bài tập, cần dài hơn
 thì dài hơn" (CLAUDE.md, đợt 33). Chưa có 4 video luyện nói thêm Unit 4–6 (mục 9, P2-57).
 
+## 3d. Unit 7 · Movement — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau phần 1 của đợt 52 (Writing, Consolidation, Exam practice đang dựng — mục 8.3):
+
+### U07 · Movement — 3/7 phần có video, 6 video, 1:08:34
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 86–87 | `U07-speaking-1` — Vocabulary 1: methods of transport, Speaking 1: how often you do something | 8:27 | 14 |
+| Speaking & Vocabulary | sách tr. 86–87 | `U07-speaking-2` — Vocabulary 2: ways of travelling, Speaking 2–3: answering questions, expressing opinions | 14:01 | 17 |
+| Listening | Listening tr. 88–89 | `U07-listening-1` — Listening 1–2: completing a summary, making sure answers fit | 11:43 | 12 |
+| Listening | Listening tr. 88–89 | `U07-listening-2` — Listening 3: practise completing a summary | 13:06 | 10 |
+| Reading | sách tr. 90–92 | `U07-reading-1` — Reading 1: recognizing facts and opinions | 8:35 | 10 |
+| Reading | sách tr. 90–92 | `U07-reading-2` — Reading 2: practise identifying facts and opinions | 12:42 | 13 |
+| Writing | sách tr. 93–94 | **chưa có video** | — | — |
+| Consolidation | sách tr. 95 | **chưa có video** | — | — |
+| Exam practice | sách tr. 96–97 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -356,6 +375,12 @@ thì dài hơn" (CLAUDE.md, đợt 33). Chưa có 4 video luyện nói thêm Uni
 | 51 | `U06-consolidation` Consolidation | Speaking A–B (nhớ lại thẻ đề Speaking 2, câu hỏi tiếp theo dễ hay khó), **Track 67 đọc lại bằng bốn giọng học viên** (Emma làm giám khảo), Speaking D nghe lại điền bảy cụm từ (Track 68 = Track 67), câu trả lời mẫu của Tom (Barcelona) và Mai (Huế), đến lượt bạn, Vocabulary A (từ chỉ nơi chốn) và B (tạo từ: history → historic), sửa sáu lỗi | figure, blanks, qa, practice, bullets | Suy ra; Tapescript Track 67 |
 | 51 | `U06-exam-listening-1` Exam practice: Listening, câu 1–12 | **Track 69 đọc lại bằng ba giọng** (người môi giới nhà đất, hai vợ chồng), câu 1–5 điền ghi chú (tên đánh vần, giờ, số nhà), câu 6–8 chọn nhà trên bản đồ (khung đỏ theo ngôi nhà, nhãn ở cảnh đáp án), câu 9–12 tên phòng trên bản vẽ ngôi nhà (khung đỏ theo phòng) | figure, blanks, match | Suy ra theo Tapescript |
 | 51 | `U06-exam-listening-2` Exam practice: Listening, câu 13–20 | Đọc trước tám câu a / b / c (bốn hình, mỗi hình hai câu), **Track 70 đọc lại bằng giọng giảng viên** (`bf_isabella`) theo bốn đoạn, đáp án hiện sau kèm câu trong bài giảng, Exam tip: đáp án là cách nói khác (paraphrase) | figure, blanks, bullets | Suy ra theo Tapescript |
+| 52 | `U07-speaking-1` Vocabulary 1, Speaking 1, Grammar check, Pronunciation check | Khung cụm từ và bảy ảnh 1A (khung đỏ theo ảnh), nối cụm chỉ tần suất 1A–1B (sách ghi có hơn một đáp án đúng — video nói rõ), vị trí trạng từ tần suất, **Track 73 đọc lại** (usually, occasionally), Tom và Mai kể đi lại bằng gì, bao lâu một lần, đến lượt bạn | figure, blanks, qa, bullets, practice | Suy ra |
+| 52 | `U07-speaking-2` Vocabulary 2, Speaking 2–3 | Bảy từ đi lại (journey, take off, economical …) với bảy ảnh, **Track 74–75 đọc lại bằng năm giọng A–E** (hình tròn ghi chữ A–E nhờ `badge`), nối người nói – câu hỏi, Watch out (enjoy + V-ing), trả lời Phần 1, Exam tip nêu ý kiến Phần 3 bằng câu đơn giản (Tapescript Track 75 có khung đỏ), Tom và Mai trả lời mẫu, đến lượt bạn | figure, blanks, errors, qa, bullets, practice | Suy ra theo Tapescript |
+| 52 | `U07-listening-1` Listening 1–2 | Đề 1A–B và ảnh xe car club, **phát Track 76 có phụ đề** (lời dẫn và bài nói hai dòng `track` để không có 3 giây lặng), ba câu hỏi 1C, Question-type tip, điền tóm tắt 1D, Exam tip: chữ điền phải hợp ngữ pháp, 2B đổi trật tự / từ loại (Tapescript tr. 293 có khung đỏ) | figure, blanks, bullets + `track` | Answer key Listening 1D; 1C, 2B theo Tapescript |
+| 52 | `U07-listening-2` Listening 3 | Ba câu hỏi về car club, **phát Track 78 có phụ đề**, đoán từ loại 10 chỗ trống, nghe lại theo hai đoạn khớp hai phần bản tóm tắt, đáp án hiện sau; Answer key in sai câu 3 ("allowed to" → not allowed) — video hiện trang key và nói rõ; Exam tip: luôn điền gì đó | figure, blanks, bullets + `track` | Answer key Listening 3C (sửa câu 3) |
+| 52 | `U07-reading-1` Reading 1 | Hỏi đáp đi tàu ở Việt Nam, đoán chuyện qua ảnh, **bài báo "AGV Is the Future of Trains"** (Mai đọc, hai dải, khung đỏ theo đoạn), sự thật hay ý kiến 1D (says / believes), Question-type tip nối người – ý kiến (FP, ACE, E, SAF), khung đỏ ở câu trả lời trong bài | figure, blanks, bullets | Suy ra từ bài |
+| 52 | `U07-reading-2` Reading 2, Key vocabulary | Heathrow, ba tiêu đề, đọc lướt câu chủ đề năm đoạn (chọn Heathrow to Grow), **bài "Heathrow to Grow"** (Mai đọc, hai dải có chú thích), câu 1–6 ai nói (TS, BAAE, STS, SAG), 7–10 T / F / NG, câu bằng chứng theo dải, 2E–F, sáu từ trong ngữ cảnh | figure, mcq, blanks, bullets | Answer key Reading 2D; 2C và Key vocabulary suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -367,6 +392,9 @@ Ubaid `am_liam`, Gulay `af_sarah`, Cinzia `bf_emma`, Mohammed `bm_george`; bốn
 dùng lại bốn giọng đó (Student 1 `af_sarah`, 2 `am_liam`, 3 `bf_emma`, 4 `bm_george`); Track 69: người môi giới `bm_george`,
 người chồng `am_liam`, người vợ `af_sarah` (nhãn Man / Woman như Tapescript, để lời dẫn không lộ đáp án câu 1); Track 70:
 giảng viên `bf_isabella` như Unit 5.
+Unit 7 (đợt 52): Mai có trong mọi video; Emma đọc lại Track 73 (`U07-speaking-1`); năm người nói của Track 74 và 75
+(`U07-speaking-2`) là A `af_sarah`, B `am_puck`, C `bm_george`, D `bf_emma`, E `am_fenrir`, hình tròn ghi chữ A–E (`badge`,
+mục 7).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -484,6 +512,10 @@ dùng cho bài nói mẫu trong thi thử.
 | produce (danh từ: "local people and produce"), 100 sq km | `prod-yoos`, `a hundred square kilometres` | Từ đồng tự; đơn vị viết tắt |
 | H, I (chữ cái trên bản đồ: "H is the restaurant", "On the other side of the road means I") | `aitch`, `eye` | Chữ cái đứng một mình, nhất là I — Kokoro đọc như đại từ |
 | Havelock Road, St Anne's School, C-L-A-R-K-E (đánh vần), with an E | `Havlock`, `Saint Anne's`, `See. Ell. Eigh. Ar. Kay. Ee.`, `with an ee` | Track 69 (đợt 51): Kokoro đọc Havelock /heɪvlɑːk/; chữ cái đánh vần tách bằng dấu chấm để đọc rời từng chữ |
+| A G V, B A A, S A G, Speaker A, Card A, Airbus A380, O-C-C-A-S-I-O-N-A-L-L-Y (đánh vần) | `Eigh G V`, `B Eigh Eigh`, `S Eigh G`, `Speaker eigh`, `Card eigh`, `Airbus Eigh three eighty`, `O, double C, Eigh, …` | Chữ cái A đứng riêng giữa câu đọc /ɐ/ như mạo từ — từ đợt 52 lệnh `phonemes` đánh ⚠ (mục dưới) |
+| 12.45 a.m. / p.m., NoTRAG (No Third Runway Action Group) | `twelve forty-five AM / PM`, `Nohtrag` | "A M" bị đọc /ɐ ɛm/; "No Trag" bị đọc /trædʒ/ (đợt 52) |
+| £10 billion, FK254, 100cc, page 269 | `ten billion pounds`, `F K two five four`, `a hundred C C`, `page two sixty-nine` | Tiền, mã chuyến bay, dung tích xe, số trang đọc theo kiểu nói (đợt 52) |
+| Da Lat, Phu Quoc, Hai Van, Alstom | `Dah Lot`, `Foo Kwok`, `High Van`, `Al-stom` | Tên riêng (đợt 52) |
 
 Những lỗi đã gặp và cách tránh:
 
@@ -522,6 +554,21 @@ Những lỗi đã gặp và cách tránh:
 - **Slide mở đầu nhiều người nói (đợt 51)**: từ 5 người nói, mỗi thẻ hẹp dưới 240 px và tên bị cắt ("En", "To") → thẻ dọc gọn
   (hình tròn ở trên, tên và vai ở dưới, căn giữa); từ 4 người nói trở xuống giữ như cũ. `U06-speaking-1` có bảy người nói (test
   `test_title_slide_fits_many_speakers`).
+- **Chữ cái A đọc như mạo từ (đợt 52)**: "A G V", "B A A", "Speaker A", "A M" — Kokoro đọc chữ A đứng riêng giữa câu thành
+  /ɐ/ (bảng trên đã ghi `eigh`, nhưng lệnh `phonemes` chưa bắt nên lọt vào bản dựng đầu `U07-reading-1`, phải dừng, sửa `say`,
+  dựng lại; `U07-speaking-2` dựng lại vì "Speaker A"). Nay bảng KNOWN của `phonemes` có luật: chữ A đứng riêng sau chữ, số hay
+  dấu phẩy và một khoảng trắng mà phiên âm có /ɐ/ thì ⚠; chữ A đầu câu là mạo từ thật, không đánh. Test Unit 7 soát mọi kịch
+  bản của unit không còn ⚠.
+- **Người nói chỉ khác nhau một chữ cái (đợt 52)**: năm người nói "Speaker A" … "Speaker E" của Track 74–75 đều có hình tròn
+  chữ S → người nói có trường `badge` (tối đa 2 ký tự) là chữ trong hình tròn; không khai thì vẫn là chữ cái đầu của tên
+  (test `test_speaker_badge_is_the_avatar_letter`).
+- **Khung đỏ theo câu đo bằng OCR (đợt 52)**: bài đọc, Tapescript và câu bằng chứng cần khung đúng từng cụm từ, có khi gãy
+  dòng. `phrasebox.py` trong scratchpad dựng vùng bằng `pymupdf`, OCR bằng tesseract lấy toạ độ từng từ, tìm cụm từ và in `box`
+  (cụm gãy dòng → khung nhiều đoạn, file 09 mục 5.11). Dòng chữ trên nền xám hay hồng tesseract hay bỏ sót: tìm các hàng có mực
+  mà chưa dòng OCR nào phủ, gom thành dải, cắt riêng từng dải OCR lại. Khung của lần OCR lại có thể lệch — vẽ thử trên trang
+  (`drawbox.py`) rồi xem trước khung hình trước khi dựng.
+- **Nhãn trên hình chữ dày (đợt 52)**: nhãn đỏ của mục `figure` nằm trên khung, che dòng chữ phía trên — bài báo, bài đọc dày
+  chữ không dán nhãn; đáp án để ở cảnh `blanks`, câu bằng chứng là dải riêng có khung đỏ theo câu.
 - **Mục lục sai thứ tự**: `lessons.json` xếp theo chữ cái (Consolidation trước Speaking) → app xếp nhóm theo thứ tự
   phần trong `book.json` (đợt 9).
 - **Hình trong sách chữ nhỏ (đợt 31)**: trang sách nhiều chữ thu vào khung 1160 × 386 px thì chữ chỉ còn 9–12 px → cắt
@@ -673,6 +720,40 @@ Cách đã làm ở đợt 51:
   khỏi câu hỏi cho chữ đủ to, câu 9–12 dùng cảnh `blanks` có `image` với khung theo phòng (`items: &rooms` / `*rooms`).
 - **Hồ sơ nhân vật**: chi tiết mới ở mục 9.4 (Emma thăm Jack ở London, Mai ở Huế, Tom muốn về Đà Lạt).
 
+### 8.3 Unit 7 · Movement (sách in tr. 86–97, trang PDF 87–98): cách đã làm (đợt 52)
+
+Người học: "tiếp tục xong rồi push luôn" (làm tiếp video Unit 7 sau Unit 6). 11 video theo khuôn Unit 6 (mục 8.2), đưa lên
+`main` từng phần (bảng độ phủ ở mục 3d, lịch sử ở mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U07-speaking-vocab`) | 86–87 | `U07-speaking-1` (Vocabulary 1, Speaking 1, Grammar check, Pronunciation check), `U07-speaking-2` (Vocabulary 2, Speaking 2–3) | Track 73–75 không có file → đọc lại; suy ra theo Tapescript | đã lên `main` |
+| Listening (`U07-listening`) | 88–89 | `U07-listening-1` (Listening 1–2, Track 76–77), `U07-listening-2` (Listening 3, Track 78–79) | Answer key Listening 1D, 3C (câu 3 in sai) | đã lên `main` |
+| Reading (`U07-reading`) | 90–92 | `U07-reading-1` (Reading 1: bài báo AGV), `U07-reading-2` (Reading 2: Heathrow; Key vocabulary) | Answer key Reading 2D; còn lại suy ra từ bài | đã lên `main` |
+| Writing (`U07-writing`) | 93–94 | `U07-writing-1` (Writing 1: thư phàn nàn, từ nối), `U07-writing-2` (Grammar check: which / who, so / such; Writing 2: nối câu) | Suy ra | đang dựng |
+| Consolidation (`U07-consolidation`) | 95 | `U07-consolidation` | Suy ra | đang dựng |
+| Exam practice (`U07-exam-practice`) | 96–97 | `U07-exam-reading-1` (bài A, câu 1–5), `U07-exam-reading-2` (câu 6–15) | Suy ra từ bài đọc | đang dựng |
+
+Cách đã làm ở đợt 52:
+- **Bài nghe có file** (U07-L1C = Track 76: lời dẫn, 3 giây lặng, bài nói về car club; U07-L1D = Track 77 chỉ là lời dẫn
+  "[Play track 76 again]"; U07-L3A = Track 78; U07-L3C = Track 79 chỉ là lời dẫn): chép lời bằng `transcribe
+  ../books/ielts_target_5_0 U07-L1C U07-L1D U07-L3A U07-L3C`, soát với Tapescript (tr. 293) vào `work/subs.json`, ghi `sub`
+  bằng `subs <kịch bản> --write`. Lời dẫn và bài nói phát thành hai dòng `track` (`start` / `end`) để bỏ khoảng lặng 3 giây giữa
+  hai phần. Listening 3C nghe lại theo hai đoạn khớp hai phần bản tóm tắt, mỗi đoạn một hình.
+- **Bài nghe không có file** (Track 73–75): Emma đọc Track 73; năm người nói A–E đọc Track 74 và 75 (giọng ở mục 4), hình
+  tròn ghi chữ A–E (`badge`, mục 7). Speaking 3C hiện Tapescript Track 75 (khung đỏ theo các câu đơn giản của Exam tip).
+- **Sách không khớp, video nói rõ**: Answer key in câu 3 Listening 3C "allowed to", nhưng bản tóm tắt "which other drivers are
+  ___ to use" và bài nói "which no other driver is allowed to use" → "not allowed" (video hiện trang Answer key có khung đỏ).
+  Speaking 1B và Vocabulary 2A có hơn một đáp án đúng (sách ghi rõ ở 1B) — video nêu các đáp án hợp lý.
+- **Bài báo dày chữ** (AGV, Heathrow): cắt hai dải theo đoạn, Mai đọc, khung đỏ theo đoạn, không dán nhãn (mục 7); đáp án hiện
+  ở cảnh `blanks`, rồi từng nhóm câu bằng chứng ở dải riêng có khung đỏ theo câu. Reading 2C đọc lướt: khung đỏ ở câu đầu từng
+  đoạn; chú thích transport secretary / shadow transport secretary đọc cùng đoạn cuối.
+- **Khung đỏ theo câu** đo bằng OCR thay vì đọc lưới (mục 7).
+- **Chữ cái A** đọc như mạo từ: phát hiện ở bản dựng đầu `U07-reading-1` ("A G V") — sửa `say`, thêm luật cho `phonemes`
+  (mục 7), soát lại cả 11 kịch bản.
+- **Hồ sơ nhân vật**: soát chéo các video trước khi dựng (Tom đi xe máy tới trường, Mai đạp xe đi dạy — hai câu trái hồ sơ ở
+  kịch bản Writing 2 và Consolidation đã sửa trước khi dựng); chi tiết mới ở mục 9.4.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -776,6 +857,17 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Emma: hè năm ngoái sang London thăm anh trai Jack một tuần; thấy London quá đông, quá nhiều xe và rất đắt (`U06-speaking-2`).
 - Mai (người học Việt Nam, giáo viên tiếng Anh ở Huế — file 08 mục 6.2): sống ở Huế cả đời; mùa thu mưa nhiều, sông có khi
   ngập; yêu những công trình cổ (`U06-speaking-1`); thích nơi yên tĩnh hơn thành phố lớn (`U06-consolidation`).
+
+Đợt 52 (video sách Unit 7) thêm:
+- Tom: ngày nào cũng đi xe máy (bố dạy), tới trường khoảng mười lăm phút, không có ô tô, thỉnh thoảng đi xe ôm; về Đà Lạt bằng
+  xe khách dịp Tết và mùa hè (`U07-speaking-1`); từng đi thuyền ra đảo Phú Quốc với gia đình (ba tiếng, em trai say sóng);
+  thấy xe buýt ở TP. Hồ Chí Minh đông, nhất là khi mưa (`U07-speaking-2`); tàu từ TP. Hồ Chí Minh ra Hà Nội mất hơn ba mươi
+  tiếng (`U07-reading-1`).
+- Mai: ngày nào cũng đạp xe đi dạy (trường gần), một hai lần một năm đi thuyền rồng trên sông Hương với khách (`U07-speaking-1`);
+  hồi hộp lúc máy bay cất cánh nhưng vẫn đi máy bay khi đi nghỉ, đôi khi đi tàu hỏa thay máy bay (`U07-speaking-2`); hai ba lần
+  một năm đi tàu từ Huế vào Đà Nẵng, đường ven biển gần đèo Hải Vân rất đẹp (`U07-reading-1`).
+- Emma: học lái xe ở Anh nhưng không có ô tô ở Việt Nam (`U07-listening-1`); chuyến thăm Jack ở London bay đến sân bay
+  Heathrow (`U07-reading-2`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

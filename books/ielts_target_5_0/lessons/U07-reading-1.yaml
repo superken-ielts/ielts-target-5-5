@@ -1,0 +1,356 @@
+# Video bài giảng Unit 7 · Reading 1: recognizing facts and opinions (sách in trang 90–91).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U07-reading-1.yaml
+# Cách viết: khuôn Unit 6 (đợt 51, file 06 mục 8.2): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; không đếm ngược, khoảng lặng dưới 3 giây. Mai đọc bài báo AGV theo từng đoạn (hai dải hình,
+# khung đỏ theo đoạn); khung đỏ của câu đo bằng OCR (công cụ phrasebox, đợt 52).
+# Answer key không có trang này — đáp án suy ra từ bài báo: 1D 1 F, 2 F, 3 O (chief executive says), 4 O (says), 5 O (the
+# president says), 6 F (sự việc: Alstom đã đầu tư — tổng thống chỉ "recognizes" điều có thật); 1E 1 FP (courage = brave),
+# 2 ACE (compares the AGV to the Airbus A380), 3 E (every engineer would like to be in his shoes), 4 SAF (airlines are
+# concerned about passengers who might switch to trains); 1F: khung đỏ ở bốn câu trong bài.
+# Bài 1A hỏi ý kiến: Tom và Mai trả lời theo hồ sơ file 06 mục 9.4 — chi tiết mới: tàu từ TP. Hồ Chí Minh ra Hà Nội mất hơn
+# ba mươi tiếng; Mai đôi khi đi tàu từ Huế vào Đà Nẵng, đường ven biển gần đèo Hải Vân rất đẹp.
+# Hình trong sách: bài A–C, bài báo và ảnh tàu AGV, Exam tip, bài D tr. 90; Question-type tip, bài E–F tr. 91.
+id: U07-reading-1
+activity: U07-reading
+title: "Unit 7 · Movement"
+subtitle: "Reading 1: recognizing facts and opinions"
+title_vi: "Đọc bài báo về tàu cao tốc AGV, phân biệt sự thật (fact) và ý kiến (opinion), nối ý kiến với người nói"
+tag: "UNIT 7 · MOVEMENT"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 7. In this lesson, we read a newspaper story about a very fast train, and we learn to recognize facts and opinions."
+        say: "Welcome back to Unit seven. In this lesson, we read a newspaper story about a very fast train, and we learn to recognize facts and opinions."
+        vi: "Bài này: đọc bài báo về một đoàn tàu rất nhanh và học phân biệt sự thật với ý kiến."
+      - mai: "Facts and opinions? Like: Hue is in Vietnam, and Hue is the most beautiful city in Vietnam?"
+        say: "Facts and opinions? Like: Whey is in Vietnam, and Whey is the most beautiful city in Vietnam?"
+        vi: "Sự thật và ý kiến? Kiểu: Huế ở Việt Nam, và Huế là thành phố đẹp nhất Việt Nam?"
+      - emma: "Exactly! The first is a fact. The second is your opinion. Remember: try each exercise first. The answers come at the end of the exercise."
+        vi: "Đúng vậy! Câu đầu là sự thật, câu sau là ý kiến của em. Nhớ: làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Reading 1A: đi tàu hỏa"
+    heading: "Reading 1A · Answer these questions with a partner"
+    heading_vi: "Bài A tr. 90 — đi tàu hỏa ở nước bạn"
+    image: {pdf: course-book, page: 91, clip: [40, 160, 445, 262]}
+    items:
+      - {box: [58, 187, 270, 203]}
+      - {box: [80, 206, 298, 220]}
+      - {box: [80, 219, 282, 233]}
+      - {box: [80, 233, 240, 247]}
+      - {box: [80, 246, 315, 260]}
+    lines:
+      - emma: "Reading 1: recognizing facts and opinions. Exercise A. Answer these questions with a partner."
+        say: "Reading one: recognizing facts and opinions. Exercise eigh. Answer these questions with a partner."
+        focus: 0
+        vi: "Reading 1: nhận ra sự thật và ý kiến. Bài A: trả lời các câu hỏi với bạn học."
+      - {emma: "One. Do many people travel by train in your country?", focus: 1}
+      - tom: "Not many. The trains are quite slow, so most people travel by bus or by plane."
+        focus: 1
+        vi: "Không nhiều. Tàu khá chậm nên phần lớn người ta đi xe khách hoặc máy bay."
+      - {emma: "Two. Is the railway system good in your country?", focus: 2}
+      - mai: "It's OK, but the trains are old. But the train from Hue to Da Nang is beautiful. It goes along the coast, near the Hai Van Pass."
+        say: "It's OK, but the trains are old. But the train from Whey to Dah Nang is beautiful. It goes along the coast, near the High Van Pass."
+        focus: 2
+        vi: "Tạm được, nhưng tàu cũ. Có điều tuyến Huế – Đà Nẵng rất đẹp: chạy ven biển, gần đèo Hải Vân."
+      - {emma: "Three. How often do you travel by train?", focus: 3}
+      - mai: "Occasionally. I take the train to Da Nang two or three times a year."
+        say: "Occasionally. I take the train to Dah Nang two or three times a year."
+        focus: 3
+      - {emma: "Four. What do you like, or not like, about travelling by train?", focus: 4}
+      - tom: "I like looking out of the window. But I don't like the long journey. Ho Chi Minh City to Hanoi takes more than thirty hours!"
+        say: "I like looking out of the window. But I don't like the long journey. Ho Chee Min City to Hanoi takes more than thirty hours!"
+        focus: 4
+        vi: "Thích ngắm cảnh qua cửa sổ, nhưng không thích chuyến đi dài: TP. Hồ Chí Minh ra Hà Nội mất hơn 30 tiếng!"
+
+  - kind: figure
+    chapter: "Reading 1B: từ và ảnh"
+    heading: "Reading 1B · Check the words below"
+    heading_vi: "Bài B tr. 90 — xem nghĩa sáu từ rồi dùng để nói về bức ảnh"
+    image: {pdf: course-book, page: 91, clip: [40, 262, 445, 340]}
+    items:
+      - {box: [58, 268, 440, 296]}
+      - {box: [83, 301, 116, 316]}
+      - {box: [127, 301, 163, 316]}
+      - {box: [175, 301, 256, 316]}
+      - {box: [269, 301, 308, 316]}
+      - {box: [320, 301, 374, 316]}
+      - {box: [387, 301, 421, 316]}
+    lines:
+      - emma: "Exercise B. Look at the picture of a train. Check the words below, and then use them to talk about the picture and predict what is in the newspaper story."
+        say: "Exercise B. Look at the picture of a train. Check the words below, and then yooz them to talk about the picture and predict what is in the newspaper story."
+        focus: 0
+      - {emma: "Speed: how fast something goes.", focus: 1, vi: "speed: tốc độ"}
+      - {emma: "Motors: machines that make something move.", focus: 2, vi: "motors: động cơ, mô-tơ"}
+      - {emma: "A locomotive engine: the front part of a train that pulls the carriages.", focus: 3, vi: "locomotive engine: đầu máy (kéo cả đoàn tàu)"}
+      - {emma: "A carriage: one of the parts of a train where people sit.", focus: 4, vi: "carriage: toa tàu"}
+      - {emma: "Passengers: the people who travel on the train.", focus: 5, vi: "passengers: hành khách"}
+      - {emma: "And airlines: companies that fly planes, like Vietnam Airlines.", focus: 6, vi: "airlines: hãng hàng không"}
+
+  - kind: figure
+    heading: "Reading 1B · Look at the picture and predict the story"
+    heading_vi: "Ảnh tàu AGV tr. 90 — bài báo sẽ nói gì?"
+    image: {pdf: course-book, page: 91, clip: [60, 346, 530, 484]}
+    items:
+      - {box: [373, 370, 520, 478]}
+      - {box: [78, 353, 300, 368]}
+    lines:
+      - emma: "Pause the video. Use the words to talk about the picture, and predict the story."
+        say: "Pause the video. Yooz the words to talk about the picture, and predict the story."
+        focus: 0
+        vi: "Tạm dừng video. Dùng sáu từ để nói về bức ảnh và đoán nội dung bài báo."
+        pause: 1.5
+      - tom: "It's a very modern train. Maybe the story is about its speed. It looks faster than a plane!"
+        focus: 0
+        vi: "Tàu rất hiện đại. Có lẽ bài nói về tốc độ — trông nhanh hơn cả máy bay!"
+      - mai: "And there's a man speaking to a lot of people. Maybe it's a new train, and he's very proud of it."
+        focus: 0
+        vi: "Có một người đang phát biểu trước đông người. Có lẽ là tàu mới, và ông ấy rất tự hào."
+      - emma: "Exercise C. Read the text to check your ideas. The title is: AGV Is the Future of Trains, from The Scientist, 2008."
+        say: "Exercise C. Read the text to check your ideas. The title is: Eigh G V Is the Future of Trains, from The Scientist, two thousand and eight."
+        focus: 1
+        vi: "Bài C: đọc bài để kiểm tra ý của bạn. Tựa bài: AGV Is the Future of Trains (The Scientist, 2008)."
+
+  - kind: figure
+    chapter: "Reading 1C: đọc bài AGV"
+    heading: "Reading 1C · AGV Is the Future of Trains"
+    heading_vi: "Bài báo tr. 90 — Mai đọc, khung đỏ theo từng đoạn"
+    image: {pdf: course-book, page: 91, clip: [60, 346, 530, 484]}
+    items:
+      - {box: [78, 370, 360, 424]}
+      - {box: [78, 427, 368, 482]}
+    lines:
+      - mai: "A new high-speed train will soon be operating in Europe. The AGV, Automotrice Grande Vitesse, can travel at 360 kilometres per hour."
+        say: "A new high-speed train will soon be operating in Europe. The Eigh G V, Oh-toe-moe-treess Grond Vee-tess, can travel at three hundred and sixty kilometres per hour."
+        focus: 0
+      - mai: "It will travel 1,000 kilometres in just three hours. The previous highest speed for a European train was 320 kilometres per hour."
+        say: "It will travel a thousand kilometres in just three hours. The previous highest speed for a European train was three hundred and twenty kilometres per hour."
+        focus: 0
+      - mai: "The huge French engineering company, Alstom, has built the train. Motors are located under each carriage, so there is no need for a locomotive engine to drive the train."
+        say: "The huge French engineering company, Al-stom, has built the train. Motors are located under each carriage, so there is no need for a locomotive engine to drive the train."
+        focus: 1
+      - mai: "This means the train will be able to carry more passengers."
+        focus: 1
+
+  - kind: figure
+    heading: "Reading 1C · AGV Is the Future of Trains (continued)"
+    heading_vi: "Ba đoạn cuối: tổng giám đốc Alstom, người phát ngôn Air France, một kỹ sư, tổng thống Pháp"
+    image: {pdf: course-book, page: 91, clip: [60, 480, 530, 614]}
+    items:
+      - {box: [78, 482, 522, 540]}
+      - {box: [78, 539, 527, 567]}
+      - {box: [78, 568, 506, 610]}
+    lines:
+      - mai: "Alstom's chief executive says that the new train is the equal of any German or Japanese train, and that railway companies will now be able to compete with airlines."
+        say: "Al-stom's chief executive says that the new train is the equal of any German or Japanese train, and that railway companies will now be able to compete with airlines."
+        focus: 0
+      - mai: "He compares the AGV to the world's largest passenger plane, the Airbus A380."
+        say: "He compares the Eigh G V to the world's largest passenger plane, the Airbus Eigh three eighty."
+        focus: 0
+      - mai: "A spokesman for Air France admits that airlines are concerned about the number of passengers who might switch to using trains for journeys within France."
+        focus: 0
+      - mai: "An engineer who was part of the team that built the AGV says that the day the train was tested was the most exciting day of his life."
+        say: "An engineer who was part of the team that built the Eigh G V says that the day the train was tested was the most exciting day of his life."
+        focus: 1
+      - mai: "He thinks that almost every engineer in the world would like to be in his shoes at the moment."
+        focus: 1
+      - mai: "The French president says that it is great news for France. He recognizes that Alstom have invested money in research and development."
+        say: "The French president says that it is great news for France. He recognizes that Al-stom have invested money in research and development."
+        focus: 2
+      - mai: "And he believes the company has shown courage in developing such a futuristic train."
+        focus: 2
+      - tom: "So we were right. It's about speed, and the man in the picture is very proud!"
+        focus: 2
+        vi: "Vậy là đoán đúng: bài nói về tốc độ, và người trong ảnh rất tự hào!"
+
+  - kind: figure
+    chapter: "Exam tip, Reading 1D"
+    heading: "Reading 1D · Mark these ideas (F) fact or (O) opinion"
+    heading_vi: "Exam tip và bài D tr. 90 — sự thật: chắc chắn đúng; ý kiến: điều ai đó tin"
+    image: {pdf: course-book, page: 91, clip: [40, 616, 445, 770]}
+    items:
+      - {box: [50, 620, 440, 660]}
+      - {box: [58, 668, 400, 684]}
+      - {box: [80, 687, 340, 701]}
+      - {box: [80, 700, 272, 714]}
+      - {box: [80, 714, 350, 728]}
+      - {box: [80, 727, 355, 741]}
+      - {box: [80, 741, 215, 754]}
+      - {box: [80, 754, 345, 768]}
+    lines:
+      - emma: "Exam tip. Texts often contain both facts, statements that are certainly true, and opinions, what somebody believes."
+        focus: 0
+        vi: "Bài đọc thường có cả sự thật (điều chắc chắn đúng) và ý kiến (điều ai đó tin)."
+      - emma: "You will find a text easier to read if you can recognize what is fact and what is opinion."
+        focus: 0
+        vi: "Nhận ra đâu là sự thật, đâu là ý kiến thì bài đọc dễ hơn."
+      - emma: "Exercise D. Mark these ideas from the story about the AGV: F for fact, or O for opinion."
+        say: "Exercise D. Mark these ideas from the story about the Eigh G V: F for fact, or O for opinion."
+        focus: 1
+        vi: "Bài D: đánh dấu F (fact — sự thật) hoặc O (opinion — ý kiến)."
+      - {emma: "One. A new high-speed train will soon be operating in Europe.", focus: 2}
+      - {emma: "Two. Motors are located under each carriage.", focus: 3}
+      - {emma: "Three. The new train is the equal of any German or Japanese train.", focus: 4}
+      - {emma: "Four. Railway companies will now be able to compete with airlines.", focus: 5}
+      - {emma: "Five. It is great news for France.", focus: 6}
+      - {emma: "Six. Alstom has invested money in research and development.", say: "Six. Al-stom has invested money in research and development.", focus: 7}
+      - emma: "Look for words like says, thinks and believes. Pause the video and mark each idea F or O."
+        focus: 1
+        vi: "Để ý các từ says, thinks, believes. Tạm dừng video và ghi F hoặc O."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Reading 1D: đáp án"
+    heading: "Reading 1D · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — F: sự thật, O: ý kiến"
+    items:
+      - {n: 1, q: "A new high-speed train will soon be operating in Europe. ___", answer: "F"}
+      - {n: 2, q: "Motors are located under each carriage. ___", answer: "F"}
+      - {n: 3, q: "The new train is the equal of any German or Japanese train. ___", answer: "O", tip: "Alstom's chief executive says that …"}
+      - {n: 4, q: "Railway companies will now be able to compete with airlines. ___", answer: "O", tip: "… says that … and that …"}
+      - {n: 5, q: "It is great news for France. ___", answer: "O", tip: "The French president says that …"}
+      - {n: 6, q: "Alstom has invested money in research and development. ___", answer: "F", tip: "He recognizes that … (điều có thật)"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5", "6"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One and two are facts. The text just tells us: the train will soon be operating, and the motors are under each carriage.", focus: 1}
+      - {mai: "Three and four are opinions. Alstom's chief executive says that. It's what he believes.", focus: 3}
+      - {tom: "Five is an opinion, too. The French president says that it is great news. Somebody else might not agree.", focus: 4}
+      - emma: "And six is a fact. The president recognizes that Alstom have invested money. Recognize means he accepts it is true."
+        say: "And six is a fact. The president recognizes that Al-stom have invested money. Recognize means he accepts it is true."
+        focus: 5
+        vi: "recognize: thừa nhận một điều có thật — nên câu 6 là sự thật."
+
+  - kind: figure
+    heading: "Reading 1D · Facts and opinions in the text"
+    heading_vi: "Bài báo tr. 90 — says that, thinks that, believes: dấu hiệu của ý kiến"
+    image: {pdf: course-book, page: 91, clip: [60, 480, 530, 614]}
+    items:
+      - {box: [181.5, 484.5, 221.5, 496]}
+      - {box: [221.5, 484, 467.5, 496.5]}
+      - {box: [178, 553.5, 220.5, 566]}
+      - {box: [268, 583, 303.5, 596]}
+      - {box: [[404, 570, 495.5, 582], [79.5, 583, 235.5, 596]]}
+    lines:
+      - emma: "Look at the text again. Says that tells you an opinion is coming."
+        focus: 0
+        vi: "says that: báo hiệu sau đó là một ý kiến."
+      - emma: "The new train is the equal of any German or Japanese train. That's what the chief executive says. We can't be sure it's true."
+        focus: 1
+        vi: "Đó là lời tổng giám đốc — ta không chắc đó là sự thật."
+      - emma: "Thinks that, and believes, also show opinions."
+        focus: 2
+        vi: "thinks that, believes cũng báo hiệu ý kiến."
+      - emma: "But Alstom have invested money in research and development. That really happened, so it's a fact."
+        say: "But Al-stom have invested money in research and development. That really happened, so it's a fact."
+        focus: 4
+        vi: "Alstom đã đầu tư cho nghiên cứu, phát triển — việc có thật, nên là sự thật."
+
+  - kind: figure
+    chapter: "Reading 1E: ai nói gì?"
+    heading: "Question-type tip · Matching people and opinions"
+    heading_vi: "Question-type tip tr. 91 — nối người trong bài với điều họ nói; từ trong câu hỏi khác từ trong bài"
+    image: {pdf: course-book, page: 92, clip: [40, 52, 445, 96]}
+    items:
+      - {box: [50, 55, 428, 93]}
+    lines:
+      - emma: "Question-type tip. Sometimes you need to match a person mentioned in the text with something he or she says. Often this will be an opinion."
+        focus: 0
+      - emma: "The words and phrases in the task will not be exactly the same as those in the text."
+        focus: 0
+        vi: "Từ ngữ trong câu hỏi sẽ không giống hệt từ ngữ trong bài."
+
+  - kind: figure
+    heading: "Reading 1E · Mark each opinion with an abbreviation"
+    heading_vi: "Bài E tr. 91 — ACE, SAF, E hay FP?"
+    image: {pdf: course-book, page: 92, clip: [40, 96, 445, 234]}
+    items:
+      - {box: [58, 101, 392, 116]}
+      - {box: [78, 120, 220, 133]}
+      - {box: [78, 134, 237, 147]}
+      - {box: [78, 147, 292, 160]}
+      - {box: [78, 160, 210, 174]}
+      - {box: [80, 178, 302, 191]}
+      - {box: [80, 191, 243, 205]}
+      - {box: [80, 204, 323, 218]}
+      - {box: [80, 218, 309, 231]}
+    lines:
+      - emma: "Exercise E. Mark each of the opinions below with one of the following abbreviations."
+        focus: 0
+        vi: "Bài E: ghi chữ viết tắt của người nói cho mỗi ý kiến."
+      - {emma: "ACE: Alstom's chief executive.", say: "Eigh C E: Al-stom's chief executive.", focus: 1}
+      - {emma: "SAF: a spokesman for Air France.", say: "S Eigh F: a spokesman for Air France.", focus: 2}
+      - {emma: "E: an engineer who helped to build the train.", focus: 3}
+      - {emma: "FP: the French president.", say: "F P: the French president.", focus: 4}
+      - {emma: "One. It is very brave of Alstom to build a train like this.", say: "One. It is very brave of Al-stom to build a train like this.", focus: 5}
+      - {emma: "Two. The AGV is like a huge aeroplane.", say: "Two. The Eigh G V is like a huge aeroplane.", focus: 6}
+      - {emma: "Three. Other people would like to be doing what I am doing.", focus: 7}
+      - {emma: "Four. More people will probably want to use trains now.", say: "Four. More people will probably want to yooz trains now.", focus: 8}
+      - emma: "Remember, the words won't be exactly the same as in the text. Pause the video and match."
+        focus: 0
+        vi: "Nhớ: từ ngữ không giống hệt trong bài. Tạm dừng video và nối."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Reading 1E: đáp án"
+    heading: "Reading 1E · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — cùng ý, khác từ"
+    items:
+      - {n: 1, q: "It is very brave of Alstom to build a train like this. ___", answer: "FP", tip: "brave = has shown courage"}
+      - {n: 2, q: "The AGV is like a huge aeroplane. ___", answer: "ACE", tip: "compares the AGV to … the Airbus A380"}
+      - {n: 3, q: "Other people would like to be doing what I am doing. ___", answer: "E", tip: "would like to be in his shoes"}
+      - {n: 4, q: "More people will probably want to use trains now. ___", answer: "SAF", tip: "passengers who might switch to using trains"}
+    lines:
+      - emma: "Here are all the answers. Notice how the words change."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án. Để ý từ ngữ đã đổi thế nào."
+      - {mai: "One is the French president. Very brave means the same as has shown courage.", focus: 0, vi: "brave = courage: dũng cảm"}
+      - {tom: "Two is Alstom's chief executive. He compares the AGV to the Airbus A380, a huge plane.", say: "Two is Al-stom's chief executive. He compares the Eigh G V to the Airbus Eigh three eighty, a huge plane.", focus: 1}
+      - {mai: "Three is the engineer. Every engineer would like to be in his shoes. That means they'd like to be doing what he's doing.", focus: 2, vi: "be in his shoes: ở vào vị trí của anh ấy"}
+      - {tom: "And four is the spokesman for Air France. Passengers might switch to using trains.", focus: 3, vi: "switch to: chuyển sang"}
+
+  - kind: figure
+    chapter: "Reading 1F: tìm câu trong bài"
+    heading: "Reading 1F · Highlight the lines in the text that provide the answers"
+    heading_vi: "Bài F tr. 91 — tìm câu trong bài cho mỗi đáp án bài E"
+    image: {pdf: course-book, page: 91, clip: [60, 480, 530, 614]}
+    items:
+      - {box: [[255, 583, 503.5, 596], [79.5, 598, 170, 608]]}
+      - {box: [[332.5, 497, 508, 510.5], [79.5, 510.5, 252, 524]]}
+      - {box: [220.5, 553.5, 465.5, 566]}
+      - {box: [[424.5, 510.5, 518.5, 524], [79, 524, 355.5, 537.5]]}
+    lines:
+      - emma: "Exercise F. Highlight the lines in the text that provide the answers. Then compare with a partner."
+        focus: 0
+        vi: "Bài F: tô đậm câu trong bài chứa đáp án, rồi so với bạn học."
+      - {emma: "One: he believes the company has shown courage in developing such a futuristic train.", focus: 0}
+      - {emma: "Two: he compares the AGV to the world's largest passenger plane, the Airbus A380.", say: "Two: he compares the Eigh G V to the world's largest passenger plane, the Airbus Eigh three eighty.", focus: 1}
+      - {emma: "Three: almost every engineer in the world would like to be in his shoes.", focus: 2}
+      - {emma: "Four: airlines are concerned about the number of passengers who might switch to using trains.", focus: 3}
+      - mai: "And the spokesman admits that. Admit means you say something is true, even if you don't like it."
+        focus: 3
+        vi: "admit: thừa nhận (dù không muốn)."
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "speed · motors · locomotive engine · carriage · passengers · airlines", vi: "Từ về tàu hỏa"}
+      - {en: "Fact: certainly true. Opinion: what somebody believes.", vi: "Sự thật và ý kiến"}
+      - {en: "says that · thinks that · believes · admits · recognizes", vi: "Động từ tường thuật — dấu hiệu ý kiến (recognizes: điều có thật)"}
+      - {en: "brave = courage · switch to = change to · be in his shoes", vi: "Câu hỏi dùng từ khác với bài đọc"}
+    lines:
+      - {emma: "Let's review. Train words: speed, motors, a locomotive engine, a carriage, passengers, airlines.", focus: 0}
+      - {emma: "A fact is certainly true. An opinion is what somebody believes.", focus: 1}
+      - {emma: "Words like says that, thinks that and believes often show an opinion.", focus: 2}
+      - {mai: "And the questions use different words from the text, so read carefully.", say: "And the questions yooz different words from the text, so read carefully.", focus: 3}
+      - {tom: "Here's my opinion: one day, Vietnam will have a high-speed train, too!", focus: 1}

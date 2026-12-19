@@ -326,7 +326,7 @@ class Slides:
     def _avatar(self, d, cx, cy, r, key):
         sp = self.L.speakers[key]
         d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=sp.color)
-        d.text((cx, cy + 1), sp.name[:1].upper(), font=font("bold", int(r * 0.95)), fill="#FFFFFF", anchor="mm")
+        d.text((cx, cy + 1), (sp.badge or sp.name[:1]).upper(), font=font("bold", int(r * 0.95)), fill="#FFFFFF", anchor="mm")
 
     def _caption(self, d, fr: Frame):
         box = (40, 562, W - 40, 704)

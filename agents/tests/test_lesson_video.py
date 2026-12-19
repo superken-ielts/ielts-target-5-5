@@ -148,6 +148,26 @@ def test_title_slide_fits_many_speakers(tmp_path):
             assert all(im.getpixel((xx, yy)) == bg for xx in range(x + cw + 6, x + cw + 25, 2) for yy in range(370, 512, 3)), i
 
 
+def test_speaker_badge_is_the_avatar_letter(tmp_path):
+    """Đợt 52 (U07-speaking-2, năm người nói A–E đọc lại Tapescript): `badge` là chữ trong hình tròn của người nói —
+    "Speaker A" có badge A vẽ như người tên Anna, không phải chữ S như mọi "Speaker …"; badge tối đa hai ký tự."""
+    from PIL import Image, ImageDraw
+    bdir = mini_book(tmp_path)
+
+    def avatar(**sp):
+        data = copy.deepcopy(LESSON)
+        data["speakers"]["b"] = {"role": "speaker", "voice": "rms", "color": "#6A4C93", **sp}
+        im = Image.new("RGB", (80, 80), "#FFFFFF")
+        Slides(sc.Lesson.model_validate(data), bdir)._avatar(ImageDraw.Draw(im), 40, 40, 30, "b")
+        return im.tobytes()
+    assert avatar(name="Speaker A", badge="A") == avatar(name="Anna") != avatar(name="Speaker A")
+    assert avatar(name="Speaker E", badge="e") == avatar(name="Emma")
+    data = copy.deepcopy(LESSON)
+    data["speakers"]["b"]["badge"] = "ABC"
+    with pytest.raises((ValidationError, ValueError)):
+        sc.Lesson.model_validate(data)
+
+
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="cần ffmpeg")
 def test_build_writes_video_and_manifest(tmp_path):
     bdir = mini_book(tmp_path)
@@ -567,6 +587,51 @@ def test_ielts_unit6_videos_book_pictures_and_answers_after():
                     assert not caption_cut(t, ln.vi), (lesson.id, t[:50])
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
     assert tracks == {"U06-L1A", "U06-L1B", "U06-L1C", "U06-L1D", "U06-L2A", "U06-L3A"}
+
+
+U07_VIDEOS = ["U07-consolidation", "U07-exam-reading-1", "U07-exam-reading-2", "U07-listening-1", "U07-listening-2",
+              "U07-reading-1", "U07-reading-2", "U07-speaking-1", "U07-speaking-2", "U07-writing-1", "U07-writing-2"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit7_videos_book_pictures_and_answers_after():
+    """Người học (đợt 52): "tiếp tục xong rồi push luôn" — Unit 7 · Movement theo khuôn Unit 6: 11 video, hình trong sách có
+    khung đỏ ở mọi video, đáp án hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, không câu nào bị cắt "…"; phát đủ bốn
+    file nghe có trong bộ (Track 76–79), mọi dòng `track` có phụ đề; năm người nói A–E đọc lại Tapescript Track 74–75 (không
+    có file nghe) mang chữ A–E trong hình tròn (`badge`); không câu nào còn ⚠ ở lệnh phonemes (chữ cái A đọc như mạo từ,
+    use, Ho Chi Minh …); video từ 5 phút — docs/agent-hoc-tap/06 mục 3d, 8.3."""
+    from lesson_video.slides import caption_cut
+    try:
+        from lesson_video import phonemes as ph
+        g2p = ph.tokenizer()
+    except ImportError:   # chưa cài kokoro-onnx: bỏ phần soát cách đọc
+        g2p = None
+    built = {x["id"]: x for x in json.loads((REAL / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
+    paths = sorted((REAL / "lessons").glob("U07-*.yaml"))
+    stems = [p.stem for p in paths]
+    assert set(stems) <= set(U07_VIDEOS) and len(stems) >= 6   # đợt 52 đưa lên từng phần; phần cuối: stems == U07_VIDEOS
+    tracks = set()
+    for path in paths:
+        lesson = sc.load(path)
+        assert any(it.get("box") for s in lesson.scenes if s.image for it in s.items), lesson.id
+        assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
+        assert all(s.self_paced for s in lesson.scenes if s.kind == "practice"), lesson.id
+        assert all((ln.pause or 0) + lesson.gap + lesson.scene_gap < 3.0 for s in lesson.scenes for ln in s.lines), lesson.id
+        assert built[lesson.id]["duration"] >= 5 * 60, lesson.id
+        assert built[lesson.id]["engine"] == "kokoro", lesson.id
+        _check_answers_after(lesson)
+        for s in lesson.scenes:
+            for ln in s.lines:
+                assert not ln.track or ln.sub, (lesson.id, ln.track)
+                for t in [ln.text] if ln.speaker else [t for _, t in ln.sub]:
+                    assert not caption_cut(t, ln.vi), (lesson.id, t[:50])
+        if g2p:
+            assert not [r.text for r in ph.review(lesson, g2p) if r.warnings], lesson.id
+        tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
+    assert tracks == {"U07-L1C", "U07-L1D", "U07-L3A", "U07-L3C"}
+    speakers = sc.load(REAL / "lessons" / "U07-speaking-2.yaml").speakers
+    assert [(speakers[k].name, speakers[k].badge) for k in ("sa", "sb", "sc", "sd", "se")] == \
+        [(f"Speaker {c}", c) for c in "ABCDE"]
 
 
 @pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
@@ -1324,7 +1389,7 @@ def test_transcribe_segments_and_words():
 
 def test_phoneme_review_flags_known_misreadings():
     """Soát cách đọc: chọn câu có số, tên riêng, từ đồng tự; cảnh báo lỗi đã gặp (động từ use đọc /juːs/, Ho Chi Minh,
-    chữ Việt có dấu bị đánh vần từng chữ cái)."""
+    chữ Việt có dấu bị đánh vần từng chữ cái, chữ cái A giữa câu đọc như mạo từ — đợt 52)."""
     from lesson_video import phonemes as ph
     data = copy.deepcopy(LESSON)
     data["scenes"] = [{"kind": "title", "chapter": "Intro", "lines": [
@@ -1337,18 +1402,23 @@ def test_phoneme_review_flags_known_misreadings():
         {"a": "I live in Ho Chi Minh City."},                               # Chi đọc /kaɪ/ → ⚠ (đợt 33)
         {"b": "We say tầng mười."},                                         # chữ Việt có dấu bị đánh vần → ⚠ (đợt 34)
         {"b": "We love Tết.", "say": "We love Tet."},                         # đã sửa bằng `say`: soát (tên riêng), không ⚠
+        {"a": "The AGV is fast.", "say": "The A G V is fast."},             # chữ cái A đọc /ɐ/ như mạo từ → ⚠ (đợt 52)
+        {"b": "BAA runs it.", "say": "B Eigh Eigh runs it."},               # đã sửa bằng `say`
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
             "My mother livz in Whey.": "maɪ mˈʌðɚ lˈɪvz ɪn wˈeɪ.", "Room 12, please.": "ɹˈuːm twˈɛlv, plˈiːz.",
             "When do shops close?": "wˌɛn dˈuː ʃˈɑːps klˈoʊs?", "I live in Ho Chi Minh City.": "aɪ lˈɪv ɪn hˈoʊ kˈaɪ mˈɪn sˈɪɾi.",
-            "We say tầng mười.": "wiː sˈeɪ tˌiːlˌɛɾɚwˌʌnˈiː.", "We love Tet.": "wiː lˈʌv tˈɛt."}
+            "We say tầng mười.": "wiː sˈeɪ tˌiːlˌɛɾɚwˌʌnˈiː.", "We love Tet.": "wiː lˈʌv tˈɛt.",
+            "The A G V is fast.": "ðɪ ɐ dʒˈiː vˈiː ɪz fˈæst.", "B Eigh Eigh runs it.": "bˈiː ˈeɪ ˈeɪ ɹˈʌnz ɪt."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
-                                      "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet."]
-    assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False] and "yooz" in rows[0].warnings[0]
-    assert "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0] and "chữ Việt" in rows[6].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 9
+                                      "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
+                                      "The A G V is fast.", "B Eigh Eigh runs it."]
+    assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False]
+    assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
+    assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 11
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):
