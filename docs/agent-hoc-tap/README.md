@@ -209,7 +209,8 @@ Listening (11:42; 13:03), Reading (10:35; 7:24), Writing (5:36; 7:24), Consolida
 
 **Đợt 52 (19/12/2026):** IELTS Target 5.0 **Unit 7 · Movement** (người học: "tiếp tục xong rồi push luôn"): 11 video, đưa lên
 `main` từng phần, theo khuôn Unit 6: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 76–79), không có
-khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (8:27; 14:01), Listening (11:43; 13:06), Reading (8:35; 12:42). Công cụ:
+khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (8:27; 14:01), Listening (11:43; 13:06), Reading (8:35; 12:42), Writing
+(7:12; 5:28), Consolidation (7:55), Exam practice: Reading (8:14; 6:08) — đủ 11 video. Công cụ:
 `phonemes` đánh ⚠ chữ cái A đứng riêng giữa câu (Kokoro đọc như mạo từ); người nói có `badge` = chữ trong hình tròn (Speaker
 A–E) — file 06 mục 3d, 7, 8.3.
 

@@ -609,7 +609,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
     built = {x["id"]: x for x in json.loads((REAL / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
     paths = sorted((REAL / "lessons").glob("U07-*.yaml"))
     stems = [p.stem for p in paths]
-    assert set(stems) <= set(U07_VIDEOS) and len(stems) >= 6   # đợt 52 đưa lên từng phần; phần cuối: stems == U07_VIDEOS
+    assert stems == U07_VIDEOS
     tracks = set()
     for path in paths:
         lesson = sc.load(path)
