@@ -268,9 +268,9 @@ thì dài hơn" (CLAUDE.md, đợt 33). Chưa có 4 video luyện nói thêm Uni
 
 ## 3d. Unit 7 · Movement — độ phủ video
 
-Bảng in bằng lệnh `coverage` sau phần 1 của đợt 52 (Writing, Consolidation, Exam practice đang dựng — mục 8.3):
+Bảng in bằng lệnh `coverage` sau đợt 52:
 
-### U07 · Movement — 3/7 phần có video, 6 video, 1:08:34
+### U07 · Movement — 6/7 phần có video, 11 video, 1:43:31
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -280,10 +280,17 @@ Bảng in bằng lệnh `coverage` sau phần 1 của đợt 52 (Writing, Consol
 | Listening | Listening tr. 88–89 | `U07-listening-2` — Listening 3: practise completing a summary | 13:06 | 10 |
 | Reading | sách tr. 90–92 | `U07-reading-1` — Reading 1: recognizing facts and opinions | 8:35 | 10 |
 | Reading | sách tr. 90–92 | `U07-reading-2` — Reading 2: practise identifying facts and opinions | 12:42 | 13 |
-| Writing | sách tr. 93–94 | **chưa có video** | — | — |
-| Consolidation | sách tr. 95 | **chưa có video** | — | — |
-| Exam practice | sách tr. 96–97 | **chưa có video** | — | — |
+| Writing | sách tr. 93–94 | `U07-writing-1` — Writing 1: linking words | 7:12 | 8 |
+| Writing | sách tr. 93–94 | `U07-writing-2` — Writing 2: practice with linking words | 5:28 | 8 |
+| Consolidation | sách tr. 95 | `U07-consolidation` — Consolidation: Speaking, Vocabulary, Errors | 7:55 | 10 |
+| Exam practice | sách tr. 96–97 | `U07-exam-reading-1` — Exam practice: Reading 1 — How to get around India | 8:14 | 7 |
+| Exam practice | sách tr. 96–97 | `U07-exam-reading-2` — Exam practice: Reading 2 — True, false or not given · Summary | 6:08 | 6 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Kết luận:** Unit 7 có video cho mọi phần có trang trong Course Book (6/7 phần), 11 video, mọi video có hình trong sách và
+theo khuôn đáp án hiện sau (mục 8.3). Track 76 và 78 có file nên phát thẳng, có phụ đề từng câu (Track 77, 79 chỉ là lời dẫn);
+Track 73–75 không có file nên các giọng đọc lại Tapescript. Exam practice chỉ có phần Đọc (15 câu) nên chia hai video.
+Chưa có 4 video luyện nói thêm Unit 4–7 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -381,6 +388,11 @@ Bảng in bằng lệnh `coverage` sau phần 1 của đợt 52 (Writing, Consol
 | 52 | `U07-listening-2` Listening 3 | Ba câu hỏi về car club, **phát Track 78 có phụ đề**, đoán từ loại 10 chỗ trống, nghe lại theo hai đoạn khớp hai phần bản tóm tắt, đáp án hiện sau; Answer key in sai câu 3 ("allowed to" → not allowed) — video hiện trang key và nói rõ; Exam tip: luôn điền gì đó | figure, blanks, bullets + `track` | Answer key Listening 3C (sửa câu 3) |
 | 52 | `U07-reading-1` Reading 1 | Hỏi đáp đi tàu ở Việt Nam, đoán chuyện qua ảnh, **bài báo "AGV Is the Future of Trains"** (Mai đọc, hai dải, khung đỏ theo đoạn), sự thật hay ý kiến 1D (says / believes), Question-type tip nối người – ý kiến (FP, ACE, E, SAF), khung đỏ ở câu trả lời trong bài | figure, blanks, bullets | Suy ra từ bài |
 | 52 | `U07-reading-2` Reading 2, Key vocabulary | Heathrow, ba tiêu đề, đọc lướt câu chủ đề năm đoạn (chọn Heathrow to Grow), **bài "Heathrow to Grow"** (Mai đọc, hai dải có chú thích), câu 1–6 ai nói (TS, BAAE, STS, SAG), 7–10 T / F / NG, câu bằng chứng theo dải, 2E–F, sáu từ trong ngữ cảnh | figure, mcq, blanks, bullets | Answer key Reading 2D; 2C và Key vocabulary suy ra |
+| 52 | `U07-writing-1` Writing 1 | Ảnh 1A (Tom và Mai kể chuyến đi bị trễ), tám dòng ghi chú 1B, khung từ nối và ví dụ, **bức thư phàn nàn 1C** cắt hai dải (khung đỏ ở từng cặp từ nối, không nhãn), đáp án 1–12 hiện sau theo hai nhóm, Mai đọc lại cả thư, câu dùng trong thư phàn nàn, Dear Sir or Madam / Yours faithfully; ghi chú ghi 21.45 mà thư ghi 21.52 — đọc đúng chữ in ở mỗi chỗ | figure, blanks, bullets | Suy ra theo ngữ pháp (Answer key không có) |
+| 52 | `U07-writing-2` Writing 1D, Grammar check, Writing 2 | Bài 1D, khung Grammar check ba dải (which / who / when, that, dấu phẩy khi thêm thông tin, so và such; dòng "NOT" của sách in thiếu ", which was delayed" — video nói rõ), so / such bốn câu, Writing 2A nối sáu cặp câu (because, so, although, who, which, when), đến lượt bạn viết về một chuyến đi, câu mẫu của Tom và Mai | figure, blanks, practice, qa, bullets | Suy ra |
+| 52 | `U07-consolidation` Consolidation | Speaking A mười câu tần suất (câu mẫu của Tom và Mai), hai thẻ Phần 2 — Tom nói về xe máy (thẻ A), Mai về đi máy bay (thẻ B), khung đỏ theo từng ý trên thẻ, đến lượt bạn, Vocabulary A dạng từ (economical, insurance, expansion …), Errors A sửa chính tả (đánh vần từng chữ), Errors B sửa tám câu | figure, blanks, practice, bullets | Suy ra |
+| 52 | `U07-exam-reading-1` Exam practice: Reading, bài A và câu 1–5 | Exam tip (danh sách bảy việc), **trang web "How to get around India"** (Mai đọc, năm dải theo đoạn, có ảnh 1–5), nối đoạn – ảnh (sách thiếu ảnh máy bay — ảnh 1 và 3 đều là ga tàu, video nói rõ), Question-type tip, câu 1–5 nối phương tiện với câu A–G (hai câu thừa), mỗi câu một dải bằng chứng | figure, blanks, bullets | Suy ra từ bài đọc |
+| 52 | `U07-exam-reading-2` Exam practice: Reading, câu 6–15 | Câu 6–10 T / F / NG (từ khóa → đoạn văn), câu 11–15 điền tóm tắt tối đa hai từ (soát từ loại trước khi điền), đáp án hiện sau theo nhóm, mỗi câu một dải bằng chứng có khung đỏ theo câu (vì sao không điền "the real India", "go") | figure, blanks, bullets | Suy ra từ bài đọc |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -730,9 +742,9 @@ Người học: "tiếp tục xong rồi push luôn" (làm tiếp video Unit 7 s
 | Speaking & Vocabulary (`U07-speaking-vocab`) | 86–87 | `U07-speaking-1` (Vocabulary 1, Speaking 1, Grammar check, Pronunciation check), `U07-speaking-2` (Vocabulary 2, Speaking 2–3) | Track 73–75 không có file → đọc lại; suy ra theo Tapescript | đã lên `main` |
 | Listening (`U07-listening`) | 88–89 | `U07-listening-1` (Listening 1–2, Track 76–77), `U07-listening-2` (Listening 3, Track 78–79) | Answer key Listening 1D, 3C (câu 3 in sai) | đã lên `main` |
 | Reading (`U07-reading`) | 90–92 | `U07-reading-1` (Reading 1: bài báo AGV), `U07-reading-2` (Reading 2: Heathrow; Key vocabulary) | Answer key Reading 2D; còn lại suy ra từ bài | đã lên `main` |
-| Writing (`U07-writing`) | 93–94 | `U07-writing-1` (Writing 1: thư phàn nàn, từ nối), `U07-writing-2` (Grammar check: which / who, so / such; Writing 2: nối câu) | Suy ra | đang dựng |
-| Consolidation (`U07-consolidation`) | 95 | `U07-consolidation` | Suy ra | đang dựng |
-| Exam practice (`U07-exam-practice`) | 96–97 | `U07-exam-reading-1` (bài A, câu 1–5), `U07-exam-reading-2` (câu 6–15) | Suy ra từ bài đọc | đang dựng |
+| Writing (`U07-writing`) | 93–94 | `U07-writing-1` (Writing 1: thư phàn nàn, từ nối), `U07-writing-2` (Grammar check: which / who, so / such; Writing 2: nối câu) | Suy ra | đã lên `main` |
+| Consolidation (`U07-consolidation`) | 95 | `U07-consolidation` | Suy ra | đã lên `main` |
+| Exam practice (`U07-exam-practice`) | 96–97 | `U07-exam-reading-1` (bài A, câu 1–5), `U07-exam-reading-2` (câu 6–15) | Suy ra từ bài đọc | đã lên `main` |
 
 Cách đã làm ở đợt 52:
 - **Bài nghe có file** (U07-L1C = Track 76: lời dẫn, 3 giây lặng, bài nói về car club; U07-L1D = Track 77 chỉ là lời dẫn
@@ -749,6 +761,13 @@ Cách đã làm ở đợt 52:
   ở cảnh `blanks`, rồi từng nhóm câu bằng chứng ở dải riêng có khung đỏ theo câu. Reading 2C đọc lướt: khung đỏ ở câu đầu từng
   đoạn; chú thích transport secretary / shadow transport secretary đọc cùng đoạn cuối.
 - **Khung đỏ theo câu** đo bằng OCR thay vì đọc lưới (mục 7).
+- **Bức thư mẫu Writing 1C** cắt hai dải theo nhóm câu (1–7, 8–12), khung đỏ ở từng cặp từ nối, Mai đọc lại cả thư với từ đã
+  chọn. Ghi chú 1B ghi "left 21.45" mà thư ghi "21.52" — video đọc đúng chữ in ở mỗi chỗ; dòng "NOT" của Grammar check in
+  thiếu ", which was delayed" — video nói rõ câu sai là "a flight, which was delayed" (có dấu phẩy).
+- **Exam practice chỉ có phần Đọc** (15 câu): video 1 đọc cả trang web theo năm dải (mỗi dải một đoạn và bức ảnh bên cạnh), bài
+  A và câu 1–5; video 2 câu 6–15 (người học mở sách tr. 96–97 để đọc lại). Mỗi câu một dải bằng chứng (một đoạn) có khung đỏ
+  theo câu. Bài A sách thiếu ảnh máy bay — ảnh 1 và 3 đều là ga tàu: video nói rõ B là ảnh 1 hoặc 3, đoạn A lấy ảnh còn lại.
+- **Answer key không có** Writing, Consolidation, Exam practice: đáp án suy ra (theo Grammar check, bài đọc), ghi ở đầu kịch bản.
 - **Chữ cái A** đọc như mạo từ: phát hiện ở bản dựng đầu `U07-reading-1` ("A G V") — sửa `say`, thêm luật cho `phonemes`
   (mục 7), soát lại cả 11 kịch bản.
 - **Hồ sơ nhân vật**: soát chéo các video trước khi dựng (Tom đi xe máy tới trường, Mai đạp xe đi dạy — hai câu trái hồ sơ ở
@@ -868,6 +887,12 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   một năm đi tàu từ Huế vào Đà Nẵng, đường ven biển gần đèo Hải Vân rất đẹp (`U07-reading-1`).
 - Emma: học lái xe ở Anh nhưng không có ô tô ở Việt Nam (`U07-listening-1`); chuyến thăm Jack ở London bay đến sân bay
   Heathrow (`U07-reading-2`).
+- Có lần xe khách về Đà Lạt của Tom trễ bốn tiếng, Tom ngủ gật ở bến xe; năm ngoái chuyến bay ra Hà Nội của Mai bị hoãn năm
+  tiếng (`U07-writing-1`). Mai cuối tuần thường đi chợ, đôi khi đi xem phim, hiếm khi xem TV, đọc tiếng Anh ba bốn lần một tuần;
+  Tom tối nào cũng xem điện thoại trước khi ngủ, mỗi tháng xem một phim khoa học viễn tưởng; ngày nào cũng đi xe máy (đi học,
+  siêu thị, gặp bạn, rạp phim), luôn đeo khẩu trang vì khói bụi; Mai không thích đi máy bay (hồi hộp lúc cất cánh, hạ cánh),
+  đi ngắn thì thích tàu hỏa
+  (`U07-consolidation`). Xe máy của Tom là xe cũ, rẻ hơn nhiều (`U07-exam-reading-2`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

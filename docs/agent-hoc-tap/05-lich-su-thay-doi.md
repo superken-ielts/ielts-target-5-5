@@ -8,7 +8,8 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 ## Đợt 52 — 19/12/2026: IELTS Target 5.0 Unit 7 · Movement — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 51 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &
-Vocabulary, Listening, Reading — commit này). Checklist P2-87 (và P2-33); chi tiết ở
+Vocabulary, Listening, Reading; Writing, Consolidation, Exam practice — commit này, đủ 11 video). Checklist P2-87 (và P2-33);
+chi tiết ở
 [06-video-bai-giang.md](06-video-bai-giang.md) mục 3d, 4, 8.3.
 
 ### Yêu cầu
@@ -35,6 +36,17 @@ luôn hiện (cả khi phát audio của sách), hình trong sách ở mọi vid
   ý kiến 1E, khung đỏ ở câu trả lời 1F. Answer key không có Reading 1: đáp án suy ra từ bài, ghi ở đầu kịch bản.
 - **`U07-reading-2`** (tr. 91–92, 12:42): 2A–B, đọc lướt câu chủ đề 2C, bài Heathrow (Mai đọc, hai dải có chú thích), câu 1–6
   ai nói, 7–10 T / F / NG (Answer key Reading 2D) kèm câu bằng chứng, 2E–F, Key vocabulary (suy ra).
+- **`U07-writing-1`** (tr. 93, 7:12): ảnh 1A, ghi chú 1B, khung từ nối, bức thư phàn nàn 1C (hai dải, khung đỏ ở từng cặp từ
+  nối), đáp án 1–12 hiện sau, Mai đọc lại cả thư, câu dùng trong thư phàn nàn. Ghi chú ghi 21.45 mà thư ghi 21.52 — đọc đúng
+  chữ in ở mỗi chỗ. Answer key không có Writing: đáp án suy ra theo ngữ pháp.
+- **`U07-writing-2`** (tr. 94, 5:28): bài 1D, Grammar check ba dải (dòng "NOT" in thiếu ", which was delayed" — video nói rõ),
+  so / such, Writing 2A nối sáu cặp câu, đến lượt bạn viết về một chuyến đi, câu mẫu của Tom và Mai.
+- **`U07-consolidation`** (tr. 95, 7:55): Speaking A (câu mẫu của Tom và Mai), hai thẻ Phần 2 (Tom: xe máy; Mai: đi máy bay),
+  đến lượt bạn, Vocabulary A dạng từ, Errors A chính tả (đánh vần từng chữ), Errors B tám câu.
+- **`U07-exam-reading-1`** (tr. 96–97, 8:14): Exam tip, trang web "How to get around India" (Mai đọc, năm dải), bài A nối đoạn
+  – ảnh (sách thiếu ảnh máy bay — video nói rõ), Question-type tip, câu 1–5 (hai câu thừa) kèm dải bằng chứng.
+- **`U07-exam-reading-2`** (tr. 97, 6:08): câu 6–10 T / F / NG (từ khóa → đoạn văn), câu 11–15 điền tóm tắt tối đa hai từ,
+  mỗi câu một dải bằng chứng. Answer key không có Exam practice: đáp án suy ra từ bài đọc, ghi ở đầu kịch bản.
 - **Phụ đề audio** (đợt 48): chép lời U07-L1C, L1D, L3A, L3C bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
   `work/subs.json`, ghi `sub` bằng `subs --write`.
 - **Chữ cái A đọc như mạo từ**: bản dựng đầu `U07-reading-1` đọc "A G V" thành /ɐ dʒiː viː/ → dừng, sửa `say` (`Eigh G V`,
@@ -51,9 +63,10 @@ luôn hiện (cả khi phát audio của sách), hình trong sách ở mọi vid
 | `agents/lesson_video/script.py`, `slides.py` | Người nói có `badge` (chữ trong hình tròn) |
 | `agents/lesson_video/phonemes.py` | Luật KNOWN: chữ cái A đứng riêng giữa câu đọc /ɐ/ |
 | `books/ielts_target_5_0/lessons/U07-speaking-1.yaml`, `U07-speaking-2.yaml`, `U07-listening-1.yaml`, `U07-listening-2.yaml`, `U07-reading-1.yaml`, `U07-reading-2.yaml` (+ `.mp4`), `lessons.json` | Sáu video Unit 7 (Speaking & Vocabulary, Listening, Reading) |
+| `books/ielts_target_5_0/lessons/U07-writing-1.yaml`, `U07-writing-2.yaml`, `U07-consolidation.yaml`, `U07-exam-reading-1.yaml`, `U07-exam-reading-2.yaml` (+ `.mp4`) | Năm video Unit 7 (Writing, Consolidation, Exam practice) |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U07-L1C…L3C.json`, `.txt` | Phụ đề Track 76–79 |
 | `agents/tests/test_lesson_video.py` | Test `badge`; `phonemes` bắt chữ cái A; test video Unit 7 |
-| `tests/web/book.e2e.mjs` | Thẻ Unit 7: 6 nút video, ba nhóm, từ 5 phút; nút Reading 2 mở phiên Reading |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 7: 11 nút video, sáu nhóm, từ 5 phút; nút Reading 2 mở phiên Reading, nút Exam practice: Reading 2 mở phiên Consolidation & Exam practice |
 | `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3d mới, mục 4, mục 7 (bảng `say`, bốn lỗi mới), mục 8.3, mục 9.4 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-87; đợt 52 ở P2-33 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md`, `agents/README.md` | Đợt 52 |
@@ -66,14 +79,13 @@ luôn hiện (cả khi phát audio của sách), hình trong sách ở mọi vid
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 172 passed, 5 skipped (thêm 2 test: chữ trong hình tròn theo `badge`; video Unit 7 — khung đỏ, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt "…", không câu còn ⚠ ở `phonemes`, lặng dưới 3 giây, từ 5 phút, Kokoro, năm người nói `badge` A–E; test `phonemes` thêm hai câu chữ cái A; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 7: 6 nút video, nút Reading 2 mở đúng phiên) |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 7: 11 nút video, hai nút mở đúng phiên) |
 | `python -m lesson_video check` / `phonemes` (11 kịch bản) | Hợp lệ, không câu nào có ⚠ |
 | `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -` | Không có khoảng lặng từ 3 giây |
 | Xem trước khung hình (`scenepick.py`) và khung hình bản dựng | Khung đỏ đúng chỗ, chữ đủ to, không câu nào bị cắt |
 
 ### Còn treo
 
-- Writing (2 video), Consolidation, Exam practice: Reading (2 video) của Unit 7 — đang dựng, đưa lên ở phần sau.
 - 4 video luyện nói thêm mỗi unit cho Unit 4–7 (file 06 mục 9, P2-57).
 - Video cũ còn khoảng lặng từ 3 giây (P2-71) và câu bị cắt "…" (file 06 mục 7) — người học không muốn sửa video cũ.
 
