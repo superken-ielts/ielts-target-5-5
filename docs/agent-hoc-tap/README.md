@@ -216,9 +216,9 @@ A–E) — file 06 mục 3d, 7, 8.3.
 
 **Đợt 53 (23/12/2026):** IELTS Target 5.0 **Unit 8 · Time** (người học: "tiếp tục unit 8"): 11 video, đưa lên `main` từng
 phần, theo khuôn Unit 7: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 84–86), không có khoảng
-lặng từ 3 giây. Đã lên: Speaking & Vocabulary (9:17; 12:04), Listening (10:13; 11:35), Reading (11:10; 8:04). Còn làm:
-Writing, Consolidation, Exam practice: Writing. Công cụ: `check` đánh ⚠ ký tự mà phông của slide không có (✓ ✗ hiện thành
-ô vuông), `phonemes` đánh ⚠ "Mm" đọc thành em-em và động từ record đọc như danh từ — file 06 mục 3e, 7, 8.4.
+lặng từ 3 giây. Đã lên: Speaking & Vocabulary (9:17; 12:04), Listening (10:13; 11:35), Reading (11:10; 8:04), Writing
+(7:01; 6:15). Còn làm: Consolidation, Exam practice: Writing. Công cụ: `check` đánh ⚠ ký tự mà phông của slide không có (✓
+✗ hiện thành ô vuông), `phonemes` đánh ⚠ "Mm" đọc thành em-em và động từ record đọc như danh từ — file 06 mục 3e, 7, 8.4.
 
 ## Tóm tắt trong năm dòng
 

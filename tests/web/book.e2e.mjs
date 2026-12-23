@@ -255,10 +255,10 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 8 có video Speaking, Listening và Reading (đợt 53: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút Listening 2 mở phiên Listening, nút Reading 3 mở phiên Reading", async () => {
+  await step("Unit 8 có video Speaking, Listening, Reading và Writing (đợt 53: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút Listening 2 mở phiên Listening, nút Reading 3 mở phiên Reading", async () => {
     const u8 = page.locator("#p-book .bk-unit", { hasText: "Unit 8 · Time" });
-    assert.equal(await u8.locator(".bk-vids button").count(), 6);
-    assert.deepEqual(await u8.locator(".bk-vgroup-t").allTextContents(), ["Speaking & Vocabulary", "Listening", "Reading"]);
+    assert.equal(await u8.locator(".bk-vids button").count(), 8);
+    assert.deepEqual(await u8.locator(".bk-vgroup-t").allTextContents(), ["Speaking & Vocabulary", "Listening", "Reading", "Writing"]);
     const labels = await u8.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 8 từ 5 phút: " + labels);
     await u8.locator(".bk-vids button", { hasText: "Listening 2: practise" }).click();

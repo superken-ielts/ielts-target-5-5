@@ -284,7 +284,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 35:* xong **toàn bộ Unit 5** — 11 video (1:16:34), có hình trong sách, đáp án hiện sau (P2-69). IELTS Target 5.0 có 70 video: 58 video theo trang sách và 12 video luyện nói thêm (Unit 1–3). Còn: Unit 6 trở đi (kế hoạch ở file 06 mục 8.2), 4 video luyện nói thêm mỗi unit từ Unit 4 (P2-57).
   - *Đợt 51:* Unit 6 · Place, đưa lên `main` từng phần (P2-86): đủ 11 video, mọi phần có trang trong Course Book.
   - *Đợt 52:* Unit 7 · Movement, đưa lên `main` từng phần (P2-87): đủ 11 video, mọi phần có trang trong Course Book.
-  - *Đợt 53:* Unit 8 · Time, đưa lên `main` từng phần (P2-88): 6 / 11 video.
+  - *Đợt 53:* Unit 8 · Time, đưa lên `main` từng phần (P2-88): 8 / 11 video.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -628,7 +628,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Answer key in sai câu 3 Listening 3C ("allowed to" → not allowed) — video nói rõ; Exam practice, Writing, Consolidation và phần lớn Speaking không có trong Answer key — đáp án suy ra, ghi ở đầu kịch bản.
 
 - [ ] **P2-88** **IELTS Target 5.0 Unit 8 · Time: 11 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 53), theo yêu cầu người học: "tiếp tục unit 8". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3e, 4, 8.4.
-  - Đã lên `main`: `U08-speaking-1` (9:17), `U08-speaking-2` (12:04), `U08-listening-1` (10:13), `U08-listening-2` (11:35), `U08-reading-1` (11:10), `U08-reading-2` (8:04), tổng 1:02:24, không có khoảng lặng từ 3 giây. Còn làm: Writing, Consolidation, Exam practice: Writing.
+  - Đã lên `main`: `U08-speaking-1` (9:17), `U08-speaking-2` (12:04), `U08-listening-1` (10:13), `U08-listening-2` (11:35), `U08-reading-1` (11:10), `U08-reading-2` (8:04), `U08-writing-1` (7:01), `U08-writing-2` (6:15), tổng 1:15:40, không có khoảng lặng từ 3 giây. Còn làm: Consolidation, Exam practice: Writing.
   - Phát Track 84, 85, 86 có phụ đề từng câu (`work/subs.json`: U08-L1C, L2A, L2pro); Track 81–83, 87–88 không có file: Emma, giám khảo và bốn học viên đọc lại.
   - Công cụ: `check` đánh ⚠ ký tự mà phông của slide không có (✓ ✗ hiện thành ô vuông); `phonemes` đánh ⚠ "Mm" đọc thành em-em và động từ record đọc như danh từ.
   - Test: hàm soát chung `_check_ielts_unit_videos` cho Unit 7–8 (có hình với `box`, không `wait` / `echo`, khoảng lặng dưới 3 giây, từ 5 phút, Kokoro, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt, không ký tự thiếu phông, không ⚠ cách đọc); giám khảo và học viên có `badge` Ex, 1–4; `check` bắt ký tự thiếu phông; `phonemes` bắt Mm, record; e2e — thẻ Unit 8.
