@@ -322,7 +322,7 @@ tìm ý; viết và soát thư. Chưa có 4 video luyện nói thêm Unit 4–8 
 
 Bảng in bằng lệnh `coverage` sau đợt 54:
 
-### U09 · Money — 6/7 phần có video, 11 video, 1:42:39
+### U09 · Money — 6/7 phần có video, 12 video, 1:50:19
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -337,10 +337,13 @@ Bảng in bằng lệnh `coverage` sau đợt 54:
 | Writing | sách tr. 117–118 | `U09-writing-2` — Writing 2: introducing opinions | 6:42 | 16 |
 | Consolidation | sách tr. 119 | `U09-consolidation` — Consolidation: Speaking, Vocabulary, Errors | 7:44 | 15 |
 | Exam practice | sách tr. 120–121 | `U09-exam-listening-1` — Exam practice: Listening 1 — a talk about managing money (questions 1–13) | 11:00 | 12 |
+| Exam practice | sách tr. 120–121 | `U09-exam-listening-2` — Exam practice: Listening 2 — a taxi firm and its accountant (questions 14–23) | 7:40 | 10 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 54):** đã có 11 video. Còn làm: Exam practice: Listening (1 video nữa). Track 92–96 có file nên phát
-thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript.
+**Kết luận:** Unit 9 có video cho mọi phần có trang trong Course Book (6/7 phần), 12 video, mọi video có hình trong sách
+và theo khuôn đáp án hiện sau (mục 8.5). Track 92–96 có file nên phát thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không
+có file nên các giọng đọc lại Tapescript. Listening 2 chia hai video theo hai bài nghe. Chưa có 4 video luyện nói thêm
+Unit 4–9 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -465,6 +468,7 @@ thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên
 | 54 | `U09-writing-2` Writing 2 | **Bài viết thứ hai** (252 từ, năm đoạn, khung đỏ theo câu), so với bài thứ nhất, việc của từng đoạn, sáu cụm nêu ý kiến gạch chân nối với cụm cùng nghĩa (To my mind, Clearly, I think it is wrong that, In conclusion, I wonder if), Exam tip nêu ý kiến nhẹ nhàng, nói lại bốn câu gay gắt cho nhẹ hơn | figure, compare, bullets, blanks, qa, practice | Suy ra |
 | 54 | `U09-consolidation` Consolidation | Speaking A nối năm câu với câu nói thêm, **Track 97 đọc lại** (năm người nói về mua sắm), shopping in / shopping for, nói theo, câu đúng về mình (Tom và Mai), Vocabulary: bảng từ về tiền theo loại từ và từ thêm trong unit, Errors tám lỗi | figure, match, compare, practice, qa, blanks, errors, bullets | Suy ra theo Tapescript |
 | 54 | `U09-exam-listening-1` Exam practice: Listening A | Đọc đề câu 1–13, **Track 98 đọc lại** (bài nói về quản lý tiền, phần đầu cho câu 1–6, phần cuối cho câu 7–13), nghe lại câu có đáp án và vì sao phương án khác sai ("You might think …" không phải ý người nói), bốn từ expenses, surplus money, asset, retire | figure, blanks, bullets | Suy ra theo Tapescript |
+| 54 | `U09-exam-listening-2` Exam practice: Listening B | Ảnh bến taxi, bảng câu 14–19, ghi chú câu 20–23, **Track 99 đọc lại** (kế toán James và chủ hãng taxi Mehmet), nghe lại câu có đáp án (câu 15 phải tính 16 − 2), Tom và Mai góp ý cho Mehmet | figure, blanks, qa, bullets | Suy ra theo Tapescript |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -486,7 +490,8 @@ Unit 8 (đợt 53): Mai có trong mọi video; Emma đọc lại Track 81 (`U08-
 
 Unit 9 (đợt 54): Mai có trong mọi video và đọc lại Track 90 (`U09-speaking-1`), cùng Tom đọc Track 91 (`U09-speaking-2`);
 Track 97 (`U09-consolidation`) có năm người nói, hình tròn ghi M1, W1, M2, W2, M3 (`badge`): `am_liam`, `af_sarah`,
-`am_puck`, `bf_emma`, `bm_george`; Track 98 (`U09-exam-listening-1`): Brian Sinclair `bm_george`.
+`am_puck`, `bf_emma`, `bm_george`; Track 98 (`U09-exam-listening-1`): Brian Sinclair `bm_george`; Track 99
+(`U09-exam-listening-2`): James `am_liam`, Mehmet `am_fenrir`.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -614,6 +619,7 @@ dùng cho bài nói mẫu trong thi thử.
 | 1605, 1839, 1985, 13.00 AM, page 99, page 106 | `sixteen oh five`, `eighteen thirty-nine`, `nineteen eighty-five`, `thirteen hundred AM`, `page ninety-nine`, `page a hundred and six` | Năm, giờ, số trang (đợt 53) |
 | p-o-s-s-i-b-l-e, a-p-o-l-o-g-i-z-e (đánh vần) | `P, O, S, S, I, B, L, E`, `Eigh, P, O, L, O, G, I, Z, E` | Chữ in hoa cách nhau bằng dấu phẩy; chữ A viết `Eigh` (đợt 53) |
 | bureau de change, Topshop, £2,000, B-A-R-G-A-I-N (đánh vần) | `byoo-roh duh shonj` hoặc `byoo-roh duh shonzh`, để nguyên, `two thousand pounds`, `B, Eigh, R, G, Eigh, I, N` | Từ mượn tiếng Pháp; số tiền viết bằng chữ (đợt 54) |
+| Mehmet | `Memmet` | Để nguyên thì đọc /ˈmeɪmɪt/ (đợt 54) |
 
 Những lỗi đã gặp và cách tránh:
 
@@ -650,8 +656,9 @@ Những lỗi đã gặp và cách tránh:
   không dựng lại (người học: "ko sửa cái cũ"): sách này `U01-writing-3` (1 câu), `U02-exam-reading` (3), `U03-exam-listening`
   (2); English Unlimited A2 `U05-explore` (1); Oxford Word Skills Basic `U35-my-town` (1).
 - **Slide mở đầu nhiều người nói (đợt 51)**: từ 5 người nói, mỗi thẻ hẹp dưới 240 px và tên bị cắt ("En", "To") → thẻ dọc gọn
-  (hình tròn ở trên, tên và vai ở dưới, căn giữa); từ 4 người nói trở xuống giữ như cũ. `U06-speaking-1` có bảy người nói (test
-  `test_title_slide_fits_many_speakers`).
+  (hình tròn ở trên, tên và vai ở dưới, căn giữa); từ 4 người nói trở xuống giữ như cũ, tên hay vai dài thì
+  thu chữ cho vừa thẻ (đợt 54, "Brian Sinclair" ở `U09-exam-listening-1`; test `test_title_slide_shrinks_a_long_name`).
+  `U06-speaking-1` có bảy người nói (test `test_title_slide_fits_many_speakers`).
 - **Chữ cái A đọc như mạo từ (đợt 52)**: "A G V", "B A A", "Speaker A", "A M" — Kokoro đọc chữ A đứng riêng giữa câu thành
   /ɐ/ (bảng trên đã ghi `eigh`, nhưng lệnh `phonemes` chưa bắt nên lọt vào bản dựng đầu `U07-reading-1`, phải dừng, sửa `say`,
   dựng lại; `U07-speaking-2` dựng lại vì "Speaker A"). Nay bảng KNOWN của `phonemes` có luật: chữ A đứng riêng sau chữ, số hay
@@ -931,7 +938,7 @@ Người học: "tiếp tục unit 9, xong tới đâu push main tới đó". 12
 | Reading (`U09-reading`) | 114–116 | `U09-reading-1` (Reading 1: từ thay thế), `U09-reading-2` (Reading 2: How to Save Money, Key vocabulary) | Answer key Reading 2C; còn lại suy ra | đã lên `main` |
 | Writing (`U09-writing`) | 117–118 | `U09-writing-1` (đề, bài viết dở, mười nhận xét), `U09-writing-2` (bài viết tốt, cụm nêu ý kiến) | Suy ra | đã lên `main` |
 | Consolidation (`U09-consolidation`) | 119 | `U09-consolidation` (Track 97 đọc lại) | Suy ra | đã lên `main` |
-| Exam practice (`U09-exam-practice`) | 120–121 | `U09-exam-listening-1` (A, Track 98), `U09-exam-listening-2` (B, Track 99) | Không có trong Answer key: suy ra theo Tapescript | đang làm |
+| Exam practice (`U09-exam-practice`) | 120–121 | `U09-exam-listening-1` (A, Track 98), `U09-exam-listening-2` (B, Track 99) | Không có trong Answer key: suy ra theo Tapescript | đã lên `main` |
 
 Cách đã làm ở đợt 54:
 - **Thẻ đề in nghiêng (tr. 111)**: khung đỏ thẳng ôm cả dòng chữ nghiêng thì đè lên dòng trên và dòng dưới → chỉ khoanh
@@ -949,6 +956,9 @@ Cách đã làm ở đợt 54:
 - **Hai bài viết mẫu** (165 và 252 từ, đếm bằng script): bài thứ nhất dở có chủ ý (giọng gay gắt, dạng rút gọn, lỗi "films
   stars", "If there wasn't any teachers") — giọng đọc giữ nguyên lỗi, sau đó mới tìm ví dụ cho từng nhận xét; bài thứ hai
   đọc theo đoạn, khung đỏ theo câu. Ảnh cầu thủ ở tr. 117 chỉ tả chung, không nêu tên người trong ảnh.
+- **Exam practice: Listening không có file và không có Answer key**: các giọng đọc lại Track 98, 99 đúng Tapescript. Sách
+  phát mỗi track hai lần; video chia hai phần theo nhóm câu, sau đó người nói đọc lại từng câu có đáp án rồi mới giải
+  thích.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 

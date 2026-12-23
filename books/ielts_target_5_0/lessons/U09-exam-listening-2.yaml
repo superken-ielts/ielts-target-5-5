@@ -1,0 +1,247 @@
+# Video bài giảng Unit 9 · Exam practice: Listening B, câu 14–23 (sách in trang 121, trang PDF 122).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U09-exam-listening-2.yaml
+# Cách viết: khuôn Unit 6–8 (file 06 mục 8.2–8.4): đọc câu hỏi trước, nghe, xong mới hiện tất cả đáp án một lần, rồi nghe lại
+# câu có đáp án; khoảng lặng dưới 3 giây.
+# Track 99 (chủ hãng taxi Mehmet nói chuyện với kế toán James) không có file nghe: hai giọng đọc lại đúng Tapescript (sách in
+# trang 298–299): James `am_liam`, Mehmet `am_fenrir`. Sách phát Track 99 hai lần (câu 14–19, rồi câu 20–23); video phát phần đầu
+# cho câu 14–19, phần sau cho câu 20–23.
+# Answer key không có trang này — đáp án suy ra từ Tapescript:
+#   14 8, 15 14 (16 − 2), 16 flights, 17 bus, 18 business district, 19 in advance (Tapescript: pre-booked);
+#   20 carefully, 21 overall figures, 22 drivers, 23 somewhere else.
+# Cách đọc: bộ đọc phát âm "Mehmet" thành /ˈmeɪmɪt/, nên dòng `say` viết `Memmet` (/ˈmɛmɪt/).
+# Phần thêm: "Mehmet nên làm gì?" — Tom và Mai góp ý.
+# Hình trong sách: ảnh bến taxi, bảng câu 14–19, ghi chú câu 20–23 tr. 121.
+id: U09-exam-listening-2
+activity: U09-exam-practice
+title: "Unit 9 · Money"
+subtitle: "Exam practice: Listening 2 — a taxi firm and its accountant (questions 14–23)"
+title_vi: "Thi thử phần Nghe, câu 14–23: chủ hãng taxi gặp kế toán — điền bảng và ghi chú, mỗi ô tối đa hai từ hoặc một số (Track 99)"
+tag: "UNIT 9 · MONEY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+  james: {name: James, role: accountant, color: "#6A4C93", voice: {kokoro: am_liam, flite: awb}}
+  mehmet: {name: Mehmet, badge: Me, role: owner of a taxi firm, color: "#B5651D", voice: {kokoro: am_fenrir, flite: kal}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to the Exam practice for Unit 9. In this video: Exercise B, questions 14 to 23."
+        say: "Welcome back to the Exam practice for Unit nine. In this video: Exercise B, questions fourteen to twenty-three."
+        vi: "Thi thử phần Nghe, bài B, câu 14–23."
+      - mai: "Is it another talk?"
+      - emma: "No, it's a conversation. Two voices read the recording for you. Read the questions first. The answers come after the listening."
+        say: "No, it's a conversation. Two voices reed the recording for you. Reed the questions first. The answers come after the listening."
+        vi: "Lần này là hội thoại. Track 99 không có file nên hai giọng đọc lại."
+
+  - kind: figure
+    chapter: "Bài B: ảnh và đề"
+    heading: "Listening B · The owner of a taxi firm and his accountant"
+    heading_vi: "Tr. 121 — accountant = kế toán"
+    image: {pdf: course-book, page: 122, clip: [55, 52, 385, 268]}
+    items:
+      - {box: [81, 55.5, 381, 71]}
+      - {box: [80, 77.5, 368.5, 264.5]}
+    lines:
+      - {emma: "You will hear the owner of a taxi firm talking to his accountant.", focus: 0, vi: "owner = chủ; firm = công ty, hãng."}
+      - {mai: "In the photo, there are lots of yellow taxis, and people are putting their bags in.", focus: 1, vi: "Ảnh: nhiều taxi vàng, mọi người đang cất hành lý."}
+      - {tom: "Maybe they've just arrived at an airport.", focus: 1}
+
+  - kind: figure
+    chapter: "Câu 14–19: đọc bảng"
+    heading: "Listening B · Questions 14–19: complete the table"
+    heading_vi: "Tr. 121 — mỗi ô tối đa hai từ hoặc một số"
+    image: {pdf: course-book, page: 122, clip: [74, 272, 446, 368]}
+    items:
+      - {box: [[79, 276.3, 431.5, 288.6], [79, 288.6, 264.5, 300.8]]}
+      - {box: [[249, 316, 275, 328.5], [347.5, 316, 382, 328.5]]}
+      - {box: [80.5, 330.5, 439.5, 346.5]}
+      - {box: [80.5, 348.5, 439.5, 364.5]}
+    lines:
+      - {emma: "For questions 14 to 19, complete the information in the table. Use no more than two words or a number for each answer.", say: "For questions fourteen to nineteen, complete the information in the table. Yooz no more than two words or a number for each answer.", focus: 0, vi: "Điền bảng, mỗi ô tối đa hai từ hoặc một số."}
+      - {emma: "Look at the columns: now, and before. This is a table about changes.", focus: 1, vi: "Hai cột: bây giờ và trước đây."}
+      - {tom: "Number of taxis operating at airport. Now: blank. Before: 10.", say: "Number of taxis operating at airport. Now: blank. Before: ten.", focus: 2, vi: "operate = hoạt động."}
+      - {tom: "Number of taxis operating in city centre. Now: 16. Before: blank.", say: "Number of taxis operating in city centre. Now: sixteen. Before: blank.", focus: 3}
+
+  - kind: figure
+    heading: "Listening B · Questions 16–19"
+    heading_vi: "Tr. 121 — lý do giảm xe ở sân bay, lý do tăng xe ở trung tâm"
+    image: {pdf: course-book, page: 122, clip: [74, 364, 446, 487]}
+    items:
+      - {box: [[81, 369, 219, 395.8], [249, 369, 438.5, 382.3], [249, 382.8, 326, 395.8]]}
+      - {box: [[249, 396.8, 415, 409.6], [249, 410.3, 438.5, 423.3]]}
+      - {box: [[81, 428.3, 231, 455], [249, 428.3, 414, 441.5], [249, 442, 438.5, 455.2]]}
+      - {box: [[249, 455.9, 363, 468.8], [249, 469.3, 438.5, 482.6]]}
+      - {box: [[249, 369, 438.5, 395.8], [249, 396.8, 438.5, 423.3], [249, 428.3, 438.5, 482.6]]}
+    lines:
+      - {mai: "Reasons for reduction of drivers at airport. 15% fewer, blank, arriving at airport.", say: "Reasons for reduction of drivers at airport. Fifteen per cent fewer, blank, arriving at airport.", focus: 0, vi: "reduction = sự giảm bớt; fewer = ít hơn."}
+      - {mai: "Fewer evening arrivals so more people use the, blank.", say: "Fewer evening arrivals so more people yooz the, blank.", focus: 1, vi: "arrival = chuyến đến."}
+      - {tom: "Reasons for increase of city-centre drivers. More people to use taxis in the central, blank.", say: "Reasons for increase of city-centre drivers. More people to yooz taxis in the central, blank.", focus: 2, vi: "increase = sự tăng lên."}
+      - {tom: "More people to book taxis, blank.", focus: 3, vi: "book = đặt trước."}
+      - {emma: "Think about the missing words. Numbers 14 and 15 are numbers. Number 16 is a plural noun, because fewer comes before it. Pause the video and read the table again.", say: "Think about the missing words. Numbers fourteen and fifteen are numbers. Number sixteen is a plural noun, because fewer comes before it. Pause the video and reed the table again.", focus: 4, pause: 1.5, vi: "Câu 14, 15 là số; câu 16 là danh từ số nhiều sau fewer."}
+
+  - kind: figure
+    chapter: "Câu 14–19: nghe (Track 99)"
+    heading: "Listening B · Listen: questions 14–19"
+    heading_vi: "Track 99, phần đầu — viết đáp án khi nghe"
+    image: {pdf: course-book, page: 122, clip: [74, 312, 446, 487]}
+    roles: {james: "Track 99", mehmet: "Track 99"}
+    items:
+      - {box: [249, 333, 286.5, 346]}
+      - {box: [297.5, 369, 437.5, 382.3]}
+      - {box: [283, 410.3, 438.5, 423.3]}
+      - {box: [348.3, 351, 385.5, 364]}
+      - {box: [249, 442, 438.5, 455.2]}
+      - {box: [249, 469.3, 438.5, 482.6]}
+      - {box: [80, 315, 441, 484]}
+    lines:
+      - {james: "Hello, Mehmet. How are you?", say: "Hello, Memmet. How are you?"}
+      - {mehmet: "Oh, good morning, James. I'm not too bad. I'm glad you could come and see me."}
+      - {james: "Yes, when you spoke to me on the phone I got the impression that things are not going so well. Is there a problem?"}
+      - {mehmet: "Please sit down. Would you like a coffee?"}
+      - {james: "No, I'm OK – I had a coffee on the train. So, Mehmet, tell me.", say: "No, I'm OK – I had a coffee on the train. So, Memmet, tell me."}
+      - {mehmet: "I'm very worried. I just don't understand what's been happening recently – business is down, and the money is just not coming in like it was."}
+      - {james: "Mm, well, have you made any changes to the way you operate the business – changes that could affect profit?", say: "Hmm, well, have you made any changes to the way you operate the business – changes that could affect profit?"}
+      - {mehmet: "Well, yes. I've cut the number of drivers operating at the airport.", focus: 0}
+      - {james: "By how many?", focus: 0}
+      - {mehmet: "Down from ten to eight.", focus: 0}
+      - {james: "Why?", focus: 1}
+      - {mehmet: "Because I expected a fall in the number of people using the airport. The number of flights coming in has reduced by fifteen per cent.", focus: 1}
+      - {mehmet: "There are fewer evening arrivals – during the day, more people take a bus into the city centre – it saves them a lot of money, and it doesn't take that long. The drivers were waiting longer for customers.", focus: 2}
+      - {james: "OK. Have you made any other changes?", focus: 3}
+      - {mehmet: "No. Well, I transferred the two airport drivers to the city centre.", focus: 3}
+      - {james: "Why did you do that?", focus: 4}
+      - {mehmet: "Well, I didn't want to just dismiss them. It wouldn't be fair. Anyway, I predicted a rise in business in the central business district – everyone is talking about expansion there – more jobs and so on.", focus: 4}
+      - {mehmet: "I expected more people to use pre-booked taxis.", say: "I expected more people to yooz pre-booked taxis.", focus: 5}
+      - {james: "So, you've reduced the number of drivers operating at the airport, and increased the number of drivers operating in the city centre?", focus: 3}
+      - {mehmet: "Yes, James. I've explained that.", focus: 3}
+      - {james: "So, how many drivers do you now have operating in the city centre?", focus: 3}
+      - {mehmet: "Sixteen.", focus: 3}
+      - {emma: "Pause the video and complete the table.", focus: 6, pause: 1.5, vi: "Tạm dừng video và hoàn thành bảng."}
+
+  - kind: blanks
+    chapter: "Câu 14–19: đáp án"
+    heading: "Listening B · Answers: questions 14–19"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — dòng Tip: chỗ nghe được đáp án"
+    items:
+      - {n: 14, q: "Taxis at the airport now: ___", answer: "8", tip: "\"Down from ten to eight.\""}
+      - {n: 15, q: "Taxis in the city centre before: ___", answer: "14", tip: "Bây giờ 16, trong đó hai người chuyển từ sân bay sang: 16 − 2 = 14"}
+      - {n: 16, q: "15% fewer ___ arriving at airport.", answer: "flights", tip: "\"The number of flights coming in has reduced by fifteen per cent.\""}
+      - {n: 17, q: "Fewer evening arrivals so more people use the ___.", answer: "bus", tip: "\"more people take a bus into the city centre\""}
+      - {n: 18, q: "More people to use taxis in the central ___.", answer: "business district", tip: "\"a rise in business in the central business district\""}
+      - {n: 19, q: "More people to book taxis ___.", answer: "in advance", tip: "\"pre-booked\" = booked in advance: đặt trước"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["14", "15", "16", "17", "18", "19"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mehmet: "Down from ten to eight.", focus: 0}
+      - {tom: "Fourteen: eight. Ten is the old number.", focus: 0}
+      - {mehmet: "I transferred the two airport drivers to the city centre.", focus: 1}
+      - {mai: "Fifteen: fourteen. Now there are sixteen. Two came from the airport, so there were fourteen before.", focus: 1, vi: "16 − 2 = 14."}
+      - {emma: "Well done! In the test, you sometimes have to do a little maths.", focus: 1, vi: "Đôi khi phải tính một chút."}
+      - {mehmet: "The number of flights coming in has reduced by fifteen per cent.", focus: 2}
+      - {tom: "Sixteen: flights, with an s.", say: "Sixteen: flights, with an ess.", focus: 2}
+      - {mehmet: "During the day, more people take a bus into the city centre.", focus: 3}
+      - {mai: "Seventeen: bus.", focus: 3}
+      - {mehmet: "I predicted a rise in business in the central business district.", focus: 4}
+      - {tom: "Eighteen: business district. That's the part of the city with offices and banks.", focus: 4, vi: "business district = khu văn phòng, ngân hàng."}
+      - {mehmet: "I expected more people to use pre-booked taxis.", say: "I expected more people to yooz pre-booked taxis.", focus: 5}
+      - {emma: "Nineteen: in advance. Pre-booked taxis are taxis that you book in advance: before you need them.", focus: 5, vi: "in advance = trước; pre- = trước."}
+
+  - kind: figure
+    chapter: "Câu 20–23: đọc ghi chú"
+    heading: "Listening B · Questions 20–23: complete the notes"
+    heading_vi: "Tr. 121 — mỗi ô tối đa hai từ hoặc một số"
+    image: {pdf: course-book, page: 122, clip: [70, 488, 446, 634]}
+    items:
+      - {box: [[79, 493, 423, 505.4], [79, 505.4, 194, 517.6]]}
+      - {box: [[75, 522, 441.5, 535.3], [95, 535.6, 132, 548.6]]}
+      - {box: [[75, 548.8, 408, 562], [95, 562.2, 163.5, 575.3]]}
+      - {box: [[75, 575.6, 418, 588.9], [95, 589.1, 130.5, 602.2]]}
+      - {box: [[75, 602.5, 425.5, 615.8], [95, 616, 178, 629.3]]}
+      - {box: [73, 520.5, 443.5, 631]}
+    lines:
+      - {emma: "For questions 20 to 23, complete the notes. Use no more than two words or a number for each answer.", say: "For questions twenty to twenty-three, complete the notes. Yooz no more than two words or a number for each answer.", focus: 0, vi: "Hoàn thành ghi chú, tối đa hai từ hoặc một số."}
+      - {tom: "Twenty. James thinks that Mehmet made a decision without thinking, blank, enough.", say: "Twenty. James thinks that Memmet made a decision without thinking, blank, enough.", focus: 1, vi: "make a decision = quyết định."}
+      - {tom: "Twenty-one. Mehmet looked at the, blank, and not at the separate sides of his business.", say: "Twenty-one. Memmet looked at the, blank, and not at the separate sides of his business.", focus: 2, vi: "separate sides = từng mảng riêng."}
+      - {mai: "Twenty-two. James thinks that Mehmet now has too many, blank, working for him.", say: "Twenty-two. James thinks that Memmet now has too many, blank, working for him.", focus: 3}
+      - {mai: "Twenty-three. Mehmet says that people could find a job, blank, and might not come back to him.", say: "Twenty-three. Memmet says that people could find a job, blank, and might not come back to him.", focus: 4}
+      - {emma: "Number 20 is an adverb: how did he think? Number 22 is a plural noun. Pause the video and read the notes again.", say: "Number twenty is an adverb: how did he think? Number twenty-two is a plural noun. Pause the video and reed the notes again.", focus: 5, pause: 1.5, vi: "Câu 20: trạng từ (nghĩ thế nào?); câu 22: danh từ số nhiều."}
+
+  - kind: figure
+    chapter: "Câu 20–23: nghe"
+    heading: "Listening B · Listen: questions 20–23"
+    heading_vi: "Track 99, phần sau — viết đáp án khi nghe"
+    image: {pdf: course-book, page: 122, clip: [70, 488, 446, 634]}
+    roles: {james: "Track 99", mehmet: "Track 99"}
+    items:
+      - {box: [[75, 522, 441.5, 535.3], [95, 535.6, 132, 548.6]]}
+      - {box: [[75, 548.8, 408, 562], [95, 562.2, 163.5, 575.3]]}
+      - {box: [[75, 575.6, 418, 588.9], [95, 589.1, 130.5, 602.2]]}
+      - {box: [[75, 602.5, 425.5, 615.8], [95, 616, 178, 629.3]]}
+      - {box: [73, 520.5, 443.5, 631]}
+    lines:
+      - {james: "Did you look carefully at the profitability of airport taxis and city-centre taxis when you made your decision?", focus: 0}
+      - {mehmet: "You mean, separately? No, not really. I just looked at the overall figures, and then made predictions.", focus: 1}
+      - {james: "Mm, it might have been better to lay off two or three of the airport drivers – at least for a month or two – and then re-employ them if business improved.", say: "Hmm, it might have been better to lay off two or three of the airport drivers – at least for a month or two – and then re-employ them if business improved.", focus: 2}
+      - {mehmet: "No, all the drivers have worked for the company for a long time – they have families to support. I couldn't do that.", focus: 2}
+      - {mehmet: "Anyway, who says they would be available when I wanted to re-employ them? They might find a job somewhere else. Good drivers are difficult to find.", focus: 3}
+      - {james: "Mehmet – I think you're trying to keep everyone happy. You must think more like a businessman. It seems clear to me that the problem here is that …", say: "Memmet – I think you're trying to keep everyone happy. You must think more like a businessman. It seems clear to me that the problem here is that,", focus: 4}
+      - {emma: "Pause the video and complete the notes.", focus: 4, pause: 1.5, vi: "Tạm dừng video và hoàn thành ghi chú."}
+
+  - kind: blanks
+    chapter: "Câu 20–23: đáp án"
+    heading: "Listening B · Answers: questions 20–23"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — dòng Tip: chỗ nghe được đáp án"
+    items:
+      - {n: 20, q: "… made a decision without thinking ___ enough.", answer: "carefully", tip: "\"Did you look carefully at the profitability …?\""}
+      - {n: 21, q: "Mehmet looked at the ___ and not at the separate sides …", answer: "overall figures", tip: "overall figures = con số chung của cả công ty"}
+      - {n: 22, q: "James thinks that Mehmet now has too many ___ working for him.", answer: "drivers", tip: "\"lay off two or three of the airport drivers\": cho nghỉ việc tạm thời"}
+      - {n: 23, q: "… people could find a job ___ and might not come back to him.", answer: "somewhere else", tip: "\"They might find a job somewhere else.\""}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["20", "21", "22", "23"]
+        vi: "Đây là toàn bộ đáp án."
+      - {james: "Did you look carefully at the profitability of airport taxis and city-centre taxis?", focus: 0}
+      - {tom: "Twenty: carefully. Mehmet didn't think carefully enough.", say: "Twenty: carefully. Memmet didn't think carefully enough.", focus: 0}
+      - {mehmet: "I just looked at the overall figures, and then made predictions.", focus: 1}
+      - {mai: "Twenty-one: overall figures. He looked at one big number for the whole business.", focus: 1}
+      - {james: "It might have been better to lay off two or three of the airport drivers.", focus: 2}
+      - {emma: "Twenty-two: drivers. To lay off workers is to stop giving them work, so James thinks there are too many.", focus: 2, vi: "lay off = cho nghỉ việc (vì ít việc)."}
+      - {mehmet: "They might find a job somewhere else.", focus: 3}
+      - {tom: "Twenty-three: somewhere else. In another company.", focus: 3}
+      - {emma: "How many did you get right? If you missed one, listen to that part again.", focus: 3, vi: "Bạn đúng mấy câu? Sai câu nào thì nghe lại đoạn đó."}
+
+  - kind: qa
+    chapter: "Nói: Mehmet nên làm gì?"
+    heading: "Speaking · What should Mehmet do?"
+    heading_vi: "Tạm dừng video sau câu hỏi và trả lời trước, rồi nghe Tom và Mai"
+    items:
+      - {q: "What is Mehmet's problem?", a: "Business is down. He has fewer customers, but he still pays the same number of drivers.", ask: emma, by: tom}
+      - {q: "What should he do?", a: "In my opinion, he should look at the airport and the city centre separately. Then he can see where he makes a profit.", ask: emma, by: tom}
+      - {q: "Is he right to keep all his drivers?", a: "I think it's kind. They have families, and good drivers are difficult to find. Perhaps they could work fewer hours.", ask: emma, by: mai}
+    lines:
+      - {emma: "What is Mehmet's problem?", say: "What is Memmet's problem?", focus: 0, pause: 1.5}
+      - {tom: "Business is down. He has fewer customers, but he still pays the same number of drivers.", reveal: 0}
+      - {emma: "Tom, you study Business. What should he do?", focus: 1, pause: 1.5}
+      - {tom: "In my opinion, he should look at the airport and the city centre separately. Then he can see where he makes a profit.", reveal: 1, vi: "make a profit = có lãi."}
+      - {emma: "Is he right to keep all his drivers?", focus: 2, pause: 1.5}
+      - {mai: "I think it's kind. They have families, and good drivers are difficult to find. Perhaps they could work fewer hours.", reveal: 2}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Read the table first: numbers, plural nouns, two words?", vi: "Đọc bảng trước: cần số, danh từ số nhiều hay cụm hai từ?"}
+      - {en: "Down from ten to eight: now 8, before 10", vi: "Nghe kỹ số nào là bây giờ, số nào là trước đây"}
+      - {en: "Same meaning, different words: pre-booked = in advance", vi: "Cùng nghĩa, khác từ"}
+      - {en: "business district · overall figures · lay off · somewhere else", vi: "Từ và cụm từ đáng nhớ"}
+    lines:
+      - {emma: "Let's review. Read the table first. Do you need a number, a plural noun, or two words?", say: "Let's review. Reed the table first. Do you need a number, a plural noun, or two words?", focus: 0}
+      - {tom: "Be careful with numbers. Down from ten to eight: now it's eight.", focus: 1}
+      - {mai: "Listen for the same meaning in different words: pre-booked, and in advance.", focus: 2}
+      - {emma: "That's the end of Unit 9. You can talk about money, read about it, and give your opinion. Well done!", say: "That's the end of Unit nine. You can talk about money, reed about it, and give your opinion. Well done!", focus: 3, vi: "Hết Unit 9. Chúc mừng bạn!"}
