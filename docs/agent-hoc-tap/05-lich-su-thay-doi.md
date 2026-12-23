@@ -5,6 +5,54 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 55 — 23/12/2026: IELTS Target 5.0 Unit 10 · Feelings — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading.
+Checklist P2-91 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3g, 4, 8.6.
+
+### Yêu cầu
+
+Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10 · Feelings (sách in tr. 122–133), unit cuối của Section 2. Vẫn theo các
+yêu cầu cũ: xong tới đâu đẩy `main` tới đó, không sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả khi phát audio của
+sách), hình trong sách ở mọi video, đáp án hiện sau.
+
+### Đã làm
+
+- **`U10-speaking-1`** (tr. 122–123, 8:21): hai câu hỏi về cảm xúc, 16 tính từ, mười một tranh (Track 101 không có file:
+  Tom và Mai đọc), trọng âm và đuôi -ed, Grammar check be / get / make + tính từ, bored / boring, năm lỗi hay gặp,
+  Pronunciation check âm mũi (Track 102: Mai đọc).
+- **`U10-speaking-2`** (tr. 123, 8:30): sáu câu hỏi về cảm xúc (Track 103 không có file: giám khảo và hai sinh viên đọc
+  lại), ghi chú, câu trả lời của Tom và Mai, sáu tính từ mạnh, ba câu điền từ (Track 104 đọc lại), Watch out, very hay
+  absolutely.
+- **`U10-speaking-3`** (tr. 123, 6:31): Exam tip, hai thẻ đề Phần 2 với ghi chú và bài nói mẫu của Tom và Mai, từ ngữ kể
+  chuyện, câu hỏi nối, đến lượt bạn.
+- **Phụ đề audio**: chép lời U10-L1B, L1D, L2A, L3A, L3B bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
+  `work/subs.json`, ghi `sub` bằng `subs --write`.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3` (`.yaml`, `.mp4`), `lessons.json` | 3 video Unit 10 |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U10-L1B…L3B.json`, `.txt` | Phụ đề Track 106–110 |
+| `agents/tests/test_lesson_video.py` | Test video Unit 10 (hàm soát chung của Unit 7–9, khoảng lặng đo bằng ffmpeg) |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 10: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3g mới, mục 4, mục 8.6, mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-91; đợt 55 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 55 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 178 passed, 5 skipped |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 3 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (3 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+
 ## Đợt 54 — 23/12/2026: IELTS Target 5.0 Unit 9 · Money — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 53 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Listening — đủ 12 video.

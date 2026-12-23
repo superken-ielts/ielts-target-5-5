@@ -1,10 +1,11 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–9, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–10, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
-8.4) và Unit 9 (đợt 54, mục 8.5): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào
-app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3
-đã có, Unit 4–9 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
+8.4), Unit 9 (đợt 54, mục 8.5) và Unit 10 (đợt 55, mục 8.6): phần nào đã có video, phần nào chưa và vì sao, cách làm một
+video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói
+thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–10 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở
+**mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -47,7 +48,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10
 ```
 
 ---
@@ -345,6 +346,28 @@ và theo khuôn đáp án hiện sau (mục 8.5). Track 92–96 có file nên ph
 có file nên các giọng đọc lại Tapescript. Listening 2 chia hai video theo hai bài nghe. Chưa có 4 video luyện nói thêm
 Unit 4–9 (mục 9, P2-57).
 
+## 3g. Unit 10 · Feelings — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 55:
+
+### U10 · Feelings — 1/7 phần có video, 3 video, 23:21
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-1` — Speaking 1, Vocabulary 1: situations and feelings | 8:21 | 15 |
+| Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-2` — Speaking 2, Vocabulary 2: how you feel, extreme adjectives | 8:30 | 15 |
+| Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-3` — Speaking part 2: something exciting, a surprise | 6:31 | 12 |
+| Listening | Listening tr. 124–125 | **chưa có video** | — | — |
+| Reading | sách tr. 126–128 | **chưa có video** | — | — |
+| Writing | sách tr. 129–130 | **chưa có video** | — | — |
+| Consolidation | sách tr. 131 | **chưa có video** | — | — |
+| Exam practice | sách tr. 132–133 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 55):** đã có 3 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading. Track
+106–110 có file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại
+Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -469,6 +492,9 @@ Unit 4–9 (mục 9, P2-57).
 | 54 | `U09-consolidation` Consolidation | Speaking A nối năm câu với câu nói thêm, **Track 97 đọc lại** (năm người nói về mua sắm), shopping in / shopping for, nói theo, câu đúng về mình (Tom và Mai), Vocabulary: bảng từ về tiền theo loại từ và từ thêm trong unit, Errors tám lỗi | figure, match, compare, practice, qa, blanks, errors, bullets | Suy ra theo Tapescript |
 | 54 | `U09-exam-listening-1` Exam practice: Listening A | Đọc đề câu 1–13, **Track 98 đọc lại** (bài nói về quản lý tiền, phần đầu cho câu 1–6, phần cuối cho câu 7–13), nghe lại câu có đáp án và vì sao phương án khác sai ("You might think …" không phải ý người nói), bốn từ expenses, surplus money, asset, retire | figure, blanks, bullets | Suy ra theo Tapescript |
 | 54 | `U09-exam-listening-2` Exam practice: Listening B | Ảnh bến taxi, bảng câu 14–19, ghi chú câu 20–23, **Track 99 đọc lại** (kế toán James và chủ hãng taxi Mehmet), nghe lại câu có đáp án (câu 15 phải tính 16 − 2), Tom và Mai góp ý cho Mehmet | figure, blanks, qa, bullets | Suy ra theo Tapescript |
+| 55 | `U10-speaking-1` Speaking 1, Vocabulary 1, Grammar check, Pronunciation check | Hai câu hỏi về cảm xúc (Mai và Tom trả lời), 16 tính từ chỉ cảm xúc, mười một tranh vẽ người (họ cảm thấy thế nào, vì sao), **Track 101 đọc lại** với nhãn tên cảm xúc trên từng tranh, trọng âm và đuôi -ed, Grammar check (be / get / make + tính từ, bored hay boring), năm lỗi hay gặp, Pronunciation check âm mũi trong frightened, certainly, important (**Track 102 đọc lại**), nói theo | figure, qa, blanks, bullets, errors, practice | Suy ra theo Tapescript |
+| 55 | `U10-speaking-2` Speaking 2, Vocabulary 2 | Sáu câu hỏi về cảm xúc, **Track 103 đọc lại** (giám khảo và hai sinh viên), ghi chú, Tom và Mai trả lời, bốn câu hỏi thêm, sáu cặp tính từ thường – tính từ mạnh (good – fantastic, angry – furious …), **Track 104 đọc lại** và ba câu điền từ, khung Watch out, very hay absolutely, năm câu nói theo | figure, blanks, qa, compare, errors, practice, bullets | Suy ra theo Tapescript |
+| 55 | `U10-speaking-3` Speaking 2D–E, Exam tip | Exam tip Phần 2, hai thẻ đề (một việc thú vị, một điều bất ngờ), ghi chú và bài nói mẫu của Tom (trận chung kết bóng rổ, 142 từ) và Mai (học sinh cũ tới thăm, 146 từ), từ ngữ kể chuyện (quá khứ đơn, suddenly, at first …), câu hỏi nối của giám khảo, đổi thẻ với bạn (2E), đến lượt bạn | figure, bullets, letter, qa, practice | Suy ra; bài nói mẫu |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -492,6 +518,9 @@ Unit 9 (đợt 54): Mai có trong mọi video và đọc lại Track 90 (`U09-sp
 Track 97 (`U09-consolidation`) có năm người nói, hình tròn ghi M1, W1, M2, W2, M3 (`badge`): `am_liam`, `af_sarah`,
 `am_puck`, `bf_emma`, `bm_george`; Track 98 (`U09-exam-listening-1`): Brian Sinclair `bm_george`; Track 99
 (`U09-exam-listening-2`): James `am_liam`, Mehmet `am_fenrir`.
+
+Unit 10 (đợt 55): Mai có trong mọi video; Tom và Mai đọc lại Track 101, Mai đọc Track 102 (`U10-speaking-1`); Track 103,
+104 (`U10-speaking-2`) có giám khảo `bm_george`, hai sinh viên `af_sarah`, `am_puck`, hình tròn ghi Ex, 1, 2 (`badge`).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -960,6 +989,25 @@ Cách đã làm ở đợt 54:
   phát mỗi track hai lần; video chia hai phần theo nhóm câu, sau đó người nói đọc lại từng câu có đáp án rồi mới giải
   thích.
 
+### 8.6 Unit 10 · Feelings (sách in tr. 122–133, trang PDF 123–134): cách đã làm (đợt 55)
+
+Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10, unit cuối của Section 2. 13 video theo khuôn Unit 9 (mục 8.5), đưa lên
+`main` từng phần (bảng độ phủ ở mục 3g, lịch sử ở mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U10-speaking-vocab`) | 122–123 | `U10-speaking-1` (Speaking 1, Vocabulary 1, Grammar check, Pronunciation check), `U10-speaking-2` (Speaking 2A–C, Vocabulary 2, Watch out), `U10-speaking-3` (Phần 2: Speaking 2D–E, Exam tip) | Track 101–104 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U10-listening`) | 124–125 | `U10-listening-1` (Listening 1, Track 106–107), `U10-listening-2` (Listening 2, Track 107 nghe lại), `U10-listening-3` (Listening 3, Track 109–110, Key vocabulary) | Answer key Listening 3B; còn lại theo Tapescript | đang làm |
+| Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đang làm |
+| Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đang làm |
+| Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đang làm |
+| Exam practice (`U10-exam-practice`) | 132–133 | `U10-exam-reading-1` (A, câu 1–6), `U10-exam-reading-2` (câu 7–12) | Không có trong Answer key: suy ra từ bài đọc | đang làm |
+
+Cách đã làm ở đợt 55:
+- **Mười một tranh nhỏ (tr. 122)**: bản nháp đầu đặt dải tranh cạnh đáp án thì tranh quá bé → một cảnh `blanks` hiện đủ 11
+  đáp án, rồi cảnh `figure` cả chiều rộng, mỗi tranh có `label` tên cảm xúc lúc Tom và Mai đọc Track 101. Nhãn che số thứ
+  tự của tranh nên ghi luôn số trong nhãn ("3 · disappointed").
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1112,6 +1160,16 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   (`U09-reading-2`); đi mua quần áo mà hay về nhà với một cuốn sách mới; thích trò chuyện với người bán ở chợ
   (`U09-consolidation`); không có ô tô, có chiếc xe đạp tốt; cuối tháng gửi tiền dư vào tài khoản tiết kiệm
   (`U09-exam-listening-1`).
+
+Đợt 55 (video sách Unit 10) thêm:
+- Tom: hay giấu cảm xúc nhưng chị gái luôn nhận ra; hôm sau có bài kiểm tra (`U10-speaking-1`); háo hức nhất dịp Tết về Đà
+  Lạt; chán khi phải xếp hàng dài; cuối tuần trước hụt vé phim mới; lo thi cử và tiền cuối tháng (`U10-speaking-2`); tháng
+  trước đội bóng rổ thắng trận chung kết giải các trường đại học (lần đầu dự giải, ghi điểm lúc còn mười giây, khoảng 300
+  người xem) (`U10-speaking-3`).
+- Mai: khóc khi xem phim buồn và hay cười; thứ bảy không có lớp (`U10-speaking-1`); vui khi học sinh nói tiếng Anh ngoài
+  giờ học, tự hào khi các em thi đỗ, giận khi có người vứt rác xuống sông; tháng trước bay ra Hà Nội, hồi hộp lúc cất cánh
+  (`U10-speaking-2`); hai tuần trước một học sinh của lớp đầu tiên (năm năm trước) mang hoa tới thăm, nay học đại học và
+  muốn làm giáo viên tiếng Anh (`U10-speaking-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
