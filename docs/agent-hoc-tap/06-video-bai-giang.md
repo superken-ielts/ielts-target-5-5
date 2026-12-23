@@ -350,7 +350,7 @@ Unit 4–9 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 55:
 
-### U10 · Feelings — 2/7 phần có video, 6 video, 58:35
+### U10 · Feelings — 3/7 phần có video, 8 video, 1:18:03
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -360,14 +360,15 @@ Bảng in bằng lệnh `coverage` sau đợt 55:
 | Listening | Listening tr. 124–125 | `U10-listening-1` — Listening 1: preparing to listen | 11:47 | 10 |
 | Listening | Listening tr. 124–125 | `U10-listening-2` — Listening 2: classifying | 10:28 | 12 |
 | Listening | Listening tr. 124–125 | `U10-listening-3` — Listening 3: practise classifying | 12:59 | 15 |
-| Reading | sách tr. 126–128 | **chưa có video** | — | — |
+| Reading | sách tr. 126–128 | `U10-reading-1` — Reading 1–2: topic sentences, Life Can Be Stressful | 10:31 | 17 |
+| Reading | sách tr. 126–128 | `U10-reading-2` — Reading 3: practise predicting, Happy People Do More Work! | 8:57 | 17 |
 | Writing | sách tr. 129–130 | **chưa có video** | — | — |
 | Consolidation | sách tr. 131 | **chưa có video** | — | — |
 | Exam practice | sách tr. 132–133 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 55):** đã có 6 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Reading. Track 106–110 có
-file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 55):** đã có 8 video. Còn làm: Writing, Consolidation, Exam practice: Reading. Track 106–110 có file nên
+phát thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -499,6 +500,8 @@ file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 111–
 | 55 | `U10-listening-1` Listening 1 | Bốn câu hỏi về phobia, **phát Track 106 có phụ đề** (khung đỏ ở câu hỏi đang được trả lời), nghe lại câu có đáp án, năm ảnh (máy bay, thang máy, diễn giả, nhện, đám đông), **phát trọn Track 107 có phụ đề** và xếp thứ tự năm nỗi sợ, đọc tên năm nỗi sợ, nói về nỗi sợ của mình | figure, blanks, practice, bullets + `track` | Suy ra theo Tapescript |
 | 55 | `U10-listening-2` Listening 2, Question-type tip | Dạng bài classify: bốn chữ cái P, H, T, C, sáu từ cần biết, **nghe lại Track 107** theo từng nỗi sợ, đáp án kèm nghe lại câu có ý đó, năm nhận xét T / F về bài vừa làm, Question-type tip, bốn bước làm bài, đố vui năm người – năm nỗi sợ, tả một nỗi sợ | figure, bullets, blanks, practice + `track` | Suy ra theo Tapescript |
 | 55 | `U10-listening-3` Listening 3, Key vocabulary | Năm ảnh, sáu từ cần biết, **phát Track 109 có phụ đề** (ba đoạn), nối ảnh, Question-type tip, đọc sáu câu và đoán cách nói khác, nghe lại Track 109 (lời dẫn Track 110), đáp án theo Answer key kèm nghe lại từng câu, tự soát bài 3D, Key vocabulary bốn câu, Tom và Mai nói về nỗi sợ hồi nhỏ | figure, bullets, blanks, qa, practice + `track` | Answer key Listening 3B; còn lại suy ra |
+| 55 | `U10-reading-1` Reading 1–2, Exam tip | Ba định nghĩa về stress, nguyên nhân gây stress (Tom và Mai), câu chủ đề là gì, bảy câu chủ đề, ba câu hỏi đoán nội dung, bố cục bài đọc, bảy ý thuộc đoạn nào, sáu từ cần biết, đọc bài "Life Can Be Stressful" với khung đỏ ở câu đang đọc, đáp án kèm vị trí trong bài, Exam tip, nói về stress của mình | figure, qa, blanks, bullets, practice | Suy ra từ bài đọc |
+| 55 | `U10-reading-2` Reading 3, Key vocabulary | Sáu câu chủ đề A–F, bố cục bài đọc, đoán câu 1–6 ở đoạn nào, đọc bài "Happy People Do More Work!", đáp án 1–6, đọc và đoán loại từ của tóm tắt 7–14, đáp án kèm lý do không chọn friends / decide, bài D–E, bốn động từ (appreciate, trust, respect, deal with), điều làm Tom và Mai vui khi đi làm | figure, bullets, blanks, qa, practice | Answer key Reading 3C; Key vocabulary suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1003,7 +1006,7 @@ Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10, uni
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U10-speaking-vocab`) | 122–123 | `U10-speaking-1` (Speaking 1, Vocabulary 1, Grammar check, Pronunciation check), `U10-speaking-2` (Speaking 2A–C, Vocabulary 2, Watch out), `U10-speaking-3` (Phần 2: Speaking 2D–E, Exam tip) | Track 101–104 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U10-listening`) | 124–125 | `U10-listening-1` (Listening 1, Track 106–107), `U10-listening-2` (Listening 2, Track 107 nghe lại), `U10-listening-3` (Listening 3, Track 109–110, Key vocabulary) | Answer key Listening 3B; còn lại theo Tapescript | đã lên `main` |
-| Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đang làm |
+| Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
 | Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đang làm |
 | Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đang làm |
 | Exam practice (`U10-exam-practice`) | 132–133 | `U10-exam-reading-1` (A, câu 1–6), `U10-exam-reading-2` (câu 7–12) | Không có trong Answer key: suy ra từ bài đọc | đang làm |
@@ -1019,6 +1022,10 @@ Cách đã làm ở đợt 55:
   theo từng nỗi sợ và bỏ câu xã giao của người dẫn; khung đỏ chỉ ở câu hỏi đang nghe, không để lộ đáp án.
 - **Đáp án có hai cách hiểu, video nói rõ**: Listening 3B câu 2 key cho A (đoạn 1: tránh lên đỉnh tòa nhà cao), nhưng đoạn
   3 cũng có "stay away from museums" (bảo tàng là nơi công cộng) — Emma giải thích vì sao viết C cũng hiểu được.
+- **Sách in thiếu chữ (tr. 126)**: câu chủ đề đoạn 4 in "There is lot of stress in people's personal relationships" —
+  video đọc câu đúng ("a lot of") và Emma nói rõ sách in thiếu.
+- **Dùng câu chủ đề trước khi đọc**: hai video Reading đọc riêng các câu chủ đề, vẽ bố cục bài rồi mới đọc bài; đáp án nào
+  cũng nói rõ nằm ở đoạn mấy. Đoạn chữ nhỏ cắt theo từng nhóm đoạn cho chữ đủ to.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1177,12 +1184,15 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Tom: hay giấu cảm xúc nhưng chị gái luôn nhận ra; hôm sau có bài kiểm tra (`U10-speaking-1`); háo hức nhất dịp Tết về Đà
   Lạt; chán khi phải xếp hàng dài; cuối tuần trước hụt vé phim mới; lo thi cử và tiền cuối tháng (`U10-speaking-2`); tháng
   trước đội bóng rổ thắng trận chung kết giải các trường đại học (lần đầu dự giải, ghi điểm lúc còn mười giây, khoảng 300
-  người xem) (`U10-speaking-3`); không sợ độ cao; bạn thân (Khoa) thì tránh nhà cao tầng (`U10-listening-3`).
+  người xem) (`U10-speaking-3`); không sợ độ cao; bạn thân (Khoa) thì tránh nhà cao tầng (`U10-listening-3`); tuần sau có
+  hai bài thi; hàng xóm ồn, hay mở tiệc đúng lúc ôn thi (`U10-reading-1`); pha được mười loại cà phê; sếp tin tưởng giao
+  chìa khóa quán (`U10-reading-2`).
 - Mai: khóc khi xem phim buồn và hay cười; thứ bảy không có lớp (`U10-speaking-1`); vui khi học sinh nói tiếng Anh ngoài
   giờ học, tự hào khi các em thi đỗ, giận khi có người vứt rác xuống sông; tháng trước bay ra Hà Nội, hồi hộp lúc cất cánh
   (`U10-speaking-2`); hai tuần trước một học sinh của lớp đầu tiên (năm năm trước) mang hoa tới thăm, nay học đại học và
   muốn làm giáo viên tiếng Anh (`U10-speaking-3`); hồi nhỏ rất sợ sấm, trốn dưới gầm giường; giờ khá thích nghe tiếng bão
-  (`U10-listening-3`).
+  (`U10-listening-3`); có cả trăm bài kiểm tra phải chấm; đạp xe dọc sông để thư giãn (`U10-reading-1`); học sinh viết
+  thiệp cảm ơn; quý đồng nghiệp (`U10-reading-2`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
