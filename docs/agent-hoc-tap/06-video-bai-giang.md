@@ -1,10 +1,10 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–7, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–8, quy trình và kế hoạch unit sau
 
-Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24),
-Unit 3 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2) và Unit 7 (đợt 52, mục 8.3): phần
-nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm
-căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–7 chưa làm) làm tiếp theo
-khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
+Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
+(đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3) và Unit 8 (đợt 53, mục
+8.4): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng
+file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–8 chưa làm)
+làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -47,7 +47,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08
 ```
 
 ---
@@ -292,6 +292,27 @@ theo khuôn đáp án hiện sau (mục 8.3). Track 76 và 78 có file nên phá
 Track 73–75 không có file nên các giọng đọc lại Tapescript. Exam practice chỉ có phần Đọc (15 câu) nên chia hai video.
 Chưa có 4 video luyện nói thêm Unit 4–7 (mục 9, P2-57).
 
+## 3e. Unit 8 · Time — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 53:
+
+### U08 · Time — 2/7 phần có video, 4 video, 43:10
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 98–99 | `U08-speaking-1` — Speaking 1: time, Vocabulary 1–2: time expressions | 9:17 | 14 |
+| Speaking & Vocabulary | sách tr. 98–99 | `U08-speaking-2` — Speaking 2–3: questions and answers, answering the question | 12:04 | 12 |
+| Listening | Listening tr. 100–101 | `U08-listening-1` — Listening 1: completing a table | 10:13 | 7 |
+| Listening | Listening tr. 100–101 | `U08-listening-2` — Listening 2: practise completing a table, Key vocabulary | 11:35 | 10 |
+| Reading | sách tr. 102–104 | **chưa có video** | — | — |
+| Writing | sách tr. 105–106 | **chưa có video** | — | — |
+| Consolidation | sách tr. 107 | **chưa có video** | — | — |
+| Exam practice | sách tr. 108–109 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 53):** đã có 4 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing. Track 84, 85, 86
+có file nên phát thẳng, có phụ đề từng câu; Track 81–83, 87–88 không có file nên các giọng đọc lại Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -393,6 +414,10 @@ Chưa có 4 video luyện nói thêm Unit 4–7 (mục 9, P2-57).
 | 52 | `U07-consolidation` Consolidation | Speaking A mười câu tần suất (câu mẫu của Tom và Mai), hai thẻ Phần 2 — Tom nói về xe máy (thẻ A), Mai về đi máy bay (thẻ B), khung đỏ theo từng ý trên thẻ, đến lượt bạn, Vocabulary A dạng từ (economical, insurance, expansion …), Errors A sửa chính tả (đánh vần từng chữ), Errors B sửa tám câu | figure, blanks, practice, bullets | Suy ra |
 | 52 | `U07-exam-reading-1` Exam practice: Reading, bài A và câu 1–5 | Exam tip (danh sách bảy việc), **trang web "How to get around India"** (Mai đọc, năm dải theo đoạn, có ảnh 1–5), nối đoạn – ảnh (sách thiếu ảnh máy bay — ảnh 1 và 3 đều là ga tàu, video nói rõ), Question-type tip, câu 1–5 nối phương tiện với câu A–G (hai câu thừa), mỗi câu một dải bằng chứng | figure, blanks, bullets | Suy ra từ bài đọc |
 | 52 | `U07-exam-reading-2` Exam practice: Reading, câu 6–15 | Câu 6–10 T / F / NG (từ khóa → đoạn văn), câu 11–15 điền tóm tắt tối đa hai từ (soát từ loại trước khi điền), đáp án hiện sau theo nhóm, mỗi câu một dải bằng chứng có khung đỏ theo câu (vì sao không điền "the real India", "go") | figure, blanks, bullets | Suy ra từ bài đọc |
+| 53 | `U08-speaking-1` Speaking 1, Vocabulary 1–2, Grammar check, Pronunciation check | Hai ảnh tr. 98 (người đàn ông gọi điện trên tàu điện, hai ông bà ngồi ghế công viên), năm cụm plenty of time / short of time / in a hurry / take time / waste time, sáu động từ đi với time, năm cặp cụm cùng nghĩa (for ages, straightaway …) và câu dùng cả cặp (ago → quá khứ đơn, for → hiện tại hoàn thành), time đếm được và không đếm được, Watch out (How many times, How long), **Track 81 đọc lại** (waste time, take care: hai âm giống nhau nhập làm một) | figure, blanks, errors, practice, bullets | Suy ra |
+| 53 | `U08-speaking-2` Speaking 2–3 | Bốn câu How long … (để ý thì của động từ), bốn câu về thời gian rảnh, Exam tip trả lời đúng câu được hỏi và cách hỏi lại giám khảo, **Track 82 đọc lại bằng giọng giám khảo và bốn học viên** (giữ nguyên lỗi ngữ pháp của học viên), 3B Y / N kèm lý do (đáp án gợi ý), nghe lại với Tapescript có khung đỏ, sửa bốn lỗi nhỏ, Tom và Mai trả lời Phần 3, đến lượt bạn | figure, qa, practice, bullets, blanks, errors | Suy ra theo Exam tip |
+| 53 | `U08-listening-1` Listening 1 | Năm ảnh đoán chủ đề, Question-type tip và ba câu hỏi về cái bảng, Exam tip "follow the squares", từ trong bảng, **phát Track 84 có phụ đề, cắt theo bốn hàng của bảng** (khung đỏ đi theo bài nói), tám đáp án hiện sau rồi nghe lại từng câu (5,000 years ago hay 3,000 BC; of temples: tối đa hai từ) | figure, bullets, blanks + `track` | Suy ra theo Tapescript |
+| 53 | `U08-listening-2` Listening 2, Key vocabulary, Pronunciation check | Đoán loại từ cho 12 chỗ trống (bảng chia hai hình), **phát Track 85 có phụ đề**, trang Answer key tr. 269, nghe lại từng câu (câu 11: key in incident, bài nói "every event" → event cũng đúng), tự soát bài 2C, century / generation / tradition / historian, **Track 86** (eighteenth century …) | figure, blanks, practice, bullets + `track` | Answer key Listening 2A; Key vocabulary suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -407,6 +432,10 @@ giảng viên `bf_isabella` như Unit 5.
 Unit 7 (đợt 52): Mai có trong mọi video; Emma đọc lại Track 73 (`U07-speaking-1`); năm người nói của Track 74 và 75
 (`U07-speaking-2`) là A `af_sarah`, B `am_puck`, C `bm_george`, D `bf_emma`, E `am_fenrir`, hình tròn ghi chữ A–E (`badge`,
 mục 7).
+
+Unit 8 (đợt 53): Mai có trong mọi video; Emma đọc lại Track 81 (`U08-speaking-1`); giám khảo và bốn học viên của Track 82
+(`U08-speaking-2`) và Track 87 (`U08-consolidation`) cùng một bộ giọng: giám khảo `bm_george`, học viên 1 `af_sarah`, 2
+`am_puck`, 3 `am_fenrir`, 4 `bf_emma`, hình tròn ghi Ex, 1–4 (`badge`).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -528,6 +557,10 @@ dùng cho bài nói mẫu trong thi thử.
 | 12.45 a.m. / p.m., NoTRAG (No Third Runway Action Group) | `twelve forty-five AM / PM`, `Nohtrag` | "A M" bị đọc /ɐ ɛm/; "No Trag" bị đọc /trædʒ/ (đợt 52) |
 | £10 billion, FK254, 100cc, page 269 | `ten billion pounds`, `F K two five four`, `a hundred C C`, `page two sixty-nine` | Tiền, mã chuyến bay, dung tích xe, số trang đọc theo kiểu nói (đợt 52) |
 | Da Lat, Phu Quoc, Hai Van, Alstom | `Dah Lot`, `Foo Kwok`, `High Van`, `Al-stom` | Tên riêng (đợt 52) |
+| read (hiện tại / quá khứ), live (động từ), put into use (danh từ), DVDs | `reed` / `red`, `liv`, `yooss`, `D V Ds` | Từ đồng tự và chữ viết tắt (đợt 53) |
+| Mm, … (tiếng ậm ừ), "how people record history" (động từ) | `Hmm, …`, `we record`, `can record` hoặc `re-cord` | "Mm" bị đánh vần /ɛm ɛm/; record sau danh từ số nhiều đọc như danh từ /ˈrekərd/ — `phonemes` đánh ⚠ từ đợt 53 |
+| 1605, 1839, 1985, 13.00 AM, page 99, page 106 | `sixteen oh five`, `eighteen thirty-nine`, `nineteen eighty-five`, `thirteen hundred AM`, `page ninety-nine`, `page a hundred and six` | Năm, giờ, số trang (đợt 53) |
+| p-o-s-s-i-b-l-e, a-p-o-l-o-g-i-z-e (đánh vần) | `P, O, S, S, I, B, L, E`, `Eigh, P, O, L, O, G, I, Z, E` | Chữ in hoa cách nhau bằng dấu phẩy; chữ A viết `Eigh` (đợt 53) |
 
 Những lỗi đã gặp và cách tránh:
 
@@ -581,6 +614,23 @@ Những lỗi đã gặp và cách tránh:
   (`drawbox.py`) rồi xem trước khung hình trước khi dựng.
 - **Nhãn trên hình chữ dày (đợt 52)**: nhãn đỏ của mục `figure` nằm trên khung, che dòng chữ phía trên — bài báo, bài đọc dày
   chữ không dán nhãn; đáp án để ở cảnh `blanks`, câu bằng chứng là dải riêng có khung đỏ theo câu.
+- **Ký tự thiếu phông hiện thành ô vuông (đợt 53)**: ✓ ✗ viết trong cảnh `bullets` của `U08-listening-1` hiện thành hai ô
+  vuông (Liberation Sans không có; chỉ cảnh `errors` tự vẽ hai dấu này bằng phông riêng). Nay `check` in ⚠ "phông chữ của
+  slide không có ký tự …" cho mọi chữ trên hình (hàm `slides.scene_missing_glyphs`, vẽ thử rồi so với ô vuông thay thế),
+  test Unit 7–8 chặn. Cách sửa: viết bằng chữ. Bảy cảnh cũ còn ⚠, video không dựng lại (người học: "ko sửa cái cũ";
+  P2-89): sách này `U01-consolidation`, `U02-writing-1`; English Unlimited A2 `U03-lesson-1`; Oxford Word Skills Basic
+  `U09-form-dictation`, `U24-meat-fish`, `U30-trains`, `U79-have-have-got`.
+- **"Mm" đọc thành em-em, record đọc nhầm danh từ (đợt 53)**: Tapescript Track 82, 87 có "Mm, I think both" — Kokoro đánh
+  vần thành /ɛm ɛm/; "how people record history" đọc record như danh từ. Hai luật mới trong bảng KNOWN của `phonemes`; sửa
+  bằng `say: Hmm, …`, hoặc đổi câu cho động từ rõ hơn (we record, can record). `U08-speaking-2`, `U08-listening-1`, `-2`
+  dựng lại. Sáu câu ở năm video cũ còn lỗi này (P2-89), không dựng lại.
+- **Nghe lại video bằng ASR (đợt 53)**: đọc cả video bằng Parakeet (như lệnh `transcribe`), so từng từ với lời của kịch
+  bản — chỗ khác nhau là từ đọc sai hoặc nối câu sai. Bắt được những lỗi mà soát phiên âm bỏ sót; tên Việt (Whey, Kwah) và
+  chữ số thì ASR viết khác, bỏ qua.
+- **Gợi ý, ghi chú mất khi nhiều dòng (đợt 53)**: cảnh `practice` chỉ hiện `hint` khi có tối đa 5 câu, cảnh `errors` chỉ
+  hiện `note` khi có tối đa 4 dòng (dòng thấp hơn thì chương trình bỏ chữ nhỏ) — nhiều hơn thì chia hai cảnh.
+- **Khoảng lặng ở câu cuối cảnh luyện nói theo (đợt 53)**: cụm ngắn như "time machine" có đuôi lặng dài, `pause: 1.5`
+  thành 3,02 giây → câu cuối dùng `pause: 1.0`.
 - **Mục lục sai thứ tự**: `lessons.json` xếp theo chữ cái (Consolidation trước Speaking) → app xếp nhóm theo thứ tự
   phần trong `book.json` (đợt 9).
 - **Hình trong sách chữ nhỏ (đợt 31)**: trang sách nhiều chữ thu vào khung 1160 × 386 px thì chữ chỉ còn 9–12 px → cắt
@@ -594,6 +644,7 @@ Những lỗi đã gặp và cách tránh:
 - **Cây git phải sạch** khi kết thúc lượt: dựng video lâu thì commit từng phần.
 - **Dựng nhiều video**: Kokoro dùng hết CPU — xếp hàng từng video một (một khóa `flock`), không chạy song song;
   12 video Unit 2 mất khoảng 2 giờ (06:29 → 08:32). Sửa slide sau khi đã dựng chỉ tốn ~1 phút mỗi video nhờ bộ nhớ tiếng.
+  Đợt 53 dùng hai hàng đợi (một hàng ghim hai lõi bằng `taskset`), đọc nhanh hơn khoảng 1,4 lần trên máy 4 lõi.
 - **Bài đọc dài trên một trang**: chữ nhỏ khó đọc → chia hai trang (đợt 10); với `passage` (bốn đoạn dài) thì thu
   gọn đoạn không đang giảng (đợt 12).
 - **Tranh trong sách quá nhỏ**: dải 4 ảnh nằm ngang chỉ cao ~100 px trong video → `grid: 4` (đợt 12).
@@ -773,6 +824,45 @@ Cách đã làm ở đợt 52:
 - **Hồ sơ nhân vật**: soát chéo các video trước khi dựng (Tom đi xe máy tới trường, Mai đạp xe đi dạy — hai câu trái hồ sơ ở
   kịch bản Writing 2 và Consolidation đã sửa trước khi dựng); chi tiết mới ở mục 9.4.
 
+### 8.4 Unit 8 · Time (sách in tr. 98–109, trang PDF 99–110): cách đã làm (đợt 53)
+
+Người học: "tiếp tục unit 8". 11 video theo khuôn Unit 7 (mục 8.3), đưa lên `main` từng phần (bảng độ phủ ở mục 3e, lịch sử ở
+mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U08-speaking-vocab`) | 98–99 | `U08-speaking-1` (Speaking 1, Vocabulary 1–2, Grammar check, Watch out, Pronunciation check), `U08-speaking-2` (Speaking 2–3) | Track 81–83 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U08-listening`) | 100–101 | `U08-listening-1` (Listening 1, Track 84), `U08-listening-2` (Listening 2, Key vocabulary, Track 85–86) | Answer key Listening 2A; 1C theo Tapescript | đã lên `main` |
+| Reading (`U08-reading`) | 102–104 | `U08-reading-1` (Reading 1–2: Time Travel, hai bản tóm tắt), `U08-reading-2` (Reading 3: Retirement Opportunities) | Answer key Reading 3B; còn lại suy ra | đang làm |
+| Writing (`U08-writing`) | 105–106 | `U08-writing-1` (A–D: đề, câu trang trọng), `U08-writing-2` (E–H: thư mẫu, cụm từ, chính tả) | Suy ra từ thư mẫu | đang làm |
+| Consolidation (`U08-consolidation`) | 107 | `U08-consolidation` (Track 87–88 đọc lại) | Suy ra | đang làm |
+| Exam practice (`U08-exam-practice`) | 108–109 | `U08-exam-writing-1` (A–C: đề, ý), `U08-exam-writing-2` (D: viết thư) | Thư mẫu ở Answer key tr. 269 | đang làm |
+
+Cách đã làm ở đợt 53:
+- **Bài nghe có file**: U08-L1C (Track 84), U08-L2A (Track 85), U08-L2pro (Track 86) — chép lời bằng `transcribe
+  ../books/ielts_target_5_0 U08-L1C U08-L2pro` (lệnh nhận track đầu và track cuối), soát với Tapescript (tr. 294–295) vào
+  `work/subs.json`, ghi `sub` bằng `subs --write`. Lời dẫn và bài nói cách nhau 3,1–3,3 giây nên phát thành hai dòng
+  `track`. Listening 1C cắt bài nói ở chỗ nghỉ giữa bốn hàng của bảng, khung đỏ đi theo hàng đang nói — đúng Exam tip
+  "follow the squares on the table"; Listening 2A luyện như thi nên không có khung chỉ hàng. Track 86 để hơn 3 giây lặng
+  sau mỗi cụm cho người học nhắc lại → phát từng cụm, rồi cảnh luyện nói theo.
+- **Bài nghe không có file**: Track 81 (Emma đọc), Track 82–83 (Speaking 3B–C) và Track 87–88 (Consolidation C–D): giám
+  khảo và bốn học viên đọc lại đúng Tapescript, giữ nguyên lỗi ngữ pháp của học viên vì bài 3C nói câu trả lời tốt không
+  cần đúng ngữ pháp hoàn toàn; sau đó mới sửa bốn lỗi (cảnh `errors`). Track 87 nhỏ dần rồi tắt: đọc tới chỗ Tapescript
+  dừng.
+- **Speaking 3B không có đáp án** (học viên nào trả lời đúng câu hỏi): suy ra Y, N, N, Y theo Exam tip ngay trên bài —
+  người 2 nói lạc sang giải trí bằng công nghệ (chưa hiểu câu hỏi), người 3 nói như bài học sẵn; video nói rõ là đáp án
+  gợi ý, kèm lý do.
+- **Sách không khớp, video nói rõ**: Listening 2A câu 11 Answer key ghi incident, bài nói "every event in the world is
+  recorded" → event cũng đúng; đề Reading 2A ghi tóm tắt "the first two paragraphs" mà câu cuối lấy ý ở đoạn cuối; lịch ở
+  Writing A in "13.00 AM"; Writing E bảo kiểm tra "Exercise C" mà thư có đủ câu của bài D; thư mẫu Exam practice mở "Dear
+  Sir" mà kết "Yours sincerely".
+- **Bức thư**: cắt ba dải theo đoạn, khung đỏ theo câu (câu gãy dòng → khung nhiều đoạn), Tom đọc, sau mỗi đoạn Emma nói
+  đoạn đó làm việc gì.
+- **Exam practice chỉ có phần Viết**: video 1 đọc đề, chọn lý do theo tranh, trả lời bảy câu hỏi (Tom đóng vai Martin của
+  thư mẫu, Mai làm sinh viên trong tranh c); video 2 người học tự viết rồi xem thư mẫu của sách và thư viết từ ghi chú của
+  Mai (155 từ), so hai thư, tự soát. Đây là vai đóng theo Exam tip "invent information", không phải hồ sơ nhân vật.
+- **Dựng**: hai hàng đợi song song (mục 7); test Unit 7–8 dùng chung một hàm soát (`_check_ielts_unit_videos`).
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -894,6 +984,19 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   đi ngắn thì thích tàu hỏa
   (`U07-consolidation`). Xe máy của Tom là xe cũ, rẻ hơn nhiều (`U07-exam-reading-2`).
 
+Đợt 53 (video sách Unit 8) thêm:
+- Tom: học đại học được hai năm; buổi sáng chuẩn bị chỉ mười lăm phút rồi ăn sáng ở trường; xe khách TP. Hồ Chí Minh – Đà
+  Lạt khoảng bảy tiếng, nghe nhạc, xem phim trên điện thoại cho hết giờ (`U08-speaking-2`); hồi đi học thấy Sử chán, nghe
+  xong bài nói thì bắt đầu thích (`U08-listening-1`, `-2`); mê phim Back to the Future (`U08-reading-1`); ông nội làm vườn
+  rau, tối chơi cờ như `U01-speaking-practice` (`U08-reading-2`); có lúc hoãn làm bài tập vì tối đi làm ở quán cà phê
+  (`U08-writing-1`); dậy muộn thì vội, xem điện thoại quá nhiều (`U08-consolidation`).
+- Mai: học bốn năm đại học ngành tiếng Anh ở Huế; dậy sớm, ăn sáng từ từ rồi đạp xe đi dạy; có lúc xem điện thoại cả
+  tiếng, thấy phí thời gian nên chuyển sang đọc sách; Huế – Hà Nội một tiếng bay, khoảng mười ba tiếng tàu
+  (`U08-speaking-2`); tàu vào Đà Nẵng khoảng ba tiếng, ngắm biển (`U08-speaking-1`); muốn thấy Huế hai trăm năm trước, hồi
+  còn là kinh đô (`U08-reading-1`); trước kỳ thi chấm hơn một trăm bài một tuần (`U08-writing-1`); thích từ từ uống cà phê
+  buổi sáng (`U08-consolidation`).
+- Martin (Tom đóng) và sinh viên Sư phạm (Mai đóng) ở `U08-exam-writing-1`, `-2` là vai trong đề thi, không phải hồ sơ.
+
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
 Tom và Emma cũng dẫn các video *Oxford Word Skills Basic* (đợt 26). Chi tiết mới trong các video đó (số yêu thích,
@@ -945,4 +1048,4 @@ node tests/web/book.e2e.mjs               # nút video trên thẻ unit mở đ�
 Soát tay mỗi video: nghe đoạn đầu, một đoạn có tên riêng / số, đoạn đọc thư hoặc bài nghe và một đoạn phát file
 nghe của sách (âm lượng ngang giọng đọc; thanh phụ đề hiện đúng câu đang nói); xem khung hình cảnh mới; khung trong sách mà
 bài tập dùng có trên hình; thời lượng và số chương trong `lessons.json` hợp lý; không có khoảng lặng từ 3 giây
-(`ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -`).
+(`ffmpeg -i <video>.mp4 -vn -af silencedetect=noise=-45dB:d=3 -f null -`; `-vn` = chỉ giải mã tiếng, nhanh gấp 9 — đợt 53).

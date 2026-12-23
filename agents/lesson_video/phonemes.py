@@ -24,6 +24,10 @@ KNOWN = [
     # Chữ cái A đứng riêng giữa câu (A G V, B A A, Exercise A, Airbus A380): đọc /ɐ/ như mạo từ a. Đầu câu thì là mạo từ thật.
     (re.compile(r"(?<=[A-Za-z0-9,] )A\b(?![-'])"), "ɐ",
      "chữ cái A đọc /ɐ/ như mạo từ → say: Eigh G V, B Eigh Eigh, Exercise eigh, Airbus Eigh three eighty (đợt 52)"),
+    (re.compile(r"\bmm+\b(?!-)", re.I), "ɛmˈɛm", "Mm bị đánh vần thành em-em → say: Hmm (đợt 53)"),
+    # record + tân ngữ là động từ /rɪˈkɔːrd/; "a record", "record shop" (danh từ) không có tân ngữ theo sau
+    (re.compile(r"\brecord\s+(?:their|his|her|its|our|my|your|it|them|history|what|every\w*|any\w*)\b", re.I), "ɹˈɛkɚd",
+     "record (động từ) đọc như danh từ /ˈrekərd/ → viết can record, we record, hoặc say: re-cord (đợt 53)"),
     # Chữ Việt có dấu trong câu tiếng Anh (Tết, tầng mười): Kokoro đánh vần từng chữ cái, mọi lần ("" luôn khớp).
     # Chỉ các chữ riêng của tiếng Việt, để José, Léon, café không bị báo.
     (re.compile("[ăâđêôơưảãạẻẽẹỉĩịỏõọủũụỳỷỹỵấầẩẫậắằẳẵặếềểễệốồổỗộớờởỡợứừửữự]", re.I), "",

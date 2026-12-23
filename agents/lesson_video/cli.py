@@ -26,7 +26,7 @@ import tempfile
 from pathlib import Path
 
 from . import coverage, script as sc, timeline, tts, video, vocab
-from .slides import Slides, caption_cut
+from .slides import Slides, caption_cut, scene_missing_glyphs
 
 
 def _check(paths: list[str]) -> int:
@@ -44,6 +44,9 @@ def _check(paths: list[str]) -> int:
         if bare:  # video mới phải hiện lời cả khi phát audio của sách (đợt 48); kịch bản cũ chưa dựng lại thì chỉ nhắc
             print(f"{p}: ⚠ {bare} đoạn nghe chưa có phụ đề `sub` — python -m lesson_video subs {p} --write")
         for i, s in enumerate(lesson.scenes):  # khung lời dưới video cắt "…" câu quá dài (đợt 51): tách câu trước khi dựng
+            odd = scene_missing_glyphs(s)   # ✓ ✗ ▶ … hiện thành ô vuông (đợt 53)
+            if odd:
+                print(f"{p}: ⚠ cảnh {i}: phông chữ của slide không có ký tự {' '.join(odd)} — viết bằng chữ")
             if s.kind in ("jp", "dictation"):
                 continue
             for ln in s.lines:

@@ -49,7 +49,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   chủ đề ở file 06 mục 9. Cảnh "Đến lượt bạn" (`practice`) không dùng `wait`: người học tự tạm dừng video. Từ Unit 5 (đợt
   35), video sách IELTS cũng theo khuôn đáp án hiện sau của Giai đoạn 0 (làm trước, rồi hiện tất cả đáp án và đọc lại;
   test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; Unit 6 (đợt 51, 11 video) ở mục 3c, 8.2; Unit 7 (đợt 52) ở
-  mục 3d, 8.3.
+  mục 3d, 8.3; Unit 8 (đợt 53) ở mục 3e, 8.4.
   `U03-speaking-1` làm lại theo khuôn này ở đợt 47 (người học: khung cụm từ bài 1B không hiện trong video): khung trong
   sách mà bài tập dùng (cụm từ, gợi ý) phải hiện trên hình — file 06 mục 3.
 - Lời luôn hiện (đợt 48, người học: "ko được ẩn transcript … kể cả audio nói cũng phải show transcript", "chỉ tạo lại video
@@ -58,7 +58,8 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   (`--refresh` sau khi sửa `subs.json`; không sửa tay `sub`). Test chặn từ Unit 4; video Unit 1–3 chưa dựng lại — file 06
   mục 7, file 08 mục 6.10.
 - Khung lời dưới video chỉ có 3 dòng (2 nếu có `vi`): câu dài hơn bị cắt "…" — `check` báo ⚠ "dài quá khung lời" (đợt 51),
-  tách câu trước khi dựng; test chặn từ Unit 6 — file 06 mục 7.
+  tách câu trước khi dựng; test chặn từ Unit 6 — file 06 mục 7. `check` cũng báo ⚠ ký tự phông của slide không có (✓ ✗ ▶ hiện
+  thành ô vuông, đợt 53): viết bằng chữ.
 - Từ Unit 4 (đợt 31), video sách IELTS Target 5.0 và Giai đoạn 0 có hình trong sách ở mọi video, như Oxford Word Skills
   Basic: cảnh `figure` / `image` kèm `box` (khung đỏ), trang nhiều chữ cắt thành dải — file 06 mục 8, file 09 mục 5.3a.
 - Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp
@@ -79,7 +80,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   có `image` — file 09 mục 5.3a.
 - Khoảng lặng (đợt 36, người học: "video ko nên có pause quá 3 giây nếu có ko có càng tốt"): video mới không có khoảng lặng từ
   3 giây trở lên, tốt nhất là không có. Không dùng `wait`; `pause` + `gap` (+ `scene_gap` ở cuối cảnh) dưới 3 giây (cộng thêm
-  khoảng 0,2 giây đuôi lặng của giọng đọc); người học tự tạm dừng. Đo: `ffmpeg -i <video>.mp4 -af silencedetect=noise=-45dB:d=3 -f null -`. Video cũ còn vi phạm: file 04 P2-71.
+  khoảng 0,2 giây đuôi lặng của giọng đọc); người học tự tạm dừng. Đo: `ffmpeg -i <video>.mp4 -vn -af silencedetect=noise=-45dB:d=3 -f null -` (`-vn`: chỉ giải mã tiếng, nhanh gấp 9). Video cũ còn vi phạm: file 04 P2-71.
 - Oxford Word Skills Basic, video nghe – viết (đợt 36): mỗi unit thêm `<id>-dictation` khoảng 10 phút (test 9–11), cùng phiên,
   chạy liền, cảnh `dictation`; đủ mọi mục Word list của unit (`work/wordlist.json`; `python -m lesson_video wordlist
   ../books/book_oxford_word_skills_basic --unit U0x --level all` ra 0), thêm từ và câu giao tiếp theo chủ đề. Kịch bản sinh từ

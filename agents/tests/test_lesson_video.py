@@ -1,6 +1,7 @@
 import copy
 import dataclasses
 import json
+import os
 import re
 import shutil
 from pathlib import Path
@@ -589,6 +590,18 @@ def test_ielts_unit6_videos_book_pictures_and_answers_after():
     assert tracks == {"U06-L1A", "U06-L1B", "U06-L1C", "U06-L1D", "U06-L2A", "U06-L3A"}
 
 
+def _long_silences(files: dict[str, Path], workers: int = 4) -> dict[str, list]:
+    """Video còn khoảng lặng từ 3 giây (đo bằng ffmpeg), đo nhiều video cùng lúc: 80 video nghe – viết 10 phút đo lần lượt
+    mất hơn 5 phút (đợt 53). Máy không có ffmpeg thì bỏ qua."""
+    from concurrent.futures import ThreadPoolExecutor
+    from lesson_video import transcribe
+    if not shutil.which("ffmpeg"):
+        return {}
+    with ThreadPoolExecutor(min(workers, os.cpu_count() or 1)) as pool:
+        found = pool.map(lambda f: transcribe.silences(f, noise="-45dB", dur=3.0), files.values())
+        return {vid: gaps for vid, gaps in zip(files, found) if gaps}
+
+
 U07_VIDEOS = ["U07-consolidation", "U07-exam-reading-1", "U07-exam-reading-2", "U07-listening-1", "U07-listening-2",
               "U07-reading-1", "U07-reading-2", "U07-speaking-1", "U07-speaking-2", "U07-writing-1", "U07-writing-2"]
 
@@ -600,16 +613,26 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
     file nghe có trong bộ (Track 76–79), mọi dòng `track` có phụ đề; năm người nói A–E đọc lại Tapescript Track 74–75 (không
     có file nghe) mang chữ A–E trong hình tròn (`badge`); không câu nào còn ⚠ ở lệnh phonemes (chữ cái A đọc như mạo từ,
     use, Ho Chi Minh …); video từ 5 phút — docs/agent-hoc-tap/06 mục 3d, 8.3."""
-    from lesson_video.slides import caption_cut
+    stems, tracks = _check_ielts_unit_videos("U07")
+    assert stems == U07_VIDEOS
+    assert tracks == {"U07-L1C", "U07-L1D", "U07-L3A", "U07-L3C"}
+    speakers = sc.load(REAL / "lessons" / "U07-speaking-2.yaml").speakers
+    assert [(speakers[k].name, speakers[k].badge) for k in ("sa", "sb", "sc", "sd", "se")] == \
+        [(f"Speaker {c}", c) for c in "ABCDE"]
+
+
+def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–53): hình trong sách có khung đỏ, đáp án
+    hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
+    không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
+    from lesson_video.slides import caption_cut, scene_missing_glyphs
     try:
         from lesson_video import phonemes as ph
         g2p = ph.tokenizer()
     except ImportError:   # chưa cài kokoro-onnx: bỏ phần soát cách đọc
         g2p = None
     built = {x["id"]: x for x in json.loads((REAL / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
-    paths = sorted((REAL / "lessons").glob("U07-*.yaml"))
-    stems = [p.stem for p in paths]
-    assert stems == U07_VIDEOS
+    paths = sorted((REAL / "lessons").glob(f"{unit}-*.yaml"))
     tracks = set()
     for path in paths:
         lesson = sc.load(path)
@@ -621,6 +644,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
         assert built[lesson.id]["engine"] == "kokoro", lesson.id
         _check_answers_after(lesson)
         for s in lesson.scenes:
+            assert not scene_missing_glyphs(s), (lesson.id, s.heading, scene_missing_glyphs(s))
             for ln in s.lines:
                 assert not ln.track or ln.sub, (lesson.id, ln.track)
                 for t in [ln.text] if ln.speaker else [t for _, t in ln.sub]:
@@ -628,10 +652,37 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
         if g2p:
             assert not [r.text for r in ph.review(lesson, g2p) if r.warnings], lesson.id
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
-    assert tracks == {"U07-L1C", "U07-L1D", "U07-L3A", "U07-L3C"}
-    speakers = sc.load(REAL / "lessons" / "U07-speaking-2.yaml").speakers
-    assert [(speakers[k].name, speakers[k].badge) for k in ("sa", "sb", "sc", "sd", "se")] == \
-        [(f"Speaker {c}", c) for c in "ABCDE"]
+    return [p.stem for p in paths], tracks
+
+
+U08_VIDEOS = ["U08-consolidation", "U08-exam-writing-1", "U08-exam-writing-2", "U08-listening-1", "U08-listening-2",
+              "U08-reading-1", "U08-reading-2", "U08-speaking-1", "U08-speaking-2", "U08-writing-1", "U08-writing-2"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit8_videos_book_pictures_and_answers_after():
+    """Người học (đợt 53): "tiếp tục unit 8" — Unit 8 · Time theo khuôn Unit 7. Exam practice của unit này chỉ có phần Viết nên
+    hai video cuối là U08-exam-writing-1 (đề, ý) và -2 (viết thư). Phát đủ ba file nghe có trong bộ (Track 84–86); Track 82
+    và 87 không có file nghe: giám khảo và bốn học viên đọc lại đúng Tapescript, hình tròn ghi Ex, 1–4 (`badge`) —
+    docs/agent-hoc-tap/06 mục 3e, 8.4."""
+    stems, tracks = _check_ielts_unit_videos("U08")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert set(stems) <= set(U08_VIDEOS) and len(stems) >= 3
+    assert tracks <= {"U08-L1C", "U08-L2A", "U08-L2pro"}
+    for vid in ("U08-speaking-2", "U08-consolidation"):
+        if vid in stems:
+            speakers = sc.load(REAL / "lessons" / f"{vid}.yaml").speakers
+            assert [speakers[k].badge for k in ("ex", "s1", "s2", "s3", "s4")] == ["Ex", "1", "2", "3", "4"], vid
+
+
+def test_check_warns_about_glyphs_missing_from_the_slide_font():
+    """Đợt 53, U08-listening-1: ✓ ✗ viết trong cảnh bullets hiện thành ô vuông vì Liberation Sans không có hai ký tự này."""
+    from lesson_video.slides import missing_glyphs, scene_missing_glyphs
+    assert missing_glyphs("Đúng ✓, sai ✗ — ▶") == "✓✗▶"
+    assert missing_glyphs("Ghi nhớ: century /ˈsentʃəri/ → thế kỷ · “…” – ậ ữ ợ ẵ £ °C") == ""
+    scene = sc.Scene(kind="bullets", heading="Summary", items=[{"en": "of temples ✓", "vi": "hai từ", "say": "✗"}],
+                     lines=[{"speaker": "emma", "text": "Two words."}])
+    assert scene_missing_glyphs(scene) == "✓"
 
 
 @pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
@@ -867,20 +918,19 @@ def test_word_skills_dictation_videos_cover_the_word_list():
     tiếp; số mục chạy liền 1…N; đáp án chỉ hiện sau khi đã đọc và cuối cảnh thì hiện đủ — docs/agent-hoc-tap/09 mục 5.9.
     Người học (cũng đợt 36): "video ko nên có pause quá 3 giây nếu có ko có càng tốt" — không dòng nào có `pause`, và đo
     bằng ffmpeg thì video không có khoảng lặng nào từ 3 giây trở lên."""
-    from lesson_video import transcribe, wordlist
+    from lesson_video import wordlist
     built = {x["id"]: x for x in json.loads((OWS / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
     paths = {p.stem: p for p in (OWS / "lessons").glob("U*.yaml")}
     units = sorted(k for k in paths if not k.endswith("-dictation"))
     assert sorted(k for k in paths if k.endswith("-dictation")) == [k + "-dictation" for k in units]
     assert [k[:3] for k in units][:16] == [f"U{n:02d}" for n in range(1, 17)]
+    assert _long_silences({k: OWS / built[k + "-dictation"]["file"] for k in units}) == {}
     for unit_id in units:
         lesson, vid = sc.load(paths[unit_id + "-dictation"]), unit_id + "-dictation"
         assert lesson.activity == sc.load(paths[unit_id]).activity, vid
         assert 9 * 60 <= built[vid]["duration"] <= 11 * 60, (vid, built[vid]["duration"])
         assert not any(ln.wait or ln.echo or ln.pause for s in lesson.scenes for ln in s.lines), vid
         assert lesson.gap + lesson.scene_gap <= 1.0, vid                                  # chỉ còn khoảng ngắt tự nhiên
-        if shutil.which("ffmpeg"):
-            assert transcribe.silences(OWS / built[vid]["file"], noise="-45dB", dur=3.0) == [], vid
         assert [c for _, c in lesson.chapters()] == ["Giới thiệu", "1. Từ trong sách", "2. Từ thêm theo chủ đề",
                                                      "3. Câu giao tiếp", "Sau khi nghe – viết"], vid
         part, size, counts = "", {}, {}
@@ -914,7 +964,6 @@ def test_word_skills_review_videos_cover_every_unit_of_the_module():
     module (Language sáu trang: hai video theo unit); có hình trong sách (ô chữ, tranh — khung đỏ, từ rẽ góc thì khung
     nhiều đoạn); cuối video Tom ↔ Emma hỏi đáp (`qa`), "Đến lượt bạn" (`practice`) và tổng kết —
     docs/agent-hoc-tap/09 mục 5.11."""
-    from lesson_video import transcribe
     built = {x["id"]: x for x in json.loads((OWS / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
     book = json.loads((OWS / "book.json").read_text(encoding="utf-8"))
     module_units, review_pages = {}, {}
@@ -927,6 +976,7 @@ def test_word_skills_review_videos_cover_every_unit_of_the_module():
     assert len(module_units) == 11
     scripts = sorted((OWS / "lessons").glob("T*.yaml"))
     assert scripts, "chưa có video Review"
+    assert _long_silences({p.stem: OWS / built[p.stem]["file"] for p in scripts}) == {}
     covered = {}
     for path in scripts:
         lesson = sc.load(path)
@@ -935,8 +985,6 @@ def test_word_skills_review_videos_cover_every_unit_of_the_module():
         assert 7 * 60 <= built[lesson.id]["duration"] <= 15 * 60, (lesson.id, built[lesson.id]["duration"])
         assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
         assert all((ln.pause or 0) + lesson.gap + lesson.scene_gap < 3.0 for s in lesson.scenes for ln in s.lines), lesson.id
-        if shutil.which("ffmpeg"):
-            assert transcribe.silences(OWS / built[lesson.id]["file"], noise="-45dB", dur=3.0) == [], lesson.id
         kinds = [s.kind for s in lesson.scenes]
         assert kinds[0] == "title" and kinds[-3:] == ["qa", "practice", "bullets"], lesson.id
         assert all(s.self_paced for s in lesson.scenes if s.kind == "practice"), lesson.id
@@ -1389,7 +1437,8 @@ def test_transcribe_segments_and_words():
 
 def test_phoneme_review_flags_known_misreadings():
     """Soát cách đọc: chọn câu có số, tên riêng, từ đồng tự; cảnh báo lỗi đã gặp (động từ use đọc /juːs/, Ho Chi Minh,
-    chữ Việt có dấu bị đánh vần từng chữ cái, chữ cái A giữa câu đọc như mạo từ — đợt 52)."""
+    chữ Việt có dấu bị đánh vần từng chữ cái, chữ cái A giữa câu đọc như mạo từ — đợt 52; Mm đọc thành em-em, động từ record
+    đọc như danh từ — đợt 53)."""
     from lesson_video import phonemes as ph
     data = copy.deepcopy(LESSON)
     data["scenes"] = [{"kind": "title", "chapter": "Intro", "lines": [
@@ -1404,21 +1453,29 @@ def test_phoneme_review_flags_known_misreadings():
         {"b": "We love Tết.", "say": "We love Tet."},                         # đã sửa bằng `say`: soát (tên riêng), không ⚠
         {"a": "The AGV is fast.", "say": "The A G V is fast."},             # chữ cái A đọc /ɐ/ như mạo từ → ⚠ (đợt 52)
         {"b": "BAA runs it.", "say": "B Eigh Eigh runs it."},               # đã sửa bằng `say`
+        {"a": "Mm, I think both."},                                         # đánh vần em-em → ⚠ (đợt 53)
+        {"b": "Mm, I think both.", "say": "Hmm, I think both."},            # đã sửa bằng `say`: không cần soát
+        {"a": "People record their history."},                              # record (động từ) đọc như danh từ → ⚠ (đợt 53)
+        {"b": "It was a new world record."},                                # danh từ: đúng
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
             "My mother livz in Whey.": "maɪ mˈʌðɚ lˈɪvz ɪn wˈeɪ.", "Room 12, please.": "ɹˈuːm twˈɛlv, plˈiːz.",
             "When do shops close?": "wˌɛn dˈuː ʃˈɑːps klˈoʊs?", "I live in Ho Chi Minh City.": "aɪ lˈɪv ɪn hˈoʊ kˈaɪ mˈɪn sˈɪɾi.",
             "We say tầng mười.": "wiː sˈeɪ tˌiːlˌɛɾɚwˌʌnˈiː.", "We love Tet.": "wiː lˈʌv tˈɛt.",
-            "The A G V is fast.": "ðɪ ɐ dʒˈiː vˈiː ɪz fˈæst.", "B Eigh Eigh runs it.": "bˈiː ˈeɪ ˈeɪ ɹˈʌnz ɪt."}
+            "The A G V is fast.": "ðɪ ɐ dʒˈiː vˈiː ɪz fˈæst.", "B Eigh Eigh runs it.": "bˈiː ˈeɪ ˈeɪ ɹˈʌnz ɪt.",
+            "Mm, I think both.": "ˌɛmˈɛm, aɪ θˈɪŋk bˈoʊθ.", "People record their history.": "pˈiːpəl ɹˈɛkɚd ðɛɹ hˈɪstɚɹi.",
+            "It was a new world record.": "ɪt wʌz ɐ nˈuː wˈɜːld ɹˈɛkɚd."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
                                       "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
-                                      "The A G V is fast.", "B Eigh Eigh runs it."]
-    assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False]
+                                      "The A G V is fast.", "B Eigh Eigh runs it.", "Mm, I think both.",
+                                      "People record their history.", "It was a new world record."]
+    assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False]
     assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
     assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 11
+    assert "Hmm" in rows[10].warnings[0] and "re-cord" in rows[11].warnings[0]
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 15
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):

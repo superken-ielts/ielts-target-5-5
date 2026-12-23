@@ -1,0 +1,335 @@
+# Video bài giảng Unit 8 · Listening 1: completing a table (sách in trang 100).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U08-listening-1.yaml
+# Cách viết: khuôn Unit 7 (đợt 52, file 06 mục 8.3): hình trong sách ở mọi bài, làm trước, nghe xong mới hiện tất cả đáp án
+# một lần rồi nghe lại từng câu để nhắc; lời luôn hiện — mọi dòng `track` có phụ đề `sub` theo work/subs.json (đợt 48);
+# khoảng lặng dưới 3 giây (lời dẫn và bài nói phát thành nhiều dòng vì giữa hai phần có 3,3 giây lặng).
+# Bài nghe: Track 84 (U08-L1C: lời dẫn 0–13,4 s; bài nói 16,8–213,9 s, cắt theo bốn hàng của bảng để khung đỏ đi theo bài
+# nói — đúng ý Exam tip "follow the squares on the table"). Mốc theo bản chép lời work/transcripts/U08-L1C.json.
+# Answer key không có trang này — đáp án Listening 1C theo Tapescript Track 84 (sách in trang 294): 1 facts, 2 paintings,
+# 3 wild animals, 4 3,000, 5 of temples (bài nói: on the walls of their temples — tối đa hai từ), 6 500, 7 future,
+# 8 historians. Bài 1B: ảnh a – cave paintings (32,000 năm trước), ảnh b – written word (500 BC); ảnh c, d, e thuộc phần
+# hai của bài nói (Listening 2, video U08-listening-2).
+# Tom thấy môn Sử chán hồi đi học (hồ sơ file 06 mục 9.4). Hình trong sách: năm ảnh 1A, Question-type tip, bài B, Exam tip,
+# bảng 1C và bài D tr. 100.
+id: U08-listening-1
+activity: U08-listening
+title: "Unit 8 · Time"
+subtitle: "Listening 1: completing a table"
+title_vi: "Nghe bài nói về cách con người ghi lại lịch sử (kể chuyện, tranh hang động, chữ tượng hình, chữ viết) và điền bảng, tối đa hai từ hoặc một số (Track 84)"
+tag: "UNIT 8 · TIME"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 8. In this lesson, we listen to a talk about history, and we complete a table."
+        say: "Welcome back to Unit eight. In this lesson, we listen to a talk about history, and we complete a table."
+        vi: "Bài này: nghe một bài nói về lịch sử và điền vào bảng."
+      - tom: "History? When I was at school, I thought history was boring!"
+        vi: "Lịch sử à? Hồi đi học mình thấy môn Sử chán lắm!"
+      - emma: "This talk isn't boring, I promise! Remember: try each exercise first. The answers come at the end of the exercise."
+        vi: "Bài nói này không chán đâu! Nhớ: làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Listening 1A: đoán chủ đề"
+    heading: "Listening 1A · What do you think the topic of the talk will be?"
+    heading_vi: "Năm bức ảnh tr. 100 — các ảnh có gì chung? Đoán chủ đề bài nói"
+    image: {pdf: course-book, page: 101, clip: [58, 186, 535, 374]}
+    items:
+      - {box: [78, 190, 427, 216]}
+      - {box: [78, 221, 165, 370]}
+      - {box: [169, 221, 256, 370]}
+      - {box: [261, 221, 348, 370]}
+      - {box: [352, 221, 439, 370]}
+      - {box: [443, 221, 530, 370]}
+    lines:
+      - emma: "Listening 1: completing a table. Exercise A. You will hear a talk to a class of students. Look at the pictures. What do you think the topic of the talk will be?"
+        say: "Listening one: completing a table. Exercise eigh. You will hear a talk to a class of students. Look at the pictures. What do you think the topic of the talk will be?"
+        focus: 0
+        vi: "Listening 1: điền bảng. Bài A: bạn sẽ nghe bài nói cho một lớp học. Nhìn ảnh, đoán chủ đề."
+      - emma: "What can you see in each picture? What do the pictures have in common? Pause the video and make a guess."
+        focus: 0
+        vi: "Mỗi ảnh có gì? Các ảnh có gì chung? Tạm dừng video và đoán."
+        pause: 1.5
+      - {tom: "Picture a: paintings of hands on a rock. They look very, very old.", say: "Picture eigh: paintings of hands on a rock. They look very, very old.", focus: 1}
+      - {mai: "Picture b: somebody is writing with an old pen.", say: "Picture B: somebody is writing with an old pen.", focus: 2}
+      - {tom: "Picture c: an old photograph of a soldier on a horse.", say: "Picture C: an old photograph of a soldier on a horse.", focus: 3}
+      - {mai: "Picture d: a woman and a child are watching an old television.", say: "Picture D: a woman and a child are watching an old television.", focus: 4}
+      - {tom: "And picture e: people at a concert. They're recording it with their mobile phones.", say: "And picture E: people at a concert. They're recording it with their mobile phones.", focus: 5}
+      - mai: "Painting, writing, photographs, television, phones. They're all ways to remember what happened."
+        focus: 0
+        vi: "Vẽ, viết, ảnh, ti vi, điện thoại: đều là cách để ghi nhớ chuyện đã xảy ra."
+      - emma: "Good thinking! So maybe the topic is how we record history. Let's look at the table and check."
+        focus: 0
+        vi: "Suy luận hay lắm! Có lẽ chủ đề là cách con người ghi lại lịch sử. Xem bảng để kiểm tra."
+
+  - kind: figure
+    chapter: "Listening 1B: bảng giúp gì?"
+    heading: "Listening 1B · Look at the table. Answer these questions with a partner"
+    heading_vi: "Question-type tip và ba câu hỏi về cái bảng, tr. 100"
+    image: {pdf: course-book, page: 101, clip: [46, 376, 446, 480]}
+    items:
+      - {box: [78, 379, 424, 405]}
+      - {box: [78, 418, 370, 432]}
+      - {box: [79, 435, 342, 449]}
+      - {box: [79, 449, 366, 462]}
+      - {box: [79, 462, 323, 476]}
+    lines:
+      - emma: "Question-type tip. In both the Listening and Reading Modules of the exam, you will sometimes need to complete information in a table."
+        focus: 0
+        vi: "Trong cả bài thi Nghe và Đọc, đôi khi bạn phải điền thông tin vào bảng."
+      - emma: "Exercise B. Look at the table below. Answer these questions with a partner."
+        focus: 1
+        vi: "Bài B: xem cái bảng ở dưới và trả lời ba câu hỏi."
+      - {emma: "One. How does a table help you predict what you will listen to?", focus: 2}
+      - {emma: "Two. How does the table help you know what you need to listen for?", focus: 3}
+      - emma: "Three. Match parts of the table to the pictures in Exercise A."
+        say: "Three. Match parts of the table to the pictures in Exercise eigh."
+        focus: 4
+        vi: "Câu 3: nối các phần của bảng với các ảnh ở bài A."
+
+  - kind: figure
+    heading: "Listening 1B · The table"
+    heading_vi: "Bảng tr. 100 — đọc tiêu đề từng cột, rồi trả lời ba câu hỏi"
+    image: {pdf: course-book, page: 101, clip: [74, 557, 446, 713]}
+    items:
+      - {box: [80, 561, 441, 588]}
+      - {box: [80, 588, 168, 709]}
+      - {box: [[84, 645, 157, 658], [84, 672, 157, 685]]}
+      - {box: [282, 617, 416, 631]}
+      - {box: [80, 615, 441, 643]}
+      - {box: [80, 670, 441, 709]}
+    lines:
+      - emma: "Here's the table. The headings are: date, method of recording history, and notes. A method is a way of doing something."
+        focus: 0
+        vi: "Tiêu đề: ngày tháng, cách ghi lại lịch sử, ghi chú. method = cách làm."
+      - emma: "Pause the video, read the table, and answer the three questions."
+        focus: 0
+        vi: "Tạm dừng video, đọc bảng và trả lời ba câu hỏi."
+        pause: 1.5
+      - tom: "One. The headings tell us the topic: ways of recording history. And the dates go down the table, so the talk goes from the oldest way to newer ways."
+        focus: 1
+        vi: "Câu 1: tiêu đề cho biết chủ đề; các mốc thời gian đi từ xưa tới nay nên bài nói cũng theo thứ tự đó."
+      - mai: "Two. We can see what's missing. In spaces four and six, we need a number, because BC comes after them."
+        focus: 2
+        vi: "Câu 2: thấy được cái gì còn thiếu. Ô 4 và ô 6 cần số vì phía sau là BC."
+      - emma: "Yes. BC means before Christ: the years before year one. And in space three, we need a noun after large."
+        focus: 3
+        vi: "BC = before Christ: trước Công nguyên. Ô 3 cần danh từ sau tính từ large."
+      - tom: "Three. Picture a goes with cave something, 32,000 years ago."
+        say: "Three. Picture eigh goes with cave something, thirty-two thousand years ago."
+        focus: 4
+        vi: "Câu 3: ảnh a hợp với hàng Cave ___, 32.000 năm trước."
+      - mai: "And picture b goes with the written word. But where are pictures c, d and e?"
+        say: "And picture B goes with the written word. But where are pictures C, D and E?"
+        focus: 5
+        vi: "Ảnh b hợp với hàng Written word. Nhưng ảnh c, d, e ở đâu?"
+      - emma: "Good question! They come later, in the second part of the talk. That's Listening 2."
+        say: "Good question! They come later, in the second part of the talk. That's Listening two."
+        focus: 5
+        vi: "Ba ảnh đó thuộc phần hai của bài nói — Listening 2, ở video sau."
+
+  - kind: figure
+    heading: "Exam tip · Follow the squares on the table"
+    heading_vi: "Exam tip tr. 100 — bảng cho biết bài nói chia phần thế nào"
+    image: {pdf: course-book, page: 101, clip: [46, 480, 446, 560]}
+    items:
+      - {box: [[78, 484, 407, 497], [78, 496, 231, 509]]}
+      - {box: [[231, 496, 421, 509], [78, 508, 416, 521]]}
+    lines:
+      - emma: "Exam tip. A table helps you because you can predict how a talk will be organized and divided into parts."
+        focus: 0
+        vi: "Bảng giúp bạn đoán bài nói được sắp xếp và chia phần thế nào."
+      - emma: "You know when the speaker is going to go from one topic to another because you can follow the squares on the table."
+        focus: 1
+        vi: "Nhìn các ô trong bảng, bạn biết khi nào người nói chuyển sang ý khác."
+      - mai: "So each row of the table is one part of the talk."
+        focus: 1
+        vi: "Vậy mỗi hàng của bảng là một phần của bài nói."
+
+  - kind: bullets
+    chapter: "Listening 1C: nghe và điền bảng (Track 84)"
+    heading: "Before you listen · Words in the table"
+    heading_vi: "Trước khi nghe — các từ trong bảng"
+    items:
+      - {en: "reliable", vi: "đáng tin — not reliable = unreliable: không đáng tin"}
+      - {en: "an element", vi: "một phần, một chi tiết"}
+      - {en: "a cave", vi: "hang động"}
+      - {en: "hieroglyphics", vi: "chữ tượng hình (của người Ai Cập cổ)"}
+      - {en: "a belief", vi: "niềm tin, tín ngưỡng"}
+      - {en: "a monument", vi: "công trình tưởng niệm"}
+    lines:
+      - emma: "Before you listen, check some words in the table. Reliable: you can trust it. Not reliable: you can't trust it."
+        focus: 0
+      - {emma: "An element: one part of something. A cave: a big hole in a mountain or under the ground.", focus: 1}
+      - emma: "Hieroglyphics: the picture writing of ancient Egypt. A belief: something that people believe is true."
+        focus: 3
+      - {emma: "And a monument: a large building or statue to remember a person or an event.", focus: 5}
+
+  - kind: figure
+    heading: "Listening 1C · Listen and complete the table"
+    heading_vi: "Track 84 — tối đa hai từ hoặc một số cho mỗi ô; khung đỏ đi theo từng hàng của bảng"
+    image: {pdf: course-book, page: 101, clip: [74, 527, 446, 713]}
+    items:
+      - {box: [78, 530, 422, 556]}
+      - {box: [80, 561, 441, 588]}
+      - {box: [80, 588, 441, 615]}
+      - {box: [80, 615, 441, 643]}
+      - {box: [80, 643, 441, 670]}
+      - {box: [80, 670, 441, 709]}
+      - {box: [80, 561, 441, 709]}
+    lines:
+      - emma: "Exercise C. Listen to the first part of the talk and complete the table. Write no more than two words or a number for each answer."
+        focus: 0
+        vi: "Bài C: nghe phần đầu bài nói và điền bảng, tối đa hai từ hoặc một số mỗi ô."
+      - emma: "Look at the eight spaces one more time. What kind of word do you need? Pause the video, and then listen."
+        focus: 6
+        vi: "Nhìn lại tám ô trống: cần loại từ gì? Tạm dừng video, rồi nghe."
+        pause: 1.5
+      - {track: U08-L1C, start: 0.0, end: 13.5, note: "Track 84 · Listening 1C", focus: 0, sub: [
+          [0.32, "Unit 8, Listening 1C. Listen to the first part of the talk and complete the table."],
+          [9.36, "Write no more than two words or a number for each answer."]]}
+      - {track: U08-L1C, start: 16.6, end: 50.9, note: "Track 84 · the talk", focus: 1, sub: [
+          [16.68, "Good morning, again."],
+          [18.6, "I realize a few of you aren't here yet, but I'll make a start anyway."],
+          [23.72, "I'm going to talk this morning about an important aspect of history,"],
+          [28.52, "and that is how history is recorded and how the way we record history has changed over the centuries."],
+          [36.24, "I'll talk about how the storytelling of primitive man has developed into the modern methods of communication that we have today."],
+          [44.88, "I've got some images that I'll show you as I talk, so just let me turn on the PowerPoint."]]}
+      - {track: U08-L1C, start: 52.4, end: 99.4, note: "Track 84 · the talk", focus: 2, sub: [
+          [52.72, "OK, now – man has been on Earth for something like two hundred thousand years,"],
+          [59.44, "and we don't really know when man first used language to communicate."],
+          [64.56, "But we do know that as soon as man did have language, he used it to tell stories."],
+          [71.2, "Now, these stories were the first example of man recording his history."],
+          [76.8, "The stories were passed on from one generation to the next,"],
+          [81.04, "and children would have known something about the people that came before them."],
+          [86.73, "One problem, of course, with a spoken history is that it's unreliable."],
+          [92.73, "The storyteller forgets facts and adds elements to the story that might not have been true."]]}
+      - {track: U08-L1C, start: 99.6, end: 143.1, note: "Track 84 · the talk", focus: 3, sub: [
+          [99.9, "The earliest attempts to record day-to-day life in anything other than spoken language were around 32,000 years ago."],
+          [109.53, "That is when we believe the first cave paintings were made."],
+          [113.77, "Now, it might be that cave paintings were not an attempt to record history at all –"],
+          [120, "the most common images in cave paintings are large wild animals,"],
+          [125.12, "so perhaps man made them to bring him luck when he was hunting."],
+          [130.16, "They might have simply decorated his living space."],
+          [133.91, "Whatever they were for, they certainly are a record,"],
+          [137.67, "and they tell us a great deal about how people so long ago lived their lives."]]}
+      - {track: U08-L1C, start: 143.2, end: 190.8, note: "Track 84 · the talk", focus: 4, sub: [
+          [143.43, "Many people believe that history really began when man learnt to write down information,"],
+          [149.83, "and for that reason we say that what came before man could write is 'prehistoric'."],
+          [155.97, "However, you should remember that we have learnt a great deal from people in many parts of the world who could not write."],
+          [164.31, "The first people to record experience in written form were the Egyptians."],
+          [169.35, "Around 5,000 years ago – that's 3,000 BC –"],
+          [173.91, "the Egyptians used hieroglyphics,"],
+          [176.55, "a system of symbols and sounds,"],
+          [179.11, "to record beliefs and events on the walls of their temples and on their monuments."],
+          [184.59, "Who knows if this was an attempt to leave something for future generations to understand?"]]}
+      - {track: U08-L1C, start: 191.2, end: 214.1, note: "Track 84 · the talk", focus: 5, sub: [
+          [191.63, "The word 'history' comes from Greek,"],
+          [194.51, "and it is the people of ancient Greece who, in around 500 BC,"],
+          [199.79, "really began the long tradition of writing down everything that happened for future generations to read."],
+          [207.27, "In ancient Greece lived the first historians – the first people whose job was to record history."]]}
+      - emma: "Did you complete all eight spaces? Go back and listen again if you need to. Then pause the video and check your spelling."
+        focus: 6
+        vi: "Điền đủ tám ô chưa? Cần thì tua lại nghe lần nữa, rồi tạm dừng và soát chính tả."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1C: đáp án"
+    heading: "Listening 1C · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi nghe lại từng câu trong bài nói"
+    items:
+      - {n: 1, q: "Storytelling: not reliable – ___ forgotten and elements added.", answer: "facts", tip: "The storyteller forgets facts."}
+      - {n: 2, q: "32,000 years ago: cave ___", answer: "paintings", tip: "the first cave paintings"}
+      - {n: 3, q: "Images of large ___, so perhaps to bring luck when hunting.", answer: "wild animals", tip: "large wild animals: đã có large trong bảng, chỉ viết wild animals"}
+      - {n: 4, q: "___ BC: Egyptian hieroglyphics", answer: "3,000", tip: "around 5,000 years ago = 3,000 BC: bảng có BC nên viết 3,000"}
+      - {n: 5, q: "Beliefs and events recorded on walls ___ and on monuments.", answer: "of temples", tip: "on the walls of their temples — tối đa hai từ: of temples"}
+      - {n: 6, q: "___ BC: written word", answer: "500", tip: "in around 500 BC"}
+      - {n: 7, q: "Ancient Greeks recorded events for ___ generations.", answer: "future", tip: "for future generations to read"}
+      - {n: 8, q: "First ___ lived in Greece.", answer: "historians", tip: "historian = nhà sử học"}
+    lines:
+      - emma: "Here are all the answers. Let's listen again, sentence by sentence."
+        reveal: ["1", "2", "3", "4", "5", "6", "7", "8"]
+        vi: "Đây là toàn bộ đáp án. Ta nghe lại từng câu."
+      - {track: U08-L1C, start: 92.2, end: 99.4, note: "Track 84 · again", focus: 0, sub: [
+          [92.73, "The storyteller forgets facts and adds elements to the story that might not have been true."]]}
+      - {mai: "One: facts. The storyteller forgets facts. In the table: facts forgotten.", focus: 0}
+      - {track: U08-L1C, start: 109.6, end: 113.4, note: "Track 84 · again", focus: 1, sub: [
+          [109.6, "That is when we believe the first cave paintings were made."]]}
+      - {tom: "Two: paintings. Cave paintings.", focus: 1}
+      - {track: U08-L1C, start: 119.6, end: 129.2, note: "Track 84 · again", focus: 2, sub: [
+          [120, "the most common images in cave paintings are large wild animals,"],
+          [125.12, "so perhaps man made them to bring him luck when he was hunting."]]}
+      - mai: "Three: wild animals. Large is already in the table, so we don't write it again."
+        focus: 2
+        vi: "Trong bảng đã có large nên không viết lại."
+      - {track: U08-L1C, start: 169.0, end: 176.2, note: "Track 84 · again", focus: 3, sub: [
+          [169.35, "Around 5,000 years ago – that's 3,000 BC –"],
+          [173.91, "the Egyptians used hieroglyphics,"]]}
+      - tom: "Four: three thousand. You hear five thousand first, but that's years ago. The table needs a date with BC."
+        focus: 3
+        vi: "Nghe 5,000 trước, nhưng đó là số năm về trước; bảng cần năm trước Công nguyên: 3,000 BC."
+      - {track: U08-L1C, start: 178.95, end: 184.2, note: "Track 84 · again", focus: 4, sub: [
+          [179.11, "to record beliefs and events on the walls of their temples and on their monuments."]]}
+      - mai: "Five: of temples. The speaker says: of their temples. That's three words, and we can only write two."
+        focus: 4
+        vi: "Bài nói: of their temples (ba từ), chỉ được viết hai từ → of temples."
+      - {track: U08-L1C, start: 194.2, end: 199.4, note: "Track 84 · again", focus: 5, sub: [
+          [194.51, "and it is the people of ancient Greece who, in around 500 BC,"]]}
+      - {tom: "Six: five hundred. In around five hundred BC.", focus: 5}
+      - {track: U08-L1C, start: 199.5, end: 206.7, note: "Track 84 · again", focus: 6, sub: [
+          [199.79, "really began the long tradition of writing down everything that happened for future generations to read."]]}
+      - {mai: "Seven: future. They wrote for future generations to read.", focus: 6}
+      - {track: U08-L1C, start: 206.9, end: 214.1, note: "Track 84 · again", focus: 7, sub: [
+          [207.27, "In ancient Greece lived the first historians – the first people whose job was to record history."]]}
+      - tom: "And eight: historians. A historian's job is to record history. Don't forget the s at the end: first historians."
+        focus: 7
+        vi: "historians (số nhiều, có s): nhà sử học, người có công việc ghi lại lịch sử."
+
+  - kind: figure
+    chapter: "Listening 1D: bảng có giúp không?"
+    heading: "Listening 1D · Did the table format make the task easier?"
+    heading_vi: "Bài D tr. 100 — so đáp án với bạn học; bảng có làm bài dễ hơn không?"
+    image: {pdf: course-book, page: 101, clip: [46, 557, 446, 740]}
+    items:
+      - {box: [78, 722, 427, 737]}
+      - {box: [80, 588, 278, 709]}
+      - {box: [[84, 645, 157, 658], [84, 672, 157, 685]]}
+    lines:
+      - emma: "Exercise D. Compare answers with a partner. Did the table format make the task easier? Pause the video and think about it."
+        focus: 0
+        vi: "Bài D: so đáp án với bạn học. Dạng bảng có làm bài dễ hơn không? Tạm dừng và nghĩ."
+        pause: 1.5
+      - tom: "For me, yes. I followed the rows: storytelling, cave paintings, hieroglyphics, the written word. So I always knew where the speaker was."
+        focus: 1
+        vi: "Mình đi theo từng hàng nên luôn biết người nói đang nói tới đâu."
+      - mai: "Yes, and I knew what to listen for. When I saw BC, I listened for a number."
+        focus: 2
+        vi: "Mình biết phải nghe gì: thấy BC thì chờ nghe một con số."
+      - emma: "Excellent. And was the talk boring, Tom?"
+        focus: 0
+      - tom: "Not at all! I want to see those cave paintings."
+        focus: 0
+        vi: "Không hề! Mình muốn đi xem mấy bức tranh hang động đó."
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Read the headings and the first column before you listen.", vi: "Tiêu đề và cột đầu cho biết bài nói chia phần thế nào"}
+      - {en: "Look at each space: a word or a number?", vi: "Đoán loại từ cần điền: danh từ, số …"}
+      - {en: "no more than two words: of temples (2 words), not of their temples (3 words)", vi: "Đếm số từ trước khi viết đáp án"}
+      - {en: "5,000 years ago = 3,000 BC", vi: "Nghe hai con số thì chọn số hợp với bảng (BC: trước Công nguyên)"}
+      - {en: "storytelling · cave paintings · hieroglyphics · historians", vi: "Kể chuyện · tranh hang động · chữ tượng hình · nhà sử học"}
+    lines:
+      - {emma: "Let's review. Before you listen, read the headings and the first column. They show you the parts of the talk.", focus: 0}
+      - {emma: "Look at each space. Do you need a word or a number?", focus: 1}
+      - {mai: "Count your words: of temples is two words.", focus: 2}
+      - {tom: "And be careful with numbers: five thousand years ago is three thousand BC.", focus: 3}
+      - {emma: "Well done. In the next video, we listen to the second part of the talk.", focus: 4}

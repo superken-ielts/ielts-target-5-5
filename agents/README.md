@@ -66,6 +66,9 @@ python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --u
 python -m lesson_video vocab ../books/book_oxford_word_skills_basic   # ghi lessons/vocab.json: thẻ từ cho tab Sách
 ```
 
+`check` đọc kịch bản, báo lỗi, và đánh ⚠ những chỗ hình hoặc lời sẽ hỏng khi dựng: đoạn nghe chưa có phụ đề `sub` (đợt 48), câu dài
+quá khung lời bị cắt "…" (đợt 51), ký tự mà phông của slide không có nên hiện thành ô vuông — ✓ ✗ ▶ (đợt 53).
+
 `vocab` gom thẻ từ (tiếng Anh, nghĩa, câu ví dụ, từ loại) từ cảnh `dictation` (phần 1 "Từ trong sách", phần 2 "Từ thêm";
 phần 3 là câu nên bỏ) và cảnh `words` của mọi kịch bản, theo unit, ghi `books/<sách>/lessons/vocab.json` cho thẻ từ kiểu Anki
 của tab Sách. `build` và `prune` tự ghi lại; không sửa tay file này (`docs/agent-hoc-tap/09-oxford-word-skills-basic.md` mục 5.10).
