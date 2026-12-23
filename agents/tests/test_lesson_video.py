@@ -755,7 +755,7 @@ def test_ielts_unit10_videos_book_pictures_and_answers_after():
     practice của unit này là phần Đọc — docs/agent-hoc-tap/06 mục 3g, 8.6."""
     stems, tracks = _check_ielts_unit_videos("U10")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 3   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 6   # đưa lên từng phần, đủ 13 video thì siết lại
     assert tracks <= {"U10-L1B", "U10-L1D", "U10-L2A", "U10-L3A", "U10-L3B"}
     speakers = sc.load(REAL / "lessons" / "U10-speaking-2.yaml").speakers
     assert [speakers[k].badge for k in ("ex", "s1", "s2")] == ["Ex", "1", "2"]
@@ -1545,6 +1545,7 @@ def test_phoneme_review_flags_known_misreadings():
         {"b": "It was a new world record."},                                # danh từ: đúng
         {"a": "Nurses save lives."},                                        # danh từ (số nhiều của life): đúng (đợt 54)
         {"b": "He lives alone."},                                           # lives (động từ) đọc /laɪvz/ → ⚠
+        {"a": "A close friend helped me."},                                 # close (tính từ) đọc /kloʊs/: đúng (đợt 55)
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
@@ -1554,19 +1555,19 @@ def test_phoneme_review_flags_known_misreadings():
             "The A G V is fast.": "ðɪ ɐ dʒˈiː vˈiː ɪz fˈæst.", "B Eigh Eigh runs it.": "bˈiː ˈeɪ ˈeɪ ɹˈʌnz ɪt.",
             "Mm, I think both.": "ˌɛmˈɛm, aɪ θˈɪŋk bˈoʊθ.", "People record their history.": "pˈiːpəl ɹˈɛkɚd ðɛɹ hˈɪstɚɹi.",
             "It was a new world record.": "ɪt wʌz ɐ nˈuː wˈɜːld ɹˈɛkɚd.", "Nurses save lives.": "nˈɜːsᵻz sˈeɪv lˈaɪvz.",
-            "He lives alone.": "hiː lˈaɪvz ɐlˈoʊn."}
+            "He lives alone.": "hiː lˈaɪvz ɐlˈoʊn.", "A close friend helped me.": "ɐ klˈoʊs fɹˈɛnd hˈɛlpt mˌiː."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
                                       "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
                                       "The A G V is fast.", "B Eigh Eigh runs it.", "Mm, I think both.",
                                       "People record their history.", "It was a new world record.", "Nurses save lives.",
-                                      "He lives alone."]
+                                      "He lives alone.", "A close friend helped me."]
     assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False,
-                                                False, True]
+                                                False, True, False]
     assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
     assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
     assert "Hmm" in rows[10].warnings[0] and "re-cord" in rows[11].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 17
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 18
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):

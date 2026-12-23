@@ -322,11 +322,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 10 có 3 video (đợt 55: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 10 có 6 video (đợt 55: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u10 = page.locator("#p-book .bk-unit", { hasText: "Unit 10 · Feelings" });
-    assert.equal(await u10.locator(".bk-vids button").count(), 3);
+    assert.equal(await u10.locator(".bk-vids button").count(), 6);
     assert.deepEqual(await u10.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary"]);
+      ["Speaking & Vocabulary", "Listening"]);
     const labels = await u10.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 10 từ 5 phút: " + labels);
     await u10.locator(".bk-vids button", { hasText: "Vocabulary 2: how you feel" }).click();
@@ -334,6 +334,13 @@ try{
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 10 · Speaking & Vocabulary/);
     const srcs = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
     assert.deepEqual(srcs, ["U10-speaking-1.mp4", "U10-speaking-2.mp4", "U10-speaking-3.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u10.locator(".bk-vids button", { hasText: "Listening 3: practise classifying" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 10 · Listening/);
+    const srcs1 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs1, ["U10-listening-1.mp4", "U10-listening-2.mp4", "U10-listening-3.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });

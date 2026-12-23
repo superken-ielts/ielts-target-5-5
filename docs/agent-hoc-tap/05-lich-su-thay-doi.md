@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 55 — 23/12/2026: IELTS Target 5.0 Unit 10 · Feelings — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Reading, Writing, Consolidation, Exam practice: Reading.
 Checklist P2-91 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3g, 4, 8.6.
 
 ### Yêu cầu
@@ -26,19 +26,28 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
   absolutely.
 - **`U10-speaking-3`** (tr. 123, 6:31): Exam tip, hai thẻ đề Phần 2 với ghi chú và bài nói mẫu của Tom và Mai, từ ngữ kể
   chuyện, câu hỏi nối, đến lượt bạn.
+- **`U10-listening-1`** (tr. 124, 11:47): bốn câu hỏi về phobia, Track 106 phát theo từng câu hỏi có phụ đề, năm ảnh,
+  Track 107 phát trọn có phụ đề, thứ tự và tên năm nỗi sợ.
+- **`U10-listening-2`** (tr. 124–125, 10:28): dạng bài classify, nghe lại Track 107 theo từng nỗi sợ, đáp án P / H / T / C
+  kèm nghe lại câu có ý đó, bài 2B, Question-type tip, bốn bước làm bài, đố vui.
+- **`U10-listening-3`** (tr. 125, 12:59): năm ảnh, Track 109 phát theo từng đoạn có phụ đề (hai lần), câu 1–6 theo Answer
+  key kèm nghe lại từng câu, tự soát bài, Key vocabulary.
 - **Phụ đề audio**: chép lời U10-L1B, L1D, L2A, L3A, L3B bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
   `work/subs.json`, ghi `sub` bằng `subs --write`.
+- **Cách đọc**: `phonemes` không còn báo nhầm tính từ close ("a close friend", "close to the station" đọc /kloʊs/ là
+  đúng); động từ close vẫn báo ⚠.
 - Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
 
 ### File
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3` (`.yaml`, `.mp4`), `lessons.json` | 3 video Unit 10 |
+| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3`, `U10-listening-1`, `U10-listening-2`, `U10-listening-3` (`.yaml`, `.mp4`), `lessons.json` | 6 video Unit 10 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U10-L1B…L3B.json`, `.txt` | Phụ đề Track 106–110 |
-| `agents/tests/test_lesson_video.py` | Test video Unit 10 (hàm soát chung của Unit 7–9, khoảng lặng đo bằng ffmpeg) |
+| `agents/lesson_video/phonemes.py` | Luật close bỏ qua tính từ (a close friend, close to) |
+| `agents/tests/test_lesson_video.py` | Test video Unit 10 (hàm soát chung của Unit 7–9, khoảng lặng đo bằng ffmpeg); test `phonemes` thêm tính từ close |
 | `tests/web/book.e2e.mjs` | Thẻ Unit 10: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
-| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3g mới, mục 4, mục 8.6, mục 9.4 |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3g mới, mục 4, mục 7 (bảng `say`), mục 8.6, mục 9.4 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-91; đợt 55 ở P2-33 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 55 |
 | `web/index.html`, `web/ielts-companion.html` | Dựng lại |
@@ -50,8 +59,8 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 178 passed, 5 skipped |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 3 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (3 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 6 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (6 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 54 — 23/12/2026: IELTS Target 5.0 Unit 9 · Money — video bài giảng
 

@@ -21,7 +21,8 @@ KNOWN = [
     (re.compile(r"(?<!\bsave )(?<!\bsaves )(?<!\bsaved )(?<!\bsaving )(?<!\btheir )(?<!\bour )(?<!\byour )(?<!'s )(?<!’s )\blives?\b", re.I),
      "lˈaɪv", "live, lives (động từ) đọc /laɪv/ → say: liv, livz"),
     (re.compile(r"\breads?\b", re.I), "ɹˈɛd", "read (hiện tại) đọc /rɛd/ như quá khứ → say: reed"),
-    (re.compile(r"\bcloses?\b", re.I), "klˈoʊs", "close (động từ: đóng cửa) đọc /kloʊs/ như tính từ → say: cloze, clozes"),
+    # "a close friend", "close to the station" là tính từ, đọc /kloʊs/ là đúng (đợt 55)
+    (re.compile(r"\bcloses?\b(?! (?:friends?|relatives?|family|to)\b)", re.I), "klˈoʊs", "close (động từ: đóng cửa) đọc /kloʊs/ như tính từ → say: cloze, clozes"),
     (re.compile(r"\bChi Minh\b"), "kˈaɪ", "Ho Chi Minh: Chi đọc /kaɪ/ như chữ Hy Lạp → say: Ho Chee Min (đợt 33)"),
     # Chữ cái A đứng riêng giữa câu (A G V, B A A, Exercise A, Airbus A380): đọc /ɐ/ như mạo từ a. Đầu câu thì là mạo từ thật.
     (re.compile(r"(?<=[A-Za-z0-9,] )A\b(?![-'])"), "ɐ",
