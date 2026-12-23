@@ -700,12 +700,11 @@ def test_ielts_unit8_videos_book_pictures_and_answers_after():
     docs/agent-hoc-tap/06 mục 3e, 8.4."""
     stems, tracks = _check_ielts_unit_videos("U08")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U08_VIDEOS) and len(stems) >= 3
-    assert tracks <= {"U08-L1C", "U08-L2A", "U08-L2pro"}
+    assert stems == U08_VIDEOS
+    assert tracks == {"U08-L1C", "U08-L2A", "U08-L2pro"}
     for vid in ("U08-speaking-2", "U08-consolidation"):
-        if vid in stems:
-            speakers = sc.load(REAL / "lessons" / f"{vid}.yaml").speakers
-            assert [speakers[k].badge for k in ("ex", "s1", "s2", "s3", "s4")] == ["Ex", "1", "2", "3", "4"], vid
+        speakers = sc.load(REAL / "lessons" / f"{vid}.yaml").speakers
+        assert [speakers[k].badge for k in ("ex", "s1", "s2", "s3", "s4")] == ["Ex", "1", "2", "3", "4"], vid
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
