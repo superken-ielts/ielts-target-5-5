@@ -296,7 +296,7 @@ Chưa có 4 video luyện nói thêm Unit 4–7 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 53:
 
-### U08 · Time — 2/7 phần có video, 4 video, 43:10
+### U08 · Time — 3/7 phần có video, 6 video, 1:02:24
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -304,14 +304,15 @@ Bảng in bằng lệnh `coverage` sau đợt 53:
 | Speaking & Vocabulary | sách tr. 98–99 | `U08-speaking-2` — Speaking 2–3: questions and answers, answering the question | 12:04 | 12 |
 | Listening | Listening tr. 100–101 | `U08-listening-1` — Listening 1: completing a table | 10:13 | 7 |
 | Listening | Listening tr. 100–101 | `U08-listening-2` — Listening 2: practise completing a table, Key vocabulary | 11:35 | 10 |
-| Reading | sách tr. 102–104 | **chưa có video** | — | — |
+| Reading | sách tr. 102–104 | `U08-reading-1` — Reading 1–2: understanding the general idea, completing a summary | 11:10 | 12 |
+| Reading | sách tr. 102–104 | `U08-reading-2` — Reading 3: practising completing a summary | 8:04 | 8 |
 | Writing | sách tr. 105–106 | **chưa có video** | — | — |
 | Consolidation | sách tr. 107 | **chưa có video** | — | — |
 | Exam practice | sách tr. 108–109 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 53):** đã có 4 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing. Track 84, 85, 86
-có file nên phát thẳng, có phụ đề từng câu; Track 81–83, 87–88 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 53):** đã có 6 video. Còn làm: Writing, Consolidation, Exam practice: Writing. Track 84, 85, 86 có file
+nên phát thẳng, có phụ đề từng câu; Track 81–83, 87–88 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -418,6 +419,8 @@ có file nên phát thẳng, có phụ đề từng câu; Track 81–83, 87–88
 | 53 | `U08-speaking-2` Speaking 2–3 | Bốn câu How long … (để ý thì của động từ), bốn câu về thời gian rảnh, Exam tip trả lời đúng câu được hỏi và cách hỏi lại giám khảo, **Track 82 đọc lại bằng giọng giám khảo và bốn học viên** (giữ nguyên lỗi ngữ pháp của học viên), 3B Y / N kèm lý do (đáp án gợi ý), nghe lại với Tapescript có khung đỏ, sửa bốn lỗi nhỏ, Tom và Mai trả lời Phần 3, đến lượt bạn | figure, qa, practice, bullets, blanks, errors | Suy ra theo Exam tip |
 | 53 | `U08-listening-1` Listening 1 | Năm ảnh đoán chủ đề, Question-type tip và ba câu hỏi về cái bảng, Exam tip "follow the squares", từ trong bảng, **phát Track 84 có phụ đề, cắt theo bốn hàng của bảng** (khung đỏ đi theo bài nói), tám đáp án hiện sau rồi nghe lại từng câu (5,000 years ago hay 3,000 BC; of temples: tối đa hai từ) | figure, bullets, blanks + `track` | Suy ra theo Tapescript |
 | 53 | `U08-listening-2` Listening 2, Key vocabulary, Pronunciation check | Đoán loại từ cho 12 chỗ trống (bảng chia hai hình), **phát Track 85 có phụ đề**, trang Answer key tr. 269, nghe lại từng câu (câu 11: key in incident, bài nói "every event" → event cũng đúng), tự soát bài 2C, century / generation / tradition / historian, **Track 86** (eighteenth century …) | figure, blanks, practice, bullets + `track` | Answer key Listening 2A; Key vocabulary suy ra |
+| 53 | `U08-reading-1` Reading 1–2 | Ảnh phim Back to the Future, **bài "Time Travel – Fantasy or Reality?"** (Mai và Tom đọc, bốn dải, khung đỏ theo câu), bốn từ khóa, tóm tắt 2A (mười từ, sáu chỗ) với ý tương ứng trong bài, 2B–2C về dạng bài (T / F, lý do ở Exam tip), tóm tắt 2D (để ý từ loại), 2E so hai dạng bài | figure, blanks, bullets | Suy ra từ bài và Exam tip |
+| 53 | `U08-reading-2` Reading 3 | retire / retirement, **trang web "Retirement Opportunities"** (hai dải), nối tiêu đề a–e với bốn đoạn (thừa Travel the world), tóm tắt câu 5–12 (mười hai từ, tám chỗ; bẫy stop / work), trang Answer key, ý giống nhau bằng từ khác (khung đỏ trong bài), tự soát bài 3D | figure, blanks, bullets | Answer key Reading 3B |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -461,7 +464,8 @@ Unit 8 (đợt 53): Mai có trong mọi video; Emma đọc lại Track 81 (`U08-
    rồi mở vài khung hình mỗi cảnh (`/tmp/x/w/<id>/f*.png`): chữ tràn, ô quá to, chữ quá nhỏ.
 7. **Dựng thật**: `python -m lesson_video build <kịch bản> --engine kokoro` (≈ 10–20 phút một video trên 4 lõi;
    tiếng từng câu được nhớ ở `~/.cache/lesson_video/tts`, sửa slide rồi dựng lại chỉ mất ~1 phút). Lệnh ghi
-   `<id>.mp4` và cập nhật `lessons.json`.
+   `<id>.mp4` và cập nhật `lessons.json`. Dựng nhiều video: đưa cả danh sách vào một lệnh và thêm `--jobs 4` — đọc trước mọi
+   câu bằng bốn tiến trình một luồng, nhanh gấp đôi hai bản dựng chạy song song (đợt 53).
 8. `python3 web/build.py` — nhúng `lessons.json` vào app; thẻ unit hiện mục lục video theo thứ tự phần trong sách.
 9. Kiểm tra (mục 7), cập nhật `04-checklist.md`, `05-lich-su-thay-doi.md` và bảng ở mục 1 của file này.
 
@@ -833,7 +837,7 @@ mục 4):
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U08-speaking-vocab`) | 98–99 | `U08-speaking-1` (Speaking 1, Vocabulary 1–2, Grammar check, Watch out, Pronunciation check), `U08-speaking-2` (Speaking 2–3) | Track 81–83 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U08-listening`) | 100–101 | `U08-listening-1` (Listening 1, Track 84), `U08-listening-2` (Listening 2, Key vocabulary, Track 85–86) | Answer key Listening 2A; 1C theo Tapescript | đã lên `main` |
-| Reading (`U08-reading`) | 102–104 | `U08-reading-1` (Reading 1–2: Time Travel, hai bản tóm tắt), `U08-reading-2` (Reading 3: Retirement Opportunities) | Answer key Reading 3B; còn lại suy ra | đang làm |
+| Reading (`U08-reading`) | 102–104 | `U08-reading-1` (Reading 1–2: Time Travel, hai bản tóm tắt), `U08-reading-2` (Reading 3: Retirement Opportunities) | Answer key Reading 3B; còn lại suy ra | đã lên `main` |
 | Writing (`U08-writing`) | 105–106 | `U08-writing-1` (A–D: đề, câu trang trọng), `U08-writing-2` (E–H: thư mẫu, cụm từ, chính tả) | Suy ra từ thư mẫu | đang làm |
 | Consolidation (`U08-consolidation`) | 107 | `U08-consolidation` (Track 87–88 đọc lại) | Suy ra | đang làm |
 | Exam practice (`U08-exam-practice`) | 108–109 | `U08-exam-writing-1` (A–C: đề, ý), `U08-exam-writing-2` (D: viết thư) | Thư mẫu ở Answer key tr. 269 | đang làm |

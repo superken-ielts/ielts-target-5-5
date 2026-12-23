@@ -147,7 +147,8 @@ def kokoro_files(model: Optional[str] = None, voices: Optional[str] = None) -> t
 class Kokoro:
     name = "kokoro"
 
-    def __init__(self, model: Path, voices: Path, speed: float = 0.9):
+    def __init__(self, model: Path, voices: Path, speed: float = 0.9, threads: int = 0):
+        """`threads`: số luồng ONNX (0 = để ONNX tự chọn); `prefill` chạy nhiều tiến trình, mỗi tiến trình một luồng."""
         if not 0.5 <= speed <= 2.0:
             raise TTSError(f"tốc độ Kokoro phải trong 0,5–2,0: {speed}")
         try:
@@ -162,7 +163,13 @@ class Kokoro:
         os.close(fd)
         np.savez(tmp, **{k: v for k, v in list(self.voices.items())[:1]})
         atexit.register(lambda: Path(tmp).unlink(missing_ok=True))
-        self.k = Engine(str(model), tmp)
+        if threads:
+            import onnxruntime as rt
+            opts = rt.SessionOptions()
+            opts.intra_op_num_threads, opts.inter_op_num_threads = threads, 1
+            self.k = Engine.from_session(rt.InferenceSession(str(model), opts, providers=["CPUExecutionProvider"]), tmp)
+        else:
+            self.k = Engine(str(model), tmp)
         self.speed = speed
         self.tag = f"kokoro:{Path(model).name}:{Path(model).stat().st_size}:{speed}"
 
@@ -210,12 +217,12 @@ class Silent:
         return np.zeros(int(sec * self.RATE), dtype=np.int16), self.RATE
 
 
-def get(name: str, speed: float = 0.9, model: Optional[str] = None, voices: Optional[str] = None):
+def get(name: str, speed: float = 0.9, model: Optional[str] = None, voices: Optional[str] = None, threads: int = 0):
     if name in ("auto", "kokoro"):
         m, v = kokoro_files(model, voices)
         if m and v:
             try:
-                return Kokoro(m, v, speed=speed)
+                return Kokoro(m, v, speed=speed, threads=threads)
             except TTSError as e:
                 if name == "kokoro":
                     raise

@@ -112,6 +112,12 @@ def step_of(lesson: Lesson, ln) -> float:
     return ln.step if ln.step is not None else (lesson.step or 0.0)
 
 
+def cache_path(cache_dir: Path, tag: str, voice: str, text: str, speed: Optional[float] = None) -> Path:
+    """File tiếng đã lưu của một câu; `speed` None = tốc độ của bộ đọc (đã nằm trong `tag`)."""
+    h = hashlib.sha1((f"{tag}\n{voice}\n{text}" + (f"\n{speed}" if speed else "")).encode("utf-8")).hexdigest()
+    return Path(cache_dir) / h[:2] / f"{h}.npz"
+
+
 def build(lesson: Lesson, engine, say: Callable[[str], None] = print, cache_dir: Optional[Path] = None,
           book_dir: Optional[Path] = None) -> Timeline:
     """`cache_dir`: lưu tiếng từng câu theo (bộ đọc, giọng, chữ) — dựng lại chỉ đọc những câu đã đổi.
@@ -132,8 +138,7 @@ def build(lesson: Lesson, engine, say: Callable[[str], None] = print, cache_dir:
             return memo[key]
         path = None
         if cache_dir is not None and engine.name != "silent":
-            h = hashlib.sha1((f"{engine.tag}\n{voice}\n{text}" + (f"\n{speed}" if speed else "")).encode("utf-8")).hexdigest()
-            path = Path(cache_dir) / h[:2] / f"{h}.npz"
+            path = cache_path(cache_dir, engine.tag, voice, text, speed)
             if path.exists():
                 with np.load(path) as z:
                     memo[key] = (z["data"], int(z["rate"]))

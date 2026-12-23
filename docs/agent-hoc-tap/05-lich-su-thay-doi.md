@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 53 — 23/12/2026: IELTS Target 5.0 Unit 8 · Time — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 52 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 52 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading. Còn làm: Writing, Consolidation, Exam practice: Writing.
 Checklist P2-88 (và P2-33, P2-89); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3e, 4, 8.4.
 
 ### Yêu cầu
@@ -28,6 +28,10 @@ hiện sau.
   bốn hàng của bảng, tám đáp án suy ra từ Tapescript kèm nghe lại từng câu.
 - **`U08-listening-2`** (tr. 101, 11:35): đoán loại từ, Track 85 phát có phụ đề, 12 đáp án theo Answer key kèm nghe lại,
   tự soát bài, Key vocabulary, Track 86 (century).
+- **`U08-reading-1`** (tr. 102–103, 11:10): phim Back to the Future, bài Time Travel (bốn dải), bốn từ khóa, hai bản tóm
+  tắt (toàn danh từ; nhiều từ loại), hai Exam tip.
+- **`U08-reading-2`** (tr. 103–104, 8:04): trang web Retirement Opportunities, nối tiêu đề 1–4, tóm tắt 5–12 theo Answer
+  key, tự soát bài.
 - **Phụ đề audio**: chép lời U08-L1C, L2A, L2pro bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
   `work/subs.json`, ghi `sub` bằng `subs --write`.
 - **Ký tự thiếu phông**: ✓ ✗ ở phần tổng kết `U08-listening-1` hiện thành ô vuông → đổi thành chữ, dựng lại; `check` nay
@@ -37,6 +41,9 @@ hiện sau.
   lại `U08-speaking-2`, `U08-listening-1`, `-2`. Mỗi video dựng xong được nghe lại bằng ASR và so với kịch bản.
 - **Test chạy nhanh hơn**: đo khoảng lặng nay chỉ giải mã phần tiếng (`-vn`: video 12 phút đo 4 giây thay vì 37 giây) và
   đo nhiều video cùng lúc (`_long_silences`); test video Unit 8 cũng đo bằng ffmpeg.
+- **Dựng nhanh hơn**: thêm `build --jobs N` — đọc trước lời của mọi kịch bản bằng N tiến trình, mỗi tiến trình một luồng,
+  ghi vào cùng bộ nhớ tiếng; mặc định vẫn đọc lần lượt như cũ. Đo trên máy 4 lõi: hai bản dựng song song đọc 0,6 giây
+  tiếng mỗi giây, bốn tiến trình một luồng đọc 1–1,35 giây.
 - **Khoảng lặng**: bản dựng đầu `U08-speaking-1` có một chỗ 3,02 giây (câu cuối cảnh luyện nói theo) → `pause: 1.0`, dựng
   lại.
 
@@ -45,11 +52,12 @@ hiện sau.
 | File | Thay đổi |
 |---|---|
 | `agents/lesson_video/slides.py`, `cli.py` | `check` đánh ⚠ ký tự thiếu phông (`missing_glyphs`, `scene_missing_glyphs`) |
+| `agents/lesson_video/prefill.py` (mới), `cli.py`, `tts.py`, `timeline.py` | `build --jobs N`: đọc trước lời bằng N tiến trình một luồng; `timeline.cache_path` dùng chung |
 | `agents/lesson_video/transcribe.py` | `silences` chỉ giải mã phần tiếng (`-vn`) |
 | `agents/lesson_video/phonemes.py` | Luật KNOWN: Mm đọc thành em-em; động từ record đọc như danh từ |
-| `books/ielts_target_5_0/lessons/` `U08-speaking-1`, `U08-speaking-2`, `U08-listening-1`, `U08-listening-2` (`.yaml`, `.mp4`), `lessons.json` | 4 video Unit 8 |
+| `books/ielts_target_5_0/lessons/` `U08-speaking-1`, `U08-speaking-2`, `U08-listening-1`, `U08-listening-2`, `U08-reading-1`, `U08-reading-2` (`.yaml`, `.mp4`), `lessons.json` | 6 video Unit 8 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U08-L1C…L2pro.json`, `.txt` | Phụ đề Track 84–86 |
-| `agents/tests/test_lesson_video.py` | Hàm soát chung cho video Unit 7–8; test video Unit 8; test ký tự thiếu phông; test `phonemes` thêm Mm, record; đo khoảng lặng song song |
+| `agents/tests/test_lesson_video.py` | Hàm soát chung cho video Unit 7–8; test video Unit 8; test ký tự thiếu phông; test `phonemes` thêm Mm, record; đo khoảng lặng song song; test `prefill` |
 | `tests/web/book.e2e.mjs` | Thẻ Unit 8: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
 | `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3e mới, mục 4, mục 7 (bảng `say`, ba lỗi mới), mục 8.4, mục 9.4 |
 | `docs/agent-hoc-tap/04-checklist.md` | P2-88, P2-89; đợt 53 ở P2-33 |
@@ -61,10 +69,10 @@ hiện sau.
 | Lệnh | Kết quả |
 |---|---|
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
-| `cd agents && python -m pytest -q` | 174 passed, 5 skipped (thêm test video Unit 8, test ký tự thiếu phông; test `phonemes` thêm Mm, record; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
+| `cd agents && python -m pytest -q` | 175 passed, 5 skipped (thêm test video Unit 8, test ký tự thiếu phông, test `prefill`; test `phonemes` thêm Mm, record; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 8: 4 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không câu nào có ⚠ |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 8: 6 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (6 kịch bản) | Hợp lệ, không câu nào có ⚠ |
 
 ## Đợt 52 — 19/12/2026: IELTS Target 5.0 Unit 7 · Movement — video bài giảng
 

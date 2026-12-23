@@ -56,6 +56,7 @@ một hoạt động của sách.
 cd agents
 python -m lesson_video check ../books/ielts_target_5_0/lessons/*.yaml
 python -m lesson_video build ../books/ielts_target_5_0/lessons/U01-speaking-1.yaml
+python -m lesson_video build ../books/ielts_target_5_0/lessons/U08-*.yaml --jobs 4   # nhiều video: đọc trước lời bằng 4 tiến trình
 python -m lesson_video build <kịch bản> --engine silent --out /tmp/xem-thu --work /tmp/khung   # xem bố cục nhanh, không giọng
 python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01   # phần nào của unit đã có video, phần nào chưa
 python -m lesson_video prune ../books/Genki   # bỏ khỏi lessons.json (và xóa .mp4) những video không còn kịch bản

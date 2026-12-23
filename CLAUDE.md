@@ -32,8 +32,9 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 ## Video bài giảng
 
 - Kịch bản `books/<sách>/lessons/<id>.yaml`; dựng: `cd agents && python -m lesson_video build ../books/<sách>/lessons/<id>.yaml`
-  rồi chạy `python3 web/build.py`. Cần ffmpeg và giọng Kokoro (model q8 + file giọng ở `~/.cache/lesson_video/kokoro/`,
-  xem `agents/README.md`); không có model thì công cụ dùng Flite (`libflite1`) — đừng commit video Flite đè video Kokoro.
+  rồi chạy `python3 web/build.py`; nhiều kịch bản thì đưa vào một lệnh kèm `--jobs 4` (đọc lời nhanh gấp đôi, đợt 53). Cần
+  ffmpeg và giọng Kokoro (model q8 + file giọng ở `~/.cache/lesson_video/kokoro/`, xem `agents/README.md`); không có model
+  thì công cụ dùng Flite (`libflite1`) — đừng commit video Flite đè video Kokoro.
 - Không sửa tay `lessons.json` / `.mp4`. Chữ trên màn hình ở dòng thoại, cách đọc khác (chữ cái, số, tên riêng) ở `say`.
   Bỏ một video: xóa `.yaml` rồi `python -m lesson_video prune ../books/<sách>`.
 - Slide mở đầu chỉ ghi tên và vai người nói, không ghi bộ đọc / giọng (đợt 47, người học: "video bỏ những từ Kokoro
