@@ -1,0 +1,224 @@
+# Video bài giảng Unit 9 · Listening 2A: practise identifying key words – nối bốn đoạn nghe với tờ khảo sát (sách in trang
+# 112–113). Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U09-listening-2.yaml
+# Listening 2 chia hai video theo hai bài nghe (gộp lại dài hơn 16 phút): video này là bài 2A (Track 95), U09-listening-3 là
+# bài 2B–D và Key vocabulary (Track 96).
+# Cách viết: khuôn Unit 8 (đợt 53, file 06 mục 8.4): hình trong sách ở mọi bài, làm trước, nghe xong mới hiện tất cả đáp án
+# một lần; lời luôn hiện (`sub` từ work/subs.json), khoảng lặng dưới 3 giây.
+# Bài nghe: Track 95 (U09-L2A: lời dẫn 0–22 s, bốn đoạn cách nhau 3,0–3,4 giây lặng → mỗi đoạn một dòng `track`).
+# Đáp án 2A không có trong Answer key — suy ra: đoạn 1 → câu 4, đoạn 2 → 7, đoạn 3 → 6, đoạn 4 → 3.
+# Phần thêm (không có trong sách): bốn từ khóa của các đoạn nghe (debit card, credit card, second-hand, insurance), Tom và Mai
+# trả lời khảo sát. Chi tiết mới của nhân vật: tiền thuê nhà là khoản lớn nhất của Tom; Mai trả bằng điện thoại, ở chợ dùng
+# tiền mặt, mang bình nước đi làm nên không mua nước đóng chai.
+# Hình trong sách: bài 2A tr. 112, tờ khảo sát tr. 113.
+id: U09-listening-2
+activity: U09-listening
+title: "Unit 9 · Money"
+subtitle: "Listening 2A: a survey about spending habits"
+title_vi: "Khảo sát thói quen tiêu tiền: nối bốn đoạn nghe với tám câu hỏi (Track 95), từ khóa về thẻ, xe cũ, bảo hiểm, tự trả lời khảo sát"
+tag: "UNIT 9 · MONEY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 9. Today, two students ask a man about his spending habits: how he spends his money."
+        say: "Welcome back to Unit nine. Today, two students ask a man about his spending habits: how he spends his money."
+        vi: "Hai học sinh hỏi một người đàn ông về thói quen tiêu tiền (spending habits) của ông."
+      - tom: "My spending habits are simple. Money comes in, and money goes out!"
+        vi: "Thói quen của em đơn giản: tiền vào rồi tiền ra!"
+      - emma: "Let's see if you and this man are the same. Do each exercise first. The answers come at the end of the exercise."
+        vi: "Xem em có giống ông ấy không nhé. Làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Listening 2A: đọc đề"
+    heading: "Listening 2A · Match each extract to a question"
+    heading_vi: "Đề bài tr. 112 — bốn đoạn nghe, tám câu hỏi trong tờ khảo sát: có câu hỏi không dùng tới"
+    image: {pdf: course-book, page: 113, clip: [48, 655, 470, 771]}
+    items:
+      - {box: [[96, 684.5, 464, 698.5], [79, 697, 209, 710.5]]}
+      - {box: [[79, 713, 465, 725.5], [79, 725, 140, 738.5]]}
+      - {box: [79, 741.5, 285, 768.5]}
+      - {box: [141, 725, 404, 738.5]}
+    lines:
+      - emma: "Listening 2: practise identifying key words. Exercise A. Some students are conducting a survey about people's spending habits. Look at the questions on the survey."
+        say: "Listening two: practise identifying key words. Exercise eigh. Some students are conducting a survey about people's spending habits. Look at the questions on the survey."
+        focus: 0
+        vi: "Bài A: mấy học sinh đang làm khảo sát về thói quen tiêu tiền. Đọc các câu hỏi trong tờ khảo sát."
+      - {tom: "Conducting a survey? What's that?", focus: 0}
+      - {emma: "A survey is a list of questions. To conduct a survey is to ask people the questions, and write down their answers.", focus: 0, vi: "survey = khảo sát; conduct a survey = làm khảo sát, hỏi và ghi lại câu trả lời."}
+      - {emma: "Listen and match each extract to a question on the survey. Write the question number in the space.", focus: 1, vi: "Nghe và nối mỗi đoạn với một câu hỏi, viết số câu hỏi vào chỗ trống."}
+      - {emma: "You will not hear all the questions on the survey answered. So there are four answers, but eight questions.", focus: 3, vi: "Chỉ nghe trả lời bốn câu trong tám câu hỏi."}
+
+  - kind: figure
+    chapter: "Listening 2A: đọc tờ khảo sát"
+    heading: "The survey · Spending habits"
+    heading_vi: "Tờ khảo sát tr. 113 — đọc tám câu hỏi và đoán xem người ta sẽ trả lời gì"
+    image: {pdf: course-book, page: 114, clip: [58, 48, 452, 200]}
+    items:
+      - {box: [82, 55, 425, 69]}
+      - {box: [85, 69.5, 349, 83.5]}
+      - {box: [85, 83.5, 368, 108]}
+      - {box: [85, 108, 280, 121]}
+      - {box: [85, 121, 270, 134.5]}
+      - {box: [85, 134.5, 278, 147.5]}
+      - {box: [85, 147.5, 262, 160.5]}
+      - {box: [85, 160.5, 304, 173.5]}
+      - {box: [85, 173.5, 220, 186.5]}
+    lines:
+      - {emma: "Here's the survey from Class 5C. Person 1 is a man. He's about forty.", say: "Here's the survey from Class five C. Person one is a man. He's about forty.", focus: 0, vi: "Tờ khảo sát của lớp 5C; người thứ nhất là một người đàn ông khoảng 40 tuổi."}
+      - {mai: "One. Which income band are you in? Low, average, or high.", focus: 1}
+      - {emma: "Your income is the money that you get every month. An income band is a group of people with a similar income.", focus: 1, vi: "income = thu nhập; income band = nhóm (mức) thu nhập: thấp, trung bình, cao."}
+      - {tom: "Two. How much money do you feel you have to spend? Less than you need, enough to live on, or more than you need.", say: "Two. How much money do you feel you have to spend? Less than you need, enough to liv on, or more than you need.", focus: 2, vi: "enough to live on = đủ sống."}
+      - {mai: "Three. What do you spend most of your money on?", focus: 3}
+      - {tom: "Four. How do you usually pay for what you buy?", focus: 4}
+      - {mai: "Five. What do you think is good value for money?", focus: 5}
+      - {tom: "Six. What do you think is a waste of money?", focus: 6}
+      - {mai: "Seven. Do you ever buy things that you can't really afford?", focus: 7, vi: "can't afford = không đủ tiền mua."}
+      - {tom: "Eight. Are you a spender or a saver?", focus: 8, vi: "spender = người hay tiêu; saver = người hay tiết kiệm."}
+      - emma: "Which words might you hear for each question? For question four, perhaps cash or card. Pause the video and think."
+        focus: 4
+        vi: "Với mỗi câu hỏi, có thể nghe thấy từ nào? Câu 4 chẳng hạn: cash, card. Tạm dừng video và đoán."
+        pause: 1.1
+
+  - kind: figure
+    chapter: "Listening 2A: nghe (Track 95)"
+    heading: "Listening 2A · Listen and match"
+    heading_vi: "Track 95 — viết số câu hỏi (1–8) cho mỗi đoạn"
+    image: {pdf: course-book, page: 114, clip: [58, 48, 452, 200]}
+    items:
+      - {box: [82, 69.5, 368, 186.5]}
+    lines:
+      - {track: U09-L2A, start: 0.0, end: 22.3, note: "Track 95 · Listening 2A", focus: 0, sub: [
+          [0.16, "Unit 9, Listening 2A. Some students are conducting a survey about people's spending habits."],
+          [9.2, "Look at the questions on the survey."],
+          [11.71, "Listen and match each extract to a question on the survey."],
+          [16.11, "Write the question number in the space."],
+          [18.83, "You will not hear all the questions on the survey answered."]]}
+      - {track: U09-L2A, start: 23.7, end: 49.4, note: "Track 95 · extract 1", sub: [
+          [23.94, "Extract 1."],
+          [26.1, "I use my debit card for most things these days."],
+          [29.22, "I have two credit cards, but I don't like using them."],
+          [32.58, "I prefer to pay for things immediately, otherwise I feel I'm getting into debt."],
+          [38.2, "I pay my bills online or over the telephone."],
+          [41.8, "I usually have between ten and twenty pounds in cash with me to pay for emergencies – taxi fares and that kind of thing."]]}
+      - {track: U09-L2A, start: 52.3, end: 80.7, note: "Track 95 · extract 2", sub: [
+          [52.53, "Extract 2."],
+          [54.81, "Yes. I collect radios – old radios."],
+          [58.65, "I have nine now, and they're quite expensive."],
+          [61.37, "I paid £350 for a 1950s radio last month –"],
+          [66.57, "I didn't have much money for the rest of the month after that!"],
+          [69.93, "My wife thinks I'm crazy, but it's important to treat yourself occasionally – don't you think?"],
+          [75.74, "My wife buys nice perfume and lots of clothes, and I have my radios."]]}
+      - {track: U09-L2A, start: 83.7, end: 107.5, note: "Track 95 · extract 3", sub: [
+          [83.85, "Extract 3."],
+          [86.67, "Personally, I don't understand why anyone buys a new car."],
+          [90.51, "They are so expensive, and as soon as you drive them out of the showroom, they're worth three thousand pounds less."],
+          [97.64, "Perhaps I'm just saying it because I can't afford a new car myself,"],
+          [101.4, "but to me it seems so much more sensible to buy a good second-hand car for half the money."]]}
+      - {track: U09-L2A, start: 110.2, end: 139.4, note: "Track 95 · extract 4", sub: [
+          [110.45, "Extract 4."],
+          [112.83, "Well, most of it goes on monthly expenses."],
+          [115.63, "I've got a big mortgage on my house, and my children's school fees are very high."],
+          [120.99, "After I've paid for gas and electricity and water, and all the insurance on the house and my car, I don't have much left."],
+          [129.17, "I like taking my wife out to a nice restaurant once a month, but I don't very often buy clothes."],
+          [135.01, "Oh – and I collect radios – old radios."]]}
+      - emma: "Pause the video and write the question numbers."
+        focus: 0
+        vi: "Tạm dừng video và viết số câu hỏi."
+        pause: 1.5
+
+  - kind: match
+    chapter: "Listening 2A: đáp án"
+    heading: "Listening 2A · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — chữ trong vòng tròn là số câu hỏi trong tờ khảo sát"
+    image: {pdf: course-book, page: 114, clip: [82, 69.5, 372, 188]}
+    items:
+      - {n: 1, q: "Extract 1 – debit card, credit cards, cash", answer: "4"}
+      - {n: 2, q: "Extract 2 – old radios", answer: "7"}
+      - {n: 3, q: "Extract 3 – new cars", answer: "6"}
+      - {n: 4, q: "Extract 4 – monthly expenses", answer: "3"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "Extract one is question four: how do you usually pay? He talks about cards and cash.", focus: 0}
+      - {tom: "Extract two is question seven. He paid 350 pounds for a radio, and then he didn't have much money for the rest of the month.", say: "Extract two is question seven. He paid three hundred and fifty pounds for a radio, and then he didn't have much money for the rest of the month.", focus: 1, vi: "Mua đài 350 bảng xong cả tháng còn ít tiền → mua thứ không thật sự đủ tiền mua."}
+      - {mai: "Extract three is question six. For him, a new car is a waste of money.", focus: 2}
+      - {tom: "And extract four is question three: what do you spend most of your money on? He says: most of it goes on monthly expenses.", focus: 3}
+      - {emma: "Well done. He says: most of it goes on monthly expenses. Here, it means his money. So listen carefully to small words, too.", focus: 3, vi: "\"Most of it\": it = tiền của ông ấy. Từ nhỏ cũng quan trọng."}
+
+  - kind: blanks
+    chapter: "Từ khóa trong bốn đoạn nghe"
+    heading: "Key words in the extracts · Guess the meaning"
+    heading_vi: "Điền từ có trong bốn đoạn vừa nghe — câu chứa từ đó ở dòng dưới"
+    items:
+      - {n: 1, q: "When you pay with a ___ card, the money leaves your bank account immediately.", answer: "debit", tip: "\"I prefer to pay for things immediately\" — debit card: thẻ ghi nợ"}
+      - {n: 2, q: "When you pay with a ___ card, you pay the bank later.", answer: "credit", tip: "\"otherwise I feel I'm getting into debt\" — credit card: thẻ tín dụng; debt: nợ"}
+      - {n: 3, q: "A ___ car isn't new. Somebody else had it before you.", answer: "second-hand", tip: "\"a good second-hand car for half the money\" — second-hand: đã qua sử dụng"}
+      - {n: 4, q: "You pay for ___ every year. After an accident, the company helps you with the bill.", answer: "insurance", tip: "\"all the insurance on the house and my car\" — insurance: bảo hiểm"}
+    lines:
+      - emma: "Now let's look at some key words from the four extracts. Complete each sentence with a word that you heard. Pause the video and try."
+        focus: 0
+        vi: "Vài từ khóa trong bốn đoạn nghe: điền từ bạn đã nghe thấy. Tạm dừng video và làm."
+        pause: 1.5
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One: debit. When you pay with a debit card, the money leaves your bank account immediately.", focus: 0}
+      - {mai: "Two: credit. When you pay with a credit card, you pay the bank later. He doesn't like using his credit cards, because he feels he's getting into debt.", focus: 1, vi: "Ông ấy không thích dùng thẻ tín dụng vì có cảm giác đang mắc nợ."}
+      - {tom: "Three: second-hand. Two words with a hyphen. A second-hand car isn't new. Somebody else had it before you.", focus: 2, vi: "hyphen = dấu gạch nối."}
+      - {mai: "Four: insurance. You pay for insurance every year. After an accident, the company helps you with the bill.", focus: 3}
+
+  - kind: qa
+    chapter: "Khảo sát: Tom và Mai trả lời"
+    heading: "The survey · Now it's your turn"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Tom và Mai"
+    items:
+      - {q: "What do you spend most of your money on?", a: "My rent. I share a flat with two friends, but it's near the university, so it's quite expensive. After that, food!", ask: emma, by: tom}
+      - {q: "How do you usually pay for what you buy?", a: "In most places, I pay with my phone. But at the market, I pay in cash, because it's quicker.", ask: emma, by: mai}
+      - {q: "What do you think is a waste of money?", a: "Bottled water. I take my own bottle to work every day, so I never need to buy water.", ask: tom, by: mai}
+    lines:
+      - {emma: "What do you spend most of your money on?", focus: 0, pause: 1.5}
+      - {tom: "My rent. I share a flat with two friends, but it's near the university, so it's quite expensive. After that, food!", reveal: 0}
+      - {emma: "How do you usually pay for what you buy?", focus: 1, pause: 1.5}
+      - {mai: "In most places, I pay with my phone. But at the market, I pay in cash, because it's quicker.", reveal: 1}
+      - {tom: "What do you think is a waste of money?", focus: 2, pause: 1.5}
+      - {mai: "Bottled water. I take my own bottle to work every day, so I never need to buy water.", reveal: 2}
+
+  - kind: practice
+    chapter: "Luyện nói theo"
+    heading: "Say it · Talking about money"
+    heading_vi: "Tạm dừng video sau mỗi câu và nói theo"
+    items:
+      - {q: "I use my debit card for most things.", hint: "use + thẻ + for"}
+      - {q: "I pay my bills online.", hint: "pay a bill, không có for"}
+      - {q: "Most of my money goes on rent.", hint: "go on = được tiêu vào"}
+      - {q: "I can't afford a new car.", hint: "can't afford + danh từ"}
+      - {q: "It's a waste of money!", hint: "a waste of money = phí tiền"}
+    lines:
+      - emma: "Now say these sentences from the survey. Pause the video after each one, and repeat it."
+        vi: "Nói theo các câu trong bài khảo sát. Tạm dừng sau mỗi câu và lặp lại."
+      - {mai: "I use my debit card for most things.", say: "I yooz my debit card for most things.", focus: 0, pause: 0.8}
+      - {mai: "I pay my bills online.", focus: 1, pause: 0.8}
+      - {mai: "Most of my money goes on rent.", focus: 2, pause: 0.8}
+      - {mai: "I can't afford a new car.", focus: 3, pause: 0.8}
+      - {mai: "It's a waste of money!", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Read the questions first: they tell you what you will hear.", vi: "Đọc câu hỏi trước để đoán nội dung"}
+      - {en: "The speaker may use different words: most of it goes on … = I spend most of it on …", vi: "Người nói có thể dùng từ khác với câu hỏi"}
+      - {en: "a survey · income · a debit card · second-hand · insurance", vi: "Khảo sát · thu nhập · thẻ ghi nợ · đã qua sử dụng · bảo hiểm"}
+    lines:
+      - {emma: "Let's review. Read the questions first, because they tell you what you will hear.", say: "Let's review. Reed the questions first, because they tell you what you will hear.", focus: 0}
+      - {emma: "The speaker may use different words. The question says: what do you spend most of your money on? The man says: most of it goes on monthly expenses.", focus: 1}
+      - {tom: "New words: survey, income, debit card, second-hand and insurance.", focus: 2}
+      - {emma: "Next, we listen to the whole survey, and answer nine questions.", focus: 0, vi: "Video tiếp theo: nghe cả cuộc khảo sát và trả lời chín câu."}

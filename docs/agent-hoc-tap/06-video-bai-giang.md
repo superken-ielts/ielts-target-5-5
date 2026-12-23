@@ -322,22 +322,23 @@ tìm ý; viết và soát thư. Chưa có 4 video luyện nói thêm Unit 4–8 
 
 Bảng in bằng lệnh `coverage` sau đợt 54:
 
-### U09 · Money — 2/7 phần có video, 3 video, 29:16
+### U09 · Money — 2/7 phần có video, 5 video, 47:51
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Speaking & Vocabulary | sách tr. 110–111 | `U09-speaking-1` — Vocabulary 1, Speaking 1–2: time and money, shopping habits | 9:53 | 17 |
 | Speaking & Vocabulary | sách tr. 110–111 | `U09-speaking-2` — Vocabulary 2, Speaking 3: opposites, expressing opinions | 8:44 | 15 |
 | Listening | Listening tr. 112–113 | `U09-listening-1` — Listening 1: key words that you don't know | 10:39 | 13 |
+| Listening | Listening tr. 112–113 | `U09-listening-2` — Listening 2A: a survey about spending habits | 6:59 | 9 |
+| Listening | Listening tr. 112–113 | `U09-listening-3` — Listening 2B: the whole survey, Key vocabulary | 11:35 | 13 |
 | Reading | sách tr. 114–116 | **chưa có video** | — | — |
 | Writing | sách tr. 117–118 | **chưa có video** | — | — |
 | Consolidation | sách tr. 119 | **chưa có video** | — | — |
 | Exam practice | sách tr. 120–121 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 54):** đã có 3 video. Còn làm: Listening (2 video nữa), Reading, Writing, Consolidation, Exam practice:
-Listening. Track 92–96 có file nên phát thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên các giọng đọc lại
-Tapescript.
+**Đang làm (đợt 54):** đã có 5 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Listening. Track 92–96 có
+file nên phát thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -454,6 +455,8 @@ Tapescript.
 | 54 | `U09-speaking-1` Vocabulary 1, Speaking 1–2, Grammar check, Pronunciation check | Câu "Time is money" (tiếng Việt: thời gian là vàng bạc), bảy cụm thử thay time bằng money (take your time, pass the time thì không), bốn câu hỏi về tiền, bốn ảnh mua sắm (siêu thị, cửa hàng quần áo, chợ, trên mạng), năm câu chọn mức độ (hate / don't mind / quite like / love + V-ing), năm từ về cách trả tiền (in cash, debit card, credit card, bills, by cheque), Grammar check pay / pay for / pay by và ba lỗi hay gặp, **Track 90 đọc lại** (of, for đọc nhẹ) | figure, blanks, qa, bullets, errors, practice | Suy ra |
 | 54 | `U09-speaking-2` Vocabulary 2, Speaking 3 | Bốn cặp trái nghĩa wealth / poverty, cheap / expensive, overpaid / underpaid, borrow / lend trong bốn câu, **Track 91 đọc lại**, lend hay borrow, cách nêu ý kiến có sẵn trong bài (Personally, I think …; I think it's wrong that …; in my opinion), hai thẻ đề Phần 2 (thẻ A in nhầm underpaid — Tom nhắc), ghi chú và bài nói mẫu của Tom (cầu thủ nổi tiếng, 149 từ) và Mai (người quét rác ở Huế, 150 từ), đến lượt bạn | figure, blanks, compare, bullets, letter, practice | Suy ra; bài nói mẫu |
 | 54 | `U09-listening-1` Listening 1 | Bốn tranh (cảnh sát, quần jean giảm giá, quầy đổi tiền, quyên góp), **phát Track 92 có phụ đề** từng đoạn, nối tranh, Exam tip đoán nghĩa từ khóa theo ngữ cảnh, đúng / sai (Track 93 và nghe lại), từ khóa mỗi đoạn, Exam tip đoán chính tả, viết bargain / currency / raise / purse (Track 94, nghe lại từng câu), đánh vần, Tom và Mai dùng từ mới | figure, match, blanks, practice, qa, bullets + `track` | Suy ra theo Tapescript |
+| 54 | `U09-listening-2` Listening 2A | Tờ khảo sát thói quen tiêu tiền (tám câu hỏi, income band, afford, spender / saver), **phát Track 95 có phụ đề**, nối bốn đoạn với câu hỏi, bốn từ khóa trong bài nghe (debit card, credit card, second-hand, insurance), Tom và Mai trả lời khảo sát, luyện nói theo | figure, match, blanks, qa, practice, bullets + `track` | Suy ra theo Tapescript |
+| 54 | `U09-listening-3` Listening 2B–D, Key vocabulary | Đọc câu hỏi, đoán loại từ, **phát Track 96 có phụ đề** (chia hai nửa: câu 1–4 và câu 5–9), trang Answer key tr. 269–270, nghe lại từng câu để tìm đáp án (a good deal chứ không phải value), tự soát bài 2D, Key vocabulary năm câu, Tom và Mai trả lời ba câu khảo sát | figure, blanks, qa, bullets + `track` | Answer key Listening 2B; Key vocabulary suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -914,7 +917,7 @@ Người học: "tiếp tục unit 9, xong tới đâu push main tới đó". 12
 | Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U09-speaking-vocab`) | 110–111 | `U09-speaking-1` (Vocabulary 1, Speaking 1–2, Grammar check, Pronunciation check), `U09-speaking-2` (Vocabulary 2, Speaking 3) | Track 90, 91 không có file → đọc lại; suy ra | đã lên `main` |
-| Listening (`U09-listening`) | 112–113 | `U09-listening-1` (Listening 1, Track 92–94), `U09-listening-2` (2A, Track 95), `U09-listening-3` (2B–D, Track 96, Key vocabulary) | Answer key Listening 2B; còn lại theo Tapescript | đang làm |
+| Listening (`U09-listening`) | 112–113 | `U09-listening-1` (Listening 1, Track 92–94), `U09-listening-2` (2A, Track 95), `U09-listening-3` (2B–D, Track 96, Key vocabulary) | Answer key Listening 2B; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U09-reading`) | 114–116 | `U09-reading-1` (Reading 1: từ thay thế), `U09-reading-2` (Reading 2: How to Save Money, Key vocabulary) | Answer key Reading 2C; còn lại suy ra | đang làm |
 | Writing (`U09-writing`) | 117–118 | `U09-writing-1` (đề, bài viết dở, mười nhận xét), `U09-writing-2` (bài viết tốt, cụm nêu ý kiến) | Suy ra | đang làm |
 | Consolidation (`U09-consolidation`) | 119 | `U09-consolidation` (Track 97 đọc lại) | Suy ra | đang làm |
@@ -926,6 +929,11 @@ Cách đã làm ở đợt 54:
 - **Bài nghe có file**: U09-L1B (Track 92), L1C và L1E (Track 93, 94 — chỉ có lời dẫn, sách ghi "[Play track 92 again]"
   nên video phát lại Track 92), L2A (Track 95), L2B (Track 96); phụ đề soát với Tapescript (tr. 295–296) vào
   `work/subs.json`. Bốn đoạn của Track 92, 95 cách nhau 3,0–3,4 giây lặng nên mỗi đoạn một dòng `track`.
+- **Listening 2 chia hai video**: gộp lại dài hơn 16 phút (video dài nhất từ trước là 14 phút) → `U09-listening-2` là bài
+  2A (Track 95), `U09-listening-3` là bài 2B–D và Key vocabulary (Track 96). Cuộc khảo sát phát thành hai nửa để bảng câu
+  hỏi 1–4 và 5–9 đủ lớn; lời dẫn câu 5–9 nằm ở cuối băng, video phát trước nửa sau.
+- **Sách không khớp, video nói rõ**: thẻ A Speaking 3 ghi "why you think it is underpaid" (phải là overpaid); Listening 2D
+  câu 4 in thừa chữ ("I already I knew").
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1064,10 +1072,14 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 Đợt 54 (video sách Unit 9) thêm:
 - Tom: quán cà phê trả lương theo giờ; thấy mua điện thoại mới mỗi năm là phí tiền, điện thoại cũ vẫn dùng tốt; nghe nhạc
   trên điện thoại; không thích đi mua quần áo; chưa bao giờ trả bằng séc; cuối tháng hay thiếu tiền như bạn bè
-  (`U09-speaking-1`); tháng trước mua đôi giày bóng rổ giảm nửa giá (`U09-listening-1`).
+  (`U09-speaking-1`); tháng trước mua đôi giày bóng rổ giảm nửa giá (`U09-listening-1`); tiền thuê nhà là khoản chi lớn
+  nhất (nhà gần trường nên khá đắt), sau đó là đồ ăn (`U09-listening-2`); trưa ăn ở căng tin trường 30.000 đồng; từng mua
+  tai nghe đắt rồi ăn mì hai tuần (`U09-listening-3`).
 - Mai: có người bạn cũ mở khách sạn ở Đà Nẵng; thích để dành hơn tiêu, nhưng sẵn lòng chi cho sách và cà phê ngon; trả mọi
   hóa đơn qua mạng; tuần nào cũng đi chợ, khá thích mua quần áo, rất thích mua sách (`U09-speaking-1`); học sinh làm bánh
-  bán ở trường, gây quỹ mua sách cho một trường nhỏ trên núi (`U09-listening-1`).
+  bán ở trường, gây quỹ mua sách cho một trường nhỏ trên núi (`U09-listening-1`); trả tiền bằng điện thoại, ở chợ dùng
+  tiền mặt cho nhanh; mang bình nước đi làm nên không mua nước đóng chai (`U09-listening-2`); gửi tiết kiệm mỗi tháng
+  phòng lúc khó khăn; chủ nhật tự thưởng một ly cà phê thật ngon (`U09-listening-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
