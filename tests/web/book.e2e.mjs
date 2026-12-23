@@ -285,11 +285,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 9 có 9 video (đợt 54: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 9 có 10 video (đợt 54: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u9 = page.locator("#p-book .bk-unit", { hasText: "Unit 9 · Money" });
-    assert.equal(await u9.locator(".bk-vids button").count(), 9);
+    assert.equal(await u9.locator(".bk-vids button").count(), 10);
     assert.deepEqual(await u9.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening", "Reading", "Writing"]);
+      ["Speaking & Vocabulary", "Listening", "Reading", "Writing", "Consolidation"]);
     const labels = await u9.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 9 từ 5 phút: " + labels);
     await u9.locator(".bk-vids button", { hasText: "Vocabulary 2, Speaking 3" }).click();
