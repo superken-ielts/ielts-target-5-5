@@ -5,6 +5,67 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 53 — 23/12/2026: IELTS Target 5.0 Unit 8 · Time — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 52 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing.
+Checklist P2-88 (và P2-33, P2-89); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3e, 4, 8.4.
+
+### Yêu cầu
+
+Người học: "tiếp tục unit 8" — Unit 8 · Time (sách in tr. 98–109). Vẫn theo các yêu cầu cũ: xong tới đâu đưa lên `main` tới đó,
+không sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hình trong sách ở mọi video, đáp án
+hiện sau.
+
+### Đã làm
+
+- **`U08-speaking-1`** (tr. 98–99, 9:17): hai ảnh Speaking 1A, năm cụm Vocabulary 1A, sáu động từ với time (2A), năm cặp
+  cụm cùng nghĩa (2B–C), Grammar check time đếm được / không đếm được, Watch out, Pronunciation check nối âm (Track 81
+  không có file: Emma đọc), luyện nói theo.
+- **`U08-speaking-2`** (tr. 99, 12:04): bốn câu How long … và bốn câu về thời gian (Tom và Mai trả lời mẫu, đến lượt bạn),
+  Exam tip trả lời đúng câu hỏi, Track 82 (giám khảo và bốn học viên đọc lại Tapescript), Y / N kèm lý do, nghe lại với
+  Tapescript, sửa lỗi nhỏ, Phần 3 của Tom và Mai.
+- **`U08-listening-1`** (tr. 100, 10:13): năm ảnh đoán chủ đề, cái bảng giúp gì, Exam tip, Track 84 phát có phụ đề theo
+  bốn hàng của bảng, tám đáp án suy ra từ Tapescript kèm nghe lại từng câu.
+- **`U08-listening-2`** (tr. 101, 11:35): đoán loại từ, Track 85 phát có phụ đề, 12 đáp án theo Answer key kèm nghe lại,
+  tự soát bài, Key vocabulary, Track 86 (century).
+- **Phụ đề audio**: chép lời U08-L1C, L2A, L2pro bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
+  `work/subs.json`, ghi `sub` bằng `subs --write`.
+- **Ký tự thiếu phông**: ✓ ✗ ở phần tổng kết `U08-listening-1` hiện thành ô vuông → đổi thành chữ, dựng lại; `check` nay
+  đánh ⚠ ký tự mà phông của slide không có. Quét cả ba bộ sách: bảy cảnh cũ còn ⚠ (P2-89), không dựng lại theo lời dặn "ko
+  sửa cái cũ".
+- **Cách đọc**: "Mm" bị đọc thành em-em, động từ record đọc như danh từ → thêm hai luật vào `phonemes`, sửa `say`, dựng
+  lại `U08-speaking-2`, `U08-listening-1`, `-2`. Mỗi video dựng xong được nghe lại bằng ASR và so với kịch bản.
+- **Test chạy nhanh hơn**: đo khoảng lặng nay chỉ giải mã phần tiếng (`-vn`: video 12 phút đo 4 giây thay vì 37 giây) và
+  đo nhiều video cùng lúc (`_long_silences`); test video Unit 8 cũng đo bằng ffmpeg.
+- **Khoảng lặng**: bản dựng đầu `U08-speaking-1` có một chỗ 3,02 giây (câu cuối cảnh luyện nói theo) → `pause: 1.0`, dựng
+  lại.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `agents/lesson_video/slides.py`, `cli.py` | `check` đánh ⚠ ký tự thiếu phông (`missing_glyphs`, `scene_missing_glyphs`) |
+| `agents/lesson_video/transcribe.py` | `silences` chỉ giải mã phần tiếng (`-vn`) |
+| `agents/lesson_video/phonemes.py` | Luật KNOWN: Mm đọc thành em-em; động từ record đọc như danh từ |
+| `books/ielts_target_5_0/lessons/` `U08-speaking-1`, `U08-speaking-2`, `U08-listening-1`, `U08-listening-2` (`.yaml`, `.mp4`), `lessons.json` | 4 video Unit 8 |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U08-L1C…L2pro.json`, `.txt` | Phụ đề Track 84–86 |
+| `agents/tests/test_lesson_video.py` | Hàm soát chung cho video Unit 7–8; test video Unit 8; test ký tự thiếu phông; test `phonemes` thêm Mm, record; đo khoảng lặng song song |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 8: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3e mới, mục 4, mục 7 (bảng `say`, ba lỗi mới), mục 8.4, mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-88, P2-89; đợt 53 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md`, `agents/README.md` | Đợt 53 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 174 passed, 5 skipped (thêm test video Unit 8, test ký tự thiếu phông; test `phonemes` thêm Mm, record; 5 test bỏ qua là video tiếng Nhật, cần `misaki[ja]`) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 8: 4 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không câu nào có ⚠ |
+
 ## Đợt 52 — 19/12/2026: IELTS Target 5.0 Unit 7 · Movement — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 51 (đã lên `main`). Xong phần nào thì đưa lên `main` (đã lên: Speaking &

@@ -69,7 +69,8 @@ def words(tokens: list[str], times: list[float], offset: float) -> list[list]:
 
 
 def silences(path: Path, noise: str = "-38dB", dur: float = 0.45) -> list[tuple[float, float]]:
-    log = subprocess.run(["ffmpeg", "-i", str(path), "-af", f"silencedetect=noise={noise}:d={dur}", "-f", "null", "-"],
+    # -vn: file video thì chỉ giải mã phần tiếng (đợt 53: video 12 phút đo 4 giây thay vì 37 giây)
+    log = subprocess.run(["ffmpeg", "-i", str(path), "-vn", "-af", f"silencedetect=noise={noise}:d={dur}", "-f", "null", "-"],
                          capture_output=True, text=True).stderr
     starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
     ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]

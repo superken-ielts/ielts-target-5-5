@@ -118,6 +118,41 @@ def caption_cut(text: str, vi: str = "") -> list[str]:
     return out
 
 
+@lru_cache(maxsize=None)
+def _has_glyph(ch: str) -> bool:
+    f = font("regular", 32)
+    m, box = f.getmask(ch), f.getmask("\U0010FFFF")   # ký tự không phông nào có → ô vuông thay thế (.notdef)
+    return m.size != box.size or bytes(m) != bytes(box)
+
+
+def missing_glyphs(text: str) -> str:
+    """Ký tự mà phông của slide (Liberation Sans) không có nên hiện thành ô vuông (đợt 53, U08-listening-1: ✓ ✗ viết trong
+    cảnh bullets). Dấu ✓ ✗ của cảnh errors do chương trình vẽ bằng phông riêng, không tính ở đây."""
+    return "".join(dict.fromkeys(ch for ch in text if not ch.isspace() and not _has_glyph(ch)))
+
+
+def scene_missing_glyphs(sc: Scene) -> str:
+    """Ký tự thiếu phông trong mọi chữ hiện trên hình của một cảnh (trừ cảnh jp dùng phông Nhật): tiêu đề, các mục, lời, nghĩa,
+    phụ đề bài nghe. Lệnh check cảnh báo để đổi sang chữ thường trước khi dựng."""
+    if sc.kind == "jp":
+        return ""
+
+    def walk(v, key: str = ""):
+        if key in ("say", "by", "ask", "box"):   # không vẽ ra chữ
+            return
+        if isinstance(v, str):
+            yield v
+        elif isinstance(v, dict):
+            for k, x in v.items():
+                yield from walk(x, k)
+        elif isinstance(v, (list, tuple)):
+            for x in v:
+                yield from walk(x)
+    texts = [sc.heading, sc.heading_vi, *walk(sc.items), *walk(sc.options or [])]
+    texts += [t for ln in sc.lines for t in (ln.text, ln.vi, *(x for _, x in ln.sub))]
+    return missing_glyphs("".join(t or "" for t in texts))
+
+
 def _hex(c: str) -> tuple[int, int, int]:
     return tuple(int(c[i:i + 2], 16) for i in (1, 3, 5))
 
