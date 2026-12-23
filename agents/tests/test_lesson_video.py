@@ -719,7 +719,7 @@ def test_ielts_unit9_videos_book_pictures_and_answers_after():
     (Track 92–96); Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript — docs/agent-hoc-tap/06 mục 3f, 8.5."""
     stems, tracks = _check_ielts_unit_videos("U09")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U09_VIDEOS) and len(stems) >= 3   # đưa lên từng phần, đủ 12 video thì siết lại
+    assert set(stems) <= set(U09_VIDEOS) and len(stems) >= 5   # đưa lên từng phần, đủ 12 video thì siết lại
     assert tracks <= {"U09-L1B", "U09-L1C", "U09-L1E", "U09-L2A", "U09-L2B"}
 
 

@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 54 — 23/12/2026: IELTS Target 5.0 Unit 9 · Money — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 53 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Listening (2 video nữa), Reading, Writing, Consolidation, Exam practice: Listening.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 53 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Reading, Writing, Consolidation, Exam practice: Listening.
 Checklist P2-90 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3f, 4, 8.5.
 
 ### Yêu cầu
@@ -24,8 +24,14 @@ sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả k
   nêu ý kiến, hai thẻ đề Phần 2 với ghi chú và bài nói mẫu của Tom và Mai, đến lượt bạn.
 - **`U09-listening-1`** (tr. 112, 10:39): bốn tranh, Track 92 phát từng đoạn có phụ đề, nối tranh, đúng / sai (Track 93),
   hai Exam tip, viết bốn từ khóa bargain, currency, raise, purse (Track 94) và đánh vần.
+- **`U09-listening-2`** (tr. 112–113, 6:59): tờ khảo sát tám câu hỏi, Track 95 phát từng đoạn có phụ đề, nối đoạn với câu
+  hỏi, bốn từ khóa về thẻ, xe cũ, bảo hiểm, Tom và Mai trả lời khảo sát.
+- **`U09-listening-3`** (tr. 113, 11:35): Track 96 phát hai nửa có phụ đề, câu 1–9 theo Answer key kèm nghe lại từng câu,
+  tự soát bài, Key vocabulary.
 - **Phụ đề audio**: chép lời U09-L1B, L1C, L1E, L2A, L2B bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
   `work/subs.json`, ghi `sub` bằng `subs --write`.
+- **Listening 2 chia hai video**: bản gộp ước 16:07, dài hơn mọi video trước đây → tách theo hai bài nghe, không bỏ bài
+  tập nào.
 - **Khung đỏ trên thẻ in nghiêng** (`U09-speaking-2`): khung ôm cả dòng đè lên chữ của dòng bên cạnh → chỉ khoanh cụm từ
   đầu dòng, dựng lại hình.
 - **Cách đọc**: `phonemes` không còn báo nhầm danh từ lives (save lives, their lives đọc /laɪvz/ là đúng); động từ lives
@@ -36,7 +42,7 @@ sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả k
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U09-speaking-1`, `U09-speaking-2`, `U09-listening-1` (`.yaml`, `.mp4`), `lessons.json` | 3 video Unit 9 |
+| `books/ielts_target_5_0/lessons/` `U09-speaking-1`, `U09-speaking-2`, `U09-listening-1`, `U09-listening-2`, `U09-listening-3` (`.yaml`, `.mp4`), `lessons.json` | 5 video Unit 9 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U09-L1B…L2B.json`, `.txt` | Phụ đề Track 92–96 |
 | `agents/lesson_video/phonemes.py` | Luật live / lives bỏ qua danh từ (save lives, their lives) |
 | `agents/tests/test_lesson_video.py` | Test video Unit 9 (hàm soát chung của Unit 7–8, khoảng lặng đo bằng ffmpeg); test `phonemes` thêm danh từ lives |
@@ -53,8 +59,8 @@ sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả k
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 176 passed, 5 skipped |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 9: 3 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (3 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 9: 5 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (5 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 53 — 23/12/2026: IELTS Target 5.0 Unit 8 · Time — video bài giảng
 

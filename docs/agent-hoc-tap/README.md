@@ -223,8 +223,8 @@ từ — file 06 mục 3e, 7, 8.4.
 
 **Đợt 54 (23/12/2026):** IELTS Target 5.0 **Unit 9 · Money** (người học: "tiếp tục unit 9, xong tới đâu push main tới
 đó"): 12 video, đưa lên `main` từng phần, theo khuôn Unit 8: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện
-(phụ đề Track 92–96), không có khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (9:53; 8:44), Listening (10:39). Còn
-làm: Listening (2 video nữa), Reading, Writing, Consolidation, Exam practice: Listening. File 06 mục 3f, 8.5.
+(phụ đề Track 92–96), không có khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (9:53; 8:44), Listening (10:39; 6:59;
+11:35). Còn làm: Reading, Writing, Consolidation, Exam practice: Listening. File 06 mục 3f, 8.5.
 
 ## Tóm tắt trong năm dòng
 

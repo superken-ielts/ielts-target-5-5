@@ -285,9 +285,9 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 9 có 3 video (đợt 54: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 9 có 5 video (đợt 54: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u9 = page.locator("#p-book .bk-unit", { hasText: "Unit 9 · Money" });
-    assert.equal(await u9.locator(".bk-vids button").count(), 3);
+    assert.equal(await u9.locator(".bk-vids button").count(), 5);
     assert.deepEqual(await u9.locator(".bk-vgroup-t").allTextContents(),
       ["Speaking & Vocabulary", "Listening"]);
     const labels = await u9.locator(".bk-vids button").allTextContents();
@@ -299,11 +299,11 @@ try{
     assert.deepEqual(srcs, ["U09-speaking-1.mp4", "U09-speaking-2.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
-    await u9.locator(".bk-vids button", { hasText: "Listening 1: key words" }).click();
+    await u9.locator(".bk-vids button", { hasText: "Listening 2B: the whole survey" }).click();
     await page.waitForSelector("#p-book .bk-video");
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 9 · Listening/);
     const srcs1 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
-    assert.deepEqual(srcs1, ["U09-listening-1.mp4"]);
+    assert.deepEqual(srcs1, ["U09-listening-1.mp4", "U09-listening-2.mp4", "U09-listening-3.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
