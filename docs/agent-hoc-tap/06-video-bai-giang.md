@@ -322,7 +322,7 @@ tìm ý; viết và soát thư. Chưa có 4 video luyện nói thêm Unit 4–8 
 
 Bảng in bằng lệnh `coverage` sau đợt 54:
 
-### U09 · Money — 4/7 phần có video, 9 video, 1:23:54
+### U09 · Money — 5/7 phần có video, 10 video, 1:31:38
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -335,12 +335,12 @@ Bảng in bằng lệnh `coverage` sau đợt 54:
 | Reading | sách tr. 114–116 | `U09-reading-2` — Reading 2: How to Save Money in the Workplace, Key vocabulary | 11:09 | 20 |
 | Writing | sách tr. 117–118 | `U09-writing-1` — Writing 1: elements of a good composition | 7:35 | 15 |
 | Writing | sách tr. 117–118 | `U09-writing-2` — Writing 2: introducing opinions | 6:42 | 16 |
-| Consolidation | sách tr. 119 | **chưa có video** | — | — |
+| Consolidation | sách tr. 119 | `U09-consolidation` — Consolidation: Speaking, Vocabulary, Errors | 7:44 | 15 |
 | Exam practice | sách tr. 120–121 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 54):** đã có 9 video. Còn làm: Consolidation, Exam practice: Listening. Track 92–96 có file nên phát
-thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 54):** đã có 10 video. Còn làm: Exam practice: Listening. Track 92–96 có file nên phát thẳng, có phụ đề
+từng câu; Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -463,6 +463,7 @@ thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên
 | 54 | `U09-reading-2` Reading 2, Key vocabulary | **Trang web "How to Save Money in the Workplace"** (Mai và Tom đọc, ba dải, khung đỏ theo câu), câu tóm tắt đúng, từ thay thế trong bài, T / F / NG câu 1–5 (NG khác F thế nào), tóm tắt câu 6–11 (tối đa ba từ), trang Answer key tr. 270, tự soát bài 2E, Key vocabulary năm câu | figure, blanks, bullets | Answer key Reading 2C; Key vocabulary suy ra |
 | 54 | `U09-writing-1` Writing 1 | Đề bài luận (sao phim, ca sĩ, cầu thủ được trả quá nhiều), hai ảnh, **bài viết thứ nhất** (165 từ, dở: giọng gay gắt, dạng rút gọn, không có mở bài), mười nhận xét Y / N, ví dụ trong bài cho từng nhận xét đúng, đổi từ quá mạnh thành từ nhẹ hơn, Tom và Mai nêu ý kiến | figure, compare, blanks, errors, qa, bullets | Suy ra |
 | 54 | `U09-writing-2` Writing 2 | **Bài viết thứ hai** (252 từ, năm đoạn, khung đỏ theo câu), so với bài thứ nhất, việc của từng đoạn, sáu cụm nêu ý kiến gạch chân nối với cụm cùng nghĩa (To my mind, Clearly, I think it is wrong that, In conclusion, I wonder if), Exam tip nêu ý kiến nhẹ nhàng, nói lại bốn câu gay gắt cho nhẹ hơn | figure, compare, bullets, blanks, qa, practice | Suy ra |
+| 54 | `U09-consolidation` Consolidation | Speaking A nối năm câu với câu nói thêm, **Track 97 đọc lại** (năm người nói về mua sắm), shopping in / shopping for, nói theo, câu đúng về mình (Tom và Mai), Vocabulary: bảng từ về tiền theo loại từ và từ thêm trong unit, Errors tám lỗi | figure, match, compare, practice, qa, blanks, errors, bullets | Suy ra theo Tapescript |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -482,7 +483,9 @@ Unit 8 (đợt 53): Mai có trong mọi video; Emma đọc lại Track 81 (`U08-
 (`U08-speaking-2`) và Track 87 (`U08-consolidation`) cùng một bộ giọng: giám khảo `bm_george`, học viên 1 `af_sarah`, 2
 `am_puck`, 3 `am_fenrir`, 4 `bf_emma`, hình tròn ghi Ex, 1–4 (`badge`).
 
-Unit 9 (đợt 54): Mai có trong mọi video và đọc lại Track 90 (`U09-speaking-1`), cùng Tom đọc Track 91 (`U09-speaking-2`).
+Unit 9 (đợt 54): Mai có trong mọi video và đọc lại Track 90 (`U09-speaking-1`), cùng Tom đọc Track 91 (`U09-speaking-2`);
+Track 97 (`U09-consolidation`) có năm người nói, hình tròn ghi M1, W1, M2, W2, M3 (`badge`): `am_liam`, `af_sarah`,
+`am_puck`, `bf_emma`, `bm_george`.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -926,7 +929,7 @@ Người học: "tiếp tục unit 9, xong tới đâu push main tới đó". 12
 | Listening (`U09-listening`) | 112–113 | `U09-listening-1` (Listening 1, Track 92–94), `U09-listening-2` (2A, Track 95), `U09-listening-3` (2B–D, Track 96, Key vocabulary) | Answer key Listening 2B; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U09-reading`) | 114–116 | `U09-reading-1` (Reading 1: từ thay thế), `U09-reading-2` (Reading 2: How to Save Money, Key vocabulary) | Answer key Reading 2C; còn lại suy ra | đã lên `main` |
 | Writing (`U09-writing`) | 117–118 | `U09-writing-1` (đề, bài viết dở, mười nhận xét), `U09-writing-2` (bài viết tốt, cụm nêu ý kiến) | Suy ra | đã lên `main` |
-| Consolidation (`U09-consolidation`) | 119 | `U09-consolidation` (Track 97 đọc lại) | Suy ra | đang làm |
+| Consolidation (`U09-consolidation`) | 119 | `U09-consolidation` (Track 97 đọc lại) | Suy ra | đã lên `main` |
 | Exam practice (`U09-exam-practice`) | 120–121 | `U09-exam-listening-1` (A, Track 98), `U09-exam-listening-2` (B, Track 99) | Không có trong Answer key: suy ra theo Tapescript | đang làm |
 
 Cách đã làm ở đợt 54:
@@ -1086,14 +1089,16 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   (`U09-speaking-1`); tháng trước mua đôi giày bóng rổ giảm nửa giá (`U09-listening-1`); tiền thuê nhà là khoản chi lớn
   nhất (nhà gần trường nên khá đắt), sau đó là đồ ăn (`U09-listening-2`); trưa ăn ở căng tin trường 30.000 đồng; từng mua
   tai nghe đắt rồi ăn mì hai tuần (`U09-listening-3`); mở tài khoản ngân hàng đầu tiên hồi năm nhất đại học (quán cà phê
-  trả lương vào đó) (`U09-reading-1`); ra khỏi phòng là tắt đèn, tắt quạt (ba bạn chung tiền điện) (`U09-reading-2`).
+  trả lương vào đó) (`U09-reading-1`); ra khỏi phòng là tắt đèn, tắt quạt (ba bạn chung tiền điện) (`U09-reading-2`); hiếm
+  khi mua DVD, xem phim trên mạng (`U09-consolidation`).
 - Mai: có người bạn cũ mở khách sạn ở Đà Nẵng; thích để dành hơn tiêu, nhưng sẵn lòng chi cho sách và cà phê ngon; trả mọi
   hóa đơn qua mạng; tuần nào cũng đi chợ, khá thích mua quần áo, rất thích mua sách (`U09-speaking-1`); học sinh làm bánh
   bán ở trường, gây quỹ mua sách cho một trường nhỏ trên núi (`U09-listening-1`); trả tiền bằng điện thoại, ở chợ dùng
   tiền mặt cho nhanh; mang bình nước đi làm nên không mua nước đóng chai (`U09-listening-2`); gửi tiết kiệm mỗi tháng
   phòng lúc khó khăn; chủ nhật tự thưởng một ly cà phê thật ngon (`U09-listening-3`); có hai tài khoản: một để dùng hằng
   ngày, một để tiết kiệm (`U09-reading-1`); trường in hai mặt giấy, gửi phần lớn thông báo cho phụ huynh qua e-mail
-  (`U09-reading-2`).
+  (`U09-reading-2`); đi mua quần áo mà hay về nhà với một cuốn sách mới; thích trò chuyện với người bán ở chợ
+  (`U09-consolidation`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
