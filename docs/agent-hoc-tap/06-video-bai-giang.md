@@ -640,6 +640,9 @@ Những lỗi đã gặp và cách tránh:
 - **Nghe lại video bằng ASR (đợt 53)**: đọc cả video bằng Parakeet (như lệnh `transcribe`), so từng từ với lời của kịch
   bản — chỗ khác nhau là từ đọc sai hoặc nối câu sai. Bắt được những lỗi mà soát phiên âm bỏ sót; tên Việt (Whey, Kwah) và
   chữ số thì ASR viết khác, bỏ qua.
+- **`say` đổi cả lời, phụ đề lệch giọng đọc (đợt 53)**: `U08-writing-2` hiện "with two s's" nhưng `say` ghi "with double S"
+  — người học đọc phụ đề thấy khác tiếng. `say` chỉ viết lại **cách đọc** của đúng những từ trên màn hình; muốn nói khác thì
+  sửa cả dòng chữ. Nghe lại bằng ASR bắt được lỗi này: ASR ra một cụm từ khác hẳn, không phải tên riêng hay số.
 - **Gợi ý, ghi chú mất khi nhiều dòng (đợt 53)**: cảnh `practice` chỉ hiện `hint` khi có tối đa 5 câu, cảnh `errors` chỉ
   hiện `note` khi có tối đa 4 dòng (dòng thấp hơn thì chương trình bỏ chữ nhỏ) — nhiều hơn thì chia hai cảnh.
 - **Khoảng lặng ở câu cuối cảnh luyện nói theo (đợt 53)**: cụm ngắn như "time machine" có đuôi lặng dài, `pause: 1.5`

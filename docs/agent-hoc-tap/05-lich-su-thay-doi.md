@@ -49,6 +49,8 @@ hiện sau.
   sửa cái cũ".
 - **Cách đọc**: "Mm" bị đọc thành em-em, động từ record đọc như danh từ → thêm hai luật vào `phonemes`, sửa `say`, dựng
   lại `U08-speaking-2`, `U08-listening-1`, `-2`. Mỗi video dựng xong được nghe lại bằng ASR và so với kịch bản.
+- **Phụ đề lệch lời**: nghe lại thấy hai câu của `U08-writing-2` hiện "two s's", "two r's" mà giọng đọc "double S", "double
+  R" → sửa chữ cho khớp lời, dựng lại. Quét `say` của mọi video Unit 4–8: không còn chỗ nào khác.
 - **Test chạy nhanh hơn**: đo khoảng lặng nay chỉ giải mã phần tiếng (`-vn`: video 12 phút đo 4 giây thay vì 37 giây) và
   đo nhiều video cùng lúc (`_long_silences`); test video Unit 8 cũng đo bằng ffmpeg.
 - **Dựng nhanh hơn**: thêm `build --jobs N` — đọc trước lời của mọi kịch bản bằng N tiến trình, mỗi tiến trình một luồng,
