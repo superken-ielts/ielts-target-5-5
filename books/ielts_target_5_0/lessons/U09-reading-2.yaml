@@ -1,0 +1,378 @@
+# Video bài giảng Unit 9 · Reading 2: practise understanding references, Key vocabulary (sách in trang 115–116, trang PDF 116–117).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U09-reading-2.yaml
+# Cách viết: khuôn Unit 8 (đợt 53, file 06 mục 8.4): hình trong sách ở mọi bài, làm trước, rồi mới hiện tất cả đáp án một lần và
+# đọc lại; khoảng lặng dưới 3 giây. Trang web dài nên cắt thành ba dải cho chữ đủ lớn.
+# Đáp án 2C: Answer key tr. 270 (trang PDF 271) — 1 T, 2 NG, 3 NG, 4 NG, 5 T, 6 profit, 7 to reduce, 8 left on standby, 9 light bulbs,
+# 10 both sides, 11 in colour. Còn lại suy ra: 2A câu 2; 2B các từ thay thế trong bài; Key vocabulary 1 throw away, 2 made, 3 less,
+# 4 works well, 5 comes from.
+# Phần thêm (không có trong sách): Tom và Mai kể cách tiết kiệm điện, giấy. Chi tiết mới của nhân vật: Tom tắt đèn, tắt quạt khi ra
+# khỏi phòng để tiền điện chia ba thấp hơn; trường của Mai in hai mặt và gửi thông báo bằng e-mail.
+# Hình trong sách: Reading 2A–C tr. 115; trang web How to Save Money in the Workplace, 2E, Key vocabulary tr. 116; Answer key tr. 270.
+id: U09-reading-2
+activity: U09-reading
+title: "Unit 9 · Money"
+subtitle: "Reading 2: How to Save Money in the Workplace, Key vocabulary"
+title_vi: "Trang web về tiết kiệm tiền ở văn phòng: từ thay thế, T / F / NG, điền tóm tắt tối đa ba từ; Key vocabulary: waste, profit, reduce …"
+tag: "UNIT 9 · MONEY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 9. In the last video, you learned to look back from small words like it and this. Today, we read a whole web page."
+        say: "Welcome back to Unit nine. In the last video, you learned to look back from small words like it and this. Today, we reed a whole web page."
+        vi: "Hôm nay dùng kỹ năng nhìn lại từ thay thế để đọc cả một trang web."
+      - tom: "What's it about? Money again?"
+        vi: "Trang web về gì ạ? Lại tiền ạ?"
+      - emma: "Money and waste in the office. Do each exercise first, and then check your answers."
+        vi: "Tiền và lãng phí ở văn phòng. Làm từng bài trước rồi xem đáp án."
+
+  - kind: figure
+    chapter: "Reading 2A: đọc đề"
+    heading: "Reading 2A · Skim the web page"
+    heading_vi: "Đề bài tr. 115 — câu nào tóm tắt đúng trang web?"
+    image: {pdf: course-book, page: 116, clip: [52, 336, 440, 455]}
+    items:
+      - {box: [[79, 363, 398, 375.5], [79, 376, 147, 387]]}
+      - {box: [81, 392, 276, 405.5]}
+      - {box: [81, 405.5, 295, 419]}
+    lines:
+      - {emma: "Exercise A. Skim the web page on the next page and tick the sentence below that summarizes it.", say: "Exercise eigh. Skim the web page on the next page and tick the sentence below that summarizes it.", focus: 0, vi: "Đọc lướt trang web, đánh dấu câu tóm tắt đúng."}
+      - {emma: "To skim is to read quickly for the general idea. To summarize is to give the main idea in a few words.", say: "To skim is to reed quickly for the general idea. To summarize is to give the main idea in a few words.", focus: 0, vi: "skim = đọc lướt lấy ý chung; summarize = tóm tắt."}
+      - {mai: "One: most managers know how to save money.", focus: 1}
+      - {tom: "Two: most businesses could do more to save money.", focus: 2, vi: "could do more = còn có thể làm nhiều hơn."}
+
+  - kind: bullets
+    chapter: "Trang web: tiêu đề và các mục"
+    heading: "The web page · Title and headings"
+    heading_vi: "Trang web tr. 116 — đọc tiêu đề và bốn mục trước, đoán nội dung; chữ nhỏ sẽ phóng to ở cảnh sau"
+    image: {pdf: course-book, page: 117, clip: [58, 58, 532, 440]}
+    items:
+      - {en: "How to Save Money in the Workplace", vi: "Cách tiết kiệm tiền ở nơi làm việc", box: [70, 97, 390, 119]}
+      - {en: "Technology", vi: "công nghệ", box: [70, 167, 512, 203]}
+      - {en: "Energy", vi: "năng lượng", box: [70, 204.5, 512, 255.5]}
+      - {en: "Paper", vi: "giấy", box: [70, 256.5, 512, 348]}
+      - {en: "Printing", vi: "in ấn", box: [70, 349.5, 512, 400.5]}
+    lines:
+      - {emma: "Start with the title: How to Save Money in the Workplace. The workplace is the place where people work.", focus: 0, vi: "workplace = nơi làm việc."}
+      - {mai: "There are four headings. The first one is Technology: perhaps computers and e-mail.", focus: 1, vi: "Đoán: máy tính, e-mail."}
+      - {tom: "Then Energy: electricity and lights.", focus: 2, vi: "Đoán: điện, đèn."}
+      - {mai: "Then Paper, and Printing.", focus: 3}
+      - {emma: "Now read the page with Mai and Tom. Listen for the general idea.", say: "Now reed the page with Mai and Tom. Listen for the general idea.", focus: 0, vi: "Đọc cùng Mai và Tom, nắm ý chung."}
+
+  - kind: figure
+    chapter: "Đọc trang web: mở đầu, Technology"
+    heading: "How to Save Money in the Workplace (1)"
+    heading_vi: "Tr. 116 — mở đầu và mục Technology"
+    image: {pdf: course-book, page: 117, clip: [62, 94, 518, 204]}
+    items:
+      - {box: [71.5, 121.5, 383.5, 133]}
+      - {box: [[384, 121.5, 500, 133], [71.5, 132.5, 462, 144]]}
+      - {box: [[462.5, 132.5, 507, 144], [71.5, 143.5, 508.5, 155], [71.5, 154.5, 141, 165]]}
+      - {box: [[71.5, 168.5, 511, 180], [71.5, 179.5, 247, 191]]}
+      - {box: [[247, 179.5, 509, 191], [71.5, 190.5, 489.5, 202]]}
+    lines:
+      - {mai: "Businesses everywhere create an enormous amount of unnecessary waste.", focus: 0, vi: "waste = rác, sự lãng phí; unnecessary = không cần thiết."}
+      - {mai: "This not only has an impact on the environment, it also has a hugely damaging effect on the profit that companies make.", focus: 1, vi: "Không chỉ ảnh hưởng môi trường, mà còn làm hại lớn đến lợi nhuận (profit)."}
+      - {mai: "By making a few changes to the way the office is run, managers can reduce waste and make considerable savings to their business.", focus: 2, vi: "run an office = điều hành văn phòng; considerable savings = khoản tiết kiệm đáng kể."}
+      - {mai: "Technology. Use modern technology to your advantage. Why send out promotion material in the post when it can be done more effectively by e-mail?", say: "Technology. Yooz modern technology to your advantage. Why send out promotion material in the post when it can be done more effectively by e-mail?", focus: 3, vi: "promotion material = tài liệu quảng cáo; in the post = qua bưu điện."}
+      - {mai: "Your marketing mail is more likely to reach the person you want it to instead of the waste-paper basket, and you will also save money on paper, envelopes and postage.", focus: 4, vi: "waste-paper basket = sọt giấy; envelope = phong bì; postage = tiền tem."}
+
+  - kind: figure
+    chapter: "Đọc trang web: Energy, Paper"
+    heading: "How to Save Money in the Workplace (2)"
+    heading_vi: "Tr. 116 — mục Energy và Paper"
+    image: {pdf: course-book, page: 117, clip: [62, 204, 518, 349]}
+    items:
+      - {box: [[71.5, 206, 508.5, 217.5], [71.5, 217, 317, 228.5]]}
+      - {box: [[71.5, 231.5, 510, 243], [71.5, 242.5, 280.5, 254]]}
+      - {box: [281, 242.5, 499.5, 254]}
+      - {box: [[71.5, 258, 510.5, 270], [71.5, 269, 193, 281]]}
+      - {box: [[71.5, 284, 498, 295.5], [71.5, 295, 239, 306.5]]}
+      - {box: [71.5, 309.5, 510, 321.5]}
+      - {box: [[71.5, 324.5, 508.5, 336.5], [71.5, 335.5, 223, 347]]}
+    lines:
+      - {tom: "Energy. Ensure that everyone switches off their computers at night. Computers left on standby use 50% of the electricity they use when they are actually in operation.", say: "Energy. Ensure that everyone switches off their computers at night. Computers left on standby yooz fifty percent of the electricity they yooz when they are actually in operation.", focus: 0, vi: "on standby = ở chế độ chờ; in operation = đang chạy."}
+      - {tom: "Use energy-efficient light bulbs – they are more expensive than ordinary ones but last eight times longer, use a quarter of the energy and give the same brightness.", say: "Yooz energy-efficient light bulbs, they are more expensive than ordinary ones but last eight times longer, yooz a quarter of the energy and give the same brightness.", focus: 1, vi: "light bulb = bóng đèn; energy-efficient = tiết kiệm điện; brightness = độ sáng."}
+      - {tom: "This could save around 100€ during the bulb's lifetime.", say: "This could save around a hundred euros during the bulb's lifetime.", focus: 2}
+      - {tom: "Paper. Paper is probably the biggest source of waste in any office, with the average office worker using up to 50 sheets of A4 every day.", say: "Paper. Paper is probably the biggest source of waste in any office, with the average office worker using up to fifty sheets of eigh four every day.", focus: 3, vi: "sheet = tờ giấy; A4 = khổ giấy A4."}
+      - {tom: "Set printers and photocopiers to print on both sides of the paper. This can reduce the amount of paper used in your office by 50% immediately.", say: "Set printers and photocopiers to print on both sides of the paper. This can reduce the amount of paper yoozed in your office by fifty percent immediately.", focus: 4, vi: "photocopier = máy photo; both sides = cả hai mặt."}
+      - {tom: "Use recycled paper. Producing recycled paper uses between 28–70% less energy and it is cheaper to buy.", say: "Yooz recycled paper. Producing recycled paper yoozes between twenty-eight and seventy percent less energy and it is cheaper to buy.", focus: 5, vi: "recycled paper = giấy tái chế."}
+      - {tom: "Use 80g paper sheets instead of thicker paper. Thicker paper is more expensive and the thicker the paper you use, the more paper you waste.", say: "Yooz eighty gram paper sheets instead of thicker paper. Thicker paper is more expensive and the thicker the paper you yooz, the more paper you waste.", focus: 6, vi: "thick = dày; giấy càng dày càng phí giấy."}
+
+  - kind: figure
+    chapter: "Đọc trang web: Printing, kết"
+    heading: "How to Save Money in the Workplace (3)"
+    heading_vi: "Tr. 116 — mục Printing và câu kết"
+    image: {pdf: course-book, page: 117, clip: [62, 349, 518, 427]}
+    items:
+      - {box: [[71.5, 351, 482, 363.5], [71.5, 362, 275.5, 373.5]]}
+      - {box: [71.5, 377, 334, 388.5]}
+      - {box: [[334.5, 377, 498.5, 388.5], [71.5, 388, 291, 399.5]]}
+      - {box: [[71.5, 402, 501, 413.5], [71.5, 413, 186, 425]]}
+    lines:
+      - {mai: "Printing. Ask whether it is really necessary to print in colour for internal documents, as it is nearly 50% cheaper to print a document in black and white.", say: "Printing. Ask whether it is really necessary to print in colour for internal documents, as it is nearly fifty percent cheaper to print a document in black and white.", focus: 0, vi: "internal documents = giấy tờ nội bộ, khách hàng không xem."}
+      - {mai: "Think about how you are going to dispose of the print cartridge.", focus: 1, vi: "dispose of = vứt bỏ; print cartridge = hộp mực in."}
+      - {mai: "It might be more convenient to put it in the bin but it is far more resource efficient to recycle.", focus: 2, vi: "Vứt vào thùng rác thì tiện hơn, nhưng tái chế đỡ tốn tài nguyên hơn nhiều."}
+      - {mai: "There are all sorts of other ways savings can be made. Remember – saving the environment can mean saving yourself money, too.", focus: 3}
+      - {emma: "So, which sentence summarizes the web page: one or two? Pause the video and decide.", focus: 3, pause: 1.5, vi: "Câu nào tóm tắt trang web? Tạm dừng video và chọn."}
+
+  - kind: figure
+    chapter: "Reading 2A: đáp án, đọc đề 2B"
+    heading: "Reading 2A · Answer; Reading 2B"
+    heading_vi: "Đáp án 2A: câu 2. Bài 2B: tìm từ thay thế trong trang web"
+    image: {pdf: course-book, page: 116, clip: [52, 336, 440, 455]}
+    items:
+      - {box: [81, 405.5, 295, 419]}
+      - {box: [81, 392, 276, 405.5]}
+      - {box: [[79, 429, 424, 441.5], [79, 441.5, 149, 452.5]]}
+    lines:
+      - {tom: "It's sentence two: most businesses could do more to save money. The page gives lots of ideas.", focus: 0, vi: "Đáp án: câu 2."}
+      - {mai: "Sentence one isn't right. If most managers knew how, they wouldn't need the web page!", focus: 1, vi: "Nếu phần lớn quản lý đã biết cách thì đâu cần trang web này."}
+      - {emma: "Good. Exercise B. Read the web page again and highlight any reference words. Is it clear what each refers to?", say: "Good. Exercise B. Reed the web page again and highlight any reference words. Is it clear what each refers to?", focus: 2, vi: "Đọc lại, tô các từ thay thế; mỗi từ chỉ vào cái gì?"}
+      - {emma: "Look for this, it, they and ones. Pause the video, go back to the text, and find them.", focus: 2, pause: 1.5, vi: "Tạm dừng video, quay lại bài đọc và tìm."}
+
+  - kind: figure
+    chapter: "Reading 2B: từ thay thế (1)"
+    heading: "Reading 2B · Reference words (1)"
+    heading_vi: "Trước hết là mọi từ cần tìm trong đoạn, rồi từng từ cùng chỗ nó thay"
+    image: {pdf: course-book, page: 117, clip: [62, 94, 518, 204]}
+    items:
+      - {box: [[384, 121.5, 402.5, 133], [156.5, 132.5, 166, 144], [81.5, 154.5, 103, 165], [71.5, 179.5, 79, 191], [501, 179.5, 509, 191]]}
+      - {box: [[384, 121.5, 402.5, 133], [196.5, 121.5, 382.5, 133]]}
+      - {box: [[71.5, 179.5, 79, 191], [325.5, 168.5, 488, 180]]}
+      - {box: [[501, 179.5, 509, 191], [247.5, 179.5, 328.5, 191]]}
+    lines:
+      - {emma: "Here are the reference words in the first part.", focus: 0, vi: "Các từ thay thế ở phần đầu."}
+      - {mai: "This is the unnecessary waste: the waste has an impact on the environment.", focus: 1, vi: "This = lượng rác, lãng phí không cần thiết."}
+      - {tom: "When it can be done by e-mail. It is sending out promotion material.", focus: 2, vi: "it = việc gửi tài liệu quảng cáo."}
+      - {mai: "The person you want it to reach. It is your marketing mail.", focus: 3, vi: "it = thư quảng cáo của bạn."}
+
+  - kind: figure
+    chapter: "Reading 2B: từ thay thế (2)"
+    heading: "Reading 2B · Reference words (2)"
+    heading_vi: "Mục Energy và Paper"
+    image: {pdf: course-book, page: 117, clip: [62, 204, 518, 349]}
+    items:
+      - {box: [[129.5, 217, 149, 228.5], [191.5, 217, 211, 228.5], [201.5, 231.5, 221, 243], [357.5, 231.5, 379.5, 243], [281, 242.5, 297, 254], [340.5, 284, 356.5, 295.5], [427, 309.5, 434.5, 321.5]]}
+      - {box: [[129.5, 217, 149, 228.5], [191.5, 217, 211, 228.5], [347, 206, 396, 217.5]]}
+      - {box: [[201.5, 231.5, 221, 243], [357.5, 231.5, 379.5, 243], [152.5, 231.5, 195, 243]]}
+      - {box: [[340.5, 284, 356.5, 295.5], [206, 284, 338.5, 295.5]]}
+      - {box: [[427, 309.5, 434.5, 321.5], [201.5, 309.5, 266, 321.5]]}
+    lines:
+      - {emma: "And here they are in the parts about energy and paper.", focus: 0, vi: "Các từ thay thế ở mục Energy và Paper."}
+      - {tom: "They use, and they are in operation: they are the computers.", say: "They yooz, and they are in operation: they are the computers.", focus: 1, vi: "they = máy tính."}
+      - {emma: "Look at the light bulbs: they are the energy-efficient bulbs, and ordinary ones are ordinary bulbs.", focus: 2, vi: "they = bóng tiết kiệm điện; ones = bóng thường."}
+      - {tom: "This can reduce the amount of paper. This is a whole idea: printing on both sides.", focus: 3, vi: "This = việc in hai mặt."}
+      - {mai: "And it is cheaper to buy. It is recycled paper.", focus: 4}
+
+  - kind: figure
+    chapter: "Reading 2B: từ thay thế (3)"
+    heading: "Reading 2B · Reference words (3)"
+    heading_vi: "Mục Printing — it có khi không thay cho từ nào"
+    image: {pdf: course-book, page: 117, clip: [62, 349, 518, 427]}
+    items:
+      - {box: [[481.5, 377, 490, 388.5], [256.5, 377, 334, 388.5]]}
+      - {box: [[157.5, 351, 197, 363.5], [419, 351, 462, 363.5], [334.5, 377, 343, 388.5]]}
+    lines:
+      - {tom: "Put it in the bin. It is the print cartridge.", focus: 0}
+      - {mai: "But what about: it is really necessary, and: it might be more convenient? What does it refer to?", focus: 1, vi: "Còn it trong \"it is really necessary\", \"it might be more convenient\" chỉ cái gì ạ?"}
+      - {emma: "Good question! Here, it refers to nothing. The sentence just needs a subject: it is necessary to do something.", focus: 1, vi: "it giả: câu cần chủ ngữ, không thay cho từ nào (It is necessary to …)."}
+
+  - kind: figure
+    chapter: "Reading 2C: câu 1–5"
+    heading: "Reading 2C · Questions 1–5: true, false or not given"
+    heading_vi: "Đề bài tr. 115 — T: bài nói đúng như vậy; F: bài nói ngược lại; NG: bài không nói"
+    image: {pdf: course-book, page: 116, clip: [76, 460, 440, 578]}
+    items:
+      - {box: [79, 464, 332, 476.5]}
+      - {box: [[79, 481, 403, 492], [79, 492.5, 394, 504]]}
+      - {box: [81, 509, 374, 522]}
+      - {box: [81, 522.5, 365, 535]}
+      - {box: [81, 536.5, 363, 548.5]}
+      - {box: [81, 549.5, 295, 562]}
+      - {box: [81, 563, 322, 575.5]}
+    lines:
+      - {emma: "Exercise C. Read the web page carefully and answer the questions.", say: "Exercise C. Reed the web page carefully and answer the questions.", focus: 0}
+      - {emma: "For questions 1 to 5, decide if the information given below agrees with the information given in the text. Write true, false or not given.", say: "For questions one to five, decide if the information given below agrees with the information given in the text. Write true, false or not given.", focus: 1, vi: "agree with = khớp với; T đúng, F sai, NG không có trong bài."}
+      - {emma: "Remember: false means the text says the opposite. Not given means the text doesn't tell us.", focus: 1, vi: "F = bài nói ngược lại; NG = bài không cho biết."}
+      - {mai: "One. Most businesses lose money because of the waste they produce.", focus: 2}
+      - {tom: "Two. Many managers frequently change the way they run their office.", focus: 3, vi: "frequently = thường xuyên."}
+      - {mai: "Three. People usually read the marketing mail they receive in the post.", say: "Three. People usually reed the marketing mail they receive in the post.", focus: 4}
+      - {tom: "Four. Office workers don't care about wasting paper.", focus: 5}
+      - {mai: "Five. Staff throw things away because it is the easy option.", focus: 6, vi: "staff = nhân viên; the easy option = cách dễ nhất."}
+      - {emma: "Pause the video, find the right place in the text, and answer.", focus: 1, pause: 1.5, vi: "Tạm dừng video, tìm đúng chỗ trong bài rồi trả lời."}
+
+  - kind: figure
+    chapter: "Reading 2C: câu 6–11"
+    heading: "Reading 2C · Questions 6–11: complete the summary"
+    heading_vi: "Đề bài tr. 115 — tối đa ba từ lấy trong bài; đoán loại từ của mỗi ô"
+    image: {pdf: course-book, page: 116, clip: [70, 584, 443, 738]}
+    items:
+      - {box: [[79, 587, 427, 598], [79, 598.5, 260, 609.5]]}
+      - {box: [[79, 615.5, 440, 628], [79, 629, 354.5, 641]]}
+      - {box: [[355.5, 629, 421, 641], [79, 642, 410, 654]]}
+      - {box: [[79, 656, 381, 667.5], [79, 669, 227, 681]]}
+      - {box: [[227.5, 669, 378.5, 681], [79, 682.5, 436, 694.5], [79, 696, 108, 708]]}
+      - {box: [[108.5, 696, 427, 708], [79, 709.5, 171, 721.5]]}
+      - {box: [[172, 709.5, 439, 721.5], [79, 723, 241, 735]]}
+    lines:
+      - {emma: "For questions 6 to 11, complete the summary with words from the text. Use no more than three words for each answer.", say: "For questions six to eleven, complete the summary with words from the text. Yooz no more than three words for each answer.", focus: 0, vi: "Câu 6–11: điền tóm tắt bằng từ trong bài, tối đa ba từ."}
+      - {tom: "Most managers do not realize that the amount of waste their business creates means they are making less, blank, than they could be.", focus: 1, vi: "Ô 6: less + danh từ."}
+      - {mai: "It is not difficult, blank, the amount that is thrown away and to make savings.", focus: 2, vi: "Ô 7: difficult + to V, giống to make savings."}
+      - {tom: "Computers can be used effectively to cut costs, but they should not be, blank, overnight.", focus: 3, vi: "overnight = qua đêm."}
+      - {mai: "Savings can also be made by using, blank, that use less energy and last longer, and by wasting far less paper.", say: "Savings can also be made by using, blank, that yooz less energy and last longer, and by wasting far less paper.", focus: 4, vi: "Ô 9: danh từ số nhiều (that use …)."}
+      - {tom: "Thinner, recycled paper is cheaper and, blank, of a sheet should be printed on.", focus: 5}
+      - {mai: "Printing, blank, wastes money if a document is not going to be seen by customers.", focus: 6}
+      - {emma: "Look at the words around each space. The summary is in the same order as the web page. Pause the video and complete it.", focus: 0, pause: 1.5, vi: "Tóm tắt đi theo đúng thứ tự trang web. Tạm dừng video và điền."}
+
+  - kind: figure
+    chapter: "Reading 2D: xem đáp án"
+    heading: "Reading 2D · Check the key on page 270"
+    heading_vi: "Answer key tr. 270 — tất cả đáp án câu 1–11"
+    image: {pdf: course-book, page: 271, clip: [58, 118, 298, 284]}
+    items:
+      - {box: [72, 136, 293, 209]}
+      - {box: [72, 209, 160, 283]}
+    lines:
+      - {emma: "Now check the key on page 270. Here are the answers to questions 1 to 5.", say: "Now check the key on page two seventy. Here are the answers to questions one to five.", focus: 0, vi: "Xem đáp án tr. 270: câu 1–5."}
+      - {emma: "And here are questions 6 to 11. How many questions did you answer correctly? Let's look at the reasons.", say: "And here are questions six to eleven. How many questions did you answer correctly? Let's look at the reasons.", focus: 1, vi: "Câu 6–11. Bạn đúng mấy câu? Giờ xem lý do."}
+
+  - kind: blanks
+    chapter: "Reading 2C: vì sao, câu 1–5"
+    heading: "Reading 2C · Answers: questions 1–5"
+    heading_vi: "Dòng Tip: câu trong bài"
+    items:
+      - {n: 1, q: "Most businesses lose money because of the waste they produce. ___", answer: "T", tip: "\"it also has a hugely damaging effect on the profit that companies make\""}
+      - {n: 2, q: "Many managers frequently change the way they run their office. ___", answer: "NG", tip: "\"By making a few changes to the way the office is run …\" — không nói họ có hay thay đổi không"}
+      - {n: 3, q: "People usually read the marketing mail they receive in the post. ___", answer: "NG", tip: "Bài chỉ nói e-mail dễ tới đúng người hơn"}
+      - {n: 4, q: "Office workers don't care about wasting paper. ___", answer: "NG", tip: "\"… up to 50 sheets of A4 every day\" — không nói họ có quan tâm không"}
+      - {n: 5, q: "Staff throw things away because it is the easy option. ___", answer: "T", tip: "\"It might be more convenient to put it in the bin\""}
+    lines:
+      - emma: "Questions one to five: true, not given, not given, not given, true."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Câu 1–5: T, NG, NG, NG, T."
+      - {mai: "One is true. The waste has a hugely damaging effect on the profit that companies make.", focus: 0}
+      - {tom: "I wrote false for two. The text says that managers can make a few changes.", focus: 1, vi: "Câu 2 em viết F: bài nói quản lý có thể thay đổi vài thứ."}
+      - {emma: "They can, but do they do it often? The text doesn't say, so it's not given.", focus: 1, vi: "Có thể thay đổi, nhưng có thay đổi thường xuyên không? Bài không nói → NG."}
+      - {mai: "Three. The text tells us that e-mail is better than the post. It doesn't tell us if people read the letters.", say: "Three. The text tells us that e-mail is better than the post. It doesn't tell us if people reed the letters.", focus: 2}
+      - {tom: "Four. They use a lot of paper, but do they care? We don't know. Not given.", say: "Four. They yooz a lot of paper, but do they care? We don't know. Not given.", focus: 3}
+      - {mai: "Five is true. More convenient means easier: the bin is the easy option.", focus: 4, vi: "more convenient = tiện hơn, dễ hơn = the easy option."}
+
+  - kind: blanks
+    chapter: "Reading 2C: vì sao, câu 6–11"
+    heading: "Reading 2C · Answers: questions 6–11"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — dòng Tip: chỗ lấy từ trong bài"
+    items:
+      - {n: 6, q: "… they are making less ___ than they could be.", answer: "profit", tip: "\"a hugely damaging effect on the profit\""}
+      - {n: 7, q: "It is not difficult ___ the amount that is thrown away …", answer: "to reduce", tip: "\"managers can reduce waste\" → difficult to + V"}
+      - {n: 8, q: "… they should not be ___ overnight.", answer: "left on standby", tip: "\"Computers left on standby …\" — ba từ"}
+      - {n: 9, q: "… by using ___ that use less energy and last longer …", answer: "light bulbs", tip: "\"last eight times longer, use a quarter of the energy\""}
+      - {n: 10, q: "… and ___ of a sheet should be printed on.", answer: "both sides", tip: "\"print on both sides of the paper\""}
+      - {n: 11, q: "Printing ___ wastes money if a document is not going to be seen by customers.", answer: "in colour", tip: "internal documents = không cho khách hàng xem"}
+    lines:
+      - emma: "Questions six to eleven. Here are all the answers."
+        reveal: ["6", "7", "8", "9", "10", "11"]
+        vi: "Câu 6–11: đây là toàn bộ đáp án."
+      - {tom: "Six: less profit. Waste has a damaging effect on the profit.", focus: 0}
+      - {mai: "Seven: to reduce. The text says reduce, but after difficult we need to.", focus: 1, vi: "Bài viết reduce; sau difficult phải có to."}
+      - {tom: "Eight: left on standby. Three words, and we need all of them.", focus: 2}
+      - {mai: "Nine: light bulbs. They last eight times longer and use a quarter of the energy.", say: "Nine: light bulbs. They last eight times longer and yooz a quarter of the energy.", focus: 3}
+      - {tom: "Ten: both sides of a sheet.", focus: 4}
+      - {emma: "Eleven: in colour. Internal documents stay inside the company, so customers don't see them.", focus: 5, vi: "Tài liệu nội bộ: khách hàng không xem → in màu là phí."}
+
+  - kind: figure
+    chapter: "Reading 2E: tự soát bài"
+    heading: "Reading 2E · Tick the sentences that are true for you"
+    heading_vi: "Bài E tr. 116 — tự soát để lần sau làm tốt hơn"
+    image: {pdf: course-book, page: 117, clip: [70, 474, 442, 578]}
+    items:
+      - {box: [[79, 479, 437, 491], [79, 491.5, 336, 503]]}
+      - {box: [81, 508, 318, 520.5]}
+      - {box: [81, 521.5, 369, 534]}
+      - {box: [81, 535, 324, 547.5]}
+      - {box: [81, 548.5, 380, 561]}
+      - {box: [81, 561.5, 363, 574.5]}
+    lines:
+      - {emma: "Exercise E. Tick the sentences about the reading task that are true for you and think about how you can answer more questions correctly next time.", focus: 0, vi: "Đánh dấu câu đúng với bạn; nghĩ xem lần sau làm sao đúng nhiều hơn."}
+      - {mai: "One. I could quickly see what reference words referred to. Two. Understanding references helped me to answer some questions.", focus: 1}
+      - {tom: "Three. I find true, false, not given tasks easier than I did a few weeks ago.", focus: 3, vi: "T/F/NG đã dễ hơn vài tuần trước."}
+      - {mai: "Four. I find summary completion tasks easier than I did a few weeks ago.", focus: 4}
+      - {emma: "Five. I was happy with the number of questions I answered correctly.", focus: 5}
+      - {tom: "I can't tick number three yet. I always mix up false and not given.", focus: 3, vi: "Câu 3 em chưa đánh dấu được: em hay lẫn F và NG."}
+      - {emma: "Ask one question: does the text say the opposite? If yes, it's false. If no, it's not given.", focus: 3, vi: "Hỏi: bài có nói ngược lại không? Có → F; không → NG."}
+
+  - kind: figure
+    chapter: "Key vocabulary: làm bài"
+    heading: "Key vocabulary in context · Circle the correct option"
+    heading_vi: "Khung tr. 116 — năm từ trong bài vừa đọc"
+    image: {pdf: course-book, page: 117, clip: [58, 587, 442, 716]}
+    items:
+      - {box: [79, 621.5, 273, 634]}
+      - {box: [81, 638.5, 295, 652]}
+      - {box: [81, 652.5, 216, 665.5]}
+      - {box: [81, 666, 308.5, 678.5]}
+      - {box: [81, 679, 339.5, 692]}
+      - {box: [81, 692.5, 349.5, 706]}
+    lines:
+      - {emma: "Key vocabulary in context. Circle the correct option in each sentence.", focus: 0, vi: "Khoanh lựa chọn đúng."}
+      - {tom: "One. Waste is what you want to keep, or throw away.", focus: 1}
+      - {mai: "Two. Profit is money made, or lost.", focus: 2}
+      - {tom: "Three. If you reduce something, you make it more, or less.", focus: 3}
+      - {mai: "Four. If something is efficient, it works well, or doesn't work well.", focus: 4}
+      - {tom: "Five. The source of something is where it comes from, or ends up.", focus: 5, vi: "end up = cuối cùng tới đâu."}
+      - {emma: "Pause the video and choose.", focus: 0, pause: 1.5, vi: "Tạm dừng video và chọn."}
+
+  - kind: blanks
+    chapter: "Key vocabulary: đáp án"
+    heading: "Key vocabulary in context · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — nghĩa ở dòng dưới"
+    items:
+      - {n: 1, q: "Waste is what you want to ___.", answer: "throw away", tip: "waste /weɪst/: rác, đồ thừa; sự lãng phí"}
+      - {n: 2, q: "Profit is money ___.", answer: "made", tip: "profit /ˈprɒfɪt/: lợi nhuận, tiền lãi"}
+      - {n: 3, q: "If you reduce something, you make it ___.", answer: "less", tip: "reduce /rɪˈdjuːs/: giảm"}
+      - {n: 4, q: "If something is efficient, it ___.", answer: "works well", tip: "efficient /ɪˈfɪʃnt/: hiệu quả, không phí công phí của"}
+      - {n: 5, q: "The source of something is where it ___.", answer: "comes from", tip: "source /sɔːs/: nguồn, nơi bắt đầu"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One: waste is what you want to throw away.", focus: 0}
+      - {tom: "Two: profit is money made. A company sells a cake for three dollars. The cake cost two dollars. The profit is one dollar.", focus: 1, vi: "Bán 3 đô, vốn 2 đô → profit 1 đô."}
+      - {mai: "Three: if you reduce something, you make it less.", focus: 2}
+      - {tom: "Four: if something is efficient, it works well.", focus: 3}
+      - {mai: "Five: the source of something is where it comes from. Paper is the biggest source of waste in an office.", focus: 4}
+
+  - kind: qa
+    chapter: "Nói: bạn tiết kiệm thế nào?"
+    heading: "Speaking · How do you save money and energy?"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Tom và Mai"
+    items:
+      - {q: "What do you do at home to save energy?", a: "I switch off the lights and the fan when I leave my room. We share the bill, so my friends are happy too!", ask: emma, by: tom}
+      - {q: "How does your school save paper?", a: "We print on both sides, and we send most information to parents by e-mail. It's cheaper, and it's quicker.", ask: emma, by: mai}
+    lines:
+      - {emma: "What do you do at home to save energy?", focus: 0, pause: 1.5}
+      - {tom: "I switch off the lights and the fan when I leave my room. We share the bill, so my friends are happy too!", reveal: 0}
+      - {emma: "How does your school save paper?", focus: 1, pause: 1.5}
+      - {mai: "We print on both sides, and we send most information to parents by e-mail. It's cheaper, and it's quicker.", reveal: 1}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Skim first: the title, the headings, then the general idea.", vi: "Đọc lướt trước: tiêu đề, các mục, rồi ý chung"}
+      - {en: "This and it can refer to a whole idea. In \"it is necessary to …\", it refers to nothing.", vi: "this, it có thể thay cho cả một ý; it giả thì không thay cho gì"}
+      - {en: "The text says the opposite = false. The text doesn't say = not given.", vi: "Bài nói ngược lại: F · Bài không nói: NG"}
+      - {en: "waste · profit · reduce · efficient · source", vi: "Lãng phí · lợi nhuận · giảm · hiệu quả · nguồn"}
+    lines:
+      - {emma: "Let's review. Skim first: the title, the headings, and then the general idea.", focus: 0}
+      - {mai: "This and it can refer to a whole idea. And sometimes, it refers to nothing.", focus: 1}
+      - {emma: "If the text says the opposite, it's false. If the text doesn't say, it's not given.", focus: 2}
+      - {tom: "New words: waste, profit, reduce, efficient and source.", focus: 3}
+      - {emma: "Next, writing: do film stars and footballers earn too much money?", focus: 0, vi: "Phần tiếp theo là Writing: ngôi sao điện ảnh và cầu thủ có được trả quá nhiều không?"}
