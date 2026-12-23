@@ -1,0 +1,448 @@
+# Video bài giảng Unit 9 · Reading 1: understanding references – từ thay thế chỉ vào cái gì (sách in trang 114–115, trang PDF
+# 115–116). Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U09-reading-1.yaml
+# Cách viết: khuôn Unit 8 (đợt 53, file 06 mục 8.4): hình trong sách ở mọi bài, làm trước, rồi mới hiện tất cả đáp án một lần và
+# đọc lại; khoảng lặng dưới 3 giây.
+# Đáp án Reading 1 không có trong Answer key — suy ra:
+#   B 1 C, 2 D, 3 A, 4 B.
+#   C A: one = a car (sách cho sẵn), him = my dad, that = ask my dad for the money, it = the money; B: This = a basic bank account,
+#     his or her / he or she = the customer; C: there = the USA, it = opening an account without an address, they = some banks;
+#     D: this = my card was not returned (from the machine), one = a (debit) card.
+#   D A these, their; B They, it, one; C there, they; D them, then.
+#   Watch out: "I don't like they" → them (dogs nói chung); "Do you want it?" → one.
+# Phần thêm (không có trong sách): Tom và Mai trả lời bốn câu hỏi bài A, so sánh it / one, bốn câu nói theo. Chi tiết mới của nhân
+# vật: Tom mở tài khoản ngân hàng năm nhất đại học (quán cà phê trả lương vào đó); Mai có hai tài khoản, một để tiết kiệm.
+# Hình trong sách: Reading 1A–C tr. 114; Exam tip, 1D, Watch out tr. 115.
+id: U09-reading-1
+activity: U09-reading
+title: "Unit 9 · Money"
+subtitle: "Reading 1: understanding references"
+title_vi: "Từ thay thế: one, it, this, that, them, there … chỉ vào cái gì? Bốn đoạn ngắn về ngân hàng, chọn từ đúng trong chín cặp"
+tag: "UNIT 9 · MONEY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 9. Today we start reading, and we look at some very small words: it, one, this, them."
+        say: "Welcome back to Unit nine. Today we start reading, and we look at some very small words: it, one, this, them."
+        vi: "Bài đọc Unit 9: những từ rất nhỏ it, one, this, them …"
+      - mai: "Small words? In a reading test, I always look at the long, difficult ones."
+        vi: "Từ nhỏ ạ? Khi làm bài đọc, em toàn để ý mấy từ dài, khó."
+      - emma: "Small words refer to other words, and they hold a text together. Do each exercise first, then check the answers."
+        vi: "refer to = chỉ, nói tới. Làm từng bài trước rồi xem đáp án."
+
+  - kind: figure
+    chapter: "Reading 1A: tài khoản ngân hàng"
+    heading: "Reading 1A · Answer these questions with a partner"
+    heading_vi: "Bốn câu hỏi tr. 114 — tự trả lời trước, rồi nghe Tom và Mai"
+    image: {pdf: course-book, page: 115, clip: [55, 160, 540, 346]}
+    items:
+      - {box: [377, 186, 531, 317]}
+      - {box: [80, 208, 334, 221]}
+      - {box: [80, 221.5, 333, 234.5]}
+      - {box: [80, 234.5, 337, 247.5]}
+      - {box: [80, 247.5, 334, 261]}
+    lines:
+      - {emma: "Exercise A. Look at the photo first. Where are these people?", say: "Exercise eigh. Look at the photo first. Where are these people?", focus: 0, vi: "Nhìn ảnh: họ đang ở đâu?"}
+      - {mai: "They're in a bank. A customer in a brown coat is talking to a bank clerk at the counter.", focus: 0, vi: "bank clerk = nhân viên ngân hàng; counter = quầy."}
+      - {emma: "Now answer these questions with a partner. One: when do people normally open their first bank account?", focus: 1}
+      - {emma: "Two: how many different accounts do people normally have?", focus: 2}
+      - {tom: "Three: what's the difference between a debit and a credit card?", focus: 3}
+      - {mai: "Four: how are people paid their salaries in different countries?", focus: 4, vi: "salary = tiền lương hằng tháng."}
+      - {emma: "Pause the video and answer the four questions.", focus: 1, pause: 1.5, vi: "Tạm dừng video và trả lời bốn câu hỏi."}
+
+  - kind: qa
+    chapter: "Reading 1A: Tom và Mai trả lời"
+    heading: "Reading 1A · Tom's and Mai's answers"
+    heading_vi: "Để ý các từ nhỏ mine, it, one trong câu trả lời"
+    items:
+      - {q: "When do people normally open their first bank account?", a: "When they start work or go to university. I opened mine in my first year, because the café pays my wages into it.", ask: emma, by: tom}
+      - {q: "How many different accounts do people normally have?", a: "One or two. I have one for every day, and I also have a savings account. I put some money into it every month.", ask: emma, by: mai}
+      - {q: "What's the difference between a debit and a credit card?", a: "With a debit card, the money leaves your account immediately. With a credit card, you pay the bank later.", ask: emma, by: tom}
+      - {q: "How are people paid their salaries in different countries?", a: "Here, most salaries go into a bank account once a month. In some countries, people are paid every week or every two weeks.", ask: emma, by: mai}
+    lines:
+      - {emma: "When do people normally open their first bank account?", focus: 0, pause: 1.0}
+      - {tom: "When they start work or go to university. I opened mine in my first year, because the café pays my wages into it.", reveal: 0}
+      - {emma: "How many different accounts do people normally have?", focus: 1, pause: 1.0}
+      - {mai: "One or two. I have one for every day, and I also have a savings account. I put some money into it every month.", reveal: 1}
+      - {emma: "What's the difference between a debit and a credit card?", focus: 2, pause: 1.0}
+      - {tom: "With a debit card, the money leaves your account immediately. With a credit card, you pay the bank later.", reveal: 2}
+      - {emma: "How are people paid their salaries in different countries?", focus: 3, pause: 1.0}
+      - {mai: "Here, most salaries go into a bank account once a month. In some countries, people are paid every week or every two weeks.", reveal: 3}
+
+  - kind: figure
+    chapter: "Reading 1B: nguồn của bốn đoạn"
+    heading: "Reading 1B · Match the four texts to the sources"
+    heading_vi: "Bốn nguồn tr. 114 — source = nơi đoạn văn được lấy ra"
+    image: {pdf: course-book, page: 115, clip: [55, 160, 540, 346]}
+    items:
+      - {box: [80, 271, 273, 284]}
+      - {box: [80, 289, 252, 315.5]}
+      - {box: [80, 315.5, 214, 342]}
+    lines:
+      - {emma: "Did you hear the small words? Mai said: I put some money into it. It is the savings account. That's a reference word.", focus: 0, vi: "it = tài khoản tiết kiệm: it là từ thay thế (reference word)."}
+      - {emma: "Exercise B. Match the four texts to the sources below. A source is the place where a text comes from.", focus: 0, vi: "Nối bốn đoạn với nguồn của chúng."}
+      - {tom: "One: an e-mail to an online advice service. Two: a formal letter to a bank.", focus: 1, vi: "1: e-mail gửi dịch vụ tư vấn trên mạng; 2: thư trang trọng gửi ngân hàng."}
+      - {mai: "Three: an e-mail to a friend. Four: information on a web page.", focus: 2, vi: "3: e-mail cho bạn; 4: thông tin trên trang web."}
+      - {emma: "Now read the four texts. Ask yourself: who is writing, and who is going to read it?", focus: 0, vi: "Đọc bốn đoạn và tự hỏi: ai viết, viết cho ai?"}
+
+  - kind: figure
+    chapter: "Đọc đoạn A và B"
+    heading: "Texts A and B"
+    heading_vi: "Tr. 114 — chưa cần để ý các chữ tô vàng"
+    image: {pdf: course-book, page: 115, clip: [72, 348, 442, 484]}
+    items:
+      - {box: [94, 352, 380, 365]}
+      - {box: [[380.5, 352, 433, 365], [95, 365, 393.5, 376]]}
+      - {box: [[393.5, 365, 437, 376], [95, 376, 434, 388], [95, 388, 152, 399.5]]}
+      - {box: [95, 410, 405, 422.5]}
+      - {box: [[405, 410, 432, 422.5], [95, 422.5, 432, 434], [95, 434, 267.5, 446]]}
+      - {box: [[268, 434, 437, 446], [95, 446, 232, 457.5]]}
+      - {box: [[232.5, 446, 432, 457.5], [95, 457.5, 428, 469.5], [95, 469.5, 164, 481.5]]}
+    lines:
+      - {tom: "Text A. … and I really want a car, but I just can't afford one at the moment.", say: "Text eigh. And I really want a car, but I just can't afford one at the moment.", focus: 0, vi: "can't afford = không đủ tiền mua."}
+      - {tom: "I'm sure my dad would lend me the money if I asked him, but I don't want to do that.", focus: 1}
+      - {tom: "You know my dad – I'd have to tell him exactly what I want it for and then answer hundreds of questions.", focus: 2, vi: "… phải kể chính xác cần tiền làm gì rồi trả lời cả trăm câu hỏi."}
+      - {emma: "Text B. Different banks have different rules about allowing customers credit facilities.", focus: 3, vi: "credit facilities = dịch vụ cho khách vay tiền."}
+      - {emma: "Some banks like to know that customers can manage their account correctly before they offer them an account with credit facilities.", focus: 4, vi: "manage an account = quản lý, sử dụng tài khoản."}
+      - {emma: "They might say that the customer should open a ‘basic bank account’ first.", focus: 5}
+      - {emma: "This is an account which allows the customer to have his or her salary paid into it and to set up direct debits so that he or she can pay bills directly.", focus: 6, vi: "direct debit = ủy nhiệm chi: hóa đơn tự trừ vào tài khoản."}
+
+  - kind: figure
+    chapter: "Đọc đoạn C và D"
+    heading: "Texts C and D"
+    heading_vi: "Tr. 114 — đọc xong thì nối với nguồn"
+    image: {pdf: course-book, page: 115, clip: [72, 488, 442, 600]}
+    items:
+      - {box: [[95, 491.5, 416, 504], [95, 504, 205, 516]]}
+      - {box: [[206, 504, 439, 516], [95, 516, 422, 528], [95, 528, 229.5, 540]]}
+      - {box: [229.5, 528, 292, 540]}
+      - {box: [[94, 550, 431, 562], [95, 562, 264, 574]]}
+      - {box: [[264.5, 562, 438, 574], [95, 574, 299.5, 586]]}
+      - {box: [[300, 574, 422, 586], [95, 586, 357, 598]]}
+      - {box: [76, 490, 440, 598.5]}
+    lines:
+      - {mai: "Text C. I'm going to live in the USA for a year, and I want to know if I can open a bank account before I get there.", say: "Text C. I'm going to liv in the U S Eigh for a year, and I want to know if I can open a bank account before I get there.", focus: 0}
+      - {mai: "People have told me that opening an account without an address can be difficult, and that some banks won't even discuss it if they don't meet the customer face-to-face.", focus: 1, vi: "face-to-face = gặp trực tiếp, mặt đối mặt."}
+      - {mai: "Can you help?", focus: 2}
+      - {tom: "Text D. … while I was conducting business at your ATM located in Norfolk Road, my debit card was not returned from the machine.", say: "Text D. While I was conducting business at your Eigh T M located in Norfolk Road, my debit card was not returned from the machine.", focus: 3, vi: "conduct business = giao dịch; máy ATM không trả lại thẻ."}
+      - {tom: "Because the bank was closed at the time, I could not report this and nobody could help me.", focus: 4, vi: "report = báo lại."}
+      - {tom: "Please ensure that my card is returned to me at once or that a new one is issued immediately.", focus: 5, vi: "ensure = bảo đảm; issue = cấp, phát hành; at once = ngay lập tức."}
+      - {emma: "Which text is from a friend? Which one is formal? Pause the video and match the texts to the sources.", focus: 6, pause: 1.5, vi: "Tạm dừng video và nối bốn đoạn với bốn nguồn."}
+
+  - kind: match
+    chapter: "Reading 1B: đáp án"
+    heading: "Reading 1B · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — giọng văn cho biết ai viết cho ai"
+    image: {pdf: course-book, page: 115, clip: [72, 348, 442, 600]}
+    items:
+      - {n: 1, q: "an e-mail to an online advice service", answer: C}
+      - {n: 2, q: "a formal letter to a bank", answer: D}
+      - {n: 3, q: "an e-mail to a friend", answer: A}
+      - {n: 4, q: "information on a web page", answer: B}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One is text C. The writer has a problem, and asks a stranger: can you help?", focus: 0, vi: "1 = C: người viết hỏi xin lời khuyên."}
+      - {tom: "Two is text D. The language is very formal: I was conducting business; please ensure that.", focus: 1, vi: "2 = D: ngôn ngữ trang trọng."}
+      - {tom: "Three is text A. It's friendly: I really want a car; you know my dad.", say: "Three is text eigh. It's friendly: I really want a car; you know my dad.", focus: 2, vi: "3 = A: giọng thân mật."}
+      - {mai: "And four is text B. It gives information about banks, and there's no I in it.", focus: 3, vi: "4 = B: thông tin chung, không có I."}
+
+  - kind: figure
+    chapter: "Reading 1C: đọc đề"
+    heading: "Reading 1C · What does each highlighted word refer to?"
+    heading_vi: "Bảng tr. 114 — mười một từ tô vàng; câu đầu có sẵn đáp án"
+    image: {pdf: course-book, page: 115, clip: [55, 604, 440, 775]}
+    items:
+      - {box: [80, 608, 375, 621]}
+      - {box: [142, 625, 369, 639]}
+      - {box: [142, 639, 369, 773]}
+    lines:
+      - {emma: "Exercise C. Read the texts again. Write what each highlighted word refers to.", say: "Exercise C. Reed the texts again. Write what each highlighted word refers to.", focus: 0, vi: "Viết xem mỗi từ tô vàng (highlighted) chỉ vào cái gì."}
+      - {emma: "The first answer is here. I really want a car, but I just can't afford one. One refers to a car.", focus: 1, vi: "one = a car."}
+      - {tom: "So I stop at the small word and ask a question: I can't afford one … one what? A car!", focus: 1, vi: "Mẹo: dừng ở từ nhỏ và hỏi \"one gì?\""}
+      - {emma: "Exactly. The answer is usually before the small word. So look back.", focus: 2, vi: "Đáp án thường nằm phía trước từ đó: nhìn ngược lại."}
+
+  - kind: figure
+    chapter: "Reading 1C: làm đoạn A và B"
+    heading: "Reading 1C · Texts A and B"
+    heading_vi: "Tạm dừng video: mỗi từ tô vàng chỉ vào cái gì?"
+    image: {pdf: course-book, page: 115, clip: [72, 348, 442, 484]}
+    items:
+      - {box: [[293.5, 353, 312.5, 364.5], [262, 364.5, 280, 376], [372.5, 364.5, 391.5, 376], [296, 376, 306, 387.5]]}
+      - {box: [[232.5, 445, 253.5, 457.5], [117.5, 457.5, 158.5, 469.5], [369, 457.5, 410.5, 469.5]]}
+    lines:
+      - {emma: "In text A, look at one, him, that and it.", say: "In text eigh, look at one, him, that and it.", focus: 0}
+      - {emma: "In text B, look at this, his or her, and he or she. Pause the video and write your answers.", focus: 1, pause: 1.5, vi: "Tạm dừng video và viết đáp án."}
+
+  - kind: blanks
+    chapter: "Reading 1C: đáp án đoạn A và B"
+    heading: "Reading 1C · Answers for texts A and B"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — cảnh sau chỉ từng chỗ trong bài"
+    items:
+      - {n: 1, q: "Text A: one = ___", answer: "a car"}
+      - {n: 2, q: "Text A: him = ___", answer: "my dad"}
+      - {n: 3, q: "Text A: that = ___", answer: "ask my dad for the money"}
+      - {n: 4, q: "Text A: it = ___", answer: "the money"}
+      - {n: 5, q: "Text B: This = ___", answer: "a basic bank account"}
+      - {n: 6, q: "Text B: his or her / he or she = ___", answer: "the customer"}
+    lines:
+      - emma: "Here are all the answers for texts A and B. Check your answers, and then we'll look at each one in the text."
+        say: "Here are all the answers for texts eigh and B. Check your answers, and then we'll look at each one in the text."
+        reveal: ["1", "2", "3", "4", "5", "6"]
+        vi: "Toàn bộ đáp án của đoạn A và B."
+
+  - kind: figure
+    chapter: "Reading 1C: xem lại đoạn A và B"
+    heading: "Reading 1C · Look back in texts A and B"
+    heading_vi: "Khung đỏ: từ tô vàng và chỗ nó thay"
+    image: {pdf: course-book, page: 115, clip: [72, 348, 442, 484]}
+    items:
+      - {box: [[293.5, 353, 312.5, 364.5], [178, 352, 201.5, 364.5]]}
+      - {box: [[262, 364.5, 280, 376], [417, 352, 433, 364.5], [96, 364.5, 114.5, 375.5]]}
+      - {box: [[372.5, 364.5, 391.5, 376], [230, 364.5, 280, 376]]}
+      - {box: [[296, 376, 306, 387.5], [177.5, 364.5, 224, 375.5]]}
+      - {box: [[232.5, 445, 253.5, 457.5], [117, 445, 214, 457.5]]}
+      - {box: [[117.5, 457.5, 158.5, 469.5], [364, 445, 420, 457.5]]}
+      - {box: [[369, 457.5, 410.5, 469.5], [364, 445, 420, 457.5]]}
+    lines:
+      - {tom: "One is a car. I can't afford a car.", focus: 0}
+      - {mai: "Him is my dad: if I asked my dad.", focus: 1}
+      - {emma: "That is a whole idea. What don't I want to do? I don't want to ask my dad for the money.", focus: 2, vi: "that thay cho cả một ý: xin bố tiền."}
+      - {tom: "It is the money: what do I want the money for?", focus: 3}
+      - {mai: "In text B, this is a basic bank account.", focus: 4}
+      - {emma: "His or her is the customer's: the customer's salary.", focus: 5}
+      - {emma: "And he or she is the customer. We don't know if the customer is a man or a woman. Today, many people just say they.", focus: 6, vi: "Không biết là nam hay nữ: he or she; ngày nay nhiều người dùng they."}
+
+  - kind: figure
+    chapter: "Reading 1C: làm đoạn C và D"
+    heading: "Reading 1C · Texts C and D"
+    heading_vi: "Tạm dừng video: năm từ tô vàng chỉ vào cái gì?"
+    image: {pdf: course-book, page: 115, clip: [72, 488, 442, 600]}
+    items:
+      - {box: [[179.5, 503.5, 203, 516.5], [362.5, 515.5, 372, 528.5], [377, 515.5, 399, 528.5]]}
+      - {box: [[167, 573.5, 185, 586], [248.5, 586, 267.5, 598]]}
+    lines:
+      - {emma: "Now text C: there, it and they.", focus: 0}
+      - {emma: "And text D: this and one. Pause the video and write your answers.", focus: 1, pause: 1.5, vi: "Tạm dừng video và viết đáp án."}
+
+  - kind: blanks
+    chapter: "Reading 1C: đáp án đoạn C và D"
+    heading: "Reading 1C · Answers for texts C and D"
+    heading_vi: "Tất cả đáp án hiện cùng lúc"
+    items:
+      - {n: 7, q: "Text C: there = ___", answer: "the USA"}
+      - {n: 8, q: "Text C: it = ___", answer: "opening an account without an address"}
+      - {n: 9, q: "Text C: they = ___", answer: "some banks"}
+      - {n: 10, q: "Text D: this = ___", answer: "my card was not returned"}
+      - {n: 11, q: "Text D: one = ___", answer: "a debit card"}
+    lines:
+      - emma: "Here are all the answers for texts C and D."
+        reveal: ["7", "8", "9", "10", "11"]
+        vi: "Toàn bộ đáp án của đoạn C và D."
+
+  - kind: figure
+    chapter: "Reading 1C: xem lại đoạn C và D"
+    heading: "Reading 1C · Look back in texts C and D"
+    heading_vi: "Khung đỏ: từ tô vàng và chỗ nó thay"
+    image: {pdf: course-book, page: 115, clip: [72, 488, 442, 600]}
+    items:
+      - {box: [[179.5, 503.5, 203, 516.5], [172, 492, 209.5, 504]]}
+      - {box: [[362.5, 515.5, 372, 528.5], [310, 503.5, 438.5, 516], [96, 516.5, 131.5, 528]]}
+      - {box: [[377, 515.5, 399, 528.5], [231, 515.5, 283, 528]]}
+      - {box: [[167, 573.5, 185, 586], [392, 550, 431, 562], [96, 562, 264, 573.5]]}
+      - {box: [[248.5, 586, 267.5, 598], [377, 574, 412.5, 586]]}
+    lines:
+      - {mai: "There is in the USA: before I get to the USA.", say: "There is in the U S Eigh: before I get to the U S Eigh.", focus: 0, vi: "there = ở / đến nước Mỹ."}
+      - {emma: "It is opening an account without an address. Some banks won't even discuss that.", focus: 1, vi: "it = việc mở tài khoản khi chưa có địa chỉ."}
+      - {mai: "They is some banks: some banks won't discuss it if the banks don't meet the customer.", focus: 2}
+      - {tom: "In text D, this is the whole problem: my debit card was not returned from the machine.", focus: 3, vi: "this = cả sự việc máy không trả thẻ."}
+      - {tom: "And one is a card. A new one is a new card.", focus: 4}
+
+  - kind: figure
+    chapter: "Exam tip: nhìn lui, nhìn tới"
+    heading: "Exam tip · Refer back or forwards"
+    heading_vi: "Exam tip tr. 115 — thấy các từ nối với nhau thì đọc nhanh hơn"
+    image: {pdf: course-book, page: 116, clip: [50, 54, 442, 95]}
+    items:
+      - {box: [[128, 57, 440, 69], [79, 69, 171, 81]]}
+      - {box: [[171, 69, 438, 81], [79, 81, 440, 93]]}
+    lines:
+      - {emma: "Here's the exam tip. When you read, it is important to understand how words and phrases relate to each other.", say: "Here's the exam tip. When you reed, it is important to understand how words and phrases relate to each other.", focus: 0, vi: "relate to each other = liên quan, nối với nhau."}
+      - {emma: "You will understand how a text is organized and read more quickly if you can see how one word or phrase refers back or forwards to another.", say: "You will understand how a text is organized and reed more quickly if you can see how one word or phrase refers back or forwards to another.", focus: 1, vi: "refer back / forwards = chỉ về phía trước / phía sau trong bài."}
+      - {tom: "Forwards? We always looked back.", focus: 1, vi: "Phía sau ạ? Nãy giờ mình toàn nhìn lại phía trước mà."}
+      - {emma: "Usually, yes. But sometimes the word comes later: before it closed, the bank was very busy. It is the bank.", focus: 1, vi: "Đôi khi từ được thay nằm phía sau: before it closed, the bank …"}
+
+  - kind: figure
+    chapter: "Reading 1D: làm đoạn A và B"
+    heading: "Reading 1D · Delete the wrong option (texts A and B)"
+    heading_vi: "Tr. 115 — mỗi cặp chữ đậm chỉ một từ đúng, gạch bỏ từ sai"
+    image: {pdf: course-book, page: 116, clip: [76, 100, 440, 221.5]}
+    items:
+      - {box: [79.5, 103, 335, 116]}
+      - {box: [[370, 138.5, 427, 150.5], [177.5, 150.5, 230, 162]]}
+      - {box: [[389, 173, 420, 185], [95.5, 185.5, 122, 197], [211, 185.5, 246, 197], [185, 208.5, 219, 220.5]]}
+    lines:
+      - {emma: "Exercise D. Delete the wrong option in each pair of reference words. To delete a word is to cross it out.", focus: 0, vi: "delete = xóa, gạch bỏ; option = lựa chọn."}
+      - {emma: "In text A, there are two pairs: their or these, and their or they.", say: "In text eigh, there are two pairs: their or these, and their or they.", focus: 1}
+      - {emma: "In text B, there are three: they or them, that or it, it or one. Pause the video and choose.", focus: 2, pause: 1.5, vi: "Tạm dừng video và chọn."}
+
+  - kind: blanks
+    chapter: "Reading 1D: đáp án đoạn A và B"
+    heading: "Reading 1D · Answers for texts A and B"
+    heading_vi: "Tất cả đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Customers might choose any of ___ (their / these) …", answer: "these", tip: "these = ba loại tài khoản vừa kể"}
+      - {n: 2, q: "… at different times in ___ (their / they) life.", answer: "their", tip: "their + danh từ: their life"}
+      - {n: 3, q: "___ (They / Them) try to pay money …", answer: "They", tip: "They = most parents, chủ ngữ của try"}
+      - {n: 4, q: "… into ___ (that / it) regularly …", answer: "it", tip: "it = a bank account"}
+      - {n: 5, q: "I opened an account for my daughter … and ___ (it / one) for my son …", answer: "one", tip: "one = an account: một tài khoản khác"}
+    lines:
+      - emma: "Here are all the answers for texts A and B."
+        say: "Here are all the answers for texts eigh and B."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Toàn bộ đáp án của đoạn A và B."
+      - {tom: "One: any of these. These are the three types of account.", focus: 0}
+      - {mai: "Two: their life. We need their before a noun.", focus: 1}
+      - {tom: "Three: they try to pay money. They is the subject. It means most parents.", focus: 2}
+      - {mai: "Four: into it. It is the bank account.", focus: 3}
+      - {emma: "Five: one for my son. It's not the same account. It's another account, so we say one.", focus: 4, vi: "Tài khoản khác, không phải tài khoản của con gái → one."}
+
+  - kind: figure
+    chapter: "Reading 1D: đọc lại đoạn A và B"
+    heading: "Reading 1D · Read texts A and B again"
+    heading_vi: "Khung đỏ: từ đúng"
+    image: {pdf: course-book, page: 116, clip: [76, 100, 440, 221.5]}
+    items:
+      - {box: [[95, 126, 397, 138.5], [95, 138.5, 232.5, 150.5]]}
+      - {box: [[400, 138.5, 427, 150.5], [177.5, 150.5, 200, 162]]}
+      - {box: [95, 173, 389, 185.5]}
+      - {box: [[389, 173, 412, 185], [236, 185.5, 246, 197]]}
+      - {box: [199, 208.5, 219, 220.5]}
+    lines:
+      - {tom: "There are three main types of bank account: a basic account, a current account and a savings account.", focus: 0, vi: "current account = tài khoản thanh toán, dùng hằng ngày."}
+      - {tom: "Customers might choose any of these at different times in their life.", focus: 1}
+      - {mai: "These days, most parents like to open a bank account for their children.", focus: 2}
+      - {mai: "They try to pay money into it regularly so that when the child is older, he or she will have some savings.", focus: 3, vi: "savings = tiền tiết kiệm."}
+      - {mai: "I opened an account for my daughter when she was six years old and one for my son when he was only four.", focus: 4}
+
+  - kind: figure
+    chapter: "Reading 1D: làm đoạn C và D"
+    heading: "Reading 1D · Delete the wrong option (texts C and D)"
+    heading_vi: "Tr. 115 — bốn cặp"
+    image: {pdf: course-book, page: 116, clip: [68, 228, 408, 327]}
+    items:
+      - {box: [[340.5, 243, 395.5, 255], [179.5, 255, 234, 267]]}
+      - {box: [[336.5, 278, 389.5, 290], [257, 301.5, 304, 314]]}
+    lines:
+      - {emma: "Text C: their or there, they or them.", focus: 0}
+      - {emma: "And text D: they or them, that or then. Pause the video and choose.", focus: 1, pause: 1.5, vi: "Tạm dừng video và chọn."}
+
+  - kind: blanks
+    chapter: "Reading 1D: đáp án đoạn C và D"
+    heading: "Reading 1D · Answers for texts C and D"
+    heading_vi: "Tất cả đáp án hiện cùng lúc"
+    items:
+      - {n: 6, q: "People left valuable possessions ___ (their / there) …", answer: "there", tip: "there = in temples and palaces"}
+      - {n: 7, q: "… because they knew ___ (they / them) would be safe.", answer: "they", tip: "they = valuable possessions, chủ ngữ của would be"}
+      - {n: 8, q: "… and you now see ___ (they / them) everywhere.", answer: "them", tip: "them = ATMs, đứng sau động từ see"}
+      - {n: 9, q: "It was not popular ___ (that / then), however …", answer: "then", tip: "then = at that time, năm 1939"}
+    lines:
+      - emma: "Here are all the answers for texts C and D."
+        reveal: ["6", "7", "8", "9"]
+        vi: "Toàn bộ đáp án của đoạn C và D."
+      - {mai: "Six: there. There is a place: in the temples and palaces.", focus: 0, vi: "their và there đọc giống nhau: their + danh từ, there = ở đó."}
+      - {tom: "Seven: they would be safe. They is the subject. It means the valuable possessions.", focus: 1}
+      - {mai: "Eight: you now see them everywhere. After a verb, we use them.", say: "Eight: you now see them everywhere. After a verb, we yooz them.", focus: 2}
+      - {emma: "Nine: it was not popular then. Then means at that time, in 1939.", say: "Nine: it was not popular then. Then means at that time, in nineteen thirty-nine.", focus: 3, vi: "then = hồi đó."}
+
+  - kind: figure
+    chapter: "Reading 1D: đọc lại đoạn C và D"
+    heading: "Reading 1D · Read texts C and D again"
+    heading_vi: "Khung đỏ: từ đúng"
+    image: {pdf: course-book, page: 116, clip: [68, 228, 408, 327]}
+    items:
+      - {box: [[95, 231.5, 380, 243.5], [95, 243.5, 202, 255]]}
+      - {box: [[369, 243, 395.5, 255], [179.5, 255, 202, 267]]}
+      - {box: [365, 278, 389.5, 290]}
+      - {box: [[150, 289.5, 395, 302], [95, 302, 183.5, 314]]}
+      - {box: [282, 301.5, 304, 314]}
+    lines:
+      - {emma: "Temples and palaces were used like banks thousands of years ago before there was money.", focus: 0, vi: "temple = đền, chùa; palace = cung điện."}
+      - {emma: "People left valuable possessions there because they knew they would be safe.", focus: 1, vi: "valuable possessions = đồ quý giá."}
+      - {tom: "ATMs started to appear in the late 1960s and you now see them everywhere.", say: "Eigh T Ms started to appear in the late nineteen sixties and you now see them everywhere.", focus: 2}
+      - {tom: "The first mechanical cash dispenser was actually in operation in New York in 1939.", say: "The first mechanical cash dispenser was actually in operation in New York in nineteen thirty-nine.", focus: 3, vi: "cash dispenser = máy nhả tiền mặt; in operation = đang hoạt động."}
+      - {tom: "It was not popular then, however, and it was soon removed from the bank where it was located.", focus: 4, vi: "remove = dỡ bỏ, mang đi."}
+
+  - kind: figure
+    chapter: "Watch out: lỗi hay gặp"
+    heading: "Watch out! · Typical errors"
+    heading_vi: "Khung tr. 115 — hai câu đều sai: tự sửa trước"
+    image: {pdf: course-book, page: 116, clip: [406, 212, 562, 295]}
+    items:
+      - {box: [413, 244, 487, 264]}
+      - {box: [413, 266, 506, 287]}
+    lines:
+      - {emma: "Watch out! Here are two typical errors. One: my brother wants a dog, but I don't like they.", focus: 0, vi: "Câu 1 sai ở đâu?"}
+      - {emma: "Two: I'm going to buy an ice cream. Do you want it? Pause the video and correct them.", focus: 1, pause: 1.5, vi: "Câu 2 sai ở đâu? Tạm dừng video và sửa."}
+
+  - kind: errors
+    chapter: "Watch out: sửa lỗi"
+    heading: "Watch out! · Corrections"
+    heading_vi: "Câu sai, câu đúng"
+    items:
+      - {wrong: "My brother wants a dog but I don't like they.", right: "My brother wants a dog but I don't like them.", note: "Sau động từ dùng them; them = dogs, chó nói chung"}
+      - {wrong: "I'm going to buy an ice cream. Do you want it?", right: "I'm going to buy an ice cream. Do you want one?", note: "one = một cây kem khác; it = chính cây kem của mình"}
+    lines:
+      - {emma: "One: I don't like them. After like, we need them. Them means dogs in general.", focus: 0}
+      - {tom: "Two: do you want one? If I say, do you want it, I'm giving you my ice cream!", focus: 1, vi: "Nói \"Do you want it?\" là mời luôn cây kem của mình."}
+
+  - kind: compare
+    chapter: "it hay one?"
+    heading: "It or one?"
+    heading_vi: "Tiếng Việt đều là \"nó / cái\" — tiếng Anh phân biệt: đúng cái đó hay một cái cùng loại"
+    items:
+      - {title: "it", title_vi: "đúng cái vừa nói tới", lines: ["I've got a phone. It's old.", "This is my card. I use it every day."]}
+      - {title: "one", title_vi: "một cái cùng loại, không phải cái đó", lines: ["I want a car, but I can't afford one.", "My card is lost. I need a new one."]}
+    lines:
+      - {emma: "It is the same thing. This is my card. I use it every day.", say: "It is the same thing. This is my card. I yooz it every day.", focus: 0, vi: "it: đúng cái thẻ đó."}
+      - {emma: "One is another thing of the same kind. My card is lost. I need a new one.", focus: 1, vi: "one: một cái khác cùng loại."}
+
+  - kind: practice
+    chapter: "Luyện nói theo"
+    heading: "Say it · it, one, them, there"
+    heading_vi: "Tạm dừng video sau mỗi câu và nói theo"
+    items:
+      - {q: "My phone is old, but it still works.", hint: "it = my phone"}
+      - {q: "I'd like a new phone, but I can't afford one.", hint: "one = a new phone"}
+      - {q: "My brother has two dogs. I love them.", hint: "them = the two dogs"}
+      - {q: "I love Da Lat. I was born there.", hint: "there = in Da Lat"}
+    lines:
+      - emma: "Now say these sentences. Pause the video after each one, and repeat it."
+        vi: "Nói theo. Tạm dừng sau mỗi câu và lặp lại."
+      - {tom: "My phone is old, but it still works.", focus: 0, pause: 0.8}
+      - {tom: "I'd like a new phone, but I can't afford one.", focus: 1, pause: 0.8}
+      - {tom: "My brother has two dogs. I love them.", focus: 2, pause: 0.8}
+      - {tom: "I love Da Lat. I was born there.", say: "I love Dah Lot. I was born there.", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Stop at the small word and ask: it? What? Then look back.", vi: "Dừng ở từ nhỏ, hỏi \"cái gì?\", rồi nhìn lại phía trước"}
+      - {en: "This and that can refer to a whole idea.", vi: "this, that có thể thay cho cả một ý"}
+      - {en: "it = the same thing · one = another thing of the same kind", vi: "it: đúng cái đó · one: một cái cùng loại"}
+      - {en: "they + verb · verb + them · their + noun · there = the place", vi: "Kiểm tra ngữ pháp để chọn đúng từ"}
+    lines:
+      - {emma: "Let's review. Stop at the small word and ask a question: it? What is it? Then look back.", focus: 0}
+      - {emma: "This and that can refer to a whole idea, not only to one word.", focus: 1}
+      - {mai: "It is the same thing. One is another thing of the same kind.", focus: 2}
+      - {tom: "They before a verb, them after a verb, their before a noun.", focus: 3}
+      - {emma: "Next, we read a web page about saving money in the office, and we use reference words to answer the questions.", say: "Next, we reed a web page about saving money in the office, and we yooz reference words to answer the questions.", focus: 0, vi: "Video tiếp theo: trang web về cách tiết kiệm tiền ở văn phòng."}
