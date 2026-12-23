@@ -338,6 +338,39 @@ def _has_kokoro() -> bool:
     return all(tts.kokoro_files())
 
 
+def test_prefill_reads_what_the_build_will_read(tmp_path):
+    """Đợt 53: `build --jobs 4` đọc trước lời bằng nhiều tiến trình một luồng. Danh sách câu phải đúng những câu bản dựng sẽ
+    đọc (câu trùng một lần, đúng thứ tự), ghi cùng khóa bộ nhớ, nên dựng sau đó không phải đọc lại câu nào."""
+    from lesson_video import prefill
+
+    class Fake(tts.Silent):
+        name, tag = "kokoro", "fake:1"
+
+        def __init__(self):
+            self.calls = []
+
+        def synth(self, text, voice, speed=None):
+            self.calls.append((voice, text, speed))
+            return super().synth(text, voice, speed)
+    data = copy.deepcopy(LESSON)
+    data["speakers"]["b"]["speed"] = 0.8
+    lesson = sc.Lesson.model_validate(data)
+    todo = prefill.missing([(lesson, None), (lesson, None)], "kokoro", "fake:1", tmp_path)
+    assert todo == [("slt", "Hello.", None), ("rms", "Hi!", 0.8), ("slt", "Match.", None), ("rms", "One is b.", 0.8),
+                    ("rms", "Two is a.", 0.8), ("rms", "Where are you from?", 0.8), ("slt", "From Hue.", None),
+                    ("slt", "Where are you from?", None)]
+    reader = Fake()
+    assert prefill.store(reader, tmp_path, todo[0]) > 0
+    assert prefill.missing([(lesson, None)], "kokoro", "fake:1", tmp_path) == todo[1:]      # chạy lại: chỉ đọc câu còn thiếu
+    for t in todo[1:]:
+        prefill.store(reader, tmp_path, t)
+    assert reader.calls == todo and not list(tmp_path.rglob(".*.npz"))                      # không để lại file tạm
+    builder = Fake()
+    timeline.build(lesson, builder, say=quiet, cache_dir=tmp_path)
+    assert builder.calls == []
+    assert prefill.run([(lesson, None)], builder, tmp_path, jobs=4, say=quiet) == 0         # đủ rồi: không mở tiến trình nào
+
+
 @pytest.mark.skipif(not _has_kokoro(), reason="chưa có model Kokoro (xem agents/README.md)")
 def test_kokoro_reads_english_voices():
     eng = tts.Kokoro(*tts.kokoro_files())

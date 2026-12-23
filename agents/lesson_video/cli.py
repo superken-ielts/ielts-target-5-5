@@ -3,6 +3,7 @@
     python -m lesson_video check <kịch bản.yaml>…
     python -m lesson_video build <kịch bản.yaml>… [--engine auto|kokoro|flite|silent] [--speed 0.9]
                                  [--model F.onnx] [--voices THƯ_MỤC] [--out THƯ_MỤC] [--work THƯ_MỤC] [--no-cache]
+                                 [--jobs 4]          # đọc trước lời của mọi kịch bản bằng 4 tiến trình rồi mới dựng
 
     python -m lesson_video coverage <thư mục sách> [--unit U01 …]
     python -m lesson_video vocab <thư mục sách>      # ghi lessons/vocab.json: thẻ từ cho tab Sách (ôn kiểu Anki theo module)
@@ -25,7 +26,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from . import coverage, script as sc, timeline, tts, video, vocab
+from . import coverage, prefill, script as sc, timeline, tts, video, vocab
 from .slides import Slides, caption_cut, scene_missing_glyphs
 
 
@@ -62,6 +63,13 @@ def _build(args) -> int:
     engine = tts.get(args.engine, speed=args.speed, model=args.model, voices=args.voices)
     cache = None if args.no_cache else Path(args.cache)
     print(f"bộ đọc: {engine.name} ({engine.tag})")
+    if args.jobs > 1 and cache and engine.name == "kokoro":
+        todo = [(sc.load(Path(p).resolve()), sc.book_dir(Path(p).resolve())) for p in args.lessons]
+        problems = [f"{p}: {m}" for p, (lesson, bdir) in zip(args.lessons, todo) for m in sc.check(lesson, bdir)]
+        if problems:  # báo ngay, đừng để đọc xong hai mươi phút mới biết kịch bản cuối bị lỗi
+            print("\n".join(problems))
+            return 3
+        prefill.run(todo, engine, cache, args.jobs, args.model, args.voices)
     for p in args.lessons:
         path = Path(p).resolve()
         lesson = sc.load(path)
@@ -108,6 +116,7 @@ def main(argv: list[str] | None = None) -> int:
     b.add_argument("--voices", help="thư mục giọng Kokoro *.bin hoặc file .npz (mặc định: KOKORO_VOICES hoặc …/kokoro/voices)")
     b.add_argument("--cache", default=str(tts.HOME / "tts"), help="thư mục lưu tiếng từng câu")
     b.add_argument("--no-cache", action="store_true", help="không dùng bộ nhớ tiếng đã đọc")
+    b.add_argument("--jobs", type=int, default=1, help="đọc trước lời thoại bằng N tiến trình Kokoro (máy 4 lõi: 4, nhanh gấp đôi)")
     b.add_argument("--out", help="ghi video vào thư mục này, không cập nhật lessons.json")
     b.add_argument("--work", help="giữ khung hình và file tiếng ở thư mục này")
     r = sub.add_parser("prune", help="bỏ khỏi lessons.json (và xóa file .mp4) video không còn kịch bản .yaml")

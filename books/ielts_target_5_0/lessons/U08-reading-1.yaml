@@ -1,0 +1,418 @@
+# Video bài giảng Unit 8 · Reading 1: understanding the general idea, Reading 2: completing a summary (sách in trang 102–103).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U08-reading-1.yaml
+# Cách viết: khuôn Unit 7 (đợt 52, file 06 mục 8.3): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Answer key không có hai trang này — đáp án suy ra từ bài đọc và Exam tip: Reading 1B 1 moments, 2 physics, 3 scientists,
+# 4 stories; Reading 2A 1 space, 2 past, 3 time, 4 possibility, 5 existence, 6 people; 2C 1 F, 2 F, 3 F, 4 T (Exam tip ngay
+# dưới bài); 2D 1 similar, 2 future, 3 living, 4 unlikely, 5 change, 6 coming back; 2E theo Exam tip: bài A toàn danh từ
+# (kiểm tra hiểu nội dung), bài D nhiều từ loại (kiểm tra cả ngữ pháp).
+# Sách không khớp: đề 2A nói tóm tắt "the first two paragraphs", nhưng câu cuối của bản tóm tắt lấy ý từ đoạn cuối (Stephen
+# Hawking) — video nhắc người học đọc cả bài.
+# Ảnh 1A là phim Back to the Future (1985): Marty và Doc Brown; sách hỏi tên phim, nhân vật, nội dung nên Tom kể (Tom thích
+# phim khoa học viễn tưởng — hồ sơ file 06 mục 9.4). Chi tiết mới: Mai muốn thấy Huế hai trăm năm trước, hồi còn là kinh đô.
+# Hình trong sách: ảnh và câu hỏi 1A, khung từ và bài đọc 1B (cắt bốn dải), bản tóm tắt 2A tr. 102; bài 2B–2E, Question-type
+# tip, hai Exam tip tr. 103. Reading 3 ở video U08-reading-2.
+id: U08-reading-1
+activity: U08-reading
+title: "Unit 8 · Time"
+subtitle: "Reading 1–2: understanding the general idea, completing a summary"
+title_vi: "Bài đọc Time Travel – Fantasy or Reality?, điền từ khóa, điền hai bản tóm tắt bằng từ trong khung"
+tag: "UNIT 8 · TIME"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 8. In this lesson, we read a text about time travel, and we learn how to complete a summary."
+        say: "Welcome back to Unit eight. In this lesson, we reed a text about time travel, and we learn how to complete a summary."
+        vi: "Bài này: đọc một bài về du hành thời gian và học cách điền bản tóm tắt."
+      - tom: "Time travel? I love science fiction! Can we start now?"
+        vi: "Du hành thời gian à? Mình mê khoa học viễn tưởng! Bắt đầu luôn được không?"
+      - emma: "Yes! Remember: try each exercise first. The answers come at the end of the exercise."
+        vi: "Được! Nhớ: làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Reading 1A: bộ phim"
+    heading: "Reading 1A · Look at the picture and answer the questions"
+    heading_vi: "Ảnh và năm câu hỏi tr. 102 — bạn có biết bộ phim này không?"
+    image: {pdf: course-book, page: 103, clip: [58, 160, 532, 326]}
+    items:
+      - {box: [78, 189, 385, 203]}
+      - {box: [79, 206, 206, 220]}
+      - {box: [79, 220, 279, 233]}
+      - {box: [79, 233, 215, 247]}
+      - {box: [79, 247, 265, 260]}
+      - {box: [79, 260, 279, 274]}
+      - {box: [409, 166, 529, 323]}
+    lines:
+      - emma: "Reading 1: understanding the general idea. Exercise A. Talk in small groups. Look at the picture and answer the questions."
+        say: "Reading one: understanding the general idea. Exercise eigh. Talk in small groups. Look at the picture and answer the questions."
+        focus: 0
+        vi: "Reading 1: hiểu ý chung. Bài A: nói theo nhóm nhỏ, nhìn ảnh và trả lời câu hỏi."
+      - {emma: "One. Do you know the movie?", focus: 1}
+      - {emma: "Two. Who are the two characters in the picture?", focus: 2}
+      - {emma: "Three. What are they trying to do?", focus: 3}
+      - {emma: "Four. What happens in the rest of the movie?", focus: 4}
+      - {emma: "Five. Do you believe that time travel is possible?", focus: 5}
+      - emma: "Pause the video and answer the questions."
+        focus: 6
+        vi: "Tạm dừng video và trả lời."
+        pause: 1.5
+      - tom: "I know this movie! It's Back to the Future, from 1985. The young man is Marty, and the man in white is Doc Brown, a scientist."
+        say: "I know this movie! It's Back to the Future, from nineteen eighty-five. The young man is Marty, and the man in white is Doc Brown, a scientist."
+        focus: 6
+        vi: "Đó là phim Back to the Future (1985): Marty và nhà khoa học Doc Brown."
+      - tom: "They're trying to travel through time in a car. Marty goes back to 1955 and meets his parents when they were young."
+        say: "They're trying to travel through time in a car. Marty goes back to nineteen fifty-five and meets his parents when they were young."
+        focus: 3
+        vi: "Họ đi xuyên thời gian bằng một chiếc ô tô. Marty về năm 1955, gặp bố mẹ mình hồi trẻ."
+      - tom: "He has to help them fall in love, or he will never be born! Then he has to find a way back to 1985."
+        say: "He has to help them fall in love, or he will never be born! Then he has to find a way back to nineteen eighty-five."
+        focus: 4
+        vi: "Cậu phải giúp họ yêu nhau, nếu không cậu sẽ không ra đời! Rồi phải tìm đường về năm 1985."
+      - mai: "I don't believe that time travel is possible. But I'd love to see Hue two hundred years ago, when it was the capital!"
+        say: "I don't believe that time travel is possible. But I'd love to see Whey two hundred years ago, when it was the capital!"
+        focus: 5
+        vi: "Mình không tin là du hành thời gian được. Nhưng mình muốn thấy Huế hai trăm năm trước, hồi còn là kinh đô!"
+
+  - kind: figure
+    chapter: "Reading 1B: đọc bài, điền từ khóa"
+    heading: "Reading 1B · Read the text and put these key words into the correct space"
+    heading_vi: "Bốn từ khóa tr. 102 — bài đọc có bốn chỗ trống"
+    image: {pdf: course-book, page: 103, clip: [58, 280, 400, 360]}
+    items:
+      - {box: [78, 283, 362, 298]}
+      - {box: [80, 303, 322, 321]}
+      - {box: [78, 337, 301, 357]}
+    lines:
+      - emma: "Exercise B. Read the text and put these key words into the correct space."
+        say: "Exercise B. Reed the text and put these key words into the correct space."
+        focus: 0
+        vi: "Bài B: đọc bài và đặt bốn từ khóa vào chỗ trống đúng."
+      - emma: "The key words are: physics, stories, moments and scientists. Physics is the science of energy, light, movement and time."
+        focus: 1
+        vi: "physics: vật lý · stories: câu chuyện · moments: khoảnh khắc · scientists: nhà khoa học"
+      - emma: "The title is: Time Travel, Fantasy or Reality? Fantasy is something from your imagination. Reality is real life."
+        focus: 2
+        vi: "fantasy: điều tưởng tượng · reality: thực tế"
+      - emma: "Read for the general idea. There are some difficult words, like time dilation and relativity. Don't stop for them!"
+        say: "Reed for the general idea. There are some difficult words, like time dilation and relativity. Don't stop for them!"
+        focus: 2
+        vi: "Đọc để nắm ý chung. Gặp từ khó như time dilation, relativity thì cứ đọc tiếp, đừng dừng lại!"
+
+  - kind: figure
+    heading: "Reading 1B · Time Travel – Fantasy or Reality? (1)"
+    heading_vi: "Đoạn 1 tr. 102 — Mai đọc, chỗ trống (1)"
+    image: {pdf: course-book, page: 103, clip: [74, 359, 284, 473]}
+    items:
+      - {box: [[78, 362, 280, 376], [78, 376, 280, 402], [78, 402, 142, 416]]}
+      - {box: [[142, 402, 280, 416], [78, 416, 280, 457], [78, 457, 156, 471]]}
+    lines:
+      - {mai: "Time travel is the idea of moving between different, blank, in time in the same way that it is now possible to move between different points in space.", focus: 0}
+      - {mai: "Time travel would involve sending objects backwards in time to a moment before the present, or forwards from the present to the future, without the need to experience the period in between.", focus: 1}
+
+  - kind: figure
+    heading: "Reading 1B · Time Travel – Fantasy or Reality? (2)"
+    heading_vi: "Đoạn 2 tr. 102 — chỗ trống (2)"
+    image: {pdf: course-book, page: 103, clip: [74, 473, 284, 557]}
+    items:
+      - {box: [[78, 475, 280, 529], [78, 529, 174, 542]]}
+      - {box: [[174, 529, 280, 542], [78, 542, 272, 555]]}
+    lines:
+      - {mai: "Based on theories of time dilation, gravity and relativity, one-way time travel into the future might be possible, but it seems that the laws of, blank, would not allow time travel backwards into the past.", focus: 0}
+      - {mai: "People argue that if you travelled back in time, you could change events.", focus: 1}
+
+  - kind: figure
+    heading: "Reading 1B · Time Travel – Fantasy or Reality? (3)"
+    heading_vi: "Phần tiếp theo tr. 102 — chỗ trống (3)"
+    image: {pdf: course-book, page: 103, clip: [314, 359, 524, 474]}
+    items:
+      - {box: [318, 362, 511, 403]}
+      - {box: [[318, 405, 520, 433], [318, 433, 355.5, 446]]}
+      - {box: [[355.5, 433, 520, 446], [318, 446, 520, 473]]}
+    lines:
+      - {tom: "Changing events would probably lead to a chain of other events that would mean that you would not be born and so would not exist.", focus: 0}
+      - {tom: "Some, blank, however, believe that travelling back in time might take the traveller to a parallel universe.", focus: 1}
+      - {tom: "This means that the moment the traveller arrived in the past, his history would begin to change from the history he has already experienced.", focus: 2}
+
+  - kind: figure
+    heading: "Reading 1B · Time Travel – Fantasy or Reality? (4)"
+    heading_vi: "Đoạn cuối tr. 102 — chỗ trống (4)"
+    image: {pdf: course-book, page: 103, clip: [314, 474, 524, 560]}
+    items:
+      - {box: [318, 476, 518, 531]}
+      - {box: [318, 531, 504, 558]}
+    lines:
+      - {tom: "Many books and films have told, blank, of time travel, but the well-known scientist, Stephen Hawking, suggests that time travel is not possible because nobody from the future has visited Earth.", focus: 0}
+      - {tom: "He believes that if generations from the future could travel in time, they would be visiting us.", focus: 1}
+      - emma: "Now put the four key words into the spaces. Look at the words before and after each space. Pause the video and try."
+        focus: 0
+        vi: "Đặt bốn từ khóa vào chỗ trống. Nhìn từ đứng trước và sau mỗi chỗ. Tạm dừng video và làm."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Reading 1B: đáp án"
+    heading: "Reading 1B · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "… moving between different ___ in time", answer: "moments", tip: "moments in time (khoảnh khắc) — points in space (điểm trong không gian)"}
+      - {n: 2, q: "… the laws of ___ would not allow time travel backwards", answer: "physics", tip: "the laws of physics: các định luật vật lý"}
+      - {n: 3, q: "Some ___, however, believe that …", answer: "scientists", tip: "chủ ngữ của believe: người, số nhiều"}
+      - {n: 4, q: "Many books and films have told ___ of time travel", answer: "stories", tip: "tell a story: kể một câu chuyện"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One: moments. We move between points in space, and between moments in time.", focus: 0}
+      - {tom: "Two: physics. The laws of physics are the rules of nature.", focus: 1}
+      - {mai: "Three: scientists. Believe is a plural verb, so we need people.", focus: 2}
+      - {tom: "Four: stories. Books and films tell stories.", focus: 3}
+      - emma: "So what's the general idea of the text? Is time travel possible?"
+        focus: 1
+      - mai: "Perhaps we can travel into the future, but we probably can't travel back into the past."
+        focus: 1
+        vi: "Có lẽ đi tới tương lai thì được, nhưng quay về quá khứ thì chắc là không."
+      - emma: "That's the general idea in one sentence. That's a summary! And that's Reading 2."
+        say: "That's the general idea in one sentence. That's a summary! And that's Reading two."
+        focus: 1
+        vi: "Đó là ý chung trong một câu — chính là một bản tóm tắt! Sang Reading 2."
+
+  - kind: figure
+    chapter: "Reading 2A: điền bản tóm tắt"
+    heading: "Reading 2A · Complete this summary using words from the box"
+    heading_vi: "Mười từ trong khung, sáu chỗ trống, tr. 102 — không cần dùng hết các từ"
+    image: {pdf: course-book, page: 103, clip: [58, 608, 446, 773]}
+    items:
+      - {box: [78, 612, 419, 637]}
+      - {box: [81, 641, 328, 671]}
+      - {box: [[78, 676, 421, 690], [78, 690, 260, 703]]}
+      - {box: [[260, 690, 437, 703], [78, 703, 421, 717], [78, 717, 122, 730]]}
+      - {box: [[122, 717, 441, 730], [78, 730, 146, 743]]}
+      - {box: [[146, 730, 441, 743], [78, 743, 265, 757]]}
+      - {box: [[265, 743, 441, 757], [78, 757, 408, 770]]}
+    lines:
+      - emma: "Reading 2: completing a summary. Exercise A. Complete this summary of the first two paragraphs of the text using words from the box. You do not need to use all the words."
+        say: "Reading two: completing a summary. Exercise eigh. Complete this summary of the first two paragraphs of the text yoozing words from the box. You do not need to yooz all the words."
+        focus: 0
+        vi: "Bài A: điền bản tóm tắt bằng từ trong khung. Không cần dùng hết các từ."
+      - emma: "The box has ten words: moments, time, past, people, points, existence, history, objects, possibility and space. But there are only six spaces."
+        focus: 1
+        vi: "Khung có mười từ, chỉ có sáu chỗ trống. existence: sự tồn tại · object: đồ vật"
+      - {tom: "Time travel would mean moving between points in time in the same way that we now move between points in, blank.", focus: 2}
+      - {tom: "That means travelling backwards into the, blank, or forwards into the future without living through the, blank, in between.", focus: 3}
+      - {tom: "It seems that forward travel is a, blank, but that travelling back in time is probably not.", focus: 4}
+      - {tom: "If a person could travel back in time, they might change something in a way that would threaten their, blank.", focus: 5}
+      - {tom: "Stories about time travel are very popular, but if time travel is possible, why are, blank, from the future not visiting us?", focus: 6}
+      - emma: "Go back to the text and find the same ideas. Look at the last paragraph, too. Pause the video and complete the summary."
+        focus: 1
+        vi: "Quay lại bài đọc tìm ý tương ứng (câu cuối nằm ở đoạn cuối). Tạm dừng video và điền."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Reading 2A: đáp án"
+    heading: "Reading 2A · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — dòng dưới là ý tương ứng trong bài đọc"
+    items:
+      - {n: 1, q: "… we now move between points in ___", answer: "space", tip: "bài đọc: move between different points in space"}
+      - {n: 2, q: "… travelling backwards into the ___", answer: "past", tip: "bài đọc: travel backwards into the past"}
+      - {n: 3, q: "… without living through the ___ in between", answer: "time", tip: "bài đọc: without the need to experience the period in between"}
+      - {n: 4, q: "… forward travel is a ___", answer: "possibility", tip: "bài đọc: … into the future might be possible → a possibility (danh từ)"}
+      - {n: 5, q: "… threaten their ___", answer: "existence", tip: "bài đọc: you … would not exist → their existence (danh từ)"}
+      - {n: 6, q: "… why are ___ from the future not visiting us?", answer: "people", tip: "bài đọc: nobody from the future has visited Earth"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5", "6"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One: space. The text says points in space, too.", focus: 0}
+      - {tom: "Two: past. We travel backwards into the past.", focus: 1}
+      - {mai: "Three: time. The text says the period in between. A period is a length of time.", focus: 2}
+      - {tom: "Four: possibility. The text says: travel into the future might be possible. So it's a possibility.", focus: 3}
+      - {mai: "Five: existence. If you were never born, you would not exist. So your existence is in danger.", focus: 4, vi: "threaten: đe dọa — thay đổi quá khứ thì có thể chính bạn không tồn tại."}
+      - {tom: "And six: people. Nobody from the future has visited us. So where are the people from the future?", focus: 5}
+
+  - kind: figure
+    chapter: "Reading 2B–C: về dạng bài này"
+    heading: "Reading 2B–C · Think about the task you have just done"
+    heading_vi: "Bài B, Question-type tip và bài C tr. 103 — đúng (T) hay sai (F)?"
+    image: {pdf: course-book, page: 104, clip: [58, 52, 446, 199]}
+    items:
+      - {box: [78, 56, 441, 70]}
+      - {box: [78, 79, 438, 103]}
+      - {box: [78, 113, 430, 138]}
+      - {box: [79, 142, 336, 155]}
+      - {box: [79, 155, 405, 169]}
+      - {box: [79, 169, 392, 182]}
+      - {box: [79, 182, 382, 196]}
+    lines:
+      - emma: "Exercise B. Compare your answers with a partner. Why do some words not fit in some spaces? Pause the video and think."
+        focus: 0
+        vi: "Bài B: vì sao có từ không hợp với một số chỗ trống? Tạm dừng video và nghĩ."
+        pause: 1.5
+      - tom: "Sometimes the meaning is wrong. Points in moments? That doesn't mean anything!"
+        focus: 0
+        vi: "Có khi sai nghĩa: points in moments thì vô nghĩa!"
+      - mai: "And sometimes the grammar is wrong. In space four, there's an a, so the next word can't be existence. We say an existence."
+        say: "And sometimes the grammar is wrong. In space four, there's an eigh, so the next word can't be existence. We say an existence."
+        focus: 0
+        vi: "Có khi sai ngữ pháp: trước chỗ 4 là a nên không điền existence (phải là an existence)."
+      - emma: "Exactly! Now a tip. Sometimes when you complete a summary, you will choose words from the text. Sometimes you will choose words from a box."
+        focus: 1
+        vi: "Question-type tip: có khi chọn từ trong bài đọc, có khi chọn từ trong khung."
+      - emma: "Exercise C. Mark these statements about the task you have just done, T for true or F for false."
+        focus: 2
+        vi: "Bài C: đánh dấu T (đúng) hoặc F (sai) cho các câu về bài vừa làm."
+      - {mai: "One. The words in the box will always be words from the text.", focus: 3}
+      - {tom: "Two. Choosing words from a box is easier than choosing words from the text.", focus: 4}
+      - {mai: "Three. It is clear which words in the box I should use and which I should not.", say: "Three. It is clear which words in the box I should yooz and which I should not.", focus: 5}
+      - {tom: "Four. When I use a word, I should cross it out so that I don't use it again.", say: "Four. When I yooz a word, I should cross it out so that I don't yooz it again.", focus: 6}
+      - emma: "True or false? Pause the video and mark each one."
+        focus: 2
+        vi: "Đúng hay sai? Tạm dừng video và đánh dấu."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Reading 2C: đáp án"
+    heading: "Reading 2C · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — lý do nằm trong Exam tip tr. 103"
+    items:
+      - {n: 1, q: "The words in the box will always be words from the text. → ___", answer: "F", tip: "possibility, existence không có trong bài đọc"}
+      - {n: 2, q: "Choosing words from a box is easier than … from the text. → ___", answer: "F", tip: "không dễ hơn: phải hiểu nghĩa và ngữ pháp"}
+      - {n: 3, q: "It is clear which words in the box I should use … → ___", answer: "F", tip: "từ thừa thường gần nghĩa với từ cần điền (moments – time)"}
+      - {n: 4, q: "When I use a word, I should cross it out … → ___", answer: "T", tip: "dùng từ nào gạch từ đó"}
+    lines:
+      - emma: "Here are all the answers. Only number four is true."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án: chỉ câu 4 đúng."
+      - {mai: "One is false. Possibility and existence are in the box, but they're not in the text.", focus: 0}
+      - {tom: "Two is false. It isn't easier, because you have to understand the meaning.", focus: 1}
+      - {mai: "Three is false. Moments and time are very similar, so it wasn't clear!", focus: 2}
+      - {tom: "Four is true. Cross it out, and you won't use it twice.", say: "Four is true. Cross it out, and you won't yooz it twice.", focus: 3}
+
+  - kind: figure
+    heading: "Exam tip · Choosing words from a box"
+    heading_vi: "Exam tip tr. 103 — đọc lại lý do của từng câu"
+    image: {pdf: course-book, page: 104, clip: [48, 200, 446, 256]}
+    items:
+      - {box: [[128, 204, 441, 217], [78, 216, 118, 229]]}
+      - {box: [118, 216, 432, 229]}
+      - {box: [[78, 228, 431, 240], [78, 240, 173, 252]]}
+      - {box: [173, 240, 416, 252]}
+    lines:
+      - {emma: "Exam tip. Choosing words from the box is not easier than choosing words from the text.", focus: 0, vi: "Chọn từ trong khung không dễ hơn chọn từ trong bài đọc."}
+      - {emma: "The words in the box are not always the same as the words in the text.", focus: 1, vi: "Từ trong khung không phải lúc nào cũng giống từ trong bài đọc."}
+      - {emma: "The words in the box that you don't need are usually similar in meaning to the words that you need.", focus: 2, vi: "Các từ thừa thường gần nghĩa với từ bạn cần."}
+      - {emma: "Once you have used a word from the box, cross it out.", focus: 3, vi: "Dùng từ nào rồi thì gạch từ đó đi."}
+
+  - kind: figure
+    chapter: "Reading 2D: bản tóm tắt thứ hai"
+    heading: "Reading 2D · Complete the summary with words from this box"
+    heading_vi: "Mười hai từ trong khung, sáu chỗ trống, tr. 103 — để ý từ loại"
+    image: {pdf: course-book, page: 104, clip: [58, 262, 446, 430]}
+    items:
+      - {box: [78, 266, 329, 279]}
+      - {box: [80, 284, 373, 315]}
+      - {box: [[78, 319, 441, 333], [78, 333, 282, 346]]}
+      - {box: [[282, 333, 441, 346], [78, 346, 423, 360], [78, 360, 121, 373]]}
+      - {box: [[121, 360, 443, 373], [78, 373, 173, 387]]}
+      - {box: [[173, 373, 435, 387], [78, 387, 313, 400]]}
+      - {box: [[313, 387, 441, 400], [78, 400, 408, 413], [78, 413, 184, 427]]}
+    lines:
+      - emma: "Exercise D. Complete the summary below with words from this box."
+        focus: 0
+        vi: "Bài D: điền bản tóm tắt bằng từ trong khung này."
+      - emma: "Different, living, future, believe, visiting, unlikely; coming back, future, change, popular, similar and history."
+        focus: 1
+        vi: "Khung có 12 mục, future xuất hiện hai lần; unlikely: khó có thể xảy ra"
+      - {mai: "Time travel would mean travelling between points in time in a way that is, blank, to how we now move between points in space.", focus: 2}
+      - {mai: "That means travelling backwards into the past or forwards into the, blank, without, blank, through the time in between.", focus: 3}
+      - {mai: "It seems that forward travel is a possibility, but that being able to travel back in time is, blank.", focus: 4}
+      - {mai: "If a person could travel back in time, they might, blank, something in a way that would threaten their existence.", focus: 5}
+      - {mai: "Books and movies tell stories of time travel, but if time travel is possible, why are people from the future not, blank, to visit us?", focus: 6}
+      - emma: "This time, look at the grammar, too. Do you need a noun, an adjective or a verb? Pause the video and complete the summary."
+        focus: 1
+        vi: "Lần này để ý cả ngữ pháp: cần danh từ, tính từ hay động từ? Tạm dừng video và điền."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Reading 2D: đáp án"
+    heading: "Reading 2D · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — dòng dưới là lý do ngữ pháp"
+    items:
+      - {n: 1, q: "… in a way that is ___ to how we now move between points in space", answer: "similar", tip: "is + tính từ; similar to (giống với), nhưng different from (khác với)"}
+      - {n: 2, q: "… forwards into the ___", answer: "future", tip: "the + danh từ: the past, the future"}
+      - {n: 3, q: "… without ___ through the time in between", answer: "living", tip: "without + V-ing"}
+      - {n: 4, q: "… being able to travel back in time is ___", answer: "unlikely", tip: "is + tính từ; unlikely = probably not"}
+      - {n: 5, q: "… they might ___ something", answer: "change", tip: "might + động từ nguyên thể"}
+      - {n: 6, q: "… why are people from the future not ___ to visit us?", answer: "coming back", tip: "are … not + V-ing; to visit us đã có sẵn nên không điền visiting"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5", "6"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One: similar. Different has the wrong meaning. And we say similar to, but different from.", focus: 0}
+      - {mai: "Two: future. The past, and the future.", focus: 1}
+      - {tom: "Three: living. After without, we use the ing form.", say: "Three: living. After without, we yooz the ing form.", focus: 2}
+      - {mai: "Four: unlikely. It means probably not possible.", focus: 3}
+      - {tom: "Five: change. After might, we need a verb without to.", focus: 4}
+      - {mai: "Six: coming back. Not visiting, because to visit us comes after the space.", focus: 5}
+
+  - kind: figure
+    chapter: "Reading 2E: hai dạng bài khác nhau"
+    heading: "Reading 2E · How are the two summary tasks different?"
+    heading_vi: "Bài E và Exam tip tr. 103 — hai bản tóm tắt kiểm tra những gì?"
+    image: {pdf: course-book, page: 104, clip: [48, 434, 446, 580]}
+    items:
+      - {box: [78, 436, 394, 450]}
+      - {box: [79, 454, 338, 467]}
+      - {box: [79, 467, 375, 481]}
+      - {box: [[78, 489, 413, 501], [78, 501, 346, 513]]}
+      - {box: [[346, 501, 415, 513], [78, 513, 432, 525], [78, 525, 96, 537]]}
+      - {box: [[96, 525, 438, 537], [78, 537, 296, 549]]}
+      - {box: [78, 551, 409, 577]}
+    lines:
+      - emma: "Exercise E. Check your answers and then answer these questions with a partner."
+        focus: 0
+      - {emma: "One. How is the second summary task different from the first?", focus: 1}
+      - emma: "Two. How do the two task types test different aspects of your English? Pause the video and look at the two boxes again."
+        focus: 2
+        vi: "Hai dạng bài kiểm tra những mặt nào của tiếng Anh? Tạm dừng video và xem lại hai khung từ."
+        pause: 1.5
+      - tom: "In the first box, all the words are nouns. In the second box, there are nouns, verbs and adjectives."
+        focus: 1
+        vi: "Khung thứ nhất toàn danh từ; khung thứ hai có danh từ, động từ, tính từ."
+      - mai: "So the first task tests if I understand the text. The second task tests my grammar, too."
+        focus: 2
+        vi: "Bài thứ nhất kiểm tra hiểu bài đọc; bài thứ hai kiểm tra cả ngữ pháp."
+      - emma: "Yes! That's the Exam tip. Sometimes the words in the box are all the same part of speech, usually nouns, and the task checks overall comprehension."
+        focus: 3
+        vi: "Có khi các từ trong khung cùng từ loại (thường là danh từ): kiểm tra hiểu chung cả bài."
+      - emma: "Sometimes the words in the box are different parts of speech and the task tests your grammar, too."
+        focus: 4
+        vi: "Có khi các từ khác từ loại: kiểm tra cả ngữ pháp."
+      - emma: "Always read the summary carefully and look at what comes before and after a space so you know what part of speech to use."
+        say: "Always reed the summary carefully and look at what comes before and after a space so you know what part of speech to yooz."
+        focus: 5
+        vi: "Luôn đọc kỹ bản tóm tắt, nhìn trước và sau chỗ trống để biết cần từ loại gì."
+      - emma: "The summary will not always be a summary of the whole text. Often it will summarize part of the text and you will need to first identify which part."
+        focus: 6
+        vi: "Bản tóm tắt không phải lúc nào cũng tóm cả bài: thường chỉ một phần, phải tìm xem phần nào."
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Read for the general idea first. Don't stop for difficult words.", vi: "Đọc nắm ý chung trước, gặp từ khó cứ đọc tiếp"}
+      - {en: "Look before and after the space: noun, adjective or verb?", vi: "a + N · is + adj · might + V · without + V-ing"}
+      - {en: "Extra words are often similar in meaning. Cross out a word when you use it.", vi: "Từ thừa thường gần nghĩa; dùng từ nào gạch từ đó"}
+      - {en: "possible → a possibility · exist → existence", vi: "Bản tóm tắt nói cùng ý bằng từ khác"}
+    lines:
+      - {emma: "Let's review. First, read for the general idea, and don't stop for difficult words.", say: "Let's review. First, reed for the general idea, and don't stop for difficult words.", focus: 0}
+      - {emma: "Look before and after each space. Do you need a noun, an adjective or a verb?", focus: 1}
+      - {mai: "Be careful with extra words. And cross out a word when you use it.", say: "Be careful with extra words. And cross out a word when you yooz it.", focus: 2}
+      - {emma: "The summary says the same thing in different words: might be possible, a possibility.", focus: 3}
+      - {tom: "Great! Tonight, I'm going to watch Back to the Future again.", focus: 0, vi: "Tuyệt! Tối nay mình xem lại phim Back to the Future."}
