@@ -286,6 +286,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 52:* Unit 7 · Movement, đưa lên `main` từng phần (P2-87): đủ 11 video, mọi phần có trang trong Course Book.
   - *Đợt 53:* Unit 8 · Time, đưa lên `main` từng phần (P2-88): đủ 11 video, mọi phần có trang trong Course Book.
   - *Đợt 54:* Unit 9 · Money, đưa lên `main` từng phần (P2-90): đủ 12 video, mọi phần có trang trong Course Book.
+  - *Đợt 55:* Unit 10 · Feelings, đưa lên `main` từng phần (P2-91): 3 / 13 video.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -643,6 +644,12 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Test: `test_ielts_unit9_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–8, thêm đo khoảng lặng bằng ffmpeg và danh sách file nghe; e2e — thẻ Unit 9.
   - Công cụ: `phonemes` không báo nhầm danh từ lives (save lives, their lives); slide mở đầu thu chữ tên dài cho vừa thẻ.
   - Answer key chỉ có Listening 2B và Reading 2C — phần còn lại suy ra, ghi ở đầu kịch bản.
+
+- [ ] **P2-91** **IELTS Target 5.0 Unit 10 · Feelings: 13 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 55), theo yêu cầu người học: "tiếp tục" (sau Unit 9). Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3g, 4, 8.6.
+  - Đã lên `main`: `U10-speaking-1` (8:21), `U10-speaking-2` (8:30), `U10-speaking-3` (6:31), tổng 23:21, không có khoảng lặng từ 3 giây. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading.
+  - Phát Track 106–110 có phụ đề từng câu (`work/subs.json`: U10-L1B, L1D, L2A, L3A, L3B); Track 101–104 và 111–114 không có file: các giọng đọc lại Tapescript.
+  - Test: `test_ielts_unit10_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–9 (cả đo khoảng lặng bằng ffmpeg); e2e — thẻ Unit 10.
+  - Answer key chỉ có Listening 3B và Reading 3C — phần còn lại suy ra, ghi ở đầu kịch bản.
 
 ### Cổng G2
 

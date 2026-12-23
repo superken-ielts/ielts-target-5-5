@@ -673,7 +673,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
 
 
 def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
-    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–54): hình trong sách có khung đỏ, đáp án
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–55): hình trong sách có khung đỏ, đáp án
     hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
     không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
     from lesson_video.slides import caption_cut, scene_missing_glyphs
@@ -741,6 +741,24 @@ def test_ielts_unit9_videos_book_pictures_and_answers_after():
     assert tracks == {"U09-L1B", "U09-L1C", "U09-L1E", "U09-L2A", "U09-L2B"}
     speakers = sc.load(REAL / "lessons" / "U09-consolidation.yaml").speakers
     assert [speakers[k].badge for k in ("m1", "w1", "m2", "w2", "m3")] == ["M1", "W1", "M2", "W2", "M3"]
+
+
+U10_VIDEOS = ["U10-consolidation", "U10-exam-reading-1", "U10-exam-reading-2", "U10-listening-1", "U10-listening-2",
+              "U10-listening-3", "U10-reading-1", "U10-reading-2", "U10-speaking-1", "U10-speaking-2", "U10-speaking-3",
+              "U10-writing-1", "U10-writing-2"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit10_videos_book_pictures_and_answers_after():
+    """Người học (đợt 55): "tiếp tục" sau Unit 9 — Unit 10 · Feelings theo khuôn Unit 9, đưa lên main từng phần. Phát đủ năm
+    file nghe có trong bộ (Track 106–110); Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript. Exam
+    practice của unit này là phần Đọc — docs/agent-hoc-tap/06 mục 3g, 8.6."""
+    stems, tracks = _check_ielts_unit_videos("U10")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 3   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert tracks <= {"U10-L1B", "U10-L1D", "U10-L2A", "U10-L3A", "U10-L3B"}
+    speakers = sc.load(REAL / "lessons" / "U10-speaking-2.yaml").speakers
+    assert [speakers[k].badge for k in ("ex", "s1", "s2")] == ["Ex", "1", "2"]
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
