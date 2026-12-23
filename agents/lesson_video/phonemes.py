@@ -17,7 +17,9 @@ from . import script as sc
 # Lỗi đã gặp: (từ trong câu, phiên âm sai, cách sửa). Chỉ sai khi từ là động từ ở hiện tại.
 KNOWN = [
     (re.compile(r"\buses?\b", re.I), "jˈuːs", "use (động từ) đọc /juːs/ như danh từ → say: yooz, yoozes"),
-    (re.compile(r"\blives?\b", re.I), "lˈaɪv", "live, lives (động từ) đọc /laɪv/ → say: liv, livz"),
+    # "save lives", "their lives", "people's lives" là danh từ (số nhiều của life), đọc /laɪvz/ là đúng (đợt 54)
+    (re.compile(r"(?<!\bsave )(?<!\bsaves )(?<!\bsaved )(?<!\bsaving )(?<!\btheir )(?<!\bour )(?<!\byour )(?<!'s )(?<!’s )\blives?\b", re.I),
+     "lˈaɪv", "live, lives (động từ) đọc /laɪv/ → say: liv, livz"),
     (re.compile(r"\breads?\b", re.I), "ɹˈɛd", "read (hiện tại) đọc /rɛd/ như quá khứ → say: reed"),
     (re.compile(r"\bcloses?\b", re.I), "klˈoʊs", "close (động từ: đóng cửa) đọc /kloʊs/ như tính từ → say: cloze, clozes"),
     (re.compile(r"\bChi Minh\b"), "kˈaɪ", "Ho Chi Minh: Chi đọc /kaɪ/ như chữ Hy Lạp → say: Ho Chee Min (đợt 33)"),

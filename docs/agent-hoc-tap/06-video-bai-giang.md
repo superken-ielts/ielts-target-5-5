@@ -1,10 +1,10 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–8, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–9, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
-(đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3) và Unit 8 (đợt 53, mục
-8.4): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng
-file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–8 chưa làm)
-làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
+(đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
+8.4) và Unit 9 (đợt 54, mục 8.5): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào
+app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3
+đã có, Unit 4–9 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -47,7 +47,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09
 ```
 
 ---
@@ -318,6 +318,27 @@ và theo khuôn đáp án hiện sau (mục 8.4). Track 84, 85, 86 có file nên
 không có file nên các giọng đọc lại Tapescript. Exam practice chỉ có phần Viết (một đề thư) nên chia hai video: hiểu đề,
 tìm ý; viết và soát thư. Chưa có 4 video luyện nói thêm Unit 4–8 (mục 9, P2-57).
 
+## 3f. Unit 9 · Money — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 54:
+
+### U09 · Money — 2/7 phần có video, 3 video, 29:16
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 110–111 | `U09-speaking-1` — Vocabulary 1, Speaking 1–2: time and money, shopping habits | 9:53 | 17 |
+| Speaking & Vocabulary | sách tr. 110–111 | `U09-speaking-2` — Vocabulary 2, Speaking 3: opposites, expressing opinions | 8:44 | 15 |
+| Listening | Listening tr. 112–113 | `U09-listening-1` — Listening 1: key words that you don't know | 10:39 | 13 |
+| Reading | sách tr. 114–116 | **chưa có video** | — | — |
+| Writing | sách tr. 117–118 | **chưa có video** | — | — |
+| Consolidation | sách tr. 119 | **chưa có video** | — | — |
+| Exam practice | sách tr. 120–121 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 54):** đã có 3 video. Còn làm: Listening (2 video nữa), Reading, Writing, Consolidation, Exam practice:
+Listening. Track 92–96 có file nên phát thẳng, có phụ đề từng câu; Track 90, 91, 97–99 không có file nên các giọng đọc lại
+Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -430,6 +451,9 @@ tìm ý; viết và soát thư. Chưa có 4 video luyện nói thêm Unit 4–8 
 | 53 | `U08-consolidation` Consolidation | Speaking A (câu mẫu của Tom và Mai), Grammar check spend time + V-ing, **Track 87 đọc lại** (giám khảo, bốn học viên): bốn câu nói để có thời gian suy nghĩ, điền chỗ trống, câu hỏi khó với Tom và Mai, đến lượt bạn, tám từ khóa của unit, tám lỗi về time / how long / spend / at first | figure, bullets, blanks, qa, practice, errors | Suy ra |
 | 53 | `U08-exam-writing-1` Exam practice: Writing, bài A–C | Gạch từ khóa của đề xin nghỉ học hai tuần, Exam tip tự nghĩ thông tin, ba tranh (lý do nào tốt), bảy câu hỏi để lập ý — Tom đóng vai Martin (tranh b, ý lấy từ thư mẫu), ghi chú của Mai (tranh c), dàn ý bốn đoạn | figure, qa, bullets | Suy ra |
 | 53 | `U08-exam-writing-2` Exam practice: Writing, bài D | Chia 20 phút (5 – 12 – 3), cụm từ cho từng đoạn, **thư mẫu của Answer key** (Martin Wood, ba dải; mở Dear Sir mà kết Yours sincerely — video nhắc quy tắc), **thư thứ hai của Mai** (155 từ), so hai thư, bảng tự soát | figure, timing, bullets, letter, compare | Thư mẫu Answer key |
+| 54 | `U09-speaking-1` Vocabulary 1, Speaking 1–2, Grammar check, Pronunciation check | Câu "Time is money" (tiếng Việt: thời gian là vàng bạc), bảy cụm thử thay time bằng money (take your time, pass the time thì không), bốn câu hỏi về tiền, bốn ảnh mua sắm (siêu thị, cửa hàng quần áo, chợ, trên mạng), năm câu chọn mức độ (hate / don't mind / quite like / love + V-ing), năm từ về cách trả tiền (in cash, debit card, credit card, bills, by cheque), Grammar check pay / pay for / pay by và ba lỗi hay gặp, **Track 90 đọc lại** (of, for đọc nhẹ) | figure, blanks, qa, bullets, errors, practice | Suy ra |
+| 54 | `U09-speaking-2` Vocabulary 2, Speaking 3 | Bốn cặp trái nghĩa wealth / poverty, cheap / expensive, overpaid / underpaid, borrow / lend trong bốn câu, **Track 91 đọc lại**, lend hay borrow, cách nêu ý kiến có sẵn trong bài (Personally, I think …; I think it's wrong that …; in my opinion), hai thẻ đề Phần 2 (thẻ A in nhầm underpaid — Tom nhắc), ghi chú và bài nói mẫu của Tom (cầu thủ nổi tiếng, 149 từ) và Mai (người quét rác ở Huế, 150 từ), đến lượt bạn | figure, blanks, compare, bullets, letter, practice | Suy ra; bài nói mẫu |
+| 54 | `U09-listening-1` Listening 1 | Bốn tranh (cảnh sát, quần jean giảm giá, quầy đổi tiền, quyên góp), **phát Track 92 có phụ đề** từng đoạn, nối tranh, Exam tip đoán nghĩa từ khóa theo ngữ cảnh, đúng / sai (Track 93 và nghe lại), từ khóa mỗi đoạn, Exam tip đoán chính tả, viết bargain / currency / raise / purse (Track 94, nghe lại từng câu), đánh vần, Tom và Mai dùng từ mới | figure, match, blanks, practice, qa, bullets + `track` | Suy ra theo Tapescript |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -448,6 +472,8 @@ mục 7).
 Unit 8 (đợt 53): Mai có trong mọi video; Emma đọc lại Track 81 (`U08-speaking-1`); giám khảo và bốn học viên của Track 82
 (`U08-speaking-2`) và Track 87 (`U08-consolidation`) cùng một bộ giọng: giám khảo `bm_george`, học viên 1 `af_sarah`, 2
 `am_puck`, 3 `am_fenrir`, 4 `bf_emma`, hình tròn ghi Ex, 1–4 (`badge`).
+
+Unit 9 (đợt 54): Mai có trong mọi video và đọc lại Track 90 (`U09-speaking-1`), cùng Tom đọc Track 91 (`U09-speaking-2`).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -574,6 +600,7 @@ dùng cho bài nói mẫu trong thi thử.
 | Mm, … (tiếng ậm ừ), "how people record history" (động từ) | `Hmm, …`, `we record`, `can record` hoặc `re-cord` | "Mm" bị đánh vần /ɛm ɛm/; record sau danh từ số nhiều đọc như danh từ /ˈrekərd/ — `phonemes` đánh ⚠ từ đợt 53 |
 | 1605, 1839, 1985, 13.00 AM, page 99, page 106 | `sixteen oh five`, `eighteen thirty-nine`, `nineteen eighty-five`, `thirteen hundred AM`, `page ninety-nine`, `page a hundred and six` | Năm, giờ, số trang (đợt 53) |
 | p-o-s-s-i-b-l-e, a-p-o-l-o-g-i-z-e (đánh vần) | `P, O, S, S, I, B, L, E`, `Eigh, P, O, L, O, G, I, Z, E` | Chữ in hoa cách nhau bằng dấu phẩy; chữ A viết `Eigh` (đợt 53) |
+| bureau de change, Topshop, £2,000, B-A-R-G-A-I-N (đánh vần) | `byoo-roh duh shonj` hoặc `byoo-roh duh shonzh`, để nguyên, `two thousand pounds`, `B, Eigh, R, G, Eigh, I, N` | Từ mượn tiếng Pháp; số tiền viết bằng chữ (đợt 54) |
 
 Những lỗi đã gặp và cách tránh:
 
@@ -879,6 +906,27 @@ Cách đã làm ở đợt 53:
   Mai (155 từ), so hai thư, tự soát. Đây là vai đóng theo Exam tip "invent information", không phải hồ sơ nhân vật.
 - **Dựng**: hai hàng đợi song song (mục 7); test Unit 7–8 dùng chung một hàm soát (`_check_ielts_unit_videos`).
 
+### 8.5 Unit 9 · Money (sách in tr. 110–121, trang PDF 111–122): cách đã làm (đợt 54)
+
+Người học: "tiếp tục unit 9, xong tới đâu push main tới đó". 12 video theo khuôn Unit 8 (mục 8.4), đưa lên `main` từng phần
+(bảng độ phủ ở mục 3f, lịch sử ở mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U09-speaking-vocab`) | 110–111 | `U09-speaking-1` (Vocabulary 1, Speaking 1–2, Grammar check, Pronunciation check), `U09-speaking-2` (Vocabulary 2, Speaking 3) | Track 90, 91 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U09-listening`) | 112–113 | `U09-listening-1` (Listening 1, Track 92–94), `U09-listening-2` (2A, Track 95), `U09-listening-3` (2B–D, Track 96, Key vocabulary) | Answer key Listening 2B; còn lại theo Tapescript | đang làm |
+| Reading (`U09-reading`) | 114–116 | `U09-reading-1` (Reading 1: từ thay thế), `U09-reading-2` (Reading 2: How to Save Money, Key vocabulary) | Answer key Reading 2C; còn lại suy ra | đang làm |
+| Writing (`U09-writing`) | 117–118 | `U09-writing-1` (đề, bài viết dở, mười nhận xét), `U09-writing-2` (bài viết tốt, cụm nêu ý kiến) | Suy ra | đang làm |
+| Consolidation (`U09-consolidation`) | 119 | `U09-consolidation` (Track 97 đọc lại) | Suy ra | đang làm |
+| Exam practice (`U09-exam-practice`) | 120–121 | `U09-exam-listening-1` (A, Track 98), `U09-exam-listening-2` (B, Track 99) | Không có trong Answer key: suy ra theo Tapescript | đang làm |
+
+Cách đã làm ở đợt 54:
+- **Thẻ đề in nghiêng (tr. 111)**: khung đỏ thẳng ôm cả dòng chữ nghiêng thì đè lên dòng trên và dòng dưới → chỉ khoanh
+  cụm từ đầu dòng ("why you", "what a fairer"), xem lại bằng khung hình cỡ thật trước khi dựng.
+- **Bài nghe có file**: U09-L1B (Track 92), L1C và L1E (Track 93, 94 — chỉ có lời dẫn, sách ghi "[Play track 92 again]"
+  nên video phát lại Track 92), L2A (Track 95), L2B (Track 96); phụ đề soát với Tapescript (tr. 295–296) vào
+  `work/subs.json`. Bốn đoạn của Track 92, 95 cách nhau 3,0–3,4 giây lặng nên mỗi đoạn một dòng `track`.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1012,6 +1060,14 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   còn là kinh đô (`U08-reading-1`); trước kỳ thi chấm hơn một trăm bài một tuần (`U08-writing-1`); thích từ từ uống cà phê
   buổi sáng (`U08-consolidation`).
 - Martin (Tom đóng) và sinh viên Sư phạm (Mai đóng) ở `U08-exam-writing-1`, `-2` là vai trong đề thi, không phải hồ sơ.
+
+Đợt 54 (video sách Unit 9) thêm:
+- Tom: quán cà phê trả lương theo giờ; thấy mua điện thoại mới mỗi năm là phí tiền, điện thoại cũ vẫn dùng tốt; nghe nhạc
+  trên điện thoại; không thích đi mua quần áo; chưa bao giờ trả bằng séc; cuối tháng hay thiếu tiền như bạn bè
+  (`U09-speaking-1`); tháng trước mua đôi giày bóng rổ giảm nửa giá (`U09-listening-1`).
+- Mai: có người bạn cũ mở khách sạn ở Đà Nẵng; thích để dành hơn tiêu, nhưng sẵn lòng chi cho sách và cà phê ngon; trả mọi
+  hóa đơn qua mạng; tuần nào cũng đi chợ, khá thích mua quần áo, rất thích mua sách (`U09-speaking-1`); học sinh làm bánh
+  bán ở trường, gây quỹ mua sách cho một trường nhỏ trên núi (`U09-listening-1`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

@@ -1,0 +1,373 @@
+# Video bài giảng Unit 9 · Listening 1: practise identifying key words that you don't know (sách in trang 112).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U09-listening-1.yaml
+# Cách viết: khuôn Unit 8 (đợt 53, file 06 mục 8.4): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện (`sub` từ work/subs.json), không đếm ngược, khoảng lặng dưới 3 giây.
+# File nghe: U09-L1B (Track 92, bốn đoạn), U09-L1C (Track 93) và U09-L1E (Track 94) chỉ có lời dẫn — sách ghi "[Play track 92
+# again]" nên video phát lại bốn đoạn (bài C) và bốn câu có từ khóa (bài E). Giữa các đoạn băng có 3,1–3,3 giây lặng → mỗi đoạn
+# một dòng `track`.
+# Answer key không có phần này — đáp án theo Tapescript (sách in trang 295–296): 1B 1 b, 2 c, 3 d, 4 a; 1C T, F, F, T; 1D / 1E
+# bargain, currency, raise, purse.
+# Chi tiết mới của nhân vật: Tom mua đôi giày bóng rổ giảm nửa giá; học sinh của Mai bán bánh gây quỹ mua sách cho một trường
+# làng trên núi.
+# Hình trong sách: bốn tranh và ô trả lời bài B, Exam tip, bốn câu bài C, bài D, bốn câu bài E tr. 112.
+id: U09-listening-1
+activity: U09-listening
+title: "Unit 9 · Money"
+subtitle: "Listening 1: key words that you don't know"
+title_vi: "Nghe bốn hội thoại ngắn về tiền, đoán nghĩa từ khóa trong ngữ cảnh rồi đoán chính tả (Track 92, 93, 94)"
+tag: "UNIT 9 · MONEY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 9. In this lesson, we listen to four short conversations about money."
+        say: "Welcome back to Unit nine. In this lesson, we listen to four short conversations about money."
+        vi: "Bài này: nghe bốn đoạn hội thoại ngắn về tiền."
+      - tom: "And what if I don't know a word?"
+        vi: "Nếu có từ mình không biết thì sao?"
+      - emma: "That's what this lesson is about! You learn to guess the meaning of a new word, and then to guess the spelling."
+        vi: "Đó chính là nội dung bài này: đoán nghĩa của từ mới, rồi đoán cách viết."
+      - emma: "Try each exercise first. The answers come at the end of the exercise."
+        vi: "Làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Listening 1A: bốn bức tranh"
+    heading: "Listening 1A · What is happening in each of these pictures?"
+    heading_vi: "Bốn tranh tr. 112 — nói xem chuyện gì đang xảy ra"
+    image: {pdf: course-book, page: 113, clip: [55, 162, 535, 321]}
+    items:
+      - {box: [79, 190, 438, 203]}
+      - {box: [61, 210, 173, 317]}
+      - {box: [179.5, 210, 292, 317]}
+      - {box: [298, 210, 410, 317]}
+      - {box: [417, 210, 529, 317]}
+    lines:
+      - emma: "Listening 1: practise identifying key words that you don't know. Exercise A. Work with a partner. Say what you think is happening in each of these pictures."
+        say: "Listening one: practise identifying key words that you don't know. Exercise eigh. Work with a partner. Say what you think is happening in each of these pictures."
+        focus: 0
+        vi: "Listening 1: luyện nhận ra từ khóa mà mình không biết. Bài A: nói xem mỗi tranh đang xảy ra chuyện gì."
+      - emma: "Who are the people? Where are they? What do they want? Pause the video and talk about the pictures."
+        focus: 0
+        vi: "Họ là ai, ở đâu, muốn gì? Tạm dừng video và nói về các tranh."
+        pause: 1.5
+      - {mai: "Picture a: a woman is talking to a police officer. She's upset, and she's pointing at somebody or something.", say: "Picture eigh: a woman is talking to a police officer. She's upset, and she's pointing at somebody or something.", focus: 1, vi: "Tranh a: người phụ nữ nói với cảnh sát, đang hốt hoảng, chỉ tay về phía ai đó."}
+      - {tom: "Picture b: a young woman is showing her new jeans to a friend. The red label says: sale.", say: "Picture B: a young woman is showing her new jeans to a friend. The red label says: sale.", focus: 2, vi: "Tranh b: cô gái khoe quần jean mới với bạn; nhãn đỏ ghi SALE (giảm giá)."}
+      - {mai: "Picture c: a man is at a bureau de change. He's giving some money to the man behind the desk.", say: "Picture C: a man is at a byoo-roh duh shonj. He's giving some money to the man behind the desk.", focus: 3, vi: "Tranh c: người đàn ông ở quầy đổi tiền, đang đưa tiền cho nhân viên."}
+      - {emma: "Yes. A bureau de change is a place where you change money from one country into money from another.", say: "Yes. A byoo-roh duh shonj is a place where you change money from one country into money from another.", focus: 3, vi: "bureau de change = quầy đổi tiền (ngoại tệ)."}
+      - {tom: "Picture d: some people are wearing animal costumes, an elephant and a lion. An old man is giving them money. The sign says: help schools!", say: "Picture D: some people are wearing animal costumes, an elephant and a lion. An old man is giving them money. The sign says: help schools!", focus: 4, vi: "Tranh d: mấy người mặc đồ hóa trang con voi, sư tử; một ông cụ cho tiền; bảng ghi HELP SCHOOLS!"}
+
+  - kind: figure
+    chapter: "Listening 1B: nghe và nối tranh (Track 92)"
+    heading: "Listening 1B · Match each extract with a picture"
+    heading_vi: "Track 92 — bốn đoạn 1–4, bốn tranh a–d; khung đỏ ở ô trả lời của đoạn đang nghe"
+    image: {pdf: course-book, page: 113, clip: [55, 186, 535, 360]}
+    items:
+      - {box: [97, 327, 424, 339.5]}
+      - {box: [77.5, 343, 114, 357]}
+      - {box: [132.5, 343, 169, 357]}
+      - {box: [187.5, 343, 224, 357]}
+      - {box: [242.5, 343, 279, 357]}
+    lines:
+      - emma: "Exercise B. Listen to four short extracts. Match each with a picture from Exercise A. An extract is a short part of a longer conversation."
+        say: "Exercise B. Listen to four short extracts. Match each with a picture from Exercise eigh. An extract is a short part of a longer conversation."
+        focus: 0
+        vi: "Bài B: nghe bốn đoạn ngắn, nối mỗi đoạn với một tranh. extract = đoạn trích."
+      - {track: U09-L1B, start: 0.0, end: 10.3, note: "Track 92 · Listening 1B", focus: 0, sub: [
+          [0.16, "Unit 9, Listening 1B. Listen to four short extracts."],
+          [7.05, "Match each with a picture from Exercise A."]]}
+      - {track: U09-L1B, start: 10.4, end: 30.1, note: "Track 92 · extract 1", focus: 1, sub: [
+          [10.65, "Extract 1."],
+          [13.21, "Young adult 1: … and look at these. Aren't they great?"],
+          [15.77, "Young adult 2: Oh, they're really lovely. They must have been really expensive."],
+          [20.65, "Young adult 1: No, not at all. They were only £35 in Topshop – down from £70."],
+          [26.41, "Young adult 1: I think I got a bargain, don't you?"],
+          [29.13, "Young adult 2: Definitely!"]]}
+      - {track: U09-L1B, start: 33.0, end: 57.0, note: "Track 92 · extract 2", focus: 2, sub: [
+          [33.05, "Extract 2."],
+          [35.62, "Man 1: Good afternoon."],
+          [37.06, "Man 2: Oh, good afternoon. I'm going to Moscow tomorrow, and I want to change some money – say, about £200."],
+          [44.58, "Man 2: To tell you the truth, I don't know what the currency in Russia is."],
+          [48.81, "Man 1: In Russia the currency is roubles, sir."],
+          [51.77, "Man 2: Roubles? OK, well, can I have £200 worth of roubles then, please?"]]}
+      - {track: U09-L1B, start: 60.0, end: 84.9, note: "Track 92 · extract 3", focus: 3, sub: [
+          [60.19, "Extract 3."],
+          [62.19, "Old man: Hello, there. What are you collecting for?"],
+          [65.07, "Young man: We're trying to raise money to buy computers for our school. St Mary's, do you know it?"],
+          [69.71, "Old man: Yes, of course. Here you are."],
+          [72.67, "Young man: Thank you very much."],
+          [74.03, "Old man: I think it's great that you're trying to raise the money yourselves. Is it going well?"],
+          [78.6, "Young man: Well, a lot of people are giving money, but we need to raise two thousand pounds."],
+          [83.8, "Old man: Well, good luck."]]}
+      - {track: U09-L1B, start: 87.8, end: 113.0, note: "Track 92 · extract 4", focus: 4, sub: [
+          [87.85, "Extract 4."],
+          [90.24, "Woman: Excuse me, officer."],
+          [92.29, "Policeman: Yes, madam, are you all right?"],
+          [94.13, "Woman: No, not really."],
+          [95.97, "Woman: Somebody's just taken my purse."],
+          [98.29, "Woman: I was taking it out of my handbag to pay for something, and a young man just grabbed it and ran away."],
+          [105.09, "Woman: I don't know what …"],
+          [106.13, "Policeman: Try to calm down, madam. Now, how long ago was this?"],
+          [110.69, "Woman: Just a couple of minutes. I was …"]]}
+      - emma: "Pause the video and write the letters."
+        focus: 0
+        vi: "Tạm dừng video và viết chữ cái của tranh."
+        pause: 1.5
+
+  - kind: match
+    chapter: "Listening 1B: đáp án"
+    heading: "Listening 1B · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — dựa vào từ bạn đã biết: jeans, Russia, school, officer"
+    image: {pdf: course-book, page: 113, clip: [55, 206, 535, 320]}
+    items:
+      - {n: 1, q: "Extract 1 – two friends", answer: b}
+      - {n: 2, q: "Extract 2 – two men", answer: c}
+      - {n: 3, q: "Extract 3 – an old man and a young man", answer: d}
+      - {n: 4, q: "Extract 4 – a woman and a policeman", answer: a}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "Extract one is picture b. They're talking about new clothes: only 35 pounds, down from 70 pounds.", say: "Extract one is picture B. They're talking about new clothes: only thirty-five pounds, down from seventy pounds.", focus: 0, vi: "Đoạn 1 = b: quần áo mới, chỉ còn 35 bảng (trước là 70)."}
+      - {mai: "Extract two is picture c. The man is going to Moscow, and he wants to change some money.", say: "Extract two is picture C. The man is going to Moscow, and he wants to change some money.", focus: 1, vi: "Đoạn 2 = c: đổi tiền để đi Moscow."}
+      - {tom: "Extract three is picture d. They're collecting money for their school.", say: "Extract three is picture D. They're collecting money for their school.", focus: 2, vi: "Đoạn 3 = d: xin tiền ủng hộ cho trường."}
+      - {mai: "And extract four is picture a. The woman says: excuse me, officer.", say: "And extract four is picture eigh. The woman says: excuse me, officer.", focus: 3, vi: "Đoạn 4 = a: Excuse me, officer — nói với cảnh sát."}
+      - emma: "You didn't need to understand every word to answer. But was there a word that you didn't know?"
+        focus: 0
+        vi: "Không cần hiểu mọi từ vẫn làm được. Nhưng có từ nào bạn không biết không?"
+
+  - kind: figure
+    chapter: "Exam tip: đoán nghĩa từ khóa"
+    heading: "Exam tip · Guess the meaning in context"
+    heading_vi: "Exam tip tr. 112 — đôi khi có một từ khóa bạn không biết: đoán nghĩa theo ngữ cảnh"
+    image: {pdf: course-book, page: 113, clip: [48, 362, 456, 406]}
+    items:
+      - {box: [[128, 366, 432, 379], [79.5, 378, 150.5, 391]]}
+      - {box: [[151.5, 378, 445, 391], [79.5, 390, 203, 403]]}
+    lines:
+      - emma: "Exam tip. When you are listening, there will sometimes be one key word that you don't know."
+        focus: 0
+        vi: "Khi nghe, đôi khi có một từ khóa mà bạn không biết."
+      - emma: "Sometimes, you will need to guess the meaning in context so that you can answer a question."
+        focus: 1
+        vi: "Có lúc bạn phải đoán nghĩa của từ đó theo ngữ cảnh để trả lời câu hỏi."
+      - {tom: "In context? That means from the other words and from the situation, right?", focus: 1, vi: "in context = dựa vào các từ xung quanh và tình huống."}
+      - {emma: "Right. So listen to the words before and after the new word.", focus: 1, vi: "Đúng: nghe những từ đứng trước và sau từ mới."}
+
+  - kind: figure
+    chapter: "Listening 1C: đúng hay sai (Track 93)"
+    heading: "Listening 1C · Mark these statements (T) true or (F) false"
+    heading_vi: "Bốn câu tr. 112 — đọc trước, rồi nghe lại bốn đoạn; khung đỏ ở câu của đoạn đang nghe"
+    image: {pdf: course-book, page: 113, clip: [48, 408, 446, 487]}
+    items:
+      - {box: [97, 412.5, 368, 425.5]}
+      - {box: [79.5, 430, 404, 443]}
+      - {box: [79.5, 443.5, 404, 456]}
+      - {box: [79.5, 457, 404, 469.5]}
+      - {box: [79.5, 470.5, 404, 483.5]}
+    lines:
+      - {emma: "Exercise C. Listen again and mark these statements T, true, or F, false. Read them first.", focus: 0, vi: "Bài C: nghe lại, đánh dấu T (đúng) hoặc F (sai). Đọc bốn câu trước."}
+      - {mai: "Extract one. The woman is happy with the price she paid for the jeans.", focus: 1}
+      - {mai: "Extract two. The customer knows the name of the money used in Russia.", focus: 2}
+      - {mai: "Extract three. The school has enough computers for all the children.", focus: 3}
+      - {mai: "Extract four. Somebody stole money from the woman.", focus: 4}
+      - {track: U09-L1C, start: 0.0, end: 11.1, note: "Track 93 · Listening 1C", focus: 0, sub: [
+          [0.16, "Unit 9, Listening 1C."],
+          [4.8, "Listen again and mark these statements (T) true or (F) false."]]}
+      - {track: U09-L1B, start: 10.4, end: 30.1, note: "Track 92 · extract 1 again", focus: 1, sub: [
+          [10.65, "Extract 1."],
+          [13.21, "Young adult 1: … and look at these. Aren't they great?"],
+          [15.77, "Young adult 2: Oh, they're really lovely. They must have been really expensive."],
+          [20.65, "Young adult 1: No, not at all. They were only £35 in Topshop – down from £70."],
+          [26.41, "Young adult 1: I think I got a bargain, don't you?"],
+          [29.13, "Young adult 2: Definitely!"]]}
+      - {track: U09-L1B, start: 33.0, end: 57.0, note: "Track 92 · extract 2 again", focus: 2, sub: [
+          [33.05, "Extract 2."],
+          [35.62, "Man 1: Good afternoon."],
+          [37.06, "Man 2: Oh, good afternoon. I'm going to Moscow tomorrow, and I want to change some money – say, about £200."],
+          [44.58, "Man 2: To tell you the truth, I don't know what the currency in Russia is."],
+          [48.81, "Man 1: In Russia the currency is roubles, sir."],
+          [51.77, "Man 2: Roubles? OK, well, can I have £200 worth of roubles then, please?"]]}
+      - {track: U09-L1B, start: 60.0, end: 84.9, note: "Track 92 · extract 3 again", focus: 3, sub: [
+          [60.19, "Extract 3."],
+          [62.19, "Old man: Hello, there. What are you collecting for?"],
+          [65.07, "Young man: We're trying to raise money to buy computers for our school. St Mary's, do you know it?"],
+          [69.71, "Old man: Yes, of course. Here you are."],
+          [72.67, "Young man: Thank you very much."],
+          [74.03, "Old man: I think it's great that you're trying to raise the money yourselves. Is it going well?"],
+          [78.6, "Young man: Well, a lot of people are giving money, but we need to raise two thousand pounds."],
+          [83.8, "Old man: Well, good luck."]]}
+      - {track: U09-L1B, start: 87.8, end: 113.0, note: "Track 92 · extract 4 again", focus: 4, sub: [
+          [87.85, "Extract 4."],
+          [90.24, "Woman: Excuse me, officer."],
+          [92.29, "Policeman: Yes, madam, are you all right?"],
+          [94.13, "Woman: No, not really."],
+          [95.97, "Woman: Somebody's just taken my purse."],
+          [98.29, "Woman: I was taking it out of my handbag to pay for something, and a young man just grabbed it and ran away."],
+          [105.09, "Woman: I don't know what …"],
+          [106.13, "Policeman: Try to calm down, madam. Now, how long ago was this?"],
+          [110.69, "Woman: Just a couple of minutes. I was …"]]}
+      - emma: "Pause the video and write T or F."
+        focus: 0
+        vi: "Tạm dừng video và viết T hoặc F."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1C: đáp án"
+    heading: "Listening 1C · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — câu trong bài nghe ở dòng dưới"
+    items:
+      - {n: 1, q: "The woman is happy with the price she paid for the jeans. ___", answer: "T", tip: "\"I think I got a bargain, don't you?\" — giá 35 bảng, trước là 70 bảng"}
+      - {n: 2, q: "The customer knows the name of the money used in Russia. ___", answer: "F", tip: "\"I don't know what the currency in Russia is.\""}
+      - {n: 3, q: "The school has enough computers for all the children. ___", answer: "F", tip: "\"We're trying to raise money to buy computers for our school.\""}
+      - {n: 4, q: "Somebody stole money from the woman. ___", answer: "T", tip: "\"Somebody's just taken my purse.\""}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One is true. She paid 35 pounds, not 70 pounds, and she says: I think I got a bargain.", say: "One is true. She paid thirty-five pounds, not seventy pounds, and she says: I think I got a bargain.", focus: 0}
+      - {mai: "Two is false. He says: I don't know what the currency in Russia is.", focus: 1}
+      - {tom: "Three is false. They need money to buy computers, so they don't have enough.", focus: 2}
+      - {mai: "Four is true. She says: somebody's just taken my purse. And a young man grabbed it and ran away.", focus: 3, vi: "grab = giật lấy; ran away = bỏ chạy → tiền bị lấy trộm."}
+
+  - kind: figure
+    chapter: "Listening 1D: từ khóa mỗi đoạn"
+    heading: "Listening 1D · What was the key word in each extract?"
+    heading_vi: "Bài D và Exam tip tr. 112 — nghĩ xem từ nào giúp bạn trả lời câu T / F, rồi đọc to từ đó"
+    image: {pdf: course-book, page: 113, clip: [48, 488, 460, 558]}
+    items:
+      - {box: [79.5, 494, 428, 506]}
+      - {box: [[130, 519.5, 439, 532], [79.5, 531.5, 217, 544]]}
+      - {box: [[218, 531.5, 452, 544], [79.5, 543, 191.5, 555.5]]}
+      - {box: [192.5, 543, 440, 555.5]}
+    lines:
+      - emma: "Exercise D. What was the key word in each extract? Compare with a partner. Pronounce it."
+        focus: 0
+        vi: "Bài D: từ khóa của mỗi đoạn là gì? So với bạn bên cạnh. Đọc to từ đó lên."
+      - emma: "Think of one word in each extract: the word that you needed for true or false. Pause the video and say the four words."
+        focus: 0
+        vi: "Mỗi đoạn một từ: từ quyết định câu trả lời đúng / sai. Tạm dừng video và nói bốn từ."
+        pause: 1.5
+      - emma: "Exam tip. In the Listening Module, the words you need to write as answers will usually be quite simple words."
+        focus: 1
+        vi: "Trong bài thi Nghe, từ phải viết thường khá đơn giản."
+      - emma: "Sometimes, you might need to write a word that you don't know as an answer."
+        focus: 2
+        vi: "Đôi khi bạn phải viết một từ mà mình không biết."
+      - emma: "You will need to listen carefully and guess the spelling."
+        focus: 3
+        vi: "Khi đó phải nghe kỹ và đoán cách viết."
+
+  - kind: figure
+    chapter: "Listening 1E: đoán chính tả (Track 94)"
+    heading: "Listening 1E · Write the words you hear into the spaces"
+    heading_vi: "Bốn câu tr. 112 — nghe lại từng câu và đoán cách viết"
+    image: {pdf: course-book, page: 113, clip: [48, 560, 470, 650]}
+    items:
+      - {box: [[97, 565.5, 467, 578.5], [79.5, 577.5, 136.5, 590.5]]}
+      - {box: [78, 595, 256, 608]}
+      - {box: [78, 608.5, 295, 621]}
+      - {box: [78, 622, 333, 635]}
+      - {box: [78, 635, 420, 648]}
+    lines:
+      - {track: U09-L1E, start: 0.0, end: 10.5, note: "Track 94 · Listening 1E", focus: 0, sub: [
+          [0.16, "Unit 9, Listening 1E."],
+          [4.24, "Listen again and write the words you hear into the spaces. You will need to guess the spelling."]]}
+      - emma: "Listen to the four sentences again, and write the missing words."
+        focus: 0
+        vi: "Nghe lại bốn câu và viết từ còn thiếu."
+      - {track: U09-L1B, start: 26.3, end: 29.0, note: "Track 92 · sentence 1", focus: 1, sub: [
+          [26.41, "Young adult 1: I think I got a bargain, don't you?"]]}
+      - {track: U09-L1B, start: 44.5, end: 48.6, note: "Track 92 · sentence 2", focus: 2, sub: [
+          [44.58, "Man 2: To tell you the truth, I don't know what the currency in Russia is."]]}
+      - {track: U09-L1B, start: 65.0, end: 69.6, note: "Track 92 · sentence 3", focus: 3, sub: [
+          [65.07, "Young man: We're trying to raise money to buy computers for our school. St Mary's, do you know it?"]]}
+      - {track: U09-L1B, start: 95.9, end: 104.9, note: "Track 92 · sentence 4", focus: 4, sub: [
+          [95.97, "Woman: Somebody's just taken my purse."],
+          [98.29, "Woman: I was taking it out of my handbag to pay for something, and a young man just grabbed it and ran away."]]}
+      - emma: "How many syllables does each word have? Which letters make those sounds? Pause the video and write the words."
+        focus: 0
+        vi: "Mỗi từ có mấy âm tiết? Chữ nào tạo ra âm đó? Tạm dừng video và viết."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1D–E: đáp án"
+    heading: "Listening 1D and 1E · The key words"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — nghĩa và cách đọc ở dòng dưới"
+    items:
+      - {n: 1, q: "I think I got a ___, don't you?", answer: "bargain", tip: "/ˈbɑːɡɪn/ món hời: mua được rẻ hơn giá thường"}
+      - {n: 2, q: "I don't know what the ___ in Russia is.", answer: "currency", tip: "/ˈkʌrənsi/ đơn vị tiền tệ của một nước"}
+      - {n: 3, q: "We're trying to ___ money to buy computers …", answer: "raise", tip: "/reɪz/ raise money: quyên góp, gây quỹ"}
+      - {n: 4, q: "Somebody's just taken my ___. I was taking it out of my handbag …", answer: "purse", tip: "/pɜːs/ ví tiền của phụ nữ (Anh-Anh)"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {emma: "One: bargain. Something that you buy for less than its usual price. The clue was: 35 pounds, down from 70.", say: "One: bargain. Something that you buy for less than its usual price. The clue was: thirty-five pounds, down from seventy.", focus: 0, vi: "Manh mối: 35 bảng, trước là 70 bảng → mua được rẻ."}
+      - {tom: "The spelling is difficult! B, A, R, G, A, I, N.", say: "The spelling is difficult! B, Eigh, R, G, Eigh, I, N.", focus: 0}
+      - {emma: "Two: currency. The money that a country uses. The clue was the answer: in Russia, the currency is roubles.", say: "Two: currency. The money that a country yoozes. The clue was the answer: in Russia, the currency is roubles.", focus: 1, vi: "Manh mối: câu trả lời \"the currency is roubles\" → đơn vị tiền tệ."}
+      - {mai: "Currency has a double R, and it ends in C, Y.", focus: 1}
+      - {emma: "Three: raise. To raise money is to collect money for something good. The clue was: a lot of people are giving money.", focus: 2, vi: "Manh mối: nhiều người đang cho tiền → quyên góp."}
+      - {tom: "R, A, I, S, E. I heard a Z sound, so I wrote a Z. But it's an S!", say: "R, Eigh, I, S, E. I heard a Z sound, so I wrote a Z. But it's an S!", focus: 2, vi: "Nghe âm /z/ nên viết z, nhưng đúng là chữ s."}
+      - {emma: "Four: purse. A small bag for money. The clue was: I was taking it out of my handbag to pay for something.", focus: 3, vi: "Manh mối: lấy từ túi xách ra để trả tiền → ví."}
+      - {mai: "P, U, R, S, E. Purse.", focus: 3}
+      - emma: "In the test, always write something. If you don't know a word, write the sounds that you hear."
+        focus: 3
+        vi: "Khi thi, luôn viết một đáp án: không biết từ thì viết theo âm mình nghe được."
+
+  - kind: practice
+    chapter: "Luyện nói theo"
+    heading: "Listening 1D · Pronounce the key words"
+    heading_vi: "Tạm dừng video sau mỗi câu và nói theo — chữ in hoa là âm tiết nhấn"
+    items:
+      - {q: "BAR-gain", hint: "These jeans were a bargain."}
+      - {q: "CUR-ren-cy", hint: "What's the currency in Russia?"}
+      - {q: "raise", hint: "They're trying to raise money."}
+      - {q: "purse", hint: "Somebody's taken my purse!"}
+    lines:
+      - emma: "Now pronounce the key words. Pause the video after each one, and say it out loud."
+        vi: "Đọc to các từ khóa. Tạm dừng sau mỗi câu và nói theo."
+      - {mai: "bargain", focus: 0, pause: 0.8}
+      - {mai: "These jeans were a bargain.", focus: 0, pause: 0.8}
+      - {mai: "currency", focus: 1, pause: 0.8}
+      - {mai: "What's the currency in Russia?", focus: 1, pause: 0.8}
+      - {mai: "raise", focus: 2, pause: 0.8}
+      - {mai: "They're trying to raise money.", focus: 2, pause: 0.8}
+      - {mai: "purse", focus: 3, pause: 0.8}
+      - {mai: "Somebody's taken my purse!", focus: 3, pause: 1.0}
+
+  - kind: qa
+    chapter: "Dùng từ mới: Tom và Mai"
+    heading: "Use the new words"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Tom và Mai"
+    items:
+      - {q: "When did you last get a bargain?", a: "Last month. I bought some basketball shoes in a sale. They were half price, so they were a real bargain!", ask: emma, by: tom}
+      - {q: "Have you ever raised money for something?", a: "Yes. My students made cakes and sold them at school. We raised money to buy books for a small school in the mountains.", ask: emma, by: mai}
+      - {q: "What's the currency in your country?", a: "It's the dong. We don't use coins now, only notes, so I don't need a purse for coins!", ask: emma, by: tom}
+    lines:
+      - {emma: "When did you last get a bargain?", focus: 0, pause: 1.5}
+      - {tom: "Last month. I bought some basketball shoes in a sale. They were half price, so they were a real bargain!", reveal: 0}
+      - {emma: "Have you ever raised money for something?", focus: 1, pause: 1.5}
+      - {mai: "Yes. My students made cakes and sold them at school. We raised money to buy books for a small school in the mountains.", reveal: 1}
+      - {emma: "What's the currency in your country?", focus: 2, pause: 1.5}
+      - {tom: "It's the dong. We don't use coins now, only notes, so I don't need a purse for coins!", say: "It's the dong. We don't yooz coins now, only notes, so I don't need a purse for coins!", reveal: 2}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "You can answer many questions without every word.", vi: "Không cần hiểu mọi từ vẫn trả lời được"}
+      - {en: "A new key word? Guess the meaning from the words around it.", vi: "Đoán nghĩa theo ngữ cảnh"}
+      - {en: "A new word in the answer? Listen carefully and guess the spelling.", vi: "Đoán chính tả theo âm nghe được"}
+      - {en: "a bargain · the currency · raise money · a purse", vi: "Món hời · đơn vị tiền tệ · gây quỹ · ví tiền"}
+    lines:
+      - {emma: "Let's review. You can answer many questions without understanding every word.", focus: 0}
+      - {emma: "When there's a new key word, listen to the words around it, and guess the meaning.", focus: 1}
+      - {emma: "When you have to write a new word, listen carefully, and guess the spelling.", focus: 2}
+      - {tom: "Four new words today: bargain, currency, raise and purse. That's good value for money!", focus: 3, vi: "Bốn từ mới trong một video — đáng đồng tiền!"}

@@ -285,6 +285,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 51:* Unit 6 · Place, đưa lên `main` từng phần (P2-86): đủ 11 video, mọi phần có trang trong Course Book.
   - *Đợt 52:* Unit 7 · Movement, đưa lên `main` từng phần (P2-87): đủ 11 video, mọi phần có trang trong Course Book.
   - *Đợt 53:* Unit 8 · Time, đưa lên `main` từng phần (P2-88): đủ 11 video, mọi phần có trang trong Course Book.
+  - *Đợt 54:* Unit 9 · Money, đưa lên `main` từng phần (P2-90): 3 / 12 video.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -634,6 +635,14 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Test: hàm soát chung `_check_ielts_unit_videos` cho Unit 7–8 (có hình với `box`, không `wait` / `echo`, khoảng lặng dưới 3 giây, từ 5 phút, Kokoro, đáp án hiện sau, `sub` ở mọi `track`, không câu bị cắt, không ký tự thiếu phông, không ⚠ cách đọc); giám khảo và học viên có `badge` Ex, 1–4; `check` bắt ký tự thiếu phông; `phonemes` bắt Mm, record; e2e — thẻ Unit 8.
   - Answer key chỉ có Listening 2A, Reading 3B và thư mẫu Exam practice — phần còn lại suy ra, ghi ở đầu kịch bản; câu 11 Listening 2A key in incident, video nói rõ event cũng đúng.
 - [ ] **P2-89** Hai lỗi nhỏ ở video cũ, phát hiện ở đợt 53. **Ô vuông** (ký tự thiếu phông, `check` báo ⚠) ở bảy video: IELTS `U01-consolidation` (cảnh 3), `U02-writing-1` (cảnh 6); English Unlimited A2 `U03-lesson-1` (cảnh 18); Oxford Word Skills Basic `U09-form-dictation` (cảnh 4), `U24-meat-fish` (cảnh 6), `U30-trains` (cảnh 9), `U79-have-have-got` (cảnh 9). **Đọc sai** (`phonemes` báo ⚠): "Mm" thành em-em ở IELTS `U04-consolidation` (hai câu), `U05-speaking-1`, `U06-exam-listening-1` và Oxford Word Skills Basic `U52-films`; "record your answers" ở IELTS `U01-speaking-1`. Chưa sửa vì người học dặn "ko sửa cái cũ"; khi nào dựng lại video đó thì sửa luôn.
+
+- [ ] **P2-90** **IELTS Target 5.0 Unit 9 · Money: 12 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 54), theo yêu cầu người học: "tiếp tục unit 9, xong tới đâu push main tới đó". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3f, 4, 8.5.
+  - Đã lên `main`: `U09-speaking-1` (9:53), `U09-speaking-2` (8:44), `U09-listening-1` (10:39), tổng 29:16, không có khoảng lặng từ 3 giây. Còn làm: Listening (2 video nữa), Reading, Writing, Consolidation, Exam practice: Listening.
+  - Phát Track 92–96 có phụ đề từng câu (`work/subs.json`: U09-L1B, L1C, L1E, L2A, L2B); Track 90, 91, 97–99 không có file: các giọng đọc lại Tapescript.
+  - Listening 2 chia hai video theo hai bài nghe (gộp lại dài hơn 16 phút).
+  - Test: `test_ielts_unit9_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–8, thêm đo khoảng lặng bằng ffmpeg và danh sách file nghe; e2e — thẻ Unit 9.
+  - Công cụ: `phonemes` không báo nhầm danh từ lives (save lives, their lives).
+  - Answer key chỉ có Listening 2B và Reading 2C — phần còn lại suy ra, ghi ở đầu kịch bản.
 
 ### Cổng G2
 
