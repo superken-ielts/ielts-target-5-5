@@ -655,7 +655,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
 
 
 def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
-    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–53): hình trong sách có khung đỏ, đáp án
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–54): hình trong sách có khung đỏ, đáp án
     hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
     không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
     from lesson_video.slides import caption_cut, scene_missing_glyphs
@@ -705,6 +705,22 @@ def test_ielts_unit8_videos_book_pictures_and_answers_after():
     for vid in ("U08-speaking-2", "U08-consolidation"):
         speakers = sc.load(REAL / "lessons" / f"{vid}.yaml").speakers
         assert [speakers[k].badge for k in ("ex", "s1", "s2", "s3", "s4")] == ["Ex", "1", "2", "3", "4"], vid
+
+
+U09_VIDEOS = ["U09-consolidation", "U09-exam-listening-1", "U09-exam-listening-2", "U09-listening-1", "U09-listening-2",
+              "U09-listening-3", "U09-reading-1", "U09-reading-2", "U09-speaking-1", "U09-speaking-2", "U09-writing-1",
+              "U09-writing-2"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit9_videos_book_pictures_and_answers_after():
+    """Người học (đợt 54): "tiếp tục unit 9, xong tới đâu push main tới đó" — Unit 9 · Money theo khuôn Unit 8. Listening 2 chia
+    hai video theo hai bài nghe (2A: Track 95, 2B: Track 96) vì gộp lại dài hơn 16 phút. Phát đủ năm file nghe có trong bộ
+    (Track 92–96); Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript — docs/agent-hoc-tap/06 mục 3f, 8.5."""
+    stems, tracks = _check_ielts_unit_videos("U09")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert set(stems) <= set(U09_VIDEOS) and len(stems) >= 3   # đưa lên từng phần, đủ 12 video thì siết lại
+    assert tracks <= {"U09-L1B", "U09-L1C", "U09-L1E", "U09-L2A", "U09-L2B"}
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
@@ -1470,7 +1486,7 @@ def test_transcribe_segments_and_words():
 def test_phoneme_review_flags_known_misreadings():
     """Soát cách đọc: chọn câu có số, tên riêng, từ đồng tự; cảnh báo lỗi đã gặp (động từ use đọc /juːs/, Ho Chi Minh,
     chữ Việt có dấu bị đánh vần từng chữ cái, chữ cái A giữa câu đọc như mạo từ — đợt 52; Mm đọc thành em-em, động từ record
-    đọc như danh từ — đợt 53)."""
+    đọc như danh từ — đợt 53). Danh từ lives (save lives, their lives) đọc /laɪvz/ là đúng, không báo (đợt 54)."""
     from lesson_video import phonemes as ph
     data = copy.deepcopy(LESSON)
     data["scenes"] = [{"kind": "title", "chapter": "Intro", "lines": [
@@ -1489,6 +1505,8 @@ def test_phoneme_review_flags_known_misreadings():
         {"b": "Mm, I think both.", "say": "Hmm, I think both."},            # đã sửa bằng `say`: không cần soát
         {"a": "People record their history."},                              # record (động từ) đọc như danh từ → ⚠ (đợt 53)
         {"b": "It was a new world record."},                                # danh từ: đúng
+        {"a": "Nurses save lives."},                                        # danh từ (số nhiều của life): đúng (đợt 54)
+        {"b": "He lives alone."},                                           # lives (động từ) đọc /laɪvz/ → ⚠
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
@@ -1497,17 +1515,20 @@ def test_phoneme_review_flags_known_misreadings():
             "We say tầng mười.": "wiː sˈeɪ tˌiːlˌɛɾɚwˌʌnˈiː.", "We love Tet.": "wiː lˈʌv tˈɛt.",
             "The A G V is fast.": "ðɪ ɐ dʒˈiː vˈiː ɪz fˈæst.", "B Eigh Eigh runs it.": "bˈiː ˈeɪ ˈeɪ ɹˈʌnz ɪt.",
             "Mm, I think both.": "ˌɛmˈɛm, aɪ θˈɪŋk bˈoʊθ.", "People record their history.": "pˈiːpəl ɹˈɛkɚd ðɛɹ hˈɪstɚɹi.",
-            "It was a new world record.": "ɪt wʌz ɐ nˈuː wˈɜːld ɹˈɛkɚd."}
+            "It was a new world record.": "ɪt wʌz ɐ nˈuː wˈɜːld ɹˈɛkɚd.", "Nurses save lives.": "nˈɜːsᵻz sˈeɪv lˈaɪvz.",
+            "He lives alone.": "hiː lˈaɪvz ɐlˈoʊn."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
                                       "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
                                       "The A G V is fast.", "B Eigh Eigh runs it.", "Mm, I think both.",
-                                      "People record their history.", "It was a new world record."]
-    assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False]
+                                      "People record their history.", "It was a new world record.", "Nurses save lives.",
+                                      "He lives alone."]
+    assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False,
+                                                False, True]
     assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
     assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
     assert "Hmm" in rows[10].warnings[0] and "re-cord" in rows[11].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 15
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 17
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):

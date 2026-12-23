@@ -50,7 +50,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   chủ đề ở file 06 mục 9. Cảnh "Đến lượt bạn" (`practice`) không dùng `wait`: người học tự tạm dừng video. Từ Unit 5 (đợt
   35), video sách IELTS cũng theo khuôn đáp án hiện sau của Giai đoạn 0 (làm trước, rồi hiện tất cả đáp án và đọc lại;
   test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; Unit 6 (đợt 51, 11 video) ở mục 3c, 8.2; Unit 7 (đợt 52) ở
-  mục 3d, 8.3; Unit 8 (đợt 53) ở mục 3e, 8.4.
+  mục 3d, 8.3; Unit 8 (đợt 53) ở mục 3e, 8.4; Unit 9 (đợt 54, 12 video) ở mục 3f, 8.5.
   `U03-speaking-1` làm lại theo khuôn này ở đợt 47 (người học: khung cụm từ bài 1B không hiện trong video): khung trong
   sách mà bài tập dùng (cụm từ, gợi ý) phải hiện trên hình — file 06 mục 3.
 - Lời luôn hiện (đợt 48, người học: "ko được ẩn transcript … kể cả audio nói cũng phải show transcript", "chỉ tạo lại video
