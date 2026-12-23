@@ -419,7 +419,7 @@ class Slides:
         n = len(self.order)
         cw = min(420, (W - 120 - 30 * (n - 1)) // max(n, 1))
         # Từ 5 người nói (đợt 51, Unit 6 IELTS: bảy giọng) thẻ hẹp hơn 240 px: thẻ dọc — hình tròn ở trên, tên và vai căn giữa
-        # bên dưới, thu chữ cho vừa thẻ — để tên không tràn sang thẻ sau ("En", "To"). Tới 4 người nói giữ nguyên bố cục cũ.
+        # bên dưới, thu chữ cho vừa thẻ — để tên không tràn sang thẻ sau ("En", "To"). Tới 4 người nói giữ bố cục cũ, tên dài thì thu chữ.
         compact = cw < 240
         for i, key in enumerate(self.order):
             sp = self.L.speakers[key]
@@ -436,8 +436,10 @@ class Slides:
                 d.text((cx, 497), lines[0], font=f, fill=sp.color, anchor="mm")
                 continue
             self._avatar(d, x + 70, 441, 44, key)
-            d.text((x + 134, 400), sp.name, font=font("bold", 30), fill=C["ink"])
-            d.text((x + 134, 440), sp.role, font=font("regular", 21), fill=sp.color)
+            f, lines = fit(d, sp.name, "bold", 30, cw - 146, 1, min_size=16)   # tên dài ("Brian Sinclair", đợt 54): thu chữ
+            d.text((x + 134, 400), lines[0], font=f, fill=C["ink"])
+            f, lines = fit(d, sp.role, "regular", 21, cw - 146, 1, min_size=14)
+            d.text((x + 134, 440), lines[0], font=f, fill=sp.color)
 
     def _rows(self, n: int, top: int = TOP, bottom: int = BOTTOM, cap: int = 74) -> int:
         return int(min(cap, (bottom - top) / max(n, 1)))

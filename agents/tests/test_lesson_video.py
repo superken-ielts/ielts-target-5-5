@@ -149,6 +149,24 @@ def test_title_slide_fits_many_speakers(tmp_path):
             assert all(im.getpixel((xx, yy)) == bg for xx in range(x + cw + 6, x + cw + 25, 2) for yy in range(370, 512, 3)), i
 
 
+def test_title_slide_shrinks_a_long_name(tmp_path):
+    """Đợt 54 (U09-exam-listening-1, bốn người nói, "Brian Sinclair"): tên và vai dài thu chữ cho vừa thẻ, không tràn qua
+    viền; tên ngắn vẽ như cũ (cỡ 30)."""
+    from lesson_video.slides import C, _hex
+    data = copy.deepcopy(LESSON)
+    for k, name, role in (("c", "Mai", "student"), ("d", "Brian Sinclair", "financial adviser")):
+        data["speakers"][k] = {"name": name, "role": role, "voice": "rms"}
+    lesson = sc.Lesson.model_validate(data)
+    tl = timeline.build(lesson, tts.Silent(), say=quiet)
+    im = Slides(lesson, mini_book(tmp_path)).render(next(f for f in tl.frames if f.speaker and f.scene == 0), 0)
+    n, bg, card = 4, _hex(C["bg"]), _hex(C["card"])
+    cw = min(420, (W - 120 - 30 * (n - 1)) // n)
+    x = 60 + 3 * (cw + 30)
+    assert cw >= 240 and any(im.getpixel((xx, yy)) != card for xx in range(x + 134, x + cw - 8) for yy in range(400, 436))
+    assert all(im.getpixel((xx, yy)) == card for xx in range(x + cw - 10, x + cw - 3) for yy in range(385, 500))   # mép trong thẻ
+    assert all(im.getpixel((xx, yy)) == bg for xx in range(x + cw + 4, W - 4, 2) for yy in range(370, 512, 3))     # ngoài thẻ
+
+
 def test_speaker_badge_is_the_avatar_letter(tmp_path):
     """Đợt 52 (U07-speaking-2, năm người nói A–E đọc lại Tapescript): `badge` là chữ trong hình tròn của người nói —
     "Speaker A" có badge A vẽ như người tên Anna, không phải chữ S như mọi "Speaker …"; badge tối đa hai ký tự."""
@@ -719,8 +737,10 @@ def test_ielts_unit9_videos_book_pictures_and_answers_after():
     (Track 92–96); Track 90, 91, 97–99 không có file nên các giọng đọc lại Tapescript — docs/agent-hoc-tap/06 mục 3f, 8.5."""
     stems, tracks = _check_ielts_unit_videos("U09")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U09_VIDEOS) and len(stems) >= 11   # đưa lên từng phần, đủ 12 video thì siết lại
-    assert tracks <= {"U09-L1B", "U09-L1C", "U09-L1E", "U09-L2A", "U09-L2B"}
+    assert stems == U09_VIDEOS
+    assert tracks == {"U09-L1B", "U09-L1C", "U09-L1E", "U09-L2A", "U09-L2B"}
+    speakers = sc.load(REAL / "lessons" / "U09-consolidation.yaml").speakers
+    assert [speakers[k].badge for k in ("m1", "w1", "m2", "w2", "m3")] == ["M1", "W1", "M2", "W2", "M3"]
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
