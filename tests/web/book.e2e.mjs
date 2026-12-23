@@ -255,10 +255,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 8 có video Speaking, Listening, Reading và Writing (đợt 53: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút Listening 2 mở phiên Listening, nút Reading 3 mở phiên Reading", async () => {
+  await step("Unit 8 có 11 video đủ sáu phần (đợt 53: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút Listening 2 mở phiên Listening, nút Reading 3 mở phiên Reading, nút Exam practice: Writing 1 mở phiên Consolidation & Exam practice", async () => {
     const u8 = page.locator("#p-book .bk-unit", { hasText: "Unit 8 · Time" });
-    assert.equal(await u8.locator(".bk-vids button").count(), 8);
-    assert.deepEqual(await u8.locator(".bk-vgroup-t").allTextContents(), ["Speaking & Vocabulary", "Listening", "Reading", "Writing"]);
+    assert.equal(await u8.locator(".bk-vids button").count(), 11);
+    assert.deepEqual(await u8.locator(".bk-vgroup-t").allTextContents(),
+      ["Speaking & Vocabulary", "Listening", "Reading", "Writing", "Consolidation", "Exam practice"]);
     const labels = await u8.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 8 từ 5 phút: " + labels);
     await u8.locator(".bk-vids button", { hasText: "Listening 2: practise" }).click();
@@ -273,6 +274,13 @@ try{
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 8 · Reading/);
     const srcs2 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
     assert.deepEqual(srcs2, ["U08-reading-1.mp4", "U08-reading-2.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u8.locator(".bk-vids button", { hasText: "Exam practice: Writing 1" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 8 · Consolidation & Exam practice/);
+    const srcs3 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs3, ["U08-consolidation.mp4", "U08-exam-writing-1.mp4", "U08-exam-writing-2.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
