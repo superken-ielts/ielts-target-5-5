@@ -229,8 +229,8 @@ video. File 06 mục 3f, 8.5.
 
 **Đợt 55 (23/12/2026):** IELTS Target 5.0 **Unit 10 · Feelings** (người học: "tiếp tục"): 13 video, đưa lên `main` từng
 phần, theo khuôn Unit 9: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 106–110), không có
-khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (8:21; 8:30; 6:31). Còn làm: Listening, Reading, Writing,
-Consolidation, Exam practice: Reading. File 06 mục 3g, 8.6.
+khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (8:21; 8:30; 6:31), Listening (11:47; 10:28; 12:59). Còn làm:
+Reading, Writing, Consolidation, Exam practice: Reading. File 06 mục 3g, 8.6.
 
 ## Tóm tắt trong năm dòng
 

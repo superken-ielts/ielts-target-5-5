@@ -350,23 +350,24 @@ Unit 4–9 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 55:
 
-### U10 · Feelings — 1/7 phần có video, 3 video, 23:21
+### U10 · Feelings — 2/7 phần có video, 6 video, 58:35
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-1` — Speaking 1, Vocabulary 1: situations and feelings | 8:21 | 15 |
 | Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-2` — Speaking 2, Vocabulary 2: how you feel, extreme adjectives | 8:30 | 15 |
 | Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-3` — Speaking part 2: something exciting, a surprise | 6:31 | 12 |
-| Listening | Listening tr. 124–125 | **chưa có video** | — | — |
+| Listening | Listening tr. 124–125 | `U10-listening-1` — Listening 1: preparing to listen | 11:47 | 10 |
+| Listening | Listening tr. 124–125 | `U10-listening-2` — Listening 2: classifying | 10:28 | 12 |
+| Listening | Listening tr. 124–125 | `U10-listening-3` — Listening 3: practise classifying | 12:59 | 15 |
 | Reading | sách tr. 126–128 | **chưa có video** | — | — |
 | Writing | sách tr. 129–130 | **chưa có video** | — | — |
 | Consolidation | sách tr. 131 | **chưa có video** | — | — |
 | Exam practice | sách tr. 132–133 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 55):** đã có 3 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading. Track
-106–110 có file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại
-Tapescript.
+**Đang làm (đợt 55):** đã có 6 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Reading. Track 106–110 có
+file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -495,6 +496,9 @@ Tapescript.
 | 55 | `U10-speaking-1` Speaking 1, Vocabulary 1, Grammar check, Pronunciation check | Hai câu hỏi về cảm xúc (Mai và Tom trả lời), 16 tính từ chỉ cảm xúc, mười một tranh vẽ người (họ cảm thấy thế nào, vì sao), **Track 101 đọc lại** với nhãn tên cảm xúc trên từng tranh, trọng âm và đuôi -ed, Grammar check (be / get / make + tính từ, bored hay boring), năm lỗi hay gặp, Pronunciation check âm mũi trong frightened, certainly, important (**Track 102 đọc lại**), nói theo | figure, qa, blanks, bullets, errors, practice | Suy ra theo Tapescript |
 | 55 | `U10-speaking-2` Speaking 2, Vocabulary 2 | Sáu câu hỏi về cảm xúc, **Track 103 đọc lại** (giám khảo và hai sinh viên), ghi chú, Tom và Mai trả lời, bốn câu hỏi thêm, sáu cặp tính từ thường – tính từ mạnh (good – fantastic, angry – furious …), **Track 104 đọc lại** và ba câu điền từ, khung Watch out, very hay absolutely, năm câu nói theo | figure, blanks, qa, compare, errors, practice, bullets | Suy ra theo Tapescript |
 | 55 | `U10-speaking-3` Speaking 2D–E, Exam tip | Exam tip Phần 2, hai thẻ đề (một việc thú vị, một điều bất ngờ), ghi chú và bài nói mẫu của Tom (trận chung kết bóng rổ, 142 từ) và Mai (học sinh cũ tới thăm, 146 từ), từ ngữ kể chuyện (quá khứ đơn, suddenly, at first …), câu hỏi nối của giám khảo, đổi thẻ với bạn (2E), đến lượt bạn | figure, bullets, letter, qa, practice | Suy ra; bài nói mẫu |
+| 55 | `U10-listening-1` Listening 1 | Bốn câu hỏi về phobia, **phát Track 106 có phụ đề** (khung đỏ ở câu hỏi đang được trả lời), nghe lại câu có đáp án, năm ảnh (máy bay, thang máy, diễn giả, nhện, đám đông), **phát trọn Track 107 có phụ đề** và xếp thứ tự năm nỗi sợ, đọc tên năm nỗi sợ, nói về nỗi sợ của mình | figure, blanks, practice, bullets + `track` | Suy ra theo Tapescript |
+| 55 | `U10-listening-2` Listening 2, Question-type tip | Dạng bài classify: bốn chữ cái P, H, T, C, sáu từ cần biết, **nghe lại Track 107** theo từng nỗi sợ, đáp án kèm nghe lại câu có ý đó, năm nhận xét T / F về bài vừa làm, Question-type tip, bốn bước làm bài, đố vui năm người – năm nỗi sợ, tả một nỗi sợ | figure, bullets, blanks, practice + `track` | Suy ra theo Tapescript |
+| 55 | `U10-listening-3` Listening 3, Key vocabulary | Năm ảnh, sáu từ cần biết, **phát Track 109 có phụ đề** (ba đoạn), nối ảnh, Question-type tip, đọc sáu câu và đoán cách nói khác, nghe lại Track 109 (lời dẫn Track 110), đáp án theo Answer key kèm nghe lại từng câu, tự soát bài 3D, Key vocabulary bốn câu, Tom và Mai nói về nỗi sợ hồi nhỏ | figure, bullets, blanks, qa, practice + `track` | Answer key Listening 3B; còn lại suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -649,6 +653,7 @@ dùng cho bài nói mẫu trong thi thử.
 | p-o-s-s-i-b-l-e, a-p-o-l-o-g-i-z-e (đánh vần) | `P, O, S, S, I, B, L, E`, `Eigh, P, O, L, O, G, I, Z, E` | Chữ in hoa cách nhau bằng dấu phẩy; chữ A viết `Eigh` (đợt 53) |
 | bureau de change, Topshop, £2,000, B-A-R-G-A-I-N (đánh vần) | `byoo-roh duh shonj` hoặc `byoo-roh duh shonzh`, để nguyên, `two thousand pounds`, `B, Eigh, R, G, Eigh, I, N` | Từ mượn tiếng Pháp; số tiền viết bằng chữ (đợt 54) |
 | Mehmet | `Memmet` | Để nguyên thì đọc /ˈmeɪmɪt/ (đợt 54) |
+| H, T, F (chữ cái phải viết: "Write H", "The order was H, P, C, P, T", "T or F") | `aitch`, `tee`, `eff` | Chữ cái đứng một mình (đợt 55) |
 
 Những lỗi đã gặp và cách tránh:
 
@@ -997,7 +1002,7 @@ Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10, uni
 | Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U10-speaking-vocab`) | 122–123 | `U10-speaking-1` (Speaking 1, Vocabulary 1, Grammar check, Pronunciation check), `U10-speaking-2` (Speaking 2A–C, Vocabulary 2, Watch out), `U10-speaking-3` (Phần 2: Speaking 2D–E, Exam tip) | Track 101–104 không có file → đọc lại; suy ra | đã lên `main` |
-| Listening (`U10-listening`) | 124–125 | `U10-listening-1` (Listening 1, Track 106–107), `U10-listening-2` (Listening 2, Track 107 nghe lại), `U10-listening-3` (Listening 3, Track 109–110, Key vocabulary) | Answer key Listening 3B; còn lại theo Tapescript | đang làm |
+| Listening (`U10-listening`) | 124–125 | `U10-listening-1` (Listening 1, Track 106–107), `U10-listening-2` (Listening 2, Track 107 nghe lại), `U10-listening-3` (Listening 3, Track 109–110, Key vocabulary) | Answer key Listening 3B; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đang làm |
 | Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đang làm |
 | Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đang làm |
@@ -1007,6 +1012,13 @@ Cách đã làm ở đợt 55:
 - **Mười một tranh nhỏ (tr. 122)**: bản nháp đầu đặt dải tranh cạnh đáp án thì tranh quá bé → một cảnh `blanks` hiện đủ 11
   đáp án, rồi cảnh `figure` cả chiều rộng, mỗi tranh có `label` tên cảm xúc lúc Tom và Mai đọc Track 101. Nhãn che số thứ
   tự của tranh nên ghi luôn số trong nhãn ("3 · disappointed").
+- **Bài nghe có file**: U10-L1B (Track 106), L1D (Track 107), L2A và L3B (Track 108, 110 — chỉ có lời dẫn, sách ghi "Play
+  track … again" nên video phát lại Track 107, 109), L3A (Track 109); phụ đề soát với Tapescript (tr. 300–302) vào
+  `work/subs.json`. Lời dẫn và nội dung cách nhau 2,8–3,4 giây lặng nên tách dòng `track`.
+- **Track 107 dài gần 5 phút, nghe hai lần**: lần đầu phát trọn chương trình (Listening 1D), lần hai (Listening 2A) phát
+  theo từng nỗi sợ và bỏ câu xã giao của người dẫn; khung đỏ chỉ ở câu hỏi đang nghe, không để lộ đáp án.
+- **Đáp án có hai cách hiểu, video nói rõ**: Listening 3B câu 2 key cho A (đoạn 1: tránh lên đỉnh tòa nhà cao), nhưng đoạn
+  3 cũng có "stay away from museums" (bảo tàng là nơi công cộng) — Emma giải thích vì sao viết C cũng hiểu được.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1165,11 +1177,12 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Tom: hay giấu cảm xúc nhưng chị gái luôn nhận ra; hôm sau có bài kiểm tra (`U10-speaking-1`); háo hức nhất dịp Tết về Đà
   Lạt; chán khi phải xếp hàng dài; cuối tuần trước hụt vé phim mới; lo thi cử và tiền cuối tháng (`U10-speaking-2`); tháng
   trước đội bóng rổ thắng trận chung kết giải các trường đại học (lần đầu dự giải, ghi điểm lúc còn mười giây, khoảng 300
-  người xem) (`U10-speaking-3`).
+  người xem) (`U10-speaking-3`); không sợ độ cao; bạn thân (Khoa) thì tránh nhà cao tầng (`U10-listening-3`).
 - Mai: khóc khi xem phim buồn và hay cười; thứ bảy không có lớp (`U10-speaking-1`); vui khi học sinh nói tiếng Anh ngoài
   giờ học, tự hào khi các em thi đỗ, giận khi có người vứt rác xuống sông; tháng trước bay ra Hà Nội, hồi hộp lúc cất cánh
   (`U10-speaking-2`); hai tuần trước một học sinh của lớp đầu tiên (năm năm trước) mang hoa tới thăm, nay học đại học và
-  muốn làm giáo viên tiếng Anh (`U10-speaking-3`).
+  muốn làm giáo viên tiếng Anh (`U10-speaking-3`); hồi nhỏ rất sợ sấm, trốn dưới gầm giường; giờ khá thích nghe tiếng bão
+  (`U10-listening-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
