@@ -378,7 +378,7 @@ Unit 4–10 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 56:
 
-### U11 · Health — 4/7 phần có video, 9 video, 1:11:08
+### U11 · Health — 5/7 phần có video, 11 video, 1:26:38
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -391,12 +391,13 @@ Bảng in bằng lệnh `coverage` sau đợt 56:
 | Reading | sách tr. 142–144 | `U11-reading-2` — Reading 3: sentence completion, FEELGOOD | 8:29 | 20 |
 | Writing | sách tr. 145–146 | `U11-writing-1` — Writing 1: preparing to write about smoking | 6:28 | 14 |
 | Writing | sách tr. 145–146 | `U11-writing-2` — Writing 2: nouns that help link a text | 6:48 | 14 |
-| Consolidation | sách tr. 147 | **chưa có video** | — | — |
+| Consolidation | sách tr. 147 | `U11-consolidation-1` — Consolidation: tell a story in Speaking Part 2 | 8:49 | 16 |
+| Consolidation | sách tr. 147 | `U11-consolidation-2` — Consolidation: vocabulary and errors | 6:42 | 14 |
 | Exam practice | sách tr. 148–149 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 56):** đã có 9 video. Còn làm: Consolidation, Exam practice: Writing. Track 121, 122 có file nên phát
-thẳng, có phụ đề từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 56):** đã có 11 video. Còn làm: Exam practice: Writing. Track 121, 122 có file nên phát thẳng, có phụ đề
+từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -544,6 +545,8 @@ thẳng, có phụ đề từng câu; Track 120, 123, 124 không có file nên c
 | 56 | `U11-reading-2` Reading 3, Exam tip, Key vocabulary | Quảng cáo FEELGOOD (trang in nghiêng, xoay thẳng bằng `rotate`): đọc lướt cả tờ, bốn câu hỏi 3A, đọc lướt hai nửa rồi kể lại điều nhớ được, đọc kỹ ba phần, nối tám đầu câu với mười đuôi câu, bài đọc và đuôi câu cùng ý khác từ, tự đánh giá, mẹo gạch bớt đuôi câu, bốn từ của Key vocabulary | figure, blanks, qa, pairs, compare, practice | Answer key Reading 3C; còn lại suy ra |
 | 56 | `U11-writing-1` Writing 1 | Bốn câu hỏi về hút thuốc xưa và nay, hai ảnh (trên tàu, quán cà phê), sáu từ cho chủ đề, đọc đề 250 từ và gạch từ khóa, ba câu hỏi 1C, nêu ý kiến mạnh hay trình bày hai phía, ý ủng hộ và phản đối, nói dàn ý thành lời | figure, qa, vocab, compare, practice | Câu hỏi mở: gợi ý |
 | 56 | `U11-writing-2` Writing 2, Exam tip | Bài luận mẫu về cấm hút thuốc (một giọng khác đọc, khung đỏ từng câu), mục đích từng đoạn, năm danh từ tô vàng idea, problem, decision, activity, habit thay cho điều gì, Exam tip, sáu cặp danh từ (incident / event, issue / situation, matter / case), bốn câu tự nối ý | figure, blanks, compare | Suy ra từ bài luận |
+| 56 | `U11-consolidation-1` Consolidation: Speaking A–E, Exam tip | Thẻ đề Phần 2 "a time that you hurt yourself" (in nghiêng, xoay thẳng), mỗi ý trên thẻ cần thì nào, **Track 123 đọc lại** và bốn câu hỏi, bạn ấy nói tốt chưa, **Track 124 đọc lại**: lần hai hay hơn ở đâu, Exam tip, năm cụm mở ý, bài nói mẫu của Tom (gãy cổ tay) và Mai (bỏng tay), đến lượt bạn | figure, bullets, blanks, compare, letter, practice | Theo Tapescript; câu hỏi mở: gợi ý |
+| 56 | `U11-consolidation-2` Consolidation: Vocabulary A–C, Errors | Bốn giới từ (in shape, plenty of, allergic to, suffer from), sáu từ kiểm tra chính tả (hai từ sách in đã đúng sẵn), năm từ tạo từ weigh, fit, allergy, treat, act, năm từ cùng họ, sáu câu sai và lý do, nhìn câu sai nói câu đúng, bốn câu hỏi nói | figure, blanks, pairs, qa, practice | Suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -574,7 +577,8 @@ Track 111–113 (`U10-consolidation`) dùng lại giám khảo `bm_george` và h
 114.
 
 Unit 11 (đợt 56): Mai có trong mọi video; Track 120 (`U11-speaking-2`) do giọng Anh – Anh `bm_george` đọc, tên trên thẻ là
-Recording (`badge: R`); bài luận mẫu (`U11-writing-2`) do giọng Student `am_puck` đọc (`badge: S`).
+Recording (`badge: R`); bài luận mẫu (`U11-writing-2`) do giọng Student `am_puck` đọc (`badge: S`); Track 123, 124
+(`U11-consolidation-1`) có giám khảo `bm_george` và sinh viên `am_puck`, hình tròn ghi Ex, S (`badge`).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -1119,7 +1123,7 @@ Người học: "Làm Unit 11". 13 video theo khuôn Unit 10 (mục 8.6), đưa 
 | Listening (`U11-listening`) | 140–141 | `U11-listening-1` (Listening 1, Track 121, Question-type tip), `U11-listening-2` (Listening 2, Track 122, Key vocabulary) | Answer key Listening 2A; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U11-reading`) | 142–144 | `U11-reading-1` (Reading 1–2: Fitness club), `U11-reading-2` (Reading 3: FEELGOOD, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
 | Writing (`U11-writing`) | 145–146 | `U11-writing-1` (Writing 1), `U11-writing-2` (Writing 2, Exam tip) | Suy ra | đã lên `main` |
-| Consolidation (`U11-consolidation`) | 147 | `U11-consolidation-1` (Speaking, Track 123–124 đọc lại), `U11-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đang làm |
+| Consolidation (`U11-consolidation`) | 147 | `U11-consolidation-1` (Speaking, Track 123–124 đọc lại), `U11-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đã lên `main` |
 | Exam practice (`U11-exam-practice`) | 148–149 | `U11-exam-writing-1` (A–D: đề, ý, dàn ý), `U11-exam-writing-2` (E–F: mở bài, viết bài, bài mẫu) | Answer key Writing F (tr. 271); còn lại suy ra | đang làm |
 
 Cách đã làm ở đợt 56:
@@ -1145,6 +1149,13 @@ Cách đã làm ở đợt 56:
 - **Câu nói trong cảnh `letter` mà không phải chữ trong thư nay có phụ đề**: xem trước `U11-consolidation-1` mới thấy Emma
   dẫn "Now listen to Tom's talk …" mà trên hình chỉ có bài nói, góc trang còn ghi "Emma · đang nói" — sửa công cụ trước
   khi dựng các video có cảnh này (mục 7).
+- **Track 123–124 không có file**: giám khảo và một sinh viên đọc lại đúng Tapescript, kể cả "um", "err", trong lúc câu
+  hỏi vẫn trên hình; hai lần nói đặt cạnh nhau ở cảnh `compare` để thấy các cụm mở ý.
+- **Vocabulary B in sẵn hai từ đúng** (headache, attitude) dù đề bảo sửa cả sáu — Tom phát hiện, Emma xác nhận chỉ bốn từ
+  sai.
+- **Luyện "nhìn câu sai, nói câu đúng"**: một dòng vừa đọc đáp án câu 1 vừa gọi "Number two" thì khung đỏ nhảy sang câu 2
+  khi đáp án câu 1 còn đang đọc → tách hai dòng: đáp án giữ khung ở câu đang nói, Emma gọi số thì khung mới sang câu sau
+  (kèm `pause` cho người học nói).
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1326,12 +1337,15 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   trong vườn của ông, bị điện giật nhẹ vì cái quạt cũ; gãy cổ tay năm 12 tuổi khi phóng xe đạp xuống dốc, kêu cứu rồi bố
   đưa đi bệnh viện (`U11-speaking-3`); gần nhà có phòng tập nhưng chơi bóng rổ với bạn ở công viên vì miễn phí; tối nào
   các cô trong phố cũng tập nhảy (`U11-reading-1`); huấn luyện viên bóng rổ rất biết động viên (`U11-reading-2`); quán cà
-  phê nơi làm thêm cấm hút thuốc trong nhà mà tối nào cũng kín bàn (`U11-writing-1`).
+  phê nơi làm thêm cấm hút thuốc trong nhà mà tối nào cũng kín bàn (`U11-writing-1`); hôm gãy cổ tay đi cùng một người
+  bạn, một con chó chạy ngang đường; giờ xuống dốc luôn đi chậm (`U11-consolidation-1`); muốn thử yoga cho đỡ đau lưng
+  (`U11-consolidation-2`).
 - Mai: thích một miếng bánh nhỏ với cà phê sau ngày dài; có người chú hút thuốc nhưng muốn bỏ (`U11-speaking-1`); dị ứng
   nhẹ với mèo (đau mắt khi cho mèo của chị ăn); mẹ bị huyết áp cao, tối nào cũng đi bộ và ăn bớt muối; đau đầu khi chấm
   quá nhiều bài (`U11-speaking-2`); khâu bốn mũi ở đầu gối năm 8 tuổi; tuần trước bỏng tay vì chảo nóng khi vừa nấu ăn vừa
   nói chuyện điện thoại (`U11-speaking-3`); từng đi lớp yoga một tháng rồi bỏ, giờ thích đạp xe (`U11-reading-1`); chú
-  luôn ra ngoài hút thuốc (`U11-writing-1`).
+  luôn ra ngoài hút thuốc (`U11-writing-1`); lúc bỏng tay đang nghe chị kể chuyện vui qua điện thoại
+  (`U11-consolidation-1`).
 - Emma: dị ứng phấn hoa (hay fever) mỗi mùa xuân ở Anh, ở Việt Nam thì không; hay đau họng vì nói cả ngày
   (`U11-speaking-2`); bố mẹ có một con chó già "chỉ cắn giày" (`U11-speaking-3`).
 
