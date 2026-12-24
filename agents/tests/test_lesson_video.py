@@ -696,6 +696,7 @@ def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
         _check_answers_after(lesson)
         for s in lesson.scenes:
             assert not scene_missing_glyphs(s), (lesson.id, s.heading, scene_missing_glyphs(s))
+            assert not s.unopened_answers(), (lesson.id, s.heading, s.unopened_answers())
             for ln in s.lines:
                 assert not ln.track or ln.sub, (lesson.id, ln.track)
                 for t in [ln.text] if ln.speaker else [t for _, t in ln.sub]:
@@ -755,7 +756,7 @@ def test_ielts_unit10_videos_book_pictures_and_answers_after():
     practice của unit này là phần Đọc — docs/agent-hoc-tap/06 mục 3g, 8.6."""
     stems, tracks = _check_ielts_unit_videos("U10")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 8   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 9   # đưa lên từng phần, đủ 13 video thì siết lại
     assert tracks <= {"U10-L1B", "U10-L1D", "U10-L2A", "U10-L3A", "U10-L3B"}
     speakers = sc.load(REAL / "lessons" / "U10-speaking-2.yaml").speakers
     assert [speakers[k].badge for k in ("ex", "s1", "s2")] == ["Ex", "1", "2"]
@@ -769,6 +770,24 @@ def test_check_warns_about_glyphs_missing_from_the_slide_font():
     scene = sc.Scene(kind="bullets", heading="Summary", items=[{"en": "of temples ✓", "vi": "hai từ", "say": "✗"}],
                      lines=[{"speaker": "emma", "text": "Two words."}])
     assert scene_missing_glyphs(scene) == "✓"
+
+
+def test_check_warns_about_answers_that_never_open(tmp_path, monkeypatch, capsys):
+    """Đợt 55: cảnh qa quên `reveal` thì slide vẫn ghi "Think: how would you answer?" lúc người nói đang trả lời — `check` báo ⚠."""
+    from lesson_video import cli
+    d = json.loads(json.dumps(LESSON))
+    d["scenes"] = [{"kind": "qa", "items": [{"q": "How are you?", "a": "I'm fine."}, {"q": "And today?", "a": "Great!"}],
+                    "lines": [{"a": "How are you?", "focus": 0}, {"b": "I'm fine.", "reveal": 0},
+                              {"a": "And today?", "focus": 1}, {"b": "Great!"}]}]
+    assert sc.Lesson.model_validate(d).scenes[0].unopened_answers() == [2]
+    (tmp_path / "x.yaml").write_text(json.dumps(d), encoding="utf-8")
+    monkeypatch.setattr(sc, "check", lambda *a: [])
+    monkeypatch.setattr(sc, "book_dir", lambda p: tmp_path)
+    cli._check([str(tmp_path / "x.yaml")])
+    assert "cảnh 0: câu trả lời 2 chưa mở" in capsys.readouterr().out
+    d["scenes"][0]["lines"][3]["reveal"] = 1
+    assert sc.Lesson.model_validate(d).scenes[0].unopened_answers() == []
+    assert sc.Scene(kind="bullets", items=[{"en": "x"}], lines=[{"speaker": "a", "text": "Hi."}]).unopened_answers() == []
 
 
 @pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
