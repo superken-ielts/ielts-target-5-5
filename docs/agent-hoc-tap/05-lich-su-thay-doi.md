@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 55 — 23–24/12/2026: IELTS Target 5.0 Unit 10 · Feelings — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing. Còn làm: Writing (1 video nữa), Consolidation, Exam practice: Reading.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing. Còn làm: Consolidation, Exam practice: Reading.
 Checklist P2-91 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3g, 4, 8.6.
 
 ### Yêu cầu
@@ -36,8 +36,10 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
   bảy ý ở đoạn nào, đọc bài "Life Can Be Stressful", Exam tip, nói về stress của mình.
 - **`U10-reading-2`** (tr. 127–128, 8:58): sáu câu chủ đề, đoán rồi tìm câu 1–6 trong bài "Happy People Do More Work!",
   tóm tắt câu 7–14 theo Answer key kèm lý do, bốn động từ của Key vocabulary.
-- **`U10-writing-1`** (tr. 129, 8:19): từ tả tính hòa đồng, điều làm mình khó chịu, chuyện ở chung phòng, phân tích đề thư
+- **`U10-writing-1`** (tr. 129, 8:20): từ tả tính hòa đồng, điều làm mình khó chịu, chuyện ở chung phòng, phân tích đề thư
   về người bạn cùng phòng, thư trang trọng và thân mật, dàn ý.
+- **`U10-writing-2`** (tr. 130, 8:35): lá thư mẫu gửi người quản lý, ba câu của mình, bảy từ nối và công dụng, Exam tip,
+  bốn lỗi hay gặp.
 - **Phụ đề audio**: chép lời U10-L1B, L1D, L2A, L3A, L3B bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
   `work/subs.json`, ghi `sub` bằng `subs --write`.
 - **Bài đọc**: "Life Can Be Stressful" và "Happy People Do More Work!" đọc trọn, khung đỏ theo từng câu; đáp án Reading 3C
@@ -48,13 +50,16 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
   ba kịch bản lúc đó chưa đưa lên (`U10-writing-1`, `U10-consolidation`, `U10-exam-reading-2`), dòng trả lời thiếu
   `reveal` nên slide vẫn ghi "Think: how would you answer?" trong lúc Tom và Mai trả lời. Đã thêm `reveal`, tên người hỏi
   / đáp (`ask` / `by`) và dựng lại; `check` nay báo ⚠ câu trả lời chưa mở, test chặn ở các unit mới.
+- **Bảo "tạm dừng video" thì hình có đủ bài**: `U10-writing-1` (ba câu hỏi, năm câu cần viết), `U10-speaking-2` (bốn câu
+  hỏi thêm) dựng lại; `U10-writing-2` (bảy chỗ trống và bảy từ nối), `U10-exam-reading-1` (câu với tranh; câu 1–6),
+  `U10-exam-reading-2` (câu 7–12) sửa trước khi đưa lên. Luật ghi ở file 06 mục 7.
 - Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
 
 ### File
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3`, `U10-listening-1`, `U10-listening-2`, `U10-listening-3`, `U10-reading-1`, `U10-reading-2`, `U10-writing-1` (`.yaml`, `.mp4`), `lessons.json` | 9 video Unit 10 |
+| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3`, `U10-listening-1`, `U10-listening-2`, `U10-listening-3`, `U10-reading-1`, `U10-reading-2`, `U10-writing-1`, `U10-writing-2` (`.yaml`, `.mp4`), `lessons.json` | 10 video Unit 10 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U10-L1B…L3B.json`, `.txt` | Phụ đề Track 106–110 |
 | `agents/lesson_video/phonemes.py` | Luật close bỏ qua tính từ (a close friend, close to) |
 | `agents/lesson_video/script.py`, `cli.py`, `agents/README.md` | `check` báo ⚠ câu trả lời của cảnh `qa` chưa có dòng nào `reveal` |
@@ -72,8 +77,8 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 179 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 9 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (9 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 10 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (10 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 54 — 23/12/2026: IELTS Target 5.0 Unit 9 · Money — video bài giảng
 
