@@ -62,6 +62,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - Khung lời dưới video chỉ có 3 dòng (2 nếu có `vi`): câu dài hơn bị cắt "…" — `check` báo ⚠ "dài quá khung lời" (đợt 51),
   tách câu trước khi dựng; test chặn từ Unit 6 — file 06 mục 7. `check` cũng báo ⚠ ký tự phông của slide không có (✓ ✗ ▶ hiện
   thành ô vuông, đợt 53): viết bằng chữ; và câu trả lời của cảnh `qa` chưa mở (đợt 55): thêm `reveal` ở dòng trả lời.
+  Câu bảo "Pause the video and …" phải đứng ở cảnh hiện đủ bài cần làm (câu hỏi, câu điền, từ để chọn; đợt 55) — file 06 mục 7.
 - Từ Unit 4 (đợt 31), video sách IELTS Target 5.0 và Giai đoạn 0 có hình trong sách ở mọi video, như Oxford Word Skills
   Basic: cảnh `figure` / `image` kèm `box` (khung đỏ), trang nhiều chữ cắt thành dải — file 06 mục 8, file 09 mục 5.3a.
 - Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp

@@ -350,25 +350,26 @@ Unit 4–9 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 55:
 
-### U10 · Feelings — 4/7 phần có video, 9 video, 1:26:25
+### U10 · Feelings — 4/7 phần có video, 10 video, 1:35:02
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-1` — Speaking 1, Vocabulary 1: situations and feelings | 8:21 | 15 |
-| Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-2` — Speaking 2, Vocabulary 2: how you feel, extreme adjectives | 8:30 | 15 |
+| Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-2` — Speaking 2, Vocabulary 2: how you feel, extreme adjectives | 8:30 | 16 |
 | Speaking & Vocabulary | sách tr. 122–123 | `U10-speaking-3` — Speaking part 2: something exciting, a surprise | 6:31 | 12 |
 | Listening | Listening tr. 124–125 | `U10-listening-1` — Listening 1: preparing to listen | 11:47 | 10 |
 | Listening | Listening tr. 124–125 | `U10-listening-2` — Listening 2: classifying | 10:28 | 12 |
 | Listening | Listening tr. 124–125 | `U10-listening-3` — Listening 3: practise classifying | 13:00 | 15 |
 | Reading | sách tr. 126–128 | `U10-reading-1` — Reading 1–2: topic sentences, Life Can Be Stressful | 10:32 | 17 |
 | Reading | sách tr. 126–128 | `U10-reading-2` — Reading 3: practise predicting, Happy People Do More Work! | 8:58 | 17 |
-| Writing | sách tr. 129–130 | `U10-writing-1` — Writing 1: preparing to write, a difficult roommate | 8:19 | 17 |
+| Writing | sách tr. 129–130 | `U10-writing-1` — Writing 1: preparing to write, a difficult roommate | 8:20 | 18 |
+| Writing | sách tr. 129–130 | `U10-writing-2` — Writing 2: the letter, linking words | 8:35 | 19 |
 | Consolidation | sách tr. 131 | **chưa có video** | — | — |
 | Exam practice | sách tr. 132–133 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 55):** đã có 9 video. Còn làm: Writing (1 video nữa), Consolidation, Exam practice: Reading. Track 106–110
-có file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 55):** đã có 10 video. Còn làm: Consolidation, Exam practice: Reading. Track 106–110 có file nên phát
+thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -503,6 +504,7 @@ có file nên phát thẳng, có phụ đề từng câu; Track 101–104 và 11
 | 55 | `U10-reading-1` Reading 1–2, Exam tip | Ba định nghĩa về stress, nguyên nhân gây stress (Tom và Mai), câu chủ đề là gì, bảy câu chủ đề, ba câu hỏi đoán nội dung, bố cục bài đọc, bảy ý thuộc đoạn nào, sáu từ cần biết, đọc bài "Life Can Be Stressful" với khung đỏ ở câu đang đọc, đáp án kèm vị trí trong bài, Exam tip, nói về stress của mình | figure, qa, blanks, bullets, practice | Suy ra từ bài đọc |
 | 55 | `U10-reading-2` Reading 3, Key vocabulary | Sáu câu chủ đề A–F, bố cục bài đọc, đoán câu 1–6 ở đoạn nào, đọc bài "Happy People Do More Work!", đáp án 1–6, đọc và đoán loại từ của tóm tắt 7–14, đáp án kèm lý do không chọn friends / decide, bài D–E, bốn động từ (appreciate, trust, respect, deal with), điều làm Tom và Mai vui khi đi làm | figure, bullets, blanks, qa, practice | Answer key Reading 3C; Key vocabulary suy ra |
 | 55 | `U10-writing-1` Writing 1, Writing 2A–B | Ba câu hỏi về sống cùng người khác, bốn từ tô vàng, năm câu về điều làm mình khó chịu (annoys me – annoying – annoyed), Tom và Mai viết câu mẫu rồi so ý kiến, chuyện ở chung phòng, phân tích đề thư (ai viết, viết cho ai, ba ý phải có), bốn câu hỏi chuẩn bị ý, thư trang trọng và thân mật, lập dàn ý | figure, bullets, qa, blanks, compare, practice | Câu hỏi mở: câu mẫu; 2B câu 4 suy ra |
+| 55 | `U10-writing-2` Writing 2C–E, Exam tip | Đọc lá thư mẫu gửi người quản lý (hai dải, khung đỏ theo độ nghiêng của chữ in), sáu cụm từ hay, viết ba câu, bảy từ nối vào bảy chỗ trống, nghe lại cả lá thư đã điền, mỗi từ nối dùng để làm gì, Exam tip, bốn lỗi hay gặp, tự viết thư theo đề | figure, bullets, practice, pairs, blanks, letter, errors | Suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -735,6 +737,11 @@ Những lỗi đã gặp và cách tránh:
 - **Câu trả lời mẫu không hiện (đợt 55)**: cảnh `qa` chỉ hiện câu trả lời sau dòng có `reveal`; quên thì slide vẫn ghi
   "Think: how would you answer?" trong lúc người nói đang trả lời. Mỗi dòng trả lời có `reveal: <số mục>`, mỗi mục có
   `ask` / `by`; `check` báo ⚠ "câu trả lời … chưa mở", test chặn ở video sách IELTS từ Unit 7.
+- **Bảo "tạm dừng video" mà hình thiếu bài (đợt 55)**: câu "Pause the video and answer / complete / match …" đứng ở cảnh
+  giảng (`bullets`) hay cảnh `qa` chỉ hiện một câu thì người học tạm dừng xong không thấy bài để làm. Chuyển câu đó sang
+  một cảnh hiện đủ bài: `figure` khung đỏ cả nhóm câu, `practice` liệt kê câu hỏi kèm gợi ý, hoặc `pairs` câu có chỗ trống
+  và từ để chọn (không `reveal`; đáp án ở cảnh sau). "Tạm dừng sau mỗi câu" trong cảnh `qa` thì được, vì câu hỏi vẫn ở
+  trên hình.
 - **Mục lục sai thứ tự**: `lessons.json` xếp theo chữ cái (Consolidation trước Speaking) → app xếp nhóm theo thứ tự
   phần trong `book.json` (đợt 9).
 - **Hình trong sách chữ nhỏ (đợt 31)**: trang sách nhiều chữ thu vào khung 1160 × 386 px thì chữ chỉ còn 9–12 px → cắt
@@ -1011,7 +1018,7 @@ Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10, uni
 | Speaking & Vocabulary (`U10-speaking-vocab`) | 122–123 | `U10-speaking-1` (Speaking 1, Vocabulary 1, Grammar check, Pronunciation check), `U10-speaking-2` (Speaking 2A–C, Vocabulary 2, Watch out), `U10-speaking-3` (Phần 2: Speaking 2D–E, Exam tip) | Track 101–104 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U10-listening`) | 124–125 | `U10-listening-1` (Listening 1, Track 106–107), `U10-listening-2` (Listening 2, Track 107 nghe lại), `U10-listening-3` (Listening 3, Track 109–110, Key vocabulary) | Answer key Listening 3B; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
-| Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đang làm |
+| Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đã lên `main` |
 | Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đang làm |
 | Exam practice (`U10-exam-practice`) | 132–133 | `U10-exam-reading-1` (A, câu 1–6), `U10-exam-reading-2` (câu 7–12) | Không có trong Answer key: suy ra từ bài đọc | đang làm |
 
@@ -1030,6 +1037,8 @@ Cách đã làm ở đợt 55:
   video đọc câu đúng ("a lot of") và Emma nói rõ sách in thiếu.
 - **Dùng câu chủ đề trước khi đọc**: hai video Reading đọc riêng các câu chủ đề, vẽ bố cục bài rồi mới đọc bài; đáp án nào
   cũng nói rõ nằm ở đoạn mấy. Đoạn chữ nhỏ cắt theo từng nhóm đoạn cho chữ đủ to.
+- **Lá thư in nghiêng (tr. 130)**: khung đỏ đo theo độ dốc của từng dòng (dòng chữ cao dần về bên phải khoảng 2 điểm); cắt
+  hai dải để chữ đủ to; đáp án chỉ hiện ở cảnh `blanks`, sau đó cảnh `letter` đọc lại cả thư đã điền.
 - **Mép khung đỏ**: xem khung hình nhỏ dễ bỏ sót khung lệch vài chữ cái. Từ hai video Writing, trước khi dựng vẽ mọi khung
   của kịch bản lên vùng cắt của trang (phóng to) để soát mép chữ; hai khung lệch đã sửa và dựng lại: `U10-reading-2` (dính
   chữ "So" của câu sau) và `U10-speaking-3` (Exam tip).

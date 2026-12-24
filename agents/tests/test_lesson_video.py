@@ -756,7 +756,7 @@ def test_ielts_unit10_videos_book_pictures_and_answers_after():
     practice của unit này là phần Đọc — docs/agent-hoc-tap/06 mục 3g, 8.6."""
     stems, tracks = _check_ielts_unit_videos("U10")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 9   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert set(stems) <= set(U10_VIDEOS) and len(stems) >= 10   # đưa lên từng phần, đủ 13 video thì siết lại
     assert tracks <= {"U10-L1B", "U10-L1D", "U10-L2A", "U10-L3A", "U10-L3B"}
     speakers = sc.load(REAL / "lessons" / "U10-speaking-2.yaml").speakers
     assert [speakers[k].badge for k in ("ex", "s1", "s2")] == ["Ex", "1", "2"]
