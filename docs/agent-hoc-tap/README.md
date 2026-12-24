@@ -236,8 +236,8 @@ Section 2. File 06 mục 3g, 8.6.
 **Đợt 56 (24/12/2026):** IELTS Target 5.0 **Unit 11 · Health** (người học: "Làm Unit 11"): 13 video, đưa lên `main` từng
 phần, theo khuôn Unit 10: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 121, 122), không có
 khoảng lặng từ 3 giây; `image.rotate` xoay thẳng thẻ đề, quảng cáo in nghiêng. Đã lên: Speaking & Vocabulary (7:22; 8:00;
-7:41), Listening (9:19; 9:09), Reading (7:51; 8:29), Writing (6:28; 6:48), Consolidation (8:49; 6:42). Còn làm: Exam
-practice: Writing. File 06 mục 3h, 8.7.
+7:41), Listening (9:19; 9:09), Reading (7:51; 8:29), Writing (6:28; 6:48), Consolidation (8:49; 6:42), Exam practice:
+Writing (8:10; 7:16) — đủ 13 video. File 06 mục 3h, 8.7.
 
 ## Tóm tắt trong năm dòng
 
