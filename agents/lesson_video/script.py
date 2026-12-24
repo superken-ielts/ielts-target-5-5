@@ -117,6 +117,9 @@ class ImageRef(_M):
     page: int = Field(ge=1)
     clip: tuple[float, float, float, float]
     grid: int = Field(1, ge=1, le=6)  # dải ảnh nằm ngang gồm `grid` tranh bằng nhau → xếp lại thành 2 hàng cho to hơn
+    # chữ in nghiêng trên trang (thẻ, quảng cáo): xoay cả trang quanh tâm trang bằng ngần ấy độ theo chiều kim đồng hồ cho
+    # dòng chữ nằm ngang; `clip` và `box` tính theo điểm PDF trên trang đã xoay
+    rotate: float = Field(0, ge=-45, le=45)
 
 
 class Line(_M):
