@@ -1,0 +1,365 @@
+# Video bài giảng Unit 11 · Listening 2: practice with flow charts, Key vocabulary in context (sách in trang 141).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U11-listening-2.yaml
+# Cách viết: khuôn Unit 10 (đợt 55, file 06 mục 8.6): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và nghe lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Track 122 (Listening 2A) có file: U11-L2A, phụ đề ở work/subs.json, soát với Tapescript (sách in trang 303–304). Băng dừng giữa câu
+# ("you must ask yourself if you feel …") — đúng như Tapescript, vì sách chỉ in phần đầu của sơ đồ.
+# Đáp án 2A theo Answer key (sách in trang 270): 1 (the) flu, 2 medicine, 3 neck, 4 your eyes, 5 brain, 6 hospital, 7 your head,
+# 8 blood. Key vocabulary suy ra: 1 b, 2 d, 3 a, 4 c.
+# Nội dung y khoa chỉ lấy từ sơ đồ và bài nghe của sách.
+# Phần thêm của video: treat – relieve – cure, bốn câu hỏi của bác sĩ, thêm cụm sore / stiff / aching.
+# Hình trong sách: đề và sơ đồ Headaches (ba dải), bài C, khung Key vocabulary tr. 141.
+id: U11-listening-2
+activity: U11-listening
+title: "Unit 11 · Health"
+subtitle: "Listening 2: practice with flow charts (Track 122)"
+title_vi: "Nghe và điền sơ đồ Headaches (Track 122), treat – relieve – cure, runny nose, sore throat, aching muscles, stiff neck"
+tag: "UNIT 11 · HEALTH"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 11. Last time, we learnt how a flow chart works. Today, you complete one: eight questions, one recording."
+        say: "Welcome back to Unit eleven. Last time, we learnt how a flow chart works. Today, you complete one: eight questions, one recording."
+        vi: "Bài trước: cách đọc sơ đồ. Hôm nay: tự điền một sơ đồ, tám câu hỏi."
+      - mai: "What's the topic this time?"
+        vi: "Lần này chủ đề là gì vậy ạ?"
+      - emma: "Headaches. I hope this lesson doesn't give you one!"
+        vi: "Đau đầu. Mong là bài này không làm bạn đau đầu!"
+
+  - kind: figure
+    chapter: "Listening 2A: đọc đề"
+    heading: "Listening 2A · What to do if you have a headache"
+    heading_vi: "Đề tr. 141 — không quá hai từ cho mỗi chỗ trống"
+    image: {pdf: course-book, page: 142, clip: [40, 152, 534, 341]}
+    items:
+      - {box: [[97, 158.3, 437.5, 170.8], [79, 170.3, 420.5, 182], [79, 182, 140.5, 194]]}
+      - {box: [293.5, 170.5, 405, 182]}
+      - {box: [68, 225, 425, 238]}
+      - {box: [[68, 249.5, 119.7, 261], [227.8, 249.5, 281.5, 261], [348.5, 249.5, 402.7, 261]]}
+    lines:
+      - emma: "Listening 2: practice with flow charts. Exercise A. Look at the first part of a flow chart that shows you what to do if you have a headache."
+        say: "Listening two: practice with flow charts. Exercise eigh. Look at the first part of a flow chart that shows you what to do if you have a headache."
+        focus: 0
+        vi: "Phần đầu của một sơ đồ: nên làm gì khi bị đau đầu."
+      - {emma: "Listen, and complete the notes, using no more than two words for each answer.", say: "Listen, and complete the notes, yoozing no more than two words for each answer.", focus: 1, vi: "Mỗi chỗ trống không quá hai từ."}
+      - {tom: "There are different reasons why you may have a headache. You may also have other symptoms.", focus: 2, vi: "Có nhiều lý do khiến bạn đau đầu."}
+      - {emma: "And you know the three headings: symptoms, diagnosis, treatment.", focus: 3}
+
+  - kind: figure
+    chapter: "Đoán trước: phần 1 và 2"
+    heading: "Before you listen · Parts 1 and 2"
+    heading_vi: "Chỗ trống 1–6: loại từ gì? một hay hai từ?"
+    image: {pdf: course-book, page: 142, clip: [58, 248, 534, 402]}
+    items:
+      - {box: [227.8, 284, 306, 318.5]}
+      - {box: [348.5, 284.5, 498, 328.5]}
+      - {box: [68, 344, 175, 377.5]}
+      - {box: [68, 377, 169, 399]}
+      - {box: [227.8, 344, 314, 399]}
+      - {box: [348.5, 344.5, 487, 367.5]}
+      - {box: [58.8, 265, 533, 401]}
+    lines:
+      - {emma: "Read the notes before you listen. Gap one: a bad cold or, blank.", say: "Reed the notes before you listen. Gap one: a bad cold or, blank.", focus: 0, vi: "Đọc ghi chú trước khi nghe."}
+      - {mai: "A noun. It's another illness.", focus: 0}
+      - {emma: "Gap two: blank, that you can buy at a chemist.", focus: 1}
+      - {tom: "Something you can buy. A noun again.", focus: 1}
+      - {emma: "Gap three: a very bad headache and a stiff, blank.", focus: 2}
+      - {mai: "Stiff means hard to move. So maybe it's a part of the body.", focus: 2, vi: "stiff = cứng, khó cử động → một bộ phận cơ thể."}
+      - {emma: "Gap four: does normal light hurt, blank?", focus: 3}
+      - {tom: "Light hurts something. Maybe two words, like: my something, or your something.", focus: 3}
+      - {emma: "Gap five: a serious condition that can affect your, blank.", focus: 4, vi: "affect = ảnh hưởng đến."}
+      - {mai: "Another part of the body.", focus: 4}
+      - {emma: "And gap six: see your doctor or go to a, blank.", focus: 5}
+      - {tom: "A place!", focus: 5}
+      - {emma: "Pause the video, look at parts one and two, and guess the six answers.", focus: 6, vi: "Tạm dừng video, nhìn phần 1 và 2, đoán sáu đáp án.", pause: 1.5}
+
+  - kind: figure
+    chapter: "Đoán trước: phần 3"
+    heading: "Before you listen · Part 3"
+    heading_vi: "Chỗ trống 7–8"
+    image: {pdf: course-book, page: 142, clip: [58, 402, 534, 514]}
+    items:
+      - {box: [68, 431.5, 169, 465]}
+      - {box: [227.8, 431.5, 306, 507]}
+      - {box: [349, 432.5, 489, 442]}
+    lines:
+      - {emma: "Part three. Gap seven: have you hit, blank, recently?", focus: 0, vi: "recently = gần đây."}
+      - {mai: "That's an accident. Hit your arm? Hit your leg? We'll see.", focus: 0}
+      - {emma: "Gap eight: concussion, a serious condition caused by, blank, pushing against your brain.", focus: 1, vi: "caused by = do … gây ra; push against = ép vào."}
+      - {tom: "A noun. Something inside your head.", focus: 1}
+      - {emma: "Good. Pause the video, and guess the last two answers. Then we listen.", focus: 0, vi: "Tạm dừng video, đoán hai đáp án cuối, rồi nghe.", pause: 1.5}
+
+  - kind: figure
+    chapter: "Listening 2A: nghe phần 1 (Track 122)"
+    heading: "Listening 2A · Listen: part 1"
+    heading_vi: "Track 122 — khung đỏ ở phần sơ đồ đang được nhắc tới; điền chỗ trống 1–2"
+    image: {pdf: course-book, page: 142, clip: [58, 202, 534, 341]}
+    items:
+      - {box: [[68, 225.0, 514.0, 238.0], [67.8, 236.2, 239.5, 247.5]]}
+      - {box: [68, 284, 211.5, 317.5]}
+      - {box: [227.8, 284, 306, 318.5]}
+      - {box: [348.5, 284.5, 498, 328.5]}
+    lines:
+      - {track: U11-L2A, start: 0.0, end: 15.5, note: "Track 122 · Listening 2A", focus: 0, sub: [
+          [0.1, "Unit 11, Listening 2A."],
+          [4.62, "Look at the first part of a flow chart that shows you what to do if you have a headache."],
+          [10.14, "Listen and complete the notes using no more than two words for each answer."]]}
+      - {track: U11-L2A, start: 18.5, end: 30.1, note: "Track 122 · introduction", focus: 0, sub: [
+          [18.63, "There are various different reasons why you may have a headache."],
+          [22.15, "Some of them are not serious and can be treated easily"],
+          [25.67, "– perhaps by simply taking a painkilling tablet, like an aspirin."]]}
+      - {track: U11-L2A, start: 30.1, end: 37.4, note: "Track 122 · introduction", focus: 0, sub: [
+          [30.36, "Some headaches, however, may be a symptom of something far more serious,"],
+          [34.92, "and you should get immediate advice."]]}
+      - {track: U11-L2A, start: 38.4, end: 50.9, note: "Track 122 · part 1, symptoms", focus: 1, sub: [
+          [38.66, "First of all, ask yourself if you think you have other symptoms that suggest you have a cold."],
+          [44.58, "Do you have a fever, a runny nose, a cough or a sore throat?"],
+          [49.22, "Have you been sick at all?"]]}
+      - {track: U11-L2A, start: 50.9, end: 58.5, note: "Track 122 · part 1, diagnosis", focus: 2, sub: [
+          [51.17, "If you have, then you probably have a bad cold or the flu,"],
+          [55.57, "and the headache is just one of the symptoms."]]}
+      - {track: U11-L2A, start: 58.5, end: 69.35, note: "Track 122 · part 1, treatment", focus: 3, sub: [
+          [58.93, "Get plenty of rest and drink plenty of water."],
+          [63.01, "There are many types of medicine that you can buy at a chemist,"],
+          [66.69, "and these will relieve some of the symptoms."]]}
+      - {track: U11-L2A, start: 69.35, end: 79.4, note: "Track 122 · part 1, treatment", focus: 3, sub: [
+          [69.5, "Remember, though, medicine will not actually cure the condition,"],
+          [73.5, "and you might prefer to just drink hot water with some lemon and honey and take a couple of aspirin."]]}
+
+  - kind: figure
+    chapter: "Listening 2A: nghe phần 2"
+    heading: "Listening 2A · Listen: part 2"
+    heading_vi: "Track 122 — điền chỗ trống 3–6"
+    image: {pdf: course-book, page: 142, clip: [58, 340.5, 534, 424]}
+    items:
+      - {box: [68, 344, 211.5, 399]}
+      - {box: [227.8, 344, 314, 399]}
+      - {box: [348.5, 344.5, 487, 367.5]}
+    lines:
+      - {track: U11-L2A, start: 80.5, end: 98.65, note: "Track 122 · part 2, symptoms", focus: 0, sub: [
+          [80.76, "Now, if you don't think you have a cold, you must ask yourself how bad the headache is."],
+          [87.24, "If the headache is really bad and you have a stiff neck, there may be a bigger problem."],
+          [93, "If you feel that normal light is hurting your eyes, it may also be cause for concern."]]}
+      - {track: U11-L2A, start: 98.8, end: 112.3, note: "Track 122 · part 2, diagnosis", focus: 1, sub: [
+          [99.03, "Meningitis is a serious condition."],
+          [102.31, "It is caused by an infection of blood around your brain and spinal cord."],
+          [107.51, "The condition can seriously affect your brain if not treated immediately."]]}
+      - {track: U11-L2A, start: 112.4, end: 117.5, note: "Track 122 · part 2, treatment", focus: 2, sub: [
+          [112.63, "You must see your doctor or go immediately to the nearest hospital."]]}
+
+  - kind: figure
+    chapter: "Listening 2A: nghe phần 3"
+    heading: "Listening 2A · Listen: part 3"
+    heading_vi: "Track 122 — điền chỗ trống 7–8"
+    image: {pdf: course-book, page: 142, clip: [58, 402, 534, 514]}
+    items:
+      - {box: [68, 431.5, 211.5, 465]}
+      - {box: [227.8, 431.5, 306, 507]}
+      - {box: [349, 432.5, 489, 442]}
+    lines:
+      - {track: U11-L2A, start: 119.2, end: 132.2, note: "Track 122 · part 3, symptoms", focus: 0, sub: [
+          [119.36, "If you do not show these symptoms, you may still have something that needs treatment quickly."],
+          [124.96, "You may have an injury of some kind,"],
+          [127.12, "and you must try to remember if you have hit your head at all in the last few days."]]}
+      - {track: U11-L2A, start: 132.2, end: 142.05, note: "Track 122 · part 3, diagnosis", focus: 1, sub: [
+          [132.46, "If you have, you may be suffering from concussion."],
+          [136.46, "Concussion occurs after an injury to the head, when blood pushes against the brain."]]}
+      - {track: U11-L2A, start: 142.05, end: 147.5, note: "Track 122 · part 3, treatment", focus: 2, sub: [
+          [142.22, "It is very serious and you must make sure that you get treatment immediately."]]}
+      - {track: U11-L2A, start: 148.3, end: 154.8, note: "Track 122 · the end of the first part", focus: 0, sub: [
+          [148.46, "Now, if you don't remember any recent injury, you must ask yourself if you feel …"]]}
+      - emma: "The recording stops here, because this is only the first part of the chart."
+        focus: 0
+        vi: "Băng dừng ở đây vì sách chỉ in phần đầu của sơ đồ."
+      - {emma: "Now look at your notes. Pause the video, and check the spelling of your eight answers.", focus: 0, vi: "Nhìn lại ghi chú: tạm dừng video và soát chính tả tám đáp án.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Listening 2A–B: đáp án"
+    heading: "Listening 2B · Check the key on page 270"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi nghe lại câu có đáp án"
+    items:
+      - {n: 1, q: "You may have a bad cold or ___.", answer: "the flu", tip: "Answer key: (the) flu — có the hay không đều đúng"}
+      - {n: 2, q: "___ that you can buy at a chemist will relieve some of the symptoms.", answer: "Medicine", tip: "medicine: thuốc — chú ý chữ i ở giữa: med-i-cine"}
+      - {n: 3, q: "Do you have a very bad headache and a stiff ___?", answer: "neck", tip: "a stiff neck: cứng cổ"}
+      - {n: 4, q: "Does normal light hurt ___?", answer: "your eyes", tip: "hai từ — băng nói: hurting your eyes"}
+      - {n: 5, q: "Meningitis is a serious condition that can affect your ___.", answer: "brain", tip: "brain: não; meningitis: viêm màng não"}
+      - {n: 6, q: "You MUST see your doctor or go to a ___ immediately.", answer: "hospital", tip: "băng nói: the nearest hospital"}
+      - {n: 7, q: "Have you hit ___ recently?", answer: "your head", tip: "hai từ — hit your head: va đầu"}
+      - {n: 8, q: "Concussion is caused by ___ pushing against your brain.", answer: "blood", tip: "blood đọc /blʌd/; concussion: chấn động não"}
+    lines:
+      - emma: "Here are all the answers from the key. Now listen again to the important sentences."
+        reveal: ["1", "2", "3", "4", "5", "6", "7", "8"]
+        vi: "Đây là toàn bộ đáp án theo Answer key. Nghe lại các câu quan trọng."
+        pause: 1.0
+      - {track: U11-L2A, start: 50.9, end: 58.5, note: "Track 122 · question 1", focus: 0, sub: [
+          [51.17, "If you have, then you probably have a bad cold or the flu,"],
+          [55.57, "and the headache is just one of the symptoms."]]}
+      - {mai: "One. The flu.", focus: 0}
+      - {track: U11-L2A, start: 62.8, end: 69.35, note: "Track 122 · question 2", focus: 1, sub: [
+          [63.01, "There are many types of medicine that you can buy at a chemist,"],
+          [66.69, "and these will relieve some of the symptoms."]]}
+      - {tom: "Two. Medicine.", focus: 1}
+      - {track: U11-L2A, start: 87.1, end: 92.85, note: "Track 122 · question 3", focus: 2, sub: [
+          [87.24, "If the headache is really bad and you have a stiff neck, there may be a bigger problem."]]}
+      - {mai: "Three. Neck.", focus: 2}
+      - {track: U11-L2A, start: 92.8, end: 98.65, note: "Track 122 · question 4", focus: 3, sub: [
+          [93, "If you feel that normal light is hurting your eyes, it may also be cause for concern."]]}
+      - {tom: "Four. Your eyes. Two words.", focus: 3}
+      - {track: U11-L2A, start: 107.3, end: 112.3, note: "Track 122 · question 5", focus: 4, sub: [
+          [107.51, "The condition can seriously affect your brain if not treated immediately."]]}
+      - {mai: "Five. Brain.", focus: 4}
+      - {track: U11-L2A, start: 112.4, end: 117.5, note: "Track 122 · question 6", focus: 5, sub: [
+          [112.63, "You must see your doctor or go immediately to the nearest hospital."]]}
+      - {tom: "Six. Hospital.", focus: 5}
+      - {track: U11-L2A, start: 126.95, end: 132.2, note: "Track 122 · question 7", focus: 6, sub: [
+          [127.12, "and you must try to remember if you have hit your head at all in the last few days."]]}
+      - {mai: "Seven. Your head.", focus: 6}
+      - {track: U11-L2A, start: 136.3, end: 142.05, note: "Track 122 · question 8", focus: 7, sub: [
+          [136.46, "Concussion occurs after an injury to the head, when blood pushes against the brain."]]}
+      - {tom: "Eight. Blood.", focus: 7}
+      - emma: "Look at question four. The recording says hurting your eyes, but the notes say hurt. The word before the gap can change."
+        focus: 3
+        vi: "Từ đứng cạnh chỗ trống có thể khác: băng nói hurting your eyes, sơ đồ ghi hurt."
+      - {emma: "How many questions did you answer correctly?", focus: 0, vi: "Bạn đúng mấy câu?"}
+
+  - kind: figure
+    chapter: "Listening 2C: tự đánh giá"
+    heading: "Listening 2C · Tick the sentences that are true for you"
+    heading_vi: "Tr. 141 — nghĩ xem lần sau làm thế nào để đúng nhiều hơn"
+    image: {pdf: course-book, page: 142, clip: [40, 556, 450, 644]}
+    items:
+      - {box: [[79, 560.5, 436.8, 572.8], [79.2, 573.2, 334, 584.8]]}
+      - {box: [96, 589, 431, 604]}
+      - {box: [96, 603, 399, 616]}
+      - {box: [96, 617, 251, 629]}
+      - {box: [96, 630, 350.5, 642.5]}
+    lines:
+      - emma: "Exercise C. Tick the sentences about the listening task that are true for you, and think about how you can answer more questions correctly next time."
+        focus: 0
+        vi: "Đánh dấu câu đúng với bạn, và nghĩ cách làm tốt hơn lần sau."
+      - {tom: "One. Looking at the flow chart helped me make predictions about what I would hear.", focus: 1, vi: "make predictions = đoán trước."}
+      - {mai: "Two. I understood the speaker and knew which words to write in the spaces.", focus: 2}
+      - {tom: "Three. I spelt most of my answers correctly.", focus: 3}
+      - {mai: "Four. I am pleased with how many questions I answered correctly.", focus: 4}
+      - emma: "If number one isn't true for you, spend more time on the chart before you listen. If number three isn't true, learn five health words a day."
+        focus: 1
+        vi: "Câu 1 chưa đúng: đọc sơ đồ kỹ hơn trước khi nghe. Câu 3 chưa đúng: mỗi ngày học viết năm từ về sức khỏe."
+      - {emma: "Pause the video, and tick your sentences.", focus: 0, vi: "Tạm dừng video và đánh dấu.", pause: 1.0}
+
+  - kind: compare
+    chapter: "treat, relieve hay cure?"
+    heading: "Treat, relieve or cure?"
+    heading_vi: "Ba động từ trong bài nghe — nghĩa khác nhau"
+    items:
+      - {title: "treat", title_vi: "chữa, điều trị", lines: ["Some headaches can be treated easily.", "noun: treatment"]}
+      - {title: "relieve", title_vi: "làm dịu, làm đỡ", lines: ["Medicine will relieve some of the symptoms.", "It hurts less, but you're still ill."]}
+      - {title: "cure", title_vi: "chữa khỏi hẳn", lines: ["Medicine will not actually cure the condition.", "Cured = not ill any more."]}
+    lines:
+      - {emma: "The recording has three useful verbs. Treat: give someone medicine, or care, for an illness.", focus: 0, vi: "treat = chữa trị."}
+      - {mai: "Some headaches can be treated easily.", focus: 0}
+      - {emma: "Relieve: make the symptoms less strong.", focus: 1, vi: "relieve = làm đỡ triệu chứng."}
+      - {tom: "Medicine will relieve some of the symptoms.", focus: 1}
+      - {emma: "Cure: make the illness go away completely.", focus: 2, vi: "cure = làm khỏi hẳn."}
+      - {mai: "Medicine will not actually cure the condition.", focus: 2}
+
+  - kind: figure
+    chapter: "Key vocabulary: đọc đề"
+    heading: "Key vocabulary in context · Make common noun phrases"
+    heading_vi: "Tr. 141 — nối tính từ 1–4 với danh từ a–d"
+    image: {pdf: course-book, page: 142, clip: [62, 650, 440, 770]}
+    items:
+      - {box: [[79.5, 680.8, 410.0, 692.2], [78.8, 693.2, 141.5, 703.8]]}
+      - {box: [80, 710, 128, 765]}
+      - {box: [162.5, 710, 234, 765]}
+    lines:
+      - emma: "Key vocabulary in context. Match the words 1 to 4 with the words a to d to make common noun phrases from the text."
+        say: "Key vocabulary in context. Match the words one to four with the words eigh to dee to make common noun phrases from the text."
+        focus: 0
+        vi: "Nối từ 1–4 với a–d thành các cụm danh từ hay gặp."
+      - {mai: "Runny. Sore. Aching. Stiff.", focus: 1}
+      - {tom: "Muscles. Nose. Neck. Throat, or eyes.", focus: 2}
+      - {emma: "Pause the video, and match the words.", focus: 0, vi: "Tạm dừng video và nối từ.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Key vocabulary: đáp án"
+    heading: "Key vocabulary · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — học cả cụm"
+    items:
+      - {n: 1, q: "a runny ___", answer: "nose (b)", tip: "chảy nước mũi"}
+      - {n: 2, q: "a sore ___", answer: "throat (d)", tip: "đau họng; cũng nói sore eyes: đau, rát mắt"}
+      - {n: 3, q: "aching ___", answer: "muscles (a)", tip: "đau nhức cơ"}
+      - {n: 4, q: "a stiff ___", answer: "neck (c)", tip: "cứng cổ"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One, b. A runny nose.", say: "One, B. A runny nose.", focus: 0}
+      - {mai: "Two, d. A sore throat. And sore eyes.", say: "Two, D. A sore throat. And sore eyes.", focus: 1}
+      - {tom: "Three, a. Aching muscles.", say: "Three, eigh. Aching muscles.", focus: 2}
+      - {mai: "Four, c. A stiff neck.", say: "Four, C. A stiff neck.", focus: 3}
+      - emma: "You can use these adjectives with other parts of the body: sore feet, aching legs, a stiff back."
+        say: "You can yooz these adjectives with other parts of the body: sore feet, aching legs, a stiff back."
+        focus: 3
+        vi: "Dùng được với bộ phận khác: sore feet, aching legs, a stiff back."
+
+  - kind: qa
+    chapter: "Dùng sơ đồ: hai người bị đau đầu"
+    heading: "Follow the chart · What may they have?"
+    heading_vi: "Nghe Tom và Mai kể, đi theo sơ đồ Headaches rồi nói kết quả"
+    items:
+      - {q: "Tom has a headache, a fever and a runny nose. What may he have?", a: "He may have a bad cold or the flu. He should get plenty of rest and drink lots of water.", ask: emma, by: mai}
+      - {q: "Mai has a headache, but no fever. She hit her head yesterday. What may she have?", a: "She may have concussion. She must get immediate treatment.", ask: emma, by: tom}
+    lines:
+      - emma: "Let's use the chart again. Imagine that Tom and Mai both have a headache. Listen, and follow the arrows."
+        say: "Let's yooz the chart again. Imagine that Tom and Mai both have a headache. Listen, and follow the arrows."
+        focus: 0
+        vi: "Dùng lại sơ đồ: giả sử Tom và Mai đều bị đau đầu, nghe và đi theo mũi tên."
+      - {tom: "I've got a headache, and I feel very hot. I've got a runny nose, too.", focus: 0}
+      - {emma: "What may Tom have? Pause the video, and answer.", focus: 0, pause: 1.0}
+      - {mai: "He may have a bad cold or the flu. He should get plenty of rest and drink lots of water.", reveal: 0}
+      - {mai: "I've got a headache, but I don't have a fever. Yesterday, I fell off my bicycle and hit my head.", focus: 1}
+      - {emma: "What may Mai have? Pause the video, and answer.", focus: 1, pause: 1.0}
+      - {tom: "She may have concussion. She must get immediate treatment.", reveal: 1}
+      - {mai: "Don't worry. It's only an example. I'm fine!", focus: 1, vi: "Đừng lo, chỉ là ví dụ thôi, mình không sao!"}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · At the doctor's"
+    heading_vi: "Tưởng tượng bạn đi khám — trả lời bác sĩ, dùng cụm từ của bài"
+    items:
+      - {q: "What's the matter?", hint: "I've got a sore throat / a stiff neck / aching muscles …"}
+      - {q: "Do you have any other symptoms?", hint: "Yes, I also have … / No, that's all."}
+      - {q: "When did the symptoms start?", hint: "They started suddenly, yesterday morning."}
+      - {q: "Does normal light hurt your eyes?", hint: "No, it doesn't. / Yes, a little."}
+      - {q: "Have you hit your head recently?", hint: "No, I haven't. / Yes, I fell … last week."}
+    lines:
+      - emma: "Now it's your turn. You're at the doctor's. Pause the video, and answer all the doctor's questions."
+        vi: "Đến lượt bạn: bạn đang ở phòng khám, tạm dừng video và trả lời mọi câu hỏi của bác sĩ."
+      - {emma: "What's the matter?", focus: 0, pause: 0.5}
+      - {emma: "Do you have any other symptoms?", focus: 1, pause: 0.5}
+      - {emma: "When did the symptoms start?", focus: 2, pause: 0.5}
+      - {emma: "Does normal light hurt your eyes?", focus: 3, pause: 0.5}
+      - {emma: "And have you hit your head recently?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "a runny nose · a sore throat · aching muscles · a stiff neck", vi: "sổ mũi · đau họng · đau nhức cơ · cứng cổ"}
+      - {en: "treat · relieve · cure", vi: "điều trị · làm đỡ · chữa khỏi"}
+      - {en: "You may have … · You must see a doctor immediately.", vi: "có thể bạn bị … · phải đi khám ngay"}
+      - {en: "Read the chart → guess the kind of word → listen → check the spelling", vi: "các bước làm bài điền sơ đồ"}
+    lines:
+      - {emma: "Let's review. A runny nose, a sore throat, aching muscles, a stiff neck.", focus: 0}
+      - {tom: "Treat, relieve, cure.", focus: 1}
+      - {mai: "You may have the flu. You must see a doctor immediately.", focus: 2}
+      - {emma: "Read the chart, guess the kind of word, listen, and check the spelling.", say: "Reed the chart, guess the kind of word, listen, and check the spelling.", focus: 3}
+      - {emma: "In the next lesson, we read about fitness clubs. See you there!", focus: 3, vi: "Bài sau: đọc về câu lạc bộ thể hình."}

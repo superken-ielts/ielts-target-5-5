@@ -76,11 +76,12 @@ def wrap(d: ImageDraw.ImageDraw, text: str, f, width: float) -> list[str]:
 
 
 def fit(d, text: str, kind: str, size: int, width: float, max_lines: int, min_size: int = 15):
-    """Cỡ chữ lớn nhất (≤ size) để đoạn văn vừa max_lines dòng."""
+    """Cỡ chữ lớn nhất (≤ size) để đoạn văn vừa max_lines dòng và không từ nào dài quá bề ngang (từ đơn không gãy dòng được:
+    tên "Recording" tràn qua viền thẻ người nói, đợt 56)."""
     while True:
         f = font(kind, size)
         lines = wrap(d, text, f, width)
-        if len(lines) <= max_lines or size <= min_size:
+        if size <= min_size or (len(lines) <= max_lines and all(d.textlength(ln, font=f) <= width for ln in lines)):
             if len(lines) > max_lines:
                 lines = lines[:max_lines]
                 lines[-1] = lines[-1].rstrip(".,;:") + "…"
@@ -196,9 +197,12 @@ class Slides:
             if not ch:
                 raise FileNotFoundError(f"không thấy {path} hay đoạn PDF chứa trang {page}")
             path, page = self.bdir / ch["path"], page - ch["from"] + 1
+        clip, turn = sc.image.clip, sc.image.rotate
         with pymupdf.open(path) as doc:
-            pix = doc[page - 1].get_pixmap(dpi=200, clip=pymupdf.Rect(*sc.image.clip))
+            pix = doc[page - 1].get_pixmap(dpi=200, **({} if turn else {"clip": pymupdf.Rect(*clip)}))
             pic = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
+        if turn:  # xoay cả trang quanh tâm trang (không theo tâm `clip`: các dải cắt của một trang dùng chung tọa độ)
+            pic = pic.rotate(-turn, resample=Image.BICUBIC, fillcolor="#FFFFFF").crop([round(v * 200 / 72) for v in clip])
         n = sc.image.grid
         if n < 2:
             return pic

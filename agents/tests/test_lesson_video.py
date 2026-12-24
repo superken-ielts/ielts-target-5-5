@@ -149,13 +149,14 @@ def test_title_slide_fits_many_speakers(tmp_path):
             assert all(im.getpixel((xx, yy)) == bg for xx in range(x + cw + 6, x + cw + 25, 2) for yy in range(370, 512, 3)), i
 
 
-def test_title_slide_shrinks_a_long_name(tmp_path):
+@pytest.mark.parametrize("name,role", [("Brian Sinclair", "financial adviser"), ("Recording", "Track 120")])
+def test_title_slide_shrinks_a_long_name(tmp_path, name, role):
     """Đợt 54 (U09-exam-listening-1, bốn người nói, "Brian Sinclair"): tên và vai dài thu chữ cho vừa thẻ, không tràn qua
-    viền; tên ngắn vẽ như cũ (cỡ 30)."""
+    viền; tên ngắn vẽ như cũ (cỡ 30). Đợt 56 (U11-speaking-2, "Recording"): cả tên chỉ một từ, không gãy dòng được."""
     from lesson_video.slides import C, _hex
     data = copy.deepcopy(LESSON)
-    for k, name, role in (("c", "Mai", "student"), ("d", "Brian Sinclair", "financial adviser")):
-        data["speakers"][k] = {"name": name, "role": role, "voice": "rms"}
+    for k, who, job in (("c", "Mai", "student"), ("d", name, role)):
+        data["speakers"][k] = {"name": who, "role": job, "voice": "rms"}
     lesson = sc.Lesson.model_validate(data)
     tl = timeline.build(lesson, tts.Silent(), say=quiet)
     im = Slides(lesson, mini_book(tmp_path)).render(next(f for f in tl.frames if f.speaker and f.scene == 0), 0)
@@ -673,7 +674,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
 
 
 def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
-    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–55): hình trong sách có khung đỏ, đáp án
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–56): hình trong sách có khung đỏ, đáp án
     hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
     không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
     from lesson_video.slides import caption_cut, scene_missing_glyphs
@@ -760,6 +761,22 @@ def test_ielts_unit10_videos_book_pictures_and_answers_after():
     assert tracks == {"U10-L1B", "U10-L1D", "U10-L2A", "U10-L3A", "U10-L3B"}
     speakers = sc.load(REAL / "lessons" / "U10-speaking-2.yaml").speakers
     assert [speakers[k].badge for k in ("ex", "s1", "s2")] == ["Ex", "1", "2"]
+
+
+U11_VIDEOS = ["U11-consolidation-1", "U11-consolidation-2", "U11-exam-writing-1", "U11-exam-writing-2", "U11-listening-1",
+              "U11-listening-2", "U11-reading-1", "U11-reading-2", "U11-speaking-1", "U11-speaking-2", "U11-speaking-3",
+              "U11-writing-1", "U11-writing-2"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit11_videos_book_pictures_and_answers_after():
+    """Người học (đợt 56): "Làm Unit 11" — Unit 11 · Health theo khuôn Unit 10, đưa lên main từng phần. Phát đủ hai file nghe
+    có trong bộ (Track 121, 122); Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript. Exam practice của unit
+    này là phần Viết — docs/agent-hoc-tap/06 mục 3h, 8.7."""
+    stems, tracks = _check_ielts_unit_videos("U11")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert set(stems) <= set(U11_VIDEOS) and len(stems) >= 5   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert tracks <= {"U11-L1B", "U11-L2A"}
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
@@ -1408,6 +1425,41 @@ def test_image_grid_mcq_wrap_and_long_passage(tmp_path):
     with pytest.raises((ValidationError, ValueError)):
         sc.Lesson.model_validate(data)
 
+
+
+def test_image_rotate_levels_tilted_printing(tmp_path):
+    """Thẻ, quảng cáo in nghiêng (đợt 56: FEELGOOD tr. 143, thẻ đề tr. 147): `rotate` xoay cả trang quanh tâm trang nên dòng chữ
+    nằm ngang, `clip` tính trên trang đã xoay; không ghi thì vẽ như cũ."""
+    import math
+
+    import pymupdf
+    bdir = mini_book(tmp_path)
+    doc = pymupdf.open()
+    dx, dy = 150 * math.cos(math.radians(3)), 150 * math.sin(math.radians(3))
+    page = doc.new_page(width=400, height=200)
+    page.draw_line((200 - dx, 100 + dy), (200 + dx, 100 - dy), color=(0, 0, 0), width=2)   # dốc lên về bên phải 3 độ
+    doc.save(bdir / "cb.pdf")
+    book = json.loads((bdir / "book.json").read_text(encoding="utf-8"))
+    book["files"]["course-book"] = {"kind": "pdf", "path": "cb.pdf", "pages": 1}
+    (bdir / "book.json").write_text(json.dumps(book), encoding="utf-8")
+    data = copy.deepcopy(WRITING)
+
+    def picture(**turn):
+        data["scenes"] = [{"kind": "figure", "image": {"pdf": "course-book", "page": 1, "clip": [60, 85, 340, 115], **turn},
+                           "lines": [{"a": "Look at the card."}]}]
+        return Slides(sc.Lesson.model_validate(data), bdir).images[0].convert("L")
+
+    def middle(im, x):   # dòng giữa của nét kẻ ở cột x
+        rows = [y for y in range(im.height) if im.getpixel((x, y)) < 128]
+        return sum(rows) / len(rows)
+
+    flat, level = picture(), picture(rotate=3)
+    assert abs(flat.width - level.width) <= 2 and abs(flat.height - level.height) <= 1   # cùng vùng cắt, chỉ khác cách làm tròn
+    assert middle(flat, 60) - middle(flat, 718) > 30
+    assert abs(middle(level, 60) - middle(level, 718)) < 1.5 and abs(middle(level, 389) - 41.5) < 1.5
+    assert picture(rotate=0).tobytes() == flat.tobytes()
+    with pytest.raises((ValidationError, ValueError)):
+        picture(rotate=50)
 
 
 def test_figure_and_side_pictures_frame_the_focused_box(tmp_path):

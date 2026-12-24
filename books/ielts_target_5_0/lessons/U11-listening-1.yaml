@@ -1,0 +1,386 @@
+# Video bài giảng Unit 11 · Listening 1: flow charts, Grammar check (first conditional), Question-type tip (sách in trang 140 và đầu
+# trang 141).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U11-listening-1.yaml
+# Cách viết: khuôn Unit 10 (đợt 55, file 06 mục 8.6): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và nghe lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Track 121 (Listening 1B) có file: U11-L1B, phụ đề ở work/subs.json, soát với Tapescript (sách in trang 303).
+# Answer key không có trang này — đáp án 1B lấy theo Tapescript: 1 breathe, 2 smoke, 3 pain, 4 a doctor, 5 allergic to. Ba câu của
+# bài 1A là câu trả lời gợi ý.
+# Nội dung y khoa chỉ lấy từ sơ đồ và bài nghe của sách.
+# Phần thêm của video: đi theo sơ đồ với ba ca bệnh (Tom, Mai đóng vai), sáu từ mới của sơ đồ, bốn câu If … may / should.
+# Hình trong sách: sơ đồ Cold and flu, đề 1A, khung Grammar check, đề và sơ đồ 1B tr. 140; Question-type tip tr. 141.
+id: U11-listening-1
+activity: U11-listening
+title: "Unit 11 · Health"
+subtitle: "Listening 1: flow charts (Track 121)"
+title_vi: "Đọc sơ đồ (flow chart), If … you may / you should …, nghe và điền sơ đồ (Track 121)"
+tag: "UNIT 11 · HEALTH"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 11. In this lesson, we look at a new type of listening task: a flow chart."
+        say: "Welcome back to Unit eleven. In this lesson, we look at a new type of listening task: a flow chart."
+        vi: "Bài này: một dạng bài nghe mới — điền sơ đồ (flow chart)."
+      - tom: "A flow chart? Is that the one with all the arrows?"
+        vi: "Flow chart là cái có nhiều mũi tên phải không?"
+      - emma: "Yes, it is! First, we learn how to read one. Then we listen and complete one."
+        say: "Yes, it is! First, we learn how to reed one. Then we listen and complete one."
+        vi: "Đúng rồi! Đầu tiên học cách đọc sơ đồ, sau đó nghe và điền."
+      - emma: "Try each exercise first. The answers come at the end of the exercise."
+        vi: "Làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Listening 1A: xem sơ đồ"
+    heading: "Listening 1A · Look at part of a flow chart"
+    heading_vi: "Tr. 140 — chưa cần đọc hết chữ: xem tên, ba cột và các mũi tên"
+    image: {pdf: course-book, page: 141, clip: [58, 268, 534, 510]}
+    items:
+      - {box: [69, 278.5, 160, 292.5]}
+      - {box: [[68, 321.8, 119.7, 332.9], [227.8, 321.8, 281.5, 332.9], [348.5, 321.8, 402.7, 332.9]]}
+      - {box: [[90, 338, 163, 356], [93, 373, 129.5, 389], [93, 427, 126, 442], [93, 490.5, 126, 506]]}
+      - {box: [[192, 353, 211.5, 379], [192, 392.5, 211.5, 418.5], [192, 446, 211.5, 472.5]]}
+    lines:
+      - emma: "Listening 1: flow charts. Exercise A. Look at part of a flow chart. Don't read every word yet."
+        say: "Listening one: flow charts. Exercise eigh. Look at part of a flow chart. Don't reed every word yet."
+        focus: 0
+        vi: "Nhìn một phần của sơ đồ; chưa cần đọc hết chữ."
+      - {emma: "Look at the title.", focus: 0}
+      - {emma: "Look at the three headings.", focus: 1, vi: "heading = tiêu đề cột."}
+      - {emma: "And look at the arrows. Some go down,", focus: 2}
+      - {emma: "and some go to the right.", focus: 3}
+
+  - kind: figure
+    chapter: "Listening 1A: ba câu hỏi"
+    heading: "Listening 1A · Answer these questions"
+    heading_vi: "Ba câu hỏi tr. 140 — phần giới thiệu của sơ đồ ngay bên dưới"
+    image: {pdf: course-book, page: 141, clip: [40, 186, 534, 335]}
+    items:
+      - {box: [80, 191, 440.5, 202]}
+      - {box: [96, 208, 187, 219]}
+      - {box: [96, 222, 236, 231.5]}
+      - {box: [96, 235, 220, 245.5]}
+      - {box: [96, 248, 269, 260.5]}
+      - {box: [68.5, 297, 507, 308.5]}
+      - {box: [68, 306.5, 345.5, 319]}
+    lines:
+      - {mai: "One. What is a flow chart?", focus: 1}
+      - {tom: "Two. What does this flow chart show?", focus: 2}
+      - {mai: "Three. What do these words mean?", focus: 3}
+      - {tom: "Symptoms. Diagnosis. Treatment.", focus: 4}
+      - emma: "This text helps you. Follow the chart so that you know how to treat the symptoms of a cold or the flu, and whether or not you need to see a doctor."
+        focus: 5
+        vi: "Đoạn giới thiệu giúp bạn: đi theo sơ đồ để biết cách chữa và có cần đi khám hay không."
+      - {emma: "Other conditions can have the same symptoms as a cold or the flu.", focus: 6, vi: "condition ở đây = bệnh, tình trạng sức khỏe."}
+      - {emma: "Pause the video, and answer the three questions.", focus: 0, vi: "Tạm dừng video và trả lời ba câu hỏi.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Listening 1A: trả lời"
+    heading: "Listening 1A · Possible answers"
+    heading_vi: "Tất cả hiện cùng lúc — câu của bạn không cần giống từng chữ"
+    items:
+      - {n: 1, q: "A flow chart is ___.", answer: "a chart with arrows: it shows the steps in order", tip: "flow chart: sơ đồ các bước, đi theo mũi tên"}
+      - {n: 2, q: "This one shows ___.", answer: "what to do if you have a cold or the flu", tip: "cách chữa, và khi nào cần gặp bác sĩ"}
+      - {n: "3a", q: "Symptoms are ___.", answer: "the signs of an illness, like a fever", tip: "symptom: triệu chứng"}
+      - {n: "3b", q: "The diagnosis is ___.", answer: "what the illness is", tip: "diagnosis: chẩn đoán"}
+      - {n: "3c", q: "The treatment is ___.", answer: "what you do to get better", tip: "treatment: cách điều trị"}
+    lines:
+      - emma: "Here are some possible answers. Your words can be different."
+        reveal: ["1", "2", "3a", "3b", "3c"]
+        vi: "Đây là các câu trả lời gợi ý; bạn có thể nói khác."
+      - {mai: "One. A flow chart is a chart with arrows. It shows the steps in order.", focus: 0}
+      - {tom: "Two. This one shows what to do if you have a cold or the flu.", focus: 1}
+      - {mai: "Three. Symptoms are the signs of an illness, like a fever.", focus: 2}
+      - {tom: "The diagnosis is what the illness is.", focus: 3}
+      - {mai: "And the treatment is what you do to get better.", focus: 4}
+      - emma: "So the three headings make a story: how do you feel, what is it, and what should you do?"
+        focus: 2
+        vi: "Ba cột là một câu chuyện: bạn thấy thế nào → đó là bệnh gì → nên làm gì."
+
+  - kind: figure
+    chapter: "Đi theo sơ đồ: câu 1–2"
+    heading: "Follow the arrows · What's the matter with Tom and Mai?"
+    heading_vi: "Trả lời từng câu hỏi YES / NO rồi đi theo mũi tên"
+    image: {pdf: course-book, page: 141, clip: [58, 320, 534, 442]}
+    items:
+      - {box: [[68, 356, 164.5, 371], [192, 353, 211.5, 379]]}
+      - {box: [227.5, 357.5, 313, 370]}
+      - {box: [349, 358, 507.5, 369.5]}
+      - {box: [68, 391.5, 211.5, 424]}
+      - {box: [227.8, 391.5, 305.5, 424]}
+      - {box: [348.5, 391.5, 508.5, 424.5]}
+    lines:
+      - {emma: "Now let's use the chart. Tom, imagine that you feel ill. Do you have a fever?", say: "Now let's yooz the chart. Tom, imagine that you feel ill. Do you have a fever?", focus: 0, vi: "Dùng thử sơ đồ: Tom tưởng tượng mình bị ốm. fever = sốt."}
+      - {tom: "No, I don't.", focus: 0}
+      - {emma: "No? Then go right. You may have a cold.", focus: 1}
+      - {emma: "Get plenty of rest, and drink lots of water.", focus: 2}
+      - {emma: "Now Mai. Do you have a fever?", focus: 0}
+      - {mai: "Yes, I do.", focus: 0}
+      - {emma: "Then go down. Do you have a sore throat and headache, but not a runny nose?", focus: 3}
+      - {mai: "Yes, I do. My throat really hurts.", focus: 3}
+      - {emma: "You may have strep throat. That's a bacterial infection.", focus: 4, vi: "strep throat: viêm họng do vi khuẩn."}
+      - {emma: "Get plenty of rest. See a doctor if the fever lasts more than 48 hours. He may give you antibiotics.", say: "Get plenty of rest. See a doctor if the fever lasts more than forty-eight hours. He may give you antibiotics.", focus: 5, vi: "Sốt quá 48 giờ thì đi khám."}
+
+  - kind: figure
+    chapter: "Đi theo sơ đồ: câu 3"
+    heading: "Follow the arrows · A fever and a runny nose"
+    heading_vi: "Câu 2 trả lời NO thì đi xuống câu 3"
+    image: {pdf: course-book, page: 141, clip: [58, 387, 534, 509]}
+    items:
+      - {box: [68, 391.5, 211.5, 424]}
+      - {box: [68, 446, 211.5, 487.5]}
+      - {box: [227.8, 446, 313.5, 458]}
+      - {box: [348.5, 446, 508.5, 478]}
+      - {box: [93, 490.5, 126, 506]}
+    lines:
+      - {tom: "What if I have a fever and a runny nose?", focus: 0}
+      - {emma: "Then the answer to question two is no, so go down again. Did your symptoms start suddenly? Do your muscles ache?", focus: 1, vi: "suddenly = đột ngột; muscles ache = đau cơ."}
+      - {tom: "Yes! Everything hurts!", focus: 1}
+      - {emma: "You may have the flu.", focus: 2}
+      - {emma: "Medicine that you can buy at a chemist will relieve some of the symptoms.", focus: 3, vi: "relieve = làm dịu, làm đỡ."}
+      - {mai: "And if the answer to question three is no?", focus: 4}
+      - {emma: "Then we need the next part of the chart. That's Exercise B.", focus: 4, vi: "Thì cần phần tiếp theo của sơ đồ — bài B."}
+
+  - kind: vocab
+    chapter: "Từ mới của sơ đồ"
+    heading: "New words · Cold and flu"
+    heading_vi: "Sáu từ hay gặp trong bài về sức khỏe"
+    items:
+      - {w: "a fever", vi: "sốt", ex: "I had a fever of thirty-nine degrees."}
+      - {w: "ache", vi: "đau âm ỉ, nhức", ex: "My muscles ache after basketball."}
+      - {w: "an infection", vi: "(bệnh) nhiễm trùng", ex: "She has a throat infection."}
+      - {w: "antibiotics", vi: "thuốc kháng sinh", ex: "The doctor gave me antibiotics."}
+      - {w: "relieve", vi: "làm dịu, làm đỡ", ex: "This medicine will relieve the pain."}
+      - {w: "a chemist", vi: "hiệu thuốc, dược sĩ", ex: "You can buy it at a chemist."}
+    lines:
+      - {emma: "Here are six useful words. A fever: your body is too hot.", focus: 0}
+      - {tom: "When I had flu, I had a fever of thirty-nine degrees.", focus: 0}
+      - {emma: "Ache is a verb, too. The letters C, H sound like K.", say: "Ache is a verb, too. The letters see, aitch sound like kay.", focus: 1, vi: "ache đọc /eɪk/: chữ ch đọc như k."}
+      - {tom: "My muscles ache after basketball.", focus: 1}
+      - {emma: "An infection. It's an illness from bacteria or a virus.", focus: 2, vi: "bacteria = vi khuẩn; virus = vi-rút."}
+      - {mai: "She has a throat infection.", focus: 2}
+      - {emma: "Antibiotics: strong medicine from a doctor. It kills bacteria.", focus: 3}
+      - {mai: "The doctor gave me antibiotics.", focus: 3}
+      - {emma: "Relieve: make something hurt less.", focus: 4}
+      - {tom: "This medicine will relieve the pain.", focus: 4}
+      - {emma: "And a chemist is the shop, or the person who works there.", focus: 5}
+
+  - kind: figure
+    chapter: "Grammar check: If …"
+    heading: "Grammar check · First conditional type sentences"
+    heading_vi: "Khung tr. 140 — nói về khả năng và cho lời khuyên"
+    image: {pdf: course-book, page: 141, clip: [70, 532, 446, 594]}
+    items:
+      - {box: [79, 549, 434, 560.5]}
+      - {box: [79, 560, 354, 573]}
+      - {box: [79, 572, 283, 584]}
+    lines:
+      - emma: "Now the Grammar check. First conditional type sentences can be used to talk about possibility and give advice."
+        focus: 0
+        vi: "Câu điều kiện kiểu loại 1 dùng để nói về khả năng và cho lời khuyên."
+      - {mai: "If you have a sore throat and a runny nose, you may have the flu.", focus: 1}
+      - {emma: "May have: it's possible, but we aren't sure.", focus: 1, vi: "may + động từ: có thể, không chắc."}
+      - {tom: "If you have the flu, you should get plenty of rest.", focus: 2}
+      - {emma: "Should get: that's advice.", focus: 2, vi: "should + động từ: lời khuyên."}
+
+  - kind: blanks
+    chapter: "If …: bốn câu từ sơ đồ"
+    heading: "Use the chart · May or should?"
+    heading_vi: "Điền: may have · should get · should see · may have"
+    items:
+      - {n: 1, q: "If you have a cold, you ___ plenty of rest.", answer: "should get", tip: "lời khuyên → should"}
+      - {n: 2, q: "If you don't have a fever, you ___ a cold.", answer: "may have", tip: "khả năng → may"}
+      - {n: 3, q: "If the fever lasts more than two days, you ___ a doctor.", answer: "should see", tip: "lời khuyên → should"}
+      - {n: 4, q: "If your muscles ache, you ___ the flu.", answer: "may have", tip: "khả năng → may"}
+    lines:
+      - emma: "Make four sentences from the chart. Is it possible, or is it advice? Pause the video, and complete them with may or should, and a verb."
+        vi: "Bốn câu lấy từ sơ đồ: khả năng hay lời khuyên? Tạm dừng video, điền may / should + động từ."
+        pause: 1.5
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One. If you have a cold, you should get plenty of rest.", focus: 0}
+      - {tom: "Two. If you don't have a fever, you may have a cold.", focus: 1}
+      - {mai: "Three. If the fever lasts more than two days, you should see a doctor.", focus: 2}
+      - {tom: "Four. If your muscles ache, you may have the flu.", focus: 3}
+      - {emma: "After if, we use the present: if you have, if the fever lasts. We don't say: if you will have.", say: "After if, we yooz the present: if you have, if the fever lasts. We don't say: if you will have.", focus: 2, vi: "Sau if dùng thì hiện tại, không dùng will."}
+
+  - kind: figure
+    chapter: "Listening 1B: đọc và đoán"
+    heading: "Listening 1B · Read the notes and predict"
+    heading_vi: "Tr. 140 — mỗi chỗ trống không quá hai từ: đoán loại từ trước khi nghe"
+    image: {pdf: course-book, page: 141, clip: [40, 602, 535, 778]}
+    items:
+      - {box: [[97, 605.3, 436, 618], [79.3, 618, 266.5, 629.5]]}
+      - {box: [68, 657.5, 171, 694]}
+      - {box: [348.5, 670, 472, 681.3]}
+      - {box: [348.5, 681.3, 499, 712.8]}
+      - {box: [[427, 702, 491.5, 712.8], [348.5, 712.8, 486, 724.3]]}
+      - {box: [227.3, 731.5, 302, 766]}
+    lines:
+      - emma: "Exercise B. Look at the next part of the flow chart. Listen and complete the notes, using no more than two words for each answer."
+        say: "Exercise B. Look at the next part of the flow chart. Listen and complete the notes, yoozing no more than two words for each answer."
+        focus: 0
+        vi: "Nghe và điền phần tiếp theo của sơ đồ, mỗi chỗ không quá hai từ."
+      - {emma: "First, read the notes. What kind of word goes in each gap?", say: "First, reed the notes. What kind of word goes in each gap?", focus: 0, vi: "Đọc trước: mỗi chỗ trống cần loại từ gì?"}
+      - {mai: "Gap one comes after is it difficult to. So it's a verb.", focus: 1, vi: "Sau to → động từ."}
+      - {tom: "Gap two: if you, blank, stop completely for a while. That's a verb, too.", focus: 2, vi: "for a while = một thời gian."}
+      - {mai: "Gap three: medicine will relieve the, blank. After the, we need a noun.", focus: 3, vi: "Sau the → danh từ."}
+      - {tom: "Gap four: contact somebody. Who can help you when you're ill?", focus: 4, vi: "contact = liên hệ → một người."}
+      - {mai: "Gap five: you may be, blank, something. An adjective, maybe with a small word.", focus: 5, vi: "Sau be → tính từ, có thể kèm giới từ."}
+      - {emma: "Very good. Pause the video, and guess the answers.", focus: 0, vi: "Tạm dừng video và đoán đáp án.", pause: 1.5}
+
+  - kind: figure
+    chapter: "Listening 1B: nghe (Track 121)"
+    heading: "Listening 1B · Listen and complete the notes"
+    heading_vi: "Track 121 — khung đỏ ở phần sơ đồ mà người nói đang nhắc tới"
+    image: {pdf: course-book, page: 141, clip: [40, 602, 535, 778]}
+    items:
+      - {box: [[97, 605.3, 436, 618], [79.3, 618, 266.5, 629.5]]}
+      - {box: [68, 657.5, 171, 694]}
+      - {box: [227.3, 657.5, 286, 681.5]}
+      - {box: [[348.5, 658.5, 497.5, 681.3], [348.5, 681.3, 437, 691.8]]}
+      - {box: [[438.5, 681.3, 494, 691.8], [348.5, 691.8, 499, 724.3]]}
+      - {box: [68, 731.5, 302, 766]}
+      - {box: [348.5, 731.5, 497, 754.5]}
+    lines:
+      - {emma: "Now listen, and write your answers.", focus: 0, vi: "Giờ nghe và viết đáp án.", pause: 1.0}
+      - {track: U11-L1B, start: 0.0, end: 12.9, note: "Track 121 · Listening 1B", focus: 0, sub: [
+          [0.16, "Unit 11, Listening 1B. Look at the next part of the flow chart."],
+          [7.42, "Listen and complete the notes using no more than two words for each answer."]]}
+      - {track: U11-L1B, start: 15.2, end: 31.8, note: "Track 121 · part 4, symptoms", focus: 1, sub: [
+          [15.42, "If you are not showing those symptoms, you may have another problem."],
+          [19.92, "You should ask yourself – do I have a bad cough, and is it difficult to breathe?"],
+          [25.92, "If it is difficult to breathe or you feel out of breath, you may have bronchitis."]]}
+      - {track: U11-L1B, start: 31.8, end: 46.4, note: "Track 121 · part 4, diagnosis", focus: 2, sub: [
+          [32, "Bronchitis is really a bad cold with a cough,"],
+          [35.54, "but it can last longer than a typical cold and be more difficult to treat."],
+          [40.98, "If you have bronchitis you should get plenty of rest and drink lots of water."]]}
+      - {track: U11-L1B, start: 46.4, end: 55.8, note: "Track 121 · part 4, treatment", focus: 3, sub: [
+          [46.62, "If you smoke, you will make things much worse by smoking while you are ill."],
+          [51.74, "You should try to stop completely while you have the symptoms."]]}
+      - {track: U11-L1B, start: 55.8, end: 67.4, note: "Track 121 · part 4, treatment", focus: 4, sub: [
+          [55.98, "You can buy medicine at a chemist that will relieve the pain of the coughing,"],
+          [60.38, "but you really should contact a doctor immediately if the symptoms don't clear up or get worse."]]}
+      - {track: U11-L1B, start: 68.6, end: 84.9, note: "Track 121 · part 5", focus: 5, sub: [
+          [68.83, "Now, if you don't have a bad cough, but you do have a runny nose and sore eyes, it could be an allergy."],
+          [76.59, "Perhaps you are allergic to something common, like cat hair,"],
+          [80.75, "or perhaps it's something unusual that you don't know about yet."]]}
+      - {track: U11-L1B, start: 84.9, end: 96.0, note: "Track 121 · part 5, treatment", focus: 6, sub: [
+          [85.04, "Explain the symptoms to somebody at a chemist, and they may be able to give you medicine that will help."],
+          [91.2, "It might be better to see your doctor and get some advice, though."]]}
+      - emma: "Pause the video, and check your answers. Is the spelling correct? Go back and listen again if you need to."
+        focus: 0
+        vi: "Tạm dừng video, soát đáp án và chính tả; cần thì tua lại nghe lần nữa."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1B: đáp án"
+    heading: "Listening 1B · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi nghe lại câu có đáp án"
+    items:
+      - {n: 1, q: "Do you have a bad cough and is it difficult to ___?", answer: "breathe", tip: "breathe /briːð/ là động từ; danh từ là breath /breθ/"}
+      - {n: 2, q: "If you ___, stop completely for a while.", answer: "smoke", tip: "trong bài: If you smoke, … try to stop completely"}
+      - {n: 3, q: "Medicine that you can buy at a chemist will relieve the ___.", answer: "pain", tip: "relieve the pain: làm đỡ đau"}
+      - {n: 4, q: "If symptoms get worse, contact ___.", answer: "a doctor", tip: "hai từ — nhớ viết cả a"}
+      - {n: 5, q: "You may be ___ something.", answer: "allergic to", tip: "hai từ — cần cả to"}
+    lines:
+      - emma: "Here are all the answers. Now listen again to the important sentences."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án. Nghe lại các câu quan trọng."
+        pause: 1.0
+      - {track: U11-L1B, start: 19.75, end: 25.7, note: "Track 121 · question 1", focus: 0, sub: [
+          [19.92, "You should ask yourself – do I have a bad cough, and is it difficult to breathe?"]]}
+      - {tom: "One. Breathe, with an e at the end. Breath, with no e, is a noun.", say: "One. Breathe, with an E at the end. Breath, with no E, is a noun.", focus: 0, vi: "breathe (động từ) có e; breath (danh từ) không có e."}
+      - {track: U11-L1B, start: 46.4, end: 55.8, note: "Track 121 · question 2", focus: 1, sub: [
+          [46.62, "If you smoke, you will make things much worse by smoking while you are ill."],
+          [51.74, "You should try to stop completely while you have the symptoms."]]}
+      - {mai: "Two. If you smoke, stop completely for a while.", focus: 1}
+      - {track: U11-L1B, start: 55.8, end: 60.3, note: "Track 121 · question 3", focus: 2, sub: [
+          [55.98, "You can buy medicine at a chemist that will relieve the pain of the coughing,"]]}
+      - {tom: "Three. Medicine will relieve the pain.", focus: 2}
+      - {track: U11-L1B, start: 60.2, end: 67.4, note: "Track 121 · question 4", focus: 3, sub: [
+          [60.38, "but you really should contact a doctor immediately if the symptoms don't clear up or get worse."]]}
+      - {mai: "Four. A doctor. The notes say: if symptoms get worse.", focus: 3}
+      - {track: U11-L1B, start: 76.4, end: 84.9, note: "Track 121 · question 5", focus: 4, sub: [
+          [76.59, "Perhaps you are allergic to something common, like cat hair,"],
+          [80.75, "or perhaps it's something unusual that you don't know about yet."]]}
+      - {tom: "Five. Allergic to. Two words!", focus: 4}
+      - emma: "Did you hear how the speaker moved to a new part? Now, if you don't have a bad cough. That's the word no on the chart."
+        focus: 4
+        vi: "Nghe chỗ chuyển ý: \"Now, if you don't have a bad cough\" — chính là mũi tên NO trên sơ đồ."
+
+  - kind: figure
+    chapter: "Question-type tip: sơ đồ"
+    heading: "Question-type tip · Flow charts"
+    heading_vi: "Tr. 141 — vì sao sơ đồ giúp bạn khi nghe"
+    image: {pdf: course-book, page: 142, clip: [48, 54, 446, 119]}
+    items:
+      - {box: [[169.5, 57.8, 425.5, 69.3], [79, 69.3, 152.8, 80.8]]}
+      - {box: [[153.5, 69.3, 432.5, 80.8], [79, 80.8, 231.4, 92.3]]}
+      - {box: [[232.3, 80.8, 425, 92.3], [79, 92.3, 391.3, 103.8]]}
+      - {box: [[391.3, 92.3, 436.5, 103.8], [79, 103.8, 342.3, 115.8]]}
+    lines:
+      - emma: "Now a tip about this type of question. A flow chart shows a series of events or actions and their possible results."
+        focus: 0
+        vi: "Sơ đồ cho thấy một chuỗi sự việc hoặc hành động và kết quả có thể xảy ra."
+      - emma: "In the Listening Module of the exam, you will sometimes need to complete notes on a flow chart."
+        focus: 1
+        vi: "Trong bài thi Nghe, đôi khi bạn phải điền ghi chú vào sơ đồ."
+      - emma: "Having a chart like this helps you, because you can predict how the talk will be organized and divided into parts."
+        focus: 2
+        vi: "Sơ đồ giúp bạn đoán được bài nói sắp xếp và chia phần thế nào."
+      - emma: "You know when the speaker is going to go from one topic to another."
+        focus: 3
+        vi: "Bạn biết lúc nào người nói chuyển sang ý khác."
+
+  - kind: bullets
+    chapter: "Bốn bước làm bài"
+    heading: "Four steps for a flow chart"
+    heading_vi: "Làm theo thứ tự này trước và trong khi nghe"
+    items:
+      - {en: "Read the title and the headings", vi: "Đọc tên sơ đồ và tên các cột"}
+      - {en: "Follow the arrows: yes → right, no → down", vi: "Đi theo mũi tên để biết thứ tự"}
+      - {en: "Decide: verb, noun or adjective?", vi: "Đoán loại từ cho từng chỗ trống"}
+      - {en: "Listen for: Now, if you don't have …", vi: "Nghe câu báo chuyển sang phần mới"}
+    lines:
+      - {emma: "So here are four steps. One: read the title and the headings.", say: "So here are four steps. One: reed the title and the headings.", focus: 0}
+      - {tom: "Two: follow the arrows.", focus: 1}
+      - {mai: "Three: decide. Do I need a verb, a noun or an adjective?", focus: 2}
+      - {emma: "And four: listen for sentences that start a new part.", focus: 3, vi: "Nghe câu mở đầu phần mới."}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · If you have …, you may … / you should …"
+    heading_vi: "Mỗi triệu chứng nói hai câu: một khả năng, một lời khuyên"
+    items:
+      - {q: "a runny nose and sore eyes", hint: "If you have …, you may be allergic to something. You should …"}
+      - {q: "a bad cough", hint: "If you have a bad cough, you may have …"}
+      - {q: "a fever, and your muscles ache", hint: "…, you may have the flu. You should …"}
+      - {q: "a fever for more than 48 hours", hint: "If the fever lasts …, you should …"}
+    lines:
+      - emma: "Now it's your turn. Look at the symptoms. Say what it may be, and what the person should do. Pause the video, and speak."
+        vi: "Đến lượt bạn: nhìn triệu chứng, nói khả năng và lời khuyên. Tạm dừng video và nói thành tiếng."
+        pause: 1.0
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "symptoms → diagnosis → treatment", vi: "triệu chứng → chẩn đoán → điều trị"}
+      - {en: "If you have …, you may have … · If you have …, you should …", vi: "khả năng · lời khuyên"}
+      - {en: "breathe (verb) · breath (noun) · relieve the pain", vi: "thở · hơi thở · làm đỡ đau"}
+      - {en: "Title and headings → arrows → kind of word → listen", vi: "bốn bước làm bài điền sơ đồ"}
+    lines:
+      - {emma: "Let's review. Symptoms, diagnosis, treatment.", focus: 0}
+      - {tom: "If you have a fever, you may have the flu. If you have the flu, you should get plenty of rest.", focus: 1}
+      - {mai: "It's difficult to breathe. Take a deep breath. And: relieve the pain.", focus: 2}
+      - {emma: "Read the title and the headings, follow the arrows, decide on the kind of word, and listen.", say: "Reed the title and the headings, follow the arrows, decide on the kind of word, and listen.", focus: 3}
+      - {emma: "In the next lesson, you do a complete flow chart by yourself.", focus: 3, vi: "Bài sau: tự làm một sơ đồ đầy đủ."}

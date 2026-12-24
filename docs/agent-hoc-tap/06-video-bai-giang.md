@@ -1,11 +1,11 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–10, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–11, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
-8.4), Unit 9 (đợt 54, mục 8.5) và Unit 10 (đợt 55, mục 8.6): phần nào đã có video, phần nào chưa và vì sao, cách làm một
-video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói
-thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–10 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở
-**mục 9**.
+8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6) và Unit 11 (đợt 56, mục 8.7): phần nào đã có video, phần nào
+chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit
+sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–11 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật
+và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -48,7 +48,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11
 ```
 
 ---
@@ -374,6 +374,28 @@ và theo khuôn đáp án hiện sau (mục 8.6). Track 106–110 có file nên 
 111–114 không có file nên các giọng đọc lại Tapescript. Đây là unit cuối của Section 2. Chưa có 4 video luyện nói thêm
 Unit 4–10 (mục 9, P2-57).
 
+## 3h. Unit 11 · Health — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 56:
+
+### U11 · Health — 2/7 phần có video, 5 video, 41:33
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-1` — Vocabulary 1, Speaking 1: healthy habits, your lifestyle | 7:23 | 14 |
+| Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-2` — Vocabulary 2, Speaking 2: health problems and advice | 8:00 | 16 |
+| Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-3` — Vocabulary 3, Speaking 3: accidents and stories | 7:41 | 18 |
+| Listening | Listening tr. 140–141 | `U11-listening-1` — Listening 1: flow charts (Track 121) | 9:19 | 16 |
+| Listening | Listening tr. 140–141 | `U11-listening-2` — Listening 2: practice with flow charts (Track 122) | 9:09 | 15 |
+| Reading | sách tr. 142–144 | **chưa có video** | — | — |
+| Writing | sách tr. 145–146 | **chưa có video** | — | — |
+| Consolidation | sách tr. 147 | **chưa có video** | — | — |
+| Exam practice | sách tr. 148–149 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 56):** đã có 5 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing. Track 121, 122 có
+file nên phát thẳng, có phụ đề từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -511,6 +533,11 @@ Unit 4–10 (mục 9, P2-57).
 | 55 | `U10-consolidation` Consolidation: Speaking, Vocabulary, Errors | **Track 111 và 112 đọc lại** (cùng bốn câu hỏi: câu trả lời cụt và câu trả lời lịch sự), hay hơn ở đâu, Exam tip, nghe lại và tô cụm từ hay (Track 113), đóng vai bốn đoạn, Tom và Mai trả lời, sửa mười từ sai chính tả, **Track 114 đọc lại** và trọng âm, sáu từ tạo thêm, họ từ, sáu câu sai và lý do, đến lượt bạn | figure, bullets, compare, passage, qa, blanks, errors, practice | Theo Tapescript; còn lại suy ra |
 | 55 | `U10-exam-reading-1` Exam practice: Reading A, câu 1–6 | Năm câu chủ đề và năm tranh (tả tranh trước rồi nối), sáu cụm từ cần biết, đọc trọn bài "An Angry Heart" với khung đỏ ở câu đang đọc, cách phân biệt T / F / NG, đáp án 1–6 kèm lý do trong bài | figure, bullets, pairs, blanks | Suy ra từ bài đọc |
 | 55 | `U10-exam-reading-2` Exam practice: Reading, câu 7–12 | Đọc sáu ghi chú, đoán loại từ cần điền, đọc lại đoạn 4 và 5, đáp án, chỉ đúng chỗ có đáp án trong bài, sáu cụm từ hay, điều làm Tom, Mai và Emma giận, đến lượt bạn, ôn lại cả Unit 10 | figure, bullets, blanks, qa, practice | Suy ra từ bài đọc |
+| 56 | `U11-speaking-1` Vocabulary 1, Speaking 1 | Mười câu về thói quen (H lành mạnh / U không lành mạnh), các từ tô vàng, đáp án kèm lý do, cụm đi kèm (do exercise, plenty of, a bit), Speaking 1A: Mai và Tom đổi mười câu thành câu hỏi, bốn khung câu nói về thói quen tốt và xấu, bốn câu hỏi Phần 1 về sức khỏe, bốn lỗi hay gặp | figure, vocab, blanks, bullets, qa, practice, errors | Suy ra |
+| 56 | `U11-speaking-2` Vocabulary 2, Pronunciation check, Speaking 2 | Sáu vấn đề sức khỏe vào sáu câu, bốn cách nói mình bị gì, sáu từ thêm (backache, toothache …), bốn từ -ough (**Track 120 đọc lại**) và thêm tough, although, through, Speaking 2A thành sáu câu hỏi, Speaking 2B: lời khuyên với should | figure, blanks, bullets, vocab, qa, practice | Track 120 theo Tapescript; còn lại suy ra |
+| 56 | `U11-speaking-3` Vocabulary 3, Speaking 3, Grammar check | Nối sáu tai nạn với sáu tranh, ba dạng của sáu động từ, sáu câu Have you ever …?, Grammar check câu bị động (hai câu của sách và bốn câu thêm), What were you doing? / What did you do?, chuyện gãy cổ tay của Tom và bỏng tay của Mai, bốn lỗi hay gặp | figure, match, blanks, bullets, qa, errors, practice | Suy ra |
+| 56 | `U11-listening-1` Listening 1, Grammar check, Question-type tip | Flow chart là gì, symptoms – diagnosis – treatment, đi theo sơ đồ Cold and flu với Tom và Mai, sáu từ mới, If … you may / you should …, đoán loại từ rồi **phát Track 121 có phụ đề** (khung đỏ ở ô đang nghe), đáp án kèm nghe lại câu có đáp án, Question-type tip, bốn bước làm bài sơ đồ | figure, blanks, vocab, bullets, practice + `track` | Theo Tapescript |
+| 56 | `U11-listening-2` Listening 2, Key vocabulary | Sơ đồ Headaches cắt ba dải, đoán loại từ cho tám chỗ trống, **phát Track 122 có phụ đề**, đáp án theo Answer key kèm nghe lại câu có đáp án, tự đánh giá (2C), treat / relieve / cure, Key vocabulary (a runny nose, a stiff neck …), hai tình huống đi theo sơ đồ | figure, blanks, compare, qa, practice + `track` | Answer key Listening 2A; còn lại suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -539,6 +566,9 @@ Unit 10 (đợt 55): Mai có trong mọi video; Tom và Mai đọc lại Track 1
 104 (`U10-speaking-2`) có giám khảo `bm_george`, hai sinh viên `af_sarah`, `am_puck`, hình tròn ghi Ex, 1, 2 (`badge`);
 Track 111–113 (`U10-consolidation`) dùng lại giám khảo `bm_george` và hai sinh viên `af_sarah`, `am_puck`; Mai đọc Track
 114.
+
+Unit 11 (đợt 56): Mai có trong mọi video; Track 120 (`U11-speaking-2`) do giọng Anh – Anh `bm_george` đọc, tên trên thẻ là
+Recording (`badge: R`).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -605,7 +635,9 @@ chung một danh sách câu. Thêm người nói thứ ba chỉ cần khai trong
 Mẹo bố cục: thư / bài đọc trên ~170 từ thì chia hai cảnh `letter` (chữ to hơn) và đặt `words`; câu điền từ quá dài
 tự thu nhỏ cho vừa một dòng; đáp án `✓` / `✗` trong cảnh `match` dùng phông có ký hiệu; cụm `mark` được tô cả khi
 bị ngắt sang dòng sau (đợt 12). Đợt 12 thêm: `image: {…, grid: 4}` — dải 4 tranh nằm ngang trong sách được xếp lại
-thành lưới 2×2 (tranh to gấp đôi); phương án `mcq` dài tự xuống hai dòng; cảnh `passage` có bài dài thì giữ cỡ chữ
+thành lưới 2×2 (tranh to gấp đôi); đợt 56: `image: {…, rotate: 3}` xoay cả trang quanh tâm trang 3 độ theo chiều kim
+đồng hồ cho chữ in nghiêng (thẻ đề, quảng cáo) nằm ngang — `clip` và `box` khi đó tính trên trang đã xoay;
+phương án `mcq` dài tự xuống hai dòng; cảnh `passage` có bài dài thì giữ cỡ chữ
 ≥ 19 bằng cách thu gọn các đoạn không đang giảng còn 2 dòng ("…"), đoạn đang giảng hiện đủ. Đợt 14: cảnh `letter`
 có `roles` (ví dụ `{tom: candidate}`) thì nhãn góc trang là "Tom · candidate — đang nói" thay cho "Tom is reading",
 dùng cho bài nói mẫu trong thi thử.
@@ -767,6 +799,11 @@ Những lỗi đã gặp và cách tránh:
 - **Bài đọc dài trên một trang**: chữ nhỏ khó đọc → chia hai trang (đợt 10); với `passage` (bốn đoạn dài) thì thu
   gọn đoạn không đang giảng (đợt 12).
 - **Tranh trong sách quá nhỏ**: dải 4 ảnh nằm ngang chỉ cao ~100 px trong video → `grid: 4` (đợt 12).
+- **Thẻ đề, quảng cáo in nghiêng (đợt 56)**: khung đỏ thẳng cắt qua chữ nghiêng → `rotate: <độ>` ở `image` (mục 6). Đo
+  góc: lấy hai đầu của một dòng chữ dài trên trang (điểm PDF), góc = atan(độ lệch cao / chiều dài); chữ dốc lên về bên
+  phải thì số dương.
+- **Tên người nói một từ mà dài (đợt 56)**: "Recording" tràn qua viền thẻ ở slide mở đầu, vì `fit` chỉ đếm số dòng → nay
+  thu chữ cả khi một từ dài hơn bề ngang. Xem khung hình đầu tiên của video có người nói mới.
 - **Tách đoạn trong một track dài** (Track 33, 4 đoạn hội thoại): khoảng lặng ≥ 1,2 giây giữa các đoạn
   (`silencedetect=noise=-35dB:d=1.2`); kiểm lại bằng Tapescript trước khi dùng mốc.
 - **Từ đồng tự đọc sai** (đợt 14): bộ soát chữ cái / số không bắt được lỗi này. Phiên âm mọi câu có lives, live, record,
@@ -1058,6 +1095,29 @@ Cách đã làm ở đợt 55:
   nên hình vẫn ghi "Think: how would you answer?" lúc hai bạn trả lời (lời có ở khung dưới, câu trả lời trên hình thì
   không). Đã sửa, dựng lại cùng phần Writing; `check` và test nay chặn lỗi này (mục 7).
 
+### 8.7 Unit 11 · Health (sách in tr. 138–149, trang PDF 139–150): cách đã làm (đợt 56)
+
+Người học: "Làm Unit 11". 13 video theo khuôn Unit 10 (mục 8.6), đưa lên `main` từng phần (bảng độ phủ ở mục 3h, lịch sử ở mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U11-speaking-vocab`) | 138–139 | `U11-speaking-1` (Vocabulary 1, Speaking 1), `U11-speaking-2` (Vocabulary 2, Pronunciation check, Speaking 2), `U11-speaking-3` (Vocabulary 3, Speaking 3, Grammar check) | Track 120 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U11-listening`) | 140–141 | `U11-listening-1` (Listening 1, Track 121, Question-type tip), `U11-listening-2` (Listening 2, Track 122, Key vocabulary) | Answer key Listening 2A; còn lại theo Tapescript | đã lên `main` |
+| Reading (`U11-reading`) | 142–144 | `U11-reading-1` (Reading 1–2: Fitness club), `U11-reading-2` (Reading 3: FEELGOOD, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đang làm |
+| Writing (`U11-writing`) | 145–146 | `U11-writing-1` (Writing 1), `U11-writing-2` (Writing 2, Exam tip) | Suy ra | đang làm |
+| Consolidation (`U11-consolidation`) | 147 | `U11-consolidation-1` (Speaking, Track 123–124 đọc lại), `U11-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đang làm |
+| Exam practice (`U11-exam-practice`) | 148–149 | `U11-exam-writing-1` (A–D: đề, ý, dàn ý), `U11-exam-writing-2` (E–F: mở bài, viết bài, bài mẫu) | Answer key Writing F (tr. 271); còn lại suy ra | đang làm |
+
+Cách đã làm ở đợt 56:
+- **Câu "không hẳn" thì nói rõ (tr. 138)**: frozen food xếp U theo ý của sách, video thêm rằng rau đông lạnh vẫn tốt.
+- **Tên một từ dài tràn thẻ người nói**: "Recording" (Track 120) là tên một từ nên trước đây không được thu chữ;
+  `slides.fit` nay thu cả từ đơn dài hơn bề ngang, test `test_title_slide_shrinks_a_long_name` có thêm ca này.
+- **Sơ đồ (flow chart) có mũi tên**: cắt từng dải vừa đủ một câu hỏi và hai cột bên cạnh, khung đỏ theo mũi tên YES / NO;
+  bài nghe tách dòng `track` theo từng ô của sơ đồ nên khung đỏ luôn ở ô đang nghe, đáp án chỉ hiện ở cảnh sau. Nội dung y
+  khoa chỉ lấy từ sách.
+- **Track 122 dừng giữa câu** ("you must ask yourself if you feel …") — đúng như Tapescript, vì sách chỉ in phần đầu của
+  sơ đồ; video nói rõ.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1232,6 +1292,17 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   (`U10-exam-reading-2`).
 - Emma: rất sợ nhện (`U10-consolidation`); giận khi người khác tới muộn mà không nhắn tin; đi bộ cho nguôi
   (`U10-exam-reading-2`).
+
+Đợt 56 (video sách Unit 11) thêm:
+- Tom: ăn nhiều đồ chiên với bạn bè; hồi nhỏ ngày nào cũng đạp xe trên các con dốc ở Đà Lạt (`U11-speaking-1`); bị ong đốt
+  trong vườn của ông, bị điện giật nhẹ vì cái quạt cũ; gãy cổ tay năm 12 tuổi khi phóng xe đạp xuống dốc, kêu cứu rồi bố
+  đưa đi bệnh viện (`U11-speaking-3`).
+- Mai: thích một miếng bánh nhỏ với cà phê sau ngày dài; có người chú hút thuốc nhưng muốn bỏ (`U11-speaking-1`); dị ứng
+  nhẹ với mèo (đau mắt khi cho mèo của chị ăn); mẹ bị huyết áp cao, tối nào cũng đi bộ và ăn bớt muối; đau đầu khi chấm
+  quá nhiều bài (`U11-speaking-2`); khâu bốn mũi ở đầu gối năm 8 tuổi; tuần trước bỏng tay vì chảo nóng khi vừa nấu ăn vừa
+  nói chuyện điện thoại (`U11-speaking-3`).
+- Emma: dị ứng phấn hoa (hay fever) mỗi mùa xuân ở Anh, ở Việt Nam thì không; hay đau họng vì nói cả ngày
+  (`U11-speaking-2`); bố mẹ có một con chó già "chỉ cắn giày" (`U11-speaking-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

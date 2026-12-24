@@ -51,7 +51,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   35), video sách IELTS cũng theo khuôn đáp án hiện sau của Giai đoạn 0 (làm trước, rồi hiện tất cả đáp án và đọc lại;
   test kiểm bằng `_check_answers_after`) — file 06 mục 8.1; Unit 6 (đợt 51, 11 video) ở mục 3c, 8.2; Unit 7 (đợt 52) ở
   mục 3d, 8.3; Unit 8 (đợt 53) ở mục 3e, 8.4; Unit 9 (đợt 54, 12 video) ở mục 3f, 8.5; Unit 10 (đợt 55,
-  13 video) ở mục 3g, 8.6.
+  13 video) ở mục 3g, 8.6; Unit 11 (đợt 56, 13 video) ở mục 3h, 8.7.
   `U03-speaking-1` làm lại theo khuôn này ở đợt 47 (người học: khung cụm từ bài 1B không hiện trong video): khung trong
   sách mà bài tập dùng (cụm từ, gợi ý) phải hiện trên hình — file 06 mục 3.
 - Lời luôn hiện (đợt 48, người học: "ko được ẩn transcript … kể cả audio nói cũng phải show transcript", "chỉ tạo lại video
@@ -65,6 +65,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   Câu bảo "Pause the video and …" phải đứng ở cảnh hiện đủ bài cần làm (câu hỏi, câu điền, từ để chọn; đợt 55) — file 06 mục 7.
 - Từ Unit 4 (đợt 31), video sách IELTS Target 5.0 và Giai đoạn 0 có hình trong sách ở mọi video, như Oxford Word Skills
   Basic: cảnh `figure` / `image` kèm `box` (khung đỏ), trang nhiều chữ cắt thành dải — file 06 mục 8, file 09 mục 5.3a.
+  Thẻ đề, quảng cáo in nghiêng: `image.rotate` (độ, theo chiều kim đồng hồ; `clip`, `box` tính trên trang đã xoay; đợt 56).
 - Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp
   án hiện tất cả một lần sau khi làm / đọc / nghe xong (dòng `reveal` đầu tiên mở mọi đáp án, đứng sau `track` để làm hay
   kiểm tra; sau đó chỉ nghe lại từng câu để nhắc, `track` có `focus`), rồi đọc lại đáp án — không để đáp án chỉ lướt qua

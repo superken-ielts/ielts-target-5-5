@@ -5,6 +5,59 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 56 — 24/12/2026: IELTS Target 5.0 Unit 11 · Health — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 55 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing.
+Checklist P2-92 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3h, 4, 8.7.
+
+### Yêu cầu
+
+Người học: "Làm Unit 11" — Unit 11 · Health (sách in tr. 138–149), unit đầu của Section 3. Vẫn theo các yêu cầu cũ: xong tới đâu
+đẩy `main` tới đó, không sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hình trong sách
+ở mọi video, đáp án hiện sau.
+
+### Đã làm
+
+- **`U11-speaking-1`** (tr. 138, 7:23): mười thói quen lành mạnh / không lành mạnh, các từ tô vàng, cụm đi kèm, nói về lối
+  sống của mình, bốn câu hỏi Phần 1, bốn lỗi hay gặp.
+- **`U11-speaking-2`** (tr. 138–139, 8:00): sáu vấn đề sức khỏe, sáu từ thêm, bốn từ -ough (Track 120 không có file: một
+  giọng Anh – Anh đọc lại), hỏi về sức khỏe và cho lời khuyên với should.
+- **`U11-speaking-3`** (tr. 139, 7:41): sáu tai nạn và sáu tranh, Have you ever …?, câu bị động với by, What were you
+  doing? / What did you do?, chuyện của Tom và Mai.
+- **`U11-listening-1`** (tr. 140–141, 9:19): cách đọc flow chart, đi theo sơ đồ Cold and flu, If … you may / should …,
+  Track 121 phát theo từng ô có phụ đề, đáp án kèm nghe lại câu, bốn bước làm bài.
+- **`U11-listening-2`** (tr. 141, 9:09): sơ đồ Headaches, Track 122 phát theo từng phần có phụ đề, tám đáp án theo Answer
+  key kèm nghe lại câu, treat / relieve / cure, Key vocabulary.
+- **Phụ đề audio**: chép lời U11-L1B, U11-L2A bằng `transcribe` (`work/transcripts/`), soát với Tapescript (tr. 303–304)
+  vào `work/subs.json`, ghi `sub` bằng `subs --write`.
+- **Slide mở đầu**: tên người nói chỉ một từ mà dài ("Recording") nay thu chữ cho vừa thẻ; dựng lại `U11-speaking-2` trước
+  khi đưa lên.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/ielts_target_5_0/lessons/` `U11-speaking-1`, `U11-speaking-2`, `U11-speaking-3`, `U11-listening-1`, `U11-listening-2` (`.yaml`, `.mp4`), `lessons.json` | 5 video Unit 11 |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U11-L1B`, `U11-L2A` (`.json`, `.txt`) | Phụ đề Track 121, 122 |
+| `agents/lesson_video/script.py`, `slides.py`, `agents/README.md` | `image.rotate`; `fit` thu chữ cả khi một từ dài hơn bề ngang |
+| `agents/tests/test_lesson_video.py` | Test video Unit 11 (hàm soát chung của Unit 7–10, khoảng lặng đo bằng ffmpeg); test `rotate`; ca "Recording" của test tên dài |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 11: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3h mới, mục 4, mục 6 (`rotate`), mục 7, mục 8.7, mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-92; đợt 56 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 56 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 182 passed, 5 skipped (chạy năm phần cùng lúc) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 11: 5 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (5 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+
 ## Đợt 55 — 23–24/12/2026: IELTS Target 5.0 Unit 10 · Feelings — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Reading — đủ 13 video, hết các unit của Section 2.
