@@ -310,6 +310,14 @@ class Scene(_M):
             return {str(it["k"]) for it in self.items}
         return {str(i) for i in range(len(self.items))}
 
+    def unopened_answers(self) -> list[int]:
+        """Cảnh qa: các mục (đếm từ 1) không dòng nào `reveal` — slide cứ ghi "Think: how would you answer?" trong lúc
+        người nói đang trả lời (đợt 55)."""
+        if self.kind != "qa":
+            return []
+        got = {r for ln in self.lines for r in ln.reveal}
+        return [i + 1 for i in range(len(self.items)) if str(i) not in got]
+
 
 class Lesson(_M):
     id: str = Field(pattern=r"^[A-Za-z0-9_.-]+$")

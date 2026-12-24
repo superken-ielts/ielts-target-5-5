@@ -353,13 +353,13 @@ scenes:
     heading: "Speaking · Were you afraid of anything as a child?"
     heading_vi: "Nghe Tom và Mai trả lời — để ý: used to, avoid, panic"
     items:
-      - {q: "Were you afraid of anything when you were a child?", who: mai, a: "Yes, I was terrified of thunder. I used to hide under the bed! Now I quite like listening to a storm."}
-      - {q: "Are you afraid of heights?", who: tom, a: "No, not at all. I come from Da Lat, in the mountains. But my best friend avoids tall buildings."}
+      - {q: "Were you afraid of anything when you were a child?", ask: emma, by: mai, a: "Yes, I was terrified of thunder. I used to hide under the bed! Now I quite like listening to a storm."}
+      - {q: "Are you afraid of heights?", ask: emma, by: tom, a: "No, not at all. I come from Da Lat, in the mountains. But my best friend avoids tall buildings."}
     lines:
-      - {emma: "Now let's talk about fears. Mai, were you afraid of anything when you were a child?", focus: 0}
-      - {mai: "Yes, I was terrified of thunder. I used to hide under the bed! Now I quite like listening to a storm.", focus: 0, vi: "Hồi nhỏ Mai sợ sấm, hay trốn dưới gầm giường."}
-      - {emma: "Tom, are you afraid of heights?", focus: 1}
-      - {tom: "No, not at all. I come from Da Lat, in the mountains. But my best friend avoids tall buildings.", say: "No, not at all. I come from Dah Lot, in the mountains. But my best friend avoids tall buildings.", focus: 1, vi: "Tom quen núi non ở Đà Lạt nên không sợ độ cao."}
+      - {emma: "Now let's talk about fears. Mai, were you afraid of anything when you were a child?", focus: 0, pause: 0.6}
+      - {mai: "Yes, I was terrified of thunder. I used to hide under the bed! Now I quite like listening to a storm.", focus: 0, reveal: 0, vi: "Hồi nhỏ Mai sợ sấm, hay trốn dưới gầm giường."}
+      - {emma: "Tom, are you afraid of heights?", focus: 1, pause: 0.6}
+      - {tom: "No, not at all. I come from Da Lat, in the mountains. But my best friend avoids tall buildings.", say: "No, not at all. I come from Dah Lot, in the mountains. But my best friend avoids tall buildings.", focus: 1, reveal: 1, vi: "Tom quen núi non ở Đà Lạt nên không sợ độ cao."}
 
   - kind: practice
     chapter: "Đến lượt bạn"

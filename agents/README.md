@@ -68,7 +68,8 @@ python -m lesson_video vocab ../books/book_oxford_word_skills_basic   # ghi less
 ```
 
 `check` đọc kịch bản, báo lỗi, và đánh ⚠ những chỗ hình hoặc lời sẽ hỏng khi dựng: đoạn nghe chưa có phụ đề `sub` (đợt 48), câu dài
-quá khung lời bị cắt "…" (đợt 51), ký tự mà phông của slide không có nên hiện thành ô vuông — ✓ ✗ ▶ (đợt 53).
+quá khung lời bị cắt "…" (đợt 51), ký tự mà phông của slide không có nên hiện thành ô vuông — ✓ ✗ ▶ (đợt 53), câu trả lời của
+cảnh `qa` không dòng nào mở (`reveal`, đợt 55).
 
 `vocab` gom thẻ từ (tiếng Anh, nghĩa, câu ví dụ, từ loại) từ cảnh `dictation` (phần 1 "Từ trong sách", phần 2 "Từ thêm";
 phần 3 là câu nên bỏ) và cảnh `words` của mọi kịch bản, theo unit, ghi `books/<sách>/lessons/vocab.json` cho thẻ từ kiểu Anki

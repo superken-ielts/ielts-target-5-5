@@ -48,6 +48,9 @@ def _check(paths: list[str]) -> int:
             odd = scene_missing_glyphs(s)   # ✓ ✗ ▶ … hiện thành ô vuông (đợt 53)
             if odd:
                 print(f"{p}: ⚠ cảnh {i}: phông chữ của slide không có ký tự {' '.join(odd)} — viết bằng chữ")
+            shut = s.unopened_answers()   # slide vẫn ghi "Think: how would you answer?" khi đang trả lời (đợt 55)
+            if shut:
+                print(f"{p}: ⚠ cảnh {i}: câu trả lời {', '.join(map(str, shut))} chưa mở — thêm `reveal` ở dòng trả lời")
             if s.kind in ("jp", "dictation"):
                 continue
             for ln in s.lines:
