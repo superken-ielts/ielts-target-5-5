@@ -359,11 +359,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 11 có 5 video (đợt 56: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 11 có 7 video (đợt 56: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u11 = page.locator("#p-book .bk-unit", { hasText: "Unit 11 · Health" });
-    assert.equal(await u11.locator(".bk-vids button").count(), 5);
+    assert.equal(await u11.locator(".bk-vids button").count(), 7);
     assert.deepEqual(await u11.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening"]);
+      ["Speaking & Vocabulary", "Listening", "Reading"]);
     const labels = await u11.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 11 từ 5 phút: " + labels);
     await u11.locator(".bk-vids button", { hasText: "Vocabulary 2, Speaking 2" }).click();
@@ -378,6 +378,13 @@ try{
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 11 · Listening/);
     const srcs1 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
     assert.deepEqual(srcs1, ["U11-listening-1.mp4", "U11-listening-2.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u11.locator(".bk-vids button", { hasText: "Reading 3:" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 11 · Reading/);
+    const srcs2 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs2, ["U11-reading-1.mp4", "U11-reading-2.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
