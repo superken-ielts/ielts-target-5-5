@@ -350,7 +350,7 @@ Unit 4–9 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 55:
 
-### U10 · Feelings — 5/7 phần có video, 11 video, 1:44:51
+### U10 · Feelings — 6/7 phần có video, 13 video, 1:58:08
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -365,11 +365,14 @@ Bảng in bằng lệnh `coverage` sau đợt 55:
 | Writing | sách tr. 129–130 | `U10-writing-1` — Writing 1: preparing to write, a difficult roommate | 8:20 | 18 |
 | Writing | sách tr. 129–130 | `U10-writing-2` — Writing 2: the letter, linking words | 8:35 | 19 |
 | Consolidation | sách tr. 131 | `U10-consolidation` — Consolidation: polite answers, spelling, word building, errors | 9:49 | 21 |
-| Exam practice | sách tr. 132–133 | **chưa có video** | — | — |
+| Exam practice | sách tr. 132–133 | `U10-exam-reading-1` — Exam practice: Reading 1, An Angry Heart | 7:28 | 18 |
+| Exam practice | sách tr. 132–133 | `U10-exam-reading-2` — Exam practice: Reading 2, complete the notes | 5:49 | 13 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 55):** đã có 11 video. Còn làm: Exam practice: Reading. Track 106–110 có file nên phát thẳng, có phụ đề
-từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
+**Kết luận:** Unit 10 có video cho mọi phần có trang trong Course Book (6/7 phần), 13 video, mọi video có hình trong sách
+và theo khuôn đáp án hiện sau (mục 8.6). Track 106–110 có file nên phát thẳng, có phụ đề từng câu; Track 101–104 và
+111–114 không có file nên các giọng đọc lại Tapescript. Đây là unit cuối của Section 2. Chưa có 4 video luyện nói thêm
+Unit 4–10 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -506,6 +509,8 @@ từng câu; Track 101–104 và 111–114 không có file nên các giọng đ�
 | 55 | `U10-writing-1` Writing 1, Writing 2A–B | Ba câu hỏi về sống cùng người khác, bốn từ tô vàng, năm câu về điều làm mình khó chịu (annoys me – annoying – annoyed), Tom và Mai viết câu mẫu rồi so ý kiến, chuyện ở chung phòng, phân tích đề thư (ai viết, viết cho ai, ba ý phải có), bốn câu hỏi chuẩn bị ý, thư trang trọng và thân mật, lập dàn ý | figure, bullets, qa, blanks, compare, practice | Câu hỏi mở: câu mẫu; 2B câu 4 suy ra |
 | 55 | `U10-writing-2` Writing 2C–E, Exam tip | Đọc lá thư mẫu gửi người quản lý (hai dải, khung đỏ theo độ nghiêng của chữ in), sáu cụm từ hay, viết ba câu, bảy từ nối vào bảy chỗ trống, nghe lại cả lá thư đã điền, mỗi từ nối dùng để làm gì, Exam tip, bốn lỗi hay gặp, tự viết thư theo đề | figure, bullets, practice, pairs, blanks, letter, errors | Suy ra |
 | 55 | `U10-consolidation` Consolidation: Speaking, Vocabulary, Errors | **Track 111 và 112 đọc lại** (cùng bốn câu hỏi: câu trả lời cụt và câu trả lời lịch sự), hay hơn ở đâu, Exam tip, nghe lại và tô cụm từ hay (Track 113), đóng vai bốn đoạn, Tom và Mai trả lời, sửa mười từ sai chính tả, **Track 114 đọc lại** và trọng âm, sáu từ tạo thêm, họ từ, sáu câu sai và lý do, đến lượt bạn | figure, bullets, compare, passage, qa, blanks, errors, practice | Theo Tapescript; còn lại suy ra |
+| 55 | `U10-exam-reading-1` Exam practice: Reading A, câu 1–6 | Năm câu chủ đề và năm tranh (tả tranh trước rồi nối), sáu cụm từ cần biết, đọc trọn bài "An Angry Heart" với khung đỏ ở câu đang đọc, cách phân biệt T / F / NG, đáp án 1–6 kèm lý do trong bài | figure, bullets, pairs, blanks | Suy ra từ bài đọc |
+| 55 | `U10-exam-reading-2` Exam practice: Reading, câu 7–12 | Đọc sáu ghi chú, đoán loại từ cần điền, đọc lại đoạn 4 và 5, đáp án, chỉ đúng chỗ có đáp án trong bài, sáu cụm từ hay, điều làm Tom, Mai và Emma giận, đến lượt bạn, ôn lại cả Unit 10 | figure, bullets, blanks, qa, practice | Suy ra từ bài đọc |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1023,7 +1028,7 @@ Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10, uni
 | Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
 | Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đã lên `main` |
 | Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đã lên `main` |
-| Exam practice (`U10-exam-practice`) | 132–133 | `U10-exam-reading-1` (A, câu 1–6), `U10-exam-reading-2` (câu 7–12) | Không có trong Answer key: suy ra từ bài đọc | đang làm |
+| Exam practice (`U10-exam-practice`) | 132–133 | `U10-exam-reading-1` (A, câu 1–6), `U10-exam-reading-2` (câu 7–12) | Không có trong Answer key: suy ra từ bài đọc | đã lên `main` |
 
 Cách đã làm ở đợt 55:
 - **Mười một tranh nhỏ (tr. 122)**: bản nháp đầu đặt dải tranh cạnh đáp án thì tranh quá bé → một cảnh `blanks` hiện đủ 11
@@ -1044,6 +1049,8 @@ Cách đã làm ở đợt 55:
   hai dải để chữ đủ to; đáp án chỉ hiện ở cảnh `blanks`, sau đó cảnh `letter` đọc lại cả thư đã điền.
 - **Từ sai chính tả (Vocabulary A)**: màn hình giữ chữ sai như sách, giọng đọc phát âm từ đúng (`say`) để người học nghe
   rồi sửa; đáp án hiện cả mười từ một lần.
+- **Exam practice không có Answer key (tr. 132–133)**: đáp án suy ra từ bài đọc, video nói rõ. Câu 2 và 5 (T) bài không
+  viết đúng chữ đó — dòng tiếng Việt ghi rõ suy ra từ đâu; câu 11 nhận cả "think clearly".
 - **Mép khung đỏ**: xem khung hình nhỏ dễ bỏ sót khung lệch vài chữ cái. Từ hai video Writing, trước khi dựng vẽ mọi khung
   của kịch bản lên vùng cắt của trang (phóng to) để soát mép chữ; hai khung lệch đã sửa và dựng lại: `U10-reading-2` (dính
   chữ "So" của câu sau) và `U10-speaking-3` (Exam tip).
@@ -1212,7 +1219,8 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   hai bài thi; hàng xóm ồn, hay mở tiệc đúng lúc ôn thi (`U10-reading-1`); pha được mười loại cà phê; sếp tin tưởng giao
   chìa khóa quán (`U10-reading-2`); hồi ở Đà Lạt ở chung phòng với em trai Bảo, em nghe nhạc suốt ngày; hay bất đồng với
   hai bạn cùng căn hộ về chuyện bếp; tức khi có người chạy xe máy trên vỉa hè (`U10-writing-1`); thấy thành phố ồn nhưng
-  lúc nào cũng có việc để làm, nhớ sự yên tĩnh của Đà Lạt (`U10-consolidation`).
+  lúc nào cũng có việc để làm, nhớ sự yên tĩnh của Đà Lạt (`U10-consolidation`); bực khi kẹt xe dưới mưa; hít sâu và nghĩ
+  tới món canh cá của mẹ (`U10-exam-reading-2`).
 - Mai: khóc khi xem phim buồn và hay cười; thứ bảy không có lớp (`U10-speaking-1`); vui khi học sinh nói tiếng Anh ngoài
   giờ học, tự hào khi các em thi đỗ, giận khi có người vứt rác xuống sông; tháng trước bay ra Hà Nội, hồi hộp lúc cất cánh
   (`U10-speaking-2`); hai tuần trước một học sinh của lớp đầu tiên (năm năm trước) mang hoa tới thăm, nay học đại học và
@@ -1220,8 +1228,10 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   (`U10-listening-3`); có cả trăm bài kiểm tra phải chấm; đạp xe dọc sông để thư giãn (`U10-reading-1`); học sinh viết
   thiệp cảm ơn; quý đồng nghiệp (`U10-reading-2`); hồi bé ở chung phòng với chị gái, chị để đèn đọc sách trên giường;
   thích ngày chủ nhật một mình với cuốn sách (`U10-writing-1`); tuần trước kỳ thi rất vất vả nhưng vẫn yêu nghề
-  (`U10-consolidation`).
-- Emma: rất sợ nhện (`U10-consolidation`).
+  (`U10-consolidation`); không hay giận; lớp ồn thì đếm tới mười, thường các em im trước khi đếm tới năm
+  (`U10-exam-reading-2`).
+- Emma: rất sợ nhện (`U10-consolidation`); giận khi người khác tới muộn mà không nhắn tin; đi bộ cho nguôi
+  (`U10-exam-reading-2`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
