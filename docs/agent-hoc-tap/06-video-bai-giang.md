@@ -350,7 +350,7 @@ Unit 4–9 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 55:
 
-### U10 · Feelings — 4/7 phần có video, 10 video, 1:35:02
+### U10 · Feelings — 5/7 phần có video, 11 video, 1:44:51
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -364,12 +364,12 @@ Bảng in bằng lệnh `coverage` sau đợt 55:
 | Reading | sách tr. 126–128 | `U10-reading-2` — Reading 3: practise predicting, Happy People Do More Work! | 8:58 | 17 |
 | Writing | sách tr. 129–130 | `U10-writing-1` — Writing 1: preparing to write, a difficult roommate | 8:20 | 18 |
 | Writing | sách tr. 129–130 | `U10-writing-2` — Writing 2: the letter, linking words | 8:35 | 19 |
-| Consolidation | sách tr. 131 | **chưa có video** | — | — |
+| Consolidation | sách tr. 131 | `U10-consolidation` — Consolidation: polite answers, spelling, word building, errors | 9:49 | 21 |
 | Exam practice | sách tr. 132–133 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 55):** đã có 10 video. Còn làm: Consolidation, Exam practice: Reading. Track 106–110 có file nên phát
-thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 55):** đã có 11 video. Còn làm: Exam practice: Reading. Track 106–110 có file nên phát thẳng, có phụ đề
+từng câu; Track 101–104 và 111–114 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -505,6 +505,7 @@ thẳng, có phụ đề từng câu; Track 101–104 và 111–114 không có f
 | 55 | `U10-reading-2` Reading 3, Key vocabulary | Sáu câu chủ đề A–F, bố cục bài đọc, đoán câu 1–6 ở đoạn nào, đọc bài "Happy People Do More Work!", đáp án 1–6, đọc và đoán loại từ của tóm tắt 7–14, đáp án kèm lý do không chọn friends / decide, bài D–E, bốn động từ (appreciate, trust, respect, deal with), điều làm Tom và Mai vui khi đi làm | figure, bullets, blanks, qa, practice | Answer key Reading 3C; Key vocabulary suy ra |
 | 55 | `U10-writing-1` Writing 1, Writing 2A–B | Ba câu hỏi về sống cùng người khác, bốn từ tô vàng, năm câu về điều làm mình khó chịu (annoys me – annoying – annoyed), Tom và Mai viết câu mẫu rồi so ý kiến, chuyện ở chung phòng, phân tích đề thư (ai viết, viết cho ai, ba ý phải có), bốn câu hỏi chuẩn bị ý, thư trang trọng và thân mật, lập dàn ý | figure, bullets, qa, blanks, compare, practice | Câu hỏi mở: câu mẫu; 2B câu 4 suy ra |
 | 55 | `U10-writing-2` Writing 2C–E, Exam tip | Đọc lá thư mẫu gửi người quản lý (hai dải, khung đỏ theo độ nghiêng của chữ in), sáu cụm từ hay, viết ba câu, bảy từ nối vào bảy chỗ trống, nghe lại cả lá thư đã điền, mỗi từ nối dùng để làm gì, Exam tip, bốn lỗi hay gặp, tự viết thư theo đề | figure, bullets, practice, pairs, blanks, letter, errors | Suy ra |
+| 55 | `U10-consolidation` Consolidation: Speaking, Vocabulary, Errors | **Track 111 và 112 đọc lại** (cùng bốn câu hỏi: câu trả lời cụt và câu trả lời lịch sự), hay hơn ở đâu, Exam tip, nghe lại và tô cụm từ hay (Track 113), đóng vai bốn đoạn, Tom và Mai trả lời, sửa mười từ sai chính tả, **Track 114 đọc lại** và trọng âm, sáu từ tạo thêm, họ từ, sáu câu sai và lý do, đến lượt bạn | figure, bullets, compare, passage, qa, blanks, errors, practice | Theo Tapescript; còn lại suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -530,7 +531,9 @@ Track 97 (`U09-consolidation`) có năm người nói, hình tròn ghi M1, W1, M
 (`U09-exam-listening-2`): James `am_liam`, Mehmet `am_fenrir`.
 
 Unit 10 (đợt 55): Mai có trong mọi video; Tom và Mai đọc lại Track 101, Mai đọc Track 102 (`U10-speaking-1`); Track 103,
-104 (`U10-speaking-2`) có giám khảo `bm_george`, hai sinh viên `af_sarah`, `am_puck`, hình tròn ghi Ex, 1, 2 (`badge`).
+104 (`U10-speaking-2`) có giám khảo `bm_george`, hai sinh viên `af_sarah`, `am_puck`, hình tròn ghi Ex, 1, 2 (`badge`);
+Track 111–113 (`U10-consolidation`) dùng lại giám khảo `bm_george` và hai sinh viên `af_sarah`, `am_puck`; Mai đọc Track
+114.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -1019,7 +1022,7 @@ Người học: "tiếp tục" (sau báo cáo Unit 9) — làm sang Unit 10, uni
 | Listening (`U10-listening`) | 124–125 | `U10-listening-1` (Listening 1, Track 106–107), `U10-listening-2` (Listening 2, Track 107 nghe lại), `U10-listening-3` (Listening 3, Track 109–110, Key vocabulary) | Answer key Listening 3B; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U10-reading`) | 126–128 | `U10-reading-1` (Reading 1–2: Life Can Be Stressful), `U10-reading-2` (Reading 3: Happy People Do More Work!, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
 | Writing (`U10-writing`) | 129–130 | `U10-writing-1` (Writing 1, đề và ý của Writing 2), `U10-writing-2` (lá thư mẫu, từ nối) | Suy ra | đã lên `main` |
-| Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đang làm |
+| Consolidation (`U10-consolidation`) | 131 | `U10-consolidation` (Track 111–114 đọc lại) | Theo Tapescript; còn lại suy ra | đã lên `main` |
 | Exam practice (`U10-exam-practice`) | 132–133 | `U10-exam-reading-1` (A, câu 1–6), `U10-exam-reading-2` (câu 7–12) | Không có trong Answer key: suy ra từ bài đọc | đang làm |
 
 Cách đã làm ở đợt 55:
@@ -1039,6 +1042,8 @@ Cách đã làm ở đợt 55:
   cũng nói rõ nằm ở đoạn mấy. Đoạn chữ nhỏ cắt theo từng nhóm đoạn cho chữ đủ to.
 - **Lá thư in nghiêng (tr. 130)**: khung đỏ đo theo độ dốc của từng dòng (dòng chữ cao dần về bên phải khoảng 2 điểm); cắt
   hai dải để chữ đủ to; đáp án chỉ hiện ở cảnh `blanks`, sau đó cảnh `letter` đọc lại cả thư đã điền.
+- **Từ sai chính tả (Vocabulary A)**: màn hình giữ chữ sai như sách, giọng đọc phát âm từ đúng (`say`) để người học nghe
+  rồi sửa; đáp án hiện cả mười từ một lần.
 - **Mép khung đỏ**: xem khung hình nhỏ dễ bỏ sót khung lệch vài chữ cái. Từ hai video Writing, trước khi dựng vẽ mọi khung
   của kịch bản lên vùng cắt của trang (phóng to) để soát mép chữ; hai khung lệch đã sửa và dựng lại: `U10-reading-2` (dính
   chữ "So" của câu sau) và `U10-speaking-3` (Exam tip).
@@ -1206,14 +1211,17 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   người xem) (`U10-speaking-3`); không sợ độ cao; bạn thân (Khoa) thì tránh nhà cao tầng (`U10-listening-3`); tuần sau có
   hai bài thi; hàng xóm ồn, hay mở tiệc đúng lúc ôn thi (`U10-reading-1`); pha được mười loại cà phê; sếp tin tưởng giao
   chìa khóa quán (`U10-reading-2`); hồi ở Đà Lạt ở chung phòng với em trai Bảo, em nghe nhạc suốt ngày; hay bất đồng với
-  hai bạn cùng căn hộ về chuyện bếp; tức khi có người chạy xe máy trên vỉa hè (`U10-writing-1`).
+  hai bạn cùng căn hộ về chuyện bếp; tức khi có người chạy xe máy trên vỉa hè (`U10-writing-1`); thấy thành phố ồn nhưng
+  lúc nào cũng có việc để làm, nhớ sự yên tĩnh của Đà Lạt (`U10-consolidation`).
 - Mai: khóc khi xem phim buồn và hay cười; thứ bảy không có lớp (`U10-speaking-1`); vui khi học sinh nói tiếng Anh ngoài
   giờ học, tự hào khi các em thi đỗ, giận khi có người vứt rác xuống sông; tháng trước bay ra Hà Nội, hồi hộp lúc cất cánh
   (`U10-speaking-2`); hai tuần trước một học sinh của lớp đầu tiên (năm năm trước) mang hoa tới thăm, nay học đại học và
   muốn làm giáo viên tiếng Anh (`U10-speaking-3`); hồi nhỏ rất sợ sấm, trốn dưới gầm giường; giờ khá thích nghe tiếng bão
   (`U10-listening-3`); có cả trăm bài kiểm tra phải chấm; đạp xe dọc sông để thư giãn (`U10-reading-1`); học sinh viết
   thiệp cảm ơn; quý đồng nghiệp (`U10-reading-2`); hồi bé ở chung phòng với chị gái, chị để đèn đọc sách trên giường;
-  thích ngày chủ nhật một mình với cuốn sách (`U10-writing-1`).
+  thích ngày chủ nhật một mình với cuốn sách (`U10-writing-1`); tuần trước kỳ thi rất vất vả nhưng vẫn yêu nghề
+  (`U10-consolidation`).
+- Emma: rất sợ nhện (`U10-consolidation`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

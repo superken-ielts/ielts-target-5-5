@@ -25,7 +25,7 @@ FILE = "vocab.json"
 NOTE = "Sinh bằng: python -m lesson_video vocab <thư mục sách> (build tự cập nhật). Không sửa tay."
 PARTS = {"1.": "b", "2.": "x"}   # chương của cảnh dictation → loại thẻ; chương khác (3. Câu giao tiếp) bỏ qua
 HAS_CARDS = re.compile(r"kind:\s*['\"]?(dictation|words)\b")   # lọc nhanh trước khi đọc yaml (đọc cả trăm kịch bản chậm)
-LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+LOADER = sc.LOADER
 
 
 def norm(text: str) -> str:
