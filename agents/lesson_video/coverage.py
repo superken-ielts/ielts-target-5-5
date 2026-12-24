@@ -13,6 +13,7 @@ from typing import Optional
 
 import yaml
 
+from .script import LOADER
 from .video import MANIFEST
 
 
@@ -37,7 +38,7 @@ def coverage(bdir: Path, units: Optional[list[str]] = None) -> list[dict]:
     built = {x["id"] for x in lessons}
     drafts: dict[str, list[str]] = {}
     for y in sorted((bdir / "lessons").glob("*.yaml")):
-        raw = yaml.safe_load(y.read_text(encoding="utf-8")) or {}
+        raw = yaml.load(y.read_text(encoding="utf-8"), Loader=LOADER) or {}
         if raw.get("id") not in built:
             drafts.setdefault(str(raw.get("activity")), []).append(str(raw.get("id") or y.stem))
     out = []

@@ -22,6 +22,8 @@ from typing import Callable, Optional
 
 import yaml
 
+from .script import LOADER
+
 CACHE = "work/wordlist.json"
 POS_SHORT = {"noun": "n", "verb": "v", "adjective": "adj", "adverb": "adv", "preposition": "prep", "phrase": "phr",
              "conjunction": "conj", "exclamation": "excl", "determiner": "det", "pronoun": "pron",
@@ -112,7 +114,7 @@ def shown(bdir: Path, unit: str) -> dict[str, list[str]]:
     """Từ đã có trong cảnh `words` / `dictation` của các kịch bản unit: khóa từ → các id video."""
     got: dict[str, list[str]] = {}
     for path in sorted((bdir / "lessons").glob(f"{unit}-*.yaml")):
-        raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        raw = yaml.load(path.read_text(encoding="utf-8"), Loader=LOADER) or {}
         for sc in raw.get("scenes", []):
             for it in sc.get("items", []):
                 for k in _item_keys(sc.get("kind", ""), it):

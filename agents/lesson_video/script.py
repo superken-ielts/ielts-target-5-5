@@ -415,8 +415,11 @@ class Lesson(_M):
         return [(i, sc.chapter) for i, sc in enumerate(self.scenes) if sc.chapter]
 
 
+LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)   # bản C đọc nhanh gấp 10, kết quả như bản Python (đợt 55)
+
+
 def load(path: Path) -> Lesson:
-    raw = yaml.safe_load(Path(path).read_text(encoding="utf-8"))
+    raw = yaml.load(Path(path).read_text(encoding="utf-8"), Loader=LOADER)
     try:
         return Lesson.model_validate(raw)
     except ValidationError as e:
