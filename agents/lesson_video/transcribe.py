@@ -15,9 +15,11 @@ nên đối chiếu với trang sách và Teacher's Book trước khi đưa lên
 """
 from __future__ import annotations
 
+import itertools
 import json
 import os
 import re
+import shutil
 import subprocess
 from pathlib import Path
 from typing import Optional
@@ -68,10 +70,22 @@ def words(tokens: list[str], times: list[float], offset: float) -> list[list]:
     return out
 
 
+_TURN = itertools.count()
+
+
+def _one_core() -> list[str]:
+    """Ghim ffmpeg vào một lõi (mỗi lần gọi một lõi kế tiếp): việc này chỉ giải mã tiếng, để các luồng của ffmpeg nhảy qua lại
+    giữa các lõi thì tốn CPU gấp 4 (đợt 56: video 10 phút đo 0,9 giây thay vì 3,5 giây). Máy không có `taskset` thì chạy như thường."""
+    if not shutil.which("taskset") or not hasattr(os, "sched_getaffinity"):
+        return []
+    cores = sorted(os.sched_getaffinity(0))
+    return ["taskset", "-c", str(cores[next(_TURN) % len(cores)])]
+
+
 def silences(path: Path, noise: str = "-38dB", dur: float = 0.45) -> list[tuple[float, float]]:
     # -vn: file video thì chỉ giải mã phần tiếng (đợt 53: video 12 phút đo 4 giây thay vì 37 giây)
-    log = subprocess.run(["ffmpeg", "-i", str(path), "-vn", "-af", f"silencedetect=noise={noise}:d={dur}", "-f", "null", "-"],
-                         capture_output=True, text=True).stderr
+    log = subprocess.run([*_one_core(), "ffmpeg", "-nostdin", "-i", str(path), "-vn", "-af", f"silencedetect=noise={noise}:d={dur}",
+                          "-f", "null", "-"], capture_output=True, text=True).stderr
     starts = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", log)]
     ends = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", log)]
     return list(zip(starts, ends))

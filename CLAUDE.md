@@ -84,7 +84,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   có `image` — file 09 mục 5.3a.
 - Khoảng lặng (đợt 36, người học: "video ko nên có pause quá 3 giây nếu có ko có càng tốt"): video mới không có khoảng lặng từ
   3 giây trở lên, tốt nhất là không có. Không dùng `wait`; `pause` + `gap` (+ `scene_gap` ở cuối cảnh) dưới 3 giây (cộng thêm
-  khoảng 0,2 giây đuôi lặng của giọng đọc); người học tự tạm dừng. Đo: `ffmpeg -i <video>.mp4 -vn -af silencedetect=noise=-45dB:d=3 -f null -` (`-vn`: chỉ giải mã tiếng, nhanh gấp 9). Video cũ còn vi phạm: file 04 P2-71.
+  khoảng 0,2 giây đuôi lặng của giọng đọc); người học tự tạm dừng. Đo: `taskset -c 0 ffmpeg -nostdin -i <video>.mp4 -vn -af silencedetect=noise=-45dB:d=3 -f null -` (`-vn`: chỉ giải mã tiếng, nhanh gấp 9; `taskset`: một lõi, nhanh gấp 4, đợt 56). Video cũ còn vi phạm: file 04 P2-71.
 - Oxford Word Skills Basic, video nghe – viết (đợt 36): mỗi unit thêm `<id>-dictation` khoảng 10 phút (test 9–11), cùng phiên,
   chạy liền, cảnh `dictation`; đủ mọi mục Word list của unit (`work/wordlist.json`; `python -m lesson_video wordlist
   ../books/book_oxford_word_skills_basic --unit U0x --level all` ra 0), thêm từ và câu giao tiếp theo chủ đề. Kịch bản sinh từ
