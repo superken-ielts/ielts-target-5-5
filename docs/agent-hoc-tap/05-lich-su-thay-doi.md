@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 55 — 23–24/12/2026: IELTS Target 5.0 Unit 10 · Feelings — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation. Còn làm: Exam practice: Reading.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 54 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Reading — đủ 13 video, hết các unit của Section 2.
 Checklist P2-91 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3g, 4, 8.6.
 
 ### Yêu cầu
@@ -42,10 +42,15 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
   bốn lỗi hay gặp.
 - **`U10-consolidation`** (tr. 131, 9:49): Track 111–114 không có file nên giám khảo, hai sinh viên và Mai đọc lại; câu
   trả lời cụt và câu trả lời lịch sự, mười từ sai chính tả, trọng âm, tạo từ, họ từ, sáu lỗi hay gặp.
+- **`U10-exam-reading-1`** (tr. 132–133, 7:28): nối năm câu chủ đề với năm tranh, đọc bài "An Angry Heart", câu 1–6 T / F
+  / NG kèm lý do trong bài.
+- **`U10-exam-reading-2`** (tr. 133, 5:49): câu 7–12 điền ghi chú, đoán loại từ, chỉ chỗ có đáp án trong bài, sáu cụm từ
+  hay, nói về cơn giận, ôn lại Unit 10.
 - **Phụ đề audio**: chép lời U10-L1B, L1D, L2A, L3A, L3B bằng `transcribe` (`work/transcripts/`), soát với Tapescript vào
   `work/subs.json`, ghi `sub` bằng `subs --write`.
 - **Bài đọc**: "Life Can Be Stressful" và "Happy People Do More Work!" đọc trọn, khung đỏ theo từng câu; đáp án Reading 3C
   đúng theo Answer key (tr. 270), phần còn lại suy ra từ bài đọc.
+- **Exam practice**: Answer key không có trang này, đáp án câu 1–12 suy ra từ bài đọc và ghi rõ trong video.
 - **Cách đọc**: `phonemes` không còn báo nhầm tính từ close ("a close friend", "close to the station" đọc /kloʊs/ là
   đúng); động từ close vẫn báo ⚠.
 - **Câu trả lời mẫu không hiện**: ở cảnh `qa` của `U10-listening-3`, `U10-reading-1`, `U10-reading-2` (đã lên `main`) và
@@ -64,7 +69,7 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3`, `U10-listening-1`, `U10-listening-2`, `U10-listening-3`, `U10-reading-1`, `U10-reading-2`, `U10-writing-1`, `U10-writing-2`, `U10-consolidation` (`.yaml`, `.mp4`), `lessons.json` | 11 video Unit 10 |
+| `books/ielts_target_5_0/lessons/` `U10-speaking-1`, `U10-speaking-2`, `U10-speaking-3`, `U10-listening-1`, `U10-listening-2`, `U10-listening-3`, `U10-reading-1`, `U10-reading-2`, `U10-writing-1`, `U10-writing-2`, `U10-consolidation`, `U10-exam-reading-1`, `U10-exam-reading-2` (`.yaml`, `.mp4`), `lessons.json` | 13 video Unit 10 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U10-L1B…L3B.json`, `.txt` | Phụ đề Track 106–110 |
 | `agents/lesson_video/phonemes.py` | Luật close bỏ qua tính từ (a close friend, close to) |
 | `agents/lesson_video/script.py`, `cli.py`, `agents/README.md` | `check` báo ⚠ câu trả lời của cảnh `qa` chưa có dòng nào `reveal` |
@@ -83,8 +88,8 @@ sách), hình trong sách ở mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 179 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 11 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (11 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 10: 13 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (13 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 54 — 23/12/2026: IELTS Target 5.0 Unit 9 · Money — video bài giảng
 
