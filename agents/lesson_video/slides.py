@@ -119,6 +119,16 @@ def caption_cut(text: str, vi: str = "") -> list[str]:
     return out
 
 
+def beside_letter(sc: Scene, fr: Frame) -> bool:
+    """Câu đang nghe không phải chữ trong thư (cảnh letter): lời dẫn, lời nhận xét. Câu đó phải hiện ở khung lời — trước đợt 56 chỉ
+    vẽ lá thư nên Emma nói "Now listen to Tom's talk …" mà không có chữ (người học: "ko được ẩn transcript")."""
+    words = lambda t: " ".join(re.findall(r"\w+", t.lower()))
+    said, paras = words(fr.text), [words(str(it["text"])) for it in sc.items]
+    if not said or said in paras:
+        return False
+    return len(said.split()) < 4 or f" {said} " not in f" {' '.join(paras)} "   # câu ngắn ("Good.") có thể tình cờ có trong thư
+
+
 @lru_cache(maxsize=None)
 def _has_glyph(ch: str) -> bool:
     f = font("regular", 32)
@@ -330,7 +340,7 @@ class Slides:
         if sc.kind != "title":
             self._heading(d, sc)
         getattr(self, "_k_" + sc.kind)(img, d, sc, fr)
-        if sc.kind != "letter":  # thư mẫu dùng cả chiều cao, chữ đang đọc tô màu ngay trong thư
+        if sc.kind != "letter" or beside_letter(sc, fr):  # đọc thư thì thư dùng cả chiều cao, đoạn đang đọc tô màu ngay trong thư
             self._caption(d, fr)
         d.rounded_rectangle((40, 711, W - 40, 715), 2, fill=C["line"])
         if progress > 0:
@@ -581,7 +591,8 @@ class Slides:
         d.text((60, TOP), f"Question {fr.focus + 1} of {len(sc.items)}", font=font("bold", 18), fill=C["red"])
         d.rounded_rectangle((60, TOP + 30, W - 60, TOP + 116), 14, fill=C["card"], outline=C["line"], width=2)
         d.rounded_rectangle((60, TOP + 30, 68, TOP + 116), 4, fill=ask.color)
-        block(d, (90, TOP + 46), str(it["q"]), "bold", 30, W - 180, C["ink"], max_lines=2, lead=1.15, min_size=20)
+        two = len(fit(d, str(it["q"]), "bold", 30, W - 180, 2, 20)[1]) > 1   # câu hỏi hai dòng: nhích lên cho đuôi chữ khỏi chạm viền ô
+        block(d, (90, TOP + (37 if two else 46)), str(it["q"]), "bold", 30, W - 180, C["ink"], max_lines=2, lead=1.15, min_size=20)
         if str(fr.focus) not in fr.revealed:
             d.text((W / 2, TOP + 210), "Think: how would you answer?", font=font("italic", 28), fill=C["dim"], anchor="mm")
             d.text((W / 2, TOP + 250), "Bạn sẽ trả lời thế nào?", font=font("italic", 22), fill=C["dim"], anchor="mm")
@@ -781,8 +792,10 @@ class Slides:
                    font=font("bold", 21), fill=C["red"] if shown[i] else C["dim"], anchor="rm")
 
     def _k_letter(self, img, d, sc, fr):
-        """Thư mẫu: cả lá thư trên trang giấy, đoạn đang đọc tô nền; lề phải ghi vai trò từng đoạn và số từ."""
-        px0, px1, py0, py1 = 60, 890, TOP, 702
+        """Thư mẫu: cả lá thư trên trang giấy, đoạn đang đọc tô nền; lề phải ghi vai trò từng đoạn và số từ. Lúc có lời dẫn, lời nhận
+        xét (không phải chữ trong thư) thì trang giấy thu lại, nhường chỗ cho khung lời."""
+        aside = beside_letter(sc, fr)
+        px0, px1, py0, py1 = 60, 890, TOP, 552 if aside else 702
         d.rounded_rectangle((px0 + 4, py0 + 4, px1 + 4, py1 + 4), 14, fill=C["line"])
         d.rounded_rectangle((px0, py0, px1, py1), 14, fill="#FFFDF8", outline=C["line"], width=2)
         width = px1 - px0 - 64
@@ -805,7 +818,7 @@ class Slides:
 
         size = 23
         f, step, boxes, end = layout(size)
-        while end > py1 - 18 and size > 14:
+        while end > py1 - 18 and size > (17 if aside else 14):   # thư dài: phần dưới khuất sau khung lời trong lúc nghe lời dẫn
             size -= 1
             f, step, boxes, end = layout(size)
         for i, (y, rows) in enumerate(boxes):
@@ -817,7 +830,7 @@ class Slides:
                 d.text((px0 + 32, y + k * step), r, font=f, fill=C["ink"] if fr.focus is None or on else "#5F5852")
         # lề phải: người đang đọc, vai trò từng đoạn, số từ
         nx = px1 + 30
-        if fr.speaker:  # góc trên bên phải trang thư, ngang dòng lời chào (dòng ngắn)
+        if fr.speaker and not aside:  # góc trên bên phải trang thư, ngang dòng lời chào (dòng ngắn)
             sp = self.L.speakers[fr.speaker]
             cx = chip_x
             self._avatar(d, cx, py0 + 26, 18, fr.speaker)

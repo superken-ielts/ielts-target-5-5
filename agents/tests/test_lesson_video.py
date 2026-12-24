@@ -775,7 +775,7 @@ def test_ielts_unit11_videos_book_pictures_and_answers_after():
     này là phần Viết — docs/agent-hoc-tap/06 mục 3h, 8.7."""
     stems, tracks = _check_ielts_unit_videos("U11")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U11_VIDEOS) and len(stems) >= 7   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert set(stems) <= set(U11_VIDEOS) and len(stems) >= 9   # đưa lên từng phần, đủ 13 video thì siết lại
     assert tracks <= {"U11-L1B", "U11-L2A"}
     ads = [s.image for s in sc.load(REAL / "lessons" / "U11-reading-2.yaml").scenes if s.image and s.image.page == 144 and s.image.rotate]
     assert ads and all(im.rotate == 3 for im in ads)   # quảng cáo FEELGOOD in nghiêng 3 độ
@@ -1427,6 +1427,27 @@ def test_image_grid_mcq_wrap_and_long_passage(tmp_path):
     with pytest.raises((ValidationError, ValueError)):
         sc.Lesson.model_validate(data)
 
+
+
+def test_letter_scene_shows_the_words_spoken_beside_the_letter(tmp_path):
+    """Đợt 56 (U11-consolidation-1): câu dẫn, câu nhận xét trong cảnh letter không phải chữ trong thư nên phải hiện ở khung lời
+    (đợt 48, người học: "ko được ẩn transcript"), trang thư thu lại nhường chỗ; lúc đọc thư thì thư dùng cả chiều cao như cũ."""
+    from lesson_video.slides import C, beside_letter
+    data = copy.deepcopy(WRITING)
+    data["scenes"] = [{"kind": "letter", "items": [{"text": "Dear Sam,"}, {"text": "It was a good day at the beach with my sister."}],
+                       "lines": [{"a": "Now listen to the letter."}, {"read": "b", "focus": 0}, {"read": "b", "focus": 1},
+                                 {"a": "Good."}, {"b": "It was a good day at the beach."}]}]
+    lesson = sc.Lesson.model_validate(data)
+    slides = Slides(lesson, mini_book(tmp_path))
+    tl = timeline.build(lesson, tts.Silent(), say=quiet)
+    spoken = {fr.text: fr for fr in tl.frames if fr.text}
+    assert [beside_letter(lesson.scenes[0], fr) for fr in spoken.values()] == [True, False, False, True, False]
+    rgb = lambda c: tuple(int(c[k:k + 2], 16) for k in (1, 3, 5))
+    for fr in spoken.values():
+        img, beside = slides.render(fr, 0.5), beside_letter(lesson.scenes[0], fr)
+        bar = lesson.speakers[fr.speaker].color if beside else C["bg"]          # vạch màu người nói bên trái khung lời
+        assert img.getpixel((44, 633)) == rgb(bar), fr.text
+        assert img.getpixel((470, 690)) == rgb(C["card"] if beside else "#FFFDF8"), fr.text   # khung lời / trang thư
 
 
 def test_image_rotate_levels_tilted_printing(tmp_path):
