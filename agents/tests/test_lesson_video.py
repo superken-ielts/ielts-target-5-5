@@ -775,8 +775,10 @@ def test_ielts_unit11_videos_book_pictures_and_answers_after():
     này là phần Viết — docs/agent-hoc-tap/06 mục 3h, 8.7."""
     stems, tracks = _check_ielts_unit_videos("U11")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U11_VIDEOS) and len(stems) >= 5   # đưa lên từng phần, đủ 13 video thì siết lại
+    assert set(stems) <= set(U11_VIDEOS) and len(stems) >= 7   # đưa lên từng phần, đủ 13 video thì siết lại
     assert tracks <= {"U11-L1B", "U11-L2A"}
+    ads = [s.image for s in sc.load(REAL / "lessons" / "U11-reading-2.yaml").scenes if s.image and s.image.page == 144 and s.image.rotate]
+    assert ads and all(im.rotate == 3 for im in ads)   # quảng cáo FEELGOOD in nghiêng 3 độ
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
