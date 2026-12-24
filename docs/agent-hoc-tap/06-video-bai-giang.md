@@ -378,7 +378,7 @@ Unit 4–10 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 56:
 
-### U11 · Health — 5/7 phần có video, 11 video, 1:26:38
+### U11 · Health — 6/7 phần có video, 13 video, 1:42:04
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -393,11 +393,13 @@ Bảng in bằng lệnh `coverage` sau đợt 56:
 | Writing | sách tr. 145–146 | `U11-writing-2` — Writing 2: nouns that help link a text | 6:48 | 14 |
 | Consolidation | sách tr. 147 | `U11-consolidation-1` — Consolidation: tell a story in Speaking Part 2 | 8:49 | 16 |
 | Consolidation | sách tr. 147 | `U11-consolidation-2` — Consolidation: vocabulary and errors | 6:42 | 14 |
-| Exam practice | sách tr. 148–149 | **chưa có video** | — | — |
+| Exam practice | sách tr. 148–149 | `U11-exam-writing-1` — Exam Practice, Writing A–D: health care, plan | 8:10 | 17 |
+| Exam practice | sách tr. 148–149 | `U11-exam-writing-2` — Exam Practice, Writing E–F: write the composition | 7:16 | 17 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 56):** đã có 11 video. Còn làm: Exam practice: Writing. Track 121, 122 có file nên phát thẳng, có phụ đề
-từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript.
+**Kết luận:** Unit 11 có video cho mọi phần có trang trong Course Book (6/7 phần), 13 video, mọi video có hình trong sách
+và theo khuôn đáp án hiện sau (mục 8.7). Track 121, 122 có file nên phát thẳng, có phụ đề từng câu; Track 120, 123, 124
+không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–11 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -547,6 +549,8 @@ từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại 
 | 56 | `U11-writing-2` Writing 2, Exam tip | Bài luận mẫu về cấm hút thuốc (một giọng khác đọc, khung đỏ từng câu), mục đích từng đoạn, năm danh từ tô vàng idea, problem, decision, activity, habit thay cho điều gì, Exam tip, sáu cặp danh từ (incident / event, issue / situation, matter / case), bốn câu tự nối ý | figure, blanks, compare | Suy ra từ bài luận |
 | 56 | `U11-consolidation-1` Consolidation: Speaking A–E, Exam tip | Thẻ đề Phần 2 "a time that you hurt yourself" (in nghiêng, xoay thẳng), mỗi ý trên thẻ cần thì nào, **Track 123 đọc lại** và bốn câu hỏi, bạn ấy nói tốt chưa, **Track 124 đọc lại**: lần hai hay hơn ở đâu, Exam tip, năm cụm mở ý, bài nói mẫu của Tom (gãy cổ tay) và Mai (bỏng tay), đến lượt bạn | figure, bullets, blanks, compare, letter, practice | Theo Tapescript; câu hỏi mở: gợi ý |
 | 56 | `U11-consolidation-2` Consolidation: Vocabulary A–C, Errors | Bốn giới từ (in shape, plenty of, allergic to, suffer from), sáu từ kiểm tra chính tả (hai từ sách in đã đúng sẵn), năm từ tạo từ weigh, fit, allergy, treat, act, năm từ cùng họ, sáu câu sai và lý do, nhìn câu sai nói câu đúng, bốn câu hỏi nói | figure, blanks, pairs, qa, practice | Suy ra |
+| 56 | `U11-exam-writing-1` Exam practice: Writing A–D, Exam tip | Đề luận về chăm sóc sức khỏe: hai ảnh, ba câu hỏi về việc sống lâu, sáu từ của đề, đọc đề và tám cụm từ khóa, ý kiến mạnh hay cân bằng, tám ý chia hai phía, ý của Tom và Mai, Exam tip về mở bài, dàn ý bốn đoạn | figure, qa, vocab, compare, bullets, practice | Câu hỏi mở: gợi ý |
+| 56 | `U11-exam-writing-2` Exam practice: Writing E–F | Xếp bốn câu mở bài, vì sao xếp vậy, chia 40 phút, cụm cho từng đoạn, tự viết bài, bài mẫu ở Answer key (ba dải, khung đỏ từng câu), mỗi đoạn làm gì, sáu chỗ trống lấy từ bài mẫu, thêm ví dụ và ý kiến cho đủ 250 từ, năm điều cần soát, bốn câu hỏi Phần 3, ôn cả Unit 11 | figure, order, qa, timing, bullets, pairs, blanks, letter, practice | Writing F theo Answer key; E suy ra từ bài mẫu |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1124,7 +1128,7 @@ Người học: "Làm Unit 11". 13 video theo khuôn Unit 10 (mục 8.6), đưa 
 | Reading (`U11-reading`) | 142–144 | `U11-reading-1` (Reading 1–2: Fitness club), `U11-reading-2` (Reading 3: FEELGOOD, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
 | Writing (`U11-writing`) | 145–146 | `U11-writing-1` (Writing 1), `U11-writing-2` (Writing 2, Exam tip) | Suy ra | đã lên `main` |
 | Consolidation (`U11-consolidation`) | 147 | `U11-consolidation-1` (Speaking, Track 123–124 đọc lại), `U11-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đã lên `main` |
-| Exam practice (`U11-exam-practice`) | 148–149 | `U11-exam-writing-1` (A–D: đề, ý, dàn ý), `U11-exam-writing-2` (E–F: mở bài, viết bài, bài mẫu) | Answer key Writing F (tr. 271); còn lại suy ra | đang làm |
+| Exam practice (`U11-exam-practice`) | 148–149 | `U11-exam-writing-1` (A–D: đề, ý, dàn ý), `U11-exam-writing-2` (E–F: mở bài, viết bài, bài mẫu) | Answer key Writing F (tr. 271); còn lại suy ra | đã lên `main` |
 
 Cách đã làm ở đợt 56:
 - **Câu "không hẳn" thì nói rõ (tr. 138)**: frozen food xếp U theo ý của sách, video thêm rằng rau đông lạnh vẫn tốt.
@@ -1147,7 +1151,7 @@ Cách đã làm ở đợt 56:
   my, I have, I usually …) rồi so với mục 9.4. Đợt này bắt được Tom "I walk to university" trong khi Tom đi xe máy tới
   trường (`U07-speaking-1`), chỉ đi bộ tới quán cà phê → "I walk to work"; `U11-speaking-1` dựng lại.
 - **Câu nói trong cảnh `letter` mà không phải chữ trong thư nay có phụ đề**: xem trước `U11-consolidation-1` mới thấy Emma
-  dẫn "Now listen to Tom's talk …" mà trên hình chỉ có bài nói, góc trang còn ghi "Emma · đang nói" — sửa công cụ trước
+  dẫn "Now listen to Tom's talk …" mà trên hình chỉ có bài nói, góc trang còn ghi "Emma is reading" — sửa công cụ trước
   khi dựng các video có cảnh này (mục 7).
 - **Track 123–124 không có file**: giám khảo và một sinh viên đọc lại đúng Tapescript, kể cả "um", "err", trong lúc câu
   hỏi vẫn trên hình; hai lần nói đặt cạnh nhau ở cảnh `compare` để thấy các cụm mở ý.
@@ -1156,6 +1160,8 @@ Cách đã làm ở đợt 56:
 - **Luyện "nhìn câu sai, nói câu đúng"**: một dòng vừa đọc đáp án câu 1 vừa gọi "Number two" thì khung đỏ nhảy sang câu 2
   khi đáp án câu 1 còn đang đọc → tách hai dòng: đáp án giữ khung ở câu đang nói, Emma gọi số thì khung mới sang câu sau
   (kèm `pause` cho người học nói).
+- **Bài mẫu của sách chỉ 205 từ, không có ví dụ và ý kiến cuối bài** dù đề yêu cầu — video nói rõ, thêm đoạn của Mai cho
+  đủ 250 từ. Số từ đếm bằng máy; Exam tip ghi mở bài phần Writing "70 words", đếm được 67.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1345,9 +1351,11 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   quá nhiều bài (`U11-speaking-2`); khâu bốn mũi ở đầu gối năm 8 tuổi; tuần trước bỏng tay vì chảo nóng khi vừa nấu ăn vừa
   nói chuyện điện thoại (`U11-speaking-3`); từng đi lớp yoga một tháng rồi bỏ, giờ thích đạp xe (`U11-reading-1`); chú
   luôn ra ngoài hút thuốc (`U11-writing-1`); lúc bỏng tay đang nghe chị kể chuyện vui qua điện thoại
-  (`U11-consolidation-1`).
+  (`U11-consolidation-1`); bà 85 tuổi sống cùng gia đình (`U11-exam-writing-1`); bà cần thuốc mỗi tháng
+  (`U11-exam-writing-2`).
 - Emma: dị ứng phấn hoa (hay fever) mỗi mùa xuân ở Anh, ở Việt Nam thì không; hay đau họng vì nói cả ngày
-  (`U11-speaking-2`); bố mẹ có một con chó già "chỉ cắn giày" (`U11-speaking-3`).
+  (`U11-speaking-2`); bố mẹ có một con chó già "chỉ cắn giày" (`U11-speaking-3`); mẹ thăm một người bạn già ở viện dưỡng
+  lão mỗi cuối tuần (`U11-exam-writing-1`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

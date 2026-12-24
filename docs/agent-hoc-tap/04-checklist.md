@@ -287,7 +287,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 53:* Unit 8 · Time, đưa lên `main` từng phần (P2-88): đủ 11 video, mọi phần có trang trong Course Book.
   - *Đợt 54:* Unit 9 · Money, đưa lên `main` từng phần (P2-90): đủ 12 video, mọi phần có trang trong Course Book.
   - *Đợt 55:* Unit 10 · Feelings, đưa lên `main` từng phần (P2-91): đủ 13 video, mọi phần có trang trong Course Book — hết các unit của Section 2.
-  - *Đợt 56:* Unit 11 · Health, đưa lên `main` từng phần (P2-92): 11 / 13 video.
+  - *Đợt 56:* Unit 11 · Health, đưa lên `main` từng phần (P2-92): đủ 13 video, mọi phần có trang trong Course Book.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -653,8 +653,8 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Answer key chỉ có Listening 3B và Reading 3C — phần còn lại suy ra, ghi ở đầu kịch bản.
   - Công cụ: `phonemes` không báo nhầm tính từ close (a close friend, close to); `check` báo ⚠ câu trả lời của cảnh `qa` chưa mở (thiếu `reveal`).
 
-- [ ] **P2-92** **IELTS Target 5.0 Unit 11 · Health: 13 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 56), theo yêu cầu người học: "Làm Unit 11". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3h, 4, 8.7.
-  - Đã lên `main`: `U11-speaking-1` (7:22), `U11-speaking-2` (8:00), `U11-speaking-3` (7:41), `U11-listening-1` (9:19), `U11-listening-2` (9:09), `U11-reading-1` (7:51), `U11-reading-2` (8:29), `U11-writing-1` (6:28), `U11-writing-2` (6:48), `U11-consolidation-1` (8:49), `U11-consolidation-2` (6:42), tổng 1:26:38, không có khoảng lặng từ 3 giây. Còn làm: Exam practice: Writing.
+- [x] **P2-92** **IELTS Target 5.0 Unit 11 · Health: 13 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 56), theo yêu cầu người học: "Làm Unit 11". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3h, 4, 8.7.
+  - Đã lên `main`: `U11-speaking-1` (7:22), `U11-speaking-2` (8:00), `U11-speaking-3` (7:41), `U11-listening-1` (9:19), `U11-listening-2` (9:09), `U11-reading-1` (7:51), `U11-reading-2` (8:29), `U11-writing-1` (6:28), `U11-writing-2` (6:48), `U11-consolidation-1` (8:49), `U11-consolidation-2` (6:42), `U11-exam-writing-1` (8:10), `U11-exam-writing-2` (7:16) — mọi bài tập trên sách in tr. 138–149, tổng 1:42:04, không có khoảng lặng từ 3 giây.
   - Phát Track 121, 122 có phụ đề từng câu (`work/subs.json`: U11-L1B, L2A); Track 120, 123, 124 không có file: các giọng đọc lại Tapescript.
   - Test: `test_ielts_unit11_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–10 (cả đo khoảng lặng bằng ffmpeg); e2e — thẻ Unit 11.
   - Answer key chỉ có Listening 2A, Reading 3C và bài mẫu Writing F — phần còn lại suy ra, ghi ở đầu kịch bản.
