@@ -378,24 +378,25 @@ Unit 4–10 (mục 9, P2-57).
 
 Bảng in bằng lệnh `coverage` sau đợt 56:
 
-### U11 · Health — 3/7 phần có video, 7 video, 57:52
+### U11 · Health — 4/7 phần có video, 9 video, 1:11:08
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-1` — Vocabulary 1, Speaking 1: healthy habits, your lifestyle | 7:23 | 14 |
+| Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-1` — Vocabulary 1, Speaking 1: healthy habits, your lifestyle | 7:22 | 14 |
 | Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-2` — Vocabulary 2, Speaking 2: health problems and advice | 8:00 | 16 |
 | Speaking & Vocabulary | sách tr. 138–139 | `U11-speaking-3` — Vocabulary 3, Speaking 3: accidents and stories | 7:41 | 18 |
 | Listening | Listening tr. 140–141 | `U11-listening-1` — Listening 1: flow charts (Track 121) | 9:19 | 16 |
 | Listening | Listening tr. 140–141 | `U11-listening-2` — Listening 2: practice with flow charts (Track 122) | 9:09 | 15 |
 | Reading | sách tr. 142–144 | `U11-reading-1` — Reading 1–2: sentence completion, Fitness club | 7:51 | 14 |
 | Reading | sách tr. 142–144 | `U11-reading-2` — Reading 3: sentence completion, FEELGOOD | 8:29 | 20 |
-| Writing | sách tr. 145–146 | **chưa có video** | — | — |
+| Writing | sách tr. 145–146 | `U11-writing-1` — Writing 1: preparing to write about smoking | 6:28 | 14 |
+| Writing | sách tr. 145–146 | `U11-writing-2` — Writing 2: nouns that help link a text | 6:48 | 14 |
 | Consolidation | sách tr. 147 | **chưa có video** | — | — |
 | Exam practice | sách tr. 148–149 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 56):** đã có 7 video. Còn làm: Writing, Consolidation, Exam practice: Writing. Track 121, 122 có file nên
-phát thẳng, có phụ đề từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 56):** đã có 9 video. Còn làm: Consolidation, Exam practice: Writing. Track 121, 122 có file nên phát
+thẳng, có phụ đề từng câu; Track 120, 123, 124 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -541,6 +542,8 @@ phát thẳng, có phụ đề từng câu; Track 120, 123, 124 không có file 
 | 56 | `U11-listening-2` Listening 2, Key vocabulary | Sơ đồ Headaches cắt ba dải, đoán loại từ cho tám chỗ trống, **phát Track 122 có phụ đề**, đáp án theo Answer key kèm nghe lại câu có đáp án, tự đánh giá (2C), treat / relieve / cure, Key vocabulary (a runny nose, a stiff neck …), hai tình huống đi theo sơ đồ | figure, blanks, compare, qa, practice + `track` | Answer key Listening 2A; còn lại suy ra |
 | 56 | `U11-reading-1` Reading 1–2, Task-type tip, Exam tip | Nói về cách giảm cân, sáu từ trước khi đọc, trang web "Fitness club" đọc trọn (khung đỏ ở câu đang đọc), nối bốn đầu câu với bảy đuôi câu, câu làm chứng trong bài cho từng câu, ba cặp nhận xét A / B, hai mẹo | figure, qa, vocab, blanks, practice | Suy ra từ bài đọc |
 | 56 | `U11-reading-2` Reading 3, Exam tip, Key vocabulary | Quảng cáo FEELGOOD (trang in nghiêng, xoay thẳng bằng `rotate`): đọc lướt cả tờ, bốn câu hỏi 3A, đọc lướt hai nửa rồi kể lại điều nhớ được, đọc kỹ ba phần, nối tám đầu câu với mười đuôi câu, bài đọc và đuôi câu cùng ý khác từ, tự đánh giá, mẹo gạch bớt đuôi câu, bốn từ của Key vocabulary | figure, blanks, qa, pairs, compare, practice | Answer key Reading 3C; còn lại suy ra |
+| 56 | `U11-writing-1` Writing 1 | Bốn câu hỏi về hút thuốc xưa và nay, hai ảnh (trên tàu, quán cà phê), sáu từ cho chủ đề, đọc đề 250 từ và gạch từ khóa, ba câu hỏi 1C, nêu ý kiến mạnh hay trình bày hai phía, ý ủng hộ và phản đối, nói dàn ý thành lời | figure, qa, vocab, compare, practice | Câu hỏi mở: gợi ý |
+| 56 | `U11-writing-2` Writing 2, Exam tip | Bài luận mẫu về cấm hút thuốc (một giọng khác đọc, khung đỏ từng câu), mục đích từng đoạn, năm danh từ tô vàng idea, problem, decision, activity, habit thay cho điều gì, Exam tip, sáu cặp danh từ (incident / event, issue / situation, matter / case), bốn câu tự nối ý | figure, blanks, compare | Suy ra từ bài luận |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -571,7 +574,7 @@ Track 111–113 (`U10-consolidation`) dùng lại giám khảo `bm_george` và h
 114.
 
 Unit 11 (đợt 56): Mai có trong mọi video; Track 120 (`U11-speaking-2`) do giọng Anh – Anh `bm_george` đọc, tên trên thẻ là
-Recording (`badge: R`).
+Recording (`badge: R`); bài luận mẫu (`U11-writing-2`) do giọng Student `am_puck` đọc (`badge: S`).
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -643,7 +646,8 @@ thành lưới 2×2 (tranh to gấp đôi); đợt 56: `image: {…, rotate: 3}`
 phương án `mcq` dài tự xuống hai dòng; cảnh `passage` có bài dài thì giữ cỡ chữ
 ≥ 19 bằng cách thu gọn các đoạn không đang giảng còn 2 dòng ("…"), đoạn đang giảng hiện đủ. Đợt 14: cảnh `letter`
 có `roles` (ví dụ `{tom: candidate}`) thì nhãn góc trang là "Tom · candidate — đang nói" thay cho "Tom is reading",
-dùng cho bài nói mẫu trong thi thử.
+dùng cho bài nói mẫu trong thi thử. Đợt 56: câu không phải chữ trong thư (lời dẫn, lời nhận xét) hiện ở khung lời như mọi cảnh
+khác, trang thư thu lại trong lúc đó — không cần khai gì trong kịch bản.
 
 ## 7. Cách đọc (`say`) và những lỗi đã gặp
 
@@ -808,6 +812,12 @@ Những lỗi đã gặp và cách tránh:
   phải thì số dương.
 - **Tên người nói một từ mà dài (đợt 56)**: "Recording" tràn qua viền thẻ ở slide mở đầu, vì `fit` chỉ đếm số dòng → nay
   thu chữ cả khi một từ dài hơn bề ngang. Xem khung hình đầu tiên của video có người nói mới.
+- **Lời dẫn, lời nhận xét trong cảnh `letter` không có chữ (đợt 56)**: cảnh này không vẽ khung lời (đoạn đang đọc tô màu
+  ngay trong thư), nên câu của Emma trước và sau khi đọc thư không hiện ở đâu cả, góc trang còn ghi sai "Emma is reading".
+  Nay câu nào không có trong thư thì hiện ở khung lời (`slides.beside_letter`, test
+  `test_letter_scene_shows_the_words_spoken_beside_the_letter`). Video cũ còn thiếu: danh sách ở file 04 P2-93.
+- **Câu hỏi hai dòng của cảnh `qa` chạm viền ô (đợt 56)**: đuôi chữ p, y ở dòng hai đè lên viền dưới → câu hai dòng nay
+  nằm giữa ô.
 - **Tách đoạn trong một track dài** (Track 33, 4 đoạn hội thoại): khoảng lặng ≥ 1,2 giây giữa các đoạn
   (`silencedetect=noise=-35dB:d=1.2`); kiểm lại bằng Tapescript trước khi dùng mốc.
 - **Từ đồng tự đọc sai** (đợt 14): bộ soát chữ cái / số không bắt được lỗi này. Phiên âm mọi câu có lives, live, record,
@@ -1108,7 +1118,7 @@ Người học: "Làm Unit 11". 13 video theo khuôn Unit 10 (mục 8.6), đưa 
 | Speaking & Vocabulary (`U11-speaking-vocab`) | 138–139 | `U11-speaking-1` (Vocabulary 1, Speaking 1), `U11-speaking-2` (Vocabulary 2, Pronunciation check, Speaking 2), `U11-speaking-3` (Vocabulary 3, Speaking 3, Grammar check) | Track 120 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U11-listening`) | 140–141 | `U11-listening-1` (Listening 1, Track 121, Question-type tip), `U11-listening-2` (Listening 2, Track 122, Key vocabulary) | Answer key Listening 2A; còn lại theo Tapescript | đã lên `main` |
 | Reading (`U11-reading`) | 142–144 | `U11-reading-1` (Reading 1–2: Fitness club), `U11-reading-2` (Reading 3: FEELGOOD, Key vocabulary) | Answer key Reading 3C; còn lại suy ra | đã lên `main` |
-| Writing (`U11-writing`) | 145–146 | `U11-writing-1` (Writing 1), `U11-writing-2` (Writing 2, Exam tip) | Suy ra | đang làm |
+| Writing (`U11-writing`) | 145–146 | `U11-writing-1` (Writing 1), `U11-writing-2` (Writing 2, Exam tip) | Suy ra | đã lên `main` |
 | Consolidation (`U11-consolidation`) | 147 | `U11-consolidation-1` (Speaking, Track 123–124 đọc lại), `U11-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đang làm |
 | Exam practice (`U11-exam-practice`) | 148–149 | `U11-exam-writing-1` (A–D: đề, ý, dàn ý), `U11-exam-writing-2` (E–F: mở bài, viết bài, bài mẫu) | Answer key Writing F (tr. 271); còn lại suy ra | đang làm |
 
@@ -1127,6 +1137,14 @@ Cách đã làm ở đợt 56:
   nghiêng 2 độ, làm giống vậy.
 - **Sách hỏi "Who is the woman in the picture?" nhưng tranh vẽ một người đàn ông** đứng trên cân — video nói rõ và trả lời
   theo tranh.
+- **Bài luận dài**: đọc theo hai dải cho chữ đủ to, khung đỏ từng câu; cảnh cả bài chỉ dùng để chỉ bốn đoạn và năm danh từ
+  tô vàng.
+- **Đối chiếu hồ sơ nhân vật trước khi dựng**: gom mọi câu Tom, Mai, Emma nói về mình (câu trả lời của cảnh `qa`, câu có
+  my, I have, I usually …) rồi so với mục 9.4. Đợt này bắt được Tom "I walk to university" trong khi Tom đi xe máy tới
+  trường (`U07-speaking-1`), chỉ đi bộ tới quán cà phê → "I walk to work"; `U11-speaking-1` dựng lại.
+- **Câu nói trong cảnh `letter` mà không phải chữ trong thư nay có phụ đề**: xem trước `U11-consolidation-1` mới thấy Emma
+  dẫn "Now listen to Tom's talk …" mà trên hình chỉ có bài nói, góc trang còn ghi "Emma · đang nói" — sửa công cụ trước
+  khi dựng các video có cảnh này (mục 7).
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1307,11 +1325,13 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Tom: ăn nhiều đồ chiên với bạn bè; hồi nhỏ ngày nào cũng đạp xe trên các con dốc ở Đà Lạt (`U11-speaking-1`); bị ong đốt
   trong vườn của ông, bị điện giật nhẹ vì cái quạt cũ; gãy cổ tay năm 12 tuổi khi phóng xe đạp xuống dốc, kêu cứu rồi bố
   đưa đi bệnh viện (`U11-speaking-3`); gần nhà có phòng tập nhưng chơi bóng rổ với bạn ở công viên vì miễn phí; tối nào
-  các cô trong phố cũng tập nhảy (`U11-reading-1`); huấn luyện viên bóng rổ rất biết động viên (`U11-reading-2`).
+  các cô trong phố cũng tập nhảy (`U11-reading-1`); huấn luyện viên bóng rổ rất biết động viên (`U11-reading-2`); quán cà
+  phê nơi làm thêm cấm hút thuốc trong nhà mà tối nào cũng kín bàn (`U11-writing-1`).
 - Mai: thích một miếng bánh nhỏ với cà phê sau ngày dài; có người chú hút thuốc nhưng muốn bỏ (`U11-speaking-1`); dị ứng
   nhẹ với mèo (đau mắt khi cho mèo của chị ăn); mẹ bị huyết áp cao, tối nào cũng đi bộ và ăn bớt muối; đau đầu khi chấm
   quá nhiều bài (`U11-speaking-2`); khâu bốn mũi ở đầu gối năm 8 tuổi; tuần trước bỏng tay vì chảo nóng khi vừa nấu ăn vừa
-  nói chuyện điện thoại (`U11-speaking-3`); từng đi lớp yoga một tháng rồi bỏ, giờ thích đạp xe (`U11-reading-1`).
+  nói chuyện điện thoại (`U11-speaking-3`); từng đi lớp yoga một tháng rồi bỏ, giờ thích đạp xe (`U11-reading-1`); chú
+  luôn ra ngoài hút thuốc (`U11-writing-1`).
 - Emma: dị ứng phấn hoa (hay fever) mỗi mùa xuân ở Anh, ở Việt Nam thì không; hay đau họng vì nói cả ngày
   (`U11-speaking-2`); bố mẹ có một con chó già "chỉ cắn giày" (`U11-speaking-3`).
 

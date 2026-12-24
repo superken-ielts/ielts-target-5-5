@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 56 — 24/12/2026: IELTS Target 5.0 Unit 11 · Health — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 55 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading. Còn làm: Writing, Consolidation, Exam practice: Writing.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 55 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing. Còn làm: Consolidation, Exam practice: Writing.
 Checklist P2-92 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3h, 4, 8.7.
 
 ### Yêu cầu
@@ -18,7 +18,7 @@ Người học: "Làm Unit 11" — Unit 11 · Health (sách in tr. 138–149), u
 
 ### Đã làm
 
-- **`U11-speaking-1`** (tr. 138, 7:23): mười thói quen lành mạnh / không lành mạnh, các từ tô vàng, cụm đi kèm, nói về lối
+- **`U11-speaking-1`** (tr. 138, 7:22): mười thói quen lành mạnh / không lành mạnh, các từ tô vàng, cụm đi kèm, nói về lối
   sống của mình, bốn câu hỏi Phần 1, bốn lỗi hay gặp.
 - **`U11-speaking-2`** (tr. 138–139, 8:00): sáu vấn đề sức khỏe, sáu từ thêm, bốn từ -ough (Track 120 không có file: một
   giọng Anh – Anh đọc lại), hỏi về sức khỏe và cho lời khuyên với should.
@@ -32,25 +32,36 @@ Người học: "Làm Unit 11" — Unit 11 · Health (sách in tr. 138–149), u
   câu làm chứng, ba cặp nhận xét, Task-type tip và Exam tip.
 - **`U11-reading-2`** (tr. 143–144, 8:29): quảng cáo FEELGOOD xoay thẳng, đọc lướt rồi đọc kỹ, tám đầu câu – mười đuôi câu
   theo Answer key, tự đánh giá, Exam tip, Key vocabulary.
+- **`U11-writing-1`** (tr. 145, 6:28): hai ảnh xưa – nay về hút thuốc, phân tích đề 250 từ, hai cách trình bày ý kiến, ý
+  hai phía.
+- **`U11-writing-2`** (tr. 146, 6:48): bài luận mẫu, mục đích từng đoạn, danh từ chung nối ý, Exam tip, sáu cặp danh từ dễ
+  nhầm.
 - **Phụ đề audio**: chép lời U11-L1B, U11-L2A bằng `transcribe` (`work/transcripts/`), soát với Tapescript (tr. 303–304)
   vào `work/subs.json`, ghi `sub` bằng `subs --write`.
 - **`image.rotate`**: tùy chọn mới của kịch bản cho trang in nghiêng (quảng cáo FEELGOOD 3 độ, thẻ đề tr. 147 2 độ), có
   test; kịch bản cũ không ghi thì hình vẽ như trước.
 - **Slide mở đầu**: tên người nói chỉ một từ mà dài ("Recording") nay thu chữ cho vừa thẻ; dựng lại `U11-speaking-2` trước
   khi đưa lên.
+- **`U11-speaking-1` dựng lại** (đã lên `main` cùng phần đầu): Tom nói "I walk to university" trái hồ sơ nhân vật (Tom đi
+  xe máy tới trường) → "I walk to work", quán cà phê cách 10 phút đi bộ.
+- **Cảnh `letter`: lời dẫn, lời nhận xét hiện ở khung lời** (trước đây chỉ có đoạn thư đang đọc là có chữ, trái với "ko
+  được ẩn transcript"): trang thư thu lại trong lúc đó, đọc thư thì to như cũ; có test. 64 video cũ có câu như vậy giữ
+  nguyên ("ko sửa cái cũ"), danh sách ở P2-93.
+- **Câu hỏi hai dòng của cảnh `qa`** nằm giữa ô (trước đây đuôi chữ p, y của dòng hai chạm viền dưới); dựng lại
+  `U11-writing-1` trước khi đưa lên.
 - Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
 
 ### File
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U11-speaking-1`, `U11-speaking-2`, `U11-speaking-3`, `U11-listening-1`, `U11-listening-2`, `U11-reading-1`, `U11-reading-2` (`.yaml`, `.mp4`), `lessons.json` | 7 video Unit 11 |
+| `books/ielts_target_5_0/lessons/` `U11-speaking-1`, `U11-speaking-2`, `U11-speaking-3`, `U11-listening-1`, `U11-listening-2`, `U11-reading-1`, `U11-reading-2`, `U11-writing-1`, `U11-writing-2` (`.yaml`, `.mp4`), `lessons.json` | 9 video Unit 11 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U11-L1B`, `U11-L2A` (`.json`, `.txt`) | Phụ đề Track 121, 122 |
-| `agents/lesson_video/script.py`, `slides.py`, `agents/README.md` | `image.rotate`; `fit` thu chữ cả khi một từ dài hơn bề ngang |
-| `agents/tests/test_lesson_video.py` | Test video Unit 11 (hàm soát chung của Unit 7–10, khoảng lặng đo bằng ffmpeg); test `rotate`; ca "Recording" của test tên dài |
+| `agents/lesson_video/script.py`, `slides.py`, `agents/README.md` | `image.rotate`; `fit` thu chữ cả khi một từ dài hơn bề ngang; cảnh `letter` hiện lời dẫn, nhận xét ở khung lời; câu hỏi hai dòng của `qa` nằm giữa ô |
+| `agents/tests/test_lesson_video.py` | Test video Unit 11 (hàm soát chung của Unit 7–10, khoảng lặng đo bằng ffmpeg); test `rotate`; test phụ đề cảnh `letter`; ca "Recording" của test tên dài |
 | `tests/web/book.e2e.mjs` | Thẻ Unit 11: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
 | `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3h mới, mục 4, mục 6 (`rotate`), mục 7, mục 8.7, mục 9.4 |
-| `docs/agent-hoc-tap/04-checklist.md` | P2-92; đợt 56 ở P2-33 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-92, P2-93; đợt 56 ở P2-33 |
 | `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 56 |
 | `web/index.html`, `web/ielts-companion.html` | Dựng lại |
 
@@ -59,10 +70,10 @@ Người học: "Làm Unit 11" — Unit 11 · Health (sách in tr. 138–149), u
 | Lệnh | Kết quả |
 |---|---|
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
-| `cd agents && python -m pytest -q` | 182 passed, 5 skipped (chạy năm phần cùng lúc) |
+| `cd agents && python -m pytest -q` | 183 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 11: 7 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (7 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 11: 9 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (9 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 55 — 23–24/12/2026: IELTS Target 5.0 Unit 10 · Feelings — video bài giảng
 
