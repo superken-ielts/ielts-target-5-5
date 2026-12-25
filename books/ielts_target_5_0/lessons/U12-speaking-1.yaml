@@ -1,0 +1,350 @@
+# Video bài giảng Unit 12 · Vocabulary 1: climate, Vocabulary 2A: weather conditions (sách in trang 150).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U12-speaking-1.yaml
+# Cách viết: khuôn Unit 11 (đợt 56, file 06 mục 8.7): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Answer key không có trang này — đáp án suy ra: 1A weather, climate, season; 1B spring, summer, autumn, winter; 2A 1→1, 2→3,
+# 3→4, 4→2, 5→1, 6→4, 7→5, 8→2, 9→2, 10→2 (tranh 3 cũng hơi nhiều mây nên câu 8 chọn 3 vẫn được; ví dụ của Speaking 1A tả
+# tranh 2: "There's a storm and it's raining heavily").
+# Phần thêm của video: weather khác climate, khí hậu Việt Nam và Anh, bốn cụm tính từ + danh từ thời tiết (heavy rain, strong wind,
+# thick fog, deep snow), năm câu hỏi luyện nói.
+# Chi tiết mới của nhân vật: Mai thích mùa xuân ở Huế (hoa nở, có Tết); Tom nhớ khí hậu mát ở Đà Lạt; quê ven biển của Emma mùa
+# đông khá ôn hòa, thời tiết thay đổi luôn.
+# Hình trong sách: ba mẩu từ điển, bài 1B, 1C, mười câu và năm ảnh thời tiết của bài 2A tr. 150.
+id: U12-speaking-1
+activity: U12-speaking-vocab
+title: "Unit 12 · Nature"
+subtitle: "Vocabulary 1, 2: climate, seasons and weather"
+title_vi: "Phân biệt weather, climate, season; bốn mùa, mùa khô, mùa mưa; mười câu tả thời tiết theo ảnh trong sách"
+tag: "UNIT 12 · NATURE"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Hello, and welcome to Unit 12: Nature. We start with something that everybody talks about: the weather."
+        say: "Hello, and welcome to Unit twelve: Nature. We start with something that everybody talks about: the weather."
+        vi: "Chào mừng bạn đến với Unit 12: Nature (Thiên nhiên). Bắt đầu với thời tiết."
+      - tom: "Good! It's raining again today."
+        vi: "Hay quá! Hôm nay lại mưa."
+      - emma: "We learn words for the climate, the seasons and the weather. Later in this unit, there are hurricanes and earthquakes, too."
+        vi: "Bài này: khí hậu, các mùa, thời tiết. Sau đó trong unit có cả bão lớn và động đất."
+      - emma: "Try each exercise first. The answers come at the end of the exercise."
+        vi: "Làm từng bài trước, đáp án hiện ở cuối bài."
+
+  - kind: figure
+    chapter: "Vocabulary 1A: ba mẩu từ điển"
+    heading: "Vocabulary 1A · Weather, climate or season?"
+    heading_vi: "Ba mẩu từ điển tr. 150 — mỗi mẩu thiếu một từ"
+    image: {pdf: course-book, page: 151, clip: [55, 160, 540, 292]}
+    items:
+      - {box: [[80, 190.2, 437.2, 202.2], [79.5, 201.8, 302.5, 213.8]]}
+      - {box: [81, 219, 237, 286]}
+      - {box: [237, 219, 381, 280]}
+      - {box: [388, 219, 533, 286]}
+    lines:
+      - emma: "Vocabulary 1: climate. Exercise A. Look at the three dictionary extracts. Which is for weather, which is for climate, and which is for season?"
+        say: "Vocabulary one: climate. Exercise eigh. Look at the three dictionary extracts. Which is for weather, which is for climate, and which is for season?"
+        focus: 0
+        vi: "Ba mẩu từ điển: mẩu nào là weather, climate, season?"
+      - {mai: "The first one: the conditions at a particular place and time, such as sun, rain, wind and temperature.", focus: 1}
+      - {tom: "The second one: the typical weather conditions in a particular area.", focus: 2}
+      - {mai: "The third one: any of the four main periods in the year: winter, spring, summer or autumn.", focus: 3}
+      - emma: "In a dictionary, N means noun, C means you can count it, and U means you can't count it."
+        say: "In a dictionary, en means noun, see means you can count it, and yoo means you can't count it."
+        focus: 1
+        vi: "n = danh từ, [C] = đếm được, [U] = không đếm được."
+      - emma: "Pause the video, and write the three words in the spaces."
+        focus: 0
+        vi: "Tạm dừng video và viết ba từ vào chỗ trống."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Vocabulary 1A: đáp án"
+    heading: "Vocabulary 1A · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi nghe lại từng nghĩa"
+    items:
+      - {n: 1, q: "___ : the conditions at a particular place and time", answer: "weather", tip: "thời tiết: hôm nay, ở đây — không đếm được"}
+      - {n: 2, q: "___ : the typical weather conditions in a particular area", answer: "climate", tip: "khí hậu: thời tiết thường gặp của một vùng, năm này qua năm khác"}
+      - {n: 3, q: "___ : any of the four main periods in the year", answer: "season", tip: "mùa — đếm được: one season, four seasons"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One is weather. The conditions at a particular place and time.", focus: 0}
+      - {tom: "Two is climate. The typical weather conditions in a particular area.", focus: 1}
+      - {mai: "Three is season. Any of the four main periods in the year.", focus: 2}
+
+  - kind: compare
+    chapter: "weather khác climate"
+    heading: "Weather or climate?"
+    heading_vi: "Hai từ hay lẫn — nhìn vào thời gian"
+    items:
+      - {title: "weather", title_vi: "thời tiết: hôm nay, tuần này", lines: ["What's the weather like today?", "We had nice weather. (no a)"]}
+      - {title: "climate", title_vi: "khí hậu: quanh năm, nhiều năm", lines: ["What's the climate like in Da Lat?", "Da Lat has a cool climate."]}
+    lines:
+      - {emma: "What's the difference? The weather can change every day.", focus: 0, vi: "weather có thể thay đổi từng ngày."}
+      - {tom: "What's the weather like today? It's wet!", focus: 0}
+      - {emma: "We can't count weather. So we say nice weather, not a nice weather.", focus: 0, vi: "weather không đếm được: nice weather, không có a."}
+      - {emma: "The climate is the same every year. It belongs to a place.", focus: 1, vi: "climate gắn với một nơi, năm nào cũng gần như nhau."}
+      - {mai: "What's the climate like in Da Lat, Tom?", say: "What's the climate like in Dah Lot, Tom?", focus: 1}
+      - {tom: "Da Lat has a cool climate. I miss it when it's hot in the city!", say: "Dah Lot has a cool climate. I miss it when it's hot in the city!", focus: 1}
+
+  - kind: figure
+    chapter: "Vocabulary 1B: xếp chữ"
+    heading: "Vocabulary 1B · Write the seasons"
+    heading_vi: "Tr. 150 — các chữ cái bị đảo, mỗi từ là một mùa"
+    image: {pdf: course-book, page: 151, clip: [55, 298, 480, 372]}
+    items:
+      - {box: [79, 307, 194, 318]}
+      - {box: [80, 321, 164, 336]}
+      - {box: [168, 321, 262, 336]}
+      - {box: [265, 321, 357, 336]}
+      - {box: [361, 321, 449, 336]}
+    lines:
+      - emma: "Exercise B. Write the seasons below. The letters are in the wrong order."
+        focus: 0
+        vi: "Viết tên các mùa; các chữ cái đang bị đảo thứ tự."
+      - emma: "There are four words, and four seasons. Pause the video, and write them."
+        focus: 0
+        vi: "Bốn từ, bốn mùa. Tạm dừng video và viết ra."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Vocabulary 1B: đáp án"
+    heading: "Vocabulary 1B · Answers"
+    heading_vi: "Bốn mùa trong năm"
+    items:
+      - {n: 1, q: "grinps → ___", answer: "spring", tip: "mùa xuân: in spring"}
+      - {n: 2, q: "mumres → ___", answer: "summer", tip: "mùa hè: in summer"}
+      - {n: 3, q: "nutmua → ___", answer: "autumn", tip: "mùa thu — chữ n cuối câm: /ˈɔːtəm/; người Mỹ nói fall"}
+      - {n: 4, q: "newrit → ___", answer: "winter", tip: "mùa đông: in winter"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "One, spring.", focus: 0}
+      - {tom: "Two, summer.", focus: 1}
+      - {mai: "Three, autumn.", focus: 2}
+      - {tom: "Four, winter.", focus: 3}
+      - emma: "In autumn, we don't say the last letter, N. And in American English, autumn is fall."
+        say: "In autumn, we don't say the last letter, en. And in American English, autumn is fall."
+        focus: 2
+        vi: "autumn: chữ n cuối câm. Tiếng Anh Mỹ gọi là fall."
+      - {emma: "With seasons, use in: in spring, in summer.", say: "With seasons, yooz in: in spring, in summer.", focus: 0, vi: "Mùa đi với in: in spring, in summer."}
+
+  - kind: figure
+    chapter: "Vocabulary 1C: năm câu"
+    heading: "Vocabulary 1C · True for you?"
+    heading_vi: "Tr. 150 — xem các từ tô vàng, đánh dấu câu đúng với bạn"
+    image: {pdf: course-book, page: 151, clip: [55, 338, 480, 472]}
+    items:
+      - {box: [[79.5, 345.2, 413.0, 358.0], [79.5, 357.8, 357.5, 369.0]]}
+      - {box: [96.5, 375, 254.5, 387]}
+      - {box: [96.5, 389, 330.8, 400.5]}
+      - {box: [[96, 401.5, 437.5, 414.5], [96.0, 415.8, 171, 426.2]]}
+      - {box: [96, 428, 336, 440.5]}
+      - {box: [[96, 442.0, 415.8, 453.8], [96.0, 455.2, 260.5, 467.2]]}
+    lines:
+      - emma: "Exercise C. Check the highlighted words and phrases in these sentences, and tick the sentences that are true for you."
+        focus: 0
+        vi: "Xem các từ tô vàng và đánh dấu những câu đúng với bạn."
+      - {mai: "One. In my country there are four seasons.", focus: 1}
+      - {tom: "Two. In my country there is a dry season and a rainy season.", focus: 2}
+      - {mai: "Three. The weather in my country is very changeable. It can be sunny one day and cold and wet the next.", focus: 3}
+      - {tom: "Four. The winters in my country are mild. It is never really cold.", focus: 4}
+      - {mai: "Five. We often have extreme weather in my country. Sometimes it is very hot and sometimes it rains for four or five days.", focus: 5}
+      - emma: "Can you guess the highlighted words? Pause the video, and tick the true sentences."
+        focus: 0
+        vi: "Đoán nghĩa các từ tô vàng. Tạm dừng video và đánh dấu câu đúng với bạn."
+        pause: 1.5
+
+  - kind: vocab
+    chapter: "Vocabulary 1C: các từ tô vàng"
+    heading: "Vocabulary 1C · The highlighted words"
+    heading_vi: "Kiểm tra lại nghĩa bạn đã đoán"
+    items:
+      - {w: "four seasons", vi: "bốn mùa", ex: "In Hanoi, there are four seasons."}
+      - {w: "a dry season", vi: "mùa khô", ex: "It doesn't rain much in the dry season."}
+      - {w: "a rainy season", vi: "mùa mưa", ex: "The rainy season starts in May."}
+      - {w: "changeable", vi: "hay thay đổi", ex: "The weather is very changeable."}
+      - {w: "mild", vi: "ôn hòa, không lạnh lắm", ex: "We had a mild winter."}
+      - {w: "extreme weather", vi: "thời tiết khắc nghiệt", ex: "Storms are extreme weather."}
+    lines:
+      - {emma: "Let's check the words. Four seasons.", focus: 0}
+      - {mai: "In Hanoi, there are four seasons.", say: "In Ha Noi, there are four seasons.", focus: 0}
+      - {emma: "A dry season, and a rainy season.", focus: 1}
+      - {tom: "In the dry season, it doesn't rain much. In the rainy season, I always carry a raincoat!", focus: 2, vi: "raincoat = áo mưa."}
+      - {emma: "Changeable. It changes often. Can you hear the word change?", focus: 3, vi: "change + able: hay thay đổi."}
+      - {emma: "Mild. Not too cold. We say a mild winter, or a mild climate.", focus: 4, vi: "mild: không quá lạnh."}
+      - {emma: "And extreme weather. Very, very hot, very cold, or very wet.", focus: 5, vi: "extreme: ở mức rất cao, khắc nghiệt."}
+
+  - kind: qa
+    chapter: "Vocabulary 1C: so với bạn học"
+    heading: "Vocabulary 1C · Compare with a partner"
+    heading_vi: "Emma, Tom và Mai so câu trả lời — câu của bạn có giống không?"
+    items:
+      - {q: "Are there four seasons in Vietnam?", a: "In the north, yes. But in the south, there are only two: a dry season and a rainy season.", ask: emma, by: mai}
+      - {q: "When is the rainy season in Ho Chi Minh City?", a: "It's from May to November. It often rains in the afternoon.", ask: mai, by: tom}
+      - {q: "Is the weather changeable in England?", a: "Very! It can be sunny one day and cold and wet the next.", ask: tom, by: emma}
+      - {q: "Are the winters in your home town mild?", a: "Yes, quite mild. It's near the sea, so it doesn't often snow.", ask: mai, by: emma}
+      - {q: "Do you have extreme weather in Hue?", a: "Yes, we do. It's very hot in summer, and in autumn, it can rain for four or five days.", ask: tom, by: mai}
+    lines:
+      - {emma: "Now compare with a partner. Mai, are there four seasons in Vietnam?", focus: 0, pause: 0.5}
+      - {mai: "In the north, yes. But in the south, there are only two: a dry season and a rainy season.", reveal: 0}
+      - {mai: "Tom, when is the rainy season in Ho Chi Minh City?", say: "Tom, when is the rainy season in Ho Chee Min City?", focus: 1, pause: 0.5}
+      - {tom: "It's from May to November. It often rains in the afternoon.", reveal: 1}
+      - {tom: "Emma, is the weather changeable in England?", focus: 2, pause: 0.5}
+      - {emma: "Very! It can be sunny one day and cold and wet the next.", reveal: 2}
+      - {mai: "Are the winters in your home town mild?", focus: 3, pause: 0.5}
+      - {emma: "Yes, quite mild. It's near the sea, so it doesn't often snow.", reveal: 3}
+      - {tom: "And Mai, do you have extreme weather in Hue?", say: "And Mai, do you have extreme weather in Whey?", focus: 4, pause: 0.5}
+      - {mai: "Yes, we do. It's very hot in summer, and in autumn, it can rain for four or five days.", reveal: 4}
+
+  - kind: figure
+    chapter: "Vocabulary 2A: mười câu"
+    heading: "Vocabulary 2A · Ten sentences about the weather"
+    heading_vi: "Tr. 150 — xem các từ tô vàng trước, rồi mới nối với ảnh"
+    image: {pdf: course-book, page: 151, clip: [55, 476, 540, 606]}
+    items:
+      - {box: [[79.5, 505.5, 408.0, 518.0], [79.8, 517.5, 314, 529.2]]}
+      - {box: [80, 535, 229, 548]}
+      - {box: [291, 535, 405, 548]}
+      - {box: [80, 548.5, 203, 561]}
+      - {box: [291, 548.5, 466, 561]}
+      - {box: [80, 562, 233, 574]}
+      - {box: [291, 562, 495, 574]}
+      - {box: [80, 575.5, 282, 588]}
+      - {box: [291, 575.5, 530, 588]}
+      - {box: [80, 589, 289, 602]}
+      - {box: [286, 589, 469, 602]}
+    lines:
+      - emma: "Vocabulary 2: weather conditions. Exercise A. Check the highlighted words, and match the sentences with the pictures."
+        say: "Vocabulary two: weather conditions. Exercise eigh. Check the highlighted words, and match the sentences with the pictures."
+        focus: 0
+        vi: "weather conditions = điều kiện thời tiết. Nối câu với ảnh."
+      - {tom: "One. It's very hot and sunny.", focus: 1}
+      - {mai: "Two. It's very windy.", focus: 2}
+      - {tom: "Three. It's freezing cold.", focus: 3}
+      - {mai: "Four. There's a storm. It's stormy.", focus: 4}
+      - {tom: "Five. There's a clear blue sky.", focus: 5}
+      - {mai: "Six. There's a lot of snow. It's snowing.", focus: 6}
+      - {tom: "Seven. It's very foggy. There's a lot of fog.", focus: 7}
+      - {mai: "Eight. It's a bit cloudy. There's quite a lot of cloud.", focus: 8}
+      - {tom: "Nine. It's raining heavily. There's a lot of rain.", focus: 9}
+      - {mai: "Ten. There's thunder and lightning.", focus: 10}
+
+  - kind: figure
+    chapter: "Vocabulary 2A: nối với năm ảnh"
+    heading: "Vocabulary 2A · Match the sentences with the pictures"
+    heading_vi: "Tr. 150 — một ảnh có thể hợp với nhiều câu"
+    image: {pdf: course-book, page: 151, clip: [55, 500, 540, 754]}
+    items:
+      - {box: [59, 612, 531, 751]}
+    lines:
+      - emma: "There are ten sentences, but only five pictures. So some pictures match with more than one sentence."
+        focus: 0
+        vi: "Mười câu, chỉ có năm ảnh: có ảnh hợp với nhiều câu."
+      - emma: "Pause the video, look at the pictures, and write a number for each sentence."
+        vi: "Tạm dừng video, nhìn ảnh và ghi số ảnh cho từng câu."
+        pause: 1.5
+
+  - kind: match
+    chapter: "Vocabulary 2A: đáp án"
+    heading: "Vocabulary 2A · Answers"
+    heading_vi: "Số trong hình tròn đỏ là số ảnh"
+    image: {pdf: course-book, page: 151, clip: [56, 608, 535, 755]}
+    items:
+      - {n: 1, q: "hot and sunny", answer: "1"}
+      - {n: 2, q: "very windy", answer: "3"}
+      - {n: 3, q: "freezing cold", answer: "4"}
+      - {n: 4, q: "a storm / stormy", answer: "2"}
+      - {n: 5, q: "a clear blue sky", answer: "1"}
+      - {n: 6, q: "a lot of snow / snowing", answer: "4"}
+      - {n: 7, q: "foggy / a lot of fog", answer: "5"}
+      - {n: 8, q: "cloudy / a lot of cloud", answer: "2"}
+      - {n: 9, q: "raining heavily", answer: "2"}
+      - {n: 10, q: "thunder and lightning", answer: "2"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One is picture one. A family by the sea. It's very hot and sunny.", focus: 0}
+      - {mai: "Two is picture three. Look at the trees. It's very windy.", focus: 1, vi: "Cây ngả theo gió."}
+      - {tom: "Three is picture four. This person is wearing a hat and gloves. It's freezing cold.", focus: 2, vi: "freezing cold = lạnh cóng; gloves = găng tay."}
+      - {mai: "Four is picture two. There's a storm over the city. It's stormy.", focus: 3}
+      - {tom: "Five is picture one again. There's a clear blue sky.", focus: 4, vi: "a clear blue sky = trời xanh, không một gợn mây."}
+      - {mai: "Six is picture four. There's a lot of snow, but it isn't snowing now.", focus: 5}
+      - {tom: "Seven is picture five. It's very foggy, so the car has its lights on.", focus: 6, vi: "Sương mù dày nên xe bật đèn."}
+      - {mai: "Eight is picture two. There's a lot of dark cloud. Picture three is a bit cloudy, too, so three is also fine.", focus: 7}
+      - {tom: "Nine is picture two. It's raining heavily.", focus: 8}
+      - {mai: "And ten is picture two. There's thunder and lightning.", focus: 9, vi: "thunder = sấm (nghe), lightning = chớp, sét (thấy)."}
+
+  - kind: pairs
+    chapter: "Thêm: từ đi với nhau"
+    heading: "Words that go together · Weather"
+    heading_vi: "Phần thêm: tính từ nào đi với danh từ nào?"
+    options:
+      - {k: a, text: "fog"}
+      - {k: b, text: "rain"}
+      - {k: c, text: "snow"}
+      - {k: d, text: "wind"}
+    items:
+      - {n: 1, q: "heavy …", answer: b}
+      - {n: 2, q: "strong …", answer: d}
+      - {n: 3, q: "thick …", answer: a}
+      - {n: 4, q: "deep …", answer: c}
+    lines:
+      - emma: "In exercise A, it's raining heavily. So we also say heavy rain. Match three more adjectives with the weather."
+        say: "In exercise eigh, it's raining heavily. So we also say heavy rain. Match three more adjectives with the weather."
+        vi: "raining heavily → heavy rain. Nối thêm ba tính từ nữa với danh từ thời tiết."
+      - {mai: "Heavy, strong, thick, deep. And: fog, rain, snow, wind."}
+      - {emma: "Pause the video, and match them.", vi: "Tạm dừng video và nối.", pause: 1.5}
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "Heavy rain. We had heavy rain last night.", focus: 0}
+      - {mai: "A strong wind. There was a strong wind on the beach.", focus: 1}
+      - {tom: "Thick fog. The plane was late because of thick fog.", focus: 2}
+      - {mai: "Deep snow. The children played in the deep snow.", focus: 3}
+      - {emma: "Be careful: not big rain, and not strong rain. Heavy rain.", focus: 0, vi: "Mưa to là heavy rain, không phải big rain hay strong rain."}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Talk about the weather"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời thành tiếng"
+    items:
+      - {q: "What's the weather like today?", hint: "It's … / There's …"}
+      - {q: "How many seasons are there in your area?", hint: "There are … / There's a dry season and …"}
+      - {q: "What are the winters like?", hint: "They're mild. / It's … in winter."}
+      - {q: "What's your favourite season?", hint: "I like … because …"}
+      - {q: "Do you ever have extreme weather?", hint: "Yes. Sometimes there's … / it's …"}
+    lines:
+      - {mai: "My favourite season is spring. There are flowers everywhere in Hue, and it's Tết!", say: "My favourite season is spring. There are flowers everywhere in Whey, and it's Tet!", vi: "Mai thích mùa xuân: hoa nở khắp nơi và có Tết."}
+      - emma: "Lovely! Now it's your turn. Pause the video after each question, and answer it."
+        vi: "Đến lượt bạn: tạm dừng sau mỗi câu và trả lời."
+      - {tom: "What's the weather like today?", focus: 0, pause: 0.5}
+      - {mai: "How many seasons are there in your area?", focus: 1, pause: 0.5}
+      - {tom: "What are the winters like?", focus: 2, pause: 0.5}
+      - {mai: "What's your favourite season?", focus: 3, pause: 0.5}
+      - {tom: "Do you ever have extreme weather?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "weather · climate · season", vi: "thời tiết (từng ngày) · khí hậu (quanh năm) · mùa"}
+      - {en: "a dry season · a rainy season · changeable · mild · extreme", vi: "tả khí hậu một nơi"}
+      - {en: "hot and sunny · windy · freezing cold · foggy · stormy", vi: "tả thời tiết"}
+      - {en: "heavy rain · a strong wind · thick fog · deep snow", vi: "từ đi với nhau"}
+    lines:
+      - {emma: "Let's review. The weather changes every day. The climate belongs to a place. And a year has seasons.", focus: 0}
+      - {mai: "A dry season, a rainy season. Changeable, mild, extreme.", focus: 1}
+      - {tom: "Hot and sunny, windy, freezing cold, foggy, stormy.", focus: 2}
+      - {mai: "Heavy rain, a strong wind, thick fog, deep snow.", focus: 3}
+      - {emma: "In the next lesson: do we say it is, or there is? And we describe these photos.", focus: 3, vi: "Bài sau: it is hay there is? Và tả các ảnh này."}

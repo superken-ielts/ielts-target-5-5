@@ -175,6 +175,13 @@ def text_col(d, items, left: float) -> int:
     return int(left + max(52, 14 + lab_w + 8))
 
 
+def match_col(d, items, x0: float) -> int:
+    """Mép trái cột câu của cảnh `match`: nhãn số vẽ ở x0 + 50, câu bắt đầu ở x0 + 78; từ mười mục trở lên nhãn "10." dính vào
+    chữ đầu câu (đợt 57) thì cả cột câu lùi theo nhãn dài nhất của cảnh."""
+    lab_w = max((d.textlength(f"{it['n']}.", font=font("bold", 21)) for it in items), default=0)
+    return int(x0 + max(78, 50 + lab_w + 8))
+
+
 def tint(c: str, a: float) -> str:
     """Pha màu c với nền trắng (a = độ đậm)."""
     r, g, b = _hex(c)
@@ -519,6 +526,7 @@ class Slides:
         x0 = 60 + bw + 26
         n = len(sc.items)
         rh = self._rows(n, cap=66)
+        tx = match_col(d, sc.items, x0)
         for i, it in enumerate(sc.items):
             y = TOP + i * rh
             key = str(it["n"])
@@ -533,7 +541,7 @@ class Slides:
                 d.ellipse((x0, y + 8, x0 + 36, y + 44), outline=C["dim"], width=2)
                 d.text((x0 + 18, y + 26), "?", font=font("bold", 19), fill=C["dim"], anchor="mm")
             d.text((x0 + 50, y + 14), f"{it['n']}.", font=font("bold", 21), fill=C["red"])
-            block(d, (x0 + 78, y + 14), str(it["q"]), "regular", 21, W - 60 - x0 - 90, C["ink"], max_lines=2,
+            block(d, (tx, y + 14), str(it["q"]), "regular", 21, W - 72 - tx, C["ink"], max_lines=2,
                   lead=1.15, min_size=17)
 
     def _cell(self, d, x, y, rh, text, width, fill=None):

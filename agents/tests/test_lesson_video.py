@@ -674,7 +674,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
 
 
 def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
-    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–56): hình trong sách có khung đỏ, đáp án
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–57): hình trong sách có khung đỏ, đáp án
     hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
     không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
     from lesson_video.slides import caption_cut, scene_missing_glyphs
@@ -781,6 +781,23 @@ def test_ielts_unit11_videos_book_pictures_and_answers_after():
     assert ads and all(im.rotate == 3 for im in ads)   # quảng cáo FEELGOOD in nghiêng 3 độ
     speakers = sc.load(REAL / "lessons" / "U11-consolidation-1.yaml").speakers
     assert [speakers[k].badge for k in ("ex", "s1")] == ["Ex", "S"]
+
+
+U12_VIDEOS = ["U12-consolidation-1", "U12-consolidation-2", "U12-exam-listening-1", "U12-exam-listening-2",
+              "U12-exam-listening-3", "U12-listening-1", "U12-listening-2", "U12-listening-3", "U12-listening-4",
+              "U12-reading-1", "U12-reading-2", "U12-reading-3", "U12-speaking-1", "U12-speaking-2", "U12-speaking-3",
+              "U12-writing-1", "U12-writing-2", "U12-writing-3"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit12_videos_book_pictures_and_answers_after():
+    """Người học (đợt 57): "Làm Unit 12" — Unit 12 · Nature theo khuôn Unit 11, đưa lên main từng phần. Phát đủ sáu file nghe
+    có trong bộ (Track 128–133); Track 126, 127, 134–138 không có file nên các giọng đọc lại Tapescript —
+    docs/agent-hoc-tap/06 mục 3i, 8.8."""
+    stems, tracks = _check_ielts_unit_videos("U12")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 4   # đưa lên từng phần, đủ 18 video thì siết lại
+    assert tracks <= {"U12-L1B", "U12-L1C", "U12-L2B", "U12-L2C", "U12-L4A", "U12-L4B"}
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
@@ -1160,6 +1177,17 @@ def test_blank_sentences_leave_room_for_long_number_labels():
     assert text_col(d, [{"n": 9}, {"n": 12}, {"n": "2a"}], 52) == 52 + 52
     long = text_col(d, [{"n": 9}, {"n": "10a"}, {"n": "10b"}], 52)
     assert long >= 52 + 14 + d.textlength("10a.", font=font("bold", 22)) + 8
+
+
+def test_match_leaves_room_for_two_digit_numbers():
+    """Đợt 57 (`U12-speaking-1`, mười câu nối với năm ảnh): nhãn "10." dính vào chữ đầu câu. Dưới mười mục thì cột câu vẫn ở
+    x0 + 78 như cũ; có nhãn hai chữ số thì cả cột câu lùi, cách nhãn ít nhất 8 điểm ảnh."""
+    from PIL import Image, ImageDraw
+    from lesson_video.slides import font, match_col
+    d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    assert match_col(d, [{"n": k} for k in range(1, 10)], 806) == 806 + 78
+    ten = match_col(d, [{"n": k} for k in range(1, 11)], 806)
+    assert ten > 806 + 78 and ten >= int(806 + 50 + d.textlength("10.", font=font("bold", 21)) + 8)
 
 
 def test_practice_without_wait_is_self_paced(tmp_path):

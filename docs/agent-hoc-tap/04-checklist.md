@@ -288,6 +288,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 54:* Unit 9 · Money, đưa lên `main` từng phần (P2-90): đủ 12 video, mọi phần có trang trong Course Book.
   - *Đợt 55:* Unit 10 · Feelings, đưa lên `main` từng phần (P2-91): đủ 13 video, mọi phần có trang trong Course Book — hết các unit của Section 2.
   - *Đợt 56:* Unit 11 · Health, đưa lên `main` từng phần (P2-92): đủ 13 video, mọi phần có trang trong Course Book.
+  - *Đợt 57:* Unit 12 · Nature, đưa lên `main` từng phần (P2-94): 4 / 18 video.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -665,6 +666,13 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - English Unlimited A2, 14 video (42 câu): Unit 1 `explore`, `target`; Unit 2 `explore`, `lesson-1`, `lesson-2`, `target`; Unit 3 `explore`, `lesson-1`, `target`; Unit 4 `explore`, `target`; Unit 5 `explore`, `lesson-1`, `lesson-2`.
   - Oxford Word Skills Basic, 42 video (85 câu): phần Part 2 mẫu của các unit khó từ Unit 11 (phần lớn chỉ một câu dẫn "Can you start speaking now, please?").
   - Cách sửa: chỉ cần dựng lại, kịch bản không đổi.
+
+- [ ] **P2-94** **IELTS Target 5.0 Unit 12 · Nature: 18 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 57), theo yêu cầu người học: "Làm Unit 12". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3i, 4, 8.8.
+  - Đã lên `main`: `U12-speaking-1` (7:29), `U12-speaking-2` (6:33), `U12-speaking-3` (7:57), `U12-listening-1` (9:54), tổng 31:52, không có khoảng lặng từ 3 giây. Còn làm: Listening (3 video nữa), Reading, Writing, Consolidation, Exam practice: Listening.
+  - Phát Track 128–133 có phụ đề từng câu (`work/subs.json`: U12-L1B, L1C, L2B, L2C, L4A, L4B); Track 126, 127, 134–138 không có file: các giọng đọc lại Tapescript.
+  - Test: `test_ielts_unit12_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–11 (cả đo khoảng lặng bằng ffmpeg); e2e — thẻ Unit 12.
+  - Answer key chỉ có Listening 4B, Reading 3 và bài mẫu Writing 3D — phần còn lại suy ra, ghi ở đầu kịch bản.
+  - Công cụ: cảnh `match` chừa đủ chỗ cho số hai chữ số (có test).
 
 ### Cổng G2
 
