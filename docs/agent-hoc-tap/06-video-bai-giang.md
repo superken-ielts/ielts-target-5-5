@@ -437,7 +437,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 58:
 
-### U13 · Construction — 1/7 phần có video, 4 video, 23:58
+### U13 · Construction — 2/7 phần có video, 7 video, 48:01
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -445,15 +445,17 @@ Bảng in bằng lệnh `coverage` sau đợt 58:
 | Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-2` — Speaking 1: talk about your home | 5:28 | 13 |
 | Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-3` — Vocabulary 2: your neighbourhood | 5:12 | 13 |
 | Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-4` — Speaking 2: contrasting ideas | 7:03 | 16 |
-| Listening | Listening tr. 164–165 | **chưa có video** | — | — |
+| Listening | Listening tr. 164–165 | `U13-listening-1` — Listening 1: describe a building | 5:07 | 13 |
+| Listening | Listening tr. 164–165 | `U13-listening-2` — Listening 2: the Taj Mahal, spelling | 8:40 | 14 |
+| Listening | Listening tr. 164–165 | `U13-listening-3` — Listening 3: the Millennium Dome | 10:17 | 17 |
 | Reading | sách tr. 166–168 | **chưa có video** | — | — |
 | Writing | sách tr. 169–170 | **chưa có video** | — | — |
 | Consolidation | sách tr. 171 | **chưa có video** | — | — |
 | Exam practice | sách tr. 172–173 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 58):** đã có 4 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading. Track
-143, 144 có file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 58):** đã có 7 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Reading. Track 143, 144 có
+file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -627,6 +629,9 @@ Bảng in bằng lệnh `coverage` sau đợt 58:
 | 58 | `U13-speaking-2` Speaking 1, Grammar check, Exam tip | There are six bedrooms / My house has six bedrooms, năm lỗi hay gặp, sáu câu điền, Tom và Mai trả lời đủ mười hai câu hỏi về căn hộ của mình, câu trả lời ngắn → thêm một chi tiết, Exam tip Phần 1 | figure, compare, errors, blanks, qa, practice, bullets | Câu hỏi mở: gợi ý |
 | 58 | `U13-speaking-3` Vocabulary 2 | Sơ đồ con phố và tòa chung cư: ai ở next door, opposite, just down the road, just round the corner, upstairs, downstairs, on the same floor; tám cụm trong câu mới, sáu câu điền, Emma, Tom, Mai kể về hàng xóm | figure, blanks, bullets, vocab, qa, practice | Suy ra từ tranh |
 | 58 | `U13-speaking-4` Speaking 2, Pronunciation check | Bốn bạn vừa thích vừa không thích nhà mình (**Track 140, 141 đọc lại**), bốn cụm nối ý trái ngược (On the other hand, but I guess, However, On the plus side), ngắt sau từ nối (**Track 142 đọc lại**), nối năm cặp câu, câu trả lời mẫu | figure, mcq, compare, blanks, bullets, pairs, qa, practice | Suy ra từ lời nghe |
+| 58 | `U13-listening-1` Listening 1 | Hai thẻ đề Phần 2 (công trình đẹp, công trình xấu), ghi chú một phút, bài nói mẫu của Mai (chùa Thiên Mụ) và Tom (bãi giữ xe), was built / used as / used for, đoán về Taj Mahal trước khi nghe | figure, bullets, blanks, qa, practice | Câu hỏi mở: gợi ý |
+| 58 | `U13-listening-2` Listening 2, Exam tip | Đọc ghi chú và đoán loại từ, **phát trọn Track 143 có phụ đề** (hướng dẫn viên ở Taj Mahal), tám đáp án kèm nghe lại câu, tự đánh giá chính tả A–D, Exam tip, sáu quy tắc chính tả, sáu từ mới, kể lại câu chuyện | figure, blanks, bullets, vocab, practice + `track` | Suy ra từ lời nghe |
+| 58 | `U13-listening-3` Listening 3, Key vocabulary | Đoán vì sao người ta chê mái vòm Thiên niên kỷ, đọc bài tóm tắt, **phát trọn Track 144 có phụ đề** (bài giảng của kiến trúc sư), tám đáp án kèm nghe lại câu, năm câu tự hỏi về chính tả, tám từ mới, năm động từ đặt nhầm chỗ | figure, qa, blanks, vocab, practice, bullets + `track` | Answer key 3B; còn lại suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1310,7 +1315,7 @@ Người học: "tiếp tục" (trả lời câu hỏi "Bạn muốn tôi làm t
 | Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U13-speaking-vocab`) | 162–163 | `U13-speaking-1` (Vocabulary 1), `U13-speaking-2` (Speaking 1, Grammar check, Exam tip), `U13-speaking-3` (Vocabulary 2), `U13-speaking-4` (Speaking 2, Pronunciation check) | Track 140–142 không có file → đọc lại; suy ra | đã lên `main` |
-| Listening (`U13-listening`) | 164–165 | `U13-listening-1` (Listening 1, hai thẻ đề), `U13-listening-2` (Listening 2, Track 143, Exam tip), `U13-listening-3` (Listening 3, Track 144, Key vocabulary) | Answer key 3B; còn lại suy ra từ lời nghe | đang làm |
+| Listening (`U13-listening`) | 164–165 | `U13-listening-1` (Listening 1, hai thẻ đề), `U13-listening-2` (Listening 2, Track 143, Exam tip), `U13-listening-3` (Listening 3, Track 144, Key vocabulary) | Answer key 3B; còn lại suy ra từ lời nghe | đã lên `main` |
 | Reading (`U13-reading`) | 166–168 | `U13-reading-1` (Reading 1–2, hai Exam tip), `U13-reading-2` (3A, 3B câu 1–7), `U13-reading-3` (3B câu 8–17, 3C–D) | Answer key Reading 3B; còn lại suy ra | đang làm |
 | Writing (`U13-writing`) | 169–170 | `U13-writing-1` (Writing 1, Track 145 đọc lại), `U13-writing-2` (Writing 2), `U13-writing-3` (Writing 3, sửa thư) | Answer key Writing 3; còn lại suy ra | đang làm |
 | Consolidation (`U13-consolidation`) | 171 | `U13-consolidation-1` (Speaking, bốn thẻ đề), `U13-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
@@ -1323,6 +1328,11 @@ Cách đã làm ở đợt 58:
   của người đó.
 - **"Tập đọc ba câu" thì ba câu phải có trên hình**: khung Pronunciation check chỉ ghi "sentences 1, 3 and 4" → thêm cảnh
   `bullets` hiện đủ ba câu, dấu | là chỗ ngắt; mỗi câu tách hai dòng thoại, nghỉ 0,25 giây sau từ nối.
+- **Thẻ đề nghiêng hai hướng**: thẻ A `rotate: 3`, thẻ B `rotate: -2`; góc đo bằng cách xoay thử từng 0,1 độ, góc nào các
+  hàng chữ tách rõ nhất thì lấy. Bài nói mẫu dùng `bullets` có thẻ đề bên trái và ghi chú bên phải, khung đỏ chạy theo
+  từng ý của thẻ.
+- **Khung theo câu trên trang ghi chú viết tay**: một dòng có hai câu thì cắt khung ở chỗ chuyển câu, câu qua dòng thì hai
+  khung; phụ đề "dome … and the four towers" tách đôi để câu 3 phát lại đúng nửa đầu.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1542,13 +1552,15 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Tom: bố mẹ có nhà riêng một tầng (bungalow), vườn rộng ở Đà Lạt (`U13-speaking-1`); căn hộ thuê ở tầng bốn một chung cư
   nhỏ xây thập niên 1980, không có thang máy; ba phòng: phòng ngủ, bếp, phòng tắm, không có phòng khách
   (`U13-speaking-2`); hai sinh viên ở tầng trên, ngay trên phòng ngủ, tuần nào cũng mở tiệc; đối diện nhà có quán cà phê
-  rẻ, trường ở ngay cuối đường (`U13-speaking-3`).
+  rẻ, trường ở ngay cuối đường (`U13-speaking-3`); gửi xe tuần hai lần ở một bãi giữ xe bê tông cũ gần chợ, xấu nhưng tiện
+  (`U13-listening-1`).
 - Mai: căn hộ nhỏ, phòng khách có hai cửa sổ lớn và ban công nhiều cây (đọc sách ở đó buổi tối), không có phòng ăn; chấm
   bài ở bàn bếp; chung cư có sân thượng nhìn ra sông Hương (`U13-speaking-2`); bà chủ nhà ở tầng dưới; bố mẹ và bà ở ngay
-  góc phố; chợ bên kia đường, cách năm phút (`U13-speaking-3`).
+  góc phố; chợ bên kia đường, cách năm phút (`U13-speaking-3`); buổi chiều hay đạp xe tới chùa Thiên Mụ ngắm mặt trời lặn
+  (`U13-listening-1`).
 - Emma: bố mẹ ở nhà liền kề (terraced house) gần biển; bà ở một cottage trong làng nhỏ (`U13-speaking-1`); thuê căn hộ
   tầng tám, tòa nhà xây năm 2016 (`U13-speaking-2`); đi làm mất bốn mươi phút xe buýt, đọc sách trên xe
-  (`U13-speaking-4`).
+  (`U13-speaking-4`); từng xem hòa nhạc ở The O2 (mái vòm Thiên niên kỷ) với anh trai Jack (`U13-listening-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
