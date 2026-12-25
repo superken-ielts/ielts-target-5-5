@@ -819,7 +819,7 @@ def test_ielts_unit12_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U12")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 8   # đưa lên từng phần, đủ 18 video thì siết lại
+    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 10   # đưa lên từng phần, đủ 18 video thì siết lại
     assert tracks <= {"U12-L1B", "U12-L1C", "U12-L2B", "U12-L2C", "U12-L4A", "U12-L4B"}
 
 

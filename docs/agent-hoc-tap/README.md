@@ -242,7 +242,7 @@ Writing (8:10; 7:16) — đủ 13 video. File 06 mục 3h, 8.7.
 **Đợt 57 (25/12/2026):** IELTS Target 5.0 **Unit 12 · Nature** (người học: "Làm Unit 12"): 18 video, đưa lên `main` từng
 phần, theo khuôn Unit 11: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 128–133), không có
 khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (7:29; 6:33; 7:57), Listening (9:54; 11:35; 7:57; 9:29), Reading
-(6:51). Còn làm: Reading (2 video nữa), Writing, Consolidation, Exam practice: Listening. File 06 mục 3i, 8.8.
+(6:51; 7:45; 7:57). Còn làm: Writing, Consolidation, Exam practice: Listening. File 06 mục 3i, 8.8.
 
 ## Tóm tắt trong năm dòng
 
