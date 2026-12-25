@@ -1,0 +1,343 @@
+# Video bài giảng Unit 12 · Reading 1: preparing to read, Reading 2A: different types of text (sách in trang 154 và đoạn trích 3 ở đầu
+# trang 155).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U12-reading-1.yaml
+# Cách viết: khuôn Unit 11 (đợt 56, file 06 mục 8.7): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Answer key không có phần này — đáp án suy ra: 1C: 1 a, 2 c, 3 b; 1D: a take cover, stay calm, avoid being injured; b fault lines,
+# release energy, tectonic plates; c grab, scramble, rush; 2A: 1 My earthquake terror (c), 2 The science of earthquakes (b),
+# 3 What to do when there's an earthquake (a). Câu 1A, 1B là câu hỏi mở: câu trả lời mẫu của Tom và Mai.
+# Phần thêm của video: nghĩa và ví dụ của chín từ bài D, đọc to từng câu của ba đoạn trích kèm nghĩa từ khó.
+# Hình trong sách: ảnh và câu hỏi A–B, ba đề mục, ba tranh a–c, khung chín từ, đoạn trích 1–2 tr. 154, đoạn trích 3 tr. 155.
+id: U12-reading-1
+activity: U12-reading
+title: "Unit 12 · Nature"
+subtitle: "Reading 1, 2A: earthquakes, three types of text"
+title_vi: "Chuẩn bị đọc về động đất; đọc lướt ba đoạn trích và nối với đề mục: kể chuyện, khoa học, hướng dẫn"
+tag: "UNIT 12 · NATURE"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 12. We listened to storms and floods. Now, we read about earthquakes."
+        say: "Welcome back to Unit twelve. We listened to storms and floods. Now, we reed about earthquakes."
+        vi: "Phần Reading của Unit 12: động đất (earthquake)."
+      - tom: "One long text?"
+        vi: "Một bài dài ạ?"
+      - emma: "No, three short ones: a story, some science, and some advice. First, we get ready to read."
+        say: "No, three short ones: a story, some science, and some advice. First, we get ready to reed."
+        vi: "Ba bài ngắn: một câu chuyện, một bài khoa học, một bài hướng dẫn."
+
+  - kind: figure
+    chapter: "Reading 1A–B: nhìn ảnh"
+    heading: "Reading 1A–B · What has happened?"
+    heading_vi: "Tr. 154 — nhìn ảnh và trả lời ba câu hỏi"
+    image: {pdf: course-book, page: 155, clip: [56, 122, 536, 290]}
+    items:
+      - {box: [291, 127, 529, 282]}
+      - {box: [[80, 190.2, 263.0, 202.2], [79.2, 201.5, 177.5, 214.2]]}
+      - {box: [[80, 225.2, 275.5, 237.0], [79.5, 237.0, 206, 249.0]]}
+    lines:
+      - emma: "Exercise A. Look at the picture, and talk to a partner. What has happened?"
+        say: "Exercise eigh. Look at the picture, and talk to a partner. What has happened?"
+        focus: 1
+        vi: "Nhìn ảnh: chuyện gì đã xảy ra?"
+      - {emma: "Exercise B. In which parts of the world do earthquakes occur? Why do they occur?", focus: 2, vi: "Động đất hay xảy ra ở đâu trên thế giới? Vì sao? (occur = xảy ra)"}
+      - {emma: "Pause the video, and answer the three questions.", focus: 0, vi: "Tạm dừng video và trả lời ba câu hỏi.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Reading 1A–B: câu trả lời mẫu"
+    heading: "Reading 1A–B · Tom's and Mai's answers"
+    heading_vi: "Câu trả lời mẫu — câu của bạn có thể khác"
+    items:
+      - {q: "What has happened in the picture?", ask: emma, by: tom, a: "There's been an earthquake. Some buildings have fallen down, and there's a car under the stones and wood."}
+      - {q: "In which parts of the world do earthquakes occur?", ask: emma, by: mai, a: "Often in countries around the Pacific Ocean, like Japan, Indonesia and Chile. And in Turkey, Iran and Italy."}
+      - {q: "Why do they occur?", ask: emma, by: tom, a: "I think big pieces of rock move under the ground. But I don't know the science."}
+      - {q: "Are there earthquakes in Vietnam?", ask: emma, by: mai, a: "Yes, there are, but most of them are small. They're usually in the mountains."}
+    lines:
+      - {emma: "What has happened in the picture?", focus: 0}
+      - {tom: "There's been an earthquake. Some buildings have fallen down, and there's a car under the stones and wood.", reveal: 0, vi: "There's been = There has been: vừa có, đã có."}
+      - {emma: "In which parts of the world do earthquakes occur?", focus: 1}
+      - {mai: "Often in countries around the Pacific Ocean, like Japan, Indonesia and Chile. And in Turkey, Iran and Italy.", reveal: 1, vi: "the Pacific Ocean = Thái Bình Dương."}
+      - {emma: "Why do they occur?", focus: 2}
+      - {tom: "I think big pieces of rock move under the ground. But I don't know the science.", reveal: 2}
+      - {emma: "Good guess! We'll read about that. And are there earthquakes in Vietnam?", say: "Good guess! We'll reed about that. And are there earthquakes in Vietnam?", focus: 3}
+      - {mai: "Yes, there are, but most of them are small. They're usually in the mountains.", reveal: 3}
+
+  - kind: figure
+    chapter: "Reading 1C: ba đề mục"
+    heading: "Reading 1C · Three text headings"
+    heading_vi: "Tr. 154 — đọc ba đề mục trước, rồi mới nhìn tranh"
+    image: {pdf: course-book, page: 155, clip: [56, 255, 360, 332]}
+    items:
+      - {box: [[80, 260.0, 274.8, 272.0], [79.5, 272.2, 223, 283.8]]}
+      - {box: [96, 290.5, 265, 301.5]}
+      - {box: [96.5, 304, 186.5, 316]}
+      - {box: [96, 317, 214.5, 329.5]}
+    lines:
+      - {emma: "Exercise C. Look at these three images. Match each to one of the text headings below.", focus: 0, vi: "Nối mỗi tranh với một đề mục."}
+      - {tom: "One. What to do when there's an earthquake.", focus: 1}
+      - {mai: "Two. My earthquake terror.", focus: 2, vi: "terror = nỗi khiếp sợ."}
+      - {tom: "Three. The science of earthquakes.", focus: 3}
+
+  - kind: figure
+    chapter: "Reading 1C: nối tranh"
+    heading: "Reading 1C · Match the images"
+    heading_vi: "Ghi a, b hoặc c cạnh mỗi đề mục"
+    image: {pdf: course-book, page: 155, clip: [56, 255, 536, 480]}
+    items:
+      - {box: [61, 339, 530, 476]}
+    lines:
+      - {emma: "Here are the images. Pause the video, and write A, B or C for each heading.", say: "Here are the images. Pause the video, and write eigh, B or C for each heading.", focus: 0, vi: "Tạm dừng video và ghi a, b, c cho từng đề mục.", pause: 1.5}
+
+  - kind: match
+    chapter: "Reading 1C: đáp án"
+    heading: "Reading 1C · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — chữ trong hình tròn đỏ là tranh"
+    image: {pdf: course-book, page: 155, clip: [58, 336, 533, 479]}
+    items:
+      - {n: 1, q: "What to do when there's an earthquake", answer: "a"}
+      - {n: 2, q: "My earthquake terror", answer: "c"}
+      - {n: 3, q: "The science of earthquakes", answer: "b"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One is A. Somebody is under a strong table. That's advice: what to do.", say: "One is eigh. Somebody is under a strong table. That's advice: what to do.", focus: 0}
+      - {mai: "Two is C. There's a mother with a baby, and plates and pictures are falling. It's my terror, so it's somebody's story.", focus: 1, vi: "Có chữ My: chuyện của một người."}
+      - {tom: "Three is B. It shows the inside of the Earth. That's science.", focus: 2}
+
+  - kind: figure
+    chapter: "Reading 1D: chín từ và cụm từ"
+    heading: "Reading 1D · Check these words and phrases"
+    heading_vi: "Tr. 154 — tra từ mới, rồi nghĩ xem mỗi từ thuộc đề mục nào"
+    image: {pdf: course-book, page: 155, clip: [56, 483, 440, 546]}
+    items:
+      - {box: [[79.5, 486.0, 425.5, 499.2], [79.8, 499.2, 285, 509.8]]}
+      - {box: [86, 515, 107, 529.5]}
+      - {box: [125.5, 516.5, 167, 527]}
+      - {box: [185, 516, 227.5, 528.5]}
+      - {box: [246.5, 516, 309.5, 528.5]}
+      - {box: [328, 516, 368.5, 527.5]}
+      - {box: [85.5, 528, 132.5, 539]}
+      - {box: [150.5, 529, 231, 539]}
+      - {box: [250, 528.5, 314, 539]}
+      - {box: [332, 528, 352.5, 539]}
+    lines:
+      - {emma: "Exercise D. Check these words and phrases. Which of the headings and images do they relate to?", focus: 0, vi: "relate to = liên quan đến."}
+      - {tom: "Grab.", focus: 1, pause: 0.2}
+      - {mai: "Fault lines.", focus: 2, pause: 0.2}
+      - {tom: "Stay calm.", focus: 3, pause: 0.2}
+      - {mai: "Release energy.", focus: 4, pause: 0.2}
+      - {tom: "Scramble.", focus: 5, pause: 0.2}
+      - {mai: "Take cover.", focus: 6, pause: 0.2}
+      - {tom: "Avoid being injured.", focus: 7, pause: 0.2}
+      - {mai: "Tectonic plates.", focus: 8, pause: 0.2}
+      - {tom: "Rush.", focus: 9}
+
+  - kind: pairs
+    chapter: "Reading 1D: từ nào, đề mục nào?"
+    heading: "Reading 1D · Which heading?"
+    heading_vi: "Ghi a, b hoặc c — chữ cái là chữ của tranh"
+    options:
+      - {k: a, text: "What to do when there's an earthquake"}
+      - {k: b, text: "The science of earthquakes"}
+      - {k: c, text: "My earthquake terror"}
+    items:
+      - {n: 1, q: "grab", answer: c}
+      - {n: 2, q: "fault lines", answer: b}
+      - {n: 3, q: "stay calm", answer: a}
+      - {n: 4, q: "release energy", answer: b}
+      - {n: 5, q: "scramble", answer: c}
+      - {n: 6, q: "take cover", answer: a}
+      - {n: 7, q: "avoid being injured", answer: a}
+      - {n: 8, q: "tectonic plates", answer: b}
+      - {n: 9, q: "rush", answer: c}
+    lines:
+      - emma: "Which heading do you think each word is from? You can look up new words. Pause the video, and write A, B or C."
+        say: "Which heading do you think each word is from? You can look up new words. Pause the video, and write eigh, B or C."
+        vi: "Mỗi từ thuộc đề mục nào? Được tra từ điển. Tạm dừng video và ghi a, b, c."
+        pause: 1.5
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "Stay calm, take cover and avoid being injured are advice. They tell you what to do.", focus: 5}
+      - {mai: "Fault lines, release energy and tectonic plates are science words.", focus: 1}
+      - {tom: "Grab, scramble and rush are exciting verbs. They're good for a story.", focus: 0, vi: "Động từ mạnh, gấp gáp, hợp với chuyện kể."}
+
+  - kind: vocab
+    chapter: "Nghĩa của chín từ"
+    heading: "Reading 1D · What do they mean?"
+    heading_vi: "Phần thêm: nghĩa và ví dụ của chín từ, cụm từ"
+    items:
+      - {w: "grab", vi: "chộp lấy, túm lấy", ex: "I grabbed my bag and ran."}
+      - {w: "a fault line", vi: "đường đứt gãy", ex: "There's a fault line under the city."}
+      - {w: "stay calm", vi: "giữ bình tĩnh", ex: "Stay calm and don't shout."}
+      - {w: "release energy", vi: "giải phóng năng lượng", ex: "An earthquake releases a lot of energy."}
+      - {w: "scramble", vi: "loạng choạng leo, chạy (khó khăn)", ex: "We scrambled over the rocks."}
+      - {w: "take cover", vi: "tìm chỗ nấp", ex: "Take cover under a strong table."}
+      - {w: "avoid being injured", vi: "tránh bị thương", ex: "Wear shoes to avoid being injured."}
+      - {w: "a tectonic plate", vi: "mảng kiến tạo", ex: "Tectonic plates move very slowly."}
+      - {w: "rush", vi: "lao đi, chạy vội", ex: "She rushed to the door."}
+    lines:
+      - {emma: "Let's check the meanings. Grab means take quickly.", focus: 0}
+      - {tom: "I grabbed my bag and ran.", focus: 0}
+      - {emma: "A fault line is a long break in the rock of the Earth.", focus: 1}
+      - {emma: "Stay calm: don't be afraid, and don't shout.", focus: 2, vi: "calm: chữ l câm, đọc /kɑːm/."}
+      - {emma: "Release means let something go. An earthquake releases a lot of energy.", focus: 3}
+      - {emma: "Scramble means move with difficulty, often with your hands, too.", focus: 4}
+      - {mai: "We scrambled over the rocks.", focus: 4}
+      - {emma: "Take cover: go under something, or behind something, to be safe.", focus: 5}
+      - {emma: "Injured means hurt. Avoid being injured: don't get hurt.", focus: 6, vi: "avoid + being + V3: tránh bị …"}
+      - {emma: "Tectonic plates are the huge pieces of rock that make the outside of the Earth.", focus: 7}
+      - {emma: "And rush means move as fast as possible.", focus: 8}
+      - {mai: "She rushed to the door.", focus: 8}
+
+  - kind: figure
+    chapter: "Reading 2A: đoạn trích 1"
+    heading: "Reading 2A · Skim extract 1"
+    heading_vi: "Chọn: What to do when there's an earthquake · My earthquake terror · The science of earthquakes"
+    image: {pdf: course-book, page: 155, clip: [56, 558, 536, 662]}
+    items:
+      - {box: [80, 588, 417, 600]}
+      - {box: [80, 604, 530, 660.5]}
+    lines:
+      - emma: "Reading 2: different types of text. Exercise A. Skim each extract, and match it with the correct heading and image."
+        say: "Reading two: different types of text. Exercise eigh. Skim each extract, and match it with the correct heading and image."
+        focus: 0
+        vi: "Đọc lướt từng đoạn trích và nối với đề mục, tranh."
+      - {emma: "Skim means read quickly for the general idea. Don't stop at new words.", say: "Skim means reed quickly for the general idea. Don't stop at new words.", focus: 0, vi: "skim = đọc lướt lấy ý chung, không dừng ở từ mới."}
+      - {emma: "Here's extract one. Pause the video, and skim it. Which heading is it?", focus: 1, vi: "Đoạn 1: tạm dừng video, đọc lướt. Đề mục nào?", pause: 1.5}
+
+  - kind: figure
+    chapter: "Reading 2A: đoạn trích 2"
+    heading: "Reading 2A · Skim extract 2"
+    heading_vi: "Chọn: What to do when there's an earthquake · My earthquake terror · The science of earthquakes"
+    image: {pdf: course-book, page: 155, clip: [76, 661, 536, 750]}
+    items:
+      - {box: [80, 663, 530, 748]}
+    lines:
+      - {emma: "Extract two. Pause the video, skim it, and choose a heading.", focus: 0, vi: "Đoạn 2: tạm dừng video, đọc lướt và chọn đề mục.", pause: 1.5}
+
+  - kind: figure
+    chapter: "Reading 2A: đoạn trích 3"
+    heading: "Reading 2A · Skim extract 3"
+    heading_vi: "Chọn: What to do when there's an earthquake · My earthquake terror · The science of earthquakes"
+    image: {pdf: course-book, page: 156, clip: [76, 55, 536, 130]}
+    items:
+      - {box: [80, 57, 531, 128]}
+    lines:
+      - {emma: "And extract three. Pause the video, skim it, and choose a heading.", focus: 0, vi: "Đoạn 3: tạm dừng video, đọc lướt và chọn đề mục.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Reading 2A: đáp án"
+    heading: "Reading 2A · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi xem dấu hiệu nhận ra"
+    items:
+      - {n: 1, q: "Extract 1 → ___ (image c)", answer: "My earthquake terror", tip: "I, my little boy, we + thì quá khứ: chuyện kể"}
+      - {n: 2, q: "Extract 2 → ___ (image b)", answer: "The science of earthquakes", tip: "layers, tectonic plates, plate boundaries: từ khoa học, sự thật"}
+      - {n: 3, q: "Extract 3 → ___ (image a)", answer: "What to do when there's an earthquake", tip: "drop down, take cover, hold on: câu mệnh lệnh"}
+    lines:
+      - emma: "Here are all the answers. How did you know?"
+        reveal: ["1", "2", "3"]
+        vi: "Đây là toàn bộ đáp án. Vì sao bạn biết?"
+      - {mai: "Extract one has I, we, and my little boy. And the verbs are in the past. It's a story.", focus: 0}
+      - {tom: "Extract two has facts, and long science words: layers, tectonic plates, boundaries.", focus: 1}
+      - {mai: "Extract three tells me what to do: drop down, take cover, hold on.", focus: 2}
+      - {emma: "Great. You didn't need every word. Now, let's read them again, slowly.", say: "Great. You didn't need every word. Now, let's reed them again, slowly.", focus: 0, vi: "Không cần hiểu từng chữ. Giờ ta đọc lại chậm rãi."}
+
+  - kind: figure
+    chapter: "Đọc kỹ đoạn trích 1"
+    heading: "Extract 1 · My earthquake terror"
+    heading_vi: "Mai đọc to — khung đỏ là câu đang đọc"
+    image: {pdf: course-book, page: 155, clip: [76, 602, 536, 662]}
+    items:
+      - {box: [96, 607, 525, 618.5]}
+      - {box: [[96, 620.2, 524.8, 632.8], [96.2, 634.0, 120, 646.5]]}
+      - {box: [120, 634, 473, 646.5]}
+      - {box: [[473.5, 634.0, 528.5, 646.5], [95.5, 648.5, 512, 659.8]]}
+    lines:
+      - {mai: "As soon as I realized the ground was shaking, I rushed into the bathroom, where my little boy was in the bath.", focus: 0, vi: "as soon as = ngay khi; realize = nhận ra; shake = rung lắc."}
+      - {mai: "I knew that he was in a place that was very unsafe – under a window with a huge piece of glass right above his head.", focus: 1, vi: "unsafe = không an toàn; right above = ngay phía trên."}
+      - {mai: "We had practised what to do in case of a quake and we knew where we would be safest.", focus: 2, vi: "in case of = phòng khi; a quake = an earthquake."}
+      - {mai: "Unfortunately, there were no safe places inside the house and we had to try to get out to the garage as quickly as we could.", focus: 3, vi: "unfortunately = không may; get out to = thoát ra tới."}
+
+  - kind: figure
+    chapter: "Đọc kỹ đoạn trích 2"
+    heading: "Extract 2 · The science of earthquakes"
+    heading_vi: "Emma đọc to — khung đỏ là câu đang đọc"
+    image: {pdf: course-book, page: 155, clip: [76, 661, 536, 750]}
+    items:
+      - {box: [96, 665.5, 203, 678]}
+      - {box: [203, 665.5, 467, 678]}
+      - {box: [[467.5, 665.5, 511.5, 678.0], [96.0, 680.0, 513, 691.5]]}
+      - {box: [96, 694, 438.5, 706]}
+      - {box: [[439, 693.8, 517.5, 705.8], [95.8, 707.5, 510.5, 719.8], [95.8, 721.5, 292, 732.8]]}
+      - {box: [[292, 721.5, 487.5, 732.8], [96.0, 734.8, 309.5, 746.0]]}
+    lines:
+      - {emma: "The Earth has four layers. The two top layers make up the thin outer surface of our planet.", focus: 1, vi: "layer = lớp; thin = mỏng; surface = bề mặt; planet = hành tinh."}
+      - {emma: "This outer surface consists of many pieces, tectonic plates, which move around slowly over thousands of years.", focus: 2, vi: "consist of = gồm có."}
+      - {emma: "Sometimes, when these plates collide, they push rock upwards to form mountains.", focus: 3, vi: "collide = va vào nhau; upwards = lên trên; form = tạo thành."}
+      - {emma: "At other times, the edges of the plates, the plate boundaries, become locked when they collide and they release a huge amount of energy that results in an earthquake.", focus: 4, vi: "edge = mép; boundary = ranh giới; locked = bị khóa chặt; result in = dẫn đến."}
+      - {emma: "Almost all earthquakes occur along these plate boundaries, which are known as faults or fault lines.", focus: 5, vi: "be known as = được gọi là."}
+
+  - kind: figure
+    chapter: "Đọc kỹ đoạn trích 3"
+    heading: "Extract 3 · What to do when there's an earthquake"
+    heading_vi: "Tom đọc to — khung đỏ là câu đang đọc"
+    image: {pdf: course-book, page: 156, clip: [76, 55, 536, 130]}
+    items:
+      - {box: [96, 60, 265, 71]}
+      - {box: [[265.5, 60.0, 500.2, 71.2], [95.2, 73.5, 133, 85.5]]}
+      - {box: [134, 73.5, 333.5, 85.5]}
+      - {box: [[334.5, 73.5, 517.8, 85.5], [95.5, 87.0, 246, 99.2]]}
+      - {box: [[247, 87.0, 519.0, 99.2], [95.2, 101.0, 168, 113.0]]}
+      - {box: [169, 101, 406, 113]}
+      - {box: [[407, 101.0, 523.8, 113.0], [95.2, 113.5, 530.5, 128.8]]}
+    lines:
+      - {tom: "If you are indoors, drop down to the floor.", focus: 0, vi: "indoors = trong nhà; drop down = cúi thụp xuống."}
+      - {tom: "Take cover under a strong table or other suitable piece of furniture.", focus: 1, vi: "suitable = phù hợp; a piece of furniture = một món đồ gỗ."}
+      - {tom: "Hold on to it tightly and move with it if necessary.", focus: 2, vi: "hold on to it tightly = bám chặt vào nó."}
+      - {tom: "Remain in the same position until the ground stops shaking and it is safe to move.", focus: 3, vi: "remain = giữ nguyên."}
+      - {tom: "Stay clear of windows, fireplaces and heavy furniture or appliances that may fall over.", focus: 4, vi: "stay clear of = tránh xa; appliance = đồ điện gia dụng."}
+      - {tom: "Stay inside to avoid being injured by falling glass or bricks.", focus: 5, vi: "bricks = gạch."}
+      - {tom: "If you are in a crowded area, take cover where you are. Stay calm and encourage others to do the same.", focus: 6, vi: "crowded = đông người; encourage = khuyến khích."}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Talk about earthquakes"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời thành tiếng"
+    items:
+      - {q: "What causes earthquakes?", hint: "Tectonic plates … and release …"}
+      - {q: "What should you do if you're indoors?", hint: "You should drop … and take …"}
+      - {q: "What should you stay clear of?", hint: "Windows, … and …"}
+      - {q: "Where is the safest place in your home?", hint: "I think it's under … because …"}
+      - {q: "What would you grab before you left the house?", hint: "I'd grab my …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video after each question, and answer it."
+        vi: "Đến lượt bạn: tạm dừng sau mỗi câu và trả lời."
+      - {tom: "What causes earthquakes?", focus: 0, pause: 0.5}
+      - {mai: "What should you do if you're indoors?", focus: 1, pause: 0.5}
+      - {tom: "What should you stay clear of?", focus: 2, pause: 0.5}
+      - {mai: "Where is the safest place in your home?", focus: 3, pause: 0.5}
+      - {tom: "What would you grab before you left the house?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "a story: I, we, my · past verbs · rush, grab, scramble", vi: "chuyện kể"}
+      - {en: "a science text: facts · technical words (tectonic plates)", vi: "bài khoa học"}
+      - {en: "advice: drop down, take cover, hold on, stay calm", vi: "bài hướng dẫn: câu mệnh lệnh"}
+      - {en: "Skim first, then read carefully.", vi: "đọc lướt trước, đọc kỹ sau"}
+    lines:
+      - {emma: "Let's review. A story has I, we and my, and past verbs.", focus: 0}
+      - {tom: "A science text has facts and technical words.", focus: 1}
+      - {mai: "Advice tells you what to do: drop down, take cover, stay calm.", focus: 2}
+      - {emma: "Skim first, then read carefully. In the next lesson, we read the second part of each text.", say: "Skim first, then reed carefully. In the next lesson, we reed the second part of each text.", focus: 3, vi: "Bài sau: phần tiếp theo của ba bài đọc."}

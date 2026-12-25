@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 57 — 25/12/2026: IELTS Target 5.0 Unit 12 · Nature — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 56 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Listening (3 video nữa), Reading, Writing, Consolidation, Exam practice: Listening.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 56 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading. Còn làm: Reading (2 video nữa), Writing, Consolidation, Exam practice: Listening.
 Checklist P2-94 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3i, 4, 8.8.
 
 ### Yêu cầu
@@ -26,7 +26,16 @@ sách ở mọi video, đáp án hiện sau.
   đọc lại), Exam tip, nhiệt độ, đuôi -ture (Track 127 đọc lại).
 - **`U12-listening-1`** (tr. 152, 9:54): đoán theo tranh, Track 128 và 130 phát có phụ đề, tám đáp án kèm nghe lại câu,
   will / likely / should / may, sáu cụm từ đời thường.
-- **`slides.match_col`**: cảnh `match` chừa đủ chỗ cho số hai chữ số ("10." trước đây đè lên chữ của mục), có test.
+- **`U12-listening-2`** (tr. 152–153, 11:35): văn phong trang trọng – thân mật trên hai Tapescript, Exam tip, bốn đoạn của
+  Track 132 phát trọn, nối đoạn với mô tả, năm cặp trang trọng – đời thường.
+- **`U12-listening-3`** (tr. 153, 7:57): Extract 1 (bão cát) và Extract 2 (kỳ nghỉ ở Ai Cập): đọc đề, nghe lại, sáu đáp án
+  theo Answer key kèm câu làm chứng, bảy từ mới.
+- **`U12-listening-4`** (tr. 153, 9:29): Extract 3 (sơ đồ cơn bão) và Extract 4 (lũ), sáu đáp án theo Answer key,
+  hurricane – typhoon – cyclone, tự đánh giá, Key vocabulary.
+- **`U12-reading-1`** (tr. 154–155, 6:51): nói về động đất, ba đề mục và ba tranh, chín từ, đọc trọn ba đoạn trích đầu và
+  nối với đề mục.
+- **`slides.match_col`, `pairs_col`**: cảnh `match` và `pairs` chừa đủ chỗ cho số hai chữ số ("10." trước đây dính vào chữ
+  của mục), có test.
 - **Phụ đề audio**: chép lời U12-L1B, L1C, L2B, L2C, L4A, L4B bằng `transcribe` (`work/transcripts/`), soát với Tapescript
   (tr. 304–306) vào `work/subs.json`, ghi `sub` bằng `subs --write`.
 - Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
@@ -35,7 +44,7 @@ sách ở mọi video, đáp án hiện sau.
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U12-speaking-1`, `U12-speaking-2`, `U12-speaking-3`, `U12-listening-1` (`.yaml`, `.mp4`), `lessons.json` | 4 video Unit 12 |
+| `books/ielts_target_5_0/lessons/` `U12-speaking-1`, `U12-speaking-2`, `U12-speaking-3`, `U12-listening-1`, `U12-listening-2`, `U12-listening-3`, `U12-listening-4`, `U12-reading-1` (`.yaml`, `.mp4`), `lessons.json` | 8 video Unit 12 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U12-L1B`, `U12-L1C`, `U12-L2B`, `U12-L2C`, `U12-L4A`, `U12-L4B` (`.json`, `.txt`) | Phụ đề Track 128–133 |
 | `agents/lesson_video/slides.py` | `match_col`: cảnh `match` chừa chỗ cho số hai chữ số |
 | `agents/tests/test_lesson_video.py` | Test video Unit 12 (hàm soát chung của Unit 7–11, khoảng lặng đo bằng ffmpeg); test `match_col` |
@@ -52,8 +61,8 @@ sách ở mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 185 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 12: 4 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 12: 8 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (8 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 56 — 24/12/2026: IELTS Target 5.0 Unit 11 · Health — video bài giảng
 
