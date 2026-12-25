@@ -405,7 +405,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 57:
 
-### U12 · Nature — 3/7 phần có video, 8 video, 1:07:45
+### U12 · Nature — 3/7 phần có video, 10 video, 1:23:27
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -417,14 +417,15 @@ Bảng in bằng lệnh `coverage` sau đợt 57:
 | Listening | Listening tr. 152–153 | `U12-listening-3` — Listening 4B: sandstorms, a holiday in Egypt | 7:57 | 11 |
 | Listening | Listening tr. 152–153 | `U12-listening-4` — Listening 4B: hurricanes and floods | 9:29 | 13 |
 | Reading | sách tr. 154–156 | `U12-reading-1` — Reading 1, 2A: earthquakes, three types of text | 6:51 | 18 |
+| Reading | sách tr. 154–156 | `U12-reading-2` — Reading 2B–C, 3A: recognize the type of text | 7:45 | 21 |
+| Reading | sách tr. 154–156 | `U12-reading-3` — Reading 3B–E: summary, true – false – not given | 7:57 | 22 |
 | Writing | sách tr. 157–158 | **chưa có video** | — | — |
 | Consolidation | sách tr. 159 | **chưa có video** | — | — |
 | Exam practice | sách tr. 160–161 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 57):** đã có 8 video. Còn làm: Reading (2 video nữa), Writing, Consolidation, Exam practice: Listening.
-Track 128–133 có file nên phát thẳng, có phụ đề từng câu; Track 126, 127, 134–138 không có file nên các giọng đọc lại
-Tapescript.
+**Đang làm (đợt 57):** đã có 10 video. Còn làm: Writing, Consolidation, Exam practice: Listening. Track 128–133 có file
+nên phát thẳng, có phụ đề từng câu; Track 126, 127, 134–138 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -584,6 +585,8 @@ Tapescript.
 | 57 | `U12-listening-3` Listening 4B: Extract 1–2 | Đọc đề trước khi nghe, **phát lại Extract 1 và 2 của Track 132**, điền ba câu về bão cát, chọn a, b, c về chuyến đi Ai Cập, vì sao phương án kia sai, bảy từ mới, bài nói ngắn về thời tiết khắc nghiệt | figure, blanks, mcq, vocab, compare, practice, bullets + `track` | Answer key |
 | 57 | `U12-listening-4` Listening 4B: Extract 3–4, 4C, 4D, Key vocabulary | Sơ đồ cơn bão (eye, eyewall, rain bands) và ghi chú về lũ, **phát lại Extract 3 và 4 của Track 132**, hurricane – typhoon – cyclone, bảy từ mới, tự đánh giá, sáu câu trang trọng hay thân mật | figure, blanks, vocab, practice, bullets + `track` | Answer key 4B; còn lại suy ra |
 | 57 | `U12-reading-1` Reading 1, 2A | Ảnh động đất và ba câu hỏi, nối ba đề mục với ba tranh, chín từ xếp theo ba bài đọc, đọc trọn ba đoạn trích (kể chuyện, khoa học, hướng dẫn) và nối với đề mục | figure, qa, match, pairs, vocab, blanks, practice, bullets | Suy ra |
+| 57 | `U12-reading-2` Reading 2B–C, 3A, Exam tip | Đọc trọn ba đoạn trích tiếp, nối với phần đầu, sáu câu hỏi nhận ra kiểu văn bản, Exam tip (sách in sót chữ used), chọn ba câu đúng về động đất và vì sao ba câu kia sai, bảy từ mới | figure, blanks, vocab, pairs, practice, bullets | Answer key 3A; còn lại suy ra |
+| 57 | `U12-reading-3` Reading 3B–E, Key vocabulary | Bài tóm tắt với từ trong khung (loại từ nào cho mỗi chỗ trống), bốn câu true / false / not given và câu làm chứng trong bài, phân biệt false với not given, tám động từ mới, tự đánh giá | figure, blanks, pairs, practice, bullets | Answer key; Key vocabulary suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1208,7 +1211,7 @@ Người học: "Làm Unit 12". 18 video theo khuôn Unit 11 (mục 8.7), đưa 
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U12-speaking-vocab`) | 150–151 | `U12-speaking-1` (Vocabulary 1, 2A), `U12-speaking-2` (Grammar check, Watch out!, Vocabulary 2B, Speaking 1), `U12-speaking-3` (Speaking 2–3, Exam tip, Pronunciation check) | Track 126, 127 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U12-listening`) | 152–153 | `U12-listening-1` (Listening 1–2, Track 128–131), `U12-listening-2` (Listening 3, 4A, Track 132, Exam tip), `U12-listening-3` (4B Extract 1–2), `U12-listening-4` (4B Extract 3–4, 4C–D, Key vocabulary) | Answer key 4B; còn lại suy ra từ lời nghe | đã lên `main` |
-| Reading (`U12-reading`) | 154–156 | `U12-reading-1` (Reading 1, 2A), `U12-reading-2` (2B–C, 3A, Exam tip), `U12-reading-3` (3B–E, Key vocabulary) | Answer key Reading 3; còn lại suy ra | đang làm |
+| Reading (`U12-reading`) | 154–156 | `U12-reading-1` (Reading 1, 2A), `U12-reading-2` (2B–C, 3A, Exam tip), `U12-reading-3` (3B–E, Key vocabulary) | Answer key Reading 3; còn lại suy ra | đã lên `main` |
 | Writing (`U12-writing`) | 157–158 | `U12-writing-1` (Writing 1, 2A), `U12-writing-2` (2B–C, Track 134 đọc lại), `U12-writing-3` (Writing 3, bài mẫu) | Answer key bài mẫu 3D; còn lại suy ra | đang làm |
 | Consolidation (`U12-consolidation`) | 159 | `U12-consolidation-1` (Speaking, Track 135 đọc lại), `U12-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đang làm |
 | Exam practice (`U12-exam-practice`) | 160–161 | `U12-exam-listening-1` (câu 1–10, Track 136), `-2` (câu 11–16, Track 137), `-3` (câu 17–24, Track 138, Exam tip) | Ba track không có file → đọc lại; Answer key không có → theo Tapescript | đang làm |
@@ -1230,6 +1233,8 @@ Cách đã làm ở đợt 57:
 - **Phụ đề của tiêu đề (`heading_vi`) không được lộ đáp án**: bản nháp ghi "bản tin dự báo — trang trọng" ngay trên cảnh
   làm bài → chỉ ghi câu hỏi.
 - **`mcq` phải khai `options` là danh sách**: khai kiểu `{a: …}` thì trên hình chỉ còn chữ a, b, c.
+- **Ba bài đọc đan xen (tr. 154–155)**: mỗi đoạn trích là một dải riêng, khung đỏ theo từng câu đang đọc; câu nối hai dòng
+  thì hai khung.
 - **Cụm chữ lặp lại trên trang**: Exam tip tr. 152 có hai câu cùng mở đầu "The speaker(s) will sometimes use"; khung đỏ
   tìm theo chữ lấy câu đầu tiên nên khoanh lẫn hai câu → ghi tọa độ tay, rồi soát các khung chồng nhau trong từng cảnh.
 - **Khoảng lặng trước `track`**: đoạn băng có sẵn một quãng lặng ở đầu, cộng `pause: 1.5` của câu "Pause the video" thành
@@ -1434,7 +1439,8 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   chưa đi nước ngoài; một lần ra Hà Nội thăm chị vào tháng Một, trời lạnh và xám, phải mặc hai áo khoác
   (`U12-speaking-2`); nóng nhất từng gặp 38 độ ở TP. Hồ Chí Minh, lạnh nhất 10 độ ở Hà Nội; mùa mưa ít chơi bóng rổ hơn,
   nghỉ hè giúp mẹ ở tiệm hoa (`U12-speaking-3`); tháng trước quên áo mưa, ngồi học trong quần áo ướt (`U12-listening-1`);
-  nếu đi Ai Cập thì đi mùa xuân, không thích 40 độ (`U12-listening-3`).
+  nếu đi Ai Cập thì đi mùa xuân, không thích 40 độ (`U12-listening-3`); thấy bài đọc khoa học khó, định mỗi tuần đọc một
+  bài ngắn (`U12-reading-3`).
 - Mai: thích nhất mùa xuân ở Huế (hoa nở, có Tết); mưa mùa thu có khi kéo dài bốn, năm ngày (`U12-speaking-1`); Huế có
   ngày hè tới 39 độ, đêm mùa đông 12 độ, tháng Một hơi lạnh (`U12-speaking-3`); có lần đi Hội An mùa thu gặp lũ, đi ăn tối
   bằng thuyền (`U12-listening-3`).
