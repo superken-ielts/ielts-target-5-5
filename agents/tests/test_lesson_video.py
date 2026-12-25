@@ -819,8 +819,8 @@ def test_ielts_unit12_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U12")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 15   # đưa lên từng phần, đủ 18 video thì siết lại
-    assert tracks <= {"U12-L1B", "U12-L1C", "U12-L2B", "U12-L2C", "U12-L4A", "U12-L4B"}
+    assert stems == U12_VIDEOS
+    assert tracks == {"U12-L1B", "U12-L1C", "U12-L2B", "U12-L2C", "U12-L4A", "U12-L4B"}
     speakers = sc.load(REAL / "lessons" / "U12-writing-2.yaml").speakers
     assert [speakers[k].badge for k in ("tea", "one", "two", "three", "four")] == ["TE", "1", "2", "3", "4"]
 
@@ -1697,6 +1697,8 @@ def test_phoneme_review_flags_known_misreadings():
         {"a": "Nurses save lives."},                                        # danh từ (số nhiều của life): đúng (đợt 54)
         {"b": "He lives alone."},                                           # lives (động từ) đọc /laɪvz/ → ⚠
         {"a": "A close friend helped me."},                                 # close (tính từ) đọc /kloʊs/: đúng (đợt 55)
+        {"b": "The storm is close, and it's close enough."},                # hai tính từ: đúng (đợt 57)
+        {"a": "The last step is close the lid."},                           # is + close + tân ngữ: vẫn là động từ → ⚠
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
@@ -1706,19 +1708,22 @@ def test_phoneme_review_flags_known_misreadings():
             "The A G V is fast.": "ðɪ ɐ dʒˈiː vˈiː ɪz fˈæst.", "B Eigh Eigh runs it.": "bˈiː ˈeɪ ˈeɪ ɹˈʌnz ɪt.",
             "Mm, I think both.": "ˌɛmˈɛm, aɪ θˈɪŋk bˈoʊθ.", "People record their history.": "pˈiːpəl ɹˈɛkɚd ðɛɹ hˈɪstɚɹi.",
             "It was a new world record.": "ɪt wʌz ɐ nˈuː wˈɜːld ɹˈɛkɚd.", "Nurses save lives.": "nˈɜːsᵻz sˈeɪv lˈaɪvz.",
-            "He lives alone.": "hiː lˈaɪvz ɐlˈoʊn.", "A close friend helped me.": "ɐ klˈoʊs fɹˈɛnd hˈɛlpt mˌiː."}
+            "He lives alone.": "hiː lˈaɪvz ɐlˈoʊn.", "A close friend helped me.": "ɐ klˈoʊs fɹˈɛnd hˈɛlpt mˌiː.",
+            "The storm is close, and it's close enough.": "ðə stˈɔːɹm ɪz klˈoʊs, ænd ɪts klˈoʊs ɪnˈʌf.",
+            "The last step is close the lid.": "ðə lˈæst stˈɛp ɪz klˈoʊs ðə lˈɪd."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
                                       "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
                                       "The A G V is fast.", "B Eigh Eigh runs it.", "Mm, I think both.",
                                       "People record their history.", "It was a new world record.", "Nurses save lives.",
-                                      "He lives alone.", "A close friend helped me."]
+                                      "He lives alone.", "A close friend helped me.",
+                                      "The storm is close, and it's close enough.", "The last step is close the lid."]
     assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False,
-                                                False, True, False]
+                                                False, True, False, False, True]
     assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
     assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
     assert "Hmm" in rows[10].warnings[0] and "re-cord" in rows[11].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 18
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 20
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):
