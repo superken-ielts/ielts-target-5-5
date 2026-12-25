@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 57 — 25/12/2026: IELTS Target 5.0 Unit 12 · Nature — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 56 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation. Còn làm: Exam practice: Listening.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 56 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Listening — đủ 18 video.
 Checklist P2-94 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3i, 4, 8.8.
 
 ### Yêu cầu
@@ -47,8 +47,16 @@ sách ở mọi video, đáp án hiện sau.
   lại), Exam tip, câu trả lời mẫu.
 - **`U12-consolidation-2`** (tr. 159, 6:56): sáu câu hỏi từ vựng, năm câu có chữ gợi ý, chính tả chín từ, sáu câu sai và
   lý do, bốn câu hỏi nói.
+- **`U12-exam-listening-1`** (tr. 160, 7:34): an toàn khi có sấm sét, Track 136 không có file (một giọng đọc lại), đoán
+  loại từ, mười đáp án kèm nghe lại câu, chín từ mới.
+- **`U12-exam-listening-2`** (tr. 160–161, 7:12): gia đình bàn chuyện nghỉ hè, Track 137 không có file (bốn giọng đọc
+  lại), nối sáu câu với người nói, một câu bẫy, mẫu câu bàn kế hoạch.
+- **`U12-exam-listening-3`** (tr. 161, 7:03): bài giảng về tuyết lở, Track 138 không có file (một giọng đọc lại), ba ghi
+  chú, sơ đồ tuyết lở, Exam tip về văn phong, ôn lại Unit 12.
 - **`slides.match_col`, `pairs_col`**: cảnh `match` và `pairs` chừa đủ chỗ cho số hai chữ số ("10." trước đây dính vào chữ
   của mục), có test.
+- **`phonemes` nhận ra tính từ "close"**: "The storm is close", "close enough" đọc /kloʊs/ là đúng nên không còn ⚠ (trước
+  đây chỉ miễn "close friend", "close to"); "close the lid" vẫn báo, có test.
 - **Phụ đề audio**: chép lời U12-L1B, L1C, L2B, L2C, L4A, L4B bằng `transcribe` (`work/transcripts/`), soát với Tapescript
   (tr. 304–306) vào `work/subs.json`, ghi `sub` bằng `subs --write`.
 - **Answer key** của unit này chỉ có Listening 4B, Reading 3 và bài mẫu Writing 3D; phần còn lại suy ra, ghi ở đầu từng
@@ -59,7 +67,7 @@ sách ở mọi video, đáp án hiện sau.
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U12-speaking-1`, `U12-speaking-2`, `U12-speaking-3`, `U12-listening-1`, `U12-listening-2`, `U12-listening-3`, `U12-listening-4`, `U12-reading-1`, `U12-reading-2`, `U12-reading-3`, `U12-writing-1`, `U12-writing-2`, `U12-writing-3`, `U12-consolidation-1`, `U12-consolidation-2` (`.yaml`, `.mp4`), `lessons.json` | 15 video Unit 12 |
+| `books/ielts_target_5_0/lessons/` `U12-speaking-1`, `U12-speaking-2`, `U12-speaking-3`, `U12-listening-1`, `U12-listening-2`, `U12-listening-3`, `U12-listening-4`, `U12-reading-1`, `U12-reading-2`, `U12-reading-3`, `U12-writing-1`, `U12-writing-2`, `U12-writing-3`, `U12-consolidation-1`, `U12-consolidation-2`, `U12-exam-listening-1`, `U12-exam-listening-2`, `U12-exam-listening-3` (`.yaml`, `.mp4`), `lessons.json` | 18 video Unit 12 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U12-L1B`, `U12-L1C`, `U12-L2B`, `U12-L2C`, `U12-L4A`, `U12-L4B` (`.json`, `.txt`) | Phụ đề Track 128–133 |
 | `agents/lesson_video/slides.py` | `match_col`: cảnh `match` chừa chỗ cho số hai chữ số |
 | `agents/tests/test_lesson_video.py` | Test video Unit 12 (hàm soát chung của Unit 7–11, khoảng lặng đo bằng ffmpeg); test `match_col` |
@@ -76,8 +84,8 @@ sách ở mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 185 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 12: 15 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (15 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 12: 18 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (18 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 56 — 24/12/2026: IELTS Target 5.0 Unit 11 · Health — video bài giảng
 
