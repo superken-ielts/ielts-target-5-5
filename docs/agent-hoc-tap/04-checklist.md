@@ -288,7 +288,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 54:* Unit 9 · Money, đưa lên `main` từng phần (P2-90): đủ 12 video, mọi phần có trang trong Course Book.
   - *Đợt 55:* Unit 10 · Feelings, đưa lên `main` từng phần (P2-91): đủ 13 video, mọi phần có trang trong Course Book — hết các unit của Section 2.
   - *Đợt 56:* Unit 11 · Health, đưa lên `main` từng phần (P2-92): đủ 13 video, mọi phần có trang trong Course Book.
-  - *Đợt 57:* Unit 12 · Nature, đưa lên `main` từng phần (P2-94): 10 / 18 video.
+  - *Đợt 57:* Unit 12 · Nature, đưa lên `main` từng phần (P2-94): 13 / 18 video.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -669,7 +669,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Thấy thêm ở đợt 57: `U04-listening-1` có một dòng phụ đề dài hơn đoạn băng phát lại (cảnh nghe lại, "but starting up a business …"); tách dòng khi dựng lại.
 
 - [ ] **P2-94** **IELTS Target 5.0 Unit 12 · Nature: 18 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 57), theo yêu cầu người học: "Làm Unit 12". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3i, 4, 8.8.
-  - Đã lên `main`: `U12-speaking-1` (7:29), `U12-speaking-2` (6:33), `U12-speaking-3` (7:57), `U12-listening-1` (9:54), `U12-listening-2` (11:35), `U12-listening-3` (7:57), `U12-listening-4` (9:29), `U12-reading-1` (6:51), `U12-reading-2` (7:45), `U12-reading-3` (7:57), tổng 1:23:27, không có khoảng lặng từ 3 giây. Còn làm: Writing, Consolidation, Exam practice: Listening.
+  - Đã lên `main`: `U12-speaking-1` (7:29), `U12-speaking-2` (6:33), `U12-speaking-3` (7:57), `U12-listening-1` (9:54), `U12-listening-2` (11:35), `U12-listening-3` (7:57), `U12-listening-4` (9:29), `U12-reading-1` (6:51), `U12-reading-2` (7:45), `U12-reading-3` (7:57), `U12-writing-1` (6:48), `U12-writing-2` (7:37), `U12-writing-3` (7:19), tổng 1:45:11, không có khoảng lặng từ 3 giây. Còn làm: Consolidation, Exam practice: Listening.
   - Phát Track 128–133 có phụ đề từng câu (`work/subs.json`: U12-L1B, L1C, L2B, L2C, L4A, L4B); Track 126, 127, 134–138 không có file: các giọng đọc lại Tapescript.
   - Test: `test_ielts_unit12_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–11 (cả đo khoảng lặng bằng ffmpeg); e2e — thẻ Unit 12.
   - Answer key chỉ có Listening 4B, Reading 3 và bài mẫu Writing 3D — phần còn lại suy ra, ghi ở đầu kịch bản.

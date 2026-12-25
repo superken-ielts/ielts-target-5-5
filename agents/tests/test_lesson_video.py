@@ -819,8 +819,10 @@ def test_ielts_unit12_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U12")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 10   # đưa lên từng phần, đủ 18 video thì siết lại
+    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 13   # đưa lên từng phần, đủ 18 video thì siết lại
     assert tracks <= {"U12-L1B", "U12-L1C", "U12-L2B", "U12-L2C", "U12-L4A", "U12-L4B"}
+    speakers = sc.load(REAL / "lessons" / "U12-writing-2.yaml").speakers
+    assert [speakers[k].badge for k in ("tea", "one", "two", "three", "four")] == ["TE", "1", "2", "3", "4"]
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
