@@ -838,10 +838,12 @@ def test_ielts_unit13_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U13")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U13_VIDEOS) and len(stems) >= 4   # đưa lên từng phần, đủ 17 video thì siết lại
+    assert set(stems) <= set(U13_VIDEOS) and len(stems) >= 7   # đưa lên từng phần, đủ 17 video thì siết lại
     assert tracks <= {"U13-L2B", "U13-L3B"}
     speakers = sc.load(REAL / "lessons" / "U13-speaking-4.yaml").speakers
     assert [speakers[k].badge for k in ("one", "two", "three", "four")] == ["1", "2", "3", "4"]
+    cards = [s.image.rotate for s in sc.load(REAL / "lessons" / "U13-listening-1.yaml").scenes if s.image and s.image.rotate]
+    assert set(cards) == {3, -2}   # hai thẻ đề nghiêng hai hướng, xoay cho chữ nằm ngang
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
