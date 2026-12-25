@@ -1,0 +1,273 @@
+# Video bài giảng Unit 12 · Writing 1: preparing to write, Writing 2A: deciding what to say (sách in trang 157).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U12-writing-1.yaml
+# Cách viết: khuôn Unit 11 (đợt 56, file 06 mục 8.7): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Các bài trên trang là câu hỏi mở, Answer key không có: câu trả lời của Tom và Mai, từ khóa của đề và bảng ý là mẫu.
+# Phần thêm của video: tám từ về sở thú và động vật hoang dã, từ khóa của đề được giải thích bằng lời đơn giản, bốn câu mở đầu nêu ý.
+# Chi tiết mới của nhân vật: Tom đi sở thú ở trung tâm TP. Hồ Chí Minh cùng một người bạn và con gái nhỏ của bạn; Huế không có sở
+# thú, Mai chỉ mới xem voi trên TV.
+# Hình trong sách: hai ảnh sư tử, câu hỏi bài A và B, thẻ đề bài viết, bảng ý bốn cột tr. 157.
+id: U12-writing-1
+activity: U12-writing
+title: "Unit 12 · Nature"
+subtitle: "Writing 1, 2A: zoos, understanding the task"
+title_vi: "Nói về hai bức ảnh và sở thú, tìm từ khóa trong đề bài luận, xếp ý vào bảng bốn cột"
+tag: "UNIT 12 · NATURE"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to the writing part of Unit 12. In the next three lessons, we write a composition about zoos."
+        say: "Welcome to the writing part of Unit twelve. In the next three lessons, we write a composition about zoos."
+        vi: "Ba bài tới: viết một bài luận (composition) về sở thú (zoo)."
+      - tom: "Are zoos good or bad? That's a difficult question!"
+        vi: "Sở thú tốt hay xấu? Câu hỏi khó đấy!"
+      - emma: "It is. So today we don't write yet. We talk, we read the task, and we collect ideas."
+        say: "It is. So today we don't write yet. We talk, we reed the task, and we collect ideas."
+        vi: "Hôm nay chưa viết: nói, đọc đề và gom ý."
+
+  - kind: figure
+    chapter: "Writing 1A: bức ảnh thứ nhất"
+    heading: "Writing 1A · The first picture"
+    heading_vi: "Tr. 157 — con vật gì? Ở đâu?"
+    image: {pdf: course-book, page: 158, clip: [362, 164, 532, 356]}
+    items:
+      - {box: [365.5, 167.5, 528.5, 353]}
+    lines:
+      - {emma: "Writing 1: preparing to write. Exercise A. Look at the two pictures, and answer the questions with a partner.", say: "Writing one: preparing to write. Exercise eigh. Look at the two pictures, and answer the questions with a partner.", vi: "Nhìn hai bức ảnh và trả lời câu hỏi."}
+      - {emma: "This is the first picture. Look at the place, and look at the animals.", focus: 0}
+
+  - kind: figure
+    chapter: "Writing 1A: bức ảnh thứ hai"
+    heading: "Writing 1A · The second picture"
+    heading_vi: "Tr. 157 — ảnh này khác ảnh trước thế nào?"
+    image: {pdf: course-book, page: 158, clip: [362, 360, 532, 556]}
+    items:
+      - {box: [365.5, 363.5, 528.5, 553]}
+    lines:
+      - {emma: "And this is the second picture. What's different?", focus: 0, vi: "Ảnh thứ hai khác gì?"}
+
+  - kind: bullets
+    chapter: "Writing 1A: ba câu hỏi"
+    heading: "Writing 1A · Answer the questions with a partner"
+    heading_vi: "Tr. 157 — trả lời thành câu đầy đủ"
+    image: {pdf: course-book, page: 158, clip: [360, 164, 534, 556]}
+    items:
+      - {en: "What animals can you see in the two pictures?", vi: "Bạn thấy con vật gì trong hai ảnh?"}
+      - {en: "Where are the animals in the two pictures? How are their lives different?", vi: "Chúng ở đâu? Cuộc sống khác nhau thế nào?"}
+      - {en: "Do you think the animals are happier in either of the two environments?", vi: "Chúng có vui hơn ở một trong hai môi trường không?"}
+    lines:
+      - {tom: "One. What animals can you see in the two pictures?", focus: 0}
+      - {mai: "Two. Where are the animals in the two pictures? How are their lives different?", focus: 1}
+      - {tom: "Three. Do you think the animals are happier in either of the two environments?", focus: 2, vi: "either of the two = một trong hai; environment = môi trường."}
+      - {emma: "Pause the video, and answer the three questions.", vi: "Tạm dừng video và trả lời ba câu hỏi.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Writing 1A: câu trả lời mẫu"
+    heading: "Writing 1A · Tom's and Mai's answers"
+    heading_vi: "Câu trả lời mẫu — câu của bạn có thể khác"
+    items:
+      - {q: "What animals can you see in the two pictures?", ask: emma, by: tom, a: "They're lions. There are three in the first picture, and there's one in the second."}
+      - {q: "Where are the animals?", ask: emma, by: mai, a: "The first lions are in the wild, maybe in Africa. The second lion is in a cage in a zoo."}
+      - {q: "How are their lives different?", ask: emma, by: tom, a: "The first lions are free, but they have to hunt for food. The second lion gets food every day, but it can't run around."}
+      - {q: "Are the animals happier in either of the two environments?", ask: emma, by: mai, a: "I think they're happier in the wild. The lion in the cage looks angry."}
+    lines:
+      - {emma: "What animals can you see in the two pictures?", focus: 0}
+      - {tom: "They're lions. There are three in the first picture, and there's one in the second.", reveal: 0}
+      - {emma: "Where are the animals?", focus: 1}
+      - {mai: "The first lions are in the wild, maybe in Africa. The second lion is in a cage in a zoo.", reveal: 1, vi: "in the wild = trong tự nhiên hoang dã; a cage = cái chuồng, lồng."}
+      - {emma: "And how are their lives different?", focus: 2}
+      - {tom: "The first lions are free, but they have to hunt for food. The second lion gets food every day, but it can't run around.", reveal: 2, vi: "hunt = săn mồi."}
+      - {emma: "Are the animals happier in either of the two environments?", focus: 3}
+      - {mai: "I think they're happier in the wild. The lion in the cage looks angry.", reveal: 3}
+
+  - kind: vocab
+    chapter: "Từ vựng: sở thú và thiên nhiên"
+    heading: "Useful words · Zoos and wild animals"
+    heading_vi: "Phần thêm: tám từ, cụm từ sẽ dùng trong bài viết"
+    items:
+      - {w: "a wild animal", vi: "động vật hoang dã", ex: "Tigers are wild animals."}
+      - {w: "in the wild", vi: "trong tự nhiên hoang dã", ex: "Few people see lions in the wild."}
+      - {w: "a cage", vi: "chuồng, lồng", ex: "The lion is in a small cage."}
+      - {w: "hunt", vi: "săn mồi, săn bắn", ex: "Lions hunt at night."}
+      - {w: "cruel", vi: "tàn nhẫn, độc ác", ex: "It's cruel to hit an animal."}
+      - {w: "rare", vi: "hiếm", ex: "Pandas are rare animals."}
+      - {w: "a wildlife park", vi: "vườn thú bán hoang dã, công viên động vật", ex: "You can drive through the wildlife park."}
+      - {w: "natural environment", vi: "môi trường tự nhiên", ex: "The sea is a shark's natural environment."}
+    lines:
+      - {emma: "Here are eight useful words. A wild animal lives free, not with people.", say: "Here are eight useful words. A wild animal livz free, not with people.", focus: 0}
+      - {emma: "In the wild means in nature, not in a zoo.", focus: 1}
+      - {tom: "Few people see lions in the wild.", focus: 1}
+      - {emma: "A cage has metal bars, like in the picture.", focus: 2, vi: "bars = song sắt."}
+      - {emma: "Hunt: follow an animal and kill it for food.", focus: 3}
+      - {emma: "Cruel means very unkind.", focus: 4}
+      - {mai: "It's cruel to hit an animal.", focus: 4}
+      - {emma: "Rare: there aren't many of them.", focus: 5}
+      - {tom: "Pandas are rare animals.", focus: 5}
+      - {emma: "In a wildlife park, the animals have a lot of space, and people often see them from a car.", focus: 6}
+      - {emma: "And an animal's natural environment is the place where it normally lives.", say: "And an animal's natural environment is the place where it normally livz.", focus: 7}
+
+  - kind: figure
+    chapter: "Writing 1B: sở thú ở chỗ bạn"
+    heading: "Writing 1B · Talk about zoos"
+    heading_vi: "Tr. 157 — ba câu hỏi về bạn"
+    image: {pdf: course-book, page: 158, clip: [40, 292, 362, 369]}
+    items:
+      - {box: [79, 297, 315.5, 308]}
+      - {box: [[96, 314.0, 321.0, 325.5], [95.8, 327.5, 257, 338.8]]}
+      - {box: [95, 340, 242, 353]}
+      - {box: [96, 353, 358, 367]}
+    lines:
+      - {emma: "Exercise B. Talk with the same partner. Answer these questions.", focus: 0}
+      - {tom: "One. Do you have a zoo in your town or city? If not, where is the nearest zoo to your hometown?", focus: 1, vi: "Nếu không có, sở thú gần nhất ở đâu?"}
+      - {mai: "Two. Which animals can you see there?", focus: 2}
+      - {tom: "Three. Do you go there often? Do you enjoy going to zoos generally?", focus: 3, vi: "generally = nói chung."}
+      - {emma: "Pause the video, and answer the questions.", focus: 0, vi: "Tạm dừng video và trả lời.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Writing 1B: câu trả lời mẫu"
+    heading: "Writing 1B · Tom and Mai talk about zoos"
+    heading_vi: "Hai câu trả lời khác nhau — bạn giống ai hơn?"
+    items:
+      - {q: "Do you have a zoo in your city, Tom?", ask: emma, by: tom, a: "Yes, there's an old zoo in the centre of Ho Chi Minh City. You can see elephants, giraffes, tigers and a lot of birds."}
+      - {q: "Do you go there often?", ask: emma, by: tom, a: "No, but I went last year with a friend and his little girl. She loved the elephants. I felt sorry for the tigers."}
+      - {q: "And in Hue, Mai?", ask: emma, by: mai, a: "There isn't a zoo in Hue. I've only seen elephants on TV."}
+      - {q: "Do you enjoy going to zoos generally?", ask: emma, by: mai, a: "Not really. I like animals, but I don't like cages. I'd prefer a big wildlife park."}
+    lines:
+      - {emma: "Do you have a zoo in your city, Tom?", focus: 0}
+      - {tom: "Yes, there's an old zoo in the centre of Ho Chi Minh City. You can see elephants, giraffes, tigers and a lot of birds.", say: "Yes, there's an old zoo in the centre of Ho Chee Min City. You can see elephants, giraffes, tigers and a lot of birds.", reveal: 0, vi: "Thảo Cầm Viên; giraffe = hươu cao cổ."}
+      - {emma: "Do you go there often?", focus: 1}
+      - {tom: "No, but I went last year with a friend and his little girl. She loved the elephants. I felt sorry for the tigers.", reveal: 1, vi: "feel sorry for = thấy tội nghiệp cho."}
+      - {emma: "And in Hue, Mai?", say: "And in Whey, Mai?", focus: 2}
+      - {mai: "There isn't a zoo in Hue. I've only seen elephants on TV.", say: "There isn't a zoo in Whey. I've only seen elephants on TV.", reveal: 2}
+      - {emma: "Do you enjoy going to zoos generally?", focus: 3}
+      - {mai: "Not really. I like animals, but I don't like cages. I'd prefer a big wildlife park.", reveal: 3}
+
+  - kind: figure
+    chapter: "Writing 1C: đọc đề bài viết"
+    heading: "Writing 1C · Highlight the key words"
+    heading_vi: "Tr. 157 — tô từ khóa và chắc rằng bạn hiểu phải làm gì"
+    image: {pdf: course-book, page: 158, clip: [56, 374, 362, 547]}
+    items:
+      - {box: [[79.5, 377.5, 345.0, 389.2], [79.2, 389.5, 355, 400.8]]}
+      - {box: [[79, 413.0, 335.5, 424.2], [79.0, 424.2, 187, 436.5]]}
+      - {box: [[79, 440.2, 344.2, 451.5], [79.2, 451.5, 226, 463.2]]}
+      - {box: [[227, 451.5, 332.5, 463.2], [79.2, 464.0, 336.0, 474.5], [78.8, 476.0, 206, 485.8]]}
+      - {box: [79, 491, 228, 502.5]}
+      - {box: [[79.8, 505.8, 309, 517.8], [79.8, 517.9, 317, 529.5]]}
+    lines:
+      - {emma: "Exercise C. Look at the instructions for a writing task. Highlight the key words, and make sure you understand what you have to do.", focus: 0, vi: "Tô từ khóa (key words) của đề."}
+      - {tom: "As part of a class assignment, you have been asked to write about the following topic:", focus: 1, vi: "a class assignment = bài tập của lớp; topic = chủ đề."}
+      - {mai: "Some people think that zoos are cruel and that animals should be left in their natural environment.", focus: 2, vi: "be left in = được để yên trong."}
+      - {tom: "Others say that zoos are important because they are the only place that most children will ever see real wild animals.", focus: 3, vi: "Người khác nói sở thú quan trọng: nơi duy nhất trẻ em thấy thú thật."}
+      - {mai: "What is your opinion on this issue?", focus: 4, vi: "issue = vấn đề; opinion = ý kiến."}
+      - {tom: "Give reasons for your answer and include any relevant examples from your experience. Write about 250 words.", say: "Give reasons for your answer and include any relevant examples from your experience. Write about two hundred and fifty words.", focus: 5, vi: "reasons = lý do; relevant = có liên quan; experience = trải nghiệm."}
+      - {emma: "Pause the video, and highlight the key words.", focus: 0, vi: "Tạm dừng video và tô từ khóa.", pause: 1.5}
+
+  - kind: figure
+    chapter: "Writing 1C: từ khóa"
+    heading: "Writing 1C · The key words"
+    heading_vi: "Tất cả khung đỏ hiện cùng lúc — rồi xem từng nhóm"
+    image: {pdf: course-book, page: 158, clip: [66, 408, 362, 547]}
+    items:
+      - {box: [[180, 440, 241, 451.5], [79, 451.5, 226, 463], [213, 464, 336, 474.5], [113, 491, 167, 502.5], [79, 506, 136, 519], [274, 506, 310, 519], [79, 518, 215, 530], [240.5, 518, 317, 530]]}
+      - {box: [[180, 440, 241, 451.5], [79, 451.5, 226, 463]]}
+      - {box: [213, 464, 336, 474.5]}
+      - {box: [113, 491, 167, 502.5]}
+      - {box: [[79, 506, 136, 519], [274, 506, 310, 519], [79, 518, 215, 530]]}
+      - {box: [240.5, 518, 317, 530]}
+    lines:
+      - {emma: "Here are the key words.", focus: 0, vi: "Các từ khóa của đề."}
+      - {mai: "The first idea is against zoos: zoos are cruel, and animals should be left in their natural environment.", focus: 1, vi: "against = phản đối."}
+      - {tom: "The second idea is for zoos: they're the only place that most children will see wild animals.", focus: 2, vi: "for = ủng hộ."}
+      - {mai: "Then the question: what is your opinion?", focus: 3}
+      - {tom: "I have to give reasons, and examples from my experience.", focus: 4}
+      - {emma: "And you write about 250 words. So talk about both ideas, and then say what you think.", say: "And you write about two hundred and fifty words. So talk about both ideas, and then say what you think.", focus: 5, vi: "Bàn cả hai ý, rồi nêu ý kiến của mình."}
+
+  - kind: figure
+    chapter: "Writing 2A: gom ý vào bảng"
+    heading: "Writing 2A · Brainstorm some points"
+    heading_vi: "Tr. 157 — bốn cột: sở thú (+ / –), môi trường tự nhiên (+ / –)"
+    image: {pdf: course-book, page: 158, clip: [56, 554.2, 534, 762]}
+    items:
+      - {box: [[79.5, 580.8, 425.0, 592.8], [79.0, 592.5, 337, 604.2]]}
+      - {box: [81, 612.5, 180, 757]}
+      - {box: [181, 612.5, 275.5, 757]}
+      - {box: [276.5, 612.5, 402, 757]}
+      - {box: [403, 612.5, 528.5, 757]}
+    lines:
+      - emma: "Writing 2: deciding what to say. Exercise A. Brainstorm some points that you could make in the composition. Organize your points in the columns below."
+        say: "Writing two: deciding what to say. Exercise eigh. Brainstorm some points that you could make in the composition. Organize your points in the columns below."
+        focus: 0
+        vi: "brainstorm = nghĩ nhanh thật nhiều ý; organize = sắp xếp."
+      - {tom: "Column one: good things about zoos. The book gives one idea: the only place that children can see real wild animals.", focus: 1, vi: "Cột 1: điểm tốt của sở thú — sách cho sẵn một ý."}
+      - {mai: "Column two: bad things about zoos.", focus: 2}
+      - {tom: "Column three: good things about the natural environment.", focus: 3}
+      - {mai: "And column four: bad things about the natural environment. That's difficult!", focus: 4}
+      - {emma: "Pause the video, and write two points in each column.", focus: 0, vi: "Tạm dừng video và ghi hai ý cho mỗi cột.", pause: 1.5}
+
+  - kind: compare
+    chapter: "Writing 2A: ý mẫu về sở thú"
+    heading: "Writing 2A · Zoos: plus and minus"
+    heading_vi: "Ý mẫu của Tom và Mai — ý của bạn có thể khác"
+    items:
+      - {title: "Zoos +", title_vi: "điểm tốt của sở thú", lines: ["only place that children can see real wild animals", "keep rare animals safe", "people learn about animals"]}
+      - {title: "Zoos –", title_vi: "điểm xấu của sở thú", lines: ["small cages: animals can't run around", "animals get bored and miserable", "some visitors are cruel to them"]}
+    lines:
+      - {emma: "Here are Tom's and Mai's ideas. First, zoos.", vi: "Ý của Tom và Mai về sở thú."}
+      - {tom: "Zoos are the only place that many children can see real wild animals. They keep rare animals safe. And people learn about animals there.", focus: 0}
+      - {mai: "But the cages are often small, so animals can't run around. They get bored and miserable. And some visitors are cruel to them.", focus: 1, vi: "miserable = khổ sở; visitor = khách tham quan."}
+
+  - kind: compare
+    chapter: "Writing 2A: ý mẫu về tự nhiên"
+    heading: "Writing 2A · Natural environment: plus and minus"
+    heading_vi: "Ý mẫu của Tom và Mai — ý của bạn có thể khác"
+    items:
+      - {title: "Natural environment +", title_vi: "điểm tốt", lines: ["animals are free", "they can hunt and run around", "they live with their families"]}
+      - {title: "Natural environment –", title_vi: "điểm xấu", lines: ["people kill them", "people cut down their forests", "it's expensive to go and see them"]}
+    lines:
+      - {emma: "Next, the natural environment.", vi: "Tiếp theo: môi trường tự nhiên."}
+      - {mai: "In the wild, animals are free. They can hunt and run around. And they live with their families.", focus: 0}
+      - {tom: "But some people kill wild animals, and cut down their forests. And it's expensive to go and see lions in Africa!", focus: 1, vi: "cut down = chặt, đốn; Đi xem sư tử ở châu Phi thì rất tốn kém."}
+      - {emma: "Very good. You don't need all these ideas. Choose three or four, and explain them well.", vi: "Không cần dùng hết: chọn ba, bốn ý và giải thích cho kỹ."}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Turn your points into sentences"
+    heading_vi: "Tạm dừng video sau mỗi câu và nói tiếp bằng ý của bạn"
+    items:
+      - {q: "One good thing about zoos is that …", hint: "children can …"}
+      - {q: "One problem with zoos is that …", hint: "the cages …"}
+      - {q: "In the wild, animals can …", hint: "hunt, …"}
+      - {q: "However, life in the wild can be dangerous because …", hint: "some people …"}
+      - {q: "In my opinion, …", hint: "zoos are … / animals should …"}
+    lines:
+      - emma: "Now it's your turn. Finish each sentence with your own idea. Pause the video after each one."
+        vi: "Đến lượt bạn: hoàn thành mỗi câu bằng ý của mình."
+      - {tom: "One good thing about zoos is that …", say: "One good thing about zoos is that, blank.", focus: 0, pause: 0.5}
+      - {mai: "One problem with zoos is that …", say: "One problem with zoos is that, blank.", focus: 1, pause: 0.5}
+      - {tom: "In the wild, animals can …", say: "In the wild, animals can, blank.", focus: 2, pause: 0.5}
+      - {mai: "However, life in the wild can be dangerous because …", say: "However, life in the wild can be dangerous because, blank.", focus: 3, pause: 0.5}
+      - {tom: "In my opinion, …", say: "In my opinion, blank.", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Read the task and highlight the key words.", vi: "đọc đề, tô từ khóa"}
+      - {en: "Two ideas + your opinion + reasons + examples · 250 words", vi: "đề này cần đủ bốn phần"}
+      - {en: "Put your points in columns: plus and minus.", vi: "xếp ý thành cột + và –"}
+      - {en: "in the wild · a cage · cruel · rare · natural environment", vi: "từ vựng của bài"}
+    lines:
+      - {emma: "Let's review. Read the task, and highlight the key words.", say: "Let's review. Reed the task, and highlight the key words.", focus: 0}
+      - {tom: "This task needs two ideas, your opinion, reasons and examples.", focus: 1}
+      - {mai: "Put your points in columns, plus and minus.", focus: 2}
+      - {tom: "In the wild, a cage, cruel, rare, natural environment.", focus: 3}
+      - {emma: "In the next lesson, we listen to some students. They discuss the same question.", focus: 3, vi: "Bài sau: nghe các bạn sinh viên bàn về đúng câu hỏi này."}
