@@ -17,8 +17,8 @@ from . import script as sc
 # Lỗi đã gặp: (từ trong câu, phiên âm sai, cách sửa). Chỉ sai khi từ là động từ ở hiện tại.
 KNOWN = [
     (re.compile(r"\buses?\b", re.I), "jˈuːs", "use (động từ) đọc /juːs/ như danh từ → say: yooz, yoozes"),
-    # "save lives", "their lives", "people's lives" là danh từ (số nhiều của life), đọc /laɪvz/ là đúng (đợt 54)
-    (re.compile(r"(?<!\bsave )(?<!\bsaves )(?<!\bsaved )(?<!\bsaving )(?<!\btheir )(?<!\bour )(?<!\byour )(?<!'s )(?<!’s )\blives?\b", re.I),
+    # "save lives", "their lives", "people's lives" (đợt 54), "the lives of people" (đợt 58) là danh từ (số nhiều của life), đọc /laɪvz/ là đúng
+    (re.compile(r"(?<!\bsave )(?<!\bsaves )(?<!\bsaved )(?<!\bsaving )(?<!\btheir )(?<!\bour )(?<!\byour )(?<!'s )(?<!’s )\blives?\b(?! of\b)", re.I),
      "lˈaɪv", "live, lives (động từ) đọc /laɪv/ → say: liv, livz"),
     (re.compile(r"\breads?\b", re.I), "ɹˈɛd", "read (hiện tại) đọc /rɛd/ như quá khứ → say: reed"),
     # "a close friend", "close to the station" (đợt 55), "close enough", "The storm is close." (đợt 57) là tính từ, đọc /kloʊs/ là đúng
