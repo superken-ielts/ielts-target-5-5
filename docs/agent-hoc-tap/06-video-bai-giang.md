@@ -1,11 +1,11 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–12, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–13, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
-8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6), Unit 11 (đợt 56, mục 8.7) và Unit 12 (đợt 57, mục 8.8): phần
-nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này
-làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–12 chưa làm) làm tiếp
-theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
+8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6), Unit 11 (đợt 56, mục 8.7), Unit 12 (đợt 57, mục 8.8) và Unit 13
+(đợt 58, mục 8.9): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi
+đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit
+4–13 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -48,7 +48,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12 --unit U13
 ```
 
 ---
@@ -433,6 +433,28 @@ Bảng in bằng lệnh `coverage` sau đợt 57:
 và theo khuôn đáp án hiện sau (mục 8.8). Track 128–133 có file nên phát thẳng, có phụ đề từng câu; Track 126, 127, 134–138
 không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–12 (mục 9, P2-57).
 
+## 3j. Unit 13 · Construction — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 58:
+
+### U13 · Construction — 1/7 phần có video, 4 video, 23:58
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-1` — Vocabulary 1: types of home, rooms and floors | 6:15 | 12 |
+| Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-2` — Speaking 1: talk about your home | 5:28 | 13 |
+| Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-3` — Vocabulary 2: your neighbourhood | 5:12 | 13 |
+| Speaking & Vocabulary | sách tr. 162–163 | `U13-speaking-4` — Speaking 2: contrasting ideas | 7:03 | 16 |
+| Listening | Listening tr. 164–165 | **chưa có video** | — | — |
+| Reading | sách tr. 166–168 | **chưa có video** | — | — |
+| Writing | sách tr. 169–170 | **chưa có video** | — | — |
+| Consolidation | sách tr. 171 | **chưa có video** | — | — |
+| Exam practice | sách tr. 172–173 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 58):** đã có 4 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading. Track
+143, 144 có file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -601,6 +623,10 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 | 57 | `U12-exam-listening-1` Exam practice: Listening A (câu 1–10) | Đọc đề và đoán loại từ cho mười chỗ trống, **Track 136 đọc lại** (an toàn khi có sấm sét), mười đáp án kèm nghe lại câu có đáp án, ghi chú và lời nói (cùng ý, khác từ), chín từ mới, khuyên bạn trong năm tình huống | figure, blanks, compare, vocab, practice, bullets | Theo Tapescript (Answer key không có phần này) |
 | 57 | `U12-exam-listening-2` Exam practice: Listening B (câu 11–16) | Đoán cách nói khác của sáu ý, **Track 137 đọc lại** bằng bốn giọng (gia đình bàn chuyện nghỉ hè), nối sáu câu với mẹ, bố, Justin, Ellie, câu làm chứng và một câu bẫy, tám từ mới, mẫu gợi ý và phản đối lịch sự | figure, compare, pairs, vocab, bullets, qa, practice | Theo Tapescript (Answer key không có phần này) |
 | 57 | `U12-exam-listening-3` Exam practice: Listening C (câu 17–24), Exam tip | Bài giảng về tuyết lở (**Track 138 đọc lại**): điền ba ghi chú, gắn nhãn sơ đồ bằng tám từ A–H, đọc sơ đồ từ trên xuống, tám từ mới, Exam tip: văn phong của ba bài nghe, ôn cả Unit 12 | figure, match, blanks, vocab, compare, practice, bullets | Theo Tapescript (Answer key không có phần này) |
+| 58 | `U13-speaking-1` Vocabulary 1 | Nối sáu kiểu nhà với sáu ảnh, ai ở kiểu nhà nào, mười hai câu hỏi về nhà ở và các từ tô vàng (block of flats, ground floor, own, rent, study, spare bedroom, roof terrace), tầng nhà Anh – Mỹ – Việt Nam, sáu câu đố "phòng nào?" | figure, match, vocab, compare, pairs, practice, bullets | Suy ra từ ảnh |
+| 58 | `U13-speaking-2` Speaking 1, Grammar check, Exam tip | There are six bedrooms / My house has six bedrooms, năm lỗi hay gặp, sáu câu điền, Tom và Mai trả lời đủ mười hai câu hỏi về căn hộ của mình, câu trả lời ngắn → thêm một chi tiết, Exam tip Phần 1 | figure, compare, errors, blanks, qa, practice, bullets | Câu hỏi mở: gợi ý |
+| 58 | `U13-speaking-3` Vocabulary 2 | Sơ đồ con phố và tòa chung cư: ai ở next door, opposite, just down the road, just round the corner, upstairs, downstairs, on the same floor; tám cụm trong câu mới, sáu câu điền, Emma, Tom, Mai kể về hàng xóm | figure, blanks, bullets, vocab, qa, practice | Suy ra từ tranh |
+| 58 | `U13-speaking-4` Speaking 2, Pronunciation check | Bốn bạn vừa thích vừa không thích nhà mình (**Track 140, 141 đọc lại**), bốn cụm nối ý trái ngược (On the other hand, but I guess, However, On the plus side), ngắt sau từ nối (**Track 142 đọc lại**), nối năm cặp câu, câu trả lời mẫu | figure, mcq, compare, blanks, bullets, pairs, qa, practice | Suy ra từ lời nghe |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -643,6 +669,10 @@ Unit 12 (đợt 57): Mai có trong mọi video; Track 126, 127 (`U12-speaking-3`
 đọc; Track 136 (`U12-exam-listening-1`) do `am_fenrir` (Speaker, hình tròn ghi S) đọc; Track 137 (`U12-exam-listening-2`)
 do `bf_emma` (Mother, hình tròn ghi M), `bm_lewis` (Father, hình tròn ghi F), `bm_daniel` (Justin, hình tròn ghi J),
 `bf_alice` (Ellie, hình tròn ghi E) đọc; Track 138 (`U12-exam-listening-3`) do `am_liam` (Lecturer, hình tròn ghi L) đọc.
+
+Unit 13 (đợt 58): Mai có trong mọi video; Track 140–142 (`U13-speaking-4`) do `am_puck` (Speaker 1, hình tròn ghi 1),
+`af_sarah` (Speaker 2, hình tròn ghi 2), `bf_emma` (Speaker 3, hình tròn ghi 3), `am_liam` (Speaker 4, hình tròn ghi 4)
+đọc.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -1272,6 +1302,28 @@ Cách đã làm ở đợt 57:
   thừa) để nhìn cả bài trên một hình. Khi đọc lại thì khoanh cả phần núi: khung đỏ quanh riêng con số chìm vào vòng tròn
   đỏ của sách.
 
+### 8.9 Unit 13 · Construction (sách in tr. 162–173, trang PDF 163–174): cách đã làm (đợt 58)
+
+Người học: "tiếp tục" (trả lời câu hỏi "Bạn muốn tôi làm tiếp Unit 13 · Construction không?"). 17 video theo khuôn Unit 12 (mục 8.8),
+đưa lên `main` từng phần (bảng độ phủ ở mục 3j, lịch sử ở mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U13-speaking-vocab`) | 162–163 | `U13-speaking-1` (Vocabulary 1), `U13-speaking-2` (Speaking 1, Grammar check, Exam tip), `U13-speaking-3` (Vocabulary 2), `U13-speaking-4` (Speaking 2, Pronunciation check) | Track 140–142 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U13-listening`) | 164–165 | `U13-listening-1` (Listening 1, hai thẻ đề), `U13-listening-2` (Listening 2, Track 143, Exam tip), `U13-listening-3` (Listening 3, Track 144, Key vocabulary) | Answer key 3B; còn lại suy ra từ lời nghe | đang làm |
+| Reading (`U13-reading`) | 166–168 | `U13-reading-1` (Reading 1–2, hai Exam tip), `U13-reading-2` (3A, 3B câu 1–7), `U13-reading-3` (3B câu 8–17, 3C–D) | Answer key Reading 3B; còn lại suy ra | đang làm |
+| Writing (`U13-writing`) | 169–170 | `U13-writing-1` (Writing 1, Track 145 đọc lại), `U13-writing-2` (Writing 2), `U13-writing-3` (Writing 3, sửa thư) | Answer key Writing 3; còn lại suy ra | đang làm |
+| Consolidation (`U13-consolidation`) | 171 | `U13-consolidation-1` (Speaking, bốn thẻ đề), `U13-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
+| Exam practice (`U13-exam-practice`) | 172–173 | `U13-exam-reading-1` (bài đọc, câu 1–4), `U13-exam-reading-2` (câu 5–16, Exam tip) | Answer key không có → suy ra từ bài đọc | đang làm |
+
+Cách đã làm ở đợt 58:
+- **Khung đỏ trên hình thu nhỏ**: hình cao (cả bài 1A, mười hai câu hỏi) bị thu lại nên nét khung dày hơn chữ và đè lên
+  chữ → nới khung 3–4 điểm, hoặc cắt riêng phần câu hỏi cho to (`U13-speaking-1`, `-3`).
+- **Đáp án chỉ thẳng vào tranh**: cảnh `blanks` có `image`, mỗi mục một `box`: đọc tới tên ai thì khung đỏ hiện quanh nhà
+  của người đó.
+- **"Tập đọc ba câu" thì ba câu phải có trên hình**: khung Pronunciation check chỉ ghi "sentences 1, 3 and 4" → thêm cảnh
+  `bullets` hiện đủ ba câu, dấu | là chỗ ngắt; mỗi câu tách hai dòng thoại, nghỉ 0,25 giây sau từ nối.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1485,6 +1537,18 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Emma: quê ven biển mùa đông ôn hòa, ít tuyết, thời tiết thay đổi luôn (`U12-speaking-1`); chuyến đi Tây Ban Nha nắng gần
   như mỗi ngày, có một tối bão, mất điện (`U12-speaking-2`); ở quê có đêm mùa đông xuống âm 5 độ (`U12-speaking-3`); hồi
   nhỏ đi xe qua một vườn thú hoang dã, mấy con khỉ ngồi lên xe (`U12-writing-3`).
+
+Đợt 58 (video sách Unit 13) thêm:
+- Tom: bố mẹ có nhà riêng một tầng (bungalow), vườn rộng ở Đà Lạt (`U13-speaking-1`); căn hộ thuê ở tầng bốn một chung cư
+  nhỏ xây thập niên 1980, không có thang máy; ba phòng: phòng ngủ, bếp, phòng tắm, không có phòng khách
+  (`U13-speaking-2`); hai sinh viên ở tầng trên, ngay trên phòng ngủ, tuần nào cũng mở tiệc; đối diện nhà có quán cà phê
+  rẻ, trường ở ngay cuối đường (`U13-speaking-3`).
+- Mai: căn hộ nhỏ, phòng khách có hai cửa sổ lớn và ban công nhiều cây (đọc sách ở đó buổi tối), không có phòng ăn; chấm
+  bài ở bàn bếp; chung cư có sân thượng nhìn ra sông Hương (`U13-speaking-2`); bà chủ nhà ở tầng dưới; bố mẹ và bà ở ngay
+  góc phố; chợ bên kia đường, cách năm phút (`U13-speaking-3`).
+- Emma: bố mẹ ở nhà liền kề (terraced house) gần biển; bà ở một cottage trong làng nhỏ (`U13-speaking-1`); thuê căn hộ
+  tầng tám, tòa nhà xây năm 2016 (`U13-speaking-2`); đi làm mất bốn mươi phút xe buýt, đọc sách trên xe
+  (`U13-speaking-4`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

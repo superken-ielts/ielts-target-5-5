@@ -5,6 +5,55 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 58 — 25/12/2026: IELTS Target 5.0 Unit 13 · Construction — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 57 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Reading.
+Checklist P2-95 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3j, 4, 8.9.
+
+### Yêu cầu
+
+Người học: "tiếp tục", trả lời câu hỏi có làm tiếp Unit 13 · Construction (sách in tr. 162–173) không. Vẫn theo các yêu cầu cũ: xong
+tới đâu đẩy `main` tới đó, không sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hình trong
+sách ở mọi video, đáp án hiện sau.
+
+### Đã làm
+
+- **`U13-speaking-1`** (tr. 162, 6:15): sáu kiểu nhà và sáu ảnh, các từ tô vàng về nhà ở, tầng nhà Anh – Mỹ – Việt Nam,
+  sáu câu đố phòng nào.
+- **`U13-speaking-2`** (tr. 162–163, 5:28): there is / are và have / has, năm lỗi hay gặp, Tom và Mai trả lời mười hai câu
+  hỏi về căn hộ của mình, Exam tip.
+- **`U13-speaking-3`** (tr. 163, 5:12): sơ đồ con phố và tòa chung cư, tám cụm chỉ chỗ, sáu câu điền, ba người kể về hàng
+  xóm.
+- **`U13-speaking-4`** (tr. 163, 7:03): bốn bạn tả nhà (Track 140–142 không có file: bốn giọng đọc lại), bốn cụm nối ý
+  trái ngược, ngắt sau từ nối.
+- **`phonemes` nhận ra danh từ "lives of"**: "the lives of people" đọc /laɪvz/ là đúng nên không còn ⚠; "He lives alone"
+  vẫn báo, có test.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/ielts_target_5_0/lessons/` `U13-speaking-1`, `U13-speaking-2`, `U13-speaking-3`, `U13-speaking-4` (`.yaml`, `.mp4`), `lessons.json` | 4 video Unit 13 |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U13-L2B`, `U13-L3B` (`.json`, `.txt`) | Phụ đề Track 143, 144 |
+| `agents/lesson_video/phonemes.py` | Luật live / lives bỏ qua danh từ trong "the lives of …" |
+| `agents/tests/test_lesson_video.py` | Test video Unit 13 (hàm soát chung của Unit 7–12, khoảng lặng đo bằng ffmpeg, phụ đề so với bản chép lời) |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 13: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3j mới, mục 4, mục 8.9, mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-95; đợt 58 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 58 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 186 passed, 5 skipped (chạy năm phần cùng lúc) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 13: 4 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+
 ## Đợt 57 — 25/12/2026: IELTS Target 5.0 Unit 12 · Nature — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 56 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Listening — đủ 18 video.
@@ -69,7 +118,8 @@ sách ở mọi video, đáp án hiện sau.
 |---|---|
 | `books/ielts_target_5_0/lessons/` `U12-speaking-1`, `U12-speaking-2`, `U12-speaking-3`, `U12-listening-1`, `U12-listening-2`, `U12-listening-3`, `U12-listening-4`, `U12-reading-1`, `U12-reading-2`, `U12-reading-3`, `U12-writing-1`, `U12-writing-2`, `U12-writing-3`, `U12-consolidation-1`, `U12-consolidation-2`, `U12-exam-listening-1`, `U12-exam-listening-2`, `U12-exam-listening-3` (`.yaml`, `.mp4`), `lessons.json` | 18 video Unit 12 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U12-L1B`, `U12-L1C`, `U12-L2B`, `U12-L2C`, `U12-L4A`, `U12-L4B` (`.json`, `.txt`) | Phụ đề Track 128–133 |
-| `agents/lesson_video/slides.py` | `match_col`: cảnh `match` chừa chỗ cho số hai chữ số |
+| `agents/lesson_video/slides.py` | `match_col`, `pairs_col`: cảnh `match`, `pairs` chừa chỗ cho số hai chữ số |
+| `agents/lesson_video/phonemes.py` | Luật close bỏ qua tính từ trong "is close", "close enough" |
 | `agents/tests/test_lesson_video.py` | Test video Unit 12 (hàm soát chung của Unit 7–11, khoảng lặng đo bằng ffmpeg); test `match_col` |
 | `tests/web/book.e2e.mjs` | Thẻ Unit 12: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
 | `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3i mới, mục 4, mục 8.8, mục 9.4 |
