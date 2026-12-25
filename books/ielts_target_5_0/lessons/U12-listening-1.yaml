@@ -1,0 +1,376 @@
+# Video bài giảng Unit 12 · Listening 1: a weather forecast (Track 128, 129), Listening 2: an everyday conversation (Track 130, 131)
+# (sách in trang 152, phần trên).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U12-listening-1.yaml
+# Cách viết: khuôn Unit 11 (đợt 56, file 06 mục 8.7): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Bài nghe: U12-L1B (Track 128, bản tin 10,4–40,9 giây), U12-L1C (Track 129, chỉ có lời hướng dẫn, nghe lại Track 128), U12-L2B (Track
+# 130, hội thoại 10,9–55,7 giây), U12-L2C (Track 131, chỉ có lời hướng dẫn). Bản ghi nói "I didn't think that it would be like this",
+# Tapescript in thiếu that.
+# Answer key không có trang này — đáp án suy ra từ lời nghe: 1C 1 expect, 2 heavy rain, 3 severe storms, 4 improve, 5 The temperature;
+# 2C 1 pouring, 2 chilly, 3 get better. Bài 1A, 2A là phỏng đoán theo tranh: câu của Tom và Mai là gợi ý.
+# Phần thêm của video: loại từ cần điền trước khi nghe, cách nói chắc / không chắc trong bản tin dự báo, sáu cụm từ đời thường.
+# Chi tiết mới của nhân vật: Tom có lần quên áo mưa, tới lớp ướt sũng.
+# Hình trong sách: tranh người dẫn dự báo thời tiết, tranh hai đồng nghiệp, đề bài 1C và 2C tr. 152.
+id: U12-listening-1
+activity: U12-listening
+title: "Unit 12 · Nature"
+subtitle: "Listening 1, 2: a weather forecast, a conversation"
+title_vi: "Nghe bản tin dự báo thời tiết (Track 128) và hai đồng nghiệp nói chuyện ngày mưa (Track 130): điền không quá hai từ"
+tag: "UNIT 12 · NATURE"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to the listening lessons of Unit 12. Do you check the weather forecast in the morning?"
+        say: "Welcome to the listening lessons of Unit twelve. Do you check the weather forecast in the morning?"
+        vi: "weather forecast = dự báo thời tiết. Buổi sáng bạn có xem không?"
+      - tom: "Now I do! Last month, I forgot my raincoat, and I sat in class in wet clothes."
+        vi: "Giờ thì có! Tháng trước mình quên áo mưa, ngồi học với quần áo ướt."
+      - emma: "Oh dear! Today, we listen to a weather forecast, and to a conversation between two people at work."
+        vi: "Hôm nay: nghe một bản tin dự báo, và hai người ở cơ quan nói chuyện."
+
+  - kind: figure
+    chapter: "Listening 1A: nhìn tranh đoán"
+    heading: "Listening 1A · Look at the picture"
+    heading_vi: "Tr. 152 — ba câu hỏi về bức tranh; trả lời trước khi nghe"
+    image: {pdf: course-book, page: 153, clip: [40, 160, 536, 283]}
+    items:
+      - {box: [80, 190, 350, 202]}
+      - {box: [96, 207.5, 278, 220]}
+      - {box: [96, 220, 300.5, 234]}
+      - {box: [96, 235, 343, 246]}
+      - {box: [365, 167, 530, 281]}
+    lines:
+      - emma: "Listening 1: a weather forecast. Exercise A. Look at the picture and answer the questions with a partner."
+        say: "Listening one: a weather forecast. Exercise eigh. Look at the picture and answer the questions with a partner."
+        focus: 0
+        vi: "Nhìn tranh và trả lời ba câu hỏi."
+      - {mai: "One. Who is the woman and what is she doing?", focus: 1}
+      - {tom: "Two. What are the symbols you can see on the map?", focus: 2, vi: "symbol = biểu tượng, ký hiệu."}
+      - {mai: "Three. What do you think the woman will say about the weather?", focus: 3}
+      - emma: "Pause the video, look at the map, and answer the three questions."
+        focus: 4
+        vi: "Tạm dừng video, nhìn bản đồ và trả lời ba câu."
+        pause: 1.5
+
+  - kind: qa
+    chapter: "Listening 1A: câu trả lời gợi ý"
+    heading: "Listening 1A · Possible answers"
+    heading_vi: "Phỏng đoán của Tom và Mai — của bạn có thể khác"
+    items:
+      - {q: "Who is the woman and what is she doing?", a: "She's on TV, and she's giving the weather forecast.", ask: emma, by: tom}
+      - {q: "What are the symbols you can see on the map?", a: "There are grey clouds with rain, and there's a cloud with lightning.", ask: emma, by: mai}
+      - {q: "What do you think the woman will say about the weather?", a: "I think she'll say that it will rain nearly everywhere, and that there will be a storm near London.", ask: emma, by: tom}
+    lines:
+      - {emma: "Here are some possible answers. Who is the woman and what is she doing?", focus: 0, pause: 0.5}
+      - {tom: "She's on TV, and she's giving the weather forecast.", reveal: 0, vi: "give the weather forecast = trình bày dự báo thời tiết."}
+      - {emma: "What are the symbols you can see on the map?", focus: 1, pause: 0.5}
+      - {mai: "There are grey clouds with rain, and there's a cloud with lightning.", reveal: 1}
+      - {emma: "And what do you think the woman will say about the weather?", focus: 2, pause: 0.5}
+      - {tom: "I think she'll say that it will rain nearly everywhere, and that there will be a storm near London.", reveal: 2}
+
+  - kind: figure
+    chapter: "Listening 1B: nghe (Track 128)"
+    heading: "Listening 1B · Check your predictions"
+    heading_vi: "Track 128 — vừa nghe vừa nhìn bản đồ"
+    image: {pdf: course-book, page: 153, clip: [40, 160, 536, 283]}
+    items:
+      - {box: [97, 258, 360, 270]}
+      - {box: [[438, 183, 463, 211], [497, 180, 524, 208], [450, 234, 476, 262]]}
+      - {box: [446, 205, 509, 236]}
+      - {box: [476.5, 234.5, 497.5, 249.5]}
+      - {box: [365, 167, 530, 281]}
+    lines:
+      - {emma: "Exercise B. Now listen, and check your predictions.", focus: 0, vi: "Nghe và kiểm tra phỏng đoán của bạn."}
+      - {track: U12-L1B, start: 0.0, end: 7.9, note: "Track 128 · Listening 1B", focus: 0, sub: [
+          [0.16, "Unit 12, Listening 1B. Listen to the weather forecast and check your predictions."]]}
+      - {track: U12-L1B, start: 10.2, end: 19.55, note: "Track 128 · a weather forecast", focus: 1, sub: [
+          [10.41, "Tomorrow will be another wet day across most of the country."],
+          [14.25, "The south-east can expect the worst of the weather, with heavy rain early in the day."]]}
+      - {track: U12-L1B, start: 19.55, end: 26.25, note: "Track 128 · a weather forecast", focus: 2, sub: [
+          [19.75, "Towns along the south-east coast may experience severe storms with thunder and lightning."]]}
+      - {track: U12-L1B, start: 26.25, end: 34.0, note: "Track 128 · a weather forecast", focus: 1, sub: [
+          [26.41, "Later in the day conditions should improve, but showers are still likely in most places during the afternoon."]]}
+      - {track: U12-L1B, start: 34.0, end: 41.2, note: "Track 128 · a weather forecast", focus: 3, sub: [
+          [34.15, "It will also be cold for the time of year, with the temperature remaining at around six degrees."]]}
+      - {emma: "Were your predictions right?", focus: 4, vi: "Bạn đoán đúng không?"}
+      - {tom: "Mine were nearly right. There's a lot of rain, and there's thunder and lightning.", focus: 2}
+      - {mai: "And it's only six degrees. You can see it on the map.", focus: 3}
+
+  - kind: figure
+    chapter: "Listening 1C: đọc câu trước"
+    heading: "Listening 1C · Complete the notes"
+    heading_vi: "Tr. 152 — không quá hai từ cho mỗi chỗ trống"
+    image: {pdf: course-book, page: 153, clip: [40, 283, 440, 384]}
+    items:
+      - {box: [[97, 285.2, 399.8, 297.2], [79.2, 297.2, 156, 308.2]]}
+      - {box: [80, 314, 401, 326.5]}
+      - {box: [80, 327.5, 324, 340]}
+      - {box: [80, 341, 332, 353.5]}
+      - {box: [80, 354.5, 400, 367]}
+      - {box: [80, 368, 331, 380.5]}
+    lines:
+      - emma: "Exercise C. Listen again and complete the notes. Use no more than two words for each answer. First, read the notes."
+        say: "Exercise C. Listen again and complete the notes. Yooz no more than two words for each answer. First, reed the notes."
+        focus: 0
+        vi: "Nghe lại và điền, không quá hai từ. Đọc đề trước."
+      - {tom: "One. People in the south-east can … very bad weather.", say: "One. People in the south-east can, blank, very bad weather.", focus: 1}
+      - {mai: "Two. In the morning, there will be ….", say: "Two. In the morning, there will be, blank.", focus: 2}
+      - {tom: "Three. There may be … along the coast.", say: "Three. There may be, blank, along the coast.", focus: 3, vi: "along the coast = dọc bờ biển."}
+      - {mai: "Four. The weather should … a little as the day goes on.", say: "Four. The weather should, blank, a little as the day goes on.", focus: 4, vi: "as the day goes on = càng về cuối ngày."}
+      - {tom: "Five. … will be low for the time of year.", say: "Five. Blank, will be low for the time of year.", focus: 5, vi: "for the time of year = so với thời điểm này trong năm."}
+      - {emma: "Now, think about the grammar. After can and should, you need a verb. So one and four are verbs.", focus: 4, vi: "Sau can, should là động từ: câu 1 và 4."}
+      - {mai: "Two, three and five are nouns.", focus: 2}
+      - emma: "Exactly. Pause the video, and guess the missing words."
+        focus: 0
+        vi: "Đúng vậy. Tạm dừng video và đoán các từ còn thiếu."
+        pause: 1.5
+
+  - kind: figure
+    chapter: "Listening 1C: nghe lại và điền"
+    heading: "Listening 1C · Listen again"
+    heading_vi: "Bản tin không dùng đúng chữ trong đề — nghe ý giống nhau"
+    image: {pdf: course-book, page: 153, clip: [40, 283, 440, 384]}
+    items:
+      - {box: [[97, 285.2, 399.8, 297.2], [79.2, 297.2, 156, 308.2]]}
+      - {box: [80, 314, 401, 380.5]}
+    lines:
+      - {track: U12-L1C, start: 0.0, end: 10.5, note: "Track 129 · Listening 1C", focus: 0, sub: [
+          [0.16, "Unit 12, Listening 1C."],
+          [4.41, "Listen again and complete the notes. Use no more than two words for each answer."]]}
+      - {track: U12-L1B, start: 10.2, end: 19.55, note: "Track 128 · again", focus: 1, sub: [
+          [10.41, "Tomorrow will be another wet day across most of the country."],
+          [14.25, "The south-east can expect the worst of the weather, with heavy rain early in the day."]]}
+      - {track: U12-L1B, start: 19.55, end: 26.25, note: "Track 128 · again", focus: 1, sub: [
+          [19.75, "Towns along the south-east coast may experience severe storms with thunder and lightning."]]}
+      - {track: U12-L1B, start: 26.25, end: 34.0, note: "Track 128 · again", focus: 1, sub: [
+          [26.41, "Later in the day conditions should improve, but showers are still likely in most places during the afternoon."]]}
+      - {track: U12-L1B, start: 34.0, end: 41.2, note: "Track 128 · again", focus: 1, sub: [
+          [34.15, "It will also be cold for the time of year, with the temperature remaining at around six degrees."]]}
+      - emma: "Pause the video, and complete the notes. Check: no more than two words."
+        focus: 1
+        vi: "Tạm dừng video và điền. Kiểm tra lại: không quá hai từ."
+        pause: 1.5
+
+  - kind: blanks
+    chapter: "Listening 1C: đáp án"
+    heading: "Listening 1C · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi nghe lại từng câu"
+    items:
+      - {n: 1, q: "People in the south-east can ___ very bad weather.", answer: "expect", tip: "can expect = có thể sẽ gặp"}
+      - {n: 2, q: "In the morning, there will be ___.", answer: "heavy rain", tip: "early in the day = in the morning"}
+      - {n: 3, q: "There may be ___ along the coast.", answer: "severe storms", tip: "severe = rất mạnh, nghiêm trọng"}
+      - {n: 4, q: "The weather should ___ a little as the day goes on.", answer: "improve", tip: "improve = get better; conditions = the weather"}
+      - {n: 5, q: "___ will be low for the time of year.", answer: "The temperature", tip: "cold for the time of year = the temperature will be low"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án."
+      - {track: U12-L1B, start: 14.1, end: 19.55, note: "Track 128 · questions 1 and 2", focus: 0, sub: [
+          [14.25, "The south-east can expect the worst of the weather, with heavy rain early in the day."]]}
+      - {tom: "One. People in the south-east can expect very bad weather.", focus: 0}
+      - {emma: "The recording says the worst of the weather. So the weather will be very bad.", focus: 0, vi: "the worst of the weather = phần thời tiết xấu nhất."}
+      - {mai: "Two. In the morning, there will be heavy rain.", focus: 1}
+      - {emma: "Early in the day means in the morning.", focus: 1}
+      - {track: U12-L1B, start: 19.55, end: 26.25, note: "Track 128 · question 3", focus: 2, sub: [
+          [19.75, "Towns along the south-east coast may experience severe storms with thunder and lightning."]]}
+      - {tom: "Three. There may be severe storms along the coast.", focus: 2}
+      - {emma: "Thunder and lightning is correct, too, but it's three words. That's too long!", focus: 2, vi: "thunder and lightning đúng ý nhưng ba từ — quá dài."}
+      - {track: U12-L1B, start: 26.25, end: 29.55, note: "Track 128 · question 4", focus: 3, sub: [
+          [26.41, "Later in the day conditions should improve, but showers are still likely in most places during the afternoon."]]}
+      - {mai: "Four. The weather should improve a little as the day goes on.", focus: 3}
+      - {track: U12-L1B, start: 34.0, end: 41.2, note: "Track 128 · question 5", focus: 4, sub: [
+          [34.15, "It will also be cold for the time of year, with the temperature remaining at around six degrees."]]}
+      - {tom: "Five. The temperature will be low for the time of year.", focus: 4}
+
+  - kind: bullets
+    chapter: "Ngôn ngữ của bản tin dự báo"
+    heading: "How sure is the forecast?"
+    heading_vi: "Phần thêm: bốn cách nói trong Track 128, từ chắc chắn tới có thể"
+    items:
+      - {en: "Tomorrow will be another wet day.", vi: "will: chắc chắn"}
+      - {en: "Showers are still likely in most places.", vi: "be likely: nhiều khả năng; shower = mưa rào"}
+      - {en: "Later in the day conditions should improve.", vi: "should: chúng tôi nghĩ là sẽ"}
+      - {en: "Towns may experience severe storms.", vi: "may: có thể có, có thể không"}
+    lines:
+      - {emma: "Forecasts can be wrong, so listen for how sure the speaker is. Will: she's sure.", focus: 0, vi: "Để ý mức độ chắc chắn. will: chắc chắn."}
+      - {mai: "Tomorrow will be another wet day.", focus: 0}
+      - {emma: "Likely: she's nearly sure. A shower is short rain.", focus: 1, vi: "likely: gần như chắc. shower: mưa rào, mưa ngắn."}
+      - {tom: "Showers are still likely in most places.", focus: 1}
+      - {emma: "Should: she thinks so.", focus: 2}
+      - {mai: "Later in the day conditions should improve.", focus: 2}
+      - {emma: "And may: maybe yes, maybe no.", focus: 3}
+      - {tom: "Towns may experience severe storms.", focus: 3}
+
+  - kind: figure
+    chapter: "Listening 2A: hai người ở văn phòng"
+    heading: "Listening 2A · Look at the picture"
+    heading_vi: "Tr. 152 — họ là ai, đang nói chuyện gì?"
+    image: {pdf: course-book, page: 153, clip: [40, 388, 536, 512.6]}
+    items:
+      - {box: [[80, 418.2, 307.2, 430.5], [79.5, 430.5, 124, 442.5]]}
+      - {box: [96, 448, 244, 459]}
+      - {box: [96, 460.5, 274, 473]}
+      - {box: [365, 397, 530, 512]}
+    lines:
+      - emma: "Listening 2: an everyday conversation. Exercise A. Look at the picture and answer the questions with a partner."
+        say: "Listening two: an everyday conversation. Exercise eigh. Look at the picture and answer the questions with a partner."
+        focus: 0
+        vi: "everyday conversation = trò chuyện thường ngày."
+      - {mai: "One. Who are the people in the picture?", focus: 1}
+      - {tom: "Two. What do you think they are talking about?", focus: 2}
+      - {emma: "Pause the video, and answer the two questions.", focus: 3, vi: "Tạm dừng video và trả lời hai câu.", pause: 1.5}
+      - {mai: "I think they're colleagues. They're both wearing suits, and they're in an office.", focus: 3, vi: "colleague = đồng nghiệp; suit = bộ com-lê."}
+      - {tom: "And I think they're talking about the weather. Look at the umbrella! His suit is wet, and he isn't happy.", focus: 3, vi: "umbrella = ô, dù."}
+
+  - kind: figure
+    chapter: "Listening 2B: nghe (Track 130)"
+    heading: "Listening 2B · Check your predictions"
+    heading_vi: "Track 130 — Male 1 là người ngồi, Male 2 là người cầm ô"
+    image: {pdf: course-book, page: 153, clip: [40, 388, 536, 512.6]}
+    items:
+      - {box: [97, 484.5, 344, 496]}
+      - {box: [365, 397, 447, 512]}
+      - {box: [440, 397, 530, 512]}
+    lines:
+      - {track: U12-L2B, start: 0.0, end: 7.9, note: "Track 130 · Listening 2B", focus: 0, sub: [
+          [0.16, "Unit 12, Listening 2B."],
+          [4.41, "Listen to the conversation and check your predictions."]]}
+      - {track: U12-L2B, start: 10.7, end: 14.6, note: "Track 130 · a conversation", focus: 1, sub: [
+          [10.89, "Male 1: Oh, no – is it raining out there?"]]}
+      - {track: U12-L2B, start: 15.4, end: 27.3, note: "Track 130 · a conversation", focus: 2, sub: [
+          [15.69, "Male 2: Raining? It's absolutely pouring down."],
+          [19.65, "Male 2: They said on the weather forecast that it would rain, but I didn't think that it would be like this."],
+          [25.17, "Male 2: How come you're not wet?"]]}
+      - {track: U12-L2B, start: 28.3, end: 34.1, note: "Track 130 · a conversation", focus: 1, sub: [
+          [28.49, "Male 1: Ah, well, I heard the forecast, too, so I took a taxi from the station."]]}
+      - {track: U12-L2B, start: 34.1, end: 44.75, note: "Track 130 · a conversation", focus: 2, sub: [
+          [34.25, "Male 2: Mm, you're lucky. I'm absolutely soaked."],
+          [39.85, "Male 2: It's really chilly out there, too. I hope I don't get pneumonia!"]]}
+      - {track: U12-L2B, start: 44.75, end: 49.95, note: "Track 130 · a conversation", focus: 1, sub: [
+          [44.97, "Male 1: Well, never mind. They say it's going to get better later on."]]}
+      - {track: U12-L2B, start: 49.95, end: 56.0, note: "Track 130 · a conversation", focus: 2, sub: [
+          [50.29, "Male 2: Yes, but that doesn't help me. I'm going to be in these wet clothes all day!"]]}
+      - {emma: "So, why isn't the other man wet?", focus: 1, vi: "Sao người kia không bị ướt?"}
+      - {mai: "He heard the forecast, so he took a taxi from the station.", focus: 1}
+
+  - kind: figure
+    chapter: "Listening 2C: đọc đề, nghe lại"
+    heading: "Listening 2C · Complete the lines"
+    heading_vi: "Tr. 152 — không quá hai từ cho mỗi chỗ trống"
+    image: {pdf: course-book, page: 153, clip: [40, 508, 440, 584]}
+    items:
+      - {box: [[97, 512.2, 345.5, 523.5], [79.2, 524.2, 206, 534.8]]}
+      - {box: [80, 540.5, 327, 553]}
+      - {box: [80, 554, 299, 566.5]}
+      - {box: [80, 567.5, 383, 580]}
+    lines:
+      - {tom: "One. Raining? It's absolutely … down.", say: "One. Raining? It's absolutely, blank, down.", focus: 1, vi: "absolutely = cực kỳ, hết sức."}
+      - {mai: "Two. It's really … out there too.", say: "Two. It's really, blank, out there too.", focus: 2}
+      - {tom: "Three. Never mind. They say it's going to … later on.", say: "Three. Never mind. They say it's going to, blank, later on.", focus: 3, vi: "Never mind = thôi, không sao; later on = lát nữa."}
+      - {emma: "Can you remember the words? Pause the video, and write what you remember.", focus: 0, vi: "Bạn nhớ được từ nào? Tạm dừng video và ghi lại.", pause: 1.5}
+      - {track: U12-L2C, start: 0.0, end: 10.8, note: "Track 131 · Listening 2C", focus: 0, sub: [
+          [0.21, "Unit 12, Listening 2C."],
+          [4.61, "Listen again and complete the lines. Use no more than two words for each answer."]]}
+      - {track: U12-L2B, start: 10.7, end: 14.6, note: "Track 130 · again", focus: 1, sub: [
+          [10.89, "Male 1: Oh, no – is it raining out there?"]]}
+      - {track: U12-L2B, start: 15.4, end: 27.3, note: "Track 130 · again", focus: 1, sub: [
+          [15.69, "Male 2: Raining? It's absolutely pouring down."],
+          [19.65, "Male 2: They said on the weather forecast that it would rain, but I didn't think that it would be like this."],
+          [25.17, "Male 2: How come you're not wet?"]]}
+      - {track: U12-L2B, start: 28.3, end: 44.75, note: "Track 130 · again", focus: 2, sub: [
+          [28.49, "Male 1: Ah, well, I heard the forecast, too, so I took a taxi from the station."],
+          [34.25, "Male 2: Mm, you're lucky. I'm absolutely soaked."],
+          [39.85, "Male 2: It's really chilly out there, too. I hope I don't get pneumonia!"]]}
+      - {track: U12-L2B, start: 44.75, end: 56.0, note: "Track 130 · again", focus: 3, sub: [
+          [44.97, "Male 1: Well, never mind. They say it's going to get better later on."],
+          [50.29, "Male 2: Yes, but that doesn't help me. I'm going to be in these wet clothes all day!"]]}
+      - {emma: "Pause the video, and complete the three lines.", focus: 0, vi: "Tạm dừng video và điền ba câu.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Listening 2C: đáp án"
+    heading: "Listening 2C · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc — rồi nghe lại từng câu"
+    items:
+      - {n: 1, q: "Raining? It's absolutely ___ down.", answer: "pouring", tip: "It's pouring down: mưa như trút"}
+      - {n: 2, q: "It's really ___ out there, too.", answer: "chilly", tip: "chilly: lành lạnh, se lạnh (khó chịu)"}
+      - {n: 3, q: "Never mind. They say it's going to ___ later on.", answer: "get better", tip: "get better = improve (bản tin dự báo)"}
+    lines:
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3"]
+        vi: "Đây là toàn bộ đáp án."
+      - {track: U12-L2B, start: 15.4, end: 19.6, note: "Track 130 · question 1", focus: 0, sub: [
+          [15.69, "Male 2: Raining? It's absolutely pouring down."]]}
+      - {tom: "One. It's absolutely pouring down.", focus: 0}
+      - {track: U12-L2B, start: 39.6, end: 42.3, note: "Track 130 · question 2", focus: 1, sub: [
+          [39.85, "Male 2: It's really chilly out there, too. I hope I don't get pneumonia!"]]}
+      - {mai: "Two. It's really chilly out there, too.", focus: 1}
+      - {track: U12-L2B, start: 44.75, end: 49.95, note: "Track 130 · question 3", focus: 2, sub: [
+          [44.97, "Male 1: Well, never mind. They say it's going to get better later on."]]}
+      - {tom: "Three. They say it's going to get better later on.", focus: 2}
+      - {emma: "In the forecast, conditions improve. Here, the weather gets better. It's the same idea in everyday English.", focus: 2, vi: "conditions improve (bản tin) = the weather gets better (đời thường)."}
+
+  - kind: vocab
+    chapter: "Cụm từ đời thường"
+    heading: "Everyday phrases · Track 130"
+    heading_vi: "Sáu cụm từ trong cuộc trò chuyện"
+    items:
+      - {w: "It's pouring down.", vi: "Mưa như trút.", ex: "Take an umbrella. It's pouring down!"}
+      - {w: "How come …?", vi: "Sao lại …?", ex: "How come you're not wet?"}
+      - {w: "soaked", vi: "ướt sũng", ex: "I walked home in the rain, and I was soaked."}
+      - {w: "chilly", vi: "se lạnh", ex: "It's chilly. Close the window, please."}
+      - {w: "pneumonia", vi: "viêm phổi", ex: "He was in hospital with pneumonia."}
+      - {w: "Never mind.", vi: "Thôi, không sao.", ex: "Never mind. It's only rain!"}
+    lines:
+      - {emma: "Here are six everyday phrases. It's pouring down. It's raining very heavily.", focus: 0}
+      - {tom: "Take an umbrella. It's pouring down!", focus: 0}
+      - {emma: "How come? It means why. After how come, the word order doesn't change.", focus: 1, vi: "How come = why, nhưng không đảo ngữ: How come you're not wet?"}
+      - {mai: "How come you're not wet?", focus: 1}
+      - {emma: "Soaked: very, very wet.", focus: 2}
+      - {tom: "I walked home in the rain, and I was soaked.", focus: 2}
+      - {emma: "Chilly: a little cold, and not very nice.", focus: 3}
+      - {mai: "It's chilly. Close the window, please.", say: "It's chilly. Cloze the window, please.", focus: 3}
+      - {emma: "Pneumonia. It's a serious illness. We don't say the P.", say: "Pneumonia. It's a serious illness. We don't say the letter pee.", focus: 4, vi: "pneumonia /njuːˈməʊniə/: chữ p câm."}
+      - {emma: "And never mind. It means: it isn't important, or don't worry.", focus: 5}
+      - {tom: "Never mind. It's only rain!", focus: 5}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Talk about the weather at work"
+    heading_vi: "Bạn vừa tới lớp hoặc chỗ làm. Tạm dừng video và trả lời đồng nghiệp"
+    items:
+      - {q: "Is it raining out there?", hint: "Yes, it's absolutely … / No, it's …"}
+      - {q: "How come you're so wet?", hint: "I forgot my … / I walked from …"}
+      - {q: "What does the forecast say for tomorrow?", hint: "It says that it will … / There may be …"}
+      - {q: "When is it going to get better?", hint: "They say it should … later on."}
+      - {q: "Do you check the weather forecast every day?", hint: "Yes, on my phone. / Not really, because …"}
+    lines:
+      - emma: "Now it's your turn. You're at work, and your colleague asks you some questions. Pause the video, and answer."
+        vi: "Đến lượt bạn: đồng nghiệp hỏi, tạm dừng video và trả lời."
+      - {tom: "Is it raining out there?", focus: 0, pause: 0.5}
+      - {mai: "How come you're so wet?", focus: 1, pause: 0.5}
+      - {tom: "What does the forecast say for tomorrow?", focus: 2, pause: 0.5}
+      - {mai: "When is it going to get better?", focus: 3, pause: 0.5}
+      - {tom: "Do you check the weather forecast every day?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Look at the picture and predict.", vi: "nhìn tranh, đoán trước khi nghe"}
+      - {en: "Before you listen: verb or noun?", vi: "đoán loại từ cần điền"}
+      - {en: "can expect · severe storms · conditions should improve", vi: "bản tin dự báo"}
+      - {en: "It's pouring down. · chilly · It's going to get better.", vi: "trò chuyện đời thường"}
+    lines:
+      - {emma: "Let's review. Look at the picture, and predict.", focus: 0}
+      - {mai: "Before you listen, think: do I need a verb or a noun?", focus: 1}
+      - {tom: "The forecast: severe storms. Conditions should improve.", focus: 2}
+      - {mai: "The conversation: it's pouring down. It's going to get better.", focus: 3}
+      - {emma: "Did you notice? The language is very different. That's the topic of the next lesson.", focus: 3, vi: "Hai bài nghe dùng ngôn ngữ rất khác nhau — bài sau nói về điều đó."}

@@ -1,11 +1,11 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–11, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–12, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
-8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6) và Unit 11 (đợt 56, mục 8.7): phần nào đã có video, phần nào
-chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit
-sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–11 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật
-và danh sách chủ đề ở **mục 9**.
+8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6), Unit 11 (đợt 56, mục 8.7) và Unit 12 (đợt 57, mục 8.8): phần
+nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này
+làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–12 chưa làm) làm tiếp
+theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -48,7 +48,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12
 ```
 
 ---
@@ -401,6 +401,28 @@ Bảng in bằng lệnh `coverage` sau đợt 56:
 và theo khuôn đáp án hiện sau (mục 8.7). Track 121, 122 có file nên phát thẳng, có phụ đề từng câu; Track 120, 123, 124
 không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–11 (mục 9, P2-57).
 
+## 3i. Unit 12 · Nature — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 57:
+
+### U12 · Nature — 2/7 phần có video, 4 video, 31:52
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 150–151 | `U12-speaking-1` — Vocabulary 1, 2: climate, seasons and weather | 7:29 | 15 |
+| Speaking & Vocabulary | sách tr. 150–151 | `U12-speaking-2` — Grammar check, Speaking 1: it is or there is? | 6:33 | 14 |
+| Speaking & Vocabulary | sách tr. 150–151 | `U12-speaking-3` — Speaking 2, 3: better answers, temperature | 7:57 | 14 |
+| Listening | Listening tr. 152–153 | `U12-listening-1` — Listening 1, 2: a weather forecast, a conversation | 9:54 | 15 |
+| Reading | sách tr. 154–156 | **chưa có video** | — | — |
+| Writing | sách tr. 157–158 | **chưa có video** | — | — |
+| Consolidation | sách tr. 159 | **chưa có video** | — | — |
+| Exam practice | sách tr. 160–161 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 57):** đã có 4 video. Còn làm: Listening (3 video nữa), Reading, Writing, Consolidation, Exam practice:
+Listening. Track 128–133 có file nên phát thẳng, có phụ đề từng câu; Track 126, 127, 134–138 không có file nên các giọng
+đọc lại Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -551,6 +573,10 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 | 56 | `U11-consolidation-2` Consolidation: Vocabulary A–C, Errors | Bốn giới từ (in shape, plenty of, allergic to, suffer from), sáu từ kiểm tra chính tả (hai từ sách in đã đúng sẵn), năm từ tạo từ weigh, fit, allergy, treat, act, năm từ cùng họ, sáu câu sai và lý do, nhìn câu sai nói câu đúng, bốn câu hỏi nói | figure, blanks, pairs, qa, practice | Suy ra |
 | 56 | `U11-exam-writing-1` Exam practice: Writing A–D, Exam tip | Đề luận về chăm sóc sức khỏe: hai ảnh, ba câu hỏi về việc sống lâu, sáu từ của đề, đọc đề và tám cụm từ khóa, ý kiến mạnh hay cân bằng, tám ý chia hai phía, ý của Tom và Mai, Exam tip về mở bài, dàn ý bốn đoạn | figure, qa, vocab, compare, bullets, practice | Câu hỏi mở: gợi ý |
 | 56 | `U11-exam-writing-2` Exam practice: Writing E–F | Xếp bốn câu mở bài, vì sao xếp vậy, chia 40 phút, cụm cho từng đoạn, tự viết bài, bài mẫu ở Answer key (ba dải, khung đỏ từng câu), mỗi đoạn làm gì, sáu chỗ trống lấy từ bài mẫu, thêm ví dụ và ý kiến cho đủ 250 từ, năm điều cần soát, bốn câu hỏi Phần 3, ôn cả Unit 11 | figure, order, qa, timing, bullets, pairs, blanks, letter, practice | Writing F theo Answer key; E suy ra từ bài mẫu |
+| 57 | `U12-speaking-1` Vocabulary 1, 2A | Ba mẩu từ điển weather / climate / season, bốn mùa từ chữ xáo trộn, năm câu về khí hậu nước mình và các từ tô vàng, Emma, Tom, Mai so câu trả lời, nối mười câu thời tiết với năm ảnh, bốn cụm đi kèm (heavy rain, a strong wind, thick fog, deep snow), năm câu hỏi nói | figure, blanks, compare, vocab, qa, match, pairs, practice | Suy ra |
+| 57 | `U12-speaking-2` Grammar check, Watch out!, Vocabulary 2B, Speaking 1 | It is + tính từ và there is + danh từ, hai câu sai của Watch out!, tám danh từ thành tính từ, sáu tính từ khen – chê thời tiết, tả năm ảnh theo câu mẫu trong sách, kể thời tiết ở nơi đã đến (chuyển sang quá khứ) | figure, blanks, errors, qa, practice | Suy ra |
+| 57 | `U12-speaking-3` Speaking 2, 3, Exam tip, Pronunciation check | Bốn câu hỏi Phần 1, mỗi câu hai người trả lời (**Track 126 đọc lại**): ai trả lời hay hơn và vì sao, Exam tip, câu trả lời mẫu của Tom và Mai, nói về nhiệt độ (above / below zero), đuôi -ture (**Track 127 đọc lại**) | figure, bullets, blanks, qa, practice | Track 126, 127 theo Tapescript; còn lại suy ra |
+| 57 | `U12-listening-1` Listening 1, 2 | Đoán theo tranh, **phát Track 128 có phụ đề** (bản tin dự báo thời tiết), điền năm câu không quá hai từ, will / likely / should / may từ chắc tới có thể, **phát Track 130** (hai đồng nghiệp nói chuyện ngày mưa), điền ba câu, sáu cụm từ đời thường | figure, qa, blanks, bullets, vocab, practice + `track` | Suy ra từ lời nghe |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -583,6 +609,10 @@ Track 111–113 (`U10-consolidation`) dùng lại giám khảo `bm_george` và h
 Unit 11 (đợt 56): Mai có trong mọi video; Track 120 (`U11-speaking-2`) do giọng Anh – Anh `bm_george` đọc, tên trên thẻ là
 Recording (`badge: R`); bài luận mẫu (`U11-writing-2`) do giọng Student `am_puck` đọc (`badge: S`); Track 123, 124
 (`U11-consolidation-1`) có giám khảo `bm_george` và sinh viên `am_puck`, hình tròn ghi Ex, S (`badge`).
+
+Unit 12 (đợt 57): Mai có trong mọi video; Track 126, 127 (`U12-speaking-3`) do `bm_george` (Examiner, hình tròn ghi Ex),
+`am_liam` (Speaker 1, hình tròn ghi 1), `af_sarah` (Speaker 2, hình tròn ghi 2), `bf_emma` (Recording, hình tròn ghi R)
+đọc.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -1163,6 +1193,29 @@ Cách đã làm ở đợt 56:
 - **Bài mẫu của sách chỉ 205 từ, không có ví dụ và ý kiến cuối bài** dù đề yêu cầu — video nói rõ, thêm đoạn của Mai cho
   đủ 250 từ. Số từ đếm bằng máy; Exam tip ghi mở bài phần Writing "70 words", đếm được 67.
 
+### 8.8 Unit 12 · Nature (sách in tr. 150–161, trang PDF 151–162): cách đã làm (đợt 57)
+
+Người học: "Làm Unit 12". 18 video theo khuôn Unit 11 (mục 8.7), đưa lên `main` từng phần (bảng độ phủ ở mục 3i, lịch sử ở mục 4):
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U12-speaking-vocab`) | 150–151 | `U12-speaking-1` (Vocabulary 1, 2A), `U12-speaking-2` (Grammar check, Watch out!, Vocabulary 2B, Speaking 1), `U12-speaking-3` (Speaking 2–3, Exam tip, Pronunciation check) | Track 126, 127 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U12-listening`) | 152–153 | `U12-listening-1` (Listening 1–2, Track 128–131), `U12-listening-2` (Listening 3, 4A, Track 132, Exam tip), `U12-listening-3` (4B Extract 1–2), `U12-listening-4` (4B Extract 3–4, 4C–D, Key vocabulary) | Answer key 4B; còn lại suy ra từ lời nghe | đang làm |
+| Reading (`U12-reading`) | 154–156 | `U12-reading-1` (Reading 1, 2A), `U12-reading-2` (2B–C, 3A, Exam tip), `U12-reading-3` (3B–E, Key vocabulary) | Answer key Reading 3; còn lại suy ra | đang làm |
+| Writing (`U12-writing`) | 157–158 | `U12-writing-1` (Writing 1, 2A), `U12-writing-2` (2B–C, Track 134 đọc lại), `U12-writing-3` (Writing 3, bài mẫu) | Answer key bài mẫu 3D; còn lại suy ra | đang làm |
+| Consolidation (`U12-consolidation`) | 159 | `U12-consolidation-1` (Speaking, Track 135 đọc lại), `U12-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đang làm |
+| Exam practice (`U12-exam-practice`) | 160–161 | `U12-exam-listening-1` (câu 1–10, Track 136), `-2` (câu 11–16, Track 137), `-3` (câu 17–24, Track 138, Exam tip) | Ba track không có file → đọc lại; Answer key không có → theo Tapescript | đang làm |
+
+Cách đã làm ở đợt 57:
+- **Danh sách nối có số 10**: ở cảnh `match`, "10." đè lên chữ của mục → `slides.match_col` tính bề ngang của số dài nhất
+  rồi mới đặt chữ, test `test_match_leaves_room_for_two_digit_numbers`.
+- **Một bài dùng cả câu lẫn ảnh thì tách hai cảnh**: mười câu của bài 2A phóng to trước, rồi mới tới cả bài kèm dòng
+  "Pause the video"; đáp án ghép ảnh nằm trong hình tròn đỏ cạnh dải ảnh (`match`).
+- **Sách in thiếu chữ thì đọc đủ**: Tapescript Track 126 thiếu "do" ("so you different things in the winter?"), Exam tip
+  tr. 155 thiếu "used" — video đọc câu đủ và ghi ở đầu kịch bản.
+- **Track chỉ có lời hướng dẫn**: Track 129, 131 (bài 1C, 2C) chỉ đọc lại đề, nên video phát lời hướng dẫn rồi nghe lại
+  Track 128, 130.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1356,6 +1409,16 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Emma: dị ứng phấn hoa (hay fever) mỗi mùa xuân ở Anh, ở Việt Nam thì không; hay đau họng vì nói cả ngày
   (`U11-speaking-2`); bố mẹ có một con chó già "chỉ cắn giày" (`U11-speaking-3`); mẹ thăm một người bạn già ở viện dưỡng
   lão mỗi cuối tuần (`U11-exam-writing-1`).
+
+Đợt 57 (video sách Unit 12) thêm:
+- Tom: nhớ khí hậu mát của Đà Lạt khi thành phố nóng; mùa mưa (tháng 5 – 11) lúc nào cũng mang áo mưa (`U12-speaking-1`);
+  chưa đi nước ngoài; một lần ra Hà Nội thăm chị vào tháng Một, trời lạnh và xám, phải mặc hai áo khoác
+  (`U12-speaking-2`); nóng nhất từng gặp 38 độ ở TP. Hồ Chí Minh, lạnh nhất 10 độ ở Hà Nội; mùa mưa ít chơi bóng rổ hơn,
+  nghỉ hè giúp mẹ ở tiệm hoa (`U12-speaking-3`); tháng trước quên áo mưa, ngồi học trong quần áo ướt (`U12-listening-1`).
+- Mai: thích nhất mùa xuân ở Huế (hoa nở, có Tết); mưa mùa thu có khi kéo dài bốn, năm ngày (`U12-speaking-1`); Huế có
+  ngày hè tới 39 độ, đêm mùa đông 12 độ, tháng Một hơi lạnh (`U12-speaking-3`).
+- Emma: quê ven biển mùa đông ôn hòa, ít tuyết, thời tiết thay đổi luôn (`U12-speaking-1`); chuyến đi Tây Ban Nha nắng gần
+  như mỗi ngày, có một tối bão, mất điện (`U12-speaking-2`); ở quê có đêm mùa đông xuống âm 5 độ (`U12-speaking-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
