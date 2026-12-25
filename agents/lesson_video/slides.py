@@ -182,6 +182,13 @@ def match_col(d, items, x0: float) -> int:
     return int(x0 + max(78, 50 + lab_w + 8))
 
 
+def pairs_col(d, items) -> int:
+    """Mép trái cột câu của cảnh `pairs`: nhãn số vẽ ở 66, câu bắt đầu ở 98; nhãn hai chữ số ("14.", đợt 57) thì cả cột câu lùi
+    theo nhãn dài nhất của cảnh."""
+    lab_w = max((d.textlength(f"{it['n']}.", font=font("bold", 21)) for it in items), default=0)
+    return int(max(98, 66 + lab_w + 8))
+
+
 def tint(c: str, a: float) -> str:
     """Pha màu c với nền trắng (a = độ đậm)."""
     r, g, b = _hex(c)
@@ -560,13 +567,14 @@ class Slides:
         used = {str(it["answer"]) for it in sc.items if str(it["n"]) in fr.revealed}
         cur = sc.items[fr.focus]["answer"] if fr.focus is not None else None
         lx1, rx0 = 690, 730
+        tx = pairs_col(d, sc.items)
         for i, it in enumerate(sc.items):
             y = TOP + i * rh
             on = fr.focus == i
             if on:
                 d.rounded_rectangle((52, y, lx1 + 6, y + rh - 4), 10, fill=C["soft"])
             d.text((66, y + (rh - 4) / 2), f"{it['n']}.", font=font("bold", 21), fill=C["red"], anchor="lm")
-            self._cell(d, 98, y, rh, str(it["q"]), lx1 - 160)
+            self._cell(d, tx, y, rh, str(it["q"]), lx1 - 62 - tx)
             sx = lx1 - 44
             if str(it["n"]) in fr.revealed:
                 d.rounded_rectangle((sx, y + 6, sx + 40, y + rh - 10), 8, fill=C["red"])

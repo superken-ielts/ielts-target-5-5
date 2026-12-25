@@ -789,6 +789,28 @@ U12_VIDEOS = ["U12-consolidation-1", "U12-consolidation-2", "U12-exam-listening-
               "U12-writing-1", "U12-writing-2", "U12-writing-3"]
 
 
+def _subs_longer_than_audio(stems) -> list[str]:
+    """Dòng phụ đề có chữ mà đoạn băng phát lại dừng trước khi đọc tới (đợt 57: ba dòng gộp hai câu, video chỉ phát lại câu đầu):
+    so số từ của dòng với số từ nghe được trong khoảng giờ đó, theo bản chép lời tự động ở `work/transcripts/`."""
+    words, out = {}, []
+    for vid in stems:
+        for i, scene in enumerate(sc.load(REAL / "lessons" / f"{vid}.yaml").scenes):
+            for ln in scene.lines:
+                src = REAL / "work" / "transcripts" / f"{ln.track}.json"
+                if not (ln.track and ln.sub and src.exists()):
+                    continue
+                if ln.track not in words:
+                    words[ln.track] = [w[0] for seg in json.loads(src.read_text(encoding="utf-8"))["segments"] for w in seg["words"]]
+                end = ln.end or 1e9
+                for k, (t, text) in enumerate(ln.sub):
+                    until = min(end, ln.sub[k + 1][0]) if k + 1 < len(ln.sub) else end
+                    said = re.sub(r"^[A-Z][\w ]{0,20}: ", "", text)
+                    want = len(re.findall(r"[A-Za-z0-9’']+", said))
+                    if want >= 6 and sum(t - 0.4 <= w < until for w in words[ln.track]) < 0.65 * want:
+                        out.append(f"{vid} cảnh {i}: {text}")
+    return out
+
+
 @pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
 def test_ielts_unit12_videos_book_pictures_and_answers_after():
     """Người học (đợt 57): "Làm Unit 12" — Unit 12 · Nature theo khuôn Unit 11, đưa lên main từng phần. Phát đủ sáu file nghe
@@ -796,7 +818,8 @@ def test_ielts_unit12_videos_book_pictures_and_answers_after():
     docs/agent-hoc-tap/06 mục 3i, 8.8."""
     stems, tracks = _check_ielts_unit_videos("U12")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
-    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 4   # đưa lên từng phần, đủ 18 video thì siết lại
+    assert _subs_longer_than_audio(stems) == []
+    assert set(stems) <= set(U12_VIDEOS) and len(stems) >= 8   # đưa lên từng phần, đủ 18 video thì siết lại
     assert tracks <= {"U12-L1B", "U12-L1C", "U12-L2B", "U12-L2C", "U12-L4A", "U12-L4B"}
 
 
@@ -1183,11 +1206,13 @@ def test_match_leaves_room_for_two_digit_numbers():
     """Đợt 57 (`U12-speaking-1`, mười câu nối với năm ảnh): nhãn "10." dính vào chữ đầu câu. Dưới mười mục thì cột câu vẫn ở
     x0 + 78 như cũ; có nhãn hai chữ số thì cả cột câu lùi, cách nhãn ít nhất 8 điểm ảnh."""
     from PIL import Image, ImageDraw
-    from lesson_video.slides import font, match_col
+    from lesson_video.slides import font, match_col, pairs_col
     d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
     assert match_col(d, [{"n": k} for k in range(1, 10)], 806) == 806 + 78
     ten = match_col(d, [{"n": k} for k in range(1, 11)], 806)
     assert ten > 806 + 78 and ten >= int(806 + 50 + d.textlength("10.", font=font("bold", 21)) + 8)
+    assert pairs_col(d, [{"n": k} for k in range(1, 10)]) == 98                         # cảnh `pairs` cũng vậy
+    assert pairs_col(d, [{"n": k} for k in range(11, 17)]) >= int(66 + d.textlength("14.", font=font("bold", 21)) + 8) > 98
 
 
 def test_practice_without_wait_is_self_paced(tmp_path):

@@ -396,11 +396,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 12 có 4 video (đợt 57: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 12 có 8 video (đợt 57: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u12 = page.locator("#p-book .bk-unit", { hasText: "Unit 12 · Nature" });
-    assert.equal(await u12.locator(".bk-vids button").count(), 4);
+    assert.equal(await u12.locator(".bk-vids button").count(), 8);
     assert.deepEqual(await u12.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening"]);
+      ["Speaking & Vocabulary", "Listening", "Reading"]);
     const labels = await u12.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 12 từ 5 phút: " + labels);
     await u12.locator(".bk-vids button", { hasText: "Speaking 2, 3: better answers, temperature" }).click();
@@ -410,11 +410,18 @@ try{
     assert.deepEqual(srcs, ["U12-speaking-1.mp4", "U12-speaking-2.mp4", "U12-speaking-3.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
-    await u12.locator(".bk-vids button", { hasText: "Listening 1, 2: a weather forecast, a conversation" }).click();
+    await u12.locator(".bk-vids button", { hasText: "Listening 4B: hurricanes and floods" }).click();
     await page.waitForSelector("#p-book .bk-video");
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 12 · Listening/);
     const srcs1 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
-    assert.deepEqual(srcs1, ["U12-listening-1.mp4"]);
+    assert.deepEqual(srcs1, ["U12-listening-1.mp4", "U12-listening-2.mp4", "U12-listening-3.mp4", "U12-listening-4.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u12.locator(".bk-vids button", { hasText: "Reading 1, 2A: earthquakes, three types of text" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 12 · Reading/);
+    const srcs2 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs2, ["U12-reading-1.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
