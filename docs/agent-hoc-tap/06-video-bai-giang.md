@@ -405,7 +405,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 57:
 
-### U12 · Nature — 4/7 phần có video, 13 video, 1:45:11
+### U12 · Nature — 5/7 phần có video, 15 video, 1:59:05
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -422,12 +422,13 @@ Bảng in bằng lệnh `coverage` sau đợt 57:
 | Writing | sách tr. 157–158 | `U12-writing-1` — Writing 1, 2A: zoos, understanding the task | 6:48 | 15 |
 | Writing | sách tr. 157–158 | `U12-writing-2` — Writing 2B–C: a discussion about zoos | 7:37 | 12 |
 | Writing | sách tr. 157–158 | `U12-writing-3` — Writing 3: the two main paragraphs | 7:19 | 16 |
-| Consolidation | sách tr. 159 | **chưa có video** | — | — |
+| Consolidation | sách tr. 159 | `U12-consolidation-1` — Consolidation: Speaking Part 3, the environment | 6:58 | 13 |
+| Consolidation | sách tr. 159 | `U12-consolidation-2` — Consolidation: vocabulary and errors | 6:56 | 14 |
 | Exam practice | sách tr. 160–161 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 57):** đã có 13 video. Còn làm: Consolidation, Exam practice: Listening. Track 128–133 có file nên phát
-thẳng, có phụ đề từng câu; Track 126, 127, 134–138 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 57):** đã có 15 video. Còn làm: Exam practice: Listening. Track 128–133 có file nên phát thẳng, có phụ đề
+từng câu; Track 126, 127, 134–138 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -592,6 +593,8 @@ thẳng, có phụ đề từng câu; Track 126, 127, 134–138 không có file 
 | 57 | `U12-writing-1` Writing 1, 2A | Hai ảnh sư tử (đồng cỏ và chuồng) và ba câu hỏi, tám từ về sở thú, nói về sở thú gần nhà, đọc đề 250 từ và tìm từ khóa, bảng ý bốn cột (sở thú và môi trường tự nhiên, + / –) | figure, bullets, qa, vocab, compare, practice | Câu hỏi mở: gợi ý |
 | 57 | `U12-writing-2` Writing 2B–C | Chín câu ý kiến với cặp từ in đậm: đoán trước, **Track 134 đọc lại** bằng năm giọng (cô giáo và bốn sinh viên), mười một đáp án kèm nghe lại câu của từng bạn, bảy từ mới, bảy câu đồng ý – phản đối lịch sự | figure, blanks, vocab, bullets, practice | Theo Tapescript |
 | 57 | `U12-writing-3` Writing 3 | Mở bài và kết bài có sẵn: ý kiến của người viết, hai đoạn thân bài cần làm gì, xếp chín ý của bài 2B vào hai đoạn, câu mở đoạn, tự viết 25 phút, bài mẫu ở Answer key (khung đỏ từng câu), so bài với bạn bằng danh sách câu hỏi | figure, qa, compare, bullets, blanks, practice | Writing 3D theo Answer key; còn lại suy ra |
+| 57 | `U12-consolidation-1` Consolidation: Speaking, Exam tip | Năm câu hỏi Phần 3 về môi trường, năm người trả lời (**Track 135 đọc lại**): ai trả lời câu nào, cụm từ hay, Exam tip, câu trả lời của Tom và Mai | figure, vocab, qa, pairs, bullets, practice | Theo Tapescript; câu hỏi mở: gợi ý |
+| 57 | `U12-consolidation-2` Consolidation: Vocabulary A–C, Errors | Sáu câu hỏi trả lời bằng một từ (mùa, sấm, chớp, sương mù), năm câu có sẵn chữ cái đầu, nghe đọc rồi viết lại chín từ sai chính tả, sáu câu sai và lý do, nhìn câu sai nói câu đúng, bốn câu hỏi nói | figure, blanks, qa, practice, bullets | Suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -629,6 +632,8 @@ Unit 12 (đợt 57): Mai có trong mọi video; Track 126, 127 (`U12-speaking-3`
 `am_liam` (Speaker 1, hình tròn ghi 1), `af_sarah` (Speaker 2, hình tròn ghi 2), `bf_emma` (Recording, hình tròn ghi R)
 đọc; Track 134 (`U12-writing-2`) do `bf_isabella` (Teacher, hình tròn ghi TE), `af_sarah` (Student 1, hình tròn ghi 1),
 `am_liam` (Student 2, hình tròn ghi 2), `bf_emma` (Student 3, hình tròn ghi 3), `am_puck` (Student 4, hình tròn ghi 4)
+đọc; Track 135 (`U12-consolidation-1`) do `am_puck` (Speaker 1, hình tròn ghi 1), `af_sarah` (Speaker 2, hình tròn ghi 2),
+`bf_emma` (Speaker 3, hình tròn ghi 3), `am_liam` (Speaker 4, hình tròn ghi 4), `bf_isabella` (Speaker 5, hình tròn ghi 5)
 đọc.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
@@ -1220,7 +1225,7 @@ Người học: "Làm Unit 12". 18 video theo khuôn Unit 11 (mục 8.7), đưa 
 | Listening (`U12-listening`) | 152–153 | `U12-listening-1` (Listening 1–2, Track 128–131), `U12-listening-2` (Listening 3, 4A, Track 132, Exam tip), `U12-listening-3` (4B Extract 1–2), `U12-listening-4` (4B Extract 3–4, 4C–D, Key vocabulary) | Answer key 4B; còn lại suy ra từ lời nghe | đã lên `main` |
 | Reading (`U12-reading`) | 154–156 | `U12-reading-1` (Reading 1, 2A), `U12-reading-2` (2B–C, 3A, Exam tip), `U12-reading-3` (3B–E, Key vocabulary) | Answer key Reading 3; còn lại suy ra | đã lên `main` |
 | Writing (`U12-writing`) | 157–158 | `U12-writing-1` (Writing 1, 2A), `U12-writing-2` (2B–C, Track 134 đọc lại), `U12-writing-3` (Writing 3, bài mẫu) | Answer key bài mẫu 3D; còn lại suy ra | đã lên `main` |
-| Consolidation (`U12-consolidation`) | 159 | `U12-consolidation-1` (Speaking, Track 135 đọc lại), `U12-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đang làm |
+| Consolidation (`U12-consolidation`) | 159 | `U12-consolidation-1` (Speaking, Track 135 đọc lại), `U12-consolidation-2` (Vocabulary, Errors) | Theo Tapescript; còn lại suy ra | đã lên `main` |
 | Exam practice (`U12-exam-practice`) | 160–161 | `U12-exam-listening-1` (câu 1–10, Track 136), `-2` (câu 11–16, Track 137), `-3` (câu 17–24, Track 138, Exam tip) | Ba track không có file → đọc lại; Answer key không có → theo Tapescript | đang làm |
 
 Cách đã làm ở đợt 57:
@@ -1455,11 +1460,13 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   nghỉ hè giúp mẹ ở tiệm hoa (`U12-speaking-3`); tháng trước quên áo mưa, ngồi học trong quần áo ướt (`U12-listening-1`);
   nếu đi Ai Cập thì đi mùa xuân, không thích 40 độ (`U12-listening-3`); thấy bài đọc khoa học khó, định mỗi tuần đọc một
   bài ngắn (`U12-reading-3`); năm ngoái đi sở thú cũ ở trung tâm TP. Hồ Chí Minh cùng một người bạn và con gái nhỏ của
-  bạn, thấy thương mấy con hổ (`U12-writing-1`).
+  bạn, thấy thương mấy con hổ (`U12-writing-1`); hồi nhỏ không sợ sấm, còn chị gái thì luôn đóng cửa sổ
+  (`U12-consolidation-2`).
 - Mai: thích nhất mùa xuân ở Huế (hoa nở, có Tết); mưa mùa thu có khi kéo dài bốn, năm ngày (`U12-speaking-1`); Huế có
   ngày hè tới 39 độ, đêm mùa đông 12 độ, tháng Một hơi lạnh (`U12-speaking-3`); có lần đi Hội An mùa thu gặp lũ, đi ăn tối
   bằng thuyền (`U12-listening-3`); Huế không có sở thú, mới chỉ xem voi trên TV; không thích chuồng, thích vườn thú hoang
-  dã hơn (`U12-writing-1`).
+  dã hơn (`U12-writing-1`); bà kể hồi bà còn trẻ, mùa hè ở Huế mát hơn (`U12-consolidation-1`); sáng mùa đông ở Huế nhiều
+  sương, gần như không thấy sông; năm ngoái một cơn bão lớn làm gãy nhiều cây trên phố (`U12-consolidation-2`).
 - Emma: quê ven biển mùa đông ôn hòa, ít tuyết, thời tiết thay đổi luôn (`U12-speaking-1`); chuyến đi Tây Ban Nha nắng gần
   như mỗi ngày, có một tối bão, mất điện (`U12-speaking-2`); ở quê có đêm mùa đông xuống âm 5 độ (`U12-speaking-3`); hồi
   nhỏ đi xe qua một vườn thú hoang dã, mấy con khỉ ngồi lên xe (`U12-writing-3`).
