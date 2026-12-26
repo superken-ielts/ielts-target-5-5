@@ -245,11 +245,11 @@ khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (7:29; 6:33; 7:57
 (6:51; 7:45; 7:57), Writing (6:48; 7:37; 7:19), Consolidation (6:58; 6:56), Exam practice: Listening (7:34; 7:12; 7:03) —
 đủ 18 video. File 06 mục 3i, 8.8.
 
-**Đợt 58 (25/12/2026):** IELTS Target 5.0 **Unit 13 · Construction** (người học: "tiếp tục"): 17 video, đưa lên `main`
+**Đợt 58 (25–26/12/2026):** IELTS Target 5.0 **Unit 13 · Construction** (người học: "tiếp tục"): 17 video, đưa lên `main`
 từng phần, theo khuôn Unit 12: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 143, 144), không
 có khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (6:15; 5:28; 5:12; 7:03), Listening (5:07; 8:40; 10:17), Reading
-(7:40; 9:36; 6:25), Writing (5:53; 6:35; 8:03), Consolidation (6:00; 5:16). Còn làm: Exam practice: Reading. File 06 mục
-3j, 8.9.
+(7:40; 9:36; 6:25), Writing (5:53; 6:35; 8:03), Consolidation (6:00; 5:16), Exam practice: Reading (7:52; 6:27) — đủ 17
+video. File 06 mục 3j, 8.9.
 
 ## Tóm tắt trong năm dòng
 

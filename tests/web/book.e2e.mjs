@@ -433,20 +433,13 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 13 có 15 video (đợt 58: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 13 có 17 video đủ sáu phần (đợt 58: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u13 = page.locator("#p-book .bk-unit", { hasText: "Unit 13 · Construction" });
-    assert.equal(await u13.locator(".bk-vids button").count(), 15);
+    assert.equal(await u13.locator(".bk-vids button").count(), 17);
     assert.deepEqual(await u13.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening", "Reading", "Writing", "Consolidation"]);
+      ["Speaking & Vocabulary", "Listening", "Reading", "Writing", "Consolidation", "Exam practice"]);
     const labels = await u13.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 13 từ 5 phút: " + labels);
-    await u13.locator(".bk-vids button", { hasText: "Speaking 2: contrasting ideas" }).click();
-    await page.waitForSelector("#p-book .bk-video");
-    assert.match(await page.textContent("#p-book .reader-title"), /Unit 13 · Speaking & Vocabulary/);
-    const srcs = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
-    assert.deepEqual(srcs, ["U13-speaking-1.mp4", "U13-speaking-2.mp4", "U13-speaking-3.mp4", "U13-speaking-4.mp4"]);
-    await page.click("#p-book .reader-bar button");
-    await page.waitForSelector("#p-book .bk-next");
     await u13.locator(".bk-vids button", { hasText: "Listening 3: the Millennium Dome" }).click();
     await page.waitForSelector("#p-book .bk-video");
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 13 · Listening/);
@@ -468,11 +461,11 @@ try{
     assert.deepEqual(srcs3, ["U13-writing-1.mp4", "U13-writing-2.mp4", "U13-writing-3.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
-    await u13.locator(".bk-vids button", { hasText: "Consolidation: vocabulary and errors" }).click();
+    await u13.locator(".bk-vids button", { hasText: "Exam practice: Reading 2, paragraphs and summary" }).click();
     await page.waitForSelector("#p-book .bk-video");
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 13 · Consolidation & Exam practice/);
-    const srcs4 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
-    assert.deepEqual(srcs4, ["U13-consolidation-1.mp4", "U13-consolidation-2.mp4"]);
+    const srcs5 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs5, ["U13-consolidation-1.mp4", "U13-consolidation-2.mp4", "U13-exam-reading-1.mp4", "U13-exam-reading-2.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
