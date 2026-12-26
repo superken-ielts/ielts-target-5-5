@@ -437,7 +437,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 58:
 
-### U13 · Construction — 2/7 phần có video, 7 video, 48:01
+### U13 · Construction — 3/7 phần có video, 10 video, 1:11:42
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -448,14 +448,16 @@ Bảng in bằng lệnh `coverage` sau đợt 58:
 | Listening | Listening tr. 164–165 | `U13-listening-1` — Listening 1: describe a building | 5:07 | 13 |
 | Listening | Listening tr. 164–165 | `U13-listening-2` — Listening 2: the Taj Mahal, spelling | 8:40 | 14 |
 | Listening | Listening tr. 164–165 | `U13-listening-3` — Listening 3: the Millennium Dome | 10:17 | 17 |
-| Reading | sách tr. 166–168 | **chưa có video** | — | — |
+| Reading | sách tr. 166–168 | `U13-reading-1` — Reading 1, 2: a big dam, longer texts | 7:40 | 16 |
+| Reading | sách tr. 166–168 | `U13-reading-2` — Reading 3: the Aswan High Dam, headings | 9:36 | 18 |
+| Reading | sách tr. 166–168 | `U13-reading-3` — Reading 3: numbers, benefits and problems | 6:25 | 17 |
 | Writing | sách tr. 169–170 | **chưa có video** | — | — |
 | Consolidation | sách tr. 171 | **chưa có video** | — | — |
 | Exam practice | sách tr. 172–173 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 58):** đã có 7 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Reading. Track 143, 144 có
-file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 58):** đã có 10 video. Còn làm: Writing, Consolidation, Exam practice: Reading. Track 143, 144 có file nên
+phát thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -632,6 +634,9 @@ file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145 khôn
 | 58 | `U13-listening-1` Listening 1 | Hai thẻ đề Phần 2 (công trình đẹp, công trình xấu), ghi chú một phút, bài nói mẫu của Mai (chùa Thiên Mụ) và Tom (bãi giữ xe), was built / used as / used for, đoán về Taj Mahal trước khi nghe | figure, bullets, blanks, qa, practice | Câu hỏi mở: gợi ý |
 | 58 | `U13-listening-2` Listening 2, Exam tip | Đọc ghi chú và đoán loại từ, **phát trọn Track 143 có phụ đề** (hướng dẫn viên ở Taj Mahal), tám đáp án kèm nghe lại câu, tự đánh giá chính tả A–D, Exam tip, sáu quy tắc chính tả, sáu từ mới, kể lại câu chuyện | figure, blanks, bullets, vocab, practice + `track` | Suy ra từ lời nghe |
 | 58 | `U13-listening-3` Listening 3, Key vocabulary | Đoán vì sao người ta chê mái vòm Thiên niên kỷ, đọc bài tóm tắt, **phát trọn Track 144 có phụ đề** (bài giảng của kiến trúc sư), tám đáp án kèm nghe lại câu, năm câu tự hỏi về chính tả, tám từ mới, năm động từ đặt nhầm chỗ | figure, qa, blanks, vocab, practice, bullets + `track` | Answer key 3B; còn lại suy ra |
+| 58 | `U13-reading-1` Reading 1, 2, hai Exam tip | Bản đồ và ảnh đập Aswan với sáu câu hỏi, sáu từ về chủ đề, sáu câu về việc đọc bài dài, Exam tip phần 3, năm lời khuyên điền từ, Exam tip không sợ bài dài | figure, qa, vocab, blanks, bullets, practice | Suy ra |
+| 58 | `U13-reading-2` Reading 3A, 3B câu 1–7, Question-type tip | Đọc lướt câu đầu mỗi đoạn, đọc trọn bài The Aswan High Dam (bảy đoạn A–G), nối đoạn với đề mục, vì sao ba đề mục thừa sai, mẹo làm bài nối đề mục | figure, bullets, pairs, practice | Answer key |
+| 58 | `U13-reading-3` Reading 3B câu 8–17, 3C, 3D | Năm con số trên bản đồ (dài, rộng, sâu, cao), chọn năm ý được nhắc tới trong tám ý kèm câu làm chứng, từ đồng nghĩa giữa đề và bài, tự đánh giá, tám từ mới | figure, blanks, compare, pairs, vocab, practice, bullets | Answer key; còn lại suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1316,7 +1321,7 @@ Người học: "tiếp tục" (trả lời câu hỏi "Bạn muốn tôi làm t
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U13-speaking-vocab`) | 162–163 | `U13-speaking-1` (Vocabulary 1), `U13-speaking-2` (Speaking 1, Grammar check, Exam tip), `U13-speaking-3` (Vocabulary 2), `U13-speaking-4` (Speaking 2, Pronunciation check) | Track 140–142 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U13-listening`) | 164–165 | `U13-listening-1` (Listening 1, hai thẻ đề), `U13-listening-2` (Listening 2, Track 143, Exam tip), `U13-listening-3` (Listening 3, Track 144, Key vocabulary) | Answer key 3B; còn lại suy ra từ lời nghe | đã lên `main` |
-| Reading (`U13-reading`) | 166–168 | `U13-reading-1` (Reading 1–2, hai Exam tip), `U13-reading-2` (3A, 3B câu 1–7), `U13-reading-3` (3B câu 8–17, 3C–D) | Answer key Reading 3B; còn lại suy ra | đang làm |
+| Reading (`U13-reading`) | 166–168 | `U13-reading-1` (Reading 1–2, hai Exam tip), `U13-reading-2` (3A, 3B câu 1–7), `U13-reading-3` (3B câu 8–17, 3C–D) | Answer key Reading 3B; còn lại suy ra | đã lên `main` |
 | Writing (`U13-writing`) | 169–170 | `U13-writing-1` (Writing 1, Track 145 đọc lại), `U13-writing-2` (Writing 2), `U13-writing-3` (Writing 3, sửa thư) | Answer key Writing 3; còn lại suy ra | đang làm |
 | Consolidation (`U13-consolidation`) | 171 | `U13-consolidation-1` (Speaking, bốn thẻ đề), `U13-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
 | Exam practice (`U13-exam-practice`) | 172–173 | `U13-exam-reading-1` (bài đọc, câu 1–4), `U13-exam-reading-2` (câu 5–16, Exam tip) | Answer key không có → suy ra từ bài đọc | đang làm |
@@ -1333,6 +1338,11 @@ Cách đã làm ở đợt 58:
   từng ý của thẻ.
 - **Khung theo câu trên trang ghi chú viết tay**: một dòng có hai câu thì cắt khung ở chỗ chuyển câu, câu qua dòng thì hai
   khung; phụ đề "dome … and the four towers" tách đôi để câu 3 phát lại đúng nửa đầu.
+- **Bài đọc một trang, bảy đoạn**: cảnh đọc lướt dùng `bullets` (cả bài thu nhỏ bên trái, vài chữ đầu mỗi đoạn bên phải,
+  khung đỏ theo đoạn), rồi mỗi đoạn một dải `figure` lớn, khung đỏ theo từng câu; dòng OCR bỏ sót thì đo lại đoạn mực của
+  dòng đó thay vì ước lượng.
+- **Câu "Pause the video" ở đúng hình**: bài chọn năm ý cần cả bài đọc lẫn tám ý mà hai trang không vừa một hình → một
+  cảnh hiện lại đoạn E, F để đọc, cảnh sau hiện tám ý để chọn, mỗi cảnh một lần tạm dừng.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1557,7 +1567,7 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Mai: căn hộ nhỏ, phòng khách có hai cửa sổ lớn và ban công nhiều cây (đọc sách ở đó buổi tối), không có phòng ăn; chấm
   bài ở bàn bếp; chung cư có sân thượng nhìn ra sông Hương (`U13-speaking-2`); bà chủ nhà ở tầng dưới; bố mẹ và bà ở ngay
   góc phố; chợ bên kia đường, cách năm phút (`U13-speaking-3`); buổi chiều hay đạp xe tới chùa Thiên Mụ ngắm mặt trời lặn
-  (`U13-listening-1`).
+  (`U13-listening-1`); từng đưa học sinh đi xem đập Hòa Bình (`U13-reading-1`).
 - Emma: bố mẹ ở nhà liền kề (terraced house) gần biển; bà ở một cottage trong làng nhỏ (`U13-speaking-1`); thuê căn hộ
   tầng tám, tòa nhà xây năm 2016 (`U13-speaking-2`); đi làm mất bốn mươi phút xe buýt, đọc sách trên xe
   (`U13-speaking-4`); từng xem hòa nhạc ở The O2 (mái vòm Thiên niên kỷ) với anh trai Jack (`U13-listening-3`).
