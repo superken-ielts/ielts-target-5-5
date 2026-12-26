@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 59 — 26/12/2026: IELTS Target 5.0 Unit 14 · Technology — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 58 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing. Còn làm: Consolidation, Exam practice: Writing.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 58 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation. Còn làm: Exam practice: Writing.
 Checklist P2-96 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3k, 4, 8.10.
 
 ### Yêu cầu
@@ -39,6 +39,8 @@ hiện sau.
 - **`U14-writing-1`** (tr. 181, 6:35): hai đề viết và số từ, từ khóa, ý đồng ý và không đồng ý, bài viết quá ngắn.
 - **`U14-writing-2`** (tr. 182 và Answer key tr. 272–273, 6:17): sáu câu thêm vào bài viết, đọc lại cả bài, Exam tip.
 - **`U14-writing-3`** (tr. 182, 5:28): thêm một câu ví dụ của mình, bốn cách viết dài hơn mà không lạc đề.
+- **`U14-consolidation-1`** (tr. 183, 5:18): bốn câu nói tiếp, hai thẻ đề Phần 2 về máy móc, hai bài nói mẫu.
+- **`U14-consolidation-2`** (tr. 183, 5:25): chính tả sáu từ, tám câu hỏi về đồ dùng, sáu câu sai và lý do.
 - **Cảnh `match` nhiều hơn mười mục** (`slides.py › match_fit`): hình tròn và chữ thu theo chiều cao hàng, có test; video
   cũ (tới mười mục) không đổi.
 - **`phonemes`** không còn báo ⚠ nhầm cho danh từ "working lives", "daily lives", "the use of", "during use" và tính từ
@@ -55,7 +57,7 @@ hiện sau.
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U14-speaking-1`, `U14-speaking-2`, `U14-speaking-3`, `U14-speaking-4`, `U14-listening-1`, `U14-listening-2`, `U14-listening-3`, `U14-listening-4`, `U14-reading-1`, `U14-reading-2`, `U14-reading-3`, `U14-reading-4`, `U14-writing-1`, `U14-writing-2`, `U14-writing-3` (`.yaml`, `.mp4`), `lessons.json` | 15 video Unit 14 |
+| `books/ielts_target_5_0/lessons/` `U14-speaking-1`, `U14-speaking-2`, `U14-speaking-3`, `U14-speaking-4`, `U14-listening-1`, `U14-listening-2`, `U14-listening-3`, `U14-listening-4`, `U14-reading-1`, `U14-reading-2`, `U14-reading-3`, `U14-reading-4`, `U14-writing-1`, `U14-writing-2`, `U14-writing-3`, `U14-consolidation-1`, `U14-consolidation-2` (`.yaml`, `.mp4`), `lessons.json` | 17 video Unit 14 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U14-L1D`, `U14-L1E`, `U14-L2A` (`.json`, `.txt`) | Phụ đề Track 150–152 |
 | `agents/lesson_video/slides.py` | `match_fit`: cảnh `match` hơn mười mục; `scene_missing_glyphs` bỏ qua ✓ / ✗ của cảnh `match` |
 | `agents/lesson_video/phonemes.py` | Luật live / lives bỏ qua "working lives", "daily lives"; luật close bỏ qua "very close"; luật use bỏ qua "the use of", "during use" |
@@ -73,8 +75,8 @@ hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 188 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 14: 15 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (15 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 14: 17 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (17 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 58 — 25–26/12/2026: IELTS Target 5.0 Unit 13 · Construction — video bài giảng
 

@@ -859,7 +859,7 @@ def test_ielts_unit14_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U14")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U14_VIDEOS) and len(stems) >= 15   # đưa lên từng phần, đủ 19 video thì siết lại
+    assert set(stems) <= set(U14_VIDEOS) and len(stems) >= 17   # đưa lên từng phần, đủ 19 video thì siết lại
     assert tracks <= {"U14-L1D", "U14-L1E", "U14-L2A"}
     speakers = sc.load(REAL / "lessons" / "U14-speaking-4.yaml").speakers
     assert [speakers[k].badge for k in ("one", "two", "three", "four")] == ["1", "2", "3", "4"]
