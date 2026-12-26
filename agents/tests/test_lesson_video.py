@@ -674,7 +674,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
 
 
 def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
-    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–58): hình trong sách có khung đỏ, đáp án
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–59): hình trong sách có khung đỏ, đáp án
     hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
     không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
     from lesson_video.slides import caption_cut, scene_missing_glyphs
@@ -846,6 +846,25 @@ def test_ielts_unit13_videos_book_pictures_and_answers_after():
     assert set(cards) == {3, -2}   # hai thẻ đề nghiêng hai hướng, xoay cho chữ nằm ngang
 
 
+U14_VIDEOS = ["U14-consolidation-1", "U14-consolidation-2", "U14-exam-writing-1", "U14-exam-writing-2", "U14-listening-1",
+              "U14-listening-2", "U14-listening-3", "U14-listening-4", "U14-reading-1", "U14-reading-2", "U14-reading-3",
+              "U14-reading-4", "U14-speaking-1", "U14-speaking-2", "U14-speaking-3", "U14-speaking-4", "U14-writing-1",
+              "U14-writing-2", "U14-writing-3"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit14_videos_book_pictures_and_answers_after():
+    """Người học (đợt 59): "Làm Unit 14" — Unit 14 · Technology theo khuôn Unit trước, đưa lên main từng phần. Phát đủ ba file nghe có
+    trong bộ (Track 150–152); Track 147–149 không có file nên các giọng đọc lại Tapescript — docs/agent-hoc-tap/06 mục 3k, 8.10."""
+    stems, tracks = _check_ielts_unit_videos("U14")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert _subs_longer_than_audio(stems) == []
+    assert set(stems) <= set(U14_VIDEOS) and len(stems) >= 4   # đưa lên từng phần, đủ 19 video thì siết lại
+    assert tracks <= {"U14-L1D", "U14-L1E", "U14-L2A"}
+    speakers = sc.load(REAL / "lessons" / "U14-speaking-4.yaml").speakers
+    assert [speakers[k].badge for k in ("one", "two", "three", "four")] == ["1", "2", "3", "4"]
+
+
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
     """Đợt 53, U08-listening-1: ✓ ✗ viết trong cảnh bullets hiện thành ô vuông vì Liberation Sans không có hai ký tự này."""
     from lesson_video.slides import missing_glyphs, scene_missing_glyphs
@@ -854,6 +873,10 @@ def test_check_warns_about_glyphs_missing_from_the_slide_font():
     scene = sc.Scene(kind="bullets", heading="Summary", items=[{"en": "of temples ✓", "vi": "hai từ", "say": "✗"}],
                      lines=[{"speaker": "emma", "text": "Two words."}])
     assert scene_missing_glyphs(scene) == "✓"
+    # đáp án ✓ / ✗ của cảnh match vẽ bằng phông có ký hiệu (đợt 59, U14-listening-3): không báo; ✓ ở chỗ khác của cảnh vẫn báo
+    pick = dict(kind="match", heading="Answers", image={"pdf": "course-book", "page": 1, "clip": (0, 0, 9, 9)}, lines=[{"speaker": "emma", "text": "A."}])
+    assert scene_missing_glyphs(sc.Scene(**pick, items=[{"n": "A", "q": "toys", "answer": "✗"}])) == ""
+    assert scene_missing_glyphs(sc.Scene(**pick, items=[{"n": "A", "q": "toys ✓", "answer": "✗"}])) == "✓"
 
 
 def test_check_warns_about_answers_that_never_open(tmp_path, monkeypatch, capsys):
@@ -1236,6 +1259,17 @@ def test_match_leaves_room_for_two_digit_numbers():
     assert ten > 806 + 78 and ten >= int(806 + 50 + d.textlength("10.", font=font("bold", 21)) + 8)
     assert pairs_col(d, [{"n": k} for k in range(1, 10)]) == 98                         # cảnh `pairs` cũng vậy
     assert pairs_col(d, [{"n": k} for k in range(11, 17)]) >= int(66 + d.textlength("14.", font=font("bold", 21)) + 8) > 98
+
+
+def test_match_with_thirteen_items_keeps_the_circles_apart():
+    """Đợt 59 (`U14-speaking-1`, mười ba đồ điện nối với tranh): hàng thấp hơn 38 điểm ảnh thì hình tròn, chữ thu lại cho vừa hàng
+    và mỗi mục một dòng; tới mười mục thì giữ cỡ cũ để video đã dựng không đổi."""
+    from lesson_video.slides import BOTTOM, TOP, match_fit
+    assert match_fit(66) == match_fit((BOTTOM - TOP) / 10) == (36, 21, 21, 21)
+    for n in (11, 12, 13, 14):
+        rh = int((BOTTOM - TOP) / n)
+        dia, answer, label, text = match_fit(rh)
+        assert dia <= rh - 3 and 14 <= answer <= label == text <= rh * 0.65, (n, rh, dia, text)
 
 
 def test_practice_without_wait_is_self_paced(tmp_path):
@@ -1721,6 +1755,8 @@ def test_phoneme_review_flags_known_misreadings():
         {"b": "The storm is close, and it's close enough."},                # hai tính từ: đúng (đợt 57)
         {"a": "The last step is close the lid."},                           # is + close + tân ngữ: vẫn là động từ → ⚠
         {"b": "It changed the lives of many people."},                      # danh từ: đúng (đợt 58)
+        {"a": "It changed people's working lives."},                        # danh từ, có tính từ đứng trước: đúng (đợt 59)
+        {"b": "They won, but it was very close."},                          # tính từ sau very: đúng (đợt 59)
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
@@ -1733,7 +1769,9 @@ def test_phoneme_review_flags_known_misreadings():
             "He lives alone.": "hiː lˈaɪvz ɐlˈoʊn.", "A close friend helped me.": "ɐ klˈoʊs fɹˈɛnd hˈɛlpt mˌiː.",
             "The storm is close, and it's close enough.": "ðə stˈɔːɹm ɪz klˈoʊs, ænd ɪts klˈoʊs ɪnˈʌf.",
             "The last step is close the lid.": "ðə lˈæst stˈɛp ɪz klˈoʊs ðə lˈɪd.",
-            "It changed the lives of many people.": "ɪt tʃˈeɪndʒd ðə lˈaɪvz ʌv mˈɛni pˈiːpəl."}
+            "It changed the lives of many people.": "ɪt tʃˈeɪndʒd ðə lˈaɪvz ʌv mˈɛni pˈiːpəl.",
+            "It changed people's working lives.": "ɪt tʃˈeɪndʒd pˈiːpəlz wˈɜːkɪŋ lˈaɪvz.",
+            "They won, but it was very close.": "ðeɪ wˈʌn, bˌʌt ɪt wʌz vˈɛɹi klˈoʊs."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
                                       "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
@@ -1741,13 +1779,14 @@ def test_phoneme_review_flags_known_misreadings():
                                       "People record their history.", "It was a new world record.", "Nurses save lives.",
                                       "He lives alone.", "A close friend helped me.",
                                       "The storm is close, and it's close enough.", "The last step is close the lid.",
-                                      "It changed the lives of many people."]
+                                      "It changed the lives of many people.", "It changed people's working lives.",
+                                      "They won, but it was very close."]
     assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False,
-                                                False, True, False, False, True, False]
+                                                False, True, False, False, True, False, False, False]
     assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
     assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
     assert "Hmm" in rows[10].warnings[0] and "re-cord" in rows[11].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 21
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 23
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):
