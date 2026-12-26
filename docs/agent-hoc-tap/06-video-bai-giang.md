@@ -468,7 +468,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 59:
 
-### U14 · Technology — 4/7 phần có video, 15 video, 1:39:20
+### U14 · Technology — 5/7 phần có video, 17 video, 1:50:03
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -487,12 +487,13 @@ Bảng in bằng lệnh `coverage` sau đợt 59:
 | Writing | sách tr. 181–182 | `U14-writing-1` — Writing 1: having enough to say | 6:35 | 14 |
 | Writing | sách tr. 181–182 | `U14-writing-2` — Writing 2: making sure you write enough | 6:17 | 14 |
 | Writing | sách tr. 181–182 | `U14-writing-3` — Writing 2: add your own example | 5:28 | 13 |
-| Consolidation | sách tr. 183 | **chưa có video** | — | — |
+| Consolidation | sách tr. 183 | `U14-consolidation-1` — Consolidation: speaking, two cards | 5:18 | 13 |
+| Consolidation | sách tr. 183 | `U14-consolidation-2` — Consolidation: vocabulary and errors | 5:25 | 11 |
 | Exam practice | sách tr. 184–185 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 59):** đã có 15 video. Còn làm: Consolidation, Exam practice: Writing. Track 150–152 có file nên phát
-thẳng, có phụ đề từng câu; Track 147–149 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 59):** đã có 17 video. Còn làm: Exam practice: Writing. Track 150–152 có file nên phát thẳng, có phụ đề
+từng câu; Track 147–149 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -694,6 +695,8 @@ thẳng, có phụ đề từng câu; Track 147–149 không có file nên các 
 | 59 | `U14-writing-1` Writing 1 | Số từ của hai bài viết, từ khóa của đề (trẻ em và máy tính), ý đồng ý và không đồng ý, ba câu tự hỏi, đọc bài viết của một học viên và tìm vấn đề (quá ngắn) | figure, qa, bullets, compare, mcq, practice | Suy ra; câu hỏi mở: gợi ý |
 | 59 | `U14-writing-2` Writing 2A–C, Exam tip | Thêm ví dụ, thêm ý, thêm trải nghiệm: sáu câu đặt vào sáu chỗ trống của bài viết, đọc lại cả bài đã đủ, đếm từ trước và sau | figure, pairs, compare, blanks, practice, bullets | Answer key Writing 2C |
 | 59 | `U14-writing-3` Writing 2D–E | Viết thêm một câu ví dụ của mình vào đoạn văn về công nghệ và việc nhà, ba câu mẫu, bốn cách làm bài viết dài hơn mà không lạc đề | figure, bullets, compare, blanks, vocab, errors, mcq, practice | Câu hỏi mở: gợi ý |
+| 59 | `U14-consolidation-1` Consolidation: Speaking | Bốn câu nói tiếp về công nghệ, hai thẻ đề Phần 2 (đồ vừa mua, đồ bị hỏng), ghi chú một phút, hai bài nói mẫu | figure, bullets, compare, vocab, practice | Câu hỏi mở: gợi ý |
+| 59 | `U14-consolidation-2` Consolidation: Vocabulary, Errors | Sáu từ sai chính tả, tám câu hỏi về đồ dùng, sáu câu sai và lý do, nhìn câu sai nói câu đúng | figure, blanks, vocab, errors, practice, bullets | Suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1428,7 +1431,7 @@ Trang 185 chỉ có dòng kẻ để viết bài thi:
 | Listening (`U14-listening`) | 176–177 | `U14-listening-1` (1A–C), `U14-listening-2` (1D–E, Track 150–151), `U14-listening-3` (2A câu 1–11, Track 152), `U14-listening-4` (câu 12–20, 2B–C) | Answer key 2A; còn lại suy ra từ Tapescript | đã lên `main` |
 | Reading (`U14-reading`) | 178–180 | `U14-reading-1` (Reading 1–2, Exam tip), `U14-reading-2` (3A), `U14-reading-3` (3B), `U14-reading-4` (3C–D, Key vocabulary) | Answer key 3A, 3B; còn lại suy ra | đã lên `main` |
 | Writing (`U14-writing`) | 181–182 | `U14-writing-1` (Writing 1), `U14-writing-2` (2A–C, Exam tip), `U14-writing-3` (2D–E) | Answer key 2C; còn lại suy ra | đã lên `main` |
-| Consolidation (`U14-consolidation`) | 183 | `U14-consolidation-1` (Speaking, hai thẻ đề), `U14-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
+| Consolidation (`U14-consolidation`) | 183 | `U14-consolidation-1` (Speaking, hai thẻ đề), `U14-consolidation-2` (Vocabulary, Errors) | Suy ra | đã lên `main` |
 | Exam practice (`U14-exam-practice`) | 184–185 | `U14-exam-writing-1` (A–E), `U14-exam-writing-2` (F, bài mẫu) | Bài mẫu trong Answer key tr. 273 | đang làm |
 
 Cách đã làm ở đợt 59:
@@ -1458,6 +1461,10 @@ Cách đã làm ở đợt 59:
 - **Bài viết trước và sau khi thêm**: Tom đọc câu cũ, Mai đọc câu mới, khung đỏ trên bản đủ ở Answer key tr. 272–273.
   Trang có sáu chỗ trống thu nhỏ quá khó đọc nên phần làm bài dùng cảnh `pairs` ghi mấy chữ đứng ngay trước từng chỗ
   trống.
+- **Hai thẻ đề nghiêng hai hướng** (3 và −2 độ), làm như Unit 13; món đồ trong bài nói mẫu nối tiếp chuyện cái quạt ồn ở
+  `U14-speaking-1`.
+- **Cảnh `errors` từ năm câu trở lên không còn chỗ cho dòng lý do** (`note` chỉ hiện khi có tới bốn câu) → người nói đọc
+  luôn lý do từng câu.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1700,7 +1707,8 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   trường đại học là người Úc (`U14-listening-1`); lần đầu làm thử bài đọc mất bốn mươi phút cho phần 1 (`U14-reading-1`);
   sếp quán cà phê từng tự sửa máy rửa bát, nước ngập khắp bếp (`U14-reading-2`); được 11 trên 15 điểm vì đọc từng chữ bài
   đầu (`U14-reading-4`); hồi mười tuổi chơi game máy tính cả buổi chiều, chị giấu con chuột (`U14-writing-1`); mẹ ngày
-  trước giặt tay cho cả nhà, giờ có máy giặt nên có thêm giờ cho tiệm; chú là thợ chụp ảnh (`U14-writing-3`).
+  trước giặt tay cho cả nhà, giờ có máy giặt nên có thêm giờ cho tiệm; chú là thợ chụp ảnh (`U14-writing-3`); vừa mua cái
+  quạt mới có điều khiển từ xa, 600.000 đồng, êm hơn cái cũ (`U14-consolidation-1`).
 - Mai: có tủ lạnh, máy giặt, điều hòa trong phòng ngủ, không có lò vi sóng; bà tối nào cũng xem TV, Mai thì gần như không
   (`U14-speaking-1`); có nồi cơm điện; ở lớp dùng máy chiếu cho xem phim tiếng Anh; đọc tin trên điện thoại lúc ăn sáng
   (`U14-speaking-3`); giao bài qua mạng, chat nhóm với phụ huynh (`U14-speaking-4`); bạn ở miền Nam không hiểu bà khi bà
@@ -1708,7 +1716,8 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   sáng đọc một bài báo tiếng Anh có bấm giờ, từ mười phút còn bảy phút (`U14-reading-1`); từng gửi nhầm một e-mail đùa cho
   hiệu trưởng (`U14-reading-3`); được 12 trên 15 điểm, sai hai câu Not Given; vẫn viết thư mỗi năm cho giáo viên tiếng Anh
   cũ (`U14-reading-4`); học sinh làm dự án về cá heo bằng Internet (`U14-writing-1`); hồi nhỏ mẹ nấu cơm tối mất hai
-  tiếng, giờ ba mươi phút (`U14-writing-3`).
+  tiếng, giờ ba mươi phút (`U14-writing-3`); năm ngoái mua máy sấy tóc rẻ ở chợ, hai tuần sau bốc khói, mang trả và được
+  đổi cái mới (`U14-consolidation-1`).
 - Emma: có lò vi sóng; bố mẹ ở Anh có hệ thống sưởi trung tâm (`U14-speaking-1`); bà ngày xưa giặt tay, mất cả ngày mỗi
   tuần; gọi video cho bố mẹ mỗi Chủ nhật (`U14-speaking-3`); năm ngoái đi Đà Nẵng, điện thoại hết pin nên bị lạc
   (`U14-speaking-4`); nhà bà ngày xưa cứ thứ Hai là ngày giặt đồ (`U14-writing-3`).
