@@ -1,0 +1,258 @@
+# Video bài giảng Unit 13 · Writing 1: preparing to write (sách in trang 169, phần trên).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U13-writing-1.yaml
+# Cách viết: khuôn Unit 12 (đợt 57, file 06 mục 8.8): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Track 145 (bài 1D) không có file nghe — năm giọng khác đọc lại Tapescript tr. 309.
+# Answer key không có trang này — 1A, 1C là câu hỏi mở; 1B: nghĩa của bốn từ tô vàng; 1D: tóm tắt từ lời nghe.
+# Phần thêm của video: năm vấn đề Tom và Mai đoán, năm mẫu câu than phiền, năm câu điền.
+# Chi tiết mới của nhân vật: Emma thuê nhà qua một công ty cho thuê, đặt cọc hai tháng tiền nhà; lúc Tom dọn vào thì tủ lạnh hỏng.
+# Hình trong sách: ảnh biển TO LET, đề bài 1A, 1B, 1C, 1D tr. 169.
+id: U13-writing-1
+activity: U13-writing
+title: "Unit 13 · Construction"
+subtitle: "Writing 1: problems when you rent"
+title_vi: "Thuê nhà: tenant, landlord, letting agency, deposit; năm người kể vấn đề khi thuê nhà (Track 145); mẫu câu than phiền"
+tag: "UNIT 13 · CONSTRUCTION"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+  one: {name: Speaker 1, role: Track 145, badge: "1", color: "#6A1B9A", voice: {kokoro: am_liam, flite: rms}}
+  two: {name: Speaker 2, role: Track 145, badge: "2", color: "#00695C", voice: {kokoro: af_sarah, flite: slt}}
+  three: {name: Speaker 3, role: Track 145, badge: "3", color: "#4E342E", voice: {kokoro: bf_emma, flite: slt}}
+  four: {name: Speaker 4, role: Track 145, badge: "4", color: "#AD6800", voice: {kokoro: am_puck, flite: rms}}
+  five: {name: Speaker 5, role: Track 145, badge: "5", color: "#37474F", voice: {kokoro: bf_isabella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to the writing lessons of Unit 13. We're going to write a letter of complaint about an apartment."
+        say: "Welcome to the writing lessons of Unit thirteen. We're going to write a letter of complaint about an apartment."
+        vi: "Phần Viết của Unit 13: thư khiếu nại (letter of complaint) về một căn hộ."
+      - tom: "I can help! When I moved into my flat, the fridge was broken."
+        vi: "Mình rành lắm: lúc dọn vào, tủ lạnh hỏng."
+      - emma: "Perfect. So today, we collect words and problems. We write later."
+        vi: "Hôm nay gom từ và các vấn đề; viết sau."
+
+  - kind: figure
+    chapter: "Writing 1A: thuê hay mua?"
+    heading: "Writing 1A · Own or rent?"
+    heading_vi: "Tr. 169 — ba câu hỏi về nước bạn; biển TO LET = cho thuê"
+    image: {pdf: course-book, page: 170, clip: [40, 160, 536, 266]}
+    items:
+      - {box: [399, 165.4, 530, 264.8]}
+      - {box: [79, 190, 256, 202]}
+      - {box: [[96, 207.8, 392.5, 220.0], [466.8, 215.5, 505.8, 223.5], [95.8, 221.5, 137.5, 233.5]]}
+      - {box: [95, 234, 339, 247]}
+      - {box: [96, 247, 390, 260]}
+    lines:
+      - {emma: "Writing 1: preparing to write. Look at the picture. In Britain, a sign that says to let means: you can rent this house.", say: "Writing one: preparing to write. Look at the picture. In Britain, a sign that says to let means: you can rent this house.", focus: 0, vi: "Biển TO LET ở Anh = nhà cho thuê (Mỹ: FOR RENT)."}
+      - {emma: "Exercise A. Answer these questions with a partner.", say: "Exercise eigh. Answer these questions with a partner.", focus: 1}
+      - {tom: "One. In your country, do most people own a house or apartment, or do they rent one?", focus: 2}
+      - {mai: "Two. Where do people live when they leave their parents' house?", say: "Two. Where do people liv when they leave their parents' house?", focus: 3}
+      - {tom: "Three. Do students rent an apartment if they leave their hometown to study?", focus: 4}
+      - {emma: "Pause the video, and answer the three questions.", focus: 1, vi: "Tạm dừng video và trả lời ba câu.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Writing 1A: ý của Mai, Emma, Tom"
+    heading: "Writing 1A · In Vietnam and in England"
+    heading_vi: "Câu hỏi mở — ý của bạn có thể khác"
+    items:
+      - {q: "In Vietnam, do most people own a house or rent one?", a: "Most families own their house. But in big cities, many young people rent, because houses are expensive.", ask: emma, by: mai}
+      - {q: "Where do people live when they leave their parents' house in England?", a: "A lot of young people rent a room in a shared house. I did that for three years.", ask: tom, by: emma}
+      - {q: "Do students rent an apartment if they leave their hometown?", a: "Some do, like me. But a lot of students live in a dormitory at the university.", ask: emma, by: tom}
+    lines:
+      - {emma: "Mai, in Vietnam, do most people own a house or rent one?", focus: 0, pause: 0.5}
+      - {mai: "Most families own their house. But in big cities, many young people rent, because houses are expensive.", reveal: 0}
+      - {tom: "Emma, where do people live when they leave their parents' house in England?", say: "Emma, where do people liv when they leave their parents' house in England?", focus: 1, pause: 0.5}
+      - {emma: "A lot of young people rent a room in a shared house. I did that for three years.", reveal: 1, vi: "a shared house = nhà ở chung."}
+      - {emma: "Tom, do students rent an apartment if they leave their hometown?", focus: 2, pause: 0.5}
+      - {tom: "Some do, like me. But a lot of students live in a dormitory at the university.", reveal: 2, vi: "dormitory = ký túc xá."}
+
+  - kind: figure
+    chapter: "Writing 1B: bốn từ tô vàng"
+    heading: "Writing 1B · Who and what?"
+    heading_vi: "Tr. 169 — các từ tô vàng nghĩa là gì?"
+    image: {pdf: course-book, page: 170, clip: [40, 266, 480, 320]}
+    items:
+      - {box: [79, 271, 433, 283.5]}
+      - {box: [80.5, 288.4, 204.6, 301.4]}
+      - {box: [245, 288.4, 366, 301.8]}
+      - {box: [80.5, 301.8, 228.6, 314.8]}
+      - {box: [245, 301.8, 342, 314.8]}
+    lines:
+      - {emma: "Exercise B. Check the highlighted words, and answer the questions with the same partner.", focus: 0, vi: "Xem các từ tô vàng rồi trả lời câu hỏi."}
+      - {mai: "One. What or who is a tenant?", focus: 1}
+      - {tom: "Two. What is a letting agency?", focus: 2}
+      - {mai: "Three. What is a landlord or landlady?", focus: 3}
+      - {tom: "Four. What is a deposit?", focus: 4}
+      - {emma: "Pause the video, and explain the four words in English.", focus: 0, vi: "Tạm dừng video và giải nghĩa bốn từ bằng tiếng Anh.", pause: 1.5}
+
+  - kind: vocab
+    chapter: "Writing 1B: đáp án"
+    heading: "Writing 1B · Words for renting"
+    heading_vi: "Bốn từ tô vàng, thêm ba cụm cần cho lá thư"
+    items:
+      - {w: "a tenant", vi: "người thuê nhà", ex: "The new tenant is a student."}
+      - {w: "a letting agency", vi: "công ty môi giới cho thuê nhà", ex: "I found my flat through a letting agency."}
+      - {w: "a landlord / a landlady", vi: "chủ nhà cho thuê (nam / nữ)", ex: "My landlady lives downstairs."}
+      - {w: "a deposit", vi: "tiền đặt cọc", ex: "I paid a deposit of two months' rent."}
+      - {w: "the rent", vi: "tiền thuê nhà", ex: "The rent is due on the first of the month."}
+      - {w: "in advance", vi: "trả trước", ex: "I paid a month's rent in advance."}
+      - {w: "move in", vi: "dọn vào ở (move out: dọn đi)", ex: "We moved in last week."}
+    lines:
+      - {emma: "Let's check. A tenant is a person who rents a house or a flat.", focus: 0, vi: "tenant = người đi thuê."}
+      - {tom: "I'm a tenant.", focus: 0}
+      - {emma: "A letting agency is a company that finds tenants and houses. I found my flat through a letting agency.", focus: 1, vi: "Công ty tìm người thuê và tìm nhà."}
+      - {emma: "A landlord is a man who owns the house. A landlady is a woman.", focus: 2}
+      - {mai: "My landlady lives downstairs.", say: "My landlady livz downstairs.", focus: 2}
+      - {emma: "A deposit is money that you pay before you move in. If you break something, you may lose it.", focus: 3, vi: "Tiền cọc: làm hỏng đồ thì có thể mất."}
+      - {tom: "The rent is the money that I pay every month.", focus: 4}
+      - {mai: "In advance means before. I paid a month's rent in advance.", focus: 5}
+      - {tom: "And we moved in two years ago.", focus: 6}
+
+  - kind: figure
+    chapter: "Writing 1C: kể các vấn đề"
+    heading: "Writing 1C · What can go wrong?"
+    heading_vi: "Tr. 169 — liệt kê các vấn đề người thuê nhà có thể gặp"
+    image: {pdf: course-book, page: 170, clip: [40, 322, 480, 371]}
+    items:
+      - {box: [[79, 325.2, 438.5, 337.2], [79.0, 337.5, 220, 348.8]]}
+      - {box: [224, 343.4, 454, 364]}
+    lines:
+      - {emma: "Exercise C. In small groups, make a list of the possible problems that tenants can have when they rent a house or apartment.", focus: 0, vi: "Lập danh sách các vấn đề người thuê có thể gặp."}
+      - {mai: "Perhaps the cooker or fridge doesn't work properly.", focus: 1, vi: "cooker = bếp; properly = đúng cách, bình thường."}
+      - {emma: "That's one. Can you think of five more? Pause the video, and write your list.", focus: 0, vi: "Nghĩ thêm năm vấn đề. Tạm dừng video và viết.", pause: 1.5}
+
+  - kind: bullets
+    chapter: "Writing 1C: danh sách của Tom và Mai"
+    heading: "Writing 1C · Tom's and Mai's list"
+    heading_vi: "Ý mẫu — so với danh sách của bạn"
+    items:
+      - {en: "The cooker or fridge doesn't work.", vi: "bếp hoặc tủ lạnh hỏng"}
+      - {en: "There's no hot water.", vi: "không có nước nóng"}
+      - {en: "The roof leaks when it rains.", vi: "mưa thì mái dột (leak)"}
+      - {en: "The windows don't close.", vi: "cửa sổ không đóng được"}
+      - {en: "There are insects in the kitchen.", vi: "có côn trùng trong bếp"}
+      - {en: "The landlord doesn't answer the phone.", vi: "chủ nhà không nghe điện thoại"}
+    lines:
+      - {tom: "The fridge doesn't work. That was my problem!", focus: 0}
+      - {mai: "There's no hot water.", focus: 1}
+      - {tom: "The roof leaks when it rains. Water comes into the bedroom.", focus: 2, vi: "leak = rò, dột."}
+      - {mai: "The windows don't close, so it's noisy.", say: "The windows don't cloze, so it's noisy.", focus: 3}
+      - {tom: "There are insects in the kitchen.", focus: 4}
+      - {mai: "And the landlord doesn't answer the phone!", focus: 5}
+
+  - kind: figure
+    chapter: "Writing 1D: nghe năm người"
+    heading: "Writing 1D · Five people talk about problems"
+    heading_vi: "Tr. 169 — Track 145 không có file nghe, năm giọng đọc lại theo Tapescript"
+    image: {pdf: course-book, page: 170, clip: [40, 371.6, 480, 400]}
+    items:
+      - {box: [[90.5, 372.0, 428.8, 384.8], [79.2, 383.8, 332, 396.2]]}
+    lines:
+      - {emma: "Exercise D. Listen to some people talking about problems they had when they rented an apartment. Did you mention any of the same things?", focus: 0, vi: "Nghe năm người kể. Có vấn đề nào giống danh sách của bạn không?"}
+      - {emma: "Listen, and write one word for each speaker.", focus: 0, vi: "Vừa nghe vừa ghi một từ cho mỗi người."}
+
+  - kind: blanks
+    chapter: "Writing 1D: nghe và điền"
+    heading: "Writing 1D · One word for each speaker"
+    heading_vi: "Phần thêm: ghi chú khi nghe — đáp án hiện cùng lúc sau khi nghe đủ năm người"
+    items:
+      - {n: 1, q: "Speaker 1: The apartment was ___.", answer: "dirty", tip: "không ai dọn trước khi dọn vào"}
+      - {n: 2, q: "Speaker 2: The ___ came in without telling them.", answer: "landlord", tip: "without telling us first = không báo trước"}
+      - {n: 3, q: "Speaker 3: The ___ didn't work.", answer: "shower", tip: "shower = vòi sen; bath = bồn tắm"}
+      - {n: 4, q: "Speaker 4: There was no ___ for a month.", answer: "heating", tip: "It took a month to repair it."}
+      - {n: 5, q: "Speaker 5: The ___ was old and broken.", answer: "furniture", tip: "furniture không đếm được: không thêm s"}
+    lines:
+      - {one: "I moved in and the apartment was really dirty. The agency hadn't arranged for anyone to clean it properly.", focus: 0, vi: "arrange for = sắp xếp cho."}
+      - {two: "The landlord kept coming round to the house without telling us first. He just walked in – right in the middle of a meal or a movie.", say: "The landlord kept coming round to the house without telling us first. He just walked in, right in the middle of a meal or a movie.", focus: 1, vi: "keep + V-ing = cứ … hoài; come round = ghé tới."}
+      - {three: "The shower didn't work, so I had to have a bath all the time. It took a long time for the water to get hot.", focus: 2}
+      - {four: "The heating didn't work, and it took the landlord a month to repair it.", focus: 3, vi: "heating = hệ thống sưởi; repair = sửa."}
+      - {five: "The furniture was old, and some of it was broken. There were only two cooking pans and we didn't have enough plates or glasses.", focus: 4, vi: "furniture = đồ đạc; cooking pan = nồi, chảo."}
+      - {emma: "Listen again if you need to. Then pause the video, and check your five words.", vi: "Cần thì nghe lại. Tạm dừng video và soát năm từ.", pause: 1.5}
+      - emma: "Here are all the answers. Did you have the same problems on your list?"
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án. Danh sách của bạn có vấn đề nào giống không?"
+      - {tom: "Speaker 1 had a dirty apartment.", say: "Speaker one had a dirty apartment.", focus: 0}
+      - {mai: "Speaker 2 had a landlord who just walked in. That's terrible!", say: "Speaker two had a landlord who just walked in. That's terrible!", focus: 1}
+      - {tom: "Speaker 3 had no shower.", say: "Speaker three had no shower.", focus: 2}
+      - {mai: "Speaker 4 had no heating for a month.", say: "Speaker four had no heating for a month.", focus: 3}
+      - {tom: "And speaker 5 had old furniture, two pans, and not enough plates.", say: "And speaker five had old furniture, two pans, and not enough plates.", focus: 4}
+
+  - kind: bullets
+    chapter: "Năm mẫu câu than phiền"
+    heading: "Useful sentences · Describe a problem"
+    heading_vi: "Phần thêm: mẫu câu lấy từ Track 145, sẽ dùng trong lá thư"
+    items:
+      - {en: "The shower didn't work.", vi: "cái gì đó hỏng: … doesn't / didn't work"}
+      - {en: "It took the landlord a month to repair it.", vi: "It took + người + thời gian + to …"}
+      - {en: "We didn't have enough plates.", vi: "không đủ …"}
+      - {en: "He kept coming round without telling us.", vi: "cứ làm gì đó hoài: keep + V-ing"}
+      - {en: "Some of it was broken.", vi: "một phần đồ đạc bị hỏng"}
+    lines:
+      - {emma: "These sentences are useful for your letter. Listen, and say them.", vi: "Năm câu này sẽ dùng được trong thư."}
+      - {three: "The shower didn't work.", focus: 0}
+      - {four: "It took the landlord a month to repair it.", focus: 1}
+      - {five: "We didn't have enough plates.", focus: 2}
+      - {two: "He kept coming round without telling us.", focus: 3}
+      - {five: "The furniture was old, and some of it was broken.", focus: 4}
+      - {emma: "Now change them: the lift didn't work. It took them two weeks to repair it.", focus: 1, vi: "Thay từ để nói vấn đề của mình."}
+
+  - kind: blanks
+    chapter: "Thêm: thử năm câu"
+    heading: "Quick check · One word in each blank"
+    heading_vi: "Phần thêm: dùng mẫu câu vừa học"
+    items:
+      - {n: 1, q: "The washing machine doesn't ___.", answer: "work", tip: "work = hoạt động, chạy"}
+      - {n: 2, q: "It ___ them three weeks to repair the lift.", answer: "took", tip: "It takes / It took + thời gian"}
+      - {n: 3, q: "There aren't ___ chairs for four people.", answer: "enough", tip: "enough + danh từ"}
+      - {n: 4, q: "The people upstairs ___ making noise at night.", answer: "keep", tip: "keep + V-ing"}
+      - {n: 5, q: "We paid the rent two months in ___.", answer: "advance", tip: "in advance = trả trước"}
+    lines:
+      - {emma: "Quick check. Pause the video, and write one word in each blank.", vi: "Tạm dừng video và điền một từ.", pause: 1.5}
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án."
+      - {mai: "The washing machine doesn't work.", focus: 0}
+      - {tom: "It took them three weeks to repair the lift.", focus: 1}
+      - {mai: "There aren't enough chairs for four people.", focus: 2}
+      - {tom: "The people upstairs keep making noise at night.", focus: 3}
+      - {mai: "We paid the rent two months in advance.", focus: 4}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · You are a tenant"
+    heading_vi: "Tạm dừng video sau mỗi câu và nói với chủ nhà"
+    items:
+      - {q: "Your shower is broken. Call the landlord.", hint: "Hello, this is … The shower …"}
+      - {q: "The flat is dirty. Call the letting agency.", hint: "I moved in … and the flat …"}
+      - {q: "There are only two chairs for four people.", hint: "We don't have enough …"}
+      - {q: "The landlord walks in without telling you.", hint: "Please don't … / Please tell us first."}
+      - {q: "Ask: how much is the deposit? When do I pay the rent?", hint: "How much …? When …?"}
+    lines:
+      - emma: "Now it's your turn. You're the tenant. Pause the video after each situation, and speak."
+        vi: "Bạn là người thuê nhà: tạm dừng sau mỗi tình huống và nói."
+      - {tom: "Your shower is broken. Call the landlord.", focus: 0, pause: 0.5}
+      - {mai: "The flat is dirty. Call the letting agency.", focus: 1, pause: 0.5}
+      - {tom: "There are only two chairs for four people.", focus: 2, pause: 0.5}
+      - {mai: "The landlord walks in without telling you.", focus: 3, pause: 0.5}
+      - {tom: "Ask two questions: how much is the deposit, and when do I pay the rent?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "a tenant · a landlord · a landlady · a letting agency", vi: "người thuê · chủ nhà · công ty cho thuê"}
+      - {en: "a deposit · the rent · in advance · move in", vi: "tiền cọc · tiền nhà · trả trước · dọn vào"}
+      - {en: "The … doesn't work. · It took … to repair it.", vi: "nói về đồ hỏng"}
+      - {en: "not enough … · keep + -ing", vi: "không đủ · cứ … hoài"}
+    lines:
+      - {emma: "Let's review. A tenant, a landlord, a landlady, a letting agency.", focus: 0}
+      - {tom: "A deposit, the rent, in advance, move in.", focus: 1}
+      - {mai: "The shower doesn't work. It took a month to repair it.", focus: 2}
+      - {tom: "There aren't enough plates, and he keeps coming round.", focus: 3}
+      - {emma: "In the next lesson, we read the writing task, and a letter from an angry tenant.", say: "In the next lesson, we reed the writing task, and a letter from an angry tenant.", focus: 3, vi: "Bài sau: đọc đề viết và lá thư của một người thuê nhà đang bực."}
