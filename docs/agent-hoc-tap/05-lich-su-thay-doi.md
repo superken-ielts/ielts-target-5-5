@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 58 — 25/12/2026: IELTS Target 5.0 Unit 13 · Construction — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 57 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing. Còn làm: Consolidation, Exam practice: Reading.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 57 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation. Còn làm: Exam practice: Reading.
 Checklist P2-95 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3j, 4, 8.9.
 
 ### Yêu cầu
@@ -43,6 +43,8 @@ sách ở mọi video, đáp án hiện sau.
   của giáo viên.
 - **`U13-writing-3`** (tr. 170 và Answer key tr. 272, 8:03): sửa dấu câu, chữ hoa, chính tả của bốn đoạn thư, đọc lại cả
   thư đã sửa.
+- **`U13-consolidation-1`** (tr. 171, 6:00): bốn thẻ đề Phần 2 về khu phố, nhà cửa, thành phố, bốn bài nói mẫu.
+- **`U13-consolidation-2`** (tr. 171, 5:16): sáu cụm từ, năm đuôi từ, chính tả tám từ, sáu câu sai và lý do.
 - **`phonemes` nhận ra danh từ "lives of"**: "the lives of people" đọc /laɪvz/ là đúng nên không còn ⚠; "He lives alone"
   vẫn báo, có test.
 - **Phụ đề audio**: chép lời U13-L2B, U13-L3B bằng `transcribe` (`work/transcripts/`), soát với Tapescript (tr. 308–309)
@@ -55,7 +57,7 @@ sách ở mọi video, đáp án hiện sau.
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U13-speaking-1`, `U13-speaking-2`, `U13-speaking-3`, `U13-speaking-4`, `U13-listening-1`, `U13-listening-2`, `U13-listening-3`, `U13-reading-1`, `U13-reading-2`, `U13-reading-3`, `U13-writing-1`, `U13-writing-2`, `U13-writing-3` (`.yaml`, `.mp4`), `lessons.json` | 13 video Unit 13 |
+| `books/ielts_target_5_0/lessons/` `U13-speaking-1`, `U13-speaking-2`, `U13-speaking-3`, `U13-speaking-4`, `U13-listening-1`, `U13-listening-2`, `U13-listening-3`, `U13-reading-1`, `U13-reading-2`, `U13-reading-3`, `U13-writing-1`, `U13-writing-2`, `U13-writing-3`, `U13-consolidation-1`, `U13-consolidation-2` (`.yaml`, `.mp4`), `lessons.json` | 15 video Unit 13 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U13-L2B`, `U13-L3B` (`.json`, `.txt`) | Phụ đề Track 143, 144 |
 | `agents/lesson_video/phonemes.py` | Luật live / lives bỏ qua danh từ trong "the lives of …" |
 | `agents/tests/test_lesson_video.py` | Test video Unit 13 (hàm soát chung của Unit 7–12, khoảng lặng đo bằng ffmpeg, phụ đề so với bản chép lời) |
@@ -72,8 +74,8 @@ sách ở mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 186 passed, 5 skipped (chạy năm phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 13: 13 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (13 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 13: 15 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (15 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 57 — 25/12/2026: IELTS Target 5.0 Unit 12 · Nature — video bài giảng
 

@@ -437,7 +437,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 58:
 
-### U13 · Construction — 4/7 phần có video, 13 video, 1:32:14
+### U13 · Construction — 5/7 phần có video, 15 video, 1:43:30
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -454,12 +454,13 @@ Bảng in bằng lệnh `coverage` sau đợt 58:
 | Writing | sách tr. 169–170 | `U13-writing-1` — Writing 1: problems when you rent | 5:53 | 13 |
 | Writing | sách tr. 169–170 | `U13-writing-2` — Writing 2: plan a letter of complaint | 6:35 | 14 |
 | Writing | sách tr. 169–170 | `U13-writing-3` — Writing 3: correct the letter | 8:03 | 19 |
-| Consolidation | sách tr. 171 | **chưa có video** | — | — |
+| Consolidation | sách tr. 171 | `U13-consolidation-1` — Consolidation: four cards for Speaking Part 2 | 6:00 | 16 |
+| Consolidation | sách tr. 171 | `U13-consolidation-2` — Consolidation: vocabulary and errors | 5:16 | 13 |
 | Exam practice | sách tr. 172–173 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 58):** đã có 13 video. Còn làm: Consolidation, Exam practice: Reading. Track 143, 144 có file nên phát
-thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 58):** đã có 15 video. Còn làm: Exam practice: Reading. Track 143, 144 có file nên phát thẳng, có phụ đề
+từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -642,6 +643,8 @@ thẳng, có phụ đề từng câu; Track 140–142, 145 không có file nên 
 | 58 | `U13-writing-1` Writing 1 | Nhà thuê hay nhà mua, tenant, letting agency, landlord, deposit, các vấn đề khi thuê nhà, **Track 145 đọc lại** bằng năm giọng, mẫu câu than phiền | figure, qa, vocab, bullets, blanks, practice | Theo Tapescript; câu hỏi mở: gợi ý |
 | 58 | `U13-writing-2` Writing 2 | Đề viết thư 150 từ cho công ty cho thuê nhà: từ khóa, bốn câu hỏi trước khi viết, đọc thư của một bạn (nội dung và bố cục), chọn nhận xét đúng của giáo viên | figure, qa, bullets, mcq, compare, blanks, practice | Suy ra |
 | 58 | `U13-writing-3` Writing 3 | Sửa bốn đoạn thư: dấu chấm, phẩy, chữ hoa, dấu nháy và mười ba từ sai chính tả, đáp án từng đoạn theo Answer key, đọc lại cả thư đã sửa, danh sách tự soát | figure, bullets, letter, blanks | Answer key |
+| 58 | `U13-consolidation-1` Consolidation: Speaking | Bốn thẻ đề Phần 2 (khu phố, nhà của người thân, thành phố có nhà cổ, thành phố có nhà hiện đại), ghi chú một phút, bốn bài nói mẫu, cách nói đủ hai phút | figure, bullets, blanks, practice | Câu hỏi mở: gợi ý |
+| 58 | `U13-consolidation-2` Consolidation: Vocabulary A–C, Errors | Sáu cụm từ ghép, chọn đuôi đúng (building, construction, reflection, neighbourhood, celebration), chính tả tám từ, sáu câu sai về nhà ở và lý do, nhìn câu sai nói câu đúng | figure, pairs, blanks, compare, errors, qa, practice, bullets | Suy ra |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1330,7 +1333,7 @@ Người học: "tiếp tục" (trả lời câu hỏi "Bạn muốn tôi làm t
 | Listening (`U13-listening`) | 164–165 | `U13-listening-1` (Listening 1, hai thẻ đề), `U13-listening-2` (Listening 2, Track 143, Exam tip), `U13-listening-3` (Listening 3, Track 144, Key vocabulary) | Answer key 3B; còn lại suy ra từ lời nghe | đã lên `main` |
 | Reading (`U13-reading`) | 166–168 | `U13-reading-1` (Reading 1–2, hai Exam tip), `U13-reading-2` (3A, 3B câu 1–7), `U13-reading-3` (3B câu 8–17, 3C–D) | Answer key Reading 3B; còn lại suy ra | đã lên `main` |
 | Writing (`U13-writing`) | 169–170 | `U13-writing-1` (Writing 1, Track 145 đọc lại), `U13-writing-2` (Writing 2), `U13-writing-3` (Writing 3, sửa thư) | Answer key Writing 3; còn lại suy ra | đã lên `main` |
-| Consolidation (`U13-consolidation`) | 171 | `U13-consolidation-1` (Speaking, bốn thẻ đề), `U13-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
+| Consolidation (`U13-consolidation`) | 171 | `U13-consolidation-1` (Speaking, bốn thẻ đề), `U13-consolidation-2` (Vocabulary, Errors) | Suy ra | đã lên `main` |
 | Exam practice (`U13-exam-practice`) | 172–173 | `U13-exam-reading-1` (bài đọc, câu 1–4), `U13-exam-reading-2` (câu 5–16, Exam tip) | Answer key không có → suy ra từ bài đọc | đang làm |
 
 Cách đã làm ở đợt 58:
@@ -1355,6 +1358,7 @@ Cách đã làm ở đợt 58:
 - **Sửa thư bằng chính Answer key**: mỗi đoạn ba cảnh — việc cần làm, đoạn còn lỗi (tr. 170), đoạn đã sửa (tr. 272) với
   khung đỏ ở mọi chỗ sửa rồi tới từng loại lỗi (chấm, phẩy, chữ hoa, chính tả); chữ viết tay nên tọa độ đo trên ảnh có
   lưới.
+- **Bốn thẻ đề nghiêng bốn góc** (3, −4, −1, 2 độ): hình toàn trang để chọn thẻ, mỗi thẻ một cảnh xoay riêng.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1575,15 +1579,19 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   nhỏ xây thập niên 1980, không có thang máy; ba phòng: phòng ngủ, bếp, phòng tắm, không có phòng khách
   (`U13-speaking-2`); hai sinh viên ở tầng trên, ngay trên phòng ngủ, tuần nào cũng mở tiệc; đối diện nhà có quán cà phê
   rẻ, trường ở ngay cuối đường (`U13-speaking-3`); gửi xe tuần hai lần ở một bãi giữ xe bê tông cũ gần chợ, xấu nhưng tiện
-  (`U13-listening-1`); lúc dọn vào căn hộ thì tủ lạnh hỏng, chủ nhà sửa rất chậm (`U13-writing-1`).
+  (`U13-listening-1`); lúc dọn vào căn hộ thì tủ lạnh hỏng, chủ nhà sửa rất chậm (`U13-writing-1`); ông nội cùng hai người
+  em xây ngôi nhà ở Đà Lạt năm 1985 (ba phòng ngủ, phòng khách, bếp, phòng tắm); thích tòa Bitexco nhất ở TP. Hồ Chí Minh
+  (`U13-consolidation-1`).
 - Mai: căn hộ nhỏ, phòng khách có hai cửa sổ lớn và ban công nhiều cây (đọc sách ở đó buổi tối), không có phòng ăn; chấm
   bài ở bàn bếp; chung cư có sân thượng nhìn ra sông Hương (`U13-speaking-2`); bà chủ nhà ở tầng dưới; bố mẹ và bà ở ngay
   góc phố; chợ bên kia đường, cách năm phút (`U13-speaking-3`); buổi chiều hay đạp xe tới chùa Thiên Mụ ngắm mặt trời lặn
-  (`U13-listening-1`); từng đưa học sinh đi xem đập Hòa Bình (`U13-reading-1`).
+  (`U13-listening-1`); từng đưa học sinh đi xem đập Hòa Bình (`U13-reading-1`); muốn khu phố có một công viên nhỏ cho trẻ
+  con (`U13-consolidation-1`).
 - Emma: bố mẹ ở nhà liền kề (terraced house) gần biển; bà ở một cottage trong làng nhỏ (`U13-speaking-1`); thuê căn hộ
   tầng tám, tòa nhà xây năm 2016 (`U13-speaking-2`); đi làm mất bốn mươi phút xe buýt, đọc sách trên xe
   (`U13-speaking-4`); từng xem hòa nhạc ở The O2 (mái vòm Thiên niên kỷ) với anh trai Jack (`U13-listening-3`); ở Anh từng
-  thuê một phòng trong nhà ở chung ba năm; thuê căn hộ hiện tại qua một công ty cho thuê (`U13-writing-1`).
+  thuê một phòng trong nhà ở chung ba năm; thuê căn hộ hiện tại qua một công ty cho thuê (`U13-writing-1`); hồi nhỏ đi
+  York với bố mẹ, thích nhất nhà thờ York Minster (`U13-consolidation-1`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 

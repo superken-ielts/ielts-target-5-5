@@ -433,11 +433,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 13 có 13 video (đợt 58: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 13 có 15 video (đợt 58: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u13 = page.locator("#p-book .bk-unit", { hasText: "Unit 13 · Construction" });
-    assert.equal(await u13.locator(".bk-vids button").count(), 13);
+    assert.equal(await u13.locator(".bk-vids button").count(), 15);
     assert.deepEqual(await u13.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening", "Reading", "Writing"]);
+      ["Speaking & Vocabulary", "Listening", "Reading", "Writing", "Consolidation"]);
     const labels = await u13.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 13 từ 5 phút: " + labels);
     await u13.locator(".bk-vids button", { hasText: "Speaking 2: contrasting ideas" }).click();
@@ -466,6 +466,13 @@ try{
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 13 · Writing/);
     const srcs3 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
     assert.deepEqual(srcs3, ["U13-writing-1.mp4", "U13-writing-2.mp4", "U13-writing-3.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u13.locator(".bk-vids button", { hasText: "Consolidation: vocabulary and errors" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 13 · Consolidation & Exam practice/);
+    const srcs4 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs4, ["U13-consolidation-1.mp4", "U13-consolidation-2.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
