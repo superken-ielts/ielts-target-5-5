@@ -437,7 +437,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 58:
 
-### U13 · Construction — 5/7 phần có video, 15 video, 1:43:30
+### U13 · Construction — 6/7 phần có video, 17 video, 1:57:50
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -456,11 +456,13 @@ Bảng in bằng lệnh `coverage` sau đợt 58:
 | Writing | sách tr. 169–170 | `U13-writing-3` — Writing 3: correct the letter | 8:03 | 19 |
 | Consolidation | sách tr. 171 | `U13-consolidation-1` — Consolidation: four cards for Speaking Part 2 | 6:00 | 16 |
 | Consolidation | sách tr. 171 | `U13-consolidation-2` — Consolidation: vocabulary and errors | 5:16 | 13 |
-| Exam practice | sách tr. 172–173 | **chưa có video** | — | — |
+| Exam practice | sách tr. 172–173 | `U13-exam-reading-1` — Exam practice: Reading 1, the oldest building | 7:52 | 19 |
+| Exam practice | sách tr. 172–173 | `U13-exam-reading-2` — Exam practice: Reading 2, paragraphs and summary | 6:27 | 18 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 58):** đã có 15 video. Còn làm: Exam practice: Reading. Track 143, 144 có file nên phát thẳng, có phụ đề
-từng câu; Track 140–142, 145 không có file nên các giọng đọc lại Tapescript.
+**Kết luận:** Unit 13 có video cho mọi phần có trang trong Course Book (6/7 phần), 17 video, mọi video có hình trong sách
+và theo khuôn đáp án hiện sau (mục 8.9). Track 143, 144 có file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145
+không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–13 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -645,6 +647,8 @@ từng câu; Track 140–142, 145 không có file nên các giọng đọc lại
 | 58 | `U13-writing-3` Writing 3 | Sửa bốn đoạn thư: dấu chấm, phẩy, chữ hoa, dấu nháy và mười ba từ sai chính tả, đáp án từng đoạn theo Answer key, đọc lại cả thư đã sửa, danh sách tự soát | figure, bullets, letter, blanks | Answer key |
 | 58 | `U13-consolidation-1` Consolidation: Speaking | Bốn thẻ đề Phần 2 (khu phố, nhà của người thân, thành phố có nhà cổ, thành phố có nhà hiện đại), ghi chú một phút, bốn bài nói mẫu, cách nói đủ hai phút | figure, bullets, blanks, practice | Câu hỏi mở: gợi ý |
 | 58 | `U13-consolidation-2` Consolidation: Vocabulary A–C, Errors | Sáu cụm từ ghép, chọn đuôi đúng (building, construction, reflection, neighbourhood, celebration), chính tả tám từ, sáu câu sai về nhà ở và lý do, nhìn câu sai nói câu đúng | figure, pairs, blanks, compare, errors, qa, practice, bullets | Suy ra |
+| 58 | `U13-exam-reading-1` Exam practice: Reading, câu 1–4 | Nhắc lại cách đọc bài dài, đọc trọn bài The Oldest Building in the World? (bảy đoạn A–G, trang in nghiêng xoay thẳng), mười từ mới, bốn câu trả lời không quá hai từ kèm câu làm chứng | figure, blanks, bullets, vocab, practice | Suy ra từ bài đọc (Answer key không có phần này) |
+| 58 | `U13-exam-reading-2` Exam practice: Reading, câu 5–16, Exam tip | Thông tin nằm ở đoạn nào (năm câu), bài tóm tắt với khung mười hai từ (bảy chỗ trống), từ đồng nghĩa giữa đề và bài, Exam tip về bài tóm tắt, ôn cả Unit 13 | figure, bullets, pairs, compare, blanks, practice | Suy ra từ bài đọc (Answer key không có phần này) |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1334,7 +1338,7 @@ Người học: "tiếp tục" (trả lời câu hỏi "Bạn muốn tôi làm t
 | Reading (`U13-reading`) | 166–168 | `U13-reading-1` (Reading 1–2, hai Exam tip), `U13-reading-2` (3A, 3B câu 1–7), `U13-reading-3` (3B câu 8–17, 3C–D) | Answer key Reading 3B; còn lại suy ra | đã lên `main` |
 | Writing (`U13-writing`) | 169–170 | `U13-writing-1` (Writing 1, Track 145 đọc lại), `U13-writing-2` (Writing 2), `U13-writing-3` (Writing 3, sửa thư) | Answer key Writing 3; còn lại suy ra | đã lên `main` |
 | Consolidation (`U13-consolidation`) | 171 | `U13-consolidation-1` (Speaking, bốn thẻ đề), `U13-consolidation-2` (Vocabulary, Errors) | Suy ra | đã lên `main` |
-| Exam practice (`U13-exam-practice`) | 172–173 | `U13-exam-reading-1` (bài đọc, câu 1–4), `U13-exam-reading-2` (câu 5–16, Exam tip) | Answer key không có → suy ra từ bài đọc | đang làm |
+| Exam practice (`U13-exam-practice`) | 172–173 | `U13-exam-reading-1` (bài đọc, câu 1–4), `U13-exam-reading-2` (câu 5–16, Exam tip) | Answer key không có → suy ra từ bài đọc | đã lên `main` |
 
 Cách đã làm ở đợt 58:
 - **Khung đỏ trên hình thu nhỏ**: hình cao (cả bài 1A, mười hai câu hỏi) bị thu lại nên nét khung dày hơn chữ và đè lên
@@ -1359,6 +1363,10 @@ Cách đã làm ở đợt 58:
   khung đỏ ở mọi chỗ sửa rồi tới từng loại lỗi (chấm, phẩy, chữ hoa, chính tả); chữ viết tay nên tọa độ đo trên ảnh có
   lưới.
 - **Bốn thẻ đề nghiêng bốn góc** (3, −4, −1, 2 độ): hình toàn trang để chọn thẻ, mỗi thẻ một cảnh xoay riêng.
+- **Bài thi in nghiêng 2 độ**: mọi dải của bài đọc dùng `rotate: 2`, khung đỏ tính trên trang đã xoay; tên Nhật (Chichibu,
+  Kamitakamori) giọng đọc sẵn đúng, viết cách đọc thành từng âm lại nghe rời rạc.
+- **Khung từ và bài tóm tắt trên cùng một hình** khi làm câu 10–16; từ đứng đầu câu có đáp án viết hoa (Tools) như đề yêu
+  cầu.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
