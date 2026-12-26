@@ -254,7 +254,8 @@ video. File 06 mục 3j, 8.9.
 **Đợt 59 (26/12/2026):** IELTS Target 5.0 **Unit 14 · Technology** (người học: "Làm Unit 14"): 19 video, đưa lên `main`
 từng phần, theo khuôn Unit 13: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 150–152), không
 có khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (6:05; 5:14; 5:03; 7:36), Listening (5:18; 7:41; 9:18; 8:33),
-Reading (6:31; 6:56; 7:19; 5:25). Còn làm: Writing, Consolidation, Exam practice: Writing. File 06 mục 3k, 8.10.
+Reading (6:31; 6:56; 7:19; 5:25), Writing (6:35; 6:17; 5:28). Còn làm: Consolidation, Exam practice: Writing. File 06 mục
+3k, 8.10.
 
 ## Tóm tắt trong năm dòng
 

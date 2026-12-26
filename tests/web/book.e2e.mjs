@@ -470,11 +470,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 14 có 12 video (đợt 59: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 14 có 15 video (đợt 59: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u14 = page.locator("#p-book .bk-unit", { hasText: "Unit 14 · Technology" });
-    assert.equal(await u14.locator(".bk-vids button").count(), 12);
+    assert.equal(await u14.locator(".bk-vids button").count(), 15);
     assert.deepEqual(await u14.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening", "Reading"]);
+      ["Speaking & Vocabulary", "Listening", "Reading", "Writing"]);
     const labels = await u14.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 14 từ 5 phút: " + labels);
     await u14.locator(".bk-vids button", { hasText: "Speaking 2: giving examples" }).click();
@@ -496,6 +496,13 @@ try{
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 14 · Reading/);
     const srcs2 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
     assert.deepEqual(srcs2, ["U14-reading-1.mp4", "U14-reading-2.mp4", "U14-reading-3.mp4", "U14-reading-4.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u14.locator(".bk-vids button", { hasText: "Writing 2: add your own example" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 14 · Writing/);
+    const srcs3 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs3, ["U14-writing-1.mp4", "U14-writing-2.mp4", "U14-writing-3.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
