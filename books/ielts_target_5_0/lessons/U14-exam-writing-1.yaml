@@ -1,0 +1,232 @@
+# Video bài giảng Unit 14 · Exam practice: Writing A–E (sách in trang 184).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U14-exam-writing-1.yaml
+# Cách viết: khuôn Unit 13 (đợt 58, file 06 mục 8.9): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi nghe câu trả lời
+# mẫu; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Answer key không có bài A–E (câu hỏi mở) — câu trả lời, từ khóa và ý là của Emma, Tom, Mai.
+# Phần thêm của video: selectively, to what extent, ba hướng làm bài và câu nêu ý kiến cho từng hướng, năm câu điền với cụm trong đề.
+# Chi tiết mới của nhân vật: Tom xem bóng đá trên laptop khoảng năm tiếng một tuần, có lần xem ba tiếng chương trình nấu ăn dù không biết nấu; Mai
+# chỉ xem TV khoảng một tiếng một tuần ở nhà bà; Emma hồi nhỏ chỉ được xem TV nửa tiếng mỗi tối.
+# Hình trong sách: bài A, B (ba ảnh), C (đề bài), D, E tr. 184.
+id: U14-exam-writing-1
+activity: U14-exam-practice
+title: "Unit 14 · Technology"
+subtitle: "Exam practice: Writing 1, children and TV"
+title_vi: "Bốn câu hỏi về xem TV, ba ảnh, từ khóa của đề 250 từ, đồng ý hay không đồng ý, gom ý trước khi viết"
+tag: "UNIT 14 · TECHNOLOGY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome to the exam practice of Unit 14. In two lessons, you write a whole composition of 250 words."
+        say: "Welcome to the exam practice of Unit fourteen. In two lessons, you write a whole composition of two hundred and fifty words."
+        vi: "Luyện thi Unit 14: qua hai bài, bạn viết trọn một bài luận 250 từ."
+      - mai: "What is it about?"
+      - emma: "Children and television. Today, we get ideas. Next time, we write."
+        vi: "Đề tài: trẻ em và TV. Hôm nay tìm ý, bài sau viết."
+
+  - kind: figure
+    chapter: "Exercise A: bốn câu hỏi"
+    heading: "Exam practice A · You and television"
+    heading_vi: "Tr. 184 — khởi động: nói về chính bạn"
+    image: {pdf: course-book, page: 185, clip: [40, 160, 480, 278]}
+    items:
+      - {box: [79, 190, 256, 202]}
+      - {box: [80.5, 207.4, 330.4, 220]}
+      - {box: [80.5, 220.8, 335, 233.6]}
+      - {box: [[80.5, 234, 441.6, 247], [95.4, 247.6, 326, 260.2]]}
+      - {box: [80.5, 261.2, 440, 274]}
+    lines:
+      - {emma: "Writing, Exercise A. Answer these questions with a partner.", say: "Writing, Exercise eigh. Answer these questions with a partner.", focus: 0}
+      - {tom: "One. How many hours of television do you watch in a week?", focus: 1}
+      - {mai: "Two. Do you watch at least one thing on television every day?", focus: 2, vi: "at least = ít nhất."}
+      - {tom: "Three. Do you watch television selectively, choosing what you watch before you sit down to watch, or do you sometimes just watch what's on?", focus: 3, vi: "selectively = có chọn lọc; what's on = đang chiếu gì xem nấy."}
+      - {mai: "Four. Do you ever feel that you have wasted time after you have been watching television?", focus: 4, vi: "waste time = phí thời gian."}
+      - {emma: "Pause the video, and answer the four questions.", focus: 0, vi: "Tạm dừng video và trả lời bốn câu.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Exercise A: câu trả lời mẫu"
+    heading: "Exam practice A · Our answers"
+    heading_vi: "Câu trả lời của Tom, Mai và Emma"
+    items:
+      - {q: "How many hours of television do you watch in a week, Mai?", a: "About one hour, when I visit my grandmother. She loves old films.", ask: emma, by: mai}
+      - {q: "Do you watch at least one thing every day, Tom?", a: "Not every day. I watch football on my laptop, about five hours a week.", ask: emma, by: tom}
+      - {q: "Do you watch selectively?", a: "Yes. I choose a film first, and I turn it off when it finishes.", ask: emma, by: mai}
+      - {q: "Do you ever feel that you have wasted time?", a: "Last Sunday, I watched a cooking show for three hours. And I can't cook!", ask: emma, by: tom}
+      - {q: "What about you, Emma?", a: "When I was a child, I could only watch TV for half an hour every evening.", ask: tom, by: emma}
+    lines:
+      - {emma: "How many hours of television do you watch in a week, Mai?", focus: 0, pause: 0.5}
+      - {mai: "About one hour, when I visit my grandmother. She loves old films.", reveal: 0}
+      - {emma: "Do you watch at least one thing every day, Tom?", focus: 1, pause: 0.5}
+      - {tom: "Not every day. I watch football on my laptop, about five hours a week.", reveal: 1}
+      - {emma: "Mai, do you watch selectively?", focus: 2, pause: 0.5}
+      - {mai: "Yes. I choose a film first, and I turn it off when it finishes.", reveal: 2}
+      - {emma: "And do you ever feel that you have wasted time, Tom?", focus: 3, pause: 0.5}
+      - {tom: "Last Sunday, I watched a cooking show for three hours. And I can't cook!", reveal: 3}
+      - {tom: "What about you, Emma?", focus: 4, pause: 0.5}
+      - {emma: "When I was a child, I could only watch TV for half an hour every evening.", reveal: 4}
+
+  - kind: figure
+    chapter: "Exercise B: ba ảnh"
+    heading: "Exam practice B · Three photos"
+    heading_vi: "Tr. 184 — ba ảnh nói gì về cách trẻ em dùng thời gian?"
+    image: {pdf: course-book, page: 185, clip: [40, 278, 548, 426]}
+    items:
+      - {box: [79.5, 280, 439.5, 299]}
+      - {box: [58.8, 304.6, 210.4, 422]}
+      - {box: [218.8, 304.6, 370.6, 422]}
+      - {box: [378.8, 304.6, 530.6, 422]}
+    lines:
+      - {emma: "Exercise B. Look at the three photos. What do they say about how children spend their time? Pause the video, and describe them.", focus: 0, vi: "Tạm dừng video và tả ba ảnh.", pause: 1.5}
+      - {mai: "In photo 1, a girl is watching a cartoon. She's alone in a dark room, and she's sitting very near the screen.", say: "In photo one, a girl is watching a cartoon. She's alone in a dark room, and she's sitting very near the screen.", focus: 1, vi: "cartoon = phim hoạt hình; alone = một mình."}
+      - {tom: "In photo 2, three children are running in a field. They're holding hands, and they look really happy.", say: "In photo two, three children are running in a field. They're holding hands, and they look really happy.", focus: 2, vi: "field = cánh đồng, bãi cỏ."}
+      - {mai: "In photo 3, a girl is cooking with her family. She's mixing something in a bowl.", say: "In photo three, a girl is cooking with her family. She's mixing something in a bowl.", focus: 3, vi: "mix = trộn; bowl = cái tô."}
+      - {emma: "So children can spend their time alone with a screen, or they can do things with other people.", focus: 0, vi: "Một mình trước màn hình, hay làm gì đó cùng người khác."}
+
+  - kind: figure
+    chapter: "Exercise C: đề bài"
+    heading: "Exam practice C · The writing task"
+    heading_vi: "Tr. 184 — đọc kỹ đề và tô từ khóa"
+    image: {pdf: course-book, page: 185, clip: [40, 434, 480, 566]}
+    items:
+      - {box: [[79.5, 440.2, 430.2, 452.0], [79.0, 452.5, 319, 463.8]]}
+      - {box: [[79, 482.2, 437.0, 497.5], [78.8, 495.5, 241, 507.2]]}
+      - {box: [78.5, 511, 338.5, 523.5]}
+      - {box: [[79, 525.5, 394.8, 540.8], [79.0, 538.5, 231, 550.2]]}
+    lines:
+      - {emma: "Exercise C. Look carefully at the instructions for this writing task. Highlight the key words, and make sure you understand what you have to do.", focus: 0}
+      - {tom: "Children spend too much time watching television, instead of participating in activities with other children and playing sports.", focus: 1, vi: "participate in = tham gia."}
+      - {mai: "To what extent do you agree or disagree with this statement?", focus: 2, vi: "to what extent = tới mức độ nào."}
+      - {tom: "Give reasons for your answer, and include any relevant examples from your experience. Write about 250 words.", say: "Give reasons for your answer, and include any relevant examples from your experience. Write about two hundred and fifty words.", focus: 3}
+      - {emma: "Pause the video, and highlight the key words.", focus: 0, vi: "Tạm dừng video và tô từ khóa.", pause: 1.5}
+
+  - kind: bullets
+    chapter: "Exercise C: từ khóa"
+    heading: "Exam practice C · The key words"
+    heading_vi: "Gợi ý của Emma — sáu chỗ phải để ý"
+    image: {pdf: course-book, page: 185, clip: [66, 474, 448, 560]}
+    items:
+      - {en: "too much time watching television", vi: "quá nhiều thời gian xem TV", box: [145, 482, 290, 497.5]}
+      - {en: "instead of", vi: "thay vì: so sánh hai việc", box: [291.5, 482, 335, 497.5]}
+      - {en: "activities with other children, sports", vi: "hoạt động cùng bạn, thể thao", box: [[335.5, 482.2, 437.0, 497.5], [78.8, 495.5, 241, 507.2]]}
+      - {en: "To what extent …?", vi: "hoàn toàn, một phần hay không hề?", box: [78.5, 511, 251.5, 523.5]}
+      - {en: "reasons + relevant examples", vi: "lý do và ví dụ có liên quan", box: [[79, 525.5, 394.8, 540.8], [79.0, 538.5, 129, 550.2]]}
+      - {en: "about 250 words", vi: "khoảng 250 từ", box: [130, 538.5, 231, 550]}
+    lines:
+      - {emma: "The topic: too much time watching television.", focus: 0}
+      - {mai: "Instead of. So we compare television with other things.", focus: 1}
+      - {tom: "Activities with other children, and sports.", focus: 2}
+      - {emma: "To what extent? You can agree completely, agree partly, or disagree.", focus: 3, vi: "Có thể đồng ý hoàn toàn, một phần, hoặc không đồng ý."}
+      - {mai: "Reasons, and relevant examples.", focus: 4}
+      - {tom: "And about 250 words!", say: "And about two hundred and fifty words!", focus: 5}
+
+  - kind: figure
+    chapter: "Exercise D: chọn hướng"
+    heading: "Exam practice D · Agree, disagree or both?"
+    heading_vi: "Tr. 184 — chọn hướng làm bài trước khi viết"
+    image: {pdf: course-book, page: 185, clip: [40, 564, 480, 644]}
+    items:
+      - {box: [79, 573, 243, 585]}
+      - {box: [79, 590.5, 441, 604]}
+    lines:
+      - {emma: "Exercise D. Answer this question.", say: "Exercise dee. Answer this question.", focus: 0}
+      - {tom: "Are you going to agree or disagree, or would you prefer to write a balanced argument?", focus: 1, vi: "balanced argument = lập luận cân bằng, nêu cả hai phía."}
+      - {emma: "Pause the video, and choose. Any choice is fine, if you give good reasons.", focus: 1, vi: "Tạm dừng video và chọn. Hướng nào cũng được nếu lý do tốt.", pause: 1.5}
+
+  - kind: compare
+    chapter: "Exercise D: ba hướng"
+    heading: "Three ways to answer"
+    heading_vi: "Phần thêm: câu nêu ý kiến cho từng hướng — chọn một câu để dùng"
+    items:
+      - {title: "I agree", title_vi: "đồng ý", lines: ["I completely agree with this statement.", "→ two or three reasons"]}
+      - {title: "I disagree", title_vi: "không đồng ý", lines: ["I would say that I disagree.", "→ why it isn't true"]}
+      - {title: "Balanced", title_vi: "cân bằng", lines: ["I partly agree.", "It depends on the child.", "→ both sides"]}
+    lines:
+      - {mai: "I completely agree with this statement. My students are always tired in the morning, because they watch TV at night.", focus: 0}
+      - {tom: "I would say that I disagree. The children in my street play football every evening.", focus: 1}
+      - {emma: "And you can partly agree: some children watch too much, but others don't. It depends on the child, and on the parents.", focus: 2, vi: "it depends on = tùy vào."}
+
+  - kind: figure
+    chapter: "Exercise E: gom ý"
+    heading: "Exam practice E · Collect points"
+    heading_vi: "Tr. 184 — nói chuyện với nhiều người và ghi lại ý của họ"
+    image: {pdf: course-book, page: 185, clip: [40, 564, 480, 644]}
+    items:
+      - {box: [[79, 614.5, 430.2, 625.0], [79.2, 625.2, 161, 638.5]]}
+    lines:
+      - {emma: "Exercise E. Walk around the class, and talk to classmates about the issue. Note down the points they make.", say: "Exercise ee. Walk around the class, and talk to classmates about the issue. Note down the points they make.", focus: 0, vi: "issue = vấn đề; note down = ghi lại."}
+      - {emma: "Tom and Mai are your classmates today. Listen, and write down their points.", focus: 0, vi: "Hôm nay Tom và Mai là bạn cùng lớp: nghe và ghi ý."}
+
+  - kind: compare
+    chapter: "Exercise E: ý của Tom và Mai"
+    heading: "Exam practice E · Points for both sides"
+    heading_vi: "Tám ý — bạn chỉ cần chọn ba hoặc bốn"
+    items:
+      - {title: "Yes, it's too much", title_vi: "đúng là quá nhiều", lines: ["They sit alone, with no exercise.", "They don't learn to talk to people.", "Some programmes are violent.", "They go to bed late."]}
+      - {title: "No, it isn't true", title_vi: "không đúng", lines: ["Many programmes are educational.", "Sports on TV make children play.", "Most parents limit the time.", "Children still go out."]}
+    lines:
+      - {mai: "When children watch television, they sit alone, and they don't get any exercise.", focus: 0}
+      - {mai: "They don't learn to talk to other people. And some programmes are violent.", focus: 0, vi: "violent = bạo lực."}
+      - {tom: "But many programmes are educational. I learned the names of all the dinosaurs from TV!", focus: 1, vi: "educational = có tính giáo dục; dinosaur = khủng long."}
+      - {tom: "And sports on television make children want to play. I started basketball after I saw a big match.", focus: 1, vi: "Tom bắt đầu chơi bóng rổ sau khi xem một trận lớn trên TV."}
+      - {emma: "Most parents limit how much television their children watch, too.", focus: 1}
+
+  - kind: blanks
+    chapter: "Năm cụm trong đề"
+    heading: "Practise · Useful words from the task"
+    heading_vi: "Phần thêm: điền một từ — các cụm này dùng được trong bài viết"
+    items:
+      - {n: 1, q: "Children should play outside ___ of watching TV.", answer: "instead", tip: "instead of + -ing"}
+      - {n: 2, q: "They spend three hours a day ___ cartoons.", answer: "watching", tip: "spend + thời gian + -ing"}
+      - {n: 3, q: "She participates ___ many activities at school.", answer: "in", tip: "participate in = take part in"}
+      - {n: 4, q: "To what ___ do you agree?", answer: "extent", tip: "to what extent = tới mức nào"}
+      - {n: 5, q: "It depends ___ the parents.", answer: "on", tip: "depend on"}
+    lines:
+      - {emma: "Here are five sentences with words from the task. Pause the video, and write one word in each space.", vi: "Năm câu dùng từ trong đề. Tạm dừng video và điền một từ.", pause: 1.5}
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "Children should play outside instead of watching TV.", focus: 0}
+      - {mai: "They spend three hours a day watching cartoons.", focus: 1}
+      - {tom: "She participates in many activities at school.", focus: 2}
+      - {mai: "To what extent do you agree?", focus: 3}
+      - {tom: "It depends on the parents.", focus: 4}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Choose your points"
+    heading_vi: "Tạm dừng video sau mỗi câu, nói rồi ghi vào giấy — bài sau sẽ dùng"
+    items:
+      - {q: "Do you agree, disagree, or partly agree?", hint: "I would say that I …"}
+      - {q: "What is your first point? Why?", hint: "I think that … This is because …"}
+      - {q: "Give an example from your own experience.", hint: "My nephew / My sister / When I was …"}
+      - {q: "What is your second point?", hint: "What's more, …"}
+      - {q: "How will you finish?", hint: "To sum up, …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video after each question, say your answer, and write it down."
+        vi: "Đến lượt bạn: tạm dừng sau mỗi câu, nói rồi ghi lại."
+      - {tom: "Do you agree, disagree, or partly agree?", focus: 0, pause: 0.7}
+      - {mai: "What is your first point? Why?", focus: 1, pause: 0.7}
+      - {tom: "Give an example from your own experience.", focus: 2, pause: 0.7}
+      - {mai: "What is your second point?", focus: 3, pause: 0.7}
+      - {tom: "How will you finish?", focus: 4, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Read the task twice. Highlight the key words.", vi: "đọc đề hai lần, tô từ khóa"}
+      - {en: "agree · disagree · partly agree", vi: "chọn hướng trước khi viết"}
+      - {en: "instead of · participate in · to what extent", vi: "thay vì · tham gia · tới mức nào"}
+      - {en: "three or four points are enough", vi: "ba, bốn ý là đủ"}
+    lines:
+      - {emma: "Let's review. Read the task twice, and highlight the key words.", focus: 0}
+      - {tom: "Agree, disagree, or partly agree.", focus: 1}
+      - {mai: "Instead of, participate in, to what extent.", focus: 2}
+      - {emma: "Three or four points are enough. Keep your notes: next time, you write the composition.", focus: 3, vi: "Giữ lại ghi chú: bài sau ta viết."}
