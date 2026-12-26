@@ -1,0 +1,265 @@
+# Video bài giảng Unit 14 · Listening 1D–E: four speakers, four accents (sách in trang 176, phần giữa).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U14-listening-2.yaml
+# Cách viết: khuôn Unit 13 (đợt 58, file 06 mục 8.9): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và nghe lại; lời luôn hiện (phụ đề theo Tapescript tr. 309–310), không đếm ngược, khoảng lặng dưới 3 giây.
+# Track 150 (U14-L1D) và 151 (U14-L1E) có file nên phát thẳng; Track 151 chỉ có lời dẫn, phần nghe lại lấy từ Track 150 (sách ghi
+# "Play track 150 again"). Bỏ các khoảng lặng hơn 3 giây giữa hai người nói.
+# Answer key không có bài 1D–1E — đáp án suy ra từ Tapescript: 1 Australia, the boomerang; 2 Scotland, the television; 3 the United
+# States, the space shuttle; 4 India, clay ovens. 1E là câu hỏi mở (ý của Tom và Mai).
+# Phần thêm của video: tám từ cần biết trước khi nghe, câu nào mách nước của người nói, năm câu đúng / sai.
+# Hình trong sách: bốn ảnh phát minh, bài 1D, 1E tr. 176.
+id: U14-listening-2
+activity: U14-listening
+title: "Unit 14 · Technology"
+subtitle: "Listening 1: four speakers"
+title_vi: "Nghe bốn người nói về bốn phát minh (Track 150), họ từ nước nào, giọng ai nặng nhất, năm câu đúng / sai"
+tag: "UNIT 14 · TECHNOLOGY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - emma: "Welcome back to Unit 14. Last time, you matched four inventions with four countries."
+        say: "Welcome back to Unit fourteen. Last time, you matched four inventions with four countries."
+        vi: "Bài trước bạn đã nối bốn phát minh với bốn nước."
+      - tom: "I still don't believe that the television goes with Scotland!"
+        vi: "Mình vẫn chưa tin TV lại gắn với Scotland!"
+      - emma: "Then listen carefully today. Four people talk about the inventions, and every speaker has a different accent."
+        vi: "Vậy hôm nay nghe kỹ nhé: bốn người, bốn giọng khác nhau."
+
+  - kind: figure
+    chapter: "Listening 1D: đề bài"
+    heading: "Listening 1D · Where are they from?"
+    heading_vi: "Tr. 176 — mỗi người: đến từ nước nào, nói về phát minh nào"
+    image: {pdf: course-book, page: 177, clip: [40, 344, 540, 556]}
+    items:
+      - {box: [91, 482.5, 423, 495]}
+      - {box: [79.5, 500.4, 436.5, 512.8]}
+      - {box: [79.5, 500.4, 436.5, 553]}
+      - {box: [80, 366, 371.4, 382.2]}
+    lines:
+      - {emma: "Exercise D. Listen to four people talking about the inventions, and check your ideas.", say: "Exercise dee. Listen to four people talking about the inventions, and check your ideas.", focus: 0, vi: "Nghe bốn người nói và kiểm tra lại dự đoán."}
+      - {mai: "Speaker 1 is from …, and talks about …", say: "Speaker one is from, blank, and talks about, blank.", focus: 1}
+      - {emma: "Write a country, and an invention, for each speaker.", focus: 2, vi: "Mỗi người ghi một nước và một phát minh."}
+      - {tom: "Will they say: I'm from India?"}
+      - {emma: "No, they won't. Listen for other clues, like my country, or here.", focus: 3, vi: "clue = manh mối: my country, here …"}
+
+  - kind: vocab
+    chapter: "Tám từ cần biết"
+    heading: "Eight words before you listen"
+    heading_vi: "Phần thêm: biết trước tám từ này thì nghe dễ hơn nhiều"
+    items:
+      - {w: "a weapon", vi: "vũ khí", ex: "A knife can be a weapon."}
+      - {w: "hunting", vi: "săn bắn", ex: "They used dogs for hunting."}
+      - {w: "invent – an inventor", vi: "phát minh – nhà phát minh", ex: "Who invented the telephone?"}
+      - {w: "demonstrate", vi: "trình diễn cho người khác xem", ex: "She demonstrated the new machine."}
+      - {w: "achieve", vi: "đạt được", ex: "They achieved a lot in one year."}
+      - {w: "space exploration", vi: "thám hiểm không gian", ex: "Space exploration is very expensive."}
+      - {w: "remains", vi: "tàn tích, phần còn lại", ex: "They found the remains of a village."}
+      - {w: "mud-brick", vi: "gạch bùn", ex: "They lived in mud-brick houses."}
+    lines:
+      - {emma: "First, eight useful words. A weapon is something for fighting, like a knife or a gun.", focus: 0}
+      - {tom: "Hunting is killing animals for food.", focus: 1}
+      - {mai: "If you invent something, you make a new thing. The person is an inventor.", focus: 2}
+      - {emma: "Demonstrate means to show people how something works.", focus: 3}
+      - {tom: "To achieve is to do something difficult, and do it well.", focus: 4}
+      - {mai: "Space exploration means travelling to the moon and the planets, to learn about them.", focus: 5}
+      - {emma: "Remains are the parts of old things that are still there.", focus: 6}
+      - {tom: "And a mud-brick house is made of earth and water, dried in the sun.", focus: 7}
+
+  - kind: figure
+    chapter: "Listening 1D: nghe người 1 và 2"
+    heading: "Listening 1D · Listen: speakers 1 and 2"
+    heading_vi: "Track 150 — khung đỏ là dòng cần điền"
+    image: {pdf: course-book, page: 177, clip: [40, 344, 540, 556]}
+    items:
+      - {box: [91, 482.5, 423, 495]}
+      - {box: [79.5, 500.4, 436.5, 512.8]}
+      - {box: [79.5, 513.8, 436.5, 526.2]}
+    lines:
+      - {track: U14-L1D, start: 0.0, end: 10.0, note: "Track 150 · Listening 1D", focus: 0, sub: [
+          [0.43, "Unit 14, Listening 1D."],
+          [5.07, "Listen to four people talking about the inventions and check your ideas."]]}
+      - {track: U14-L1D, start: 13.0, end: 31.3, note: "Track 150 · speaker 1", focus: 1, sub: [
+          [13.14, "Speaker 1:"],
+          [16.27, "Most people probably don't realize what a clever thing a boomerang is."],
+          [20.91, "People think they're toys or used for sport."],
+          [24.11, "In fact, they were the very first objects made by human beings that were heavier than air and could fly."]]}
+      - {track: U14-L1D, start: 31.75, end: 45.1, note: "Track 150 · speaker 1", focus: 1, sub: [
+          [31.9, "They were used for weapons and for hunting."],
+          [35.02, "The oldest Aboriginal boomerangs date back to 10,000 years ago."],
+          [40.46, "At that time, they would have been very advanced in terms of technology."]]}
+      - {track: U14-L1D, start: 47.9, end: 66.85, note: "Track 150 · speaker 2", focus: 2, sub: [
+          [48.03, "Speaker 2:"],
+          [51.21, "Of course, it's not really clear who exactly invented the television –"],
+          [58.09, "a number of different scientists and inventors were working on similar projects at the same time."]]}
+      - {track: U14-L1D, start: 67.05, end: 83.6, note: "Track 150 · speaker 2", focus: 2, sub: [
+          [67.28, "But a man from my country, John Logie Baird, is the man who created the first working television system."],
+          [77.44, "He first demonstrated his invention to the public in 1925."]]}
+
+  - kind: figure
+    chapter: "Listening 1D: nghe người 3 và 4"
+    heading: "Listening 1D · Listen: speakers 3 and 4"
+    heading_vi: "Track 150, tiếp theo — khung đỏ là dòng cần điền"
+    image: {pdf: course-book, page: 177, clip: [40, 344, 540, 556]}
+    items:
+      - {box: [79.5, 527.2, 436.5, 539.6]}
+      - {box: [79.5, 540.6, 436.5, 553]}
+      - {box: [79.5, 500.4, 436.5, 553]}
+    lines:
+      - {track: U14-L1D, start: 86.4, end: 106.45, note: "Track 150 · speaker 3", focus: 0, sub: [
+          [86.55, "Speaker 3:"],
+          [89.98, "Everyone knows that we have achieved a huge amount in terms of space exploration."],
+          [96.46, "The space race between ourselves and Russia went on for nearly twenty years,"],
+          [103.02, "but we were the first to land a man on the Moon."]]}
+      - {track: U14-L1D, start: 106.75, end: 133.7, note: "Track 150 · speaker 3", focus: 0, sub: [
+          [107.03, "At that time, the space race was very close, and the Russians very nearly got to the Moon before us."],
+          [115.33, "For me, the most exciting invention, and the invention that really showed we were ahead in the space race,"],
+          [122.85, "was the reusable space shuttle."],
+          [126.03, "It was first successful in 1981 and has since been used on many missions."]]}
+      - {track: U14-L1D, start: 136.6, end: 160.35, note: "Track 150 · speaker 4", focus: 1, sub: [
+          [136.78, "Speaker 4:"],
+          [140.01, "Although the remains of very early ovens have been found in many parts of the world,"],
+          [145.21, "it was here that they were first used frequently in people's homes."],
+          [149.37, "In ancient Greece and in other parts of Europe and Turkey, it seems that people used ovens to bake bread."],
+          [156.42, "But it seems there was only one large oven that everyone shared."]]}
+      - {track: U14-L1D, start: 160.6, end: 172.0, note: "Track 150 · speaker 4", focus: 1, sub: [
+          [160.9, "Here, the remains of villages from 5,000 years ago show that each mud-brick house was constructed with an oven,"],
+          [168.82, "and that baking bread and perhaps cooking meat was common."]]}
+      - {emma: "Pause the video, and complete the four sentences. You can go back and listen again.", focus: 2, vi: "Tạm dừng video và điền bốn câu. Cần thì tua lại nghe lần nữa.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Listening 1D: đáp án"
+    heading: "Listening 1D · Answers"
+    heading_vi: "Tất cả đáp án hiện cùng lúc (suy ra từ Tapescript) — rồi nghe lại câu làm chứng"
+    items:
+      - {n: 1a, q: "Speaker 1 is from ___", answer: "Australia", tip: "Aboriginal = thổ dân Úc"}
+      - {n: 1b, q: "… and talks about ___.", answer: "boomerangs", tip: "a clever thing"}
+      - {n: 2a, q: "Speaker 2 is from ___", answer: "Scotland", tip: "a man from my country, John Logie Baird"}
+      - {n: 2b, q: "… and talks about ___.", answer: "the television", tip: "the first working television system"}
+      - {n: 3a, q: "Speaker 3 is from ___", answer: "the United States", tip: "between ourselves and Russia"}
+      - {n: 3b, q: "… and talks about ___.", answer: "the space shuttle", tip: "the reusable space shuttle"}
+      - {n: 4a, q: "Speaker 4 is from ___", answer: "India", tip: "it was here that …"}
+      - {n: 4b, q: "… and talks about ___.", answer: "clay ovens", tip: "ovens to bake bread"}
+    lines:
+      - emma: "Here are all the answers. Now listen to the clues again."
+        reveal: ["1a", "1b", "2a", "2b", "3a", "3b", "4a", "4b"]
+        vi: "Đây là toàn bộ đáp án. Nghe lại các manh mối."
+      - {track: U14-L1D, start: 34.9, end: 45.1, note: "Track 150 · speaker 1", focus: 0, sub: [
+          [35.02, "The oldest Aboriginal boomerangs date back to 10,000 years ago."],
+          [40.46, "At that time, they would have been very advanced in terms of technology."]]}
+      - {mai: "Aboriginal people were the first people in Australia.", focus: 0, vi: "Aboriginal people = thổ dân Úc."}
+      - {track: U14-L1D, start: 67.05, end: 77.0, note: "Track 150 · speaker 2", focus: 2, sub: [
+          [67.28, "But a man from my country, John Logie Baird, is the man who created the first working television system."]]}
+      - {tom: "A man from my country! John Logie Baird was from Scotland. OK, now I believe it.", say: "A man from my country! John Logie Baird was from Scotland. Okay, now I believe it.", focus: 2}
+      - {track: U14-L1D, start: 96.3, end: 106.3, note: "Track 150 · speaker 3", focus: 4, sub: [
+          [96.46, "The space race between ourselves and Russia went on for nearly twenty years,"],
+          [103.02, "but we were the first to land a man on the Moon."]]}
+      - {mai: "Ourselves means we, the Americans.", focus: 4, vi: "between ourselves and Russia = giữa chúng tôi (nước Mỹ) và Nga."}
+      - {track: U14-L1D, start: 139.8, end: 149.0, note: "Track 150 · speaker 4", focus: 6, sub: [
+          [140.01, "Although the remains of very early ovens have been found in many parts of the world,"],
+          [145.21, "it was here that they were first used frequently in people's homes."]]}
+      - {tom: "It was here means it was in my country, India.", focus: 6}
+
+  - kind: figure
+    chapter: "Listening 1E: nghe giọng"
+    heading: "Listening 1E · Who has the strongest accent?"
+    heading_vi: "Tr. 176 — Track 151: nghe lại, lần này để ý giọng nói"
+    image: {pdf: course-book, page: 177, clip: [40, 480, 480, 592]}
+    items:
+      - {box: [[91, 563.8, 422.2, 575.5], [79.5, 575.5, 163, 587.8]]}
+      - {box: [79.5, 500.4, 436.5, 512.8]}
+      - {box: [79.5, 513.8, 436.5, 526.2]}
+      - {box: [79.5, 527.2, 436.5, 539.6]}
+      - {box: [79.5, 540.6, 436.5, 553]}
+    lines:
+      - {track: U14-L1E, start: 0.0, end: 10.8, note: "Track 151 · Listening 1E", focus: 0, sub: [
+          [0.11, "Unit 14, Listening 1E. Listen again."],
+          [5.71, "Can you hear different accents?"],
+          [8.19, "Who do you think has the strongest accent?"]]}
+      - {track: U14-L1D, start: 16.1, end: 24.0, note: "Track 150 · speaker 1", focus: 1, sub: [
+          [16.27, "Most people probably don't realize what a clever thing a boomerang is."],
+          [20.91, "People think they're toys or used for sport."]]}
+      - {track: U14-L1D, start: 77.3, end: 83.6, note: "Track 150 · speaker 2", focus: 2, sub: [
+          [77.44, "He first demonstrated his invention to the public in 1925."]]}
+      - {track: U14-L1D, start: 89.8, end: 96.2, note: "Track 150 · speaker 3", focus: 3, sub: [
+          [89.98, "Everyone knows that we have achieved a huge amount in terms of space exploration."]]}
+      - {track: U14-L1D, start: 149.2, end: 160.35, note: "Track 150 · speaker 4", focus: 4, sub: [
+          [149.37, "In ancient Greece and in other parts of Europe and Turkey, it seems that people used ovens to bake bread."],
+          [156.42, "But it seems there was only one large oven that everyone shared."]]}
+      - {emma: "Who do you think has the strongest accent? Pause the video, and choose a speaker.", focus: 0, vi: "Theo bạn, ai có giọng nặng nhất? Tạm dừng video và chọn.", pause: 1.5}
+
+  - kind: bullets
+    chapter: "Listening 1E: ý kiến"
+    heading: "Listening 1E · What do Tom and Mai think?"
+    heading_vi: "Câu hỏi mở — không có đáp án đúng, sai"
+    items:
+      - {en: "I think speaker … has the strongest accent.", vi: "nêu ý kiến"}
+      - {en: "I found speaker … difficult to understand.", vi: "find + ai + difficult to understand"}
+      - {en: "For me, speaker … was the easiest.", vi: "so sánh"}
+      - {en: "I'm used to American films.", vi: "be used to + danh từ = quen với"}
+    lines:
+      - {tom: "I think speaker 2 has the strongest accent, the man from Scotland.", say: "I think speaker two has the strongest accent, the man from Scotland.", focus: 0}
+      - {mai: "I found speaker 4 more difficult to understand.", say: "I found speaker four more difficult to understand.", focus: 1}
+      - {tom: "For me, speaker 3 was the easiest.", say: "For me, speaker three was the easiest.", focus: 2}
+      - {mai: "Of course! You're used to American films.", focus: 3, vi: "be used to = quen với."}
+      - {emma: "There's no right answer. An accent sounds strong when you don't hear it very often. So listen to more of them!", vi: "Không có đáp án đúng: giọng nào ít nghe thì thấy nặng. Vậy cứ nghe nhiều giọng vào!"}
+
+  - kind: blanks
+    chapter: "Đúng hay sai?"
+    heading: "True or false? · What did you hear?"
+    heading_vi: "Phần thêm: viết T (đúng) hoặc F (sai) cho năm câu"
+    items:
+      - {n: 1, q: "The oldest boomerangs are about 1,000 years old. ___", answer: "F", tip: "date back to 10,000 years ago"}
+      - {n: 2, q: "Only one man worked on the idea of television. ___", answer: "F", tip: "a number of different scientists and inventors"}
+      - {n: 3, q: "Baird showed his invention to the public in 1925. ___", answer: "T", tip: "demonstrated his invention to the public in 1925"}
+      - {n: 4, q: "The Russians landed a man on the Moon first. ___", answer: "F", tip: "we were the first (nước Mỹ)"}
+      - {n: 5, q: "In ancient Greece, people shared one large oven. ___", answer: "T", tip: "only one large oven that everyone shared"}
+    lines:
+      - {emma: "What can you remember? Are these five sentences true or false? Pause the video.", vi: "Bạn nhớ được gì? Đúng hay sai? Tạm dừng video.", pause: 1.5}
+      - emma: "Here are all the answers."
+        reveal: ["1", "2", "3", "4", "5"]
+        vi: "Đây là toàn bộ đáp án."
+      - {tom: "One is false. The oldest boomerangs are 10,000 years old, not 1,000.", say: "One is false. The oldest boomerangs are ten thousand years old, not one thousand.", focus: 0}
+      - {mai: "Two is false. A number of different scientists were working on it at the same time.", focus: 1}
+      - {tom: "Three is true. It was in 1925.", say: "Three is true. It was in nineteen twenty-five.", focus: 2}
+      - {mai: "Four is false. The Americans were first, but it was very close.", focus: 3, vi: "it was very close = sát nút."}
+      - {tom: "And five is true. Everyone shared one large oven.", focus: 4}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Talk about an invention"
+    heading_vi: "Tạm dừng video sau mỗi câu và nói tiếp thành tiếng"
+    items:
+      - {q: "Which of the four inventions is the most useful?", hint: "I think the … is the most useful, because …"}
+      - {q: "Which is the most exciting?", hint: "For me, the most exciting invention is …"}
+      - {q: "What did somebody from your country invent or make first?", hint: "… comes from Vietnam. It is used to …"}
+      - {q: "Which speaker did you find easy to understand?", hint: "I found speaker … easy, because …"}
+    lines:
+      - emma: "Now it's your turn. Pause the video after each question, and answer it."
+        vi: "Đến lượt bạn: tạm dừng sau mỗi câu và trả lời."
+      - {mai: "Which of the four inventions is the most useful?", focus: 0, pause: 0.5}
+      - {tom: "Which is the most exciting?", focus: 1, pause: 0.5}
+      - {mai: "What did somebody from your country invent or make first?", focus: 2, pause: 0.5}
+      - {tom: "Which speaker did you find easy to understand?", focus: 3, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "a man from my country · it was here · ourselves", vi: "manh mối cho biết người nói từ đâu"}
+      - {en: "to invent · to demonstrate · to achieve", vi: "phát minh · trình diễn · đạt được"}
+      - {en: "a weapon · hunting · remains · mud-brick", vi: "vũ khí · săn bắn · tàn tích · gạch bùn"}
+      - {en: "I found speaker … difficult to understand.", vi: "find + … + tính từ"}
+    lines:
+      - {emma: "Let's review. Listen for clues, like my country, or here.", focus: 0}
+      - {tom: "Invent, demonstrate, achieve.", focus: 1}
+      - {mai: "A weapon, hunting, remains, a mud-brick house.", focus: 2}
+      - {tom: "I found speaker 2 difficult to understand.", say: "I found speaker two difficult to understand.", focus: 3}
+      - {emma: "Next time, the same four people tell us more, and we do exam tasks.", focus: 0, vi: "Bài sau: bốn người này nói kỹ hơn, và ta làm bài kiểu đề thi."}

@@ -468,7 +468,7 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 
 Bảng in bằng lệnh `coverage` sau đợt 59:
 
-### U14 · Technology — 1/7 phần có video, 4 video, 23:58
+### U14 · Technology — 2/7 phần có video, 8 video, 54:49
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -476,15 +476,18 @@ Bảng in bằng lệnh `coverage` sau đợt 59:
 | Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-2` — Speaking 1: what is it for? | 5:14 | 13 |
 | Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-3` — Vocabulary 2: how technology affects you | 5:03 | 12 |
 | Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-4` — Speaking 2: giving examples | 7:36 | 14 |
-| Listening | Listening tr. 176–177 | **chưa có video** | — | — |
+| Listening | Listening tr. 176–177 | `U14-listening-1` — Listening 1: accents and inventions | 5:18 | 11 |
+| Listening | Listening tr. 176–177 | `U14-listening-2` — Listening 1: four speakers | 7:41 | 11 |
+| Listening | Listening tr. 176–177 | `U14-listening-3` — Listening 2: boomerangs and television | 9:18 | 12 |
+| Listening | Listening tr. 176–177 | `U14-listening-4` — Listening 2: the space shuttle and ovens | 8:33 | 15 |
 | Reading | sách tr. 178–180 | **chưa có video** | — | — |
 | Writing | sách tr. 181–182 | **chưa có video** | — | — |
 | Consolidation | sách tr. 183 | **chưa có video** | — | — |
 | Exam practice | sách tr. 184–185 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 59):** đã có 4 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Writing. Track
-150–152 có file nên phát thẳng, có phụ đề từng câu; Track 147–149 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 59):** đã có 8 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Writing. Track 150–152 có
+file nên phát thẳng, có phụ đề từng câu; Track 147–149 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -675,6 +678,10 @@ Bảng in bằng lệnh `coverage` sau đợt 59:
 | 59 | `U14-speaking-2` Speaking 1: Grammar check, Watch out!, Pronunciation check | Ba cách nói công dụng (that, for + -ing, use … to), hai lỗi trong sách và ba lỗi hay gặp, sáu câu điền, trò đoán đồ vật, trọng âm photograph / photography / photographic (**Track 147 đọc lại**), bốn cặp từ đổi trọng âm | figure, pairs, compare, errors, blanks, qa, bullets, practice | Suy ra từ khung quy tắc |
 | 59 | `U14-speaking-3` Vocabulary 2 | Năm động từ makes, does, saves, allows, means và mẫu câu, nối hai nửa câu, năm lỗi hay gặp, một ngày của Mai, affect / effect, hội thoại mẫu | figure, blanks, vocab, pairs, errors, compare, qa, practice, bullets | Suy ra |
 | 59 | `U14-speaking-4` Speaking 2 | Bốn câu hỏi Phần 3 và thì của câu trả lời, bốn người trả lời (**Track 148, 149 đọc lại**), for example / like / such as / especially, bốn lỗi hay gặp, câu trả lời mẫu | figure, compare, pairs, blanks, bullets, errors, qa, practice | Suy ra từ Tapescript |
+| 59 | `U14-listening-1` Listening 1A–C | Nước nào nói tiếng Anh là tiếng mẹ đẻ, sáu câu hỏi về giọng (accent), sáu cặp từ Anh – Mỹ, nối bốn phát minh với bốn nước, giọng nào hay gặp trong bài thi | figure, bullets, qa, pairs, match, compare, practice | Suy ra từ Tapescript; câu hỏi mở: gợi ý |
+| 59 | `U14-listening-2` Listening 1D–E | **Phát trọn Track 150 có phụ đề**: bốn người từ bốn nước nói về bốn phát minh, câu nào mách nước của người nói, ai có giọng nặng nhất (Track 151), tám từ mới, năm câu đúng / sai | figure, vocab, blanks, bullets, practice + `track` | Suy ra từ Tapescript |
+| 59 | `U14-listening-3` Listening 2A câu 1–11 | **Phát Track 152 có phụ đề**: chọn năm ý về boomerang kèm nghe lại câu làm chứng và ba cái bẫy, điền sơ đồ về chiếc TV đầu tiên, kể lại câu chuyện theo sơ đồ | figure, bullets, match, compare, vocab, blanks, practice + `track` | Answer key (câu 10 sách ghi hai từ dù đề bảo một từ) |
+| 59 | `U14-listening-4` Listening 2A câu 12–20, 2B–C | **Phát tiếp Track 152 có phụ đề**: đoán loại thông tin rồi điền ghi chú về tàu con thoi, điền tóm tắt về lò nướng, chọn hình chiếc lò cổ và vì sao, tự chấm điểm trên 20, bốn cách tăng điểm | vocab, figure, blanks, bullets, practice + `track` | Answer key |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1406,7 +1413,7 @@ Trang 185 chỉ có dòng kẻ để viết bài thi:
 | Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U14-speaking-vocab`) | 174–175 | `U14-speaking-1` (Vocabulary 1, Speaking 1A–B), `U14-speaking-2` (Grammar check, Watch out!, Pronunciation check), `U14-speaking-3` (Vocabulary 2), `U14-speaking-4` (Speaking 2) | Track 147–149 không có file → đọc lại; suy ra | đã lên `main` |
-| Listening (`U14-listening`) | 176–177 | `U14-listening-1` (1A–C), `U14-listening-2` (1D–E, Track 150–151), `U14-listening-3` (2A câu 1–11, Track 152), `U14-listening-4` (câu 12–20, 2B–C) | Answer key 2A; còn lại suy ra từ Tapescript | đang làm |
+| Listening (`U14-listening`) | 176–177 | `U14-listening-1` (1A–C), `U14-listening-2` (1D–E, Track 150–151), `U14-listening-3` (2A câu 1–11, Track 152), `U14-listening-4` (câu 12–20, 2B–C) | Answer key 2A; còn lại suy ra từ Tapescript | đã lên `main` |
 | Reading (`U14-reading`) | 178–180 | `U14-reading-1` (Reading 1–2, Exam tip), `U14-reading-2` (3A), `U14-reading-3` (3B), `U14-reading-4` (3C–D, Key vocabulary) | Answer key 3A, 3B; còn lại suy ra | đang làm |
 | Writing (`U14-writing`) | 181–182 | `U14-writing-1` (Writing 1), `U14-writing-2` (2A–C, Exam tip), `U14-writing-3` (2D–E) | Answer key 2C; còn lại suy ra | đang làm |
 | Consolidation (`U14-consolidation`) | 183 | `U14-consolidation-1` (Speaking, hai thẻ đề), `U14-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
@@ -1418,6 +1425,14 @@ Cách đã làm ở đợt 59:
   hình tròn.
 - **Dưới 5 phút thì thêm bài, không kéo dài lời**: bản đầu của Vocabulary 2 chỉ 4:20 → thêm sáu câu "một ngày của Mai"
   dùng lại năm động từ và cặp affect – effect.
+- **Người nói không nói "I'm from …"**: đáp án 1D suy ra từ manh mối (a man from my country, it was here, ourselves) →
+  phát lại đúng bốn câu đó sau khi hiện đáp án. Sách ghi "Play track 150 again" cho bài 1E nên phát lại mỗi người một câu
+  khác, để ý giọng.
+- **Đáp án in trái với đề**: câu 10 yêu cầu "one word only" mà Answer key ghi "projected image" → video hiện đúng đáp án
+  của sách, nói rõ chỗ lệch và khuyên thi thật chỉ viết image. Bài chọn năm trong tám ý dùng cảnh `match` với dấu tích /
+  dấu chéo (`check` không còn báo thiếu phông cho đáp án của `match`).
+- **Đề và hình chọn trên cùng một hình** (tóm tắt câu 17–19 và ba ảnh câu 20); ảnh đúng được giải thích ở cảnh riêng với
+  khung đỏ quanh từng ảnh.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1656,10 +1671,12 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
 - Tom: nhà không có điều hòa, chỉ có quạt rất ồn; dùng laptop mỗi ngày ở trường; ông nội vẫn nghe đĩa CD; quán cà phê nơi
   làm có máy rửa bát; chưa từng có ô tô; xem mọi thứ trên laptop (`U14-speaking-1`); hay quên từ "hole punch"; có chú
   thích chụp ảnh (`U14-speaking-2`); làm bài tập trên laptop ở quán cà phê lúc vắng; sếp quán hay nhắn tin lúc nửa đêm
-  (`U14-speaking-3`); năm năm trước chưa có smartphone, giờ trả tiền bằng điện thoại (`U14-speaking-4`).
+  (`U14-speaking-3`); năm năm trước chưa có smartphone, giờ trả tiền bằng điện thoại (`U14-speaking-4`); có một thầy ở
+  trường đại học là người Úc (`U14-listening-1`).
 - Mai: có tủ lạnh, máy giặt, điều hòa trong phòng ngủ, không có lò vi sóng; bà tối nào cũng xem TV, Mai thì gần như không
   (`U14-speaking-1`); có nồi cơm điện; ở lớp dùng máy chiếu cho xem phim tiếng Anh; đọc tin trên điện thoại lúc ăn sáng
-  (`U14-speaking-3`); giao bài qua mạng, chat nhóm với phụ huynh (`U14-speaking-4`).
+  (`U14-speaking-3`); giao bài qua mạng, chat nhóm với phụ huynh (`U14-speaking-4`); bạn ở miền Nam không hiểu bà khi bà
+  nói nhanh; xem phim Scotland phải bật phụ đề (`U14-listening-1`).
 - Emma: có lò vi sóng; bố mẹ ở Anh có hệ thống sưởi trung tâm (`U14-speaking-1`); bà ngày xưa giặt tay, mất cả ngày mỗi
   tuần; gọi video cho bố mẹ mỗi Chủ nhật (`U14-speaking-3`); năm ngoái đi Đà Nẵng, điện thoại hết pin nên bị lạc
   (`U14-speaking-4`).

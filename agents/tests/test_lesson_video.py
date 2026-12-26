@@ -859,10 +859,12 @@ def test_ielts_unit14_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U14")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U14_VIDEOS) and len(stems) >= 4   # đưa lên từng phần, đủ 19 video thì siết lại
+    assert set(stems) <= set(U14_VIDEOS) and len(stems) >= 8   # đưa lên từng phần, đủ 19 video thì siết lại
     assert tracks <= {"U14-L1D", "U14-L1E", "U14-L2A"}
     speakers = sc.load(REAL / "lessons" / "U14-speaking-4.yaml").speakers
     assert [speakers[k].badge for k in ("one", "two", "three", "four")] == ["1", "2", "3", "4"]
+    picks = next(s for s in sc.load(REAL / "lessons" / "U14-listening-3.yaml").scenes if s.kind == "match")
+    assert [i["n"] for i in picks.items if i["answer"] == "✓"] == ["B", "C", "D", "E", "G"]   # Answer key tr. 272
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
@@ -1757,6 +1759,7 @@ def test_phoneme_review_flags_known_misreadings():
         {"b": "It changed the lives of many people."},                      # danh từ: đúng (đợt 58)
         {"a": "It changed people's working lives."},                        # danh từ, có tính từ đứng trước: đúng (đợt 59)
         {"b": "They won, but it was very close."},                          # tính từ sau very: đúng (đợt 59)
+        {"a": "Do not open the door during use."},                          # danh từ (cả "the use of"): đúng (đợt 59)
     ]}]
     lesson = sc.Lesson.model_validate(data)
     fake = {"Use these words.": "jˈuːs ðiːz wˈɜːdz.", "Can I use your phone?": "kæn aɪ jˈuːz jʊɹ fˈoʊn?",
@@ -1771,7 +1774,8 @@ def test_phoneme_review_flags_known_misreadings():
             "The last step is close the lid.": "ðə lˈæst stˈɛp ɪz klˈoʊs ðə lˈɪd.",
             "It changed the lives of many people.": "ɪt tʃˈeɪndʒd ðə lˈaɪvz ʌv mˈɛni pˈiːpəl.",
             "It changed people's working lives.": "ɪt tʃˈeɪndʒd pˈiːpəlz wˈɜːkɪŋ lˈaɪvz.",
-            "They won, but it was very close.": "ðeɪ wˈʌn, bˌʌt ɪt wʌz vˈɛɹi klˈoʊs."}
+            "They won, but it was very close.": "ðeɪ wˈʌn, bˌʌt ɪt wʌz vˈɛɹi klˈoʊs.",
+            "Do not open the door during use.": "duː nˌɑːt ˈoʊpən ðə dˈoːɹ dˈʊɹɹɪŋ jˈuːs."}
     rows = list(ph.review(lesson, lambda text, lang: fake[text]))
     assert [r.text for r in rows] == ["Use these words.", "Can I use your phone?", "My mother livz in Whey.", "Room 12, please.",
                                       "When do shops close?", "I live in Ho Chi Minh City.", "We say tầng mười.", "We love Tet.",
@@ -1780,13 +1784,13 @@ def test_phoneme_review_flags_known_misreadings():
                                       "He lives alone.", "A close friend helped me.",
                                       "The storm is close, and it's close enough.", "The last step is close the lid.",
                                       "It changed the lives of many people.", "It changed people's working lives.",
-                                      "They won, but it was very close."]
+                                      "They won, but it was very close.", "Do not open the door during use."]
     assert [bool(r.warnings) for r in rows] == [True, False, False, False, True, True, True, False, True, False, True, True, False,
-                                                False, True, False, False, True, False, False, False]
+                                                False, True, False, False, True, False, False, False, False]
     assert "yooz" in rows[0].warnings[0] and "cloze" in rows[4].warnings[0] and "Ho Chee Min" in rows[5].warnings[0]
     assert "chữ Việt" in rows[6].warnings[0] and "Eigh" in rows[8].warnings[0]
     assert "Hmm" in rows[10].warnings[0] and "re-cord" in rows[11].warnings[0]
-    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 23
+    assert len(list(ph.review(lesson, lambda text, lang: fake.get(text, ""), every=True))) == 24
 
 
 def test_vocab_cards_from_dictation_and_words(tmp_path):
