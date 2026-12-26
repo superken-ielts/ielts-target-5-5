@@ -17,12 +17,14 @@ from . import script as sc
 # Lỗi đã gặp: (từ trong câu, phiên âm sai, cách sửa). Chỉ sai khi từ là động từ ở hiện tại.
 KNOWN = [
     (re.compile(r"\buses?\b", re.I), "jˈuːs", "use (động từ) đọc /juːs/ như danh từ → say: yooz, yoozes"),
-    # "save lives", "their lives", "people's lives" (đợt 54), "the lives of people" (đợt 58) là danh từ (số nhiều của life), đọc /laɪvz/ là đúng
-    (re.compile(r"(?<!\bsave )(?<!\bsaves )(?<!\bsaved )(?<!\bsaving )(?<!\btheir )(?<!\bour )(?<!\byour )(?<!'s )(?<!’s )\blives?\b(?! of\b)", re.I),
+    # "save lives", "their lives", "people's lives" (đợt 54), "the lives of people" (đợt 58), "working lives", "daily lives" (đợt 59)
+    # là danh từ (số nhiều của life), đọc /laɪvz/ là đúng
+    (re.compile(r"(?<!\bsave )(?<!\bsaves )(?<!\bsaved )(?<!\bsaving )(?<!\btheir )(?<!\bour )(?<!\byour )(?<!'s )(?<!’s )(?<!\bworking )(?<!\bdaily )\blives?\b(?! of\b)", re.I),
      "lˈaɪv", "live, lives (động từ) đọc /laɪv/ → say: liv, livz"),
     (re.compile(r"\breads?\b", re.I), "ɹˈɛd", "read (hiện tại) đọc /rɛd/ như quá khứ → say: reed"),
-    # "a close friend", "close to the station" (đợt 55), "close enough", "The storm is close." (đợt 57) là tính từ, đọc /kloʊs/ là đúng
-    (re.compile(r"\b(?:closes|(?<!\bis )(?<!\bare )(?<!\bwas )(?<!\bwere )close|close(?!\s*(?:[,.;:!?]|$)))\b(?! (?:friends?|relatives?|family|to|enough)\b)",
+    # "a close friend", "close to the station" (đợt 55), "close enough", "The storm is close." (đợt 57), "very close"
+    # (đợt 59) là tính từ, đọc /kloʊs/ là đúng
+    (re.compile(r"\b(?<!\bvery )(?:closes|(?<!\bis )(?<!\bare )(?<!\bwas )(?<!\bwere )close|close(?!\s*(?:[,.;:!?]|$)))\b(?! (?:friends?|relatives?|family|to|enough)\b)",
                 re.I), "klˈoʊs", "close (động từ: đóng cửa) đọc /kloʊs/ như tính từ → say: cloze, clozes"),
     (re.compile(r"\bChi Minh\b"), "kˈaɪ", "Ho Chi Minh: Chi đọc /kaɪ/ như chữ Hy Lạp → say: Ho Chee Min (đợt 33)"),
     # Chữ cái A đứng riêng giữa câu (A G V, B A A, Exercise A, Airbus A380): đọc /ɐ/ như mạo từ a. Đầu câu thì là mạo từ thật.

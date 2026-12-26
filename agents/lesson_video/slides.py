@@ -144,12 +144,13 @@ def missing_glyphs(text: str) -> str:
 
 def scene_missing_glyphs(sc: Scene) -> str:
     """Ký tự thiếu phông trong mọi chữ hiện trên hình của một cảnh (trừ cảnh jp dùng phông Nhật): tiêu đề, các mục, lời, nghĩa,
-    phụ đề bài nghe. Lệnh check cảnh báo để đổi sang chữ thường trước khi dựng."""
+    phụ đề bài nghe. Lệnh check cảnh báo để đổi sang chữ thường trước khi dựng. Đáp án ✓ / ✗ của cảnh match vẽ bằng phông có ký
+    hiệu nên không tính (đợt 59)."""
     if sc.kind == "jp":
         return ""
 
     def walk(v, key: str = ""):
-        if key in ("say", "by", "ask", "box"):   # không vẽ ra chữ
+        if key in ("say", "by", "ask", "box") or (sc.kind == "match" and key == "answer" and v in ("✓", "✗")):   # không vẽ bằng phông này
             return
         if isinstance(v, str):
             yield v
@@ -173,6 +174,15 @@ def text_col(d, items, left: float) -> int:
     (đợt 40: dính vào chữ đầu câu) thì cả cột câu lùi theo nhãn dài nhất của cảnh."""
     lab_w = max((d.textlength(f"{it['n']}.", font=font("bold", 22)) for it in items), default=0)
     return int(left + max(52, 14 + lab_w + 8))
+
+
+def match_fit(rh: float) -> tuple[int, int, int, int]:
+    """Cỡ của một hàng cảnh `match` cao `rh`: (đường kính hình tròn, cỡ chữ đáp án, cỡ nhãn, cỡ chữ câu). Tới mười mục thì
+    như cũ; nhiều hơn (đợt 59: mười ba đồ điện của Unit 14) thì thu lại cho hình tròn không đè lên hàng dưới."""
+    if rh >= 38:
+        return 36, 21, 21, 21
+    size = max(15, min(20, int(rh * 0.62)))
+    return max(20, int(rh) - 4), max(14, size - 2), size, size
 
 
 def match_col(d, items, x0: float) -> int:
@@ -533,20 +543,29 @@ class Slides:
         x0 = 60 + bw + 26
         n = len(sc.items)
         rh = self._rows(n, cap=66)
+        dia, fs_a, fs_n, fs_q = match_fit(rh)
+        tight = dia < 36
         tx = match_col(d, sc.items, x0)
         for i, it in enumerate(sc.items):
             y = TOP + i * rh
             key = str(it["n"])
             on = fr.focus == i
             if on:
-                d.rounded_rectangle((x0 - 8, y, W - 52, y + rh - 4), 10, fill=C["soft"])
+                d.rounded_rectangle((x0 - 8, y, W - 52, y + rh - (1 if tight else 4)), 10, fill=C["soft"])
+            cy = y + (rh - 1) / 2 if tight else y + 26
+            circle = (x0 + 18 - dia / 2, cy - dia / 2, x0 + 18 + dia / 2, cy + dia / 2)
             if key in fr.revealed:
-                d.ellipse((x0, y + 8, x0 + 36, y + 44), fill=C["red"])
+                d.ellipse(circle, fill=C["red"])
                 ans = str(it["answer"])  # đáp án là dấu ✓ / ✗ thì cần phông có ký hiệu
-                d.text((x0 + 18, y + 26), ans, font=font("symbol" if ans in ("✓", "✗") else "bold", 21), fill="#FFFFFF", anchor="mm")
+                d.text((x0 + 18, cy), ans, font=font("symbol" if ans in ("✓", "✗") else "bold", fs_a), fill="#FFFFFF", anchor="mm")
             else:
-                d.ellipse((x0, y + 8, x0 + 36, y + 44), outline=C["dim"], width=2)
-                d.text((x0 + 18, y + 26), "?", font=font("bold", 19), fill=C["dim"], anchor="mm")
+                d.ellipse(circle, outline=C["dim"], width=2)
+                d.text((x0 + 18, cy), "?", font=font("bold", fs_a if tight else 19), fill=C["dim"], anchor="mm")
+            if tight:   # một dòng cho mỗi mục, canh giữa hàng
+                d.text((x0 + 50, cy), f"{it['n']}.", font=font("bold", fs_n), fill=C["red"], anchor="lm")
+                f, lines = fit(d, str(it["q"]), "regular", fs_q, W - 72 - tx, 1, min_size=13)
+                d.text((tx, cy), lines[0], font=f, fill=C["ink"], anchor="lm")
+                continue
             d.text((x0 + 50, y + 14), f"{it['n']}.", font=font("bold", 21), fill=C["red"])
             block(d, (tx, y + 14), str(it["q"]), "regular", 21, W - 72 - tx, C["ink"], max_lines=2,
                   lead=1.15, min_size=17)

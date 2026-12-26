@@ -1,11 +1,11 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–13, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–14, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
-8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6), Unit 11 (đợt 56, mục 8.7), Unit 12 (đợt 57, mục 8.8) và Unit 13
-(đợt 58, mục 8.9): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi
-đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit
-4–13 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
+8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6), Unit 11 (đợt 56, mục 8.7), Unit 12 (đợt 57, mục 8.8), Unit 13
+(đợt 58, mục 8.9) và Unit 14 (đợt 59, mục 8.10): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu
+tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video
+mỗi unit, Unit 1–3 đã có, Unit 4–14 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -48,7 +48,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12 --unit U13
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12 --unit U13 --unit U14
 ```
 
 ---
@@ -464,6 +464,28 @@ Bảng in bằng lệnh `coverage` sau đợt 58:
 và theo khuôn đáp án hiện sau (mục 8.9). Track 143, 144 có file nên phát thẳng, có phụ đề từng câu; Track 140–142, 145
 không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–13 (mục 9, P2-57).
 
+## 3k. Unit 14 · Technology — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 59:
+
+### U14 · Technology — 1/7 phần có video, 4 video, 23:58
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-1` — Vocabulary 1: machines, appliances and gadgets | 6:05 | 12 |
+| Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-2` — Speaking 1: what is it for? | 5:14 | 13 |
+| Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-3` — Vocabulary 2: how technology affects you | 5:03 | 12 |
+| Speaking & Vocabulary | sách tr. 174–175 | `U14-speaking-4` — Speaking 2: giving examples | 7:36 | 14 |
+| Listening | Listening tr. 176–177 | **chưa có video** | — | — |
+| Reading | sách tr. 178–180 | **chưa có video** | — | — |
+| Writing | sách tr. 181–182 | **chưa có video** | — | — |
+| Consolidation | sách tr. 183 | **chưa có video** | — | — |
+| Exam practice | sách tr. 184–185 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 59):** đã có 4 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Writing. Track
+150–152 có file nên phát thẳng, có phụ đề từng câu; Track 147–149 không có file nên các giọng đọc lại Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -649,6 +671,10 @@ không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luy
 | 58 | `U13-consolidation-2` Consolidation: Vocabulary A–C, Errors | Sáu cụm từ ghép, chọn đuôi đúng (building, construction, reflection, neighbourhood, celebration), chính tả tám từ, sáu câu sai về nhà ở và lý do, nhìn câu sai nói câu đúng | figure, pairs, blanks, compare, errors, qa, practice, bullets | Suy ra |
 | 58 | `U13-exam-reading-1` Exam practice: Reading, câu 1–4 | Nhắc lại cách đọc bài dài, đọc trọn bài The Oldest Building in the World? (bảy đoạn A–G, trang in nghiêng xoay thẳng), mười từ mới, bốn câu trả lời không quá hai từ kèm câu làm chứng | figure, blanks, bullets, vocab, practice | Suy ra từ bài đọc (Answer key không có phần này) |
 | 58 | `U13-exam-reading-2` Exam practice: Reading, câu 5–16, Exam tip | Thông tin nằm ở đoạn nào (năm câu), bài tóm tắt với khung mười hai từ (bảy chỗ trống), từ đồng nghĩa giữa đề và bài, Exam tip về bài tóm tắt, ôn cả Unit 13 | figure, bullets, pairs, compare, blanks, practice | Suy ra từ bài đọc (Answer key không có phần này) |
+| 59 | `U14-speaking-1` Vocabulary 1, Speaking 1A–B | Nối mười ba đồ vật với tranh, machine / appliance / device / gadget, đồ nào đổi việc nhà, đồ nào đổi việc làm, necessity và luxury, ba người bàn để chọn hai món có thể bỏ | figure, match, vocab, compare, qa, bullets, practice | Suy ra từ tranh; câu hỏi mở: gợi ý |
+| 59 | `U14-speaking-2` Speaking 1: Grammar check, Watch out!, Pronunciation check | Ba cách nói công dụng (that, for + -ing, use … to), hai lỗi trong sách và ba lỗi hay gặp, sáu câu điền, trò đoán đồ vật, trọng âm photograph / photography / photographic (**Track 147 đọc lại**), bốn cặp từ đổi trọng âm | figure, pairs, compare, errors, blanks, qa, bullets, practice | Suy ra từ khung quy tắc |
+| 59 | `U14-speaking-3` Vocabulary 2 | Năm động từ makes, does, saves, allows, means và mẫu câu, nối hai nửa câu, năm lỗi hay gặp, một ngày của Mai, affect / effect, hội thoại mẫu | figure, blanks, vocab, pairs, errors, compare, qa, practice, bullets | Suy ra |
+| 59 | `U14-speaking-4` Speaking 2 | Bốn câu hỏi Phần 3 và thì của câu trả lời, bốn người trả lời (**Track 148, 149 đọc lại**), for example / like / such as / especially, bốn lỗi hay gặp, câu trả lời mẫu | figure, compare, pairs, blanks, bullets, errors, qa, practice | Suy ra từ Tapescript |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -696,6 +722,10 @@ Unit 13 (đợt 58): Mai có trong mọi video; Track 140–142 (`U13-speaking-4
 `af_sarah` (Speaker 2, hình tròn ghi 2), `bf_emma` (Speaker 3, hình tròn ghi 3), `am_liam` (Speaker 4, hình tròn ghi 4)
 đọc; Track 145 (`U13-writing-1`) do `am_liam` (Speaker 1, hình tròn ghi 1), `af_sarah` (Speaker 2, hình tròn ghi 2),
 `bf_emma` (Speaker 3, hình tròn ghi 3), `am_puck` (Speaker 4, hình tròn ghi 4), `bf_isabella` (Speaker 5, hình tròn ghi 5)
+đọc.
+
+Unit 14 (đợt 59): Mai có trong mọi video; Track 148, 149 (`U14-speaking-4`) do `bm_george` (Speaker 1, hình tròn ghi 1),
+`af_sarah` (Speaker 2, hình tròn ghi 2), `am_puck` (Speaker 3, hình tròn ghi 3), `bf_emma` (Speaker 4, hình tròn ghi 4)
 đọc.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
@@ -1368,6 +1398,27 @@ Cách đã làm ở đợt 58:
 - **Khung từ và bài tóm tắt trên cùng một hình** khi làm câu 10–16; từ đứng đầu câu có đáp án viết hoa (Tools) như đề yêu
   cầu.
 
+### 8.10 Unit 14 · Technology (sách in tr. 174–185, trang PDF 175–186): cách đã làm (đợt 59)
+
+Người học: "Làm Unit 14". 19 video theo khuôn Unit 13 (mục 8.9), đưa lên `main` từng phần (bảng độ phủ ở mục 3k, lịch sử ở mục 4).
+Trang 185 chỉ có dòng kẻ để viết bài thi:
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U14-speaking-vocab`) | 174–175 | `U14-speaking-1` (Vocabulary 1, Speaking 1A–B), `U14-speaking-2` (Grammar check, Watch out!, Pronunciation check), `U14-speaking-3` (Vocabulary 2), `U14-speaking-4` (Speaking 2) | Track 147–149 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U14-listening`) | 176–177 | `U14-listening-1` (1A–C), `U14-listening-2` (1D–E, Track 150–151), `U14-listening-3` (2A câu 1–11, Track 152), `U14-listening-4` (câu 12–20, 2B–C) | Answer key 2A; còn lại suy ra từ Tapescript | đang làm |
+| Reading (`U14-reading`) | 178–180 | `U14-reading-1` (Reading 1–2, Exam tip), `U14-reading-2` (3A), `U14-reading-3` (3B), `U14-reading-4` (3C–D, Key vocabulary) | Answer key 3A, 3B; còn lại suy ra | đang làm |
+| Writing (`U14-writing`) | 181–182 | `U14-writing-1` (Writing 1), `U14-writing-2` (2A–C, Exam tip), `U14-writing-3` (2D–E) | Answer key 2C; còn lại suy ra | đang làm |
+| Consolidation (`U14-consolidation`) | 183 | `U14-consolidation-1` (Speaking, hai thẻ đề), `U14-consolidation-2` (Vocabulary, Errors) | Suy ra | đang làm |
+| Exam practice (`U14-exam-practice`) | 184–185 | `U14-exam-writing-1` (A–E), `U14-exam-writing-2` (F, bài mẫu) | Bài mẫu trong Answer key tr. 273 | đang làm |
+
+Cách đã làm ở đợt 59:
+- **Cảnh `match` nhiều mục**: mười ba đồ vật thì mỗi hàng chỉ cao 30 điểm ảnh, hình tròn cũ (36) đè lên hàng dưới →
+  `match_fit` thu hình tròn và chữ theo hàng khi có hơn mười mục; tới mười mục giữ cỡ cũ. Số tranh có hai chữ số vẫn vừa
+  hình tròn.
+- **Dưới 5 phút thì thêm bài, không kéo dài lời**: bản đầu của Vocabulary 2 chỉ 4:20 → thêm sáu câu "một ngày của Mai"
+  dùng lại năm động từ và cặp affect – effect.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1600,6 +1651,18 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   (`U13-speaking-4`); từng xem hòa nhạc ở The O2 (mái vòm Thiên niên kỷ) với anh trai Jack (`U13-listening-3`); ở Anh từng
   thuê một phòng trong nhà ở chung ba năm; thuê căn hộ hiện tại qua một công ty cho thuê (`U13-writing-1`); hồi nhỏ đi
   York với bố mẹ, thích nhất nhà thờ York Minster (`U13-consolidation-1`).
+
+Đợt 59 (video sách Unit 14) thêm:
+- Tom: nhà không có điều hòa, chỉ có quạt rất ồn; dùng laptop mỗi ngày ở trường; ông nội vẫn nghe đĩa CD; quán cà phê nơi
+  làm có máy rửa bát; chưa từng có ô tô; xem mọi thứ trên laptop (`U14-speaking-1`); hay quên từ "hole punch"; có chú
+  thích chụp ảnh (`U14-speaking-2`); làm bài tập trên laptop ở quán cà phê lúc vắng; sếp quán hay nhắn tin lúc nửa đêm
+  (`U14-speaking-3`); năm năm trước chưa có smartphone, giờ trả tiền bằng điện thoại (`U14-speaking-4`).
+- Mai: có tủ lạnh, máy giặt, điều hòa trong phòng ngủ, không có lò vi sóng; bà tối nào cũng xem TV, Mai thì gần như không
+  (`U14-speaking-1`); có nồi cơm điện; ở lớp dùng máy chiếu cho xem phim tiếng Anh; đọc tin trên điện thoại lúc ăn sáng
+  (`U14-speaking-3`); giao bài qua mạng, chat nhóm với phụ huynh (`U14-speaking-4`).
+- Emma: có lò vi sóng; bố mẹ ở Anh có hệ thống sưởi trung tâm (`U14-speaking-1`); bà ngày xưa giặt tay, mất cả ngày mỗi
+  tuần; gọi video cho bố mẹ mỗi Chủ nhật (`U14-speaking-3`); năm ngoái đi Đà Nẵng, điện thoại hết pin nên bị lạc
+  (`U14-speaking-4`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
