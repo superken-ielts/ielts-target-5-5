@@ -260,8 +260,8 @@ Reading (6:31; 6:56; 7:19; 5:25), Writing (6:35; 6:17; 5:28), Consolidation (5:1
 **Đợt 60 (31/12/2026):** IELTS Target 5.0 **Unit 15 · Society** (người học: "tiếp tục"): 28 video, đưa lên `main` từng
 phần, theo khuôn Unit 14: hình trong sách ở mọi video, đáp án hiện sau, lời luôn hiện (phụ đề Track 157–159), không có
 khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (6:26; 5:26; 5:31; 5:41; 6:26), Listening (8:58; 5:24; 6:45; 6:37;
-6:44). Còn làm: Reading, Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
-File 06 mục 3l, 8.11.
+6:44), Reading (5:20; 6:29; 5:51; 5:13; 5:14). Còn làm: Writing, Consolidation, Exam practice: Listening, Exam practice:
+Reading, Exam practice: Writing. File 06 mục 3l, 8.11.
 
 ## Tóm tắt trong năm dòng
 

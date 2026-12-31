@@ -502,7 +502,7 @@ file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói t
 
 Bảng in bằng lệnh `coverage` sau đợt 60:
 
-### U15 · Society — 2/7 phần có video, 10 video, 1:03:58
+### U15 · Society — 3/7 phần có video, 15 video, 1:32:05
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -516,15 +516,19 @@ Bảng in bằng lệnh `coverage` sau đợt 60:
 | Listening | Listening tr. 188–189 | `U15-listening-3` — Listening 2: questions and an answer sheet | 6:45 | 12 |
 | Listening | Listening tr. 188–189 | `U15-listening-4` — Listening 3: why people become homeless | 6:37 | 8 |
 | Listening | Listening tr. 188–189 | `U15-listening-5` — Listening 3: transfer and check | 6:44 | 13 |
-| Reading | sách tr. 190–192 | **chưa có video** | — | — |
+| Reading | sách tr. 190–192 | `U15-reading-1` — Reading 1: words for bullying | 5:20 | 12 |
+| Reading | sách tr. 190–192 | `U15-reading-2` — Reading 2: checking your answers | 6:29 | 12 |
+| Reading | sách tr. 190–192 | `U15-reading-3` — Reading 3: workplace bullies | 5:51 | 18 |
+| Reading | sách tr. 190–192 | `U15-reading-4` — Reading 3: complete the summary | 5:13 | 15 |
+| Reading | sách tr. 190–192 | `U15-reading-5` — Reading 3: key vocabulary, passive -ing | 5:14 | 17 |
 | Writing | sách tr. 193–194 | **chưa có video** | — | — |
 | Consolidation | sách tr. 195 | **chưa có video** | — | — |
 | Exam practice | sách tr. 196–199 | **chưa có video** | — | — |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 60):** đã có 10 video. Còn làm: Reading, Writing, Consolidation, Exam practice: Listening, Exam practice:
-Reading, Exam practice: Writing. Track 157–159 có file nên phát thẳng, có phụ đề từng câu (158, 159 chỉ có lời đề, bài nói
-là Track 157); Track 155, 156, 160 không có file nên các giọng đọc lại Tapescript.
+**Đang làm (đợt 60):** đã có 15 video. Còn làm: Writing, Consolidation, Exam practice: Listening, Exam practice: Reading,
+Exam practice: Writing. Track 157–159 có file nên phát thẳng, có phụ đề từng câu (158, 159 chỉ có lời đề, bài nói là Track
+157); Track 155, 156, 160 không có file nên các giọng đọc lại Tapescript.
 
 ## 4. Lịch sử từng video
 
@@ -740,6 +744,11 @@ là Track 157); Track 155, 156, 160 không có file nên các giọng đọc l�
 | 60 | `U15-listening-3` Listening 2B–C | **Phát lại phần 1 của Track 157**: câu 1–2 trắc nghiệm, câu 3–7 ghi chú; chấm phiếu của một học viên (thừa từ, sai từ, sai chính tả), nghe lại câu làm chứng | figure, mcq, blanks, errors, bullets, practice + `track` | Suy ra từ Tapescript và phiếu 2C |
 | 60 | `U15-listening-4` Listening 3A câu 1–8 | Đoán loại từ, **phát lại phần 2 của Track 157** rồi điền đoạn tóm tắt, nghe lại câu làm chứng, nối lời người nói với đoạn tóm tắt | figure, blanks, pairs, practice, bullets + `track` | Answer key |
 | 60 | `U15-listening-5` Listening 3A câu 9–10, 3B–D | Chọn hai trong bốn ý kèm nghe lại, vì sao B và D sai, nguyên nhân – hậu quả, chép vào phiếu, phiếu mẫu, tự chấm điểm trên 10 | figure, bullets, match, compare, blanks, qa, practice + `track` | Answer key; câu hỏi mở: gợi ý |
+| 60 | `U15-reading-1` Reading 1 | Tả ảnh hai người ở văn phòng, bully / bullying / be bullied, bảy từ về bắt nạt và định nghĩa, bảy câu điền, đuôi -ate → -ation, sáu tình huống có phải bắt nạt không | figure, qa, vocab, pairs, compare, blanks, practice, bullets | Suy ra từ ảnh; định nghĩa |
+| 60 | `U15-reading-2` Reading 2, Exam tip | Sáu câu hỏi về phiếu trả lời bài Đọc, đọc đoạn trích, năm câu hỏi, chấm phiếu của một học viên, vì sao F và NG, Exam tip, so bài Nghe với bài Đọc | figure, qa, blanks, compare, practice, bullets | Suy ra từ đoạn trích và Exam tip |
+| 60 | `U15-reading-3` Reading 3A câu 1–6 | Đọc câu hỏi trước, **đọc trọn trang thông tin** về bắt nạt nơi làm việc (tám dải), nối sáu nửa câu với A–H, câu làm chứng cho từng đáp án | figure, pairs, practice, bullets | Answer key |
+| 60 | `U15-reading-4` Reading 3A câu 7–12, 3B–C | Đoán loại từ, tìm theo thứ tự bài đọc, điền đoạn tóm tắt, câu làm chứng, nối bài đọc với đoạn tóm tắt, phiếu mẫu 1–12, tự chấm điểm | figure, blanks, bullets, pairs, qa, practice | Answer key |
+| 60 | `U15-reading-5` Key vocabulary in context, Grammar check | Tom và Mai mỗi người chọn năm cụm từ trong bài, tám từ nữa, đố nhau, bị động với being (if you are being bullied), sáu câu điền, bốn lỗi hay gặp | figure, bullets, vocab, pairs, compare, blanks, errors, practice | Câu hỏi mở: gợi ý |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1523,7 +1532,7 @@ theo khuôn Unit 14 (mục 8.10), đưa lên `main` từng phần (bảng độ 
 |---|---|---|---|---|
 | Speaking & Vocabulary (`U15-speaking-vocab`) | 186–187 | `U15-speaking-1` (Vocabulary 1), `U15-speaking-2` (Speaking 1), `U15-speaking-3` (Vocabulary 2A–B), `U15-speaking-4` (2C, Grammar check, Speaking 2), `U15-speaking-5` (Pronunciation check, Speaking 3) | Track 155, 156 không có file → đọc lại; suy ra | đã lên `main` |
 | Listening (`U15-listening`) | 188–189 | `U15-listening-1` (1A–B, trọn Track 157), `U15-listening-2` (2A, Exam tip), `U15-listening-3` (2B–C), `U15-listening-4` (3A câu 1–8), `U15-listening-5` (câu 9–10, 3B–D) | Answer key 3A; còn lại suy ra từ Tapescript | đã lên `main` |
-| Reading (`U15-reading`) | 190–192 | `U15-reading-1` (Reading 1), `U15-reading-2` (Reading 2, Exam tip), `U15-reading-3` (3A câu 1–6), `U15-reading-4` (câu 7–12, 3B–C), `U15-reading-5` (Key vocabulary, Grammar check) | Answer key 3A; còn lại suy ra | đang làm |
+| Reading (`U15-reading`) | 190–192 | `U15-reading-1` (Reading 1), `U15-reading-2` (Reading 2, Exam tip), `U15-reading-3` (3A câu 1–6), `U15-reading-4` (câu 7–12, 3B–C), `U15-reading-5` (Key vocabulary, Grammar check) | Answer key 3A; còn lại suy ra | đã lên `main` |
 | Writing (`U15-writing`) | 193–194 | `U15-writing-1` (1A–B), `U15-writing-2` (1C–D, Writing 2), `U15-writing-3` (3A–B câu 1–4), `U15-writing-4` (câu 5–10, 3C–D) | Thư mẫu trong Answer key tr. 273; còn lại suy ra | đang làm |
 | Consolidation (`U15-consolidation`) | 195 | `U15-consolidation-1` (Speaking A), `U15-consolidation-2` (Speaking B–C, hai thẻ đề), `U15-consolidation-3` (Vocabulary, Errors) | Suy ra | đang làm |
 | Exam practice (`U15-exam-practice`) | 196–199 | `U15-exam-listening-1` (câu 1–5), `U15-exam-listening-2` (câu 6–10), `U15-exam-reading-1` (câu 1–6), `U15-exam-reading-2` (câu 7–10), `U15-exam-writing-1` (A–C), `U15-exam-writing-2` (D, bài mẫu) | Track 160 không có file → đọc lại; bài mẫu trong Answer key tr. 273–274; Nghe, Đọc suy ra | đang làm |
@@ -1539,6 +1548,12 @@ Cách đã làm ở đợt 60:
   rồi phát lại đúng đoạn của Track 157; mỗi video chỉ phát phần cần cho câu hỏi của mình.
 - **Sách in trước khi có bài thi trên máy tính**: mười phút chép đáp án chỉ có ở bài thi trên giấy; video nói thêm thi
   trên máy gõ thẳng và có hai phút để soát.
+- **Bài "chấm phiếu của một học viên" đứng trước cảnh đáp án**: người xem tự so và tìm lỗi trước, sau đó mới hiện đáp án
+  đúng, nghe / đọc lại câu làm chứng rồi gọi tên từng lỗi.
+- **Trang thông tin hai cột cắt thành tám dải** (mỗi mục một dải, mục dài thì hai) để chữ đủ to trên điện thoại; câu làm
+  chứng dùng lại đúng dải đó. Dòng chữ đậm OCR cắt vụn thì đo lại khoảng cách từ bằng ngưỡng riêng.
+- **"Chọn năm từ muốn nhớ" không có đáp án** → Tom và Mai mỗi người chọn năm cụm, khung đỏ đúng chỗ trong bài và một câu
+  về đời mình; thêm tám từ nữa để người xem chọn.
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1804,10 +1819,14 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   đã rời Đà Lạt (`U15-speaking-2`); ông nội có lần quên khóa cổng, mất hai dụng cụ làm vườn (`U15-speaking-3`); từng bị
   phạt tiền vì để xe máy trên vỉa hè (`U15-speaking-4`); cốp đựng túi luôn khóa vì sợ giật túi (`U15-speaking-5`); từng
   chép lệch một dòng trên phiếu nên sai liền năm câu (`U15-listening-2`); được 7 trên 10 điểm Listening 3
-  (`U15-listening-5`).
+  (`U15-listening-5`); quản lý quán cà phê nghiêm nhưng không bao giờ quát (`U15-reading-1`); được 10 trên 12 điểm Reading
+  3 (thiếu to, thiếu the) (`U15-reading-4`); giữ lại mọi tin nhắn của chủ nhà về cái tủ lạnh hỏng (`U15-reading-5`).
 - Mai: trường của Mai lo chuyện học sinh bắt nạt nhau (`U15-speaking-1`); đi chợ luôn đeo túi phía trước
   (`U15-speaking-2`); ở trường, học sinh bị phạt thì ở lại dọn lớp (`U15-speaking-4`); có bạn đi London về kể thành phố
-  khá an toàn (`U15-speaking-5`); được 9 trên 10 điểm Listening 3 (chọn nhầm D) (`U15-listening-5`).
+  khá an toàn (`U15-speaking-5`); được 9 trên 10 điểm Listening 3 (chọn nhầm D) (`U15-listening-5`); có người bạn nghỉ
+  việc vì sếp ngày nào cũng quát (`U15-reading-1`); từng viết hai đáp án cho một câu nên không được điểm
+  (`U15-reading-2`); được 11 trên 12 điểm Reading 3 (chọn nhầm G) (`U15-reading-4`); tháng đầu đi dạy mất hết tự tin, giờ
+  thì ổn (`U15-reading-5`).
 - Emma: sang London thấy người ngủ ở lối cửa hiệu; trong làng của bà nhiều người già sống một mình (`U15-speaking-2`); mê
   truyện trinh thám (đã có trong hồ sơ) (`U15-speaking-3`); hồi đại học cùng bạn phát súp nóng cho người vô gia cư
   (`U15-listening-1`).
