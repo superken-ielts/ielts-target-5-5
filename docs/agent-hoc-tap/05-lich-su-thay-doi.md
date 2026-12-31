@@ -5,6 +5,50 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 60 — 31/12/2026: IELTS Target 5.0 Unit 15 · Society — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 59 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
+Checklist P2-97 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3l, 4, 8.11.
+
+### Yêu cầu
+
+Người học: "tiếp tục" (sau báo cáo cuối của Unit 14 — làm tiếp Unit 15 · Society, sách in tr. 186–199). Vẫn theo các yêu cầu cũ: xong tới
+đâu đẩy `main` tới đó, không sửa video cũ, không khoảng lặng từ 3 giây, lời luôn hiện (cả khi phát audio của sách), hình trong sách ở
+mọi video, đáp án hiện sau.
+
+### Đã làm
+
+- **`U15-speaking-1`** (tr. 186, 6:26): social issue, sáu vấn đề và sáu đoạn báo, từ khóa, danh từ – tính từ.
+- **`U15-speaking-2`** (tr. 186, 5:26): bốn câu hỏi thảo luận, nói về vấn đề mà không quá lời, phản hồi trong nhóm, nêu lý
+  do.
+- **`U15-speaking-3`** (tr. 186–187, 5:31): tám tội danh, bốn kiểu lấy cắp, nghe – viết tám từ, rob hay steal.
+- **`U15-speaking-4`** (tr. 187, 5:41): hình phạt, bị động ở tương lai, hình phạt nào hợp với tội nào.
+- **`U15-speaking-5`** (tr. 187, 6:26): nối âm, giải thích khi quên từ (Track 155–156 không có file: các giọng đọc lại).
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/ielts_target_5_0/lessons/` `U15-speaking-1`, `U15-speaking-2`, `U15-speaking-3`, `U15-speaking-4`, `U15-speaking-5` (`.yaml`, `.mp4`), `lessons.json` | 5 video Unit 15 |
+| `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U15-L1B`, `U15-L2B`, `U15-L3A` (`.json`, `.txt`) | Phụ đề Track 157–159 |
+| `agents/tests/test_lesson_video.py` | Test video Unit 15 (hàm soát chung của Unit 7–14, khoảng lặng đo bằng ffmpeg, phụ đề so với bản chép lời) |
+| `tests/web/book.e2e.mjs` | Thẻ Unit 15: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
+| `docs/agent-hoc-tap/06-video-bai-giang.md` | Mục 3l mới, mục 4, mục 8.11, mục 9.4 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-97; đợt 60 ở P2-33 |
+| `docs/agent-hoc-tap/README.md`, `CLAUDE.md` | Đợt 60 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 189 passed, 5 skipped (chạy sáu phần cùng lúc) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 15: 5 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (5 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+
 ## Đợt 59 — 26/12/2026: IELTS Target 5.0 Unit 14 · Technology — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 58 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Writing — đủ 19 video.
