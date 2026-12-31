@@ -674,7 +674,7 @@ def test_ielts_unit7_videos_book_pictures_and_answers_after():
 
 
 def _check_ielts_unit_videos(unit: str) -> tuple[list[str], set[str]]:
-    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–59): hình trong sách có khung đỏ, đáp án
+    """Luật chung cho mọi video sách của một unit IELTS Target 5.0 từ Unit 7 (đợt 52–60): hình trong sách có khung đỏ, đáp án
     hiện sau, không đếm ngược, khoảng lặng dưới 3 giây, từ 5 phút, giọng Kokoro, bài nghe có phụ đề, không câu nào bị cắt "…",
     không ký tự thiếu phông, không ⚠ cách đọc. Trả về danh sách video và các file nghe đã phát."""
     from lesson_video.slides import caption_cut, scene_missing_glyphs
@@ -865,6 +865,28 @@ def test_ielts_unit14_videos_book_pictures_and_answers_after():
     assert [speakers[k].badge for k in ("one", "two", "three", "four")] == ["1", "2", "3", "4"]
     picks = next(s for s in sc.load(REAL / "lessons" / "U14-listening-3.yaml").scenes if s.kind == "match")
     assert [i["n"] for i in picks.items if i["answer"] == "✓"] == ["B", "C", "D", "E", "G"]   # Answer key tr. 272
+
+
+U15_VIDEOS = ["U15-consolidation-1", "U15-consolidation-2", "U15-consolidation-3", "U15-exam-listening-1",
+              "U15-exam-listening-2", "U15-exam-reading-1", "U15-exam-reading-2", "U15-exam-writing-1",
+              "U15-exam-writing-2", "U15-listening-1", "U15-listening-2", "U15-listening-3", "U15-listening-4",
+              "U15-listening-5", "U15-reading-1", "U15-reading-2", "U15-reading-3", "U15-reading-4", "U15-reading-5",
+              "U15-speaking-1", "U15-speaking-2", "U15-speaking-3", "U15-speaking-4", "U15-speaking-5", "U15-writing-1",
+              "U15-writing-2", "U15-writing-3", "U15-writing-4"]
+
+
+@pytest.mark.skipif(not (REAL / "lessons" / "lessons.json").exists(), reason="chưa có video bài giảng")
+def test_ielts_unit15_videos_book_pictures_and_answers_after():
+    """Người học (đợt 60): "tiếp tục" (sau Unit 14) — Unit 15 · Society theo khuôn Unit trước, đưa lên main từng phần. Phát đủ ba file nghe
+    có trong bộ (Track 157–159; 158, 159 chỉ có lời đề); Track 155, 156, 160 không có file nên các giọng đọc lại Tapescript —
+    docs/agent-hoc-tap/06 mục 3l, 8.11."""
+    stems, tracks = _check_ielts_unit_videos("U15")
+    assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
+    assert _subs_longer_than_audio(stems) == []
+    assert set(stems) <= set(U15_VIDEOS) and len(stems) >= 5   # đưa lên từng phần, đủ 28 video thì siết lại
+    assert tracks <= {"U15-L1B", "U15-L2B", "U15-L3A"}
+    speakers = sc.load(REAL / "lessons" / "U15-speaking-5.yaml").speakers
+    assert [speakers[k].badge for k in ("exam", "one", "two")] == ["E", "1", "2"]
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():

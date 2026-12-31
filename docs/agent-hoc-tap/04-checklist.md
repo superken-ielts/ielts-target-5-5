@@ -291,6 +291,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 57:* Unit 12 · Nature, đưa lên `main` từng phần (P2-94): đủ 18 video, mọi phần có trang trong Course Book.
   - *Đợt 58:* Unit 13 · Construction, đưa lên `main` từng phần (P2-95): đủ 17 video, mọi phần có trang trong Course Book.
   - *Đợt 59:* Unit 14 · Technology, đưa lên `main` từng phần (P2-96): đủ 19 video, mọi phần có trang trong Course Book.
+  - *Đợt 60:* Unit 15 · Society, đưa lên `main` từng phần (P2-97): 5 / 28 video.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -688,6 +689,12 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Phát Track 150–152 có phụ đề từng câu (`work/subs.json`: U14-L1D, U14-L1E, U14-L2A); Track 147–149 không có file: các giọng đọc lại Tapescript.
   - Test: `test_ielts_unit14_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–13 (cả đo khoảng lặng bằng ffmpeg, phụ đề so với bản chép lời); e2e — thẻ Unit 14.
   - Answer key có Listening 2A, Reading 3A–B, Writing 2C và bài mẫu Exam practice — phần còn lại suy ra, ghi ở đầu kịch bản.
+
+- [ ] **P2-97** **IELTS Target 5.0 Unit 15 · Society: 28 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 60), theo yêu cầu người học: "tiếp tục". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3l, 4, 8.11.
+  - Đã lên `main`: `U15-speaking-1` (6:26), `U15-speaking-2` (5:26), `U15-speaking-3` (5:31), `U15-speaking-4` (5:41), `U15-speaking-5` (6:26), tổng 29:30, không có khoảng lặng từ 3 giây. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
+  - Phát Track 157–159 có phụ đề từng câu (`work/subs.json`: U15-L1B, U15-L2B, U15-L3A; 158, 159 chỉ có lời đề); Track 155, 156, 160 không có file: các giọng đọc lại Tapescript.
+  - Test: `test_ielts_unit15_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–14 (cả đo khoảng lặng bằng ffmpeg, phụ đề so với bản chép lời); e2e — thẻ Unit 15.
+  - Answer key có Listening 3A, Reading 3A, Writing 3B và bài mẫu Exam practice Writing — phần còn lại suy ra, ghi ở đầu kịch bản.
 
 ### Cổng G2
 

@@ -1,11 +1,12 @@
-# 06 — Video bài giảng: hồ sơ Unit 1–14, quy trình và kế hoạch unit sau
+# 06 — Video bài giảng: hồ sơ Unit 1–15, quy trình và kế hoạch unit sau
 
 Gom lại toàn bộ việc làm video bài giảng cho **IELTS Target 5.0** — Unit 1 (đợt 3–9, 11, 14), Unit 2 (đợt 10, 24), Unit 3
 (đợt 12, 25), Unit 4 (đợt 31), Unit 5 (đợt 35), Unit 6 (đợt 51, mục 8.2), Unit 7 (đợt 52, mục 8.3), Unit 8 (đợt 53, mục
 8.4), Unit 9 (đợt 54, mục 8.5), Unit 10 (đợt 55, mục 8.6), Unit 11 (đợt 56, mục 8.7), Unit 12 (đợt 57, mục 8.8), Unit 13
-(đợt 58, mục 8.9) và Unit 14 (đợt 59, mục 8.10): phần nào đã có video, phần nào chưa và vì sao, cách làm một video từ đầu
-tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau. **Video luyện nói thêm** (4 video
-mỗi unit, Unit 1–3 đã có, Unit 4–14 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và danh sách chủ đề ở **mục 9**.
+(đợt 58, mục 8.9), Unit 14 (đợt 59, mục 8.10) và Unit 15 (đợt 60, mục 8.11): phần nào đã có video, phần nào chưa và vì
+sao, cách làm một video từ đầu tới lúc gắn vào app, những lỗi đã gặp. Dùng file này làm căn cứ khi làm các unit sau.
+**Video luyện nói thêm** (4 video mỗi unit, Unit 1–3 đã có, Unit 4–15 chưa làm) làm tiếp theo khuôn, hồ sơ nhân vật và
+danh sách chủ đề ở **mục 9**.
 
 **Đáp án hiện sau (từ Unit 5, đợt 35):** như Giai đoạn 0 (file 08 mục 6.9) — làm trước (tạm dừng video), nghe / đọc xong mới
 hiện tất cả đáp án một lần, rồi đọc lại từng đáp án; không dán nhãn đáp án lên hình lúc đang đọc. Test kiểm (mục 8.1).
@@ -48,7 +49,7 @@ Video của Giai đoạn 0 (English Unlimited A2) ghi riêng ở [08-giai-doan-0
 Bảng độ phủ ở mục 1–3 in lại được bất cứ lúc nào:
 
 ```bash
-cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12 --unit U13 --unit U14
+cd agents && python -m lesson_video coverage ../books/ielts_target_5_0 --unit U01 --unit U02 --unit U03 --unit U04 --unit U05 --unit U06 --unit U07 --unit U08 --unit U09 --unit U10 --unit U11 --unit U12 --unit U13 --unit U14 --unit U15
 ```
 
 ---
@@ -497,6 +498,30 @@ Bảng in bằng lệnh `coverage` sau đợt 59:
 và theo khuôn đáp án hiện sau (mục 8.10). Track 150–152 có file nên phát thẳng, có phụ đề từng câu; Track 147–149 không có
 file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói thêm Unit 4–14 (mục 9, P2-57).
 
+## 3l. Unit 15 · Society — độ phủ video
+
+Bảng in bằng lệnh `coverage` sau đợt 60:
+
+### U15 · Society — 1/7 phần có video, 5 video, 29:30
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Speaking & Vocabulary | sách tr. 186–187 | `U15-speaking-1` — Vocabulary 1: social issues | 6:26 | 16 |
+| Speaking & Vocabulary | sách tr. 186–187 | `U15-speaking-2` — Speaking 1: discussing social issues | 5:26 | 11 |
+| Speaking & Vocabulary | sách tr. 186–187 | `U15-speaking-3` — Vocabulary 2: eight crimes | 5:31 | 13 |
+| Speaking & Vocabulary | sách tr. 186–187 | `U15-speaking-4` — Vocabulary 2, Speaking 2: crime and punishment | 5:41 | 13 |
+| Speaking & Vocabulary | sách tr. 186–187 | `U15-speaking-5` — Speaking 3: when you can't remember a word | 6:26 | 14 |
+| Listening | Listening tr. 188–189 | **chưa có video** | — | — |
+| Reading | sách tr. 190–192 | **chưa có video** | — | — |
+| Writing | sách tr. 193–194 | **chưa có video** | — | — |
+| Consolidation | sách tr. 195 | **chưa có video** | — | — |
+| Exam practice | sách tr. 196–199 | **chưa có video** | — | — |
+| Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
+
+**Đang làm (đợt 60):** đã có 5 video. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Listening, Exam
+practice: Reading, Exam practice: Writing. Track 157–159 có file nên phát thẳng, có phụ đề từng câu (158, 159 chỉ có lời
+đề, bài nói là Track 157); Track 155, 156, 160 không có file nên các giọng đọc lại Tapescript.
+
 ## 4. Lịch sử từng video
 
 | Đợt | Video | Nội dung chính | Kiểu cảnh | Nguồn đáp án |
@@ -701,6 +726,11 @@ file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói t
 | 59 | `U14-consolidation-2` Consolidation: Vocabulary, Errors | Sáu từ sai chính tả, tám câu hỏi về đồ dùng, sáu câu sai và lý do, nhìn câu sai nói câu đúng | figure, blanks, vocab, errors, practice, bullets | Suy ra |
 | 59 | `U14-exam-writing-1` Exam practice: Writing A–E | Bốn câu hỏi về xem TV, ba ảnh, từ khóa của đề, chọn đồng ý / không đồng ý / cân bằng, gom ý của Tom, Mai và Emma | figure, qa, bullets, compare, blanks, practice | Câu hỏi mở: gợi ý |
 | 59 | `U14-exam-writing-2` Exam practice: Writing F | Chọn ý, dàn bài bốn đoạn, bài mẫu trong Answer key đọc từng đoạn, cụm từ nên học, chia bốn mươi phút, danh sách tự soát | figure, bullets, timing, pairs, vocab, practice | Bài mẫu trong Answer key |
+| 60 | `U15-speaking-1` Vocabulary 1 | Social issue là gì, danh sách của Tom và Mai, nối sáu vấn đề với sáu đoạn báo và tìm từ khóa, danh từ – tính từ (homelessness – homeless), sáu câu điền | figure, vocab, bullets, pairs, compare, blanks, practice | Suy ra từ đoạn báo; câu hỏi mở: gợi ý |
+| 60 | `U15-speaking-2` Speaking 1 | Bốn câu hỏi về vấn đề xã hội, sáu mẫu câu, nói cho khéo (some, quite, not very), câu trả lời mẫu của ba người, phản hồi trong nhóm, because / because of / so / affect | figure, bullets, compare, qa, blanks, practice | Câu hỏi mở: gợi ý |
+| 60 | `U15-speaking-3` Vocabulary 2A–B | Nối tám tội danh với định nghĩa, bốn từ về lấy cắp, tội – người phạm tội, nghe – viết tám từ, rob hay steal, động từ ở quá khứ, sáu tin báo | figure, pairs, compare, blanks, errors, practice, bullets | Suy ra từ định nghĩa |
+| 60 | `U15-speaking-4` Vocabulary 2C, Grammar check, Speaking 2 | Sáu từ về hình phạt, nối câu 1–3 với a–c, bị động ở tương lai (will + be + quá khứ phân từ), hình phạt nào hợp với tội nào | figure, vocab, pairs, compare, blanks, bullets, qa, practice | Suy ra; câu hỏi mở: gợi ý |
+| 60 | `U15-speaking-5` Pronunciation check, Speaking 3 | Nối phụ âm cuối với nguyên âm đầu (**Track 155 đọc lại**), hai thí sinh quên từ (**Track 156 đọc lại**), năm cách giải thích một từ, sáu từ mới, câu trả lời mẫu | figure, bullets, practice, qa, pairs | Suy ra từ Tapescript |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -753,6 +783,9 @@ Unit 13 (đợt 58): Mai có trong mọi video; Track 140–142 (`U13-speaking-4
 Unit 14 (đợt 59): Mai có trong mọi video; Track 148, 149 (`U14-speaking-4`) do `bm_george` (Speaker 1, hình tròn ghi 1),
 `af_sarah` (Speaker 2, hình tròn ghi 2), `am_puck` (Speaker 3, hình tròn ghi 3), `bf_emma` (Speaker 4, hình tròn ghi 4)
 đọc.
+
+Unit 15 (đợt 60): Mai có trong mọi video; Track 156 (`U15-speaking-5`) do `bm_george` (Examiner, hình tròn ghi E),
+`af_sarah` (Student 1, hình tròn ghi 1), `am_puck` (Student 2, hình tròn ghi 2) đọc.
 
 ## 5. Quy trình làm một video (đã dùng cho cả 70 video)
 
@@ -1472,6 +1505,28 @@ Cách đã làm ở đợt 59:
 - **Bài mẫu chỉ hiện sau khi viết**: cảnh "Pause the video, start your clock, and write" có đủ đề bài, đứng trước mọi cảnh
   trích bài mẫu; mỗi đoạn của bài mẫu một dải Answer key và một câu nói đoạn đó làm việc gì.
 
+### 8.11 Unit 15 · Society (sách in tr. 186–199, trang PDF 187–200): cách đã làm (đợt 60)
+
+Người học: "tiếp tục" (sau Unit 14). Unit cuối của phần General Training, dài mười bốn trang vì phần luyện thi có cả Nghe, Đọc, Viết: 28 video
+theo khuôn Unit 14 (mục 8.10), đưa lên `main` từng phần (bảng độ phủ ở mục 3l, lịch sử ở mục 4). Trang 199 chỉ có dòng kẻ để viết bài thi:
+
+| Phần (`activity`) | Trang in | Video | Đáp án / nghe | Trạng thái |
+|---|---|---|---|---|
+| Speaking & Vocabulary (`U15-speaking-vocab`) | 186–187 | `U15-speaking-1` (Vocabulary 1), `U15-speaking-2` (Speaking 1), `U15-speaking-3` (Vocabulary 2A–B), `U15-speaking-4` (2C, Grammar check, Speaking 2), `U15-speaking-5` (Pronunciation check, Speaking 3) | Track 155, 156 không có file → đọc lại; suy ra | đã lên `main` |
+| Listening (`U15-listening`) | 188–189 | `U15-listening-1` (1A–B, trọn Track 157), `U15-listening-2` (2A, Exam tip), `U15-listening-3` (2B–C), `U15-listening-4` (3A câu 1–8), `U15-listening-5` (câu 9–10, 3B–D) | Answer key 3A; còn lại suy ra từ Tapescript | đang làm |
+| Reading (`U15-reading`) | 190–192 | `U15-reading-1` (Reading 1), `U15-reading-2` (Reading 2, Exam tip), `U15-reading-3` (3A câu 1–6), `U15-reading-4` (câu 7–12, 3B–C), `U15-reading-5` (Key vocabulary, Grammar check) | Answer key 3A; còn lại suy ra | đang làm |
+| Writing (`U15-writing`) | 193–194 | `U15-writing-1` (1A–B), `U15-writing-2` (1C–D, Writing 2), `U15-writing-3` (3A–B câu 1–4), `U15-writing-4` (câu 5–10, 3C–D) | Thư mẫu trong Answer key tr. 273; còn lại suy ra | đang làm |
+| Consolidation (`U15-consolidation`) | 195 | `U15-consolidation-1` (Speaking A), `U15-consolidation-2` (Speaking B–C, hai thẻ đề), `U15-consolidation-3` (Vocabulary, Errors) | Suy ra | đang làm |
+| Exam practice (`U15-exam-practice`) | 196–199 | `U15-exam-listening-1` (câu 1–5), `U15-exam-listening-2` (câu 6–10), `U15-exam-reading-1` (câu 1–6), `U15-exam-reading-2` (câu 7–10), `U15-exam-writing-1` (A–C), `U15-exam-writing-2` (D, bài mẫu) | Track 160 không có file → đọc lại; bài mẫu trong Answer key tr. 273–274; Nghe, Đọc suy ra | đang làm |
+
+Cách đã làm ở đợt 60:
+- **Thử phiên âm trước khi viết `say`**: "abuse" (danh từ) Kokoro đã đọc đúng /əˈbjuːs/, viết `abyooss` lại thành sai; chữ
+  cái F viết `F` (viết `Eff` thì bị đánh vần E-F-F).
+- **Chủ đề nặng thì nói vừa phải**: tội phạm, ma túy, án tử hình là nội dung của sách — giảng từ và ngữ pháp, ý kiến của
+  nhân vật ngắn và có "it depends", ví dụ đời thường nhẹ (đỗ xe, áo phông).
+- **Quên từ thì giải thích**: hai thí sinh ở Track 156 do ba giọng khác đọc lại nguyên lời (cả "erm … you know"); sau đó
+  người xem đoán sáu từ qua lời giải thích, rồi mới tự nói.
+
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
 Người học yêu cầu mỗi unit có thêm video luyện nói, không theo trang sách: Tom và Emma hỏi đáp qua lại về chủ đề của
@@ -1729,6 +1784,17 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   tuần; gọi video cho bố mẹ mỗi Chủ nhật (`U14-speaking-3`); năm ngoái đi Đà Nẵng, điện thoại hết pin nên bị lạc
   (`U14-speaking-4`); nhà bà ngày xưa cứ thứ Hai là ngày giặt đồ (`U14-writing-3`); hồi nhỏ chỉ được xem TV nửa tiếng mỗi
   tối (`U14-exam-writing-1`).
+
+Đợt 60 (video sách Unit 15) thêm:
+- Tom: tháng trước có người gọi điện lừa lấy mật khẩu ngân hàng của ông nội, ông hỏi nhiều tới mức họ cúp máy
+  (`U15-speaking-1`); hàng xóm tốt nghiệp năm ngoái vẫn đang tìm việc; còn hai năm nữa thì ra trường; một nửa bạn học cũ
+  đã rời Đà Lạt (`U15-speaking-2`); ông nội có lần quên khóa cổng, mất hai dụng cụ làm vườn (`U15-speaking-3`); từng bị
+  phạt tiền vì để xe máy trên vỉa hè (`U15-speaking-4`); cốp đựng túi luôn khóa vì sợ giật túi (`U15-speaking-5`).
+- Mai: trường của Mai lo chuyện học sinh bắt nạt nhau (`U15-speaking-1`); đi chợ luôn đeo túi phía trước
+  (`U15-speaking-2`); ở trường, học sinh bị phạt thì ở lại dọn lớp (`U15-speaking-4`); có bạn đi London về kể thành phố
+  khá an toàn (`U15-speaking-5`).
+- Emma: sang London thấy người ngủ ở lối cửa hiệu; trong làng của bà nhiều người già sống một mình (`U15-speaking-2`); mê
+  truyện trinh thám (đã có trong hồ sơ) (`U15-speaking-3`).
 
 Thêm chi tiết mới thì ghi vào đầu kịch bản video 1 của unit đó và cập nhật danh sách này.
 
