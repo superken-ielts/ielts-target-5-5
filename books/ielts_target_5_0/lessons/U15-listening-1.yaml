@@ -1,0 +1,258 @@
+# Video bài giảng Unit 15 · Listening 1: preparing to listen (sách in trang 188, phần trên).
+# Dựng: cd agents && python -m lesson_video build ../books/ielts_target_5_0/lessons/U15-listening-1.yaml
+# Cách viết: khuôn Unit 14 (đợt 59, file 06 mục 8.10): hình trong sách ở mọi bài, làm trước (tạm dừng video), rồi hiện tất cả
+# đáp án một lần và đọc lại; lời luôn hiện, không đếm ngược, khoảng lặng dưới 3 giây.
+# Track 157 (U15-L1B) có file nên phát trọn, có phụ đề từng câu theo Tapescript tr. 311–312.
+# Answer key không có trang này — bài 1A là câu hỏi mở (ý của Tom, Mai), câu trả lời sau khi nghe tóm tắt từ Tapescript.
+# Phần thêm của video: sáu từ cần cho bài nói (shelter, sleep rough, afford, mortgage, evict, housing).
+# Chi tiết mới của nhân vật: Emma có lần phát đồ ăn cho người vô gia cư với bạn hồi còn học đại học.
+# Hình trong sách: ảnh người vô gia cư, ba câu hỏi bài 1A, đề bài 1B tr. 188.
+id: U15-listening-1
+activity: U15-listening
+title: "Unit 15 · Society"
+subtitle: "Listening 1: a talk about homelessness"
+title_vi: "Nhìn ảnh, đoán trước; nghe trọn bài nói năm phút về người vô gia cư (Track 157) rồi so với ý của mình"
+tag: "UNIT 15 · SOCIETY"
+speakers:
+  # giọng theo bộ đọc: kokoro (mặc định khi có model) hoặc flite (dự phòng, có sẵn trên Ubuntu)
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: student, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome back to Unit 15. Today, we listen to somebody giving a talk about homelessness.", say: "Welcome back to Unit fifteen. Today, we listen to somebody giving a talk about homelessness.", vi: "Hôm nay nghe một bài nói về người vô gia cư."}
+      - {tom: "A whole talk? How long is it?", vi: "Cả một bài nói ạ? Dài bao lâu?"}
+      - {emma: "About five minutes, like section 4 of the real exam. So first, we prepare.", say: "About five minutes, like section four of the real exam. So first, we prepare.", vi: "Khoảng năm phút, như phần 4 bài thi thật. Vì vậy ta chuẩn bị trước."}
+
+  - kind: figure
+    chapter: "Listening 1A: ảnh và câu hỏi"
+    heading: "Listening 1A · Look at the picture"
+    heading_vi: "Tr. 188 — nhìn ảnh và trả lời ba câu hỏi"
+    image: {pdf: course-book, page: 189, clip: [40, 160, 525, 308]}
+    items:
+      - {box: [80, 190, 345, 202]}
+      - {box: [353.3, 166.3, 519.2, 305.6]}
+      - {box: [82, 208, 250, 219]}
+      - {box: [81, 220.5, 288, 233.5]}
+      - {box: [[81, 234.6, 340.5, 246.8], [95.7, 247.4, 153, 261]]}
+    lines:
+      - {emma: "Listening 1: preparing to listen. Exercise A. Look at the picture. Answer these questions with a partner.", say: "Listening one: preparing to listen. Exercise eigh. Look at the picture. Answer these questions with a partner.", focus: 0, vi: "Nhìn ảnh và cùng bạn trả lời ba câu hỏi."}
+      - {mai: "A young man is sitting on the ground. He's holding out a cup, because he hopes that people will give him some money.", focus: 1}
+      - {tom: "His sign says: hungry and homeless.", focus: 1, vi: "sign = tấm biển."}
+      - {tom: "One. What exactly does homeless mean?", focus: 2}
+      - {mai: "Two. Why do you think people become homeless?", focus: 3}
+      - {tom: "Three. Apart from not having a home, what problems do homeless people have?", focus: 4, vi: "apart from = ngoài … ra."}
+      - {emma: "Pause the video, and answer the three questions.", focus: 0, vi: "Tạm dừng video và trả lời ba câu hỏi.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Listening 1A: ý của Tom và Mai"
+    heading: "Listening 1A · Our ideas, before we listen"
+    heading_vi: "Câu hỏi mở — đoán trước giúp nghe dễ hơn"
+    items:
+      - {q: "What exactly does homeless mean?", a: "I think it means that you have no home, so you sleep in the street.", ask: emma, by: tom}
+      - {q: "Why do people become homeless?", a: "Perhaps they lose their jobs, and then they can't pay the rent.", ask: emma, by: mai}
+      - {q: "What other problems do homeless people have?", a: "They're cold and hungry, and they can't wash. And perhaps they feel lonely, or afraid.", ask: emma, by: tom}
+    lines:
+      - {emma: "Tom, what exactly does homeless mean?", focus: 0, pause: 0.5}
+      - {tom: "I think it means that you have no home, so you sleep in the street.", reveal: 0}
+      - {emma: "Mai, why do people become homeless?", focus: 1, pause: 0.5}
+      - {mai: "Perhaps they lose their jobs, and then they can't pay the rent.", reveal: 1}
+      - {emma: "What other problems do homeless people have?", focus: 2, pause: 0.5}
+      - {tom: "They're cold and hungry, and they can't wash. And perhaps they feel lonely, or afraid.", reveal: 2}
+      - {emma: "Good ideas. When I was at university, my friends and I gave hot soup to homeless people. They told us the same things.", say: "Good ideas. When I was at university, my friends and I gave hot soup to homeless people. They told us the same things.", focus: 2, vi: "Hồi đại học Emma từng phát súp nóng cho người vô gia cư."}
+
+  - kind: vocab
+    chapter: "Sáu từ của bài nói"
+    heading: "Six words from the talk"
+    heading_vi: "Phần thêm: biết trước sáu từ này thì nghe nhẹ hơn nhiều"
+    items:
+      - {w: "a shelter · a hostel", vi: "nơi ở tạm cho người không có nhà", ex: "She slept in a shelter last night."}
+      - {w: "to sleep rough", vi: "ngủ ngoài đường, ngoài trời", ex: "Some people sleep rough in the park."}
+      - {w: "can't afford to …", vi: "không đủ tiền để …", ex: "They can't afford to pay the rent."}
+      - {w: "a mortgage", vi: "khoản vay ngân hàng để mua nhà", ex: "We pay the mortgage every month."}
+      - {w: "to evict somebody", vi: "đuổi ai khỏi nhà thuê", ex: "The landlord evicted the family."}
+      - {w: "housing", vi: "nhà ở nói chung (không đếm được)", ex: "There isn't enough housing in the city."}
+    lines:
+      - {emma: "First, six words from the talk. A shelter, or a hostel, is a place where homeless people can sleep.", focus: 0}
+      - {mai: "To sleep rough means to sleep outside, in the street or in a park.", focus: 1}
+      - {tom: "If you can't afford something, you don't have enough money for it.", focus: 2}
+      - {emma: "Mortgage. Don't say the T! It's money from the bank to buy a home.", focus: 3, vi: "mortgage: chữ t câm."}
+      - {mai: "To evict somebody is to make them leave their home.", focus: 4}
+      - {emma: "The owner is called a landlord, or a landlady if she's a woman.", focus: 4, vi: "landlord / landlady = chủ nhà cho thuê (nam / nữ)."}
+      - {tom: "And housing means all the houses and flats in a place.", focus: 5}
+
+  - kind: figure
+    chapter: "Listening 1B: nghe phần 1"
+    heading: "Listening 1B · Listen to part 1"
+    heading_vi: "Track 157 — phần 1: homeless nghĩa là gì? Nghe và so với ý của bạn"
+    image: {pdf: course-book, page: 189, clip: [40, 160, 525, 308]}
+    items:
+      - {box: [[95, 270.5, 340.4, 283.7], [79.5, 283.7, 180.4, 295]]}
+      - {box: [82, 208, 250, 219]}
+      - {box: [353.3, 166.3, 519.2, 305.6]}
+    lines:
+      - {track: U15-L1B, start: 0.0, end: 8.9, note: "Track 157 · Listening 1B", focus: 0, sub: [
+          [0, "Unit 15, Listening 1B."],
+          [4.19, "Listen to somebody giving a talk about homelessness and check your ideas."]]}
+      - {track: U15-L1B, start: 10.8, end: 29.6, note: "Track 157 · part 1", focus: 2, sub: [
+          [10.8, "Good evening. I'm so pleased that so many people have attended my talk."],
+          [16.08, "I know many of you are concerned about the number of homeless people that there are in the town centre."],
+          [22.56, "I know a lot of you will feel that the situation is becoming worse"],
+          [26.8, "and that nobody is doing anything about it."]]}
+      - {track: U15-L1B, start: 29.8, end: 42.8, note: "Track 157 · part 1", focus: 2, sub: [
+          [29.91, "However, I think that coming along this evening shows that you want to know more about homelessness"],
+          [36.47, "and understand the issue, and not simply see it as a problem that affects you as individuals."]]}
+      - {track: U15-L1B, start: 43.8, end: 61.8, note: "Track 157 · part 1", focus: 1, sub: [
+          [43.85, "Now, I'll start by explaining what 'homeless' means –"],
+          [47.93, "and it means a little more than simply sleeping out in the street."],
+          [52.25, "The people you see in parks and gardens, or bus stops and shop doorways,"],
+          [57.21, "are a small percentage of the people that we class as homeless."]]}
+      - {track: U15-L1B, start: 62.1, end: 77.4, note: "Track 157 · part 1", focus: 1, sub: [
+          [62.3, "People are homeless if they are sleeping on the floor or on the sofa at a friend's house."],
+          [68.06, "They are homeless if they are sleeping in a hostel or shelter for homeless people."],
+          [73.18, "They are homeless if they are sleeping in a car or any other vehicle."]]}
+      - {track: U15-L1B, start: 77.7, end: 95.7, note: "Track 157 · part 1", focus: 1, sub: [
+          [77.73, "We also class people as homeless if they are separated from family"],
+          [82.13, "or other people that they would normally live with."],
+          [85.33, "People are homeless if they live in conditions that are so bad that their health is affected,"],
+          [91.09, "and they are homeless if they are in danger of violence or physical abuse."]]}
+      - {track: U15-L1B, start: 95.9, end: 106.7, note: "Track 157 · part 1", focus: 1, sub: [
+          [95.96, "That means, as I said before, that homelessness is a much bigger issue"],
+          [100.68, "than a few people sleeping in bus stops or shop doorways. This is just what you see."]]}
+
+  - kind: figure
+    chapter: "Listening 1B: nghe phần 2"
+    heading: "Listening 1B · Listen to part 2"
+    heading_vi: "Track 157 — phần 2: vì sao người ta mất nhà, họ gặp vấn đề gì, thị trấn giúp thế nào?"
+    image: {pdf: course-book, page: 189, clip: [40, 160, 525, 308]}
+    items:
+      - {box: [81, 220.5, 288, 233.5]}
+      - {box: [[81, 234.6, 340.5, 246.8], [95.7, 247.4, 153, 261]]}
+      - {box: [353.3, 166.3, 519.2, 305.6]}
+    lines:
+      - {emma: "Now, part 2: why do people become homeless?", say: "Now, part two: why do people become homeless?", focus: 0, vi: "Phần 2: vì sao người ta trở thành vô gia cư?"}
+      - {track: U15-L1B, start: 107.4, end: 122.3, note: "Track 157 · part 2", focus: 0, sub: [
+          [107.44, "So, why do people become homeless? People do not choose to be homeless."],
+          [112.8, "They are not sleeping rough because they have chosen to leave a safe home or families who love them."],
+          [118.72, "They are homeless because there is no other option."]]}
+      - {track: U15-L1B, start: 122.7, end: 139.7, note: "Track 157 · part 2", focus: 0, sub: [
+          [122.96, "People become homeless because they are poor – because they cannot afford to pay rent,"],
+          [128.48, "or sometimes because they cannot afford to pay the mortgage on a house or apartment that they have bought."],
+          [134.8, "People become homeless because they lose their job or have never had a job."]]}
+      - {track: U15-L1B, start: 140.2, end: 156.4, note: "Track 157 · part 2", focus: 1, sub: [
+          [140.38, "There are related problems that often result in a person becoming homeless."],
+          [145.72, "Many homeless people have a drug addiction –"],
+          [148.84, "they are either homeless because they spend their money on drugs,"],
+          [152.6, "or they have become addicted to drugs because they are homeless."]]}
+      - {track: U15-L1B, start: 156.6, end: 166.7, note: "Track 157 · part 2", focus: 1, sub: [
+          [156.89, "A high percentage of homeless people have mental health problems"],
+          [161.21, "and find it difficult to make the decisions about their lives that most people can make."]]}
+      - {track: U15-L1B, start: 167.0, end: 183.4, note: "Track 157 · part 2", focus: 1, sub: [
+          [167.36, "A number of homeless people are ex-prisoners –"],
+          [170.8, "when they are released from prison, it is very difficult to find a job and a place to live."],
+          [176.72, "Many people become homeless because the owner of their home – a landlord or landlady – evicts them."]]}
+      - {track: U15-L1B, start: 183.6, end: 198.7, note: "Track 157 · part 2", focus: 0, sub: [
+          [183.88, "If people have lived in the same place for a long time and then suddenly lose it,"],
+          [189, "they can find it impossible to afford the increased rent for a new home."],
+          [193.96, "Many people have to move out of the place they live because it is dangerous –"]]}
+      - {track: U15-L1B, start: 198.85, end: 210.7, note: "Track 157 · part 2", focus: 0, sub: [
+          [199.02, "a young person may have a violent father, or a wife a violent husband."],
+          [204.78, "These people are too afraid to stay in their home, and they risk making themselves homeless."]]}
+      - {track: U15-L1B, start: 211.2, end: 227.0, note: "Track 157 · part 2", focus: 0, sub: [
+          [211.4, "Finally, in many parts of the country there is just not enough housing –"],
+          [216.52, "certainly not enough housing that poor people can afford."],
+          [220.36, "The increase in the value of property has made life difficult for many people – not just homeless people."]]}
+      - {track: U15-L1B, start: 227.2, end: 244.3, note: "Track 157 · part 2", focus: 2, sub: [
+          [227.5, "I'm sure many of you will understand that."],
+          [230.54, "So, how do we deal with a problem as big as this? It isn't easy."],
+          [236.3, "In this country, people with very poorly paid jobs or no jobs at all"],
+          [241.58, "receive some kind of financial support."]]}
+      - {track: U15-L1B, start: 244.5, end: 256.3, note: "Track 157 · part 2", focus: 2, sub: [
+          [244.7, "In some cases, all or part of their rent is paid by the government."],
+          [249.74, "This helps to stop people becoming homeless, but if you are already homeless, it doesn't help."]]}
+      - {track: U15-L1B, start: 256.6, end: 275.0, note: "Track 157 · part 2", focus: 2, sub: [
+          [256.85, "Most towns, like this one, have shelters for people who are temporarily homeless,"],
+          [262.29, "but they cannot stay at them permanently."],
+          [265.06, "They have to move on after a certain period of time."],
+          [268.98, "Some towns have food kitchens where homeless people can get a meal two or three times a week."]]}
+      - {track: U15-L1B, start: 275.3, end: 292.5, note: "Track 157 · part 2", focus: 2, sub: [
+          [275.52, "The problem is that shelters and food kitchens don't really deal with the cause of the problem –"],
+          [281.36, "they deal only with the effect."],
+          [283.84, "People can stay in a shelter for a while, but it will not help them to find a home of their own –"],
+          [289.84, "and that is what they need, of course."]]}
+      - {track: U15-L1B, start: 292.8, end: 305.4, note: "Track 157 · part 2", focus: 2, sub: [
+          [293.07, "Now, I'm going to go on in a moment to talk about some of the suggestions"],
+          [297.55, "that have been made in terms of dealing with homelessness –"],
+          [301.47, "ideas for dealing with the problem in a more permanent way."]]}
+      - {track: U15-L1B, start: 305.6, end: 318.7, note: "Track 157 · part 2", focus: 2, sub: [
+          [305.68, "I'll also talk about some of the programmes that are in place"],
+          [309.04, "and are, in some cases, very successful in other parts of the world."],
+          [313.68, "Before that, does anyone have any questions about what I have said so far?"]]}
+
+  - kind: qa
+    chapter: "So với ý của mình"
+    heading: "Listening 1B · Check your ideas"
+    heading_vi: "Tóm tắt bài nói — tạm dừng và tự trả lời trước khi nghe Tom và Mai"
+    items:
+      - {q: "What exactly does homeless mean?", a: "It means more than sleeping in the street. If you sleep on a friend's sofa, in a shelter, or in a car, you are homeless, too.", ask: emma, by: tom}
+      - {q: "Why do people become homeless?", a: "They lose their jobs, they can't pay the rent or the mortgage, or the landlord evicts them. Some people leave because home is dangerous.", ask: emma, by: mai}
+      - {q: "What other problems do homeless people have?", a: "Some have a drug addiction or mental health problems. And after prison, it's very difficult to find a job.", ask: emma, by: tom}
+    lines:
+      - {emma: "Were you right? One. What exactly does homeless mean?", focus: 0, pause: 0.5}
+      - {tom: "It means more than sleeping in the street. If you sleep on a friend's sofa, in a shelter, or in a car, you are homeless, too.", reveal: 0}
+      - {emma: "Two. Why do people become homeless?", focus: 1, pause: 0.5}
+      - {mai: "They lose their jobs, they can't pay the rent or the mortgage, or the landlord evicts them. Some people leave because home is dangerous.", reveal: 1}
+      - {emma: "Three. What other problems do homeless people have?", focus: 2, pause: 0.5}
+      - {tom: "Some have a drug addiction or mental health problems. And after prison, it's very difficult to find a job.", reveal: 2}
+
+  - kind: blanks
+    chapter: "Luyện: sáu từ của bài nói"
+    heading: "Practise · Six words from the talk"
+    heading_vi: "afford · evicted · housing · mortgage · rough · shelter"
+    items:
+      - {n: 1, q: "They can't ___ to pay the rent.", answer: "afford", tip: "can't afford to + động từ"}
+      - {n: 2, q: "The landlord ___ them last month.", answer: "evicted", tip: "evict → evicted"}
+      - {n: 3, q: "He slept ___ in the park for a week.", answer: "rough", tip: "sleep rough = ngủ ngoài trời"}
+      - {n: 4, q: "The ___ has beds for fifty people.", answer: "shelter", tip: "shelter = nơi ở tạm"}
+      - {n: 5, q: "We borrowed money from the bank: a ___.", answer: "mortgage", tip: "chữ t câm: /ˈmɔːrɡɪdʒ/"}
+      - {n: 6, q: "There isn't enough ___ in this city.", answer: "housing", tip: "không đếm được: không có s"}
+    lines:
+      - {emma: "Complete the six sentences with the words at the top. Pause the video.", vi: "Điền sáu từ ở dòng trên cùng. Tạm dừng video.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "They can't afford to pay the rent.", focus: 0}
+      - {mai: "The landlord evicted them last month.", focus: 1}
+      - {tom: "He slept rough in the park for a week.", focus: 2}
+      - {mai: "The shelter has beds for fifty people.", focus: 3}
+      - {tom: "We borrowed money from the bank: a mortgage.", focus: 4, vi: "borrow = vay, mượn."}
+      - {mai: "There isn't enough housing in this city.", focus: 5}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Talk about homelessness"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời thành tiếng"
+    items:
+      - {q: "What did you learn from the talk?", hint: "I learned that people are homeless if …"}
+      - {q: "Why do people become homeless?", hint: "They become homeless because …"}
+      - {q: "Are there homeless people in your town or city?", hint: "Yes, there are some near … / I don't think so."}
+    lines:
+      - {emma: "Now it's your turn. Pause the video after each question.", vi: "Đến lượt bạn: tạm dừng sau mỗi câu."}
+      - {tom: "What did you learn from the talk?", focus: 0, pause: 0.5}
+      - {mai: "Why do people become homeless?", focus: 1, pause: 0.5}
+      - {tom: "Are there homeless people in your town or city?", focus: 2, pause: 1.0}
+
+  - kind: bullets
+    chapter: "Tổng kết"
+    heading: "Summary"
+    heading_vi: "Ghi nhớ"
+    items:
+      - {en: "Look, ask, and guess before you listen.", vi: "nhìn, hỏi, đoán trước khi nghe"}
+      - {en: "a shelter · to sleep rough · to evict", vi: "nơi ở tạm · ngủ ngoài đường · đuổi khỏi nhà"}
+      - {en: "can't afford to pay the rent / the mortgage", vi: "không đủ tiền trả tiền thuê / tiền vay mua nhà"}
+    lines:
+      - {emma: "Let's review. Look, ask, and guess before you listen.", focus: 0}
+      - {mai: "A shelter. To sleep rough. To evict somebody.", focus: 1}
+      - {tom: "They can't afford to pay the rent.", focus: 2}
+      - {emma: "Next, we learn how to write our answers on the answer sheet.", focus: 2, vi: "Bài sau: chép đáp án vào phiếu trả lời."}

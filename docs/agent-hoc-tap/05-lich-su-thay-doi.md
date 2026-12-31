@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 60 — 31/12/2026: IELTS Target 5.0 Unit 15 · Society — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 59 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary. Còn làm: Listening, Reading, Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 59 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening. Còn làm: Reading, Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
 Checklist P2-97 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3l, 4, 8.11.
 
 ### Yêu cầu
@@ -24,13 +24,25 @@ mọi video, đáp án hiện sau.
 - **`U15-speaking-3`** (tr. 186–187, 5:31): tám tội danh, bốn kiểu lấy cắp, nghe – viết tám từ, rob hay steal.
 - **`U15-speaking-4`** (tr. 187, 5:41): hình phạt, bị động ở tương lai, hình phạt nào hợp với tội nào.
 - **`U15-speaking-5`** (tr. 187, 6:26): nối âm, giải thích khi quên từ (Track 155–156 không có file: các giọng đọc lại).
+- **`U15-listening-1`** (tr. 188, 8:58): ảnh, đoán trước, sáu từ, Track 157 phát trọn có phụ đề, so với ý của mình.
+- **`U15-listening-2`** (tr. 188–189, 5:24): sáu câu hỏi về phiếu trả lời, Exam tip, thi trên giấy và trên máy, sáu lỗi
+  khi chép.
+- **`U15-listening-3`** (tr. 188, 6:45): phần 1 của Track 157 phát lại, câu 1–7, chấm phiếu của một học viên.
+- **`U15-listening-4`** (tr. 189, 6:37): phần 2 của Track 157 phát lại, đoạn tóm tắt câu 1–8 theo Answer key kèm nghe lại.
+- **`U15-listening-5`** (tr. 189, 6:44): câu 9–10 theo Answer key kèm nghe lại, chép vào phiếu, tự chấm điểm.
+- **Công cụ** (`agents/lesson_video/slides.py`): nhãn số La Mã "viii." dính vào chữ ở cột đáp án của cảnh `pairs` (gặp khi
+  xem trước `U15-exam-reading-1`, mười tiêu đề i–x) → thêm `option_dx`: có nhãn dài hơn một ký tự thì cả cột chữ lùi theo
+  nhãn dài nhất; nhãn một chữ cái giữ nguyên chỗ cũ nên video đã dựng không đổi. Thêm test
+  `test_roman_numeral_option_labels_do_not_touch_the_text`.
+- **Phụ đề audio**: chép lời U15-L1B, U15-L2B, U15-L3A bằng `transcribe` (`work/transcripts/`), soát với Tapescript (tr.
+  311–312) vào `work/subs.json`, ghi `sub` bằng `subs --write`.
 - Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
 
 ### File
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U15-speaking-1`, `U15-speaking-2`, `U15-speaking-3`, `U15-speaking-4`, `U15-speaking-5` (`.yaml`, `.mp4`), `lessons.json` | 5 video Unit 15 |
+| `books/ielts_target_5_0/lessons/` `U15-speaking-1`, `U15-speaking-2`, `U15-speaking-3`, `U15-speaking-4`, `U15-speaking-5`, `U15-listening-1`, `U15-listening-2`, `U15-listening-3`, `U15-listening-4`, `U15-listening-5` (`.yaml`, `.mp4`), `lessons.json` | 10 video Unit 15 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U15-L1B`, `U15-L2B`, `U15-L3A` (`.json`, `.txt`) | Phụ đề Track 157–159 |
 | `agents/tests/test_lesson_video.py` | Test video Unit 15 (hàm soát chung của Unit 7–14, khoảng lặng đo bằng ffmpeg, phụ đề so với bản chép lời) |
 | `tests/web/book.e2e.mjs` | Thẻ Unit 15: số nút video, các nhóm, từ 5 phút, nút video mở đúng phiên |
@@ -44,10 +56,10 @@ mọi video, đáp án hiện sau.
 | Lệnh | Kết quả |
 |---|---|
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
-| `cd agents && python -m pytest -q` | 189 passed, 5 skipped (chạy sáu phần cùng lúc) |
+| `cd agents && python -m pytest -q` | 190 passed, 5 skipped (chạy sáu phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 15: 5 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (5 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 15: 10 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (10 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 59 — 26/12/2026: IELTS Target 5.0 Unit 14 · Technology — video bài giảng
 
