@@ -291,7 +291,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - *Đợt 57:* Unit 12 · Nature, đưa lên `main` từng phần (P2-94): đủ 18 video, mọi phần có trang trong Course Book.
   - *Đợt 58:* Unit 13 · Construction, đưa lên `main` từng phần (P2-95): đủ 17 video, mọi phần có trang trong Course Book.
   - *Đợt 59:* Unit 14 · Technology, đưa lên `main` từng phần (P2-96): đủ 19 video, mọi phần có trang trong Course Book.
-  - *Đợt 60:* Unit 15 · Society, đưa lên `main` từng phần (P2-97): 26 / 28 video.
+  - *Đợt 60:* Unit 15 · Society, đưa lên `main` từng phần (P2-97): đủ 28 video, mọi phần có trang trong Course Book.
 - [x] **P2-34** Video **Unit 1 · Writing 1** (organizing your writing) và **Writing 2** (types of letter / starting and ending letters), mỗi video kết thúc bằng một **thư mẫu đọc thành tiếng** (Writing 1: thư thân mật 160 từ đi qua đủ 6 bước; Writing 2: thư trang trọng hỏi thông tin 154 từ). Gắn vào hoạt động Unit 1 · Writing (phiên 4 và 5).
   - *Đợt 5:* thêm kiểu cảnh `order` (sắp xếp các bước), `timing` (chia 20 phút), `letter` (thư mẫu cả trang, đoạn đang đọc tô màu, ghi chú lề, đếm từ) và dòng `read`; cảnh `pairs` cho phép hai dòng chữ.
 - [x] **P2-35** Video **Unit 1 · Writing 3** (organizing points in a personal letter): giải bài A (chọn ý), B (đọc thư của Bruno, sắp xếp 9 ý theo thứ tự xuất hiện), C (điền lời chào, lời kết), cách Bruno chia đoạn, **thư mẫu của Lan 156 từ** cùng dạng đề, và cách làm bài viết Workbook trang 6.
@@ -690,11 +690,12 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Test: `test_ielts_unit14_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–13 (cả đo khoảng lặng bằng ffmpeg, phụ đề so với bản chép lời); e2e — thẻ Unit 14.
   - Answer key có Listening 2A, Reading 3A–B, Writing 2C và bài mẫu Exam practice — phần còn lại suy ra, ghi ở đầu kịch bản.
 
-- [ ] **P2-97** **IELTS Target 5.0 Unit 15 · Society: 28 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 60), theo yêu cầu người học: "tiếp tục". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3l, 4, 8.11.
-  - Đã lên `main`: `U15-speaking-1` (6:26), `U15-speaking-2` (5:26), `U15-speaking-3` (5:31), `U15-speaking-4` (5:41), `U15-speaking-5` (6:26), `U15-listening-1` (8:58), `U15-listening-2` (5:24), `U15-listening-3` (6:45), `U15-listening-4` (6:37), `U15-listening-5` (6:44), `U15-reading-1` (5:20), `U15-reading-2` (6:29), `U15-reading-3` (5:51), `U15-reading-4` (5:13), `U15-reading-5` (5:14), `U15-writing-1` (5:05), `U15-writing-2` (5:37), `U15-writing-3` (5:32), `U15-writing-4` (5:51), `U15-consolidation-1` (5:07), `U15-consolidation-2` (5:05), `U15-consolidation-3` (5:16), `U15-exam-listening-1` (5:58), `U15-exam-listening-2` (6:11), `U15-exam-reading-1` (7:02), `U15-exam-reading-2` (5:10), tổng 2:33:58, không có khoảng lặng từ 3 giây. Còn làm: Exam practice: Writing.
+- [x] **P2-97** **IELTS Target 5.0 Unit 15 · Society: 28 video, hình trong sách, đáp án hiện sau, đưa lên `main` từng phần** (đợt 60), theo yêu cầu người học: "tiếp tục". Chi tiết: [06-video-bai-giang.md](06-video-bai-giang.md) mục 3l, 4, 8.11.
+  - Đã lên `main`: `U15-speaking-1` (6:26), `U15-speaking-2` (5:26), `U15-speaking-3` (5:31), `U15-speaking-4` (5:41), `U15-speaking-5` (6:26), `U15-listening-1` (8:58), `U15-listening-2` (5:24), `U15-listening-3` (6:45), `U15-listening-4` (6:37), `U15-listening-5` (6:44), `U15-reading-1` (5:20), `U15-reading-2` (6:29), `U15-reading-3` (5:51), `U15-reading-4` (5:13), `U15-reading-5` (5:14), `U15-writing-1` (5:05), `U15-writing-2` (5:37), `U15-writing-3` (5:32), `U15-writing-4` (5:51), `U15-consolidation-1` (5:07), `U15-consolidation-2` (5:05), `U15-consolidation-3` (5:16), `U15-exam-listening-1` (5:58), `U15-exam-listening-2` (6:11), `U15-exam-reading-1` (7:02), `U15-exam-reading-2` (5:10), `U15-exam-writing-1` (5:22), `U15-exam-writing-2` (6:30) — mọi bài tập trên sách in tr. 186–199, tổng 2:45:50, không có khoảng lặng từ 3 giây.
   - Phát Track 157–159 có phụ đề từng câu (`work/subs.json`: U15-L1B, U15-L2B, U15-L3A; 158, 159 chỉ có lời đề); Track 155, 156, 160 không có file: các giọng đọc lại Tapescript.
   - Test: `test_ielts_unit15_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–14 (cả đo khoảng lặng bằng ffmpeg, phụ đề so với bản chép lời); e2e — thẻ Unit 15.
   - Answer key có Listening 3A, Reading 3A, Writing 3B và bài mẫu Exam practice Writing — phần còn lại suy ra, ghi ở đầu kịch bản.
+  - Mười lăm unit phần General Training của IELTS Target 5.0 đều đã có video theo trang sách. Còn: ba phiên Review (sách in tr. 70–73, 134–137, 200–203) và video luyện nói thêm Unit 4–15 (P2-57).
 
 ### Cổng G2
 

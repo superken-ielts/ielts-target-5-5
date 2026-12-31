@@ -502,7 +502,7 @@ file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói t
 
 Bảng in bằng lệnh `coverage` sau đợt 60:
 
-### U15 · Society — 6/7 phần có video, 26 video, 2:33:59
+### U15 · Society — 6/7 phần có video, 28 video, 2:45:51
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -532,11 +532,14 @@ Bảng in bằng lệnh `coverage` sau đợt 60:
 | Exam practice | sách tr. 196–199 | `U15-exam-listening-2` — Exam practice: Listening 2, a call about rubbish | 6:11 | 12 |
 | Exam practice | sách tr. 196–199 | `U15-exam-reading-1` — Exam practice: Reading 1, does prison work? | 7:02 | 13 |
 | Exam practice | sách tr. 196–199 | `U15-exam-reading-2` — Exam practice: Reading 2, short answers | 5:10 | 14 |
+| Exam practice | sách tr. 196–199 | `U15-exam-writing-1` — Exam practice: Writing 1, points for and against | 5:22 | 13 |
+| Exam practice | sách tr. 196–199 | `U15-exam-writing-2` — Exam practice: Writing 2, a composition about prison | 6:30 | 15 |
 | Ôn unit + sổ lỗi | — | **chưa có video** | — | — |
 
-**Đang làm (đợt 60):** đã có 26 video. Còn làm: Exam practice: Writing. Track 157–159 có file nên phát thẳng, có phụ đề
-từng câu (158, 159 chỉ có lời đề, bài nói là Track 157); Track 155, 156, 160 không có file nên các giọng đọc lại
-Tapescript.
+**Kết luận:** Unit 15 có video cho mọi phần có trang trong Course Book (6/7 phần), 28 video, mọi video có hình trong sách
+và theo khuôn đáp án hiện sau (mục 8.11). Track 157–159 có file nên phát thẳng, có phụ đề từng câu (158, 159 chỉ có lời
+đề, bài nói là Track 157); Track 155, 156, 160 không có file nên các giọng đọc lại Tapescript. Chưa có 4 video luyện nói
+thêm Unit 4–15 (mục 9, P2-57).
 
 ## 4. Lịch sử từng video
 
@@ -768,6 +771,8 @@ Tapescript.
 | 60 | `U15-exam-listening-2` Exam practice: Listening câu 6–10, B | Người đàn ông gọi về rác (**Track 160 đọc lại**), chọn năm trong chín ý kèm câu làm chứng, vì sao bốn ý kia sai, chép vào phiếu, `be supposed to` | vocab, figure, match, compare, blanks, bullets, practice | Suy ra từ Tapescript |
 | 60 | `U15-exam-reading-1` Exam practice: Reading câu 1–6 | Đọc trọn bài về nhà tù (sáu đoạn A–F), tám từ đọc trước, nối sáu đoạn với mười tiêu đề i–x, câu làm chứng của từng đoạn, vì sao bốn tiêu đề thừa | figure, vocab, pairs, compare, practice, bullets | Suy ra từ bài đọc |
 | 60 | `U15-exam-reading-2` Exam practice: Reading câu 7–10 | Bốn câu trả lời không quá hai từ: bốn bước tìm, câu làm chứng, bốn cách mất điểm; phiếu trả lời mẫu 1–10, nối tám từ của bài đọc, tóm tắt cả bài bằng sáu câu điền | figure, bullets, pairs, blanks, errors, practice | Suy ra từ bài đọc |
+| 60 | `U15-exam-writing-1` Exam practice: Writing A–C | Từ khóa của đề (nhà tù), ba cách trả lời "to what extent", tả ảnh, tám ý của bài đọc (ủng hộ hay phản đối), ý kiến của Tom, Mai và Emma, sáu cụm, chọn quan điểm | figure, compare, pairs, qa, bullets, vocab, practice | Câu hỏi mở: gợi ý |
+| 60 | `U15-exam-writing-2` Exam practice: Writing D | Tom chọn ý và dàn bài, chia bốn mươi phút, bài mẫu 314 từ trong Answer key đọc từng đoạn, nối đoạn với việc của nó, sáu cụm nên học, danh sách tự soát, ôn cả Unit 15, việc nên làm sau 15 unit | figure, bullets, timing, pairs, vocab, practice | Bài mẫu trong Answer key |
 
 Đợt 4 dựng lại hai video Speaking bằng Kokoro (trước đó là Flite). Mọi video hiện tại: Kokoro q8, Emma `af_heart`,
 Tom `am_michael` (thêm Mai `af_bella` trong `U02-speaking-2`, `U03-exam-listening`, `U04-speaking-1`, `U04-writing-1`,
@@ -1557,7 +1562,7 @@ theo khuôn Unit 14 (mục 8.10), đưa lên `main` từng phần (bảng độ 
 | Reading (`U15-reading`) | 190–192 | `U15-reading-1` (Reading 1), `U15-reading-2` (Reading 2, Exam tip), `U15-reading-3` (3A câu 1–6), `U15-reading-4` (câu 7–12, 3B–C), `U15-reading-5` (Key vocabulary, Grammar check) | Answer key 3A; còn lại suy ra | đã lên `main` |
 | Writing (`U15-writing`) | 193–194 | `U15-writing-1` (1A–B), `U15-writing-2` (1C–D, Writing 2), `U15-writing-3` (3A–B câu 1–4), `U15-writing-4` (câu 5–10, 3C–D) | Thư mẫu trong Answer key tr. 273; còn lại suy ra | đã lên `main` |
 | Consolidation (`U15-consolidation`) | 195 | `U15-consolidation-1` (Speaking A), `U15-consolidation-2` (Speaking B–C, hai thẻ đề), `U15-consolidation-3` (Vocabulary, Errors) | Suy ra | đã lên `main` |
-| Exam practice (`U15-exam-practice`) | 196–199 | `U15-exam-listening-1` (câu 1–5), `U15-exam-listening-2` (câu 6–10), `U15-exam-reading-1` (câu 1–6), `U15-exam-reading-2` (câu 7–10), `U15-exam-writing-1` (A–C), `U15-exam-writing-2` (D, bài mẫu) | Track 160 không có file → đọc lại; bài mẫu trong Answer key tr. 273–274; Nghe, Đọc suy ra | đang làm |
+| Exam practice (`U15-exam-practice`) | 196–199 | `U15-exam-listening-1` (câu 1–5), `U15-exam-listening-2` (câu 6–10), `U15-exam-reading-1` (câu 1–6), `U15-exam-reading-2` (câu 7–10), `U15-exam-writing-1` (A–C), `U15-exam-writing-2` (D, bài mẫu) | Track 160 không có file → đọc lại; bài mẫu trong Answer key tr. 273–274; Nghe, Đọc suy ra | đã lên `main` |
 
 Cách đã làm ở đợt 60:
 - **Thử phiên âm trước khi viết `say`**: "abuse" (danh từ) Kokoro đã đọc đúng /əˈbjuːs/, viết `abyooss` lại thành sai; chữ
@@ -1586,6 +1591,8 @@ Cách đã làm ở đợt 60:
   câu hỏi đứng trên hình trong lúc nghe.
 - **Bài đọc sáu đoạn, mười tiêu đề**: đọc tiêu đề trước, hai đoạn một cảnh, đọc trọn rồi mới nối; sau đáp án chỉ lại câu
   làm chứng và nói vì sao bốn tiêu đề kia thừa.
+- **Bài mẫu dài (314 từ) nằm ở hai trang** (273 cột phải, 274 cột trái): năm đoạn, mỗi đoạn một dải và một câu nói đoạn đó
+  làm việc gì; chỉ hiện sau cảnh "Pause the video and write".
 
 ## 9. Video luyện nói thêm — khuôn 4 video mỗi unit (Unit 1: đợt 14, Unit 2: đợt 24, Unit 3: đợt 25)
 
@@ -1855,7 +1862,8 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   3 (thiếu to, thiếu the) (`U15-reading-4`); giữ lại mọi tin nhắn của chủ nhà về cái tủ lạnh hỏng (`U15-reading-5`); gần
   căn hộ người ta sơn số điện thoại rao vặt lên tường (`U15-writing-1`); có bạn cùng lớp là người Cơ Ho ở vùng Đà Lạt
   (`U15-consolidation-1`); hàng xóm ở chung một phòng với ba người bạn vì không đủ tiền thuê riêng
-  (`U15-consolidation-2`); phố của Tom gom rác mỗi tối, có con mèo hay xé túi rác (`U15-exam-listening-2`).
+  (`U15-consolidation-2`); phố của Tom gom rác mỗi tối, có con mèo hay xé túi rác (`U15-exam-listening-2`); một cậu bé ở
+  phố của Tom từng lấy trộm xe đạp, phải dọn công viên cuối tuần ba tháng, nay làm ở tiệm sửa xe (`U15-exam-writing-1`).
 - Mai: trường của Mai lo chuyện học sinh bắt nạt nhau (`U15-speaking-1`); đi chợ luôn đeo túi phía trước
   (`U15-speaking-2`); ở trường, học sinh bị phạt thì ở lại dọn lớp (`U15-speaking-4`); có bạn đi London về kể thành phố
   khá an toàn (`U15-speaking-5`); được 9 trên 10 điểm Listening 3 (chọn nhầm D) (`U15-listening-5`); có người bạn nghỉ
@@ -1863,7 +1871,8 @@ vào TP. Hồ Chí Minh học đại học khoảng hai năm trước, tháng 8 
   (`U15-reading-2`); được 11 trên 12 điểm Reading 3 (chọn nhầm G) (`U15-reading-4`); tháng đầu đi dạy mất hết tự tin, giờ
   thì ổn (`U15-reading-5`); năm ngoái có người đập ghế dài bên bờ sông ở Huế (`U15-writing-1`); năm ngoái ký đơn kiến nghị
   xin thêm sách cho thư viện (`U15-consolidation-1`); cuối tuần có nhóm hát karaoke gần nhà tới mười một giờ đêm, bà không
-  ngủ được; Mai nhắc thì họ đưa micro (`U15-consolidation-2`).
+  ngủ được; Mai nhắc thì họ đưa micro (`U15-consolidation-2`); bố của Mai cho rằng kẻ trộm chỉ dừng khi sợ tù
+  (`U15-exam-writing-1`).
 - Emma: sang London thấy người ngủ ở lối cửa hiệu; trong làng của bà nhiều người già sống một mình (`U15-speaking-2`); mê
   truyện trinh thám (đã có trong hồ sơ) (`U15-speaking-3`); hồi đại học cùng bạn phát súp nóng cho người vô gia cư
   (`U15-listening-1`).
