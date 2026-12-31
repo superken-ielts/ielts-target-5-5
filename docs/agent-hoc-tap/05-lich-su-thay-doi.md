@@ -7,7 +7,7 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ## Đợt 60 — 31/12/2026: IELTS Target 5.0 Unit 15 · Society — video bài giảng
 
-Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 59 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading. Còn làm: Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 59 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing. Còn làm: Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing.
 Checklist P2-97 (và P2-33); chi tiết ở [06-video-bai-giang.md](06-video-bai-giang.md) mục 3l, 4, 8.11.
 
 ### Yêu cầu
@@ -37,19 +37,26 @@ mọi video, đáp án hiện sau.
   câu làm chứng.
 - **`U15-reading-4`** (tr. 192, 5:13): đoạn tóm tắt câu 7–12 theo Answer key kèm câu làm chứng, tự chấm điểm trên 12.
 - **`U15-reading-5`** (tr. 192, 5:14): mỗi người chọn năm cụm từ rồi đố nhau, bị động với being.
+- **`U15-writing-1`** (tr. 193, 5:05): bốn ảnh và bốn vấn đề của thị trấn, lý do, cách giải quyết.
+- **`U15-writing-2`** (tr. 193, 5:37): đề viết thư khuyên, giọng thư, mở bài, kết bài, thân bài.
+- **`U15-writing-3`** (tr. 194 và Answer key tr. 273, 5:32): câu 1–4 của lá thư, vì sao các câu kia không dùng, nói cho
+  nhẹ.
+- **`U15-writing-4`** (tr. 194 và Answer key tr. 273, 5:51): câu 5–10 của lá thư, trọn thư mẫu, từ nối.
 - **Công cụ** (`agents/lesson_video/slides.py`): nhãn số La Mã "viii." dính vào chữ ở cột đáp án của cảnh `pairs` (gặp khi
   xem trước `U15-exam-reading-1`, mười tiêu đề i–x) → thêm `option_dx`: có nhãn dài hơn một ký tự thì cả cột chữ lùi theo
   nhãn dài nhất; nhãn một chữ cái giữ nguyên chỗ cũ nên video đã dựng không đổi. Thêm test
   `test_roman_numeral_option_labels_do_not_touch_the_text`.
 - **Phụ đề audio**: chép lời U15-L1B, U15-L2B, U15-L3A bằng `transcribe` (`work/transcripts/`), soát với Tapescript (tr.
   311–312) vào `work/subs.json`, ghi `sub` bằng `subs --write`.
+- **Answer key** của unit này có Listening 3A, Reading 3A, Writing 3B và bài mẫu Exam practice Writing; phần còn lại (kể
+  cả Exam practice Listening, Reading) suy ra, ghi ở đầu từng kịch bản.
 - Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
 
 ### File
 
 | File | Thay đổi |
 |---|---|
-| `books/ielts_target_5_0/lessons/` `U15-speaking-1`, `U15-speaking-2`, `U15-speaking-3`, `U15-speaking-4`, `U15-speaking-5`, `U15-listening-1`, `U15-listening-2`, `U15-listening-3`, `U15-listening-4`, `U15-listening-5`, `U15-reading-1`, `U15-reading-2`, `U15-reading-3`, `U15-reading-4`, `U15-reading-5` (`.yaml`, `.mp4`), `lessons.json` | 15 video Unit 15 |
+| `books/ielts_target_5_0/lessons/` `U15-speaking-1`, `U15-speaking-2`, `U15-speaking-3`, `U15-speaking-4`, `U15-speaking-5`, `U15-listening-1`, `U15-listening-2`, `U15-listening-3`, `U15-listening-4`, `U15-listening-5`, `U15-reading-1`, `U15-reading-2`, `U15-reading-3`, `U15-reading-4`, `U15-reading-5`, `U15-writing-1`, `U15-writing-2`, `U15-writing-3`, `U15-writing-4` (`.yaml`, `.mp4`), `lessons.json` | 19 video Unit 15 |
 | `books/ielts_target_5_0/work/subs.json`, `work/transcripts/U15-L1B`, `U15-L2B`, `U15-L3A` (`.json`, `.txt`) | Phụ đề Track 157–159 |
 | `agents/lesson_video/slides.py` | `option_dx`: cột đáp án của cảnh `pairs` lùi theo nhãn dài (số La Mã) |
 | `agents/tests/test_lesson_video.py` | Test video Unit 15 (hàm soát chung của Unit 7–14, khoảng lặng đo bằng ffmpeg, phụ đề so với bản chép lời); test nhãn số La Mã |
@@ -66,8 +73,8 @@ mọi video, đáp án hiện sau.
 | `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
 | `cd agents && python -m pytest -q` | 190 passed, 5 skipped (chạy sáu phần cùng lúc) |
 | `node --test "tests/web/*.test.mjs"` | 27 passed |
-| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 15: 15 nút video, nút video mở đúng phiên) |
-| `python -m lesson_video check` / `phonemes` (15 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ Unit 15: 19 nút video, nút video mở đúng phiên) |
+| `python -m lesson_video check` / `phonemes` (19 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
 
 ## Đợt 59 — 26/12/2026: IELTS Target 5.0 Unit 14 · Technology — video bài giảng
 

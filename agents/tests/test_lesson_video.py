@@ -883,12 +883,15 @@ def test_ielts_unit15_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U15")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U15_VIDEOS) and len(stems) >= 15   # đưa lên từng phần, đủ 28 video thì siết lại
+    assert set(stems) <= set(U15_VIDEOS) and len(stems) >= 19   # đưa lên từng phần, đủ 28 video thì siết lại
     assert tracks <= {"U15-L1B", "U15-L2B", "U15-L3A"}
     speakers = sc.load(REAL / "lessons" / "U15-speaking-5.yaml").speakers
     assert [speakers[k].badge for k in ("exam", "one", "two")] == ["E", "1", "2"]
     picks = next(s for s in sc.load(REAL / "lessons" / "U15-listening-5.yaml").scenes if s.kind == "match")
     assert [i["n"] for i in picks.items if i["answer"] == "✓"] == ["A", "C"]   # Answer key tr. 273
+    letter = [i["answer"] for v in ("U15-writing-3", "U15-writing-4") for s in sc.load(REAL / "lessons" / f"{v}.yaml").scenes
+              if s.kind == "blanks" and s.heading.startswith("Numbers") for i in s.items]
+    assert letter == list("ebigpnklus")   # mười câu của thư mẫu, Answer key tr. 273
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
