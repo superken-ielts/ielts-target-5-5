@@ -883,10 +883,12 @@ def test_ielts_unit15_videos_book_pictures_and_answers_after():
     stems, tracks = _check_ielts_unit_videos("U15")
     assert _long_silences({v: REAL / "lessons" / f"{v}.mp4" for v in stems}) == {}
     assert _subs_longer_than_audio(stems) == []
-    assert set(stems) <= set(U15_VIDEOS) and len(stems) >= 5   # đưa lên từng phần, đủ 28 video thì siết lại
+    assert set(stems) <= set(U15_VIDEOS) and len(stems) >= 10   # đưa lên từng phần, đủ 28 video thì siết lại
     assert tracks <= {"U15-L1B", "U15-L2B", "U15-L3A"}
     speakers = sc.load(REAL / "lessons" / "U15-speaking-5.yaml").speakers
     assert [speakers[k].badge for k in ("exam", "one", "two")] == ["E", "1", "2"]
+    picks = next(s for s in sc.load(REAL / "lessons" / "U15-listening-5.yaml").scenes if s.kind == "match")
+    assert [i["n"] for i in picks.items if i["answer"] == "✓"] == ["A", "C"]   # Answer key tr. 273
 
 
 def test_check_warns_about_glyphs_missing_from_the_slide_font():
@@ -1283,6 +1285,17 @@ def test_match_leaves_room_for_two_digit_numbers():
     assert ten > 806 + 78 and ten >= int(806 + 50 + d.textlength("10.", font=font("bold", 21)) + 8)
     assert pairs_col(d, [{"n": k} for k in range(1, 10)]) == 98                         # cảnh `pairs` cũng vậy
     assert pairs_col(d, [{"n": k} for k in range(11, 17)]) >= int(66 + d.textlength("14.", font=font("bold", 21)) + 8) > 98
+
+
+def test_roman_numeral_option_labels_do_not_touch_the_text():
+    """Đợt 60 (`U15-exam-reading-1`, mười tiêu đề i–x): nhãn "viii." dính vào chữ đầu tiêu đề. Nhãn một chữ cái thì cột chữ vẫn
+    cách đầu nhãn 30 điểm ảnh như cũ (kể cả M, W); có nhãn dài hơn thì cả cột chữ lùi, cách nhãn ít nhất 8 điểm ảnh."""
+    from PIL import Image, ImageDraw
+    from lesson_video.slides import font, option_dx
+    d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    assert option_dx(d, [{"k": k} for k in "abcdefghijklmnopqrstuvwxyzMW"]) == 30
+    roman = option_dx(d, [{"k": k} for k in ("i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x")])
+    assert roman >= int(d.textlength("viii.", font=font("bold", 21)) + 8) > 30
 
 
 def test_match_with_thirteen_items_keeps_the_circles_apart():

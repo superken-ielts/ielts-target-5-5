@@ -199,6 +199,13 @@ def pairs_col(d, items) -> int:
     return int(max(98, 66 + lab_w + 8))
 
 
+def option_dx(d, options) -> int:
+    """Khoảng từ đầu nhãn tới đầu chữ ở cột đáp án của cảnh `pairs`: 30 khi nhãn là một chữ cái; nhãn dài hơn (số La Mã
+    "viii.", đợt 60) thì cả cột chữ lùi theo nhãn dài nhất của cảnh."""
+    lab_w = max((d.textlength(f"{op['k']}.", font=font("bold", 21)) for op in options if len(str(op["k"])) > 1), default=0)
+    return int(max(30, lab_w + 8))
+
+
 def tint(c: str, a: float) -> str:
     """Pha màu c với nền trắng (a = độ đậm)."""
     r, g, b = _hex(c)
@@ -587,6 +594,7 @@ class Slides:
         cur = sc.items[fr.focus]["answer"] if fr.focus is not None else None
         lx1, rx0 = 690, 730
         tx = pairs_col(d, sc.items)
+        ox = rx0 + 6 + option_dx(d, sc.options)
         for i, it in enumerate(sc.items):
             y = TOP + i * rh
             on = fr.focus == i
@@ -608,7 +616,7 @@ class Slides:
             elif k in used:
                 d.rounded_rectangle((rx0 - 8, y, W - 52, y + rh - 4), 10, fill=C["oksoft"])
             d.text((rx0 + 6, y + (rh - 4) / 2), k + ".", font=font("bold", 21), fill=C["red"], anchor="lm")
-            self._cell(d, rx0 + 36, y, rh, str(op["text"]), W - 60 - rx0 - 50)
+            self._cell(d, ox, y, rh, str(op["text"]), W - 74 - ox)
 
     def _k_qa(self, img, d, sc, fr):
         if fr.focus is None:  # danh sách câu hỏi
