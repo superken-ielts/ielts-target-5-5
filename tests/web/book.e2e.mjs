@@ -507,11 +507,11 @@ try{
     await page.waitForSelector("#p-book .bk-next");
   });
 
-  await step("Unit 15 có 10 video (đợt 60: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
+  await step("Unit 15 có 15 video (đợt 60: hình trong sách, đáp án hiện sau, phụ đề bài nghe), từ 5 phút; nút video mở đúng phiên", async () => {
     const u15 = page.locator("#p-book .bk-unit", { hasText: "Unit 15 · Society" });
-    assert.equal(await u15.locator(".bk-vids button").count(), 10);
+    assert.equal(await u15.locator(".bk-vids button").count(), 15);
     assert.deepEqual(await u15.locator(".bk-vgroup-t").allTextContents(),
-      ["Speaking & Vocabulary", "Listening"]);
+      ["Speaking & Vocabulary", "Listening", "Reading"]);
     const labels = await u15.locator(".bk-vids button").allTextContents();
     assert.ok(labels.every(t => { const m = t.match(/· (\d+):\d\d$/); return m && +m[1] >= 5; }), "video Unit 15 từ 5 phút: " + labels);
     await u15.locator(".bk-vids button", { hasText: "Speaking 3: when you can't remember a word" }).click();
@@ -526,6 +526,13 @@ try{
     assert.match(await page.textContent("#p-book .reader-title"), /Unit 15 · Listening/);
     const srcs1 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
     assert.deepEqual(srcs1, ["U15-listening-1.mp4", "U15-listening-2.mp4", "U15-listening-3.mp4", "U15-listening-4.mp4", "U15-listening-5.mp4"]);
+    await page.click("#p-book .reader-bar button");
+    await page.waitForSelector("#p-book .bk-next");
+    await u15.locator(".bk-vids button", { hasText: "Reading 3: key vocabulary, passive -ing" }).click();
+    await page.waitForSelector("#p-book .bk-video");
+    assert.match(await page.textContent("#p-book .reader-title"), /Unit 15 · Reading/);
+    const srcs2 = await page.locator("#p-book video").evaluateAll(vs => vs.map(v => v.getAttribute("src").replace(/^.*\//, "")));
+    assert.deepEqual(srcs2, ["U15-reading-1.mp4", "U15-reading-2.mp4", "U15-reading-3.mp4", "U15-reading-4.mp4", "U15-reading-5.mp4"]);
     await page.click("#p-book .reader-bar button");
     await page.waitForSelector("#p-book .bk-next");
   });
