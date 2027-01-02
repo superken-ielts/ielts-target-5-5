@@ -1,0 +1,541 @@
+# Unit 12 · Are you OK? — Bài 12.1 (Coursebook tr. 98–99): I've got a headache, What are your symptoms? Phiên U12-lesson-1.
+# Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U12-lesson-1.yaml
+# Nguồn: trang 98–99 (câu đố Body sense, chữ trên hai hộp thuốc chép nguyên văn); đáp án theo Teacher's Book tr. 103–104 (câu đố: 5.5, four, 12, 70,
+# grow, stop growing, more than half a kilo theo audio, 50%, ear, nose, 20, 32, 100,000; 3a: A 5 B 3 C 4 D 6 E 1 F 7 G 2 H 8; Listening 2: 1c 2a 3b;
+# 3a, 3b: paracetamol; 4: T T F F T F). Câu đố 5: audio đọc "more than half a kilo", Teacher's Book in "half a kilo".
+# Audio gốc: 3.27 (mười câu đố), 3.28 (tám câu nói về bệnh), 3.29–3.30 (Marc ở hiệu thuốc), 3.31 (năm câu nối âm); khoảng lặng dài nên phát từng câu.
+# Hình trong sách: trang câu đố, bảng I've got / I feel, tám tranh A–H (khung đỏ theo tranh), sơ đồ hội thoại, ảnh Marc, hộp Hotlem và hộp paracetamol
+# (khung đỏ theo phần), năm câu có dấu nối âm. Vocabulary reference tr. 147 không có trong bản quét: bảng từ cơ thể tự soạn.
+# Mai hay đau lưng vì chấm bài; Tom chơi bóng rổ nên hay đau đầu gối (tự đặt).
+id: U12-lesson-1
+activity: U12-lesson-1
+title: "Unit 12 · Are you OK?"
+subtitle: "Listening · The body and health, at the pharmacy, instructions on medicines"
+title_vi: "Từ về cơ thể và sức khỏe, nói về bệnh, nghe Marc ở hiệu thuốc, đọc hướng dẫn trên hộp thuốc, nối âm (trang 98–99, audio 3.27–3.31)"
+tag: "EU A2 · UNIT 12"
+speakers:
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: learner from Vietnam, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome to Unit 12: Are you OK? Today we talk about the body, health problems and medicines.", say: "Welcome to Unit twelve: Are you OK? Today we talk about the body, health problems and medicines.", vi: "Bài này nói về cơ thể, vấn đề sức khỏe và thuốc."}
+      - {mai: "Good! I've got a problem with my back today.", vi: "back = lưng"}
+
+  - kind: bullets
+    chapter: "Từ vựng: cơ thể"
+    heading: "Vocabulary 1 · Words for the body in the quiz"
+    heading_vi: "Các từ màu xanh trong câu đố tr. 98 — nghe và chỉ vào cơ thể bạn"
+    items:
+      - {en: "head · eyes · nose · ears", vi: "đầu · mắt · mũi · tai"}
+      - {en: "teeth (one tooth)", vi: "răng (số ít: tooth)"}
+      - {en: "hands · thumb · feet (one foot) · toes", vi: "bàn tay · ngón cái · bàn chân (số ít: foot) · ngón chân"}
+      - {en: "stomach · heart", vi: "dạ dày, bụng · tim"}
+      - {en: "skin · bones · muscles", vi: "da · xương · cơ bắp"}
+    lines:
+      - {emma: "Vocabulary: the body. Listen, and point to your body.", vi: "Nghe và chỉ vào cơ thể bạn."}
+      - {tom: "head, eyes, nose, ears", focus: 0, pause: 0.6}
+      - {mai: "one tooth, two teeth", focus: 1, pause: 0.6}
+      - {tom: "hands, thumb, one foot, two feet, toes", focus: 2, pause: 0.6}
+      - {mai: "stomach, heart", focus: 3, pause: 0.6}
+      - {tom: "skin, bones, muscles", focus: 4, pause: 0.6}
+
+  - kind: figure
+    chapter: "Bài 1a: câu đố"
+    heading: "Vocabulary 1a · Body sense: test your knowledge"
+    heading_vi: "Câu đố tr. 98 — weigh = nặng; hold = chứa; lose = mất đi; length = chiều dài; beat = đập"
+    image: {pdf: course-book-2, page: 33, clip: [0, 218, 556, 398]}
+    items:
+      - {box: [150, 250, 532, 382]}
+    lines:
+      - {emma: "Exercise 1a. Do the quiz. There are ten questions about the body. What do you think?", say: "Exercise one eigh. Do the quiz. There are ten questions about the body. What do you think?", focus: 0, vi: "Làm câu đố: mười câu về cơ thể. Bạn nghĩ sao?"}
+
+  - kind: blanks
+    chapter: "Bài 1a: câu 1–5 — 3.27"
+    heading: "Vocabulary 1a · Do the quiz. Circle your answers (1–5)"
+    heading_vi: "Tạm dừng video và chọn, rồi nghe để kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Your head weighs about ___ kilos.", answer: "5.5", hint: "3.5 / 5.5 / 8.5"}
+      - {n: 2, q: "The stomach can hold ___ litres of food.", answer: "four", hint: "four / six / eight"}
+      - {n: 3a, q: "You use ___ muscles to smile.", answer: "12", hint: "5 / 12 / 20"}
+      - {n: 3b, q: "You use about ___ muscles to speak.", answer: "70", hint: "50 / 70 / 80"}
+      - {n: 4a, q: "Our eyes never ___.", answer: "grow", hint: "grow / stop growing"}
+      - {n: 4b, q: "Our nose and ears never ___.", answer: "stop growing", hint: "grow / stop growing"}
+      - {n: 5, q: "The body loses ___ of skin every year.", answer: "more than half a kilo", hint: "half / more than half / a kilo"}
+    lines:
+      - {emma: "Questions 1 to 5. Pause the video and choose.", say: "Questions one to five. Pause the video and choose.", vi: "Câu 1–5. Tạm dừng video và chọn.", pause: 1.5}
+      - {emma: "Exercise 1b. Listen and check.", say: "Exercise one bee. Listen and check.", vi: "Bài 1b: nghe để kiểm tra."}
+      - {track: "3.27", start: 3.35, end: 8.15, note: "3.27 · 1", pause: 0.3, sub: [
+          [3.4, "1"],
+          [4.9, "Your head weighs about 5.5 kilos."]]}
+      - {track: "3.27", start: 11.45, end: 16.35, note: "3.27 · 2", pause: 0.3, sub: [
+          [11.5, "2"],
+          [13.1, "The stomach can hold four litres of food."]]}
+      - {track: "3.27", start: 20.1, end: 27.4, note: "3.27 · 3", pause: 0.3, sub: [
+          [20.2, "3"],
+          [21.6, "You use 12 muscles to smile. You use about 70 muscles to speak."]]}
+      - {track: "3.27", start: 31.75, end: 39.15, note: "3.27 · 4", pause: 0.3, sub: [
+          [31.8, "4"],
+          [33.3, "Our eyes never grow. Our nose and ears never stop growing."]]}
+      - {track: "3.27", start: 42.25, end: 47.55, note: "3.27 · 5", pause: 0.3, sub: [
+          [42.3, "5"],
+          [43.5, "The body loses more than half a kilo of skin every year."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3a", "3b", "4a", "4b", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Your head weighs about five and a half kilos. That's heavy!", focus: 0, vi: "heavy = nặng"}
+      - {mai: "It's easy to smile: only twelve muscles!", focus: 2}
+      - {tom: "Our eyes never grow.", focus: 4}
+      - {mai: "But our nose and ears never stop growing. Oh no!", focus: 5}
+
+  - kind: blanks
+    chapter: "Bài 1a: câu 6–10 — 3.27"
+    heading: "Vocabulary 1a · Do the quiz. Circle your answers (6–10)"
+    heading_vi: "Tạm dừng video và chọn, rồi nghe để kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 6, q: "Over ___ of the bones in your body are in your hands and feet.", answer: "50%", hint: "20% / 40% / 50%"}
+      - {n: 7, q: "The smallest bone is in your ___.", answer: "ear", hint: "ear / nose / little toe"}
+      - {n: 8, q: "Your thumb is the same length as your ___.", answer: "nose", hint: "nose / big toe / ear"}
+      - {n: 9a, q: "Children have ___ first teeth.", answer: "20", hint: "18 / 20 / 22"}
+      - {n: 9b, q: "Adults have ___ teeth.", answer: "32", hint: "28 / 30 / 32"}
+      - {n: 10, q: "Your heart beats about ___ times every day.", answer: "100,000", hint: "50,000 / 100,000 / 200,000"}
+    lines:
+      - {emma: "Questions 6 to 10. Pause the video and choose.", say: "Questions six to ten. Pause the video and choose.", vi: "Câu 6–10. Tạm dừng video và chọn.", pause: 1.5}
+      - {emma: "Listen and check.", vi: "Nghe để kiểm tra."}
+      - {track: "3.27", start: 51.15, end: 58.1, note: "3.27 · 6", pause: 0.3, sub: [
+          [51.2, "6"],
+          [52.8, "Over 50% of the bones in your body are in your hands and feet."]]}
+      - {track: "3.27", start: 60.75, end: 66.8, note: "3.27 · 7", pause: 0.3, sub: [
+          [60.8, "7"],
+          [61.9, "The smallest bone is in your ear. It's the size of a grain of rice."]]}
+      - {track: "3.27", start: 70.45, end: 75.15, note: "3.27 · 8", pause: 0.3, sub: [
+          [70.5, "8"],
+          [71.8, "Your thumb is the same length as your nose."]]}
+      - {track: "3.27", start: 78.75, end: 85.15, note: "3.27 · 9", pause: 0.3, sub: [
+          [78.8, "9"],
+          [80, "Children have 20 first teeth. Adults have 32 teeth."]]}
+      - {track: "3.27", start: 89.65, end: 95.1, note: "3.27 · 10", pause: 0.3, sub: [
+          [89.7, "10"],
+          [90.9, "Your heart beats about 100,000 times every day."]]}
+      - {emma: "Here are all the answers.", reveal: ["6", "7", "8", "9a", "9b", "10"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "The smallest bone is in your ear. It's as small as a grain of rice.", focus: 1, vi: "a grain of rice = một hạt gạo"}
+      - {tom: "Your thumb is the same length as your nose. Try it now!", focus: 2}
+      - {mai: "Adults have thirty-two teeth.", focus: 4}
+      - {tom: "And your heart beats about a hundred thousand times every day.", focus: 5, vi: "heart = tim"}
+
+  - kind: bullets
+    chapter: "Bài 2: từ khác về cơ thể"
+    heading: "Vocabulary 2 · What other body words do you know?"
+    heading_vi: "Tạm dừng video và viết thêm từ trước, rồi xem gợi ý (trang 147 không có trong bản quét)"
+    items:
+      - {en: "hair · mouth · neck", vi: "tóc · miệng · cổ"}
+      - {en: "shoulder · arm · finger", vi: "vai · cánh tay · ngón tay"}
+      - {en: "back · leg · knee", vi: "lưng · chân · đầu gối"}
+    lines:
+      - {emma: "Exercise 2. What other body words do you know? Pause the video and write a list.", say: "Exercise two. What other body words do you know? Pause the video and write a list.", vi: "Bạn biết từ nào khác về cơ thể? Tạm dừng video và viết.", pause: 1.5}
+      - {mai: "hair, mouth, neck", focus: 0, pause: 0.8}
+      - {tom: "shoulder, arm, finger", focus: 1, pause: 0.8}
+      - {mai: "back, leg, knee", focus: 2, pause: 0.8}
+
+  - kind: figure
+    chapter: "Bài 3a: tám vấn đề"
+    heading: "Vocabulary 3a · Problems 1–8: I've got a … / I feel …"
+    heading_vi: "Bảng tr. 98 — ache = đau âm ỉ; sore = đau rát; sick = buồn nôn, ốm; really = rất; a bit = hơi"
+    image: {pdf: course-book-2, page: 33, clip: [168, 484, 500, 541]}
+    items:
+      - {box: [264, 488, 496, 520]}
+      - {box: [172, 524, 334, 538]}
+    lines:
+      - {emma: "Exercise 3a. I've got a headache, a cold, a sore throat, a temperature, a pain in my back, a problem with my knee.", say: "Exercise three eigh. I've got a headache, a cold, a sore throat, a temperature, a pain in my back, a problem with my knee.", focus: 0, vi: "đau đầu, cảm lạnh, đau họng, sốt, đau ở lưng, có vấn đề ở đầu gối"}
+      - {emma: "I feel sick. I feel tired. You can say, I feel really tired, or a bit tired.", focus: 1, vi: "thấy buồn nôn, thấy mệt; rất mệt / hơi mệt"}
+
+  - kind: figure
+    heading: "Vocabulary 3a · Match problems 1–8 with pictures A–H"
+    heading_vi: "Tám tranh tr. 98 — tạm dừng video và viết câu cho mỗi tranh"
+    image: {pdf: course-book-2, page: 33, clip: [20, 542, 548, 634]}
+    items:
+      - {box: [24, 544, 544, 631]}
+    lines:
+      - {emma: "Now look at pictures A to H. What does each person say? Pause the video and try.", say: "Now look at pictures eigh to aitch. What does each person say? Pause the video and try.", vi: "Nhìn tranh A–H. Mỗi người nói gì? Tạm dừng video và làm.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Bài 3b: nghe kiểm tra — 3.28"
+    heading: "Vocabulary 3b · Listen to check"
+    heading_vi: "headache · cold · sore throat · temperature · pain in my back · problem with my knee · sick · tired — đáp án hiện sau khi nghe xong"
+    items:
+      - {n: A, q: "I've got a ___.", answer: "pain in my back"}
+      - {n: B, q: "I've got a ___.", answer: "sore throat"}
+      - {n: C, q: "I've got a ___.", answer: "temperature"}
+      - {n: D, q: "I've got a ___.", answer: "problem with my knee"}
+      - {n: E, q: "I've got a ___.", answer: "headache"}
+      - {n: F, q: "I feel ___.", answer: "sick"}
+      - {n: G, q: "I've got a ___.", answer: "cold"}
+      - {n: H, q: "I feel ___.", answer: "tired"}
+    lines:
+      - {emma: "Exercise 3b. Listen and check.", say: "Exercise three bee. Listen and check.", vi: "Bài 3b: nghe để kiểm tra."}
+      - {track: "3.28", start: 3.25, end: 7.0, note: "3.28 · A", sub: [
+          [3.3, "A"],
+          [5, "I've got a pain in my back."]]}
+      - {track: "3.28", start: 10.15, end: 13.6, note: "3.28 · B", sub: [
+          [10.2, "B"],
+          [11.9, "I've got a sore throat."]]}
+      - {track: "3.28", start: 17.05, end: 19.85, note: "3.28 · C", sub: [
+          [17.1, "C"],
+          [18.3, "I've got a temperature."]]}
+      - {track: "3.28", start: 23.75, end: 27.4, note: "3.28 · D", sub: [
+          [23.8, "D"],
+          [25.2, "I've got a problem with my knee."]]}
+      - {track: "3.28", start: 30.55, end: 32.9, note: "3.28 · E", sub: [
+          [30.6, "E"],
+          [31.5, "I've got a headache."]]}
+      - {track: "3.28", start: 36.25, end: 39.0, note: "3.28 · F", sub: [
+          [36.3, "F"],
+          [37.5, "I feel sick."]]}
+      - {track: "3.28", start: 42.45, end: 45.05, note: "3.28 · G", sub: [
+          [42.5, "G"],
+          [43.5, "I've got a cold."]]}
+      - {track: "3.28", start: 48.95, end: 51.8, note: "3.28 · H", sub: [
+          [49, "H"],
+          [50.2, "I feel tired."]]}
+      - {emma: "Here are all the answers.", reveal: ["A", "B", "C", "D", "E", "F", "G", "H"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "I've got a temperature means, my body is too hot.", focus: 2, vi: "have got a temperature = bị sốt"}
+      - {mai: "And I feel sick: maybe I ate something bad.", focus: 5, vi: "feel sick = buồn nôn"}
+
+  - kind: figure
+    chapter: "Nghe và nhắc theo tranh — 3.28"
+    heading: "Vocabulary 3b · Listen and repeat"
+    heading_vi: "Khung đỏ theo tranh — nghe và nhắc lại"
+    image: {pdf: course-book-2, page: 33, clip: [20, 542, 548, 634]}
+    items:
+      - {box: [26, 545, 91, 629]}
+      - {box: [92, 545, 152, 631]}
+      - {box: [156, 545, 218, 631]}
+      - {box: [222, 545, 284, 631]}
+      - {box: [286, 545, 351, 631]}
+      - {box: [352, 545, 415, 631]}
+      - {box: [416, 545, 480, 631]}
+      - {box: [481, 545, 543, 631]}
+    lines:
+      - {emma: "Now look at the pictures. Listen and repeat.", vi: "Nhìn tranh, nghe và nhắc lại."}
+      - {track: "3.28", start: 4.95, end: 7.0, note: "3.28 · A", focus: 0, pause: 1.2, sub: [
+          [5, "I've got a pain in my back."]]}
+      - {track: "3.28", start: 11.85, end: 13.6, note: "3.28 · B", focus: 1, pause: 1.2, sub: [
+          [11.9, "I've got a sore throat."]]}
+      - {track: "3.28", start: 18.25, end: 19.85, note: "3.28 · C", focus: 2, pause: 1.2, sub: [
+          [18.3, "I've got a temperature."]]}
+      - {track: "3.28", start: 25.15, end: 27.4, note: "3.28 · D", focus: 3, pause: 1.2, sub: [
+          [25.2, "I've got a problem with my knee."]]}
+      - {track: "3.28", start: 31.45, end: 32.9, note: "3.28 · E", focus: 4, pause: 1.2, sub: [
+          [31.5, "I've got a headache."]]}
+      - {track: "3.28", start: 37.45, end: 39.0, note: "3.28 · F", focus: 5, pause: 1.2, sub: [
+          [37.5, "I feel sick."]]}
+      - {track: "3.28", start: 43.45, end: 45.05, note: "3.28 · G", focus: 6, pause: 1.2, sub: [
+          [43.5, "I've got a cold."]]}
+      - {track: "3.28", start: 50.15, end: 51.8, note: "3.28 · H", focus: 7, pause: 1.2, sub: [
+          [50.2, "I feel tired."]]}
+
+  - kind: figure
+    chapter: "Bài 4: hỏi thăm"
+    heading: "Vocabulary 4 · Make conversations. Talk about different problems from 3a"
+    heading_vi: "Sơ đồ hội thoại tr. 98 — theo mũi tên"
+    image: {pdf: course-book-2, page: 33, clip: [168, 682, 448, 776]}
+    items:
+      - {box: [172, 687, 320, 705]}
+      - {box: [336, 687, 434, 717]}
+      - {box: [172, 720, 310, 762]}
+      - {box: [327, 741, 444, 772]}
+    lines:
+      - {emma: "Exercise 4. Ask: Are you OK? Or, are you all right?", say: "Exercise four. Ask: Are you OK? Or, are you all right?", focus: 0, vi: "Hỏi thăm: Bạn ổn không?"}
+      - {emma: "You can say, yes, I'm OK, thanks. Yes, I'm fine.", focus: 1, vi: "Ổn, cảm ơn."}
+      - {emma: "Or, not really. No, not too good. I've got a headache. I feel sick.", focus: 2, vi: "Không ổn lắm."}
+      - {emma: "Then your friend says, oh, I'm sorry about that. I'm sorry to hear that.", focus: 3, vi: "Mình rất tiếc khi nghe vậy."}
+
+  - kind: qa
+    heading: "Vocabulary 4 · Are you OK?"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Hi, Mai. Are you OK?", a: "Not really. I've got a pain in my back.", ask: tom, by: mai}
+      - {q: "Oh, I'm sorry to hear that. What happened?", a: "I read forty essays last night. I sat in a chair for five hours!", ask: tom, by: mai}
+      - {q: "And you, Tom? Are you all right?", a: "No, not too good. I've got a problem with my knee. I played basketball on Sunday.", ask: mai, by: tom}
+      - {q: "Oh, I'm sorry about that. Do you feel tired, too?", a: "Yes, I feel a bit tired. I need a holiday!", ask: mai, by: tom}
+    lines:
+      - {tom: "Hi, Mai. Are you OK?", say: "Hi, My. Are you OK?", focus: 0, pause: 1.5}
+      - {mai: "Not really. I've got a pain in my back.", reveal: 0}
+      - {tom: "Oh, I'm sorry to hear that. What happened?", focus: 1, pause: 1.5}
+      - {mai: "I read forty essays last night. I sat in a chair for five hours!", reveal: 1, vi: "essay = bài văn; sat (sit)"}
+      - {mai: "And you, Tom? Are you all right?", focus: 2, pause: 1.5}
+      - {tom: "No, not too good. I've got a problem with my knee. I played basketball on Sunday.", reveal: 2}
+      - {mai: "Oh, I'm sorry about that. Do you feel tired, too?", focus: 3, pause: 1.5}
+      - {tom: "Yes, I feel a bit tired. I need a holiday!", reveal: 3}
+
+  - kind: blanks
+    chapter: "Nghe 1: Marc ở hiệu thuốc — 3.29"
+    heading: "Listening 1 · What problems does Marc have?"
+    heading_vi: "Marc, người Lyon (Pháp), đang đi công tác ở Anh — nghe phần một; đáp án hiện sau khi nghe xong"
+    image: {pdf: course-book-2, page: 34, clip: [29, 96, 136, 253]}
+    items:
+      - {n: 1, q: "Marc has got a pain in his ___.", answer: "back"}
+      - {n: 2, q: "He's also got a ___.", answer: "headache"}
+    lines:
+      - {emma: "What are your symptoms? Exercise 1. Marc is at a pharmacy. Listen to the first part. What problems does he have?", say: "What are your symptoms? Exercise one. Marc is at a pharmacy. Listen to the first part. What problems does he have?", vi: "Marc ở hiệu thuốc. Nghe phần một: anh ấy bị gì? pharmacy = hiệu thuốc; symptom = triệu chứng.", pause: 0.6}
+      - {track: "3.29", start: 4.45, end: 47.5, note: "3.29 · Marc and the pharmacist", sub: [
+          [4.5, "Pharmacist: Hello, do you need any help?"],
+          [7.4, "Marc: Yes. Er, I need something for … well, I guess for pain."],
+          [14.8, "Pharmacist: OK, what are your symptoms?"],
+          [17.3, "Marc: I've got a pain in my back and I've also got a headache, but that's all."],
+          [24.3, "Pharmacist: How long have you had the symptoms?"],
+          [27.6, "Marc: The back pain started last night, and I've had the headache for about an hour."],
+          [34.5, "Pharmacist: OK, there are a few things you can try. Are you allergic to anything?"],
+          [40.5, "Marc: Just dairy products."],
+          [42.3, "Pharmacist: Are you taking any other medicine?"],
+          [45.5, "Marc: No, not at the moment."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "He's got a pain in his back. It started last night.", focus: 0, vi: "pain = cơn đau"}
+      - {mai: "And he's had a headache for about an hour.", focus: 1}
+
+  - kind: pairs
+    chapter: "Nghe 2: câu hỏi của dược sĩ"
+    heading: "Listening 2 · Match the pharmacist's questions with Marc's answers"
+    heading_vi: "Tạm dừng video và nối; đáp án hiện cùng lúc — pharmacist = dược sĩ"
+    items:
+      - {n: 1, q: "What are your symptoms?", answer: c}
+      - {n: 2, q: "Are you allergic to anything?", answer: a}
+      - {n: 3, q: "Are you taking any other medicine?", answer: b}
+    options:
+      - {k: a, text: "Just dairy products."}
+      - {k: b, text: "No, not at the moment."}
+      - {k: c, text: "I've got a pain in my back."}
+    lines:
+      - {emma: "Exercise 2. Match the questions with Marc's answers. Pause the video and try.", say: "Exercise two. Match the questions with Marc's answers. Pause the video and try.", vi: "Nối câu hỏi với câu trả lời. allergic to = dị ứng với; dairy products = sản phẩm từ sữa; take medicine = uống thuốc.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {emma: "Listen to the questions again and repeat.", vi: "Nghe lại các câu hỏi và nhắc theo."}
+      - {track: "3.29", start: 14.75, end: 17.25, note: "3.29 · 1", focus: 0, pause: 1.2, sub: [
+          [14.8, "Pharmacist: OK, what are your symptoms?"]]}
+      - {track: "3.29", start: 34.45, end: 41.9, note: "3.29 · 2", focus: 1, pause: 1.2, sub: [
+          [34.5, "Pharmacist: OK, there are a few things you can try. Are you allergic to anything?"],
+          [40.5, "Marc: Just dairy products."]]}
+      - {track: "3.29", start: 42.25, end: 47.5, note: "3.29 · 3", focus: 2, pause: 1.2, sub: [
+          [42.3, "Pharmacist: Are you taking any other medicine?"],
+          [45.5, "Marc: No, not at the moment."]]}
+
+  - kind: figure
+    chapter: "Đọc 3a: hộp Hotlem"
+    heading: "Reading 3a · Read the medicine packages. Which medicine is best for Marc? Hotlem"
+    heading_vi: "Hộp thuốc tr. 99 — for cold symptoms = trị triệu chứng cảm lạnh; sachet = gói"
+    image: {pdf: course-book-2, page: 34, clip: [148, 204, 346, 272]}
+    items:
+      - {box: [150, 211, 330, 268]}
+    lines:
+      - {emma: "Reading, exercise 3a. Here are two medicines. Which is best for Marc? Why?", say: "Reading, exercise three eigh. Here are two medicines. Which is best for Marc? Why?", vi: "Hai loại thuốc: loại nào hợp với Marc? Vì sao?"}
+      - {tom: "Hotlem. For cold symptoms, including headache, sore throat and high temperature.", say: "Hot-lem. For cold symptoms, including headache, sore throat and high temperature.", focus: 0, vi: "including = bao gồm"}
+
+  - kind: figure
+    heading: "Reading 3a · Hotlem: how to take, how much to take"
+    heading_vi: "Hộp thuốc tr. 99 (tiếp) — powder = bột; boiling = đang sôi; warning = cảnh báo"
+    image: {pdf: course-book-2, page: 34, clip: [150, 346, 352, 436]}
+    items:
+      - {box: [158, 348, 336, 373]}
+      - {box: [158, 370, 340, 403]}
+      - {box: [158, 404, 342, 434]}
+    lines:
+      - {mai: "How to take: Put one sachet of powder into a cup and fill with hot water (not boiling). You can add sugar or honey.", say: "How to take. Put one sash-ay of powder into a cup and fill with hot water, not boiling. You can add sugar or honey.", focus: 0}
+      - {tom: "How much to take: Adults and children over 12 years: 1 sachet every 4 to 6 hours. Do not take more than 4 sachets in 24 hours. Do not give to children under 12.", say: "How much to take. Adults and children over twelve years, one sash-ay every four to six hours. Do not take more than four sash-ays in twenty-four hours. Do not give to children under twelve.", focus: 1}
+      - {mai: "Warning: Contains paracetamol. Do not take if you are allergic to paracetamol.", focus: 2, vi: "contain = có chứa"}
+
+  - kind: figure
+    heading: "Reading 3a · Paracetamol"
+    heading_vi: "Hộp thuốc tr. 99 — tablet = viên; relief of aches and pains = giảm đau nhức; toothache = đau răng"
+    image: {pdf: course-book-2, page: 34, clip: [352, 250, 556, 392]}
+    items:
+      - {box: [368, 258, 543, 304]}
+      - {box: [418, 305, 541, 346]}
+      - {box: [360, 347, 540, 390]}
+    lines:
+      - {tom: "Paracetamol. 500 milligram tablets.", say: "Paracetamol. Five hundred milligram tablets.", focus: 0}
+      - {tom: "For the relief of aches and pains, including headache and toothache.", focus: 1}
+      - {mai: "Keep away from children. Do not take with alcohol. If symptoms continue, go to your doctor.", focus: 2, vi: "alcohol = rượu bia; continue = tiếp tục"}
+
+  - kind: figure
+    heading: "Reading 3a · Paracetamol: dose"
+    heading_vi: "Hộp thuốc tr. 99 (tiếp) — dose = liều dùng"
+    image: {pdf: course-book-2, page: 34, clip: [350, 388, 546, 476]}
+    items:
+      - {box: [354, 391, 541, 470]}
+    lines:
+      - {tom: "Dose: Adults and children over 12 years: 1 to 2 tablets every 4 to 6 hours. Do not take more than 8 tablets in 24 hours.", say: "Dose. Adults and children over twelve years, one to two tablets every four to six hours. Do not take more than eight tablets in twenty-four hours.", focus: 0}
+      - {mai: "Children 6 to 12 years: half to one tablet every 4 to 6 hours. Do not take more than 4 tablets in 24 hours. Not for children under 6.", say: "Children six to twelve years, half to one tablet every four to six hours. Do not take more than four tablets in twenty-four hours. Not for children under six.", focus: 0}
+
+  - kind: blanks
+    chapter: "Đọc 3a–3b: thuốc cho Marc — 3.30"
+    heading: "Reading 3b · Does Marc buy Hotlem or paracetamol?"
+    heading_vi: "Tạm dừng video và chọn trước, rồi nghe phần hai; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Marc buys ___.", answer: "paracetamol"}
+      - {n: 2, q: "He prefers taking medicine in ___.", answer: "tablets", hint: "a drink / tablets"}
+      - {n: 3, q: "He mustn't take any other ___.", answer: "painkillers"}
+      - {n: 4, q: "If they don't work in a day or two, he should go to ___.", answer: "the doctor"}
+    lines:
+      - {emma: "Which medicine is best for Marc? Pause the video and choose.", vi: "Thuốc nào hợp với Marc? Tạm dừng video và chọn.", pause: 1.5}
+      - {emma: "Exercise 3b. Listen to the second part.", say: "Exercise three bee. Listen to the second part.", vi: "Bài 3b: nghe phần hai."}
+      - {track: "3.30", start: 5.15, end: 37.0, note: "3.30 · Marc and the pharmacist", sub: [
+          [5.2, "Pharmacist: OK, and do you prefer taking medicine in a drink or tablets?"],
+          [10.5, "Marc: Tablets, please."],
+          [12.5, "Pharmacist: This is the best thing: paracetamol. It's for all aches and pains, so it has everything you need."],
+          [20.9, "Marc: All right."],
+          [22.5, "Pharmacist: Don't take any other painkillers with paracetamol. Nothing. You mustn't take anything else."],
+          [28.9, "Marc: Yes, OK."],
+          [30.5, "Pharmacist: And if they don't work in a day or two, you should go to the doctor."],
+          [34.4, "Marc: All right, thank you."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "He hasn't got a cold or a temperature, so paracetamol is best.", focus: 0}
+      - {mai: "He prefers tablets.", focus: 1}
+      - {tom: "He mustn't take any other painkillers.", focus: 2, vi: "painkiller = thuốc giảm đau"}
+      - {mai: "And maybe he should go to the doctor in a day or two.", focus: 3}
+
+  - kind: blanks
+    chapter: "Đọc 4: đúng hay sai?"
+    heading: "Reading 4 · Read the packages again. Are these sentences true or false?"
+    heading_vi: "Tạm dừng video, xem lại hai hộp thuốc (tr. 99), viết T hoặc F; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "You shouldn't give Hotlem to a ten year-old. ___", answer: "T"}
+      - {n: 2, q: "Hotlem has paracetamol in it. ___", answer: "T"}
+      - {n: 3, q: "An adult can take six sachets of Hotlem in 24 hours. ___", answer: "F"}
+      - {n: 4, q: "You can drink wine with paracetamol. ___", answer: "F"}
+      - {n: 5, q: "An adult shouldn't have more than eight tablets in 24 hours. ___", answer: "T"}
+      - {n: 6, q: "You can give paracetamol to a five year-old. ___", answer: "F"}
+    lines:
+      - {emma: "Exercise 4. True or false? Read the packages again. Pause the video and write T or F.", say: "Exercise four. True or false? Read the packages again. Pause the video and write tea or eff.", vi: "Đúng hay sai? Đọc lại hộp thuốc. Tạm dừng video và viết T hoặc F.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "True. The box says, do not give to children under twelve.", focus: 0}
+      - {mai: "True. It contains paracetamol.", focus: 1}
+      - {tom: "False. Do not take more than four sachets.", say: "False. Do not take more than four sash-ays.", focus: 2}
+      - {mai: "False. Do not take with alcohol.", focus: 3}
+      - {tom: "True. Do not take more than eight tablets.", focus: 4}
+      - {mai: "False. It's not for children under six.", focus: 5}
+
+  - kind: figure
+    chapter: "Phát âm 5: nối âm — 3.31"
+    heading: "Pronunciation 5a · A consonant at the end of a word links to a vowel at the beginning of the next word"
+    heading_vi: "Năm câu tr. 99 — dấu cong dưới chữ nối phụ âm cuối với nguyên âm đầu. Nghe và nhắc theo"
+    image: {pdf: course-book-2, page: 34, clip: [170, 652, 544, 717]}
+    items:
+      - {box: [186, 654, 293, 666.5]}
+      - {box: [186, 666.5, 310, 678.5]}
+      - {box: [186, 678.5, 374, 690]}
+      - {box: [186, 690, 311, 702]}
+      - {box: [186, 702, 289, 714]}
+    lines:
+      - {emma: "Pronunciation. Need ends with a consonant, and any starts with a vowel. We say them together: need any. Listen and repeat.", vi: "need tận cùng là phụ âm, any bắt đầu bằng nguyên âm: đọc liền \"nee-dany\". Nghe và nhắc lại."}
+      - {track: "3.31", start: 4.45, end: 6.2, note: "3.31 · 1", focus: 0, pause: 1.3, sub: [
+          [4.5, "Do you need any help?"]]}
+      - {track: "3.31", start: 10.95, end: 12.75, note: "3.31 · 2", focus: 1, pause: 1.3, sub: [
+          [11, "What are your symptoms?"]]}
+      - {track: "3.31", start: 17.45, end: 20.45, note: "3.31 · 3", focus: 2, pause: 1.3, sub: [
+          [17.5, "I've had the headache for about an hour."]]}
+      - {track: "3.31", start: 24.85, end: 26.85, note: "3.31 · 4", focus: 3, pause: 1.3, sub: [
+          [24.9, "I've got a pain in my back."]]}
+      - {track: "3.31", start: 31.85, end: 33.3, note: "3.31 · 5", focus: 4, pause: 1.3, sub: [
+          [31.9, "This is the best thing."]]}
+
+  - kind: qa
+    chapter: "Nói 6a: mua thuốc"
+    heading: "Speaking 6a · At the pharmacy: conversation 1"
+    heading_vi: "Mai là dược sĩ, Tom bị cảm. Tạm dừng sau mỗi câu hỏi và trả lời trước"
+    items:
+      - {q: "Hello. Can I help you?", a: "Yes. I'd like something for a cold, please.", ask: mai, by: tom}
+      - {q: "What are your symptoms?", a: "I've got a sore throat and a headache, and I feel tired.", ask: mai, by: tom}
+      - {q: "Have you got a temperature?", a: "Yes, a bit. Thirty-eight degrees.", ask: mai, by: tom}
+      - {q: "Are you allergic to anything?", a: "No, I'm not. Just cats!", ask: mai, by: tom}
+      - {q: "Do you prefer a drink or tablets?", a: "A drink, please.", ask: mai, by: tom}
+      - {q: "OK. Put one sachet into a cup of hot water. Take one every four to six hours.", a: "Thank you. How much is it?", ask: mai, by: tom}
+    lines:
+      - {mai: "Hello. Can I help you?", focus: 0, pause: 1.5}
+      - {tom: "Yes. I'd like something for a cold, please.", reveal: 0}
+      - {mai: "What are your symptoms?", focus: 1, pause: 1.5}
+      - {tom: "I've got a sore throat and a headache, and I feel tired.", reveal: 1}
+      - {mai: "Have you got a temperature?", focus: 2, pause: 1.5}
+      - {tom: "Yes, a bit. Thirty-eight degrees.", reveal: 2, vi: "38 độ"}
+      - {mai: "Are you allergic to anything?", focus: 3, pause: 1.5}
+      - {tom: "No, I'm not. Just cats!", reveal: 3}
+      - {mai: "Do you prefer a drink or tablets?", focus: 4, pause: 1.5}
+      - {tom: "A drink, please.", reveal: 4}
+      - {mai: "OK. Put one sachet into a cup of hot water. Take one every four to six hours.", say: "OK. Put one sash-ay into a cup of hot water. Take one every four to six hours.", focus: 5, pause: 1.5}
+      - {tom: "Thank you. How much is it?", reveal: 5}
+
+  - kind: qa
+    chapter: "Nói 6b: đổi vai"
+    heading: "Speaking 6b · At the pharmacy: conversation 2"
+    heading_vi: "Tom là dược sĩ, Mai đau lưng. Tạm dừng sau mỗi câu hỏi và trả lời trước"
+    items:
+      - {q: "Hello. Do you need any help?", a: "Yes, please. I need something for a pain in my back.", ask: tom, by: mai}
+      - {q: "How long have you had the pain?", a: "For about two days.", ask: tom, by: mai}
+      - {q: "Are you taking any other medicine?", a: "No, not at the moment.", ask: tom, by: mai}
+      - {q: "OK, try these tablets. Don't take more than eight in 24 hours.", a: "All right. Can I take them with food?", ask: tom, by: mai}
+      - {q: "Yes, you can. And if the pain doesn't stop, you should go to the doctor.", a: "OK. Thanks for your help.", ask: tom, by: mai}
+    lines:
+      - {tom: "Hello. Do you need any help?", focus: 0, pause: 1.5}
+      - {mai: "Yes, please. I need something for a pain in my back.", reveal: 0}
+      - {tom: "How long have you had the pain?", focus: 1, pause: 1.5}
+      - {mai: "For about two days.", reveal: 1}
+      - {tom: "Are you taking any other medicine?", focus: 2, pause: 1.5}
+      - {mai: "No, not at the moment.", reveal: 2}
+      - {tom: "OK, try these tablets. Don't take more than eight in 24 hours.", say: "OK, try these tablets. Don't take more than eight in twenty-four hours.", focus: 3, pause: 1.5}
+      - {mai: "All right. Can I take them with food?", reveal: 3}
+      - {tom: "Yes, you can. And if the pain doesn't stop, you should go to the doctor.", focus: 4, pause: 1.5}
+      - {mai: "OK. Thanks for your help.", reveal: 4}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · At the pharmacy"
+    heading_vi: "Bạn thấy không khỏe và vào hiệu thuốc; tạm dừng video sau mỗi câu và trả lời"
+    items:
+      - {q: "Hello. Can I help you?", hint: "Yes, I'd like something for …"}
+      - {q: "What are your symptoms?", hint: "I've got a … / I feel …"}
+      - {q: "How long have you had the symptoms?", hint: "For about …"}
+      - {q: "Are you allergic to anything?", hint: "No, … / Yes, I'm allergic to …"}
+      - {q: "Are you taking any other medicine?", hint: "No, not at the moment. / Yes, …"}
+    lines:
+      - {emma: "Now you. You feel ill, and you go to a pharmacy. Pause after each question and answer.", vi: "Đến lượt bạn: bạn bị ốm và vào hiệu thuốc. Tạm dừng sau mỗi câu và trả lời."}
+      - {mai: "Hello. Can I help you?", focus: 0, pause: 1}
+      - {tom: "What are your symptoms?", focus: 1, pause: 1}
+      - {mai: "How long have you had the symptoms?", focus: 2, pause: 1}
+      - {tom: "Are you allergic to anything?", focus: 3, pause: 1}
+      - {mai: "Are you taking any other medicine?", focus: 4, pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "alcohol", pos: "n", vi: "rượu bia — Do not take with alcohol."}
+      - {w: "back", pos: "n", vi: "lưng — a pain in my back"}
+      - {w: "cold", pos: "n", vi: "bệnh cảm lạnh — I've got a cold."}
+      - {w: "finger", pos: "n", vi: "ngón tay"}
+      - {w: "headache", pos: "n", vi: "đau đầu — I've got a headache."}
+      - {w: "heart", pos: "n", vi: "tim"}
+      - {w: "neck", pos: "n", vi: "cổ"}
+      - {w: "pain", pos: "n", vi: "cơn đau"}
+      - {w: "sick", pos: "adj", vi: "ốm, buồn nôn — I feel sick."}
+      - {w: "stomach", pos: "n", vi: "dạ dày, bụng"}
+      - {w: "take", pos: "v", vi: "uống (thuốc) — take medicine"}
+      - {w: "temperature", pos: "n", vi: "cơn sốt — I've got a temperature."}
+      - {w: "toe", pos: "n", vi: "ngón chân"}
+      - {w: "tooth", pos: "n", vi: "răng — one tooth, two teeth"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "alcohol", focus: 0}
+      - {emma: "back", focus: 1}
+      - {emma: "cold", focus: 2}
+      - {emma: "finger", focus: 3}
+      - {emma: "headache", focus: 4}
+      - {emma: "heart", focus: 5}
+      - {emma: "neck", focus: 6}
+      - {emma: "pain", focus: 7}
+      - {emma: "sick", focus: 8}
+      - {emma: "stomach", focus: 9}
+      - {emma: "take", focus: 10}
+      - {emma: "temperature", focus: 11}
+      - {emma: "toe", focus: 12}
+      - {emma: "tooth", focus: 13}
+      - {emma: "Well done! In the next video: home remedies. Can an onion really help?", vi: "Giỏi lắm! Video sau: mẹo chữa bệnh tại nhà. Củ hành có giúp được thật không?"}

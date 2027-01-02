@@ -284,6 +284,9 @@ Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài
 **Đợt 66 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 11 · Journeys** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
 46:31 — Listening · At the airport (13:50); Reading · A traveller's tale (13:29); Speaking · Describe a journey (9:01); Explore Speaking · at, saying sorry, keeping a conversation going (10:11). Phụ đề audio 3.14–3.23, 20 từ A2. File 08 mục 6.8.
 
+**Đợt 67 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 12 · Are you OK?** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
+43:47 — Listening · The body and health, at the pharmacy, instructions on medicines (12:30); Reading · Home remedies, giving advice, if you get stomach ache … (11:25); Speaking · Give advice (6:01); Explore Writing · take, learning collocations, emails and notes saying sorry (13:51). Phụ đề audio 3.27–3.35, 33 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và

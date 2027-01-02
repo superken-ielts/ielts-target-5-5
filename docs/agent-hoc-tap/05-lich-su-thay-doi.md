@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 67 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 12 · Are you OK? — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 66 (đã lên `main`). Checklist P2-104 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 12 (sách in tr. 98–104).
+
+### Đã làm
+
+- **`U12-lesson-1`** (12:30): từ về cơ thể, mười câu đố Body sense (3.27), tám vấn đề sức khỏe với tranh A–H (3.28), hỏi thăm nhau; Marc ở hiệu thuốc (3.29–3.30), đọc trọn hai hộp thuốc Hotlem và paracetamol, đúng / sai; nối âm (3.31); hai hội thoại mua thuốc, rồi người học mua thuốc.
+- **`U12-lesson-2`** (11:25): bạn làm gì khi ốm; bốn mẹo chữa bệnh trên trang Knowledge.com đọc trọn (mỗi bài một cảnh); should và câu mệnh lệnh (3.32), đoán bệnh từ lời khuyên; câu if (3.33), sáu vấn đề với sáu lời khuyên; bốn người kể cách chữa cảm (3.34).
+- **`U12-target`** (6:01): bài "Stay healthy in the workplace" đọc trọn, chủ đề chính, bảy việc nên và hai việc không nên; năm câu nêu lý do; xin và cho lời khuyên: bài nói của Tom, bữa tiệc của Mai (trang không có bài nghe).
+- **`U12-explore`** (13:51): Keyword take (danh từ, thời gian), câu đúng với bạn; Yukio nói về collocation (3.35), cách ghi từ, ba đoạn A–C tìm cụm take / spend / have; ba thư xin lỗi của Abby đọc trọn, nối câu, lý do, câu mở đầu; hai email mẫu của Mai và Tom.
+- **Phụ đề audio**: soát 3.27–3.35 (90 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 33 từ của unit ở cảnh `words`
+  của bốn video (14, 12, 5, 2), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: Vocabulary reference tr. 147 và Grammar reference tr. 140 (bảng từ cơ thể tự soạn); lời ghi tr. 157 (ba đoạn 3.34 ghi Speaker 1–4 vì không biết tên ứng với giọng nào); câu đố 5 theo audio là "more than half a kilo" (Teacher's Book ghi "half a kilo").
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U12-lesson-1`, `U12-lesson-2`, `U12-target`, `U12-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 12, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U12` trong `A2_ANSWERS_AFTER`; thẻ A2 51 video, Unit 12 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 67 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 197 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 66 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 11 · Journeys — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 65 (đã lên `main`). Checklist P2-103 (và P2-53); chi tiết ở
