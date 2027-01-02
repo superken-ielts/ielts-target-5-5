@@ -976,9 +976,10 @@ def _check_answers_after(lesson):
 # Giai đoạn 0, unit làm theo khuôn "đáp án hiện sau" → (audio của bốn bài học, số từ A2 của unit trong bảng từ của sách).
 # Bộ CD thiếu 1.33, 1.36, 1.39, 1.51 (book.json › missing); 1.43–1.44, 1.54–1.56, 2.11–2.14 thuộc Look again.
 A2_PARTS = {"U00": ("introductions", "letters-numbers", "personal-info")}   # Intro có ba video
-A2_NOT_REDONE = {"U01", "U02", "U03"}   # video dựng trước đợt 48: chưa có phụ đề audio, còn khoảng lặng (làm lại dần từ đợt 71)
+A2_NOT_REDONE = {"U02", "U03"}   # video dựng trước đợt 48: chưa có phụ đề audio, còn khoảng lặng (làm lại dần từ đợt 71)
 A2_ANSWERS_AFTER = {
     "U00": ({"1.1", "1.2", "1.3", "1.4", "1.5", "1.6"}, 7),   # Intro: ba video, đợt 71
+    "U01": ({"1.7", "1.8", "1.9", "1.10", "1.11", "1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19"}, 27),   # làm lại ở đợt 72
     "U03": ({"1.31", "1.32", "1.34", "1.35", "1.37", "1.38", "1.40", "1.41", "1.42"}, 11),
     "U04": ({"1.45", "1.46", "1.47", "1.48", "1.49", "1.50", "1.52", "1.53"}, 31),
     "U05": ({f"2.{n}" for n in range(1, 11)}, 59),
@@ -1509,6 +1510,9 @@ def test_subs_tool_drafts_selects_and_fills(tmp_path):
     assert subs.unheard(whole, said, 2.9, 4.6) == ["They're simple."]
     assert subs.unheard([[0.9, "Greg: They're simple."], [2.9, "Greg: So they help."]], said, 0.9, 2.5) == []
     assert subs.unheard(whole, said, 1.4, 4.6) == []                    # chỉ thiếu một từ đầu câu
+    # mất đúng từ cuối câu, hoặc đoạn nghe hết giữa từ cuối trước chỗ nghỉ (đợt 72)
+    assert subs.unheard(whole, said, 0.9, 3.5) == ["help."]
+    assert [subs.clipped_word(said, t) for t in (1.5, 1.9, 3.35, 3.75, 3.95, None)] == ["simple.", None, None, "help.", None, None]
 
     bdir = mini_book(tmp_path)
     (bdir / "work" / "transcripts").mkdir(parents=True)
@@ -1530,6 +1534,20 @@ def test_subs_tool_drafts_selects_and_fills(tmp_path):
     new, notes = subs.fill("    - {track: T-2}\n    - {track: T-3}", bdir)
     assert "NHÁP" in notes[0] and "transcribe" in notes[1]
     assert yaml.safe_load(new) == [{"track": "T-2", "sub": [[0.4, "Of course, you must."]]}, {"track": "T-3"}]
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="cần ffmpeg")
+def test_still_loud_hears_speech_after_the_end_of_a_clip(tmp_path):
+    """Mốc hết từ trong lời chép hay trễ hơn tiếng thật: đoạn nghe chỉ bị coi là cắt giữa từ khi ngay sau `end` file còn to."""
+    import math
+    import wave
+    from lesson_video import subs
+    p = tmp_path / "a.wav"
+    with wave.open(str(p), "wb") as w:
+        w.setparams((1, 2, 8000, 0, "NONE", ""))
+        for k in range(16000):
+            w.writeframesraw(int(9000 * math.sin(k * 0.4) if k < 8000 else 0).to_bytes(2, "little", signed=True))
+    assert subs.still_loud(p, 0.5) and not subs.still_loud(p, 1.1) and not subs.still_loud(p, 2.5)
 
 
 def test_unit4_on_book_audio_always_shows_the_words():

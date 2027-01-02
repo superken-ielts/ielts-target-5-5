@@ -770,6 +770,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Đủ mọi bài trên trang 7–9 và phiếu tr. 122, hình trong sách ở mọi video, đáp án hiện sau, phụ đề audio 1.1–1.6, 7 từ A2; không có khoảng lặng từ 3 giây.
   - Test: thêm `U00` vào `A2_ANSWERS_AFTER` (ba video, `A2_PARTS`); phụ đề audio, `check`, `subs` và khoảng lặng kiểm cả Intro (`A2_NOT_REDONE` giữ các unit chưa làm lại)
   - Không làm được hoặc làm khác sách: lời ghi tr. 148 (bài Listening 1b nghe lại từng ô thay cho đọc lời ghi), Grammar reference tr. 131 (cách dùng can tự soạn).
+- [x] **P2-110** **Giai đoạn 0 (English Unlimited A2) Unit 1: làm lại 4 video theo khuôn mới** (đợt 72), theo yêu cầu người học: "làm lại luôn rồi tiếp tục unit khác". Chi tiết: [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.8.
+  - `U01-lesson-1` 11:34; `U01-lesson-2` 10:41; `U01-target` 9:03; `U01-explore` 13:51; tổng 45:09 (bản cũ 26:33).
+  - Đủ mọi bài trên trang 10–16, hình trong sách ở mọi video, đáp án hiện sau, phụ đề audio 1.7–1.19, 27 từ A2; không có khoảng lặng từ 3 giây.
+  - Test: `U01` vào `A2_ANSWERS_AFTER` (13 track, 27 từ A2), bỏ khỏi `A2_NOT_REDONE`; `subs.clipped_word`, `subs.still_loud` và từ cuối câu bị mất
+  - Không làm được hoặc làm khác sách: bảng nghề tr. 145 (Vocabulary 6: bảy nghề tự chọn, có ba nghề trong bảng từ A2), Grammar reference tr. 132–133.
 
 ### Cổng G2
 

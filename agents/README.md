@@ -86,7 +86,7 @@ từng từ, dùng làm `start` / `end` của dòng `track`.
 thì in bản nháp từ lời chép `work/transcripts/<track>.json` (soát với Tapescript rồi ghi vào `subs.json`). Không có
 `--write` thì chỉ in; `--refresh` viết lại cả `sub` đã có sau khi sửa `subs.json`. Không sửa tay `sub`: test đòi `sub`
 khớp `subs.json` và mọi dòng `track` từ Unit 4 có `sub`. `check` in ⚠ cho đoạn nghe chưa có phụ đề; `subs` in ⚠ khi đoạn
-nghe cắt giữa một câu phụ đề (chữ hiện mà không có tiếng): kéo dài đoạn hoặc tách câu trong `subs.json`.
+nghe cắt giữa một câu phụ đề (chữ hiện mà không có tiếng) hoặc hết giữa từ cuối: kéo dài đoạn hoặc tách câu trong `subs.json`.
 
 `wordlist` đọc bảng từ English Profile đi kèm sách (`*Wordlist.xls`: từ, từ loại, cấp độ A1–B2, nghĩa, unit), in các từ
 của unit ở cấp độ chọn (`--level`, mặc định A2) thành dòng YAML để chép vào cảnh `words` cuối video, và báo từ nào chưa

@@ -5,6 +5,49 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 72 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 1 — làm lại video theo khuôn mới
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 71 (đã lên `main`). Checklist P2-110; chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.8.
+
+### Yêu cầu
+
+Người học: "làm lại luôn rồi tiếp tục unit khác" — dựng lại Intro và Unit 1–3 của English Unlimited A2 Elementary cho giống các unit sau, xong phần nào đẩy
+`main` phần đó. Đợt này: Unit 1 (sách in tr. 10–16).
+
+### Đã làm
+
+- **`U01-lesson-1`** (6:59 → 11:34): hai ảnh bữa tiệc của Rob (từng người), 15 từ chỉ người, đoán họ là ai rồi nghe kiểm tra (1.7); từ một và hai âm tiết (1.8: làm, kiểm tra, nhắc lại); sở hữu 's; kể lại những người ở bữa tiệc; hội thoại của James, Isobel và Maite (1.9) với năm cụm từ; làm quen ở bữa tiệc; am / is / are (1.10), câu hỏi với Are, Is (1.11), sơ đồ năm người quen và năm câu hỏi.
+- **`U01-lesson-2`** (6:12 → 10:41): bốn ảnh nghề; đoán việc đầu tiên, tốt nhất, tệ nhất của Rob rồi đọc trọn bài phỏng vấn "Life's work" (khung đỏ theo câu), xếp năm việc theo thứ tự; năm cặp từ trái nghĩa nói về công việc (1.12), ý kiến về việc của Rob và bảy nghề khác; was / were (1.13), Sally kể việc đầu tiên (1.14); hỏi đáp về việc làm, việc làm cả đời có tốt không.
+- **`U01-target`** (5:56 → 9:03): ảnh và lời của Michel, Donna (1.15): quen nhau thế nào, hai hồ sơ Roberto và Adam; năm câu nói cách quen nhau và thay từ (1.16); ghi ý, bài nói mẫu của Mai (bạn Lan) và Tom (anh Minh ở quán cà phê), hỏi đáp, bài nói của người học; viết hồ sơ ngắn (Look again 1b, tr. 17).
+- **`U01-explore`** (7:26 → 13:51): từ OK: bốn ảnh, bốn hội thoại, bốn nghĩa, luyện và trả lời sáu câu; sáu cách chào, Hàn Quốc (1.17) và nước Anh (1.18), năm tình huống ở Việt Nam, các nền văn hóa khác; Maite và Krishnan (1.19: nghe, đọc lời theo audio), câu xin nhắc lại và câu kiểm tra, Sorry, which …?, who / where / when, hai hội thoại, năm câu của người học và hỏi lại.
+- **Khác bản cũ**: bản đợt 20 mở đáp án theo từng câu, không có phụ đề audio, bảng từ A2, gần như không có hình trong sách; bỏ Speaking 4 và Vocabulary 6 (tr. 10–11), Vocabulary 5–6 (tr. 13), Keyword 2, Across cultures 4 và Explore Speaking 5 (tr. 15–16).
+- **Phụ đề audio**: soát 1.7–1.19 (153 câu) vào `work/subs.json`; **từ A2**: 27 từ ở cảnh `words` (4, 13, 5, 5), cũng là thẻ từ của tab Sách.
+- **Đoạn nghe không được hết giữa từ cuối**: bản dựng đầu cắt mất "say hello" ở cuối 1.17, "kiss" ở cuối 1.18, "do?" ở cuối 1.19 (nghe lại bằng ASR mới thấy). Lệnh `subs` nay báo ⚠ cả khi mất đúng từ cuối câu, và khi `end` rơi vào giữa từ cuối mà file nghe còn to (`clipped_word`, `still_loud` đo mức âm thanh). Quét lại Intro và Unit 4–14: không có chỗ nào như vậy.
+- Không làm được hoặc làm khác sách: bảng nghề tr. 145 (Vocabulary 6: bảy nghề tự chọn, có ba nghề trong bảng từ A2), Grammar reference tr. 132–133.
+- Mỗi video dựng xong được đo khoảng lặng, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U01-lesson-1`, `U01-lesson-2`, `U01-target`, `U01-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video dựng lại, thẻ từ |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề 1.7–1.19 |
+| `agents/lesson_video/subs.py`, `agents/README.md` | `clipped_word`, `still_loud`; `cut_lines` báo cả đoạn nghe hết giữa từ cuối |
+| `agents/tests/test_lesson_video.py` | `U01` vào `A2_ANSWERS_AFTER` (13 track, 27 từ A2), bỏ khỏi `A2_NOT_REDONE`; `subs.clipped_word`, `subs.still_loud` và từ cuối câu bị mất |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `06-video-bai-giang.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 72 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 202 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check`, `subs` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 71 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Intro — làm lại video theo khuôn mới
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 70 (đã lên `main`). Checklist P2-109; chi tiết ở

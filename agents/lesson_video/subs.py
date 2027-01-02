@@ -11,14 +11,17 @@ Nguồn là phụ đề đã soát của sách `work/subs.json` = {track: [[giâ
 nháp từ lời chép tự động `work/transcripts/<track>.json` (lệnh `transcribe`): mỗi câu một mốc (giây của từ đầu tiên, sớm
 hơn LEAD giây), câu dài chia ở dấu phẩy, nghỉ dài thì sang câu mới. Bản nháp chỉ để soát: sửa chữ theo Tapescript / trang
 sách (tên riêng, số, từ nghe nhầm), ghi vào `work/subs.json`, rồi chạy lại với `--write --refresh`. Không sửa tay `sub`
-trong kịch bản — test đòi `sub` khớp `work/subs.json`. Đoạn cắt giữa một câu phụ đề thì lệnh báo ⚠ (chữ hiện mà không có tiếng,
-đợt 70): kéo dài đoạn hoặc tách câu. `--write` giữ nguyên dòng `{track: …}`, chỉ thêm `sub: [` và mỗi câu
+trong kịch bản — test đòi `sub` khớp `work/subs.json`. Đoạn cắt giữa một câu phụ đề (chữ hiện mà không có tiếng, đợt 70) hoặc
+giữa từ cuối (đợt 72) thì lệnh báo ⚠: kéo dài đoạn hoặc tách câu. `--write` giữ nguyên dòng `{track: …}`, chỉ thêm `sub: [` và mỗi câu
 một dòng.
 """
 from __future__ import annotations
 
 import json
+import math
 import re
+import subprocess
+from array import array
 from pathlib import Path
 from typing import Optional
 
@@ -162,12 +165,33 @@ def unheard(cues: list[list], words: list[tuple[float, float, str]], start: floa
             lost = " ".join(w for _, _, w in part)
             if len(norm(lost)) >= 2 and sum(w in norm(text) for w in norm(lost)) >= 0.6 * len(norm(lost)):
                 out.append(lost)
+            elif len(norm(lost)) == 1 and part[0] is own[-1] and norm(lost) == norm(text)[-1:] and end is not None:
+                out.append(lost)   # mất đúng từ cuối câu ("… just say hello", đợt 72)
     return out
 
 
+def clipped_word(words: list[tuple[float, float, str]], end: Optional[float]) -> Optional[str]:
+    """Từ đang nói dở lúc đoạn nghe hết (`end` rơi vào giữa từ cuối trước một chỗ nghỉ), theo mốc của lời chép; mốc hết từ
+    hay trễ hơn tiếng thật nên phải đối chiếu với `still_loud`."""
+    last = [w for w in words if end is not None and w[0] < end - 0.08][-1:]
+    after = [w for w in words if last and w[0] > last[0][0]]
+    return last[0][2] if last and end < last[0][1] - 0.2 and (not after or after[0][0] > last[0][1] + 0.05) else None
+
+
+def still_loud(audio: Path, t: float, below: float = 25.0) -> bool:
+    """File nghe còn tiếng nói ngay sau giây `t`: 0,08 giây sau đó không nhỏ hơn mức nói to của file quá `below` dB."""
+    raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(audio), "-vn", "-ac", "1", "-ar", "8000", "-f",
+                          "s16le", "-"], capture_output=True, stdin=subprocess.DEVNULL).stdout
+    pcm = array("h", raw[:len(raw) // 2 * 2])
+    level = [20 * math.log10(math.sqrt(sum(v * v for v in pcm[k:k + 160]) / 160) + 1) for k in range(0, len(pcm) - 159, 160)]
+    k = round(t / 0.02)
+    return bool(level[k:k + 4]) and min(level[k:k + 4]) > sorted(level)[int(len(level) * 0.95)] - below
+
+
 def cut_lines(lesson, book_dir: Path) -> list[str]:
-    """Các đoạn nghe của kịch bản có phụ đề thừa chữ (`unheard`), mỗi đoạn một dòng nhắc."""
+    """Các đoạn nghe của kịch bản có phụ đề thừa chữ (`unheard`) hoặc hết giữa một từ (`clipped_word`), mỗi đoạn một dòng nhắc."""
     reviewed = load_reviewed(book_dir)
+    files = json.loads((Path(book_dir) / "book.json").read_text(encoding="utf-8"))["files"]
     out: list[str] = []
     for i, scene in enumerate(lesson.scenes):
         for ln in scene.lines:
@@ -175,6 +199,9 @@ def cut_lines(lesson, book_dir: Path) -> list[str]:
             for lost in unheard(reviewed[ln.track], words, ln.start or 0.0, ln.end) if words else []:
                 out.append(f"cảnh {i} · {ln.track} {ln.start or 0:g}–{ln.end if ln.end is not None else 'hết'}: "
                            f"phụ đề hiện \"{lost}\" mà đoạn nghe không có — đổi start / end, hoặc tách câu trong work/subs.json")
+            half = clipped_word(words, ln.end) if words else None
+            if half and ln.track in files and still_loud(Path(book_dir) / files[ln.track]["path"], ln.end):
+                out.append(f"cảnh {i} · {ln.track} {ln.start or 0:g}–{ln.end:g}: đoạn nghe hết giữa từ \"{half}\" — lùi end ra sau")
     return out
 
 
