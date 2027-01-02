@@ -192,13 +192,13 @@ Unit 5 (mục 8.1), dựng lại bằng Kokoro.
 
 Bảng in bằng lệnh `coverage` sau đợt 31:
 
-### U04 · Achievements — 6/7 phần có video, 11 video, 1:16:46
+### U04 · Achievements — 6/7 phần có video, 11 video, 1:16:50
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Speaking & Vocabulary | sách tr. 46–47 | `U04-speaking-1` — Speaking 1 & Vocabulary 1: talking about achievements | 8:07 | 9 |
 | Speaking & Vocabulary | sách tr. 46–47 | `U04-speaking-2` — Speaking 2: saying who you think is successful, part 3 discussion | 7:04 | 10 |
-| Listening | Listening tr. 48–49 | `U04-listening-1` — Listening 1: predicting content, paraphrased language | 6:01 | 8 |
+| Listening | Listening tr. 48–49 | `U04-listening-1` — Listening 1: predicting content, paraphrased language | 6:04 | 8 |
 | Listening | Listening tr. 48–49 | `U04-listening-2` — Listening 2: practise predicting and paraphrasing | 9:36 | 8 |
 | Reading | sách tr. 50–52 | `U04-reading-1` — Reading 1: true, false or not given | 6:08 | 10 |
 | Reading | sách tr. 50–52 | `U04-reading-2` — Reading 2: practise finding the right information | 7:36 | 9 |
@@ -414,7 +414,7 @@ Bảng in bằng lệnh `coverage` sau đợt 57:
 | Speaking & Vocabulary | sách tr. 150–151 | `U12-speaking-2` — Grammar check, Speaking 1: it is or there is? | 6:33 | 14 |
 | Speaking & Vocabulary | sách tr. 150–151 | `U12-speaking-3` — Speaking 2, 3: better answers, temperature | 7:57 | 14 |
 | Listening | Listening tr. 152–153 | `U12-listening-1` — Listening 1, 2: a weather forecast, a conversation | 9:54 | 15 |
-| Listening | Listening tr. 152–153 | `U12-listening-2` — Listening 3, 4A: formal or informal? | 11:35 | 17 |
+| Listening | Listening tr. 152–153 | `U12-listening-2` — Listening 3, 4A: formal or informal? | 11:36 | 17 |
 | Listening | Listening tr. 152–153 | `U12-listening-3` — Listening 4B: sandstorms, a holiday in Egypt | 7:57 | 11 |
 | Listening | Listening tr. 152–153 | `U12-listening-4` — Listening 4B: hurricanes and floods | 9:29 | 13 |
 | Reading | sách tr. 154–156 | `U12-reading-1` — Reading 1, 2A: earthquakes, three types of text | 6:51 | 18 |
@@ -1023,7 +1023,7 @@ Những lỗi đã gặp và cách tránh:
   vuông (Liberation Sans không có; chỉ cảnh `errors` tự vẽ hai dấu này bằng phông riêng). Nay `check` in ⚠ "phông chữ của
   slide không có ký tự …" cho mọi chữ trên hình (hàm `slides.scene_missing_glyphs`, vẽ thử rồi so với ô vuông thay thế),
   test Unit 7–8 chặn. Cách sửa: viết bằng chữ. Bảy cảnh cũ còn ⚠, video không dựng lại (người học: "ko sửa cái cũ";
-  P2-89): sách này `U01-consolidation`, `U02-writing-1`; English Unlimited A2 `U03-lesson-1`; Oxford Word Skills Basic
+  P2-89): sách này `U01-consolidation`, `U02-writing-1`; English Unlimited A2 `U03-lesson-1` (đã sửa ở đợt 74); Oxford Word Skills Basic
   `U09-form-dictation`, `U24-meat-fish`, `U30-trains`, `U79-have-have-got`.
 - **"Mm" đọc thành em-em, record đọc nhầm danh từ (đợt 53)**: Tapescript Track 82, 87 có "Mm, I think both" — Kokoro đánh
   vần thành /ɛm ɛm/; "how people record history" đọc record như danh từ. Hai luật mới trong bảng KNOWN của `phonemes`; sửa

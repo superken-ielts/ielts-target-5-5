@@ -108,7 +108,7 @@ màn hình.
 tháng, ảnh bốn mùa, bảng quốc tịch, bản đồ, tranh lớp học, bảng hỏi – đáp về từ…). Nay cả 16 video đều có hình.
 
 **Đợt 31 (05/11/2026):** Unit 4 có video, mọi video có hình trong sách và khung đỏ như Oxford Word Skills Basic:
-- IELTS Target 5.0 Unit 4 · Achievements: 11 video (1:16:46), đủ sáu phần của Course Book; chưa có 4 video luyện nói thêm;
+- IELTS Target 5.0 Unit 4 · Achievements: 11 video (1:16:50), đủ sáu phần của Course Book; chưa có 4 video luyện nói thêm;
 - Giai đoạn 0 (English Unlimited A2) Unit 4 · Changes: 4 video (32:45). Chi tiết ở file 06 và file 08.
 
 **Đợt 32 (09/11/2026):** Giai đoạn 0 Unit 5 · Your space có 4 video (33:05). Từ unit này đáp án hiện tất cả một lần sau
@@ -304,6 +304,9 @@ trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.7–1.19, 27
 
 **Đợt 73 (02/01/2027):** làm lại 4 video Unit 2 của English Unlimited A2 theo khuôn mới (người học: "làm lại luôn rồi tiếp tục unit khác"): 44:43, đủ bài
 trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.21–1.26, 31 từ A2. File 08 mục 6.8.
+
+**Đợt 74 (02/01/2027):** làm lại 4 video Unit 3 của English Unlimited A2 theo khuôn mới (người học: "làm lại luôn rồi tiếp tục unit khác"): 42:44, đủ bài
+trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.31–1.42, 11 từ A2. File 08 mục 6.8.
 
 ## Tóm tắt trong năm dòng
 
