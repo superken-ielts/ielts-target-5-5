@@ -407,6 +407,8 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - E2E: thẻ A2 có 47 video; Unit 11 có bốn nút video theo thứ tự phiên (Listening, Reading, Speaking, Explore).
   - *Đợt 67:* **Unit 12 — 4 video (43:47)** (P2-104): `U12-lesson-1` (Listening · The body and health, at the pharmacy, instructions on medicines), `U12-lesson-2` (Reading · Home remedies, giving advice, if you get stomach ache …), `U12-target` (Speaking · Give advice), `U12-explore` (Explore Writing · take, learning collocations, emails and notes saying sorry); phát audio gốc 3.27–3.35 có phụ đề từng câu.
     - E2E: thẻ A2 có 51 video; Unit 12 có bốn nút video theo thứ tự phiên (Listening, Reading, Speaking, Explore).
+  - *Đợt 68:* **Unit 13 — 4 video (51:45)** (P2-105): `U13-lesson-1` (Reading · I've never …), `U13-lesson-2` (Listening · Great places), `U13-target` (Speaking · Get information and recommendations), `U13-explore` (Explore Speaking · thing, your experiences, starting and finishing conversations); phát audio gốc 3.38–3.46 có phụ đề từng câu.
+    - E2E: thẻ A2 có 55 video; Unit 13 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
 - [x] **P2-54** **GENKI Unit 0 làm lại: 19 video ngắn, chữ sáng theo chỗ đang đọc** (19 video, 1:10:43), theo góp ý của người học: chữ trên màn hình không khớp lời Emma, giọng Nhật đọc mà không có lời dịch, học quá nhanh, cả đoạn hiện một lúc nên không biết đang đọc tới đâu, không nói bài học để làm gì. Chi tiết: file 07 mục 4.
   - 19 video 2–5 phút thay 5 video 6–8 phút: Start here (Unit 0 học gì, để làm gì, cách xem video), Hiragana 1–9 (nguyên âm, từng cặp hàng, luyện tập, ゛゜, âm ghép, っ và trường âm), Katakana 1–4 (hàng ア–ホ, hàng マ–ン và cả bảng, dấu và ー, từ mượn và chữ Hán), Greetings 1–3 (câu chào, tạm biệt – ở nhà – bữa ăn – gặp lần đầu, luyện 10 tình huống), Numbers 1–2. Mỗi video mở đầu bằng "học gì, để làm gì".
   - Cảnh `jp`: tầng 2–3 hiện đúng câu đang nói (lời Emma + bản dịch tiếng Việt; câu tiếng Nhật và audio sách + nghĩa tiếng Anh, tiếng Việt); chữ đang đọc nền cam, chữ vừa đọc nền xanh nhạt, romaji sáng theo; `wait` / `echo` có nhãn YOUR TURN và vòng đếm ngược.
@@ -745,6 +747,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Phát audio gốc 3.27–3.35 có phụ đề từng câu (`work/subs.json`, 90 câu); 33 từ A2 của unit chia cho bốn video.
   - Test: thêm `U12` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 51 video, Unit 12 bốn nút.
   - Không làm được hoặc làm khác sách: Vocabulary reference tr. 147 và Grammar reference tr. 140 (bảng từ cơ thể tự soạn); lời ghi tr. 157 (ba đoạn 3.34 ghi Speaker 1–4 vì không biết tên ứng với giọng nào); câu đố 5 theo audio là "more than half a kilo" (Teacher's Book ghi "half a kilo").
+- [x] **P2-105** **Giai đoạn 0 (English Unlimited A2) Unit 13 · Experiences: 4 video, đủ mọi bài, hình trong sách, đáp án hiện sau, bảng từ A2** (đợt 68), theo yêu cầu người học: "tiếp tục cho đến hết cuốn sách". Chi tiết: [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.6–6.10.
+  - `U13-lesson-1` 12:10; `U13-lesson-2` 15:22; `U13-target` 8:46; `U13-explore` 15:27; tổng 51:45.
+  - Phát audio gốc 3.38–3.46 có phụ đề từng câu (`work/subs.json`, 199 câu); 20 từ A2 của unit chia cho bốn video.
+  - Test: thêm `U13` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 55 video, Unit 13 bốn nút.
+  - Không làm được hoặc làm khác sách: bài về Taj Mahal tr. 127 (Mai kể ngắn hai con số 1631 và 20,000; bỏ "25 million" vì không rõ sách nói về gì); Vocabulary reference tr. 147, Grammar reference tr. 141, bảng động từ tr. 160 (nghĩa từ và phân từ tự soạn); lời ghi tr. 157–158.
 
 ### Cổng G2
 

@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 68 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 13 · Experiences — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 67 (đã lên `main`). Checklist P2-105 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 13 (sách in tr. 106–112, 123).
+
+### Đã làm
+
+- **`U13-lesson-1`** (12:10): tám câu "lần gần nhất", chín ý kiến trên trang "Happy to say, I've never …" đọc trọn (khung đỏ theo câu); hiện tại hoàn thành với never (3.38: điền, nhắc theo), phân từ có và không có quy tắc, đặt câu; sáu câu thật – giả của Mai và Tom; Andrei và Anne kể điều luôn muốn làm (3.39).
+- **`U13-lesson-2`** (15:22): mười ba thắng cảnh với trọng âm, ba nơi nổi tiếng; hai bài "The people behind the places" (Salto Angel, Güell Park) đọc trọn, tìm nghĩa các con số; Monica và Prema (3.40: ai đã tới đâu, đúng / sai); Have you ever …? (3.41), năm hội thoại; nối âm (3.42); ba danh sách nơi đã tới.
+- **`U13-target`** (8:46): cách chọn nhà hàng; Kieran hỏi ba đồng nghiệp (3.43: nghe hiểu, nối câu hỏi với câu trả lời, nhắc theo); năm tình huống xin gợi ý: Mai hỏi về sách, Tom hỏi về thể thao, chọn và giải thích.
+- **`U13-explore`** (15:27): Keyword thing (đồ vật, hoạt động, sáu cụm); Jessica, David và Hyun kể trải nghiệm ở nước khác (3.44), bảy câu nối; ba hội thoại mở đầu – kết thúc cuộc trò chuyện (3.45, lời in sẵn có khung đỏ), mười hai cụm (3.46), mười câu tự đặt, hai tình huống đóng vai.
+- **Phụ đề audio**: soát 3.38–3.46 (199 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 20 từ của unit ở cảnh `words`
+  của bốn video (6, 6, 3, 5), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: bài về Taj Mahal tr. 127 (Mai kể ngắn hai con số 1631 và 20,000; bỏ "25 million" vì không rõ sách nói về gì); Vocabulary reference tr. 147, Grammar reference tr. 141, bảng động từ tr. 160 (nghĩa từ và phân từ tự soạn); lời ghi tr. 157–158.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U13-lesson-1`, `U13-lesson-2`, `U13-target`, `U13-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 13, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U13` trong `A2_ANSWERS_AFTER`; thẻ A2 55 video, Unit 13 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 68 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 198 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 67 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 12 · Are you OK? — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 66 (đã lên `main`). Checklist P2-104 (và P2-53); chi tiết ở
