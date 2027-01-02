@@ -5,6 +5,51 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 70 — 02/01/2027: Phụ đề khớp tiếng ở mọi đoạn nghe của English Unlimited A2, thêm một bài còn sót
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 69 (đã lên `main`). Checklist P2-107; chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.10.
+
+### Yêu cầu
+
+Việc dọn sau khi xong cuốn sách. Người học (đợt 48): "ko được ẩn transcript luôn show transcript của người nói kể cả audio nói
+cũng phải show transcript ra luôn". Nghe lại `U14-explore` bằng ASR thấy một đoạn nhắc lại cắt mất câu "So they're made simpler."
+mà phụ đề vẫn hiện (đã sửa trong đợt 69). Quét cả sách: 812 đoạn nghe có phụ đề, còn 10 đoạn ở 8 video bị cùng lỗi.
+
+### Đã làm
+
+- **Phụ đề**: tách câu ở chỗ đoạn nghe bị cắt (2.5, 2.17, 2.26, 2.30, 2.36, 2.40, 3.6, 3.40) và tách số thứ tự khỏi câu ở 2.6;
+  `subs --write --refresh` tám kịch bản — chỉ các dòng `sub` đổi.
+- **Dựng lại 8 video**: `U05-lesson-2` (16:33), `U06-lesson-1` (18:18), `U07-explore` (13:46), `U07-lesson-2` (13:09), `U08-lesson-1` (14:21), `U08-target` (10:28), `U10-target` (7:08), `U13-lesson-2` (15:22). Tiếng giữ nguyên; hai video Unit 5 và 6 đọc lại
+  lời bằng model Kokoro đầy đủ (như từ đợt 62).
+- **Bài còn sót**: đối chiếu số bài trên trang với video của Unit 7–14 thấy `U13-explore` thiếu Explore Speaking 4b (nói câu 1–10 và trả
+  lời); đã thêm cảnh hỏi – đáp, video dài 16:01.
+- **Công cụ**: `subs.unheard` so phụ đề của đoạn với mốc từng từ của lời chép, `subs.cut_lines` quét cả kịch bản; lệnh `subs`
+  in ⚠ cho từng đoạn. Một từ lẻ ở mép đoạn ("Anyway,", "One.") thì bỏ qua.
+- **File 08**: dòng tiêu đề bảng độ phủ của Unit 7–14 thiếu tổng thời lượng, đã ghi lại.
+- **Còn lại**: ba đoạn ở IELTS Target 5.0 (P2-108), chưa sửa vì ngoài cuốn sách này.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Tách câu ở 9 track |
+| `books/book_english_unlimited_a2_elemetary/lessons/` 9 kịch bản và video, `lessons.json` | Dựng lại |
+| `agents/lesson_video/subs.py`, `agents/README.md` | `unheard`, `cut_lines`, ⚠ ở lệnh `subs` |
+| `agents/tests/test_lesson_video.py` | Kiểm `unheard`; A2 từ Unit 4 không còn đoạn nào thừa chữ |
+| `docs/agent-hoc-tap/` `04-checklist.md`, `06-video-bai-giang.md`, `08-giai-doan-0-a1-a2.md`; `CLAUDE.md` | Đợt 70 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 199 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video subs` (44 kịch bản Unit 4–14) | Không còn ⚠ |
+
 ## Đợt 69 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 14 · Choices — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 68 (đã lên `main`). Checklist P2-106 (và P2-53); chi tiết ở

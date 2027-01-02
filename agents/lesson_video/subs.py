@@ -11,7 +11,8 @@ Nguồn là phụ đề đã soát của sách `work/subs.json` = {track: [[giâ
 nháp từ lời chép tự động `work/transcripts/<track>.json` (lệnh `transcribe`): mỗi câu một mốc (giây của từ đầu tiên, sớm
 hơn LEAD giây), câu dài chia ở dấu phẩy, nghỉ dài thì sang câu mới. Bản nháp chỉ để soát: sửa chữ theo Tapescript / trang
 sách (tên riêng, số, từ nghe nhầm), ghi vào `work/subs.json`, rồi chạy lại với `--write --refresh`. Không sửa tay `sub`
-trong kịch bản — test đòi `sub` khớp `work/subs.json`. `--write` giữ nguyên dòng `{track: …}`, chỉ thêm `sub: [` và mỗi câu
+trong kịch bản — test đòi `sub` khớp `work/subs.json`. Đoạn cắt giữa một câu phụ đề thì lệnh báo ⚠ (chữ hiện mà không có tiếng,
+đợt 70): kéo dài đoạn hoặc tách câu. `--write` giữ nguyên dòng `{track: …}`, chỉ thêm `sub: [` và mỗi câu
 một dòng.
 """
 from __future__ import annotations
@@ -145,6 +146,38 @@ def select(cues: list[list], start: float, end: Optional[float], carry: float = 
     return out
 
 
+def unheard(cues: list[list], words: list[tuple[float, float, str]], start: float, end: Optional[float]) -> list[str]:
+    """Chữ phụ đề hiện trong đoạn [start, end) mà tiếng nằm ngoài đoạn (đợt 70): đoạn cắt giữa một câu phụ đề thì người học
+    đọc thấy lời không nghe được. So với mốc từng từ của lời chép; mẩu một từ ("Anyway,", "One.") thì bỏ qua."""
+    def norm(t: str) -> list[str]:
+        return re.sub(r"[^a-z0-9]+", " ", t.lower().replace("'", "")).split()
+    shown = {text for _, text in select(cues, start, end)}
+    out: list[str] = []
+    for k, (t, text) in enumerate(cues):
+        nxt = cues[k + 1][0] if k + 1 < len(cues) else float("inf")
+        if text not in shown or nxt <= start or (end is not None and t >= end):
+            continue
+        own = [w for w in words if t - 0.1 <= w[0] < nxt - 0.05]
+        for part in ([w for w in own if w[0] < start - LEAD], [w for w in own if end is not None and w[0] >= end - 0.08]):
+            lost = " ".join(w for _, _, w in part)
+            if len(norm(lost)) >= 2 and sum(w in norm(text) for w in norm(lost)) >= 0.6 * len(norm(lost)):
+                out.append(lost)
+    return out
+
+
+def cut_lines(lesson, book_dir: Path) -> list[str]:
+    """Các đoạn nghe của kịch bản có phụ đề thừa chữ (`unheard`), mỗi đoạn một dòng nhắc."""
+    reviewed = load_reviewed(book_dir)
+    out: list[str] = []
+    for i, scene in enumerate(lesson.scenes):
+        for ln in scene.lines:
+            words = load_words(book_dir, ln.track) if ln.track and ln.sub and ln.track in reviewed else None
+            for lost in unheard(reviewed[ln.track], words, ln.start or 0.0, ln.end) if words else []:
+                out.append(f"cảnh {i} · {ln.track} {ln.start or 0:g}–{ln.end if ln.end is not None else 'hết'}: "
+                           f"phụ đề hiện \"{lost}\" mà đoạn nghe không có — đổi start / end, hoặc tách câu trong work/subs.json")
+    return out
+
+
 def fill(text: str, book_dir: Path, refresh: bool = False) -> tuple[str, list[str]]:
     """Thêm `sub` vào mọi dòng `{track: …}` viết trên một dòng chưa có `sub`: lấy từ phụ đề đã soát (`work/subs.json`) nếu
     có track đó, không thì soạn nháp từ lời chép tự động. `refresh`: viết lại cả `sub` đã có của các track trong
@@ -224,4 +257,6 @@ def main(paths: list[str], write: bool = False, refresh: bool = False) -> int:
                 print("  đã ghi")
         elif not write:
             print(new if len(paths) == 1 else "")
+        for c in cut_lines(sc.load(path), sc.book_dir(path)) if not bad else []:
+            print("  ⚠ " + c)
     return 1 if bad else 0

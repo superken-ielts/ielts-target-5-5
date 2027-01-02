@@ -293,6 +293,9 @@ Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài
 **Đợt 69 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 14 · Choices** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
 50:50 — Reading · Exercising your brain (9:50); Listening · Barry Cox (15:18); Speaking · Plan a weekend break (10:27); Explore Writing · really, ways to learn languages, an email to an old friend (15:15). Phụ đề audio 3.50–3.57, 13 từ A2. File 08 mục 6.8.
 
+**Đợt 70 (02/01/2027):** soát lại cuốn English Unlimited A2 sau khi đủ 59 video: phụ đề khớp tiếng ở cả 812 đoạn nghe (tách câu,
+dựng lại 8 video), thêm bài Explore Speaking 4b còn sót ở Unit 13; lệnh `subs` cảnh báo đoạn nghe cắt giữa một câu. File 08 mục 6.10.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và
