@@ -142,9 +142,10 @@ def split_parts(spoken: str) -> list[str]:
 
 
 def as_said(part: str) -> str:
-    """Chữ đọc riêng (một chữ cái, một từ) thêm 。 cho bộ đọc đọc như một câu: は đứng một mình không có 。 bị đọc
-    "wa" như trợ từ."""
-    return part if part[-1:] in "。．！!？?…」" else part + "。"
+    """Một phần của câu đọc từng chữ (`step`), gửi riêng cho bộ đọc. Chữ cái đứng một mình thêm 。: は không có 。 bị đọc "wa"
+    như trợ từ. Từ dài hơn thì để nguyên: có 。 ở cuối, Kokoro kéo thêm một hơi nghe như có trợ từ (にほん。 → "nihon wa",
+    nghe lại bằng ASR ở đợt 75)."""
+    return part if len(kana_only(part)) != 1 or part[-1:] in "。．！!？?…」" else part + "。"
 
 
 def reading(text: str) -> str:
@@ -279,6 +280,35 @@ def spoken_romaji(text: str) -> str:
     return " ".join(kana_romaji(" ".join(kana_only(x) for x in parts if kana_only(x))).split())
 
 
+_SOUND = {"ɕ": "sh", "ʥ": "j", "ʨ": "ch", "ʦ": "ts", "ɸ": "f", "ç": "h", "ɡ": "g", "ɴ": "n", "ŋ": "n", "ɲ": "n", "ɾ": "r", "j": "y",
+          "β": "w", "ɯ": "u", "ɨ": "u", "ʣ": "z", "ʑ": "j"}
+
+
+def phoneme_romaji(ph: str) -> str:
+    """Romaji của chuỗi âm vị misaki — đúng cái Kokoro sẽ phát âm, không phải cách đọc ghi trong từ điển."""
+    out, double = "", False
+    for i, c in enumerate(ph):
+        nxt = ph[i + 1:i + 2]
+        if c == "ː":
+            out += out[-1:]
+        elif c == "ʔ":                                   # っ
+            double = True
+        elif c == "ʲ":
+            out += "" if nxt == "i" else "y"
+        elif c in _SOUND or c.isalpha():
+            r = _SOUND.get(c, c) + ("y" if c in "ɲç" and nxt and nxt in "aɯɨoe" else "")
+            if double and r not in "aiueo":
+                r, double = r[0] + r, False
+            out += r
+    return out
+
+
+def _skeleton(romaji: str) -> str:
+    """Phụ âm và nguyên âm đầu của mỗi chuỗi nguyên âm: đủ để bắt ハツカ đọc "hakka" mà không báo nhầm vì ranh giới từ, âm dài."""
+    s = re.sub(r"m(?=[bpm])", "n", re.sub(r"[^a-z]", "", romaji.lower()).replace("tch", "cch").replace("fuo", "fo"))
+    return re.sub(r"([aiueo])[aiueo]+", r"\1", s)
+
+
 def diff(expected: str, got: str) -> str:
     """Chỉ chỗ lệch đầu tiên giữa hai chuỗi kana."""
     i = next((k for k, (a, b) in enumerate(zip(expected, got)) if a != b), min(len(expected), len(got)))
@@ -309,4 +339,7 @@ def check_line(display: str, spoken: str, romaji: str = "") -> list[str]:
         a, b = norm_romaji(romaji), norm_romaji(spoken_romaji(spoken))
         if a != b:
             problems.append(f"romaji không khớp cách đọc: '{romaji}' — cách đọc là '{spoken_romaji(spoken)}'")
+    heard = "" if _solo(spoken) else phoneme_romaji(phonemes(spoken))
+    if heard and _skeleton(heard) != _skeleton(spoken_romaji(spoken)):   # từ điển đọc đúng mà âm vị sai (ハツカ → "hakka", đợt 75)
+        problems.append(f"bộ đọc phát âm '{heard}', không phải '{spoken_romaji(spoken)}' → viết cách khác trong `say`")
     return problems

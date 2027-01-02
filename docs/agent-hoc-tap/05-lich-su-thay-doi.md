@@ -5,6 +5,64 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 75 — 02/01/2027: GENKI bài 4 · The First Date — 6 video đủ mọi bài tập, hình trong sách ở thẻ tiếng Nhật
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 74 (đã lên `main`). Checklist P2-113; chi tiết ở
+[07-lo-trinh-n5-tieng-nhat.md](07-lo-trinh-n5-tieng-nhat.md) mục 4.1, 4.5, 4.7.
+
+### Yêu cầu
+
+Người học: "làm lại luôn rồi tiếp tục unit khác" — sau khi English Unlimited A2 đã theo một khuôn (đợt 71–74), làm tiếp unit còn thiếu
+video. Trong các sách chỉ còn GENKI bài 4–12 chưa có video đầy đủ; bài 4 mới có ba tập ngắn 1:55.
+
+### Đã làm
+
+| Video | Phiên | Dài | Chương |
+|---|---|---|---|
+| `U04-listening` | Hội thoại & từ vựng (tr. 102–106) | 11:15 | 19 |
+| `U04-speaking-1` | Part B: I, II (tr. 115–118) | 11:48 | 15 |
+| `U04-speaking-2` | Part B: III, IV (tr. 118–121) | 12:27 | 12 |
+| `U04-speaking-3` | Part B: V, VI (tr. 122–124) | 8:36 | 12 |
+| `U04-writing` | Part C: VII, ngày tháng, viết (tr. 124–127) | 7:51 | 14 |
+| `U04-reading` | Đọc – viết (tr. 308–311) | 6:27 | 13 |
+
+- **Đủ bài tập**: kế hoạch cũ của bài 4–12 là bốn video 5–10 phút, người học tự làm 練習 với audio. Bài 4 làm theo ý người học ở đợt 33
+  ("không đủ cover bài trong sách thì tăng thêm cho đủ"): mọi bài I-A … VII-C, cả bài theo cặp (Yuki và Takeshi làm mẫu rồi hỏi người
+  học). Part B chia ba video.
+- **Hình trong sách** ở cảnh `jp`: tranh khu phố, lịch tuần, bản đồ A / B, căn phòng, bảng giá, món ăn, tuần của Mary, chín tranh も, hai
+  lịch hẹn cầu lông, bảng ngày tháng, bảng chữ Hán có thứ tự nét; khung đỏ ở chỗ đang nói tới.
+- **Audio gốc**: 19 track của bài; câu luyện tập cắt theo câu hỏi, tiếng "bíp", đáp án. Chép lời bằng ASR tiếng Nhật để lấy mốc giây và
+  đối chiếu với trang sách.
+- **Nghe lại bằng ASR và so âm vị** từng câu của sáu video: bắt được ba lỗi mà `check` không thấy (ハツカ đọc "hakka", しちじかんはん đọc "wa n", từ
+  đọc riêng có 。 nghe như thêm trợ từ). `check` nay so cả âm vị sẽ gửi cho giọng đọc.
+- **Lời dịch từng câu**: câu nào của Emma cũng có tiếng Việt, câu tiếng Nhật có tiếng Anh và tiếng Việt (như Unit 0).
+- **Bộ sinh kịch bản** `books/Genki/work/scripts/gen_jp.py`: viết gọn một dòng một câu, romaji và cách đọc tự ghép, tự kiểm.
+- Bỏ `EP_04_01`, `EP_04_02`, `EP_04_03` (lệnh `prune`); ghi chú các phiên của bài 4 trong `book.yaml` nói video có gì.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/Genki/lessons/` `U04-listening`, `U04-speaking-1`, `-2`, `-3`, `U04-writing`, `U04-reading` (`.yaml`, `.mp4`), `lessons.json` | 6 video mới |
+| `books/Genki/lessons/EP_04_0*.yaml`, `.mp4` | Xóa |
+| `books/Genki/work/scripts/` | Mới: `gen_jp.py`, `asr_ja.py`, sáu bản nguồn `.txt`, `spans/` (mốc giây 20 track) |
+| `books/Genki/book.yaml`, `book.json` | Ghi chú các phiên của bài 4 |
+| `agents/lesson_video/script.py`, `slides.py`, `jpcard.py`, `cli.py` | Cảnh `jp` có `image`, thẻ có `box`, `clip`; gạch đầu dòng không đứng một mình; `check` báo thẻ tràn chữ |
+| `agents/lesson_video/ja.py` | So âm vị gửi cho Kokoro với cách đọc (`phoneme_romaji`); từ đọc riêng không thêm 。 |
+| `agents/tests/test_japanese_video.py`, `test_lesson_video.py`, `tests/web/book.e2e.mjs` | Test cho các phần trên |
+| `docs/agent-hoc-tap/` `07-lo-trinh-n5-tieng-nhat.md`, `04-checklist.md`, `README.md`; `CLAUDE.md`, `agents/README.md` | Đợt 75 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 217 passed, 0 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (6 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 74 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 3 — làm lại video theo khuôn mới; sửa khoảng lặng ở Unit 4–5, phụ đề lệch ở bốn video IELTS
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 73 (đã lên `main`). Checklist P2-112; chi tiết ở

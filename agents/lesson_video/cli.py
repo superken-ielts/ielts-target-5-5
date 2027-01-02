@@ -46,6 +46,10 @@ def _check(paths: list[str]) -> int:
             print(f"{p}: ⚠ {bare} đoạn nghe chưa có phụ đề `sub` — python -m lesson_video subs {p} --write")
         for msg in subs.cut_lines(lesson, sc.book_dir(Path(p))) if not problems else []:  # lời hiện mà không có tiếng (đợt 74)
             print(f"{p}: ⚠ {msg}")
+        if any(s.kind == "jp" for s in lesson.scenes):   # thẻ tiếng Nhật: câu cuối bị cắt khỏi thẻ (đợt 75)
+            from . import jpcard
+            for msg in jpcard.overflow(lesson):
+                print(f"{p}: ⚠ {msg}")
         for i, s in enumerate(lesson.scenes):  # khung lời dưới video cắt "…" câu quá dài (đợt 51): tách câu trước khi dựng
             odd = scene_missing_glyphs(s)   # ✓ ✗ ▶ … hiện thành ô vuông (đợt 53)
             if odd:

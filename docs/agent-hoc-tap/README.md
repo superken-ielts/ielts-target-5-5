@@ -308,6 +308,11 @@ trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.21–1.26, 3
 **Đợt 74 (02/01/2027):** làm lại 4 video Unit 3 của English Unlimited A2 theo khuôn mới (người học: "làm lại luôn rồi tiếp tục unit khác"): 42:44, đủ bài
 trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.31–1.42, 11 từ A2. File 08 mục 6.8.
 
+**Đợt 75 (02/01/2027):** GENKI bài 4 · The First Date có **6 video đủ mọi bài tập** (58:24), thay ba tập ngắn:
+- Listening (67 từ, ba hội thoại), Speaking 1–3 (ngữ pháp 1–8 và mọi bài 練習), Writing (ôn tập, ngày tháng, tả khu phố), Reading (14 chữ
+  Hán, bài đọc);
+- thẻ tiếng Nhật có tranh trong sách, khung đỏ ở chỗ đang nói tới; audio gốc của mọi bài luyện. Chi tiết ở file 07 mục 4.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và

@@ -337,7 +337,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - `lesson_video` đọc tiếng Nhật: cảnh `jp` ba tầng (furigana, romaji, tiếng Anh, tiếng Việt + Hán-Việt), giọng `jf_alpha` qua `misaki[ja]`, tốc độ theo người nói / từng câu; lệnh `check` so cách đọc với furigana và romaji.
   - *Đợt 15:* sửa video dài hơn tiếng khi chỉ có vài khung hình (`loudnorm` chạy ở bước riêng).
   - *Đợt 16:* 9 tập của bài 1–3 được thay bằng bốn video kỹ năng mỗi bài (P2-49); còn 6 tập của bài 4–5.
-- [ ] **P2-48** Video N5 bài 4–12 theo khung bốn kỹ năng ở mục 4.5 file 07: mỗi bài Speaking, Writing, Listening, Reading, mỗi video 5–10 phút; bài 4–5 thay ba tập ngắn hiện có.
+- [ ] **P2-48** Video N5 bài 5–12 theo mục 4.5 file 07: mỗi bài có video cho mọi bài tập của bốn phiên (Listening, Speaking 1–3, Writing, Reading), tranh trong sách, audio gốc; bài 5 thay ba tập ngắn hiện có. Bài 4 xong ở đợt 75 (P2-113).
   - *Đợt 16:* đổi kế hoạch cũ (tập 2–4 phút, `echo`, bỏ romaji) sang khung bốn kỹ năng đã làm cho bài 1–3 (P2-49).
 - [x] **P2-49** **GENKI bài 1–3: bốn video kỹ năng 5–10 phút mỗi bài** (12 video, 1:24:22), thay 9 tập 27–43 giây của bản thiết kế.
   - Speaking gắn vào Part B, Writing vào Part C, Listening vào Hội thoại & từ vựng (audio hội thoại gốc K0u-01…04), Reading vào Đọc – viết (bài tập 読み書き với track Y). Làm Speaking và Writing trước theo yêu cầu người học.
@@ -489,7 +489,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Không còn `wait` / `echo`: nhắc lại trong khoảng nghỉ sau mỗi chữ hoặc đọc cùng Yuki; câu đố nghỉ 3 giây (nghe – viết 2,5 giây) rồi tới đáp án, Emma nhắc "Pause the video if you need more time"; viết tay, tự giới thiệu, đếm 1–20 thì tự tạm dừng video.
   - Giữ nguyên tô sáng chữ đang đọc, lời dịch từng câu, nhịp chậm, audio gốc; mỗi video mở đầu bằng "học gì, để làm gì", mỗi phần mở bằng câu dẫn "Next: …".
   - Test: Unit 0 có 7 video 7–10 phút, không `wait` / `echo`; e2e: thẻ GENKI có 25 video, Unit 0 có 7 nút theo thứ tự (Hiragana × 4, Katakana, Greetings, Numbers), mỗi video 7–10 phút.
-- [ ] **P2-61** Video GENKI bài 1–5 theo kiểu Unit 0 (tầng 2–3 theo câu đang nói, tô sáng chỗ đang đọc, 7–10 phút, không đếm ngược) nếu người học cần; bài 6–12 làm theo kế hoạch ở file 07 mục 4.5.
+- [ ] **P2-61** Video GENKI bài 1–3 và 5 theo kiểu Unit 0 và bài 4 (đợt 75: đủ bài tập, lời dịch từng câu) (tầng 2–3 theo câu đang nói, tô sáng chỗ đang đọc, 7–10 phút, không đếm ngược) nếu người học cần; bài 6–12 làm theo kế hoạch ở file 07 mục 4.5.
 - [x] **P2-62** **Giao diện trải hết bề ngang trên màn hình rộng** (đợt 28), theo yêu cầu người học: trước đây nội dung chỉ nằm trong cột 700px ở giữa, bên phải bỏ trống.
   - Từ 900px trở lên (menu nằm dọc bên trái): header và nội dung trải hết bề ngang bên phải menu, lề hai bên 28px. Dưới 900px (điện thoại) giữ nguyên.
   - Video bài giảng rộng bằng khung nhưng không cao quá màn hình (`width: min(100%, (100vh − 190px) × 16/9)`), căn giữa.
@@ -786,6 +786,13 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Phụ đề audio 1.31–1.42, đoạn nghe có khoảng lặng dài tách theo câu, đề bài viết đứng trước bài mẫu, sửa khung hình và ký tự. Dựng lại thêm năm video Unit 4–5 của sách này còn khoảng lặng từ 3 giây (`U04-lesson-1`, `U04-lesson-2`, `U05-lesson-1`, `U05-lesson-2`, `U05-explore`) và bốn video IELTS có phụ đề lệch tiếng (P2-108). Từ đợt này cả 59 video của sách theo cùng một khuôn: có phụ đề audio, không có khoảng lặng từ 3 giây.
   - Test: bỏ `A2_NOT_REDONE`: mọi unit của A2 phải qua `check` không ⚠ và không có khoảng lặng từ 3 giây; `subs.cut_lines` kiểm mọi sách từ Unit 4; `check` báo đoạn nghe cắt giữa câu
   - Không làm được hoặc làm khác sách: lời bài nghe tr. 149 (Speaking 3b của bài 3.1), track 1.33, 1.36, 1.39 không có trong bộ CD.
+- [x] **P2-113** **GENKI bài 4 · The First Date: 6 video, đủ mọi bài tập** (đợt 75), theo yêu cầu người học: "làm lại luôn rồi tiếp tục unit khác". Chi tiết: [07-lo-trinh-n5-tieng-nhat.md](07-lo-trinh-n5-tieng-nhat.md) mục 4.1, 4.5, 4.7.
+  - `U04-listening` 11:15; `U04-speaking-1` 11:48; `U04-speaking-2` 12:27; `U04-speaking-3` 8:36; `U04-writing` 7:51; `U04-reading` 6:27; tổng 58:24. Thay ba tập ngắn `EP_04_01`–`EP_04_03` (1:55).
+  - Đủ bài luyện I-A … VII-C (tr. 115–126), ngữ pháp 1–8, 67 từ mới, ba hội thoại, 表現ノート, Useful Expressions, Culture Notes, bài 読み書き tr. 308–311; audio gốc K04-01 … K04-19, Y04 (trừ K04-08, bảng từ đọc ngược Anh → Nhật).
+  - Cảnh `jp` có hình trong sách (`image`, `box`, `clip` theo từng thẻ); `check` báo ⚠ thẻ có chữ cao hơn khung; bộ sinh kịch bản `books/Genki/work/scripts/gen_jp.py` (romaji, cách đọc, mốc giây câu luyện tập tự động).
+  - `check` so cả âm vị gửi cho giọng đọc (ハツカ đọc thành "hakka"); từ đọc riêng không thêm 。 (nghe như có trợ từ).
+  - Test: đủ bài tập, đủ track, lời dịch từng câu, không khoảng lặng từ 3 giây, kịch bản khớp bản nguồn; e2e: thẻ GENKI có 28 video, Unit 4 có sáu nút theo thứ tự.
+- [ ] **P2-114** Dựng lại 7 video Unit 0 của GENKI (không đổi kịch bản): từ đọc riêng trong bảng chữ có 。 ở cuối nên nghe như thêm trợ từ; công cụ đã sửa ở đợt 75.
 
 ### Cổng G2
 

@@ -6,6 +6,9 @@
     tầng 2, thẻ xanh: đúng câu đang nói — lời người nói tiếng Anh, hoặc nghĩa tiếng Anh của câu tiếng Nhật / file nghe
     tầng 3, thẻ xanh đậm viền cam: tiếng Việt của câu đó; câu không có thì hai tầng hiện `en`, `vi` của thẻ
 
+Cảnh có `image` (đợt 75): hình cắt từ trang sách ở nửa trái thẻ trắng, chữ Nhật ở nửa phải; tầng 2, 3 chỉ cao vừa chữ để hình
+to nhất có thể. Thẻ có `box` thì vùng đó trên hình có khung đỏ; thẻ có `clip` thì hiện riêng vùng đó của trang.
+
 Chữ trộn Latin – Nhật vẽ bằng hai phông (Liberation Sans có dấu tiếng Việt; Noto Sans CJK JP hoặc IPAGothic
 cho kana, chữ Hán), canh cùng đường chân chữ. Xuống dòng theo từ với chữ Latin, theo từng chữ với chữ Nhật,
 không để dấu câu Nhật đứng đầu dòng; nhóm furigana `{漢字|かんじ}` không bị tách.
@@ -32,6 +35,7 @@ TIER1 = (40, 103, W - 40, 383)
 TIER2 = (40, 403, W - 40, 537)
 TIER3 = (40, 557, W - 40, 690)
 X0, TEXT_W = 72, W - 40 - 72 - 30
+PIC_W = 560                      # cảnh có hình: bề ngang dành cho hình ở nửa trái thẻ trắng (chữ Nhật dời sang phải)
 JP_SIZES = range(60, 21, -1)     # chữ Nhật trên thẻ: thẻ ngắn (một hàng chữ cái) chữ to để nhìn rõ nét
 TIER_SIZES = range(26, 15, -1)   # chữ tầng 2, 3
 NO_START = set("、。，．・：；？！ー）」』】〉》〕］｝)]}?!.,:;…‥～〜ぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ")
@@ -177,7 +181,9 @@ def _break(us: list[Unit], limit: float) -> list[list[Unit]]:
             nxt: list[Unit] = []
             # câu có dấu cách (mẫu câu, câu tách cụm): ngắt ở vạch ngăn | / ・ rồi mới tới —, không thì ở dấu
             # cách cuối, thay vì cắt giữa một từ; đoạn văn Nhật liền chữ thì ngắt ở bất kỳ chữ nào
-            spaces = [k for k, x in enumerate(cur) if x.space and k and not LABEL.match(cur[k - 1].base)]
+            # (gạch đầu dòng "— " của câu trả lời đi liền chữ sau nó, đợt 75: ngắt sau nó thì còn một dòng trống)
+            spaces = [k for k, x in enumerate(cur) if x.space and k and not LABEL.match(cur[k - 1].base)
+                      and not (k == 1 and cur[0].base == "—")]
             seps = ([k for k in spaces if cur[k - 1].base in STRONG]
                     or [k for k in spaces if cur[k - 1].base in SEPARATORS])
             k = (seps or spaces or [None])[-1]
@@ -325,20 +331,22 @@ def _tier_height(d, text: str) -> int:
     return max(96, min(TIER2[3] - TIER2[1], 40 + (b.height if b else 0) + 12))
 
 
-def tiers(d, it: dict, en: Optional[list[str]] = None, vi: Optional[list[str]] = None):
+def tiers(d, it: dict, en: Optional[list[str]] = None, vi: Optional[list[str]] = None, pic: bool = False):
     """Ba tầng theo bản thiết kế; đoạn văn Nhật dài (chữ nhỏ hơn 30px) thì tầng 2, 3 co vừa chữ dài nhất sẽ hiện ở
-    tầng đó (`en`, `vi`: mọi chữ của tầng trong lúc thẻ hiện; mặc định chữ của thẻ) để tầng 1 cao hơn.
+    tầng đó (`en`, `vi`: mọi chữ của tầng trong lúc thẻ hiện; mặc định chữ của thẻ) để tầng 1 cao hơn. Thẻ có hình sách
+    (`pic`) thì luôn co như vậy, chữ Nhật chỉ rộng nửa phải của thẻ.
     Trả về (tầng 1, tầng 2, tầng 3, khối chữ Nhật, khối romaji)."""
     rom, jp = str(it.get("romaji") or ""), str(it["jp"])
+    tw = TEXT_W - PIC_W if pic else TEXT_W
 
     def blocks(t1):
         top, bottom = t1[1] + 62, t1[3] - 16
-        rb = fit(d, rom, range(22, 15, -1), TEXT_W, 90, 3, seps=ja.romaji_seps(rom)) if rom else None
+        rb = fit(d, rom, range(22, 15, -1), tw, 90, 4 if pic else 3, seps=ja.romaji_seps(rom)) if rom else None
         room = bottom - top - (rb.height + 12 if rb else 0)
-        return fit(d, jp, JP_SIZES, TEXT_W, room), rb
+        return fit(d, jp, JP_SIZES, tw, room), rb
 
     jb, rb = blocks(TIER1)
-    if jb.size >= 30 or len(jb.lines) < 2:
+    if not pic and (jb.size >= 30 or len(jb.lines) < 2):
         return TIER1, TIER2, TIER3, jb, rb
     h3 = max(_tier_height(d, t) for t in (vi or [str(it.get("vi") or "")]))
     h2 = max(_tier_height(d, t) for t in (en or [str(it.get("en") or "")]))
@@ -346,7 +354,23 @@ def tiers(d, it: dict, en: Optional[list[str]] = None, vi: Optional[list[str]] =
     t2 = (TIER2[0], t3[1] - 20 - h2, TIER2[2], t3[1] - 20)
     t1 = (TIER1[0], TIER1[1], TIER1[2], t2[1] - 20)
     jb2, rb2 = blocks(t1)
-    return (t1, t2, t3, jb2, rb2) if jb2.size > jb.size else (TIER1, TIER2, TIER3, jb, rb)
+    return (t1, t2, t3, jb2, rb2) if pic or jb2.size > jb.size else (TIER1, TIER2, TIER3, jb, rb)
+
+
+def overflow(lesson) -> list[str]:
+    """Thẻ có chữ Nhật (kèm romaji) cao hơn chỗ trống của tầng 1 dù đã thu nhỏ hết cỡ (đợt 75: thẻ năm câu hỏi có furigana bị
+    cắt câu cuối): chia thành hai thẻ hoặc bỏ romaji của thẻ đó. Lệnh `check` in ra dưới dạng cảnh báo."""
+    d = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    out = []
+    for i, sc in enumerate(lesson.scenes):
+        if sc.kind != "jp":
+            continue
+        for k, it in enumerate(sc.items):
+            t1, _, _, jb, rb = tiers(d, it, *card_captions(lesson, sc, k), pic=bool(sc.image))
+            over = jb.height + (rb.height + 12 if rb else 0) - (t1[3] - 16 - (t1[1] + 62))
+            if over > 0:
+                out.append(f"cảnh {i}, thẻ {k}: chữ cao hơn thẻ {over:.0f} px — chia thẻ hoặc bỏ romaji: {ja.plain(str(it['jp']))[:40]}…")
+    return out
 
 
 def render(slides, fr, progress: float) -> Image.Image:
@@ -381,43 +405,47 @@ def render(slides, fr, progress: float) -> Image.Image:
     key = (fr.scene, fr.focus or 0)
     if key not in cache:
         cache[key] = card_captions(lesson, sc, fr.focus or 0)
-    t1, t2, t3, jb, rb = tiers(d, it, *cache[key])
+    pic = fr.scene in slides.images
+    t1, t2, t3, jb, rb = tiers(d, it, *cache[key], pic=pic)
     x0, y0, x1, y1 = t1
     d.rounded_rectangle(t1, 16, fill=P["card"], outline=P["teal"], width=3)
+    dx = PIC_W if pic else 0
+    if pic:
+        slides._picture(img, d, sc, fr, (x0 + 16, y0 + 16, X0 + PIC_W - 24, y1 - 16))
     sp = lesson.speakers.get(fr.speaker or "")
     fb = font("bold", 16)
     if fr.countdown is not None:  # lượt của người học: nhãn cam + vòng đếm ngược ở góc phải
         chip = "YOUR TURN · LƯỢT CỦA BẠN"
         bw = d.textlength(chip, font=fb) + 28
-        d.rounded_rectangle((63, y0 + 17, 63 + bw, y0 + 48), 8, fill=P["amber"])
-        d.text((63 + 14, y0 + 33), chip, font=fb, fill=P["bg"], anchor="lm")
+        d.rounded_rectangle((63 + dx, y0 + 17, 63 + dx + bw, y0 + 48), 8, fill=P["amber"])
+        d.text((63 + dx + 14, y0 + 33), chip, font=fb, fill=P["bg"], anchor="lm")
         d.ellipse((x1 - 78, y0 + 12, x1 - 24, y0 + 66), fill=P["amber"])
         d.text((x1 - 51, y0 + 39), str(fr.countdown), font=font("bold", 28), fill=P["bg"], anchor="mm")
     elif fr.audio:  # đang phát file nghe của sách: nút ▶ + mã track (nhãn in trong sách) + ghi chú
         chip = "BOOK AUDIO · " + fr.audio
         bw = d.textlength(chip, font=fb) + 58
-        d.rounded_rectangle((63, y0 + 17, 63 + bw, y0 + 48), 8, fill=P["teal"])
-        d.polygon([(79, y0 + 24), (79, y0 + 41), (94, y0 + 32.5)], fill="#FFFFFF")
-        d.text((63 + 44, y0 + 33), chip, font=fb, fill="#FFFFFF", anchor="lm")
+        d.rounded_rectangle((63 + dx, y0 + 17, 63 + dx + bw, y0 + 48), 8, fill=P["teal"])
+        d.polygon([(79 + dx, y0 + 24), (79 + dx, y0 + 41), (94 + dx, y0 + 32.5)], fill="#FFFFFF")
+        d.text((63 + dx + 44, y0 + 33), chip, font=fb, fill="#FFFFFF", anchor="lm")
         if fr.note:
             note = fr.note
-            while len(note) > 1 and width(d, note, 18) > x1 - 30 - (63 + bw + 16):
+            while len(note) > 1 and width(d, note, 18) > x1 - 30 - (63 + dx + bw + 16):
                 note = note[:-2] + "…"
-            draw_mixed(d, 63 + bw + 16, y0 + 40, note, 18, P["ruby"])
+            draw_mixed(d, 63 + dx + bw + 16, y0 + 40, note, 18, P["ruby"])
     elif sp:
         chip = ("JP · " if sp.lang == "ja" else "EN · ") + sp.name.upper() + (" — " + sp.role.upper() if sp.role else "")
         bw = d.textlength(chip, font=fb) + 28
-        d.rounded_rectangle((63, y0 + 17, 63 + bw, y0 + 48), 8, fill=sp.color)
-        d.text((63 + 14, y0 + 33), chip, font=fb, fill="#FFFFFF", anchor="lm")
+        d.rounded_rectangle((63 + dx, y0 + 17, 63 + dx + bw, y0 + 48), 8, fill=sp.color)
+        d.text((63 + dx + 14, y0 + 33), chip, font=fb, fill="#FFFFFF", anchor="lm")
     top, bottom = y0 + 62, y1 - 16
     gap = 12 if rb else 0
     room = bottom - top - (rb.height + gap if rb else 0)
     y = top + max(0, (room - jb.height) / 2)
-    y = paint(d, jb, X0, y, P["ink"], P["ruby"], fr.hl, fr.done)
+    y = paint(d, jb, X0 + dx, y, P["ink"], P["ruby"], fr.hl, fr.done)
     if rb:  # romaji tô sáng cùng chữ khi chia được đúng bằng số chữ trên thẻ
         rom = str(it.get("romaji") or "")
         same = len(ja.romaji_tokens(rom)) == len(ja.card_tokens(str(it["jp"])))
-        paint(d, rb, X0, max(y + gap, bottom - rb.height), P["romaji"], P["romaji"],
+        paint(d, rb, X0 + dx, max(y + gap, bottom - rb.height), P["romaji"], P["romaji"],
               fr.hl if same else (), fr.done if same else ())
 
     # tầng 2, 3: đúng câu đang nói (tiếng Anh / nghĩa tiếng Anh, tiếng Việt)
