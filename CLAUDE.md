@@ -70,7 +70,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - Từ Unit 4 (đợt 31), video sách IELTS Target 5.0 và Giai đoạn 0 có hình trong sách ở mọi video, như Oxford Word Skills
   Basic: cảnh `figure` / `image` kèm `box` (khung đỏ), trang nhiều chữ cắt thành dải — file 06 mục 8, file 09 mục 5.3a.
   Thẻ đề, quảng cáo in nghiêng: `image.rotate` (độ, theo chiều kim đồng hồ; `clip`, `box` tính trên trang đã xoay; đợt 56).
-- Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 6–8 đợt 61–63; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp
+- Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 6–9 đợt 61–64; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp
   án hiện tất cả một lần sau khi làm / đọc / nghe xong (dòng `reveal` đầu tiên mở mọi đáp án, đứng sau `track` để làm hay
   kiểm tra; sau đó chỉ nghe lại từng câu để nhắc, `track` có `focus`), rồi đọc lại đáp án — không để đáp án chỉ lướt qua
   vài giây; không dán nhãn đáp án lên hình lúc đang đọc; cuối mỗi video là cảnh `words` — từ A2 của bài theo bảng từ

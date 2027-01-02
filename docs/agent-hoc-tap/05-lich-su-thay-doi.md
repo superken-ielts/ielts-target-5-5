@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 64 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 9 · Getting around — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 63 (đã lên `main`). Checklist P2-101 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 9 (sách in tr. 74–80).
+
+### Đã làm
+
+- **`U09-lesson-1`** (16:06): năm câu trả lời của Vijay về đi lại, tám phương tiện (2.47), bạn đi bằng gì; Vijay và Meera ở Lucknow (2.48: hai lượt, đúng / sai, nghe lại năm đoạn); câu hỏi khi cần thông tin chia bốn nhóm, ba hội thoại (2.49), trọng âm câu và /ə/; hỏi đường ở thành phố lạ.
+- **`U09-lesson-2`** (11:28): bài "One-wheeled wonder" đọc trọn (khung đỏ theo câu): vì sao Joe Marshall đi xe một bánh, ai nghĩ gì; so sánh hơn và so sánh nhất (bảng, 2.50, bảy tính từ, năm hội thoại đổi tính từ); bài của Jaynie, tám giới từ chỉ hướng với tranh A–H, tả một quãng đường bạn thích.
+- **`U09-target`** (8:45): vé xe của Vijay, Vijay mua vé (2.51: chọn từ đúng, nối sáu câu hỏi với câu trả lời, nhắc theo), năm câu hỏi mới; hai hội thoại mua vé tàu và vé xe ở Việt Nam, rồi người học mua vé.
+- **`U09-explore`** (17:34): Keyword get (nhận, mua; đến, đi bằng); giao thông ở Amsterdam và Dubai (2.52: thành phố nào, nói gì về sáu thứ, nối câu), nơi bạn sống; Vijay và Sara hẹn gặp (2.53–2.54), cụm để kiểm tra, tự sửa, sửa người khác, tóm tắt; từ được nhấn (2.55), tập sửa và kiểm tra thông tin.
+- **Phụ đề audio**: soát 2.47–2.55 (160 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 32 từ của unit ở cảnh `words`
+  của bốn video (10, 12, 3, 7), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: lời ghi tr. 154–155 (trọng âm và /ə/ của hội thoại 1, hai từ nhấn mạnh trong 2.55 suy ra từ audio); thẻ đóng vai tr. 127, 129 (thay bằng hội thoại mới giữa Mai và Tom); Grammar reference tr. 138; bài nghe 2a tr. 74 in nhầm số audio 2.49, đúng là 2.48.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U09-lesson-1`, `U09-lesson-2`, `U09-target`, `U09-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 9, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U09` trong `A2_ANSWERS_AFTER`; thẻ A2 39 video, Unit 9 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 64 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 194 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 63 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 8 · What's she like? — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 62 (đã lên `main`). Checklist P2-100 (và P2-53); chi tiết ở
