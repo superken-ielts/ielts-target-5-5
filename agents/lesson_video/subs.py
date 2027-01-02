@@ -191,6 +191,8 @@ def still_loud(audio: Path, t: float, below: float = 25.0) -> bool:
 def cut_lines(lesson, book_dir: Path) -> list[str]:
     """Các đoạn nghe của kịch bản có phụ đề thừa chữ (`unheard`) hoặc hết giữa một từ (`clipped_word`), mỗi đoạn một dòng nhắc."""
     reviewed = load_reviewed(book_dir)
+    if not any(ln.sub and ln.track in reviewed for scene in lesson.scenes for ln in scene.lines):
+        return []   # không có đoạn nghe nào có phụ đề đã soát: khỏi đọc book.json (`check` gọi cho mọi kịch bản, đợt 74)
     files = json.loads((Path(book_dir) / "book.json").read_text(encoding="utf-8"))["files"]
     out: list[str] = []
     for i, scene in enumerate(lesson.scenes):

@@ -163,8 +163,9 @@ chép vào `books/` rồi làm như A2:
   - đợt 62–69: Unit 7–14 (32 video, 6 giờ 33 phút), xong cả sách: 59 video;
   - đợt 71: làm lại Intro (3 video) theo khuôn mới, người học: "làm lại luôn rồi tiếp tục unit khác";
   - đợt 72: làm lại Unit 1 · People in your life (4 video);
-  - đợt 73: làm lại Unit 2 · Away from home (4 video), cả sách nay 11 giờ 31 phút;
-  - Unit 3 (đợt 34) đã theo khuôn mới nhưng chưa có phụ đề audio, còn khoảng lặng dài: sửa ở đợt 74.
+  - đợt 73: làm lại Unit 2 · Away from home (4 video);
+  - đợt 74: dựng lại Unit 3 (4 video) và năm video Unit 4–5 còn khoảng lặng dài; cả sách nay 11 giờ 28 phút, mọi video có phụ đề
+    audio, không có khoảng lặng từ 3 giây.
 - **A1 Starter** (P2-52): repo chưa có sách (đã gỡ ngày 26/10).
 - Đề Achievement test và đề mẫu A2 Key: nếu người học đặt file vào thư mục sách, khai thêm vào `files` và `refs` của
   bốn mục test.
@@ -489,6 +490,10 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Email in nghiêng (tr. 24): `image.rotate` −1,7 và 1,3 độ rồi đo `clip`, `box` trên trang đã xoay — khung đỏ theo câu mới thẳng dòng.
   - Bài "thêm in vào câu" (Keyword 2a): câu của sách hiện ở cảnh `figure` để làm; cảnh `blanks` có sẵn chỗ trống thì lộ vị trí, nên chỉ dùng để hiện đáp án.
   - Thiếu track nghe kiểm tra (1.27): cắt đúng năm cặp hỏi – đáp từ 1.26, kiểm tra bằng các đoạn đó trước khi hiện đáp án.
+- Đợt 74 (Unit 3):
+  - File nghe đọc danh sách (từ, cụm từ, câu đánh số) thường nghỉ 3–5 giây giữa các mục: viết mỗi mục một dòng `track`, `pause` 0,3–0,4, đừng phát liền cả file.
+  - Câu mẫu đứng trước chỗ người học viết thì thành bài chép: đề ở cảnh `bullets` (có `pause`), câu mẫu ở cảnh `letter` ngay sau.
+  - Khung đỏ lấy theo mắt dễ lệch một hàng: đo lại bằng OCR trang (bảng Pronouns, bảng Moira – Sam).
 
 ### 6.8 Độ phủ video
 
@@ -543,43 +548,37 @@ Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.21–1.
 - `U02-explore` (12 cảnh có hình, 4 từ A2): in với nơi chốn, thời gian, ngôn ngữ (bảy câu, sáu cụm từ, tám câu thiếu in, câu của người học); câu đố tìm trang trong sách; năm từ loại trong đoạn văn của Fiona, chữ viết tắt trong từ điển; ba email của Ju-Yung và Erkan đọc theo câu, lời chào và lời kết, ba câu hỏi cho chủ nhà, chữ viết hoa; email của Tom và thư trả lời của chủ nhà.
 - Không làm được hoặc làm khác sách: lời ghi tr. 149 (bài Listening 4c đọc theo lời chép từ audio), track 1.27 (bài 3b nghe lại đúng năm đoạn đó của 1.26), các trang 131–160 mà câu đố tr. 23 hỏi tới, Grammar reference tr. 133–134.
 
-#### U03 · Your time — 4/5 phần có video, 4 video, 43:22 (đợt 22; đợt 34: đủ mọi bài, đáp án hiện sau, bảng từ A2)
+#### U03 · Your time — 4/5 phần có video, 4 video, 42:44 (đợt 74: làm lại, bản cũ 43:22)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 26–27 | `U03-lesson-1` — Reading · Happiness is …: free time, pronouns, don't / doesn't | 10:57 | 23 |
-| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 28–29 | `U03-lesson-2` — Listening · Do you like New Year? always / often, do / does questions | 11:42 | 19 |
-| Target activity · nhiệm vụ nói | sách tr. 30 | `U03-target` — Speaking · Invite someone out | 5:47 | 11 |
-| Explore Speaking · từ khoá và giao tiếp | sách tr. 31–32 | `U03-explore` — Explore Speaking · go, conversation topics, phone messages | 14:57 | 23 |
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 26–27 | `U03-lesson-1` — Reading · Happiness is …: free time, pronouns, don't / doesn't | 10:55 | 23 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 28–29 | `U03-lesson-2` — Listening · Do you like New Year? always / often, do / does questions | 11:15 | 19 |
+| Target activity · nhiệm vụ nói | sách tr. 30 | `U03-target` — Speaking · Invite someone out | 5:48 | 11 |
+| Explore Speaking · từ khoá và giao tiếp | sách tr. 31–32 | `U03-explore` — Explore Speaking · go, conversation topics, phone messages | 14:47 | 23 |
 | Look again · ôn tập và tự đánh giá | sách tr. 33 | không làm video riêng (mục 6.1) | — | — |
 
-Đợt 34 làm lại cả bốn video (mục 6.7, 6.9). Bản đợt 22 dài 27:44 và chưa có hình trong sách:
-- `U03-lesson-1` (6 cảnh có hình, 4 từ A2): tranh A–D và trang web "Happiness is …" (đọc tám bài đăng rồi mới nối tranh);
-  bảng Pronouns (bài 3, nay là bài tập); khung cụm từ bài 4 (1.31); bảng don't / doesn't (1.32); bảng Moira – Sam (1.33 không
-  có file, Tom và Mai kể lại). Thêm Reading 2, Vocabulary 5a–b, Writing 6b, Grammar 2b.
-- `U03-lesson-2` (4 cảnh, 2 từ): ảnh Min và Paul (1.34); thang tần suất (bài 4 điền 1–3 như sách); bảng trọng âm (5a xếp chín
-  từ trước khi nghe 1.35; bản cũ hiện sẵn mẫu trọng âm); bảng câu hỏi do / does (câu hỏi lấy từ 1.34 thay 1.36); sắp xếp câu
-  hỏi (1.37).
-- `U03-target` (1 cảnh, 3 từ): hai ảnh Rocio – Blake, Léon – Roberto. Phát cả hai hội thoại 1.38 rồi mới hiện đáp án; bài 3b
-  nghe lại sáu câu liền nhau rồi mới hiện đáp án (bản cũ mở từng câu).
-- `U03-explore` (7 cảnh, 2 từ): tám tranh chủ đề A–H (Across cultures 1, mới); Ruth (1.39 không có file, Emma kể lại) và Amina
-  (1.40); ảnh Rocio gọi Paul, tờ ghi chú của Paul (1.41); lời thoại tr. 32 hai dải (2b, mới); câu tô màu 3a (1.42 nghe kiểm
-  tra, rồi nhắc theo từng câu); ba hội thoại 4a–c (mới); thẻ vai B tr. 123 (5a hội thoại 2, mới). Thêm Keyword 1b–c, 2b–c.
-- Không làm được: Speaking 3b của bài 3.1 (lời bài nghe tr. 149, bản quét thiếu trang).
+Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.31–1.42 phát đủ, có phụ đề từng câu:
+- `U03-lesson-1` (6 cảnh có hình, 4 từ A2): tranh A–D và trang web "Happiness is …" (đọc tám bài đăng rồi mới nối tranh), ba điều bạn thích, bảng Pronouns; mười hai cụm từ (1.31: điền, nghe kiểm tra, nhắc lại), năm cụm nữa, đố nhau; sáu câu "Happiness is …" (đề trước, câu của Mai sau); don't / doesn't (1.32), năm câu của người học rồi câu của Tom; bảng Moira – Sam (1.33 không có file, Tom và Mai kể lại), việc bạn làm và không làm.
+- `U03-lesson-2` (4 cảnh có hình, 2 từ A2): ảnh Min và Paul (1.34: họ có thích năm mới không, sáu chỗ chọn từ), 's và s'; thang tần suất; bảng trọng âm (1.35), Tết của Mai; câu hỏi do / does lấy từ 1.34 (thay 1.36), sắp xếp tám câu hỏi (1.37), một ngày bạn thích.
+- `U03-target` (1 cảnh có hình, 3 từ A2): ảnh Rocio – Blake, Léon – Roberto (1.38: mời đi đâu, có đi được không), sáu câu hỏi – mời – trả lời, thích và không thích, ba thứ muốn mời, hội thoại mẫu của Mai và Tom, người học trả lời lời mời.
+- `U03-explore` (6 cảnh có hình, 2 từ A2): từ go (sáu câu, bốn cách dùng, hỏi và trả lời), tám tranh chủ đề A–H, Ruth (1.39 không có file, Emma kể lại) và Amina (1.40), ở Việt Nam thì sao; Rocio gọi tìm Blake (1.41), lời thoại tr. 32, sáu câu điện thoại (1.42), ba hội thoại và hai thẻ vai (tr. 32, 123).
+- Không làm được hoặc làm khác sách: lời bài nghe tr. 149 (Speaking 3b của bài 3.1), track 1.33, 1.36, 1.39 không có trong bộ CD.
 
-#### U04 · Changes — 4/5 phần có video, 4 video, 42:50 (đợt 31: hình trong sách; đợt 34: đủ mọi bài, đáp án hiện sau, bảng từ A2)
+#### U04 · Changes — 4/5 phần có video, 4 video, 41:46 (đợt 31: hình trong sách; đợt 34: đủ mọi bài, đáp án hiện sau, bảng từ A2)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 34–35 | `U04-lesson-1` — Reading · Technology firsts: past simple verbs, last / in / ago | 13:18 | 20 |
-| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 36–37 | `U04-lesson-2` — Listening · Sang-mi's business trip: things for a trip, did / didn't | 13:56 | 16 |
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 34–35 | `U04-lesson-1` — Reading · Technology firsts: past simple verbs, last / in / ago | 12:44 | 20 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 36–37 | `U04-lesson-2` — Listening · Sang-mi's business trip: things for a trip, did / didn't | 13:26 | 16 |
 | Target activity · nhiệm vụ nói | sách tr. 38 | `U04-target` — Speaking · Talk about an important event | 6:32 | 12 |
 | Explore Writing · từ khoá và viết | sách tr. 39–40 | `U04-explore` — Explore Writing · have, an email giving news | 9:04 | 17 |
 | Look again · ôn tập và tự đánh giá | sách tr. 41 | không làm video riêng (mục 6.1) | — | — |
 
 Hình trong sách của Unit 4, khung đỏ theo chỗ đang giảng. Đợt 34 bỏ mọi nhãn đáp án hiện lúc đang đọc (mục 6.7) và thêm các
 bài còn thiếu; bản đợt 31 dài 32:45. Đợt 48 dựng lại `U04-lesson-1`, `U04-lesson-2`, `U04-target` có phụ đề khi phát audio
-(1.45–1.50, 1.52, 1.53; mục 6.10), thời lượng như cũ:
+(1.45–1.50, 1.52, 1.53; mục 6.10), thời lượng như cũ. Đợt 74 dựng lại `U04-lesson-1`, `U04-lesson-2`: các file nghe đọc từng mục
+(1.45, 1.47, 1.52) tách thành từng đoạn, không còn khoảng lặng 3–5 giây:
 - `U04-lesson-1` (8 cảnh có hình, 9 từ A2): ảnh điện thoại, laptop, máy nghe nhạc (Reading 1); đoán đúng / sai (2a) trước khi
   đọc bài báo ba dải (khung đỏ theo câu), đọc xong mới hiện đáp án; ba tờ ghi chú bài 3 làm trên hình rồi hiện tất cả đáp án;
   Reading 4 (mới); bảng singular / plural; Grammar 1 (1.45 nghe kiểm tra, rồi nhắc theo từng động từ, bài 1b mới); hai đoạn
@@ -594,18 +593,19 @@ bài còn thiếu; bản đợt 31 dài 32:45. Đợt 48 dựng lại `U04-lesso
   hai email của Judy và Mari (mỗi email hai dải, không nhãn start / news / finish), rồi mới hiện đáp án; 2c, 3c thành câu
   hỏi; bài 4a dấu câu làm trên hình trang sách rồi mới hiện câu đúng (bản cũ hiện sẵn).
 
-#### U05 · Your space — 4/5 phần có video, 4 video, 45:39 (đợt 32–33: đáp án sau khi đọc, bảng từ A2, đủ mọi bài)
+#### U05 · Your space — 4/5 phần có video, 4 video, 44:13 (đợt 32–33: đáp án sau khi đọc, bảng từ A2, đủ mọi bài)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 42–43 | `U05-lesson-1` — Reading · I live here but I work 800 km away: places, describing places, in / on | 9:35 | 18 |
-| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 44–45 | `U05-lesson-2` — Listening · House-sitting: things in the home, there is / there are | 16:33 | 22 |
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 42–43 | `U05-lesson-1` — Reading · I live here but I work 800 km away: places, describing places, in / on | 9:09 | 18 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 44–45 | `U05-lesson-2` — Listening · House-sitting: things in the home, there is / there are | 15:45 | 22 |
 | Target activity · nhiệm vụ nói | sách tr. 46 | `U05-target` — Speaking · Rent a room: adverts, questions about a room | 7:33 | 10 |
-| Explore Speaking · từ khoá và giao tiếp | sách tr. 47–48 | `U05-explore` — Explore Speaking · on, personal space, showing interest | 11:59 | 22 |
+| Explore Speaking · từ khoá và giao tiếp | sách tr. 47–48 | `U05-explore` — Explore Speaking · on, personal space, showing interest | 11:46 | 22 |
 | Look again · ôn tập và tự đánh giá | sách tr. 49 | không làm video riêng (mục 6.1) | — | — |
 
 Hình trong sách và bảng từ của Unit 5 (mục 6.9); đợt 33 thêm mọi bài còn thiếu (mục 6.1). Đợt 48 dựng lại cả bốn video có
-phụ đề khi phát audio (2.1–2.10; mục 6.10), thời lượng như cũ:
+phụ đề khi phát audio (2.1–2.10; mục 6.10), thời lượng như cũ. Đợt 74 dựng lại `U05-lesson-1`, `U05-lesson-2`, `U05-explore`:
+tách các đoạn nghe có khoảng lặng 3–5 giây (2.1–2.3, 2.5, 2.6, 2.10):
 - `U05-lesson-1` (13 cảnh có hình, 28 từ A2 ở hai cảnh `words`): khung Places; tranh nơi chốn A–D (2.1, đáp án sau khi
   nghe); bài báo "I live here but I work 800 km away" (tiêu đề và sáu khối theo cột, khung đỏ theo câu); câu hỏi bài 4;
   tính từ trái nghĩa (2.2); bảng giới từ, in / on. Đợt 33: Reading 5, Writing 3 (sáu câu của Mai).
@@ -790,8 +790,8 @@ Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án t
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
 `test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (Intro, U01–U14:
-audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
-ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
+audio của bốn bài, số từ A2). Test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
+ffmpeg (đợt 61, mọi unit từ đợt 74); mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
 **Đáp án hiện một lần, sau khi đọc / nghe xong.** Cảnh bài tập (`blanks`, `match`, `pairs`, `mcq`) không mở đáp án theo
 từng câu trong lúc phát bài nghe hay đọc bài. Dòng `reveal` đầu tiên của cảnh mở mọi đáp án. Mọi bài nghe để làm hay để
@@ -848,9 +848,9 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
    mốc từng từ của lời chép và báo ⚠ "phụ đề hiện … mà đoạn nghe không có": kéo dài `end`, hoặc tách câu đó thành hai mốc trong
    `work/subs.json` rồi `--write --refresh`. Test của A2 chặn mọi unit đã làm theo khuôn mới (`subs.cut_lines`).
 6. Đoạn nghe hết giữa từ cuối (đợt 72: cuối 1.17, 1.18, 1.19): mốc `end` đặt theo lời chép sớm hơn tiếng thật vài phần mười
-   giây. Lệnh `subs` báo ⚠ khi mất đúng từ cuối câu, hoặc khi `end` rơi vào giữa từ cuối mà ngay sau đó file nghe còn to
+   giây. Lệnh `subs` (và `check`, đợt 74) báo ⚠ khi mất đúng từ cuối câu, hoặc khi `end` rơi vào giữa từ cuối mà ngay sau đó file nghe còn to
    (`clipped_word`, `still_loud`): lùi `end` ra sau 0,1–0,2 giây. Track cuối file không có câu sau thì để dư ra chỗ lặng.
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro. Đợt 72: 1.7–1.19 (153 câu), Unit 1. Đợt 73: 1.21–1.26 (95 câu), Unit 2.
+Từ đợt 74 mọi video của sách có phụ đề audio. Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro. Đợt 72: 1.7–1.19 (153 câu), Unit 1. Đợt 73: 1.21–1.26 (95 câu), Unit 2. Đợt 74: 1.31–1.42 (156 câu), Unit 3.

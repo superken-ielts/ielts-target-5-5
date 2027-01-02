@@ -5,6 +5,57 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 74 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 3 — làm lại video theo khuôn mới; sửa khoảng lặng ở Unit 4–5, phụ đề lệch ở bốn video IELTS
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 73 (đã lên `main`). Checklist P2-112; chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.8.
+
+### Yêu cầu
+
+Người học: "làm lại luôn rồi tiếp tục unit khác" — dựng lại Intro và Unit 1–3 của English Unlimited A2 Elementary cho giống các unit sau, xong phần nào đẩy
+`main` phần đó. Đợt này: Unit 3 (sách in tr. 26–32, 123).
+
+### Đã làm
+
+- **`U03-lesson-1`** (10:57 → 10:55): tranh A–D và trang web "Happiness is …" (đọc tám bài đăng rồi mới nối tranh), ba điều bạn thích, bảng Pronouns; mười hai cụm từ (1.31: điền, nghe kiểm tra, nhắc lại), năm cụm nữa, đố nhau; sáu câu "Happiness is …" (đề trước, câu của Mai sau); don't / doesn't (1.32), năm câu của người học rồi câu của Tom; bảng Moira – Sam (1.33 không có file, Tom và Mai kể lại), việc bạn làm và không làm.
+- **`U03-lesson-2`** (11:42 → 11:15): ảnh Min và Paul (1.34: họ có thích năm mới không, sáu chỗ chọn từ), 's và s'; thang tần suất; bảng trọng âm (1.35), Tết của Mai; câu hỏi do / does lấy từ 1.34 (thay 1.36), sắp xếp tám câu hỏi (1.37), một ngày bạn thích.
+- **`U03-target`** (5:47 → 5:48): ảnh Rocio – Blake, Léon – Roberto (1.38: mời đi đâu, có đi được không), sáu câu hỏi – mời – trả lời, thích và không thích, ba thứ muốn mời, hội thoại mẫu của Mai và Tom, người học trả lời lời mời.
+- **`U03-explore`** (14:57 → 14:47): từ go (sáu câu, bốn cách dùng, hỏi và trả lời), tám tranh chủ đề A–H, Ruth (1.39 không có file, Emma kể lại) và Amina (1.40), ở Việt Nam thì sao; Rocio gọi tìm Blake (1.41), lời thoại tr. 32, sáu câu điện thoại (1.42), ba hội thoại và hai thẻ vai (tr. 32, 123).
+- **Khác bản cũ**: bản đợt 34 đã đủ bài, có hình và đáp án hiện sau, nhưng không có phụ đề audio; năm file nghe có khoảng lặng 3–5 giây phát liền; câu mẫu hiện trước khi người học viết (Writing 6a, Grammar 2b); khung đỏ bảng đại từ lệch hàng, bảng Moira – Sam bị cắt dòng cuối; dấu ✓ ✗ hiện thành ô vuông.
+- **Phụ đề audio**: soát 1.31–1.42 (156 câu) vào `work/subs.json`; **từ A2**: 11 từ ở cảnh `words` (4, 2, 3, 2), cũng là thẻ từ của tab Sách.
+- **Khoảng lặng trong file nghe**: 1.31, 1.32, 1.35, 1.37, 1.42, 1.45, 1.47, 1.52, 2.1–2.3, 2.5, 2.6, 2.10 đọc từng mục cách nhau 3–5 giây: tách thành nhiều dòng `track` phát liền (nghỉ 0,4 giây). Ngoài Unit 3 còn năm video Unit 4–5
+  dựng lại: `U04-lesson-1` 13:18 → 12:44, `U04-lesson-2` 13:56 → 13:26, `U05-lesson-1` 9:35 → 9:09, `U05-lesson-2` 16:33 → 15:45,
+  `U05-explore` 11:59 → 11:46.
+- **Đáp án bị lộ**: `U03-explore` bài 5a hiện thẻ vai (tên, số điện thoại, lời nhắn) ngay lúc người học phải nghe và tự ghi: bỏ hình
+  thẻ vai, câu dẫn của hội thoại 2 không nói tên người được gọi.
+- **IELTS (P2-108)**: `U04-listening-1`, `U12-listening-2`, `U12-listening-3`, `U12-listening-4` có một đoạn nghe cắt giữa câu phụ đề; đổi mốc đầu hoặc cuối đoạn, dựng lại.
+- Lệnh `check` nay cũng báo ⚠ đoạn nghe cắt giữa câu hoặc hết giữa từ cuối (`subs.cut_lines`), cho mọi sách.
+- Không làm được hoặc làm khác sách: lời bài nghe tr. 149 (Speaking 3b của bài 3.1), track 1.33, 1.36, 1.39 không có trong bộ CD.
+- Mỗi video dựng xong được đo khoảng lặng, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U03-lesson-1`, `U03-lesson-2`, `U03-target`, `U03-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video dựng lại, thẻ từ |
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U04-lesson-1`, `U04-lesson-2`, `U05-lesson-1`, `U05-lesson-2`, `U05-explore` | Tách đoạn nghe có khoảng lặng dài, dựng lại |
+| `books/ielts_target_5_0/lessons/` `U04-listening-1`, `U12-listening-2`, `U12-listening-3`, `U12-listening-4`, `lessons.json` | Mốc đoạn nghe khớp câu phụ đề, dựng lại |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề 1.31–1.42; 2.1 tách sáu câu |
+| `agents/lesson_video/cli.py`, `agents/README.md` | `check` in cảnh báo của `subs.cut_lines` |
+| `agents/tests/test_lesson_video.py` | bỏ `A2_NOT_REDONE`: mọi unit của A2 phải qua `check` không ⚠ và không có khoảng lặng từ 3 giây; `subs.cut_lines` kiểm mọi sách từ Unit 4; `check` báo đoạn nghe cắt giữa câu |
+| `docs/agent-hoc-tap/` `06-video-bai-giang.md`, `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 74 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 208 passed, 0 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check`, `subs` (13 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 73 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 2 — làm lại video theo khuôn mới
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 72 (đã lên `main`). Checklist P2-111; chi tiết ở
