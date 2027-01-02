@@ -1,13 +1,16 @@
-# Intro · About you — video 3/3: hỏi thông tin cá nhân, my / your / his / her, can (Coursebook tr. 9), phiên U00-intro-2.
+# Intro · About you — video 3/3: hỏi thông tin cá nhân, my / your / his / her, can (Coursebook tr. 9, phiếu tr. 122), phiên U00-intro-2. Làm lại ở đợt 71.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U00-personal-info.yaml
-# Nguồn: bài 6–8 và "Can you …?" trang 9; đáp án 6a, 7, 1a theo Teacher's Book tr. 22. Audio gốc 1.6 (can / can't) phát
-# từng câu. Giọng Mỹ đọc can't là /kænt/, sách (Anh) là /kɑːnt/ — để audio gốc làm mẫu và nói rõ cả hai đều đúng.
-# Bảng tính từ sở hữu và lỗi hay gặp của người Việt (can to, cans) là phần thêm vì bản PDF không có Grammar reference.
+# Nguồn: trang 9 và 122 (câu hỏi, câu trả lời, bảng tính từ sở hữu, tám câu Can you …? chép nguyên văn); đáp án theo Teacher's Book tr. 22 (6a: 1e 2d 3a 4g 5f 6c
+# 7b; Can you …? 1a: can't, can't, can, can). Bài 7: suy ra từ từ cho sẵn trong ngoặc (Teacher's Book không in đáp án).
+# Audio gốc: 1.6 (bốn câu can / can't, phát từng câu). Giọng Mỹ của video đọc can't là /kænt/, audio của sách (Anh) là /kɑːnt/: Emma nói rõ cả hai đều đúng.
+# Hình trong sách: bảng tính từ sở hữu, phiếu đăng ký tr. 122 (khung đỏ theo dòng), bảng tự đánh giá tr. 9.
+# Grammar reference tr. 131 không có trong bản quét. Tom trong bài 6 là nhân viên trường Allendale; Tom của video họ Trần, quê Đà Lạt (hồ sơ: file 06 mục 9.4),
+# số điện thoại và email tự đặt.
 id: U00-personal-info
 activity: U00-intro-2
 title: "Intro · About you"
-subtitle: "Grammar · Personal information, my / your, can"
-title_vi: "Hỏi thông tin cá nhân, tính từ sở hữu my / your / his / her, can / can't (trang 9, audio 1.6)"
+subtitle: "Grammar · Personal information, my / your, can: questions about you"
+title_vi: "Hỏi và trả lời thông tin cá nhân; my, your, his, her …; can / can't (trang 9 và 122, audio 1.6)"
 tag: "EU A2 · INTRO"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -18,16 +21,14 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Hello again! This is the last video of the Intro unit, page 9."
-        say: "Hello again! This is the last video of the Intro unit, page nine."
-        vi: "Chào bạn! Đây là video cuối của phần Intro, trang 9."
-      - emma: "We ask for personal information. We learn my, your, his and her. And we learn can, to say what you can do."
-        vi: "Hôm nay: hỏi thông tin cá nhân; học my, your, his, her; và can — nói điều bạn làm được."
+      - {emma: "Hello again! This is the last video of the Intro. Today we ask and answer questions about you.", vi: "Chào bạn! Video cuối của phần Intro: hỏi và trả lời về bạn."}
+      - {mai: "My name, my address, my languages …", vi: "Tên, địa chỉ, ngôn ngữ của mình …"}
+      - {tom: "And what I can do!", vi: "Và những việc mình làm được!"}
 
   - kind: pairs
-    chapter: "Bài 6: câu hỏi và câu trả lời"
-    heading: "Exercise 6a · Match Tom's questions with Agata's answers"
-    heading_vi: "Nối câu hỏi của Tom với câu trả lời của Agata"
+    chapter: "Bài 6a: nối câu hỏi"
+    heading: "Vocabulary 6a · Match Tom's questions with Agata's answers"
+    heading_vi: "Câu 1 sách làm mẫu (1e). Tạm dừng video và nối; đáp án hiện cùng lúc"
     items:
       - {n: 1, q: "What's your name?", answer: e}
       - {n: 2, q: "How do you spell that?", answer: d}
@@ -45,225 +46,282 @@ scenes:
       - {k: f, text: "Yes, it's ak97@kmail.com."}
       - {k: g, text: "My home number? It's 0161 228 3434."}
     lines:
-      - emma: "Remember Agata's phone call? Here are Tom's questions, and Agata's answers. Match them."
-        vi: "Nhớ cuộc gọi của Agata chứ? Đây là câu hỏi của Tom và câu trả lời của Agata. Hãy nối chúng."
-      - emma: "Pause the video and try. Then check with us."
-        vi: "Tạm dừng video và tự làm, rồi kiểm tra cùng chúng tôi."
-      - {tom: "What's your name?", focus: 0}
-      - {mai: "It's Agata Karolak. That's e.", say: "It's Agata Karolak. That's ee.", reveal: 1}
-      - {tom: "How do you spell that?", focus: 1}
-      - {mai: "It's K, A, R, O, L, A, K. That's d.", say: "It's kay, eigh, ar, oh, el, eigh, kay. That's dee.", reveal: 2}
-      - {tom: "What's your address?", focus: 2}
-      - {mai: "152 Bentley Road, Manchester. That's a.", say: "A hundred and fifty-two Bentley Road, Manchester. That's eigh.", reveal: 3}
-      - {tom: "What's your phone number?", focus: 3}
-      - {mai: "My home number? It's 0161 228 3434. That's g.", say: "My home number? It's oh one six one, double two eight, three four three four. That's gee.", reveal: 4}
-      - {tom: "Do you have an email address?", focus: 4}
-      - {mai: "Yes, it's ak97 at kmail dot com. That's f.", say: "Yes, it's eigh kay ninety-seven at kay-mail dot com. That's ef.", reveal: 5}
-      - {tom: "Where are you from?", focus: 5}
-      - {mai: "Poland. That's c.", say: "Poland. That's see.", reveal: 6}
-      - {tom: "What languages do you speak?", focus: 6}
-      - {mai: "English, Polish and a bit of German. That's b.", say: "English, Polish and a bit of German. That's bee.", reveal: 7}
-      - emma: "Now cover the questions, look at the answers, and say the questions. That's exercise 6b."
-        say: "Now cover the questions, look at the answers, and say the questions. That's exercise six bee."
-        vi: "Bài 6b: che câu hỏi, nhìn câu trả lời và tự nói lại câu hỏi."
+      - {emma: "Do you remember Agata? Exercise 6a. Match the questions with Agata's answers. Pause the video and try.", say: "Do you remember Agata? Exercise six eigh. Match the questions with Agata's answers. Pause the video and try.", vi: "Bạn nhớ Agata không? Nối câu hỏi với câu trả lời. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6", "7"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "What's your name? It's Agata Karolak.", focus: 0, vi: "Tên bạn là gì?"}
+      - {mai: "How do you spell that? It's K-A-R-O-L-A-K.", say: "How do you spell that? It's kay, eigh, ar, oh, el, eigh, kay.", focus: 1, vi: "How = như thế nào; spell = đánh vần"}
+      - {tom: "What's your address? 152 Bentley Road, Manchester.", say: "What's your address? A hundred and fifty-two Bentley Road, Manchester.", focus: 2, vi: "Địa chỉ của bạn?"}
+      - {mai: "What's your phone number? It's 0161 228 3434.", say: "What's your phone number? It's oh one six one, double two eight, three four three four.", focus: 3, vi: "Số điện thoại của bạn?"}
+      - {tom: "Do you have an email address? Yes, it's ak97@kmail.com.", say: "Do you have an email address? Yes, it's eigh kay ninety-seven, at kmail dot com.", focus: 4, vi: "Bạn có email không?"}
+      - {mai: "Where are you from? Poland.", focus: 5, vi: "Bạn đến từ đâu?"}
+      - {tom: "What languages do you speak? English, Polish and a bit of German.", focus: 6, vi: "Bạn nói những ngôn ngữ nào?"}
 
-  - kind: vocab
-    chapter: "my, your, his, her"
-    heading: "Possessive adjectives · my, your, his, her …"
-    heading_vi: "Tính từ sở hữu — đứng trước danh từ, chỉ 'của ai'"
+  - kind: blanks
+    chapter: "Bài 6b: nói câu hỏi"
+    heading: "Vocabulary 6b · Look at the answers. Say the questions"
+    heading_vi: "Tạm dừng video và nói câu hỏi; đáp án hiện cùng lúc"
     items:
-      - {w: "I → my", vi: "tôi → của tôi", ex: "I'm Mai. My surname is Nguyen."}
-      - {w: "you → your", vi: "bạn → của bạn", ex: "You're Tom. What's your surname?"}
-      - {w: "he → his", vi: "anh ấy → của anh ấy", ex: "He's English, but his father is from the USA."}
-      - {w: "she → her", vi: "cô ấy → của cô ấy", ex: "She's Agata. Her surname is Karolak."}
-      - {w: "it → its", vi: "nó → của nó", ex: "It's a big college. Its address is 25 Gore Street."}
-      - {w: "we → our", vi: "chúng tôi → của chúng tôi", ex: "We're students. Our teacher is Emma."}
-      - {w: "they → their", vi: "họ → của họ", ex: "They're from Japan. Their home town is Kyoto."}
+      - {n: 1, q: "___  – It's Agata Karolak.", answer: "What's your name?"}
+      - {n: 2, q: "___  – It's K-A-R-O-L-A-K.", answer: "How do you spell that?"}
+      - {n: 3, q: "___  – 152 Bentley Road, Manchester.", answer: "What's your address?"}
+      - {n: 4, q: "___  – My home number? It's 0161 228 3434.", answer: "What's your phone number?"}
+      - {n: 5, q: "___  – Yes, it's ak97@kmail.com.", answer: "Do you have an email address?"}
+      - {n: 6, q: "___  – Poland.", answer: "Where are you from?"}
+      - {n: 7, q: "___  – English, Polish and a bit of German.", answer: "What languages do you speak?"}
     lines:
-      - emma: "Look at the table on page 9. On the left, I, you, he, she. On the right, my, your, his, her."
-        say: "Look at the table on page nine. On the left, I, you, he, she. On the right, my, your, his, her."
-        vi: "Xem bảng trang 9: bên trái là chủ ngữ (I, you, he, she…), bên phải là tính từ sở hữu (my, your, his, her…)."
-      - emma: "We use my, your, his and her before a noun, like my name, or her address."
-        vi: "My, your, his, her đứng trước danh từ: my name (tên của tôi), her address (địa chỉ của cô ấy)."
-      - {emma: "I, my.", focus: 0, say: "I. my."}
-      - {mai: "I'm Mai. My surname is Nguyen.", say: "I'm My. My surname is Win."}
-      - {emma: "You, your.", focus: 1, say: "you. your."}
-      - {mai: "You're Tom. What's your surname?"}
-      - {emma: "He, his.", focus: 2, say: "he. his."}
-      - {tom: "He's English, but his father is from the USA.", say: "He's English, but his father is from the you ess eigh."}
-      - {emma: "She, her.", focus: 3, say: "she. her."}
-      - {tom: "She's Agata. Her surname is Karolak."}
-      - {emma: "It, its. We, our. They, their.", focus: 4, say: "it. its. we. our. they. their."}
-      - {tom: "We're students. Our teacher is Emma.", focus: 5}
-      - {mai: "They're from Japan. Their home town is Kyoto.", say: "They're from Japan. Their home town is Kee-oh-toh.", focus: 6}
-      - emma: "Be careful with his and her. His is for a man. Her is for a woman. In Vietnamese, the words are different."
-        vi: "Cẩn thận: his dùng cho nam (của anh ấy), her dùng cho nữ (của cô ấy) — đừng lẫn hai từ này."
+      - {emma: "Exercise 6b. Now look only at the answers. What are the questions? Pause the video and say them.", say: "Exercise six bee. Now look only at the answers. What are the questions? Pause the video and say them.", vi: "Chỉ nhìn câu trả lời. Câu hỏi là gì? Tạm dừng video và nói.", pause: 1.5}
+      - {emma: "Here are all the questions. Listen and repeat.", reveal: ["1", "2", "3", "4", "5", "6", "7"], vi: "Đây là các câu hỏi. Nghe và nhắc lại."}
+      - {tom: "What's your name?", focus: 0, pause: 1}
+      - {mai: "How do you spell that?", focus: 1, pause: 1}
+      - {tom: "What's your address?", focus: 2, pause: 1}
+      - {mai: "What's your phone number?", focus: 3, pause: 1}
+      - {tom: "Do you have an email address?", focus: 4, pause: 1}
+      - {mai: "Where are you from?", focus: 5, pause: 1}
+      - {tom: "What languages do you speak?", focus: 6, pause: 1}
+
+  - kind: figure
+    chapter: "Bài 7: my, your, his …"
+    heading: "Vocabulary 7 · Look at the possessive adjectives in the table"
+    heading_vi: "Bảng tr. 9 — I → my: \"của tôi\"; tính từ sở hữu đứng trước danh từ"
+    image: {pdf: course-book, page: 10, clip: [22, 150, 132, 272]}
+    items:
+      - {box: [26, 183.5, 128, 207.5]}
+      - {box: [26, 207.5, 128, 231.5]}
+      - {box: [26, 231.5, 128, 244]}
+      - {box: [26, 244, 128, 269]}
+    lines:
+      - {tom: "I, my. You, your. I'm Tom, and this is my phone. Is this your phone?", focus: 0, vi: "my = của tôi; your = của bạn"}
+      - {mai: "He, his. She, her. Tom is a student. His home town is Da Lat.", say: "He, his. She, her. Tom is a student. His home town is Dah Lot.", focus: 1, vi: "his = của anh ấy; her = của cô ấy"}
+      - {tom: "It, its.", focus: 2, vi: "its = của nó"}
+      - {mai: "We, our. They, their. We're in Unit 1. Our teacher is Emma.", say: "We, our. They, their. We're in the Intro. Our teacher is Emma.", focus: 3, vi: "our = của chúng ta; their = của họ"}
+      - {emma: "The noun comes next: my name, your address, her phone number.", vi: "Danh từ đứng ngay sau: my name, your address, her phone number."}
 
   - kind: blanks
     chapter: "Bài 7: điền từ"
-    heading: "Exercise 7 · Complete the sentences with the words in brackets"
-    heading_vi: "Điền chủ ngữ hoặc tính từ sở hữu"
+    heading: "Vocabulary 7 · Complete the sentences with the words in brackets"
+    heading_vi: "Mẫu trong sách: How do you spell your surname? Tạm dừng video và điền; đáp án hiện cùng lúc"
     items:
-      - {n: 1, q: "How do you spell ___ surname?", answer: "your", hint: "you, your"}
-      - {n: 2, q: "What's ___ email address? Sorry, they aren't on the internet.", answer: "their", hint: "they, their"}
-      - {n: 3, q: "Where's ___ from? He's English but his father's from the USA.", answer: "he", hint: "he, his"}
-      - {n: 4, q: "What's her name? Karen. ___'s Jon's sister.", answer: "She", hint: "she, her"}
+      - {n: 2a, q: "“What's ___ email address?”", answer: "their", hint: "they / their"}
+      - {n: 2b, q: "“Sorry, ___ aren't on the internet.”", answer: "they", hint: "they / their"}
+      - {n: 3a, q: "“Where's ___ from?”", answer: "he", hint: "he / his"}
+      - {n: 3b, q: "“He's English but ___ father's from the USA.”", answer: "his", hint: "he / his"}
+      - {n: 4a, q: "“What's ___ name?”", answer: "her", hint: "she / her"}
+      - {n: 4b, q: "“Karen. ___'s Jon's sister.”", answer: "She", hint: "she / her"}
     lines:
-      - emma: "Exercise 7. Complete the sentences. Use the words in brackets."
-        say: "Exercise seven. Complete the sentences. Yooz the words in brackets."
-        vi: "Bài 7: điền vào chỗ trống bằng từ trong ngoặc."
-      - {emma: "Number one is the example: How do you spell your surname?", focus: 0, reveal: 1}
-      - {emma: "Number two.", focus: 1}
-      - {tom: "What's their email address? Sorry, they aren't on the internet.", reveal: 2, vi: "Email của họ là gì? — Xin lỗi, họ không dùng internet."}
-      - {emma: "Number three.", focus: 2}
-      - {tom: "Where's he from? He's English but his father's from the USA.", say: "Where's he from? He's English but his father's from the you ess eigh.", reveal: 3, vi: "Anh ấy đến từ đâu? — Anh ấy là người Anh nhưng bố anh ấy đến từ Mỹ."}
-      - {emma: "Number four.", focus: 3}
-      - {tom: "What's her name? Karen. She's Jon's sister.", reveal: 4, vi: "Cô ấy tên gì? — Karen. Cô ấy là em gái của Jon."}
-      - emma: "Good. Notice Jon's sister: apostrophe s means the sister of Jon."
-        vi: "Để ý Jon's sister: 's nghĩa là 'của Jon' — em gái của Jon."
+      - {emma: "Exercise 7. Complete the sentences. The words are in the boxes. Pause the video and try.", say: "Exercise seven. Complete the sentences. The words are in the boxes. Pause the video and try.", vi: "Điền từ cho sẵn vào câu. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["2a", "2b", "3a", "3b", "4a", "4b"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "What's their email address?", focus: 0, vi: "their + danh từ"}
+      - {mai: "Sorry, they aren't on the internet.", focus: 1, vi: "they + động từ"}
+      - {tom: "Where's he from?", focus: 2}
+      - {mai: "He's English, but his father's from the USA.", say: "He's English, but his father's from the you ess eigh.", focus: 3, vi: "the USA = nước Mỹ"}
+      - {tom: "What's her name?", focus: 4}
+      - {mai: "Karen. She's Jon's sister.", focus: 5, vi: "sister = chị, em gái"}
+
+  - kind: figure
+    chapter: "Bài 8a: phiếu của bạn học"
+    heading: "Speaking 8a · Look at the form on page 122. Ask questions and complete the form for your partner"
+    heading_vi: "Phiếu tr. 122 — tạm dừng video, kẻ một phiếu như vậy vào vở"
+    image: {pdf: course-book-2, page: 57, clip: [38, 300, 424, 408]}
+    items:
+      - {box: [42, 335.5, 417, 352]}
+      - {box: [42, 354.5, 417, 371]}
+      - {box: [42, 373.5, 417, 390]}
+      - {box: [42, 392.5, 417, 408]}
+    lines:
+      - {emma: "Speaking, exercise 8a. This is an empty form. Write it in your notebook. Then ask questions and complete it.", say: "Speaking, exercise eight eigh. This is an empty form. Write it in your notebook. Then ask questions and complete it.", vi: "Đây là phiếu trống. Kẻ vào vở, rồi hỏi và điền. empty = trống"}
+      - {tom: "First name: what's your first name?", focus: 0, vi: "first name = tên"}
+      - {mai: "Surname: what's your surname?", focus: 1, vi: "surname = họ"}
+      - {tom: "Address: what's your address?", focus: 2}
+      - {mai: "Postcode: what's your postcode?", focus: 3, vi: "postcode = mã bưu chính"}
+
+  - kind: figure
+    heading: "Speaking 8a · The form: telephone, email, nationality and languages"
+    heading_vi: "Phiếu tr. 122 (tiếp) — nationality = quốc tịch"
+    image: {pdf: course-book-2, page: 57, clip: [38, 410, 424, 506]}
+    items:
+      - {box: [42, 412, 417, 447]}
+      - {box: [42, 449.5, 417, 466]}
+      - {box: [42, 468.5, 417, 485]}
+      - {box: [42, 487.5, 417, 503.5]}
+    lines:
+      - {tom: "Telephone: what's your phone number?", focus: 0}
+      - {mai: "Email: do you have an email address?", focus: 1}
+      - {tom: "Nationality: where are you from?", focus: 2}
+      - {mai: "Languages: what languages do you speak?", focus: 3}
 
   - kind: qa
-    chapter: "Bài 8: điền phiếu cho bạn"
-    heading: "Exercise 8a · Ask questions and complete the form for your partner"
-    heading_vi: "Phiếu đăng ký trang 122 — Tom hỏi, Mai trả lời"
+    chapter: "Bài 8a: Mai hỏi Tom"
+    heading: "Speaking 8a · Mai asks Tom. Listen and complete the form for Tom"
+    heading_vi: "Nghe và ghi vào phiếu: tên, họ, địa chỉ, điện thoại, email, quốc tịch, ngôn ngữ"
     items:
-      - {q: "What's your first name?", a: "It's Mai.", ask: tom, by: mai}
-      - {q: "What's your surname?", a: "It's Nguyen. N - G - U - Y - E - N.", ask: tom, by: mai}
-      - {q: "What's your address?", a: "It's 12 Le Loi Street, Hue.", ask: tom, by: mai}
-      - {q: "What's your mobile number?", a: "It's 0905 123 456.", ask: tom, by: mai}
-      - {q: "What's your nationality?", a: "I'm Vietnamese.", ask: tom, by: mai}
-      - {q: "What languages do you speak?", a: "Vietnamese, English and a little French.", ask: tom, by: mai}
+      - {q: "What's your first name?", a: "It's Tom.", ask: mai, by: tom}
+      - {q: "And what's your surname? How do you spell that?", a: "It's Tran. T-R-A-N.", ask: mai, by: tom}
+      - {q: "What's your address?", a: "84 Station Road, Ho Chi Minh City.", ask: mai, by: tom}
+      - {q: "What's your phone number?", a: "It's 0283 555 0164.", ask: mai, by: tom}
+      - {q: "Do you have an email address?", a: "Yes, it's tom18@kmail.com.", ask: mai, by: tom}
+      - {q: "Where are you from, and what languages do you speak?", a: "I'm from Vietnam. I speak Vietnamese and English.", ask: mai, by: tom}
     lines:
-      - emma: "Exercise 8. Look at the form on page 122. Ask your partner questions, and fill in the form for them. Listen to Tom and Mai."
-        say: "Exercise eight. Look at the form on page a hundred and twenty-two. Ask your partner questions, and fill in the form for them. Listen to Tom and Mai."
-        vi: "Bài 8: phiếu ở trang 122. Hỏi bạn cùng học rồi điền phiếu cho bạn ấy. Nghe Tom và Mai."
-      - {tom: "What's your first name?", focus: 0}
-      - {mai: "It's Mai.", say: "It's My.", reveal: 0}
-      - {tom: "What's your surname?", focus: 1}
-      - {mai: "It's Nguyen. N, G, U, Y, E, N.", say: "It's Win. en. gee. you. why. ee. en.", reveal: 1}
-      - {tom: "What's your address?", focus: 2}
-      - {mai: "It's 12 Le Loi Street, Hue.", say: "It's twelve Lay Loy Street, Whey.", reveal: 2}
-      - {tom: "What's your mobile number?", focus: 3}
-      - {mai: "It's 0905 123 456.", say: "It's oh nine oh five, one two three, four five six.", reveal: 3}
-      - {tom: "What's your nationality?", focus: 4}
-      - {mai: "I'm Vietnamese.", reveal: 4}
-      - {tom: "What languages do you speak?", focus: 5}
-      - {mai: "Vietnamese, English and a little French.", reveal: 5}
-      - emma: "Nationality is the word for your country: Vietnamese, Japanese, Mexican. Now ask a friend the same questions."
-        vi: "Nationality = quốc tịch: Vietnamese (người Việt), Japanese, Mexican… Giờ hỏi một người bạn các câu này."
+      - {mai: "What's your first name?", focus: 0, vi: "first name = tên", pause: 1.5}
+      - {tom: "It's Tom.", reveal: 0}
+      - {mai: "And what's your surname? How do you spell that?", focus: 1, vi: "Họ của bạn? Đánh vần thế nào?", pause: 1.5}
+      - {tom: "It's Tran. T-R-A-N.", say: "It's Chan. Tea, ar, eigh, en.", reveal: 1}
+      - {mai: "What's your address?", focus: 2, vi: "Địa chỉ của bạn?", pause: 1.5}
+      - {tom: "84 Station Road, Ho Chi Minh City.", say: "Eighty-four Station Road, Ho Chee Min City.", reveal: 2}
+      - {mai: "What's your phone number?", focus: 3, vi: "Số điện thoại của bạn?", pause: 1.5}
+      - {tom: "It's 0283 555 0164.", say: "It's oh two eight three, triple five, oh one six four.", reveal: 3}
+      - {mai: "Do you have an email address?", focus: 4, vi: "Bạn có email không?", pause: 1.5}
+      - {tom: "Yes, it's tom18@kmail.com.", say: "Yes, it's Tom eighteen, at kmail dot com.", reveal: 4}
+      - {mai: "Where are you from, and what languages do you speak?", focus: 5, vi: "Bạn đến từ đâu, nói ngôn ngữ nào?", pause: 1.5}
+      - {tom: "I'm from Vietnam. I speak Vietnamese and English.", reveal: 5}
 
   - kind: blanks
-    chapter: "can / can't — nghe 1.6"
-    heading: "Can you …? · Exercise 1 · can or can't?"
-    heading_vi: "Nhớ lại cuộc gọi của Agata — chọn can hay can't, rồi nghe 1.6 để kiểm tra"
+    chapter: "Bài 8b: kiểm tra phiếu"
+    heading: "Speaking 8b · Check together. Are the forms correct?"
+    heading_vi: "Phiếu của Tom — tạm dừng video, so với phiếu bạn ghi; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "First name: ___", answer: "Tom"}
+      - {n: 2, q: "Surname: ___", answer: "Tran"}
+      - {n: 3, q: "Address: ___", answer: "84 Station Road, Ho Chi Minh City"}
+      - {n: 4, q: "Telephone: ___", answer: "0283 555 0164"}
+      - {n: 5, q: "Email: ___", answer: "tom18@kmail.com"}
+      - {n: 6, q: "Nationality: ___", answer: "Vietnamese"}
+      - {n: 7, q: "Language(s): ___", answer: "Vietnamese and English"}
+    lines:
+      - {emma: "Exercise 8b. Check your form for Tom. Is everything correct? Pause the video and look.", say: "Exercise eight bee. Check your form for Tom. Is everything correct? Pause the video and look.", vi: "Kiểm tra phiếu bạn ghi cho Tom. Tạm dừng video và xem lại.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6", "7"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "His surname is Tran: T-R-A-N.", say: "His surname is Chan: tea, ar, eigh, en.", focus: 1, vi: "his surname = họ của bạn ấy"}
+      - {mai: "And his email address is tom18@kmail.com.", say: "And his email address is Tom eighteen, at kmail dot com.", focus: 4}
+      - {tom: "Yes, that's all correct. Thanks, Mai!", say: "Yes, that's all correct. Thanks, My!", vi: "correct = đúng"}
+
+  - kind: blanks
+    chapter: "Can you …? Bài 1 — 1.6"
+    heading: "Grammar 1a · What can you remember about Agata and Tom? Circle the correct word"
+    heading_vi: "Câu 1 sách làm mẫu (can't). Tạm dừng video và chọn, rồi nghe để kiểm tra; đáp án hiện sau khi nghe xong"
     items:
       - {n: 1, q: "Tom ___ spell Agata's surname.", answer: "can't", hint: "can / can't"}
       - {n: 2, q: "Agata ___ remember her mobile number.", answer: "can't", hint: "can / can't"}
       - {n: 3, q: "She ___ remember her email address.", answer: "can", hint: "can / can't"}
       - {n: 4, q: "She ___ speak three languages.", answer: "can", hint: "can / can't"}
     lines:
-      - emma: "Now, can. What can you remember about Agata and Tom? Choose can or can't."
-        vi: "Giờ đến can. Bạn nhớ gì về Agata và Tom? Chọn can (được) hay can't (không được)."
-      - emma: "Can means you are able to do something. Can't means you are not able."
-        vi: "can = có thể, làm được; can't (= cannot) = không thể, không làm được."
-      - {track: "1.6", start: 2.4, end: 7.3, note: "1.6 · sentence 1", focus: 0}
-      - {emma: "Tom can't spell Agata's surname. It's difficult for him.", reveal: 1}
-      - {track: "1.6", start: 9.2, end: 13.75, note: "1.6 · sentence 2", focus: 1}
-      - {emma: "Agata can't remember her mobile number.", reveal: 2}
-      - {track: "1.6", start: 15.6, end: 20.45, note: "1.6 · sentence 3", focus: 2}
-      - {emma: "But she can remember her email address.", reveal: 3}
-      - {track: "1.6", start: 22.9, end: 26.8, note: "1.6 · sentence 4", focus: 3}
-      - {emma: "And she can speak three languages.", reveal: 4}
-      - emma: "Listen to the recording again. Can is short and weak. Can't is long and strong."
-        vi: "Nghe lại: can đọc ngắn, nhẹ (/kən/); can't đọc dài, mạnh."
-      - {track: "1.6", start: 2.4, end: 13.75, note: "1.6 · can't"}
-      - emma: "In British English, like the recording, can't has a long a sound. In American English, like me, it's can't. Both are fine."
-        say: "In British English, like the recording, can't has a long ah sound. In American English, like me, it's can't. Both are fine."
-        vi: "Giọng Anh (audio sách) đọc can't là 'can-t' với âm 'a' dài; giọng Mỹ (Emma) đọc khác một chút. Cả hai đều đúng."
-
-  - kind: compare
-    chapter: "Cách dùng can"
-    heading: "Grammar · can for ability"
-    heading_vi: "can + động từ nguyên mẫu (không có to, không thêm s)"
-    items:
-      - {title: "Sentences", title_vi: "Câu khẳng định, phủ định", lines: ["I can speak French.", "She can swim.", "He can't drive."]}
-      - {title: "Questions", title_vi: "Câu hỏi", lines: ["Can you speak English?", "Can she cook?"]}
-      - {title: "Short answers", title_vi: "Trả lời ngắn", lines: ["Yes, I can.", "No, I can't."]}
-    lines:
-      - emma: "Here's the grammar. Can, then a verb: I can speak French. She can swim. He can't drive."
-        focus: 0
-        vi: "Ngữ pháp: can + động từ: I can speak French. She can swim. He can't drive."
-      - emma: "For a question, put can first: Can you speak English?"
-        focus: 1
-        vi: "Câu hỏi: đưa can lên đầu câu: Can you speak English?"
-      - emma: "And the short answers: Yes, I can. No, I can't."
-        focus: 2
-        vi: "Trả lời ngắn: Yes, I can. / No, I can't."
-
-  - kind: errors
-    chapter: "Lỗi hay gặp"
-    heading: "Common mistakes with can"
-    heading_vi: "Lỗi người Việt hay mắc với can"
-    items:
-      - {wrong: "I can to speak English.", right: "I can speak English.", note: "can + động từ, không có to"}
-      - {wrong: "She cans swim.", right: "She can swim.", note: "can không thêm s với he / she / it"}
-      - {wrong: "Do you can drive?", right: "Can you drive?", note: "câu hỏi: đưa can lên đầu, không dùng do"}
-      - {wrong: "I no can cook.", right: "I can't cook.", note: "phủ định: can't (= cannot)"}
-    lines:
-      - emma: "Let's look at some common mistakes."
-        vi: "Cùng xem vài lỗi hay gặp."
-      - {emma: "Not, I can to speak. Say: I can speak English. No to after can.", focus: 0, say: "Not: I can to speak. Say: I can speak English. No to, after can."}
-      - {emma: "Not, she cans. Say: She can swim. Can has no s.", focus: 1}
-      - {emma: "Not, do you can. Say: Can you drive?", focus: 2}
-      - {emma: "Not, I no can. Say: I can't cook.", focus: 3}
-
-  - kind: qa
-    chapter: "Đến lượt bạn: Can you …?"
-    heading: "Exercise 2a · Ask and answer the questions"
-    heading_vi: "Nghe câu hỏi, tạm dừng video, trả lời Yes, I can / No, I can't"
-    items:
-      - {q: "Can you speak two languages?", a: "Yes, I can. I can speak Vietnamese and English.", phrases: ["Yes, I can.", "No, I can't."]}
-      - {q: "Can you ask for someone's phone number in English?", a: "Yes, I can. What's your phone number?"}
-      - {q: "Can you say hello in five languages?", a: "Yes, I can! Hello, xin chào, bonjour, hola, konnichiwa."}
-      - {q: "Can you count from 1 to 100 in English?", a: "Yes, I can. One, two, three … one hundred!"}
-      - {q: "Can you understand sign language?", a: "No, I can't."}
-      - {q: "Can you read music?", a: "No, I can't. But I can sing!"}
-    lines:
-      - emma: "Exercise 2. I ask, you answer. Pause the video and say your answer. Then listen to Mai."
-        say: "Exercise two. I ask, you answer. Pause the video and say your answer. Then listen to Mai."
-        vi: "Bài 2: nghe câu hỏi, tạm dừng video và trả lời; rồi nghe Mai."
-      - {emma: "Can you speak two languages?", focus: 0, pause: 1.5}
-      - {mai: "Yes, I can. I can speak Vietnamese and English.", reveal: 0}
-      - {emma: "Can you ask for someone's phone number in English?", focus: 1, pause: 1.5}
-      - {mai: "Yes, I can. What's your phone number?", reveal: 1}
-      - {emma: "Can you say hello in five languages?", focus: 2, pause: 1.5}
-      - {mai: "Yes, I can! Hello, xin chào, bonjour, hola, konnichiwa.", say: "Yes, I can! Hello, sin chow, bon-zhoor, oh-lah, kon-nee-chee-wah.", reveal: 2}
-      - {emma: "Can you count from 1 to 100 in English?", say: "Can you count from one to a hundred in English?", focus: 3, pause: 1.5}
-      - {mai: "Yes, I can. One, two, three … one hundred!", reveal: 3}
-      - {emma: "Can you understand sign language?", focus: 4, pause: 1.5}
-      - {mai: "No, I can't.", reveal: 4}
-      - {emma: "Can you read music?", focus: 5, pause: 1.5}
-      - {mai: "No, I can't. But I can sing!", reveal: 5}
-      - emma: "Sign language is the language of hands, for people who can't hear. Read music means read the notes of a song."
-        vi: "Sign language = ngôn ngữ ký hiệu; read music = đọc nốt nhạc."
+      - {emma: "Grammar: can. I can swim: it's possible for me. I can't swim: it isn't possible.", vi: "can = làm được; can't = không làm được."}
+      - {emma: "Exercise 1a. Think about the phone call. Is it can or can't? Pause the video and choose.", say: "Exercise one eigh. Think about the phone call. Is it can or can't? Pause the video and choose.", vi: "Nhớ lại cuộc gọi: can hay can't? Tạm dừng video và chọn. remember = nhớ.", pause: 1.5}
+      - {emma: "Exercise 1b. Listen and check.", say: "Exercise one bee. Listen and check.", vi: "Bài 1b: nghe để kiểm tra."}
+      - {track: "1.6", start: 2.55, end: 7.1, note: "1.6 · 1", pause: 0.4, sub: [
+          [2.55, "1"],
+          [4.45, "Tom can't spell Agata's surname."]]}
+      - {track: "1.6", start: 9.35, end: 13.6, note: "1.6 · 2", pause: 0.4, sub: [
+          [9.35, "2"],
+          [10.65, "Agata can't remember her mobile number."]]}
+      - {track: "1.6", start: 15.75, end: 20.3, note: "1.6 · 3", pause: 0.4, sub: [
+          [15.75, "3"],
+          [17.65, "She can remember her email address."]]}
+      - {track: "1.6", start: 23.15, end: 26.7, note: "1.6 · 4", sub: [
+          [23.15, "4"],
+          [24.35, "She can speak three languages."]]}
+      - {emma: "Here are all the answers. Listen and repeat.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "1.6", start: 4.45, end: 7.1, note: "1.6 · 1", focus: 0, pause: 1.4, sub: [
+          [4.45, "Tom can't spell Agata's surname."]]}
+      - {track: "1.6", start: 10.65, end: 13.6, note: "1.6 · 2", focus: 1, pause: 1.4, sub: [
+          [10.65, "Agata can't remember her mobile number."]]}
+      - {track: "1.6", start: 17.65, end: 20.3, note: "1.6 · 3", focus: 2, pause: 1.4, sub: [
+          [17.65, "She can remember her email address."]]}
+      - {track: "1.6", start: 24.35, end: 26.7, note: "1.6 · 4", focus: 3, pause: 1.4, sub: [
+          [24.35, "She can speak three languages."]]}
 
   - kind: bullets
-    chapter: "Tự đánh giá"
-    heading: "Self-assessment · Can you do these things in English?"
-    heading_vi: "Khoanh 1–5: 1 = chưa làm được, 5 = làm tốt"
+    heading: "Grammar 1b · How do we use can?"
+    heading_vi: "Ba điều cần nhớ — Grammar reference tr. 131 không có trong bản quét"
     items:
-      - {en: "introduce yourself", vi: "tự giới thiệu"}
-      - {en: "ask for and give personal information", vi: "hỏi và cho thông tin cá nhân"}
-      - {en: "fill in a form", vi: "điền một phiếu đăng ký"}
-      - {en: "say what you can do", vi: "nói điều bạn làm được (can)"}
+      - {en: "I can, you can, she can, they can", vi: "can giống nhau với mọi người, không thêm s"}
+      - {en: "She can speak three languages.", vi: "can + động từ nguyên thể, không có to"}
+      - {en: "can (ə) – short; can't – long", vi: "can đọc nhẹ, ngắn; can't đọc rõ, dài hơn"}
     lines:
-      - emma: "Now the self-assessment at the end of page 9. For each line, give yourself a number from 1 to 5."
-        say: "Now the self-assessment at the end of page nine. For each line, give yourself a number from one to five."
-        vi: "Tự đánh giá cuối trang 9: mỗi dòng cho mình một điểm từ 1 đến 5."
-      - {emma: "Can you introduce yourself?", focus: 0}
-      - {emma: "Can you ask for and give personal information?", focus: 1}
-      - {emma: "Can you fill in a form?", focus: 2}
-      - {emma: "Can you say what you can do?", focus: 3}
-      - emma: "If a line is 1 or 2, watch the video again. Then you're ready for Unit 1: People in your life. Well done!"
-        say: "If a line is one or two, watch the video again. Then you're ready for Unit one: People in your life. Well done!"
-        vi: "Dòng nào chỉ 1–2 điểm thì xem lại video. Xong là sẵn sàng cho Unit 1: People in your life. Giỏi lắm!"
+      - {tom: "I can, you can, she can. It's always the same.", focus: 0, vi: "luôn giống nhau"}
+      - {mai: "She can speak. Not: she can to speak.", focus: 1, vi: "không nói \"can to\""}
+      - {emma: "Can is short. Can't is long. In British English it's can't, with a long ah. Both are right.", say: "Can is short. Can't is long. In British English it's cahnt, with a long ah. Both are right.", focus: 2, vi: "can: ngắn, nhẹ; can't: dài. Giọng Anh đọc \"kaant\", giọng Mỹ đọc \"kent\". Cả hai đều đúng."}
+
+  - kind: qa
+    chapter: "Bài 2a: Can you …? (1–4)"
+    heading: "Grammar 2a · Ask and answer the questions (1–4)"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời về bạn trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Exercise 2a. Can you speak two languages?", a: "Yes, I can. I can speak Vietnamese and English.", ask: emma, by: mai}
+      - {q: "Can you ask for someone's phone number in English?", a: "Yes, I can. What's your phone number?", ask: emma, by: tom}
+      - {q: "Can you say hello in five languages?", a: "No, I can't. I can say hello in three languages.", ask: emma, by: mai}
+      - {q: "Can you spell your teacher's name?", a: "Yes, I can. E-M-M-A.", ask: emma, by: tom}
+    lines:
+      - {emma: "Exercise 2a. Can you speak two languages?", say: "Exercise two eigh. Can you speak two languages?", focus: 0, vi: "Bạn nói được hai ngôn ngữ không?", pause: 1.5}
+      - {mai: "Yes, I can. I can speak Vietnamese and English.", reveal: 0, vi: "Yes, I can. / No, I can't."}
+      - {emma: "Can you ask for someone's phone number in English?", focus: 1, vi: "Bạn hỏi được số điện thoại của ai đó bằng tiếng Anh không?", pause: 1.5}
+      - {tom: "Yes, I can. What's your phone number?", reveal: 1}
+      - {emma: "Can you say hello in five languages?", focus: 2, vi: "Bạn nói được \"xin chào\" bằng năm thứ tiếng không?", pause: 1.5}
+      - {mai: "No, I can't. I can say hello in three languages.", reveal: 2}
+      - {emma: "Can you spell your teacher's name?", focus: 3, vi: "Bạn đánh vần được tên giáo viên không?", pause: 1.5}
+      - {tom: "Yes, I can. E-M-M-A.", say: "Yes, I can. Ee, em, em, eigh.", reveal: 3}
+
+  - kind: qa
+    heading: "Grammar 2a · Ask and answer the questions (5–8)"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời về bạn trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Can you remember the names of five people in the class?", a: "Yes, I can. They're my friends!", ask: mai, by: tom}
+      - {q: "Can you count from 1 to 100 in English?", a: "Yes, I can. One, two, three, four …", ask: mai, by: tom}
+      - {q: "Can you understand sign language?", a: "No, I can't. But I'd like to learn it.", ask: tom, by: mai}
+      - {q: "Can you read music?", a: "Yes, I can. But I can't sing!", ask: tom, by: mai}
+    lines:
+      - {mai: "Can you remember the names of five people in the class?", focus: 0, vi: "Bạn nhớ tên năm người trong lớp không?", pause: 1.5}
+      - {tom: "Yes, I can. They're my friends!", reveal: 0, vi: "Họ là bạn mình mà!"}
+      - {mai: "Can you count from 1 to 100 in English?", say: "Can you count from one to a hundred in English?", focus: 1, vi: "count = đếm", pause: 1.5}
+      - {tom: "Yes, I can. One, two, three, four …", reveal: 1}
+      - {tom: "Can you understand sign language?", focus: 2, vi: "sign language = ngôn ngữ ký hiệu", pause: 1.5}
+      - {mai: "No, I can't. But I'd like to learn it.", reveal: 2}
+      - {tom: "Can you read music?", focus: 3, vi: "read music = đọc nốt nhạc", pause: 1.5}
+      - {mai: "Yes, I can. But I can't sing!", reveal: 3}
+
+  - kind: figure
+    chapter: "Bài 2b: tự đánh giá"
+    heading: "Grammar 2b · Self-assessment. Can you do these things in English? Circle a number on each line"
+    heading_vi: "Khung tr. 9 — 1 = chưa làm được, 5 = làm tốt. Tạm dừng video và khoanh số"
+    image: {pdf: course-book, page: 10, clip: [287, 650, 540, 768]}
+    items:
+      - {box: [290, 704, 533, 716.5]}
+      - {box: [290, 717, 533, 729.5]}
+      - {box: [290, 730, 533, 742.5]}
+      - {box: [290, 743.5, 533, 756]}
+    lines:
+      - {emma: "Exercise 2b. Can you do these things in English? 1 is: I can't do this. 5 is: I can do this well.", say: "Exercise two bee. Can you do these things in English? One is: I can't do this. Five is: I can do this well.", vi: "Bạn làm được những việc này chưa? 1 = chưa làm được, 5 = làm tốt."}
+      - {tom: "I can introduce myself.", focus: 0, vi: "giới thiệu bản thân"}
+      - {mai: "I can ask for and give personal information.", focus: 1, vi: "hỏi và cho thông tin cá nhân"}
+      - {tom: "I can fill in a form.", focus: 2, vi: "điền vào phiếu"}
+      - {mai: "And I can say what I can do.", focus: 3, vi: "nói những việc mình làm được"}
+      - {emma: "Pause the video and circle a number on each line.", vi: "Tạm dừng video và khoanh một số ở mỗi dòng.", pause: 1.5}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Questions about you"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời thành tiếng"
+    items:
+      - {q: "What's your surname? How do you spell it?", hint: "It's … That's …-…-…"}
+      - {q: "Where are you from?", hint: "I'm from …"}
+      - {q: "What languages do you speak?", hint: "I speak … and …"}
+      - {q: "Can you read music?", hint: "Yes, I can. / No, I can't."}
+      - {q: "What can you do in English now?", hint: "I can …"}
+    lines:
+      - {emma: "Now you. Answer my questions. Pause after each question and speak.", vi: "Đến lượt bạn. Tạm dừng sau mỗi câu và nói."}
+      - {tom: "What's your surname? How do you spell it?", focus: 0, vi: "Họ của bạn? Đánh vần thế nào?", pause: 1}
+      - {mai: "Where are you from?", focus: 1, vi: "Bạn đến từ đâu?", pause: 1}
+      - {tom: "What languages do you speak?", focus: 2, vi: "Bạn nói những ngôn ngữ nào?", pause: 1}
+      - {mai: "Can you read music?", focus: 3, vi: "Bạn đọc được nốt nhạc không?", pause: 1}
+      - {tom: "What can you do in English now?", focus: 4, vi: "Bây giờ bạn làm được gì bằng tiếng Anh?", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "How", pos: "adv", vi: "như thế nào — How do you spell that?"}
+      - {w: "spell", pos: "v", vi: "đánh vần — I can spell my name."}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "How", focus: 0}
+      - {emma: "spell", focus: 1}
+      - {emma: "Well done! That's the end of the Intro. In Unit 1, we talk about the people in your life.", say: "Well done! That's the end of the Intro. In Unit one, we talk about the people in your life.", vi: "Giỏi lắm! Hết phần Intro. Unit 1: nói về những người trong đời bạn."}

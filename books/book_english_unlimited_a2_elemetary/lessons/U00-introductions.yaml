@@ -1,13 +1,15 @@
-# Intro · About you — video 1/3: tự giới thiệu (Coursebook tr. 7, "Hi, my name's Anna"), gắn vào phiên U00-intro-1.
+# Intro · About you — video 1/3: tự giới thiệu (Coursebook tr. 7, "Hi, my name's Anna"), phiên U00-intro-1. Làm lại ở đợt 71 theo khuôn của Unit 5–14.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U00-introductions.yaml
-# Nguồn: đề bài và lời sáu người trên trang 7; đáp án 1a, 1b theo Teacher's Book tr. 21. Audio gốc 1.1 (sáu lời giới
-# thiệu) và 1.2 (tên nước, ngôn ngữ) phát từng đoạn; mốc start / end lấy từ mốc từng từ của bản chép lời (Parakeet,
-# docs/agent-hoc-tap/08 mục 6), mỗi đoạn chừa 0,2–0,3 giây hai đầu. Mai là người học Việt Nam (giọng af_bella).
+# Nguồn: trang 7 (lời giới thiệu của sáu người chép nguyên văn); đáp án theo Teacher's Book tr. 21 (1a: 1 Astrid, 2 Andrew, 3 Anna, 4 Sameh, 5 Anri, 6 Claudia; 1b:
+# sáu nước, tám ngôn ngữ).
+# Audio gốc: 1.1 (sáu lời giới thiệu: nghe để đánh số, rồi vừa nghe vừa đọc), 1.2 (sáu nước, tám ngôn ngữ: nghe kiểm tra, rồi nhắc theo từng từ).
+# Hình trong sách: ba cặp ảnh và lời giới thiệu (khung đỏ theo người đang nói), khung mở đầu câu của bài 2a.
+# Tom lớn lên ở Đà Lạt, là sinh viên; Mai là giáo viên ở Huế; Emma là giáo viên người Anh (hồ sơ: file 06 mục 9.4).
 id: U00-introductions
 activity: U00-intro-1
 title: "Intro · About you"
-subtitle: "Speaking · Introduce yourself"
-title_vi: "Tự giới thiệu — tên, nước, quê, ngôn ngữ (trang 7, audio 1.1–1.2)"
+subtitle: "Speaking · Introduce yourself: countries, languages, My name's …"
+title_vi: "Nghe và đọc sáu lời giới thiệu, sáu nước và tám ngôn ngữ, rồi bạn tự giới thiệu (trang 7, audio 1.1–1.2)"
 tag: "EU A2 · INTRO"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -18,232 +20,305 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Hello, and welcome to English Unlimited Elementary. This is the Intro unit: About you."
-        vi: "Chào mừng bạn đến với English Unlimited A2 (Elementary). Đây là phần mở đầu: About you — về bản thân bạn."
-      - emma: "I'm Emma, your teacher."
-        vi: "Tôi là Emma, giáo viên của bạn."
-      - tom: "Hi, I'm Tom. I'm a student."
-        vi: "Chào bạn, mình là Tom, cũng là người học."
-      - mai: "Hello! I'm Mai. I'm from Vietnam, and I'm learning English too."
-        say: "Hello! I'm My. I'm from Vietnam, and I'm learning English too."
-        vi: "Xin chào! Mình là Mai, đến từ Việt Nam, cũng đang học tiếng Anh."
-      - emma: "In this video, you learn to introduce yourself: your name, your country, your home town and your languages."
-        vi: "Video này dạy bạn tự giới thiệu: tên, đất nước, quê và các ngôn ngữ bạn nói."
-      - emma: "Please speak out loud with us. If you need more time, pause the video."
-        vi: "Hãy nói thành tiếng cùng chúng tôi. Cần thêm thời gian thì tạm dừng video."
+      - {emma: "Hello, and welcome to English Unlimited. I'm Emma, your teacher.", vi: "Chào mừng bạn đến với English Unlimited. Tôi là Emma, giáo viên của bạn."}
+      - {tom: "Hi, I'm Tom. I'm a student.", vi: "Chào bạn, mình là Tom, mình là sinh viên."}
+      - {mai: "Hello! I'm Mai. I'm from Hue, in Vietnam.", say: "Hello! I'm My. I'm from Whey, in Vietnam.", vi: "Chào bạn, mình là Mai, đến từ Huế."}
+      - {emma: "This is the first lesson. Six people say hello, and then you introduce yourself. When I say: pause the video, please stop and do the exercise.", vi: "Bài đầu tiên: sáu người tự giới thiệu, rồi tới lượt bạn. Khi nghe \"pause the video\", hãy tạm dừng và làm bài."}
 
-  - kind: bullets
-    chapter: "Hôm nay học gì"
-    heading: "Intro · Hi, my name's Anna (page 7)"
-    heading_vi: "Hôm nay học gì"
+  - kind: figure
+    chapter: "Sáu người"
+    heading: "Vocabulary 1a · Hi, my name's Anna: look at the six people"
+    heading_vi: "Ảnh tr. 7 — khung đỏ: người đang được nói tới"
+    image: {pdf: course-book, page: 8, clip: [0, 145, 556, 332]}
     items:
-      - {en: "Listen: six people introduce themselves (1.1)", vi: "Nghe sáu người tự giới thiệu, đánh số theo thứ tự nghe"}
-      - {en: "Countries and languages (1.2)", vi: "Tên nước và ngôn ngữ — nghe giọng đọc gốc và nhắc lại"}
-      - {en: "I'm … · I'm from … · I speak …", vi: "Mẫu câu tự giới thiệu"}
-      - {en: "Your turn: introduce yourself", vi: "Đến lượt bạn: tự giới thiệu thành tiếng"}
+      - {box: [3, 146.5, 142, 287.5]}
+      - {box: [300.5, 188, 440, 328]}
     lines:
-      - emma: "Here is our plan."
-        vi: "Đây là kế hoạch của bài."
-      - {emma: "First, we listen to six people. They say hello and introduce themselves.", focus: 0, vi: "Trước tiên, nghe sáu người chào và tự giới thiệu."}
-      - {emma: "Then we learn the names of countries and languages.", focus: 1, vi: "Sau đó học tên các nước và ngôn ngữ."}
-      - {emma: "Then the sentences you need to introduce yourself.", focus: 2, vi: "Rồi tới các mẫu câu để tự giới thiệu."}
-      - {emma: "And at the end, it's your turn.", focus: 3, vi: "Cuối cùng là phần của bạn."}
+      - {emma: "Look at these people on page 7. What are their names?", say: "Look at these people on page seven. What are their names?", vi: "Xem những người này ở trang 7. Họ tên là gì?"}
+      - {tom: "This is Anna.", focus: 0, vi: "Đây là Anna."}
+      - {mai: "And this is Astrid.", focus: 1, vi: "Còn đây là Astrid."}
+
+  - kind: figure
+    heading: "Vocabulary 1a · Andrew and Claudia"
+    heading_vi: "Ảnh tr. 7"
+    image: {pdf: course-book, page: 8, clip: [30, 240, 556, 464]}
+    items:
+      - {box: [149.5, 242.5, 288.5, 382.5]}
+      - {box: [413.5, 320.5, 553.5, 461.5]}
+    lines:
+      - {tom: "This is Andrew.", focus: 0, vi: "Đây là Andrew."}
+      - {mai: "And this is Claudia.", focus: 1, vi: "Còn đây là Claudia."}
+
+  - kind: figure
+    heading: "Vocabulary 1a · Sameh and Anri"
+    heading_vi: "Ảnh tr. 7"
+    image: {pdf: course-book, page: 8, clip: [20, 396, 500, 580]}
+    items:
+      - {box: [27.5, 420, 167, 560]}
+      - {box: [245.5, 437, 385, 577.5]}
+    lines:
+      - {tom: "This is Sameh.", say: "This is Sah-meh.", focus: 0, vi: "Đây là Sameh."}
+      - {mai: "And this is Anri.", focus: 1, vi: "Còn đây là Anri."}
 
   - kind: blanks
-    chapter: "Nghe 1.1: ai nói?"
-    heading: "Exercise 1a · Listen and number the introductions"
-    heading_vi: "Audio 1.1 — nghe và đánh số theo thứ tự bạn nghe"
+    chapter: "Bài 1a: đánh số — 1.1"
+    heading: "Vocabulary 1a · Listen to the introductions. Number them in the order you hear them"
+    heading_vi: "Nghe sáu người, viết số 1–6 cạnh tên; đáp án hiện sau khi nghe xong"
     items:
-      - {n: 1, q: "___ is from Mexico. She speaks Spanish, English, French and a little German.", answer: "Astrid"}
-      - {n: 2, q: "___ is from Wales. He speaks some French, some Japanese and some Hungarian.", answer: "Andrew"}
-      - {n: 3, q: "___ is from the United States. She speaks French and Arabic.", answer: "Anna"}
-      - {n: 4, q: "___ is from Egypt. His home town is Cairo.", answer: "Sameh"}
-      - {n: 5, q: "___ is from Japan. She speaks English and Japanese.", answer: "Anri"}
-      - {n: 6, q: "___ is from Austria. Her home town is Graz.", answer: "Claudia"}
+      - {n: 1, q: "Anna ___", answer: "3"}
+      - {n: 2, q: "Astrid ___", answer: "1"}
+      - {n: 3, q: "Andrew ___", answer: "2"}
+      - {n: 4, q: "Claudia ___", answer: "6"}
+      - {n: 5, q: "Sameh ___", answer: "4"}
+      - {n: 6, q: "Anri ___", answer: "5"}
     lines:
-      - emma: "Look at page 7. Six people say hello. Listen, and number them in the order you hear them."
-        vi: "Trang 7 có sáu người chào hỏi. Nghe và đánh số theo thứ tự bạn nghe thấy."
-      - emma: "Here is number one."
-        vi: "Đây là người số 1."
-      - {track: "1.1", start: 17.5, end: 25.9, note: "1.1 · speaker 1", focus: 0}
-      - tom: "That's Astrid. She's from Mexico."
-        reveal: 1
-        vi: "Đó là Astrid. Cô ấy đến từ Mexico."
-      - emma: "Yes. And she speaks four languages: Spanish, English, French and a little German."
-        vi: "Đúng. Cô ấy nói bốn thứ tiếng: Tây Ban Nha, Anh, Pháp và một chút tiếng Đức."
-      - {track: "1.1", start: 27.5, end: 38.1, note: "1.1 · speaker 2", focus: 1}
-      - tom: "Number two is Andrew. He's from Wales."
-        reveal: 2
-        vi: "Số 2 là Andrew, đến từ xứ Wales."
-      - emma: "Wales is a part of Britain. Andrew speaks some French, some Japanese and some Hungarian."
-        vi: "Wales là một phần của nước Anh (Vương quốc Anh). Andrew nói được một ít tiếng Pháp, Nhật và Hung-ga-ri."
-      - {track: "1.1", start: 40.4, end: 49.0, note: "1.1 · speaker 3", focus: 2}
-      - tom: "Number three is Anna, from San Francisco, in the United States."
-        reveal: 3
-        vi: "Số 3 là Anna, đến từ San Francisco, nước Mỹ."
-      - {track: "1.1", start: 51.2, end: 60.4, note: "1.1 · speaker 4", focus: 3}
-      - tom: "Number four is Sameh. He's from Egypt, and his home town is Cairo."
-        say: "Number four is Sah-meh. He's from Egypt, and his home town is Cairo."
-        reveal: 4
-        vi: "Số 4 là Sameh, đến từ Ai Cập; quê anh ấy là Cairo."
-      - {track: "1.1", start: 62.7, end: 69.9, note: "1.1 · speaker 5", focus: 4}
-      - tom: "Number five is Anri, from Japan."
-        say: "Number five is Ahn-ree, from Japan."
-        reveal: 5
-        vi: "Số 5 là Anri, đến từ Nhật Bản."
-      - {track: "1.1", start: 70.8, end: 86.2, note: "1.1 · speaker 6", focus: 5}
-      - tom: "And number six is Claudia. She's from Austria, and her home town is Graz."
-        say: "And number six is Claudia. She's from Austria, and her home town is Grahts."
-        reveal: 6
-        vi: "Và số 6 là Claudia, đến từ nước Áo; quê cô ấy là Graz."
-      - emma: "Well done! Notice how we talk about other people: he's from, she's from, his home town, her home town."
-        vi: "Giỏi lắm! Để ý cách nói về người khác: he's / she's from…, his / her home town (quê của anh ấy / cô ấy)."
+      - {emma: "Exercise 1a. Listen to the six people. Who is number 1? Who is number 2? Write the numbers.", say: "Exercise one eigh. Listen to the six people. Who is number one? Who is number two? Write the numbers.", vi: "Bài 1a: nghe sáu người. Ai nói thứ nhất, ai thứ hai? Viết số thứ tự.", pause: 0.6}
+      - {track: "1.1", start: 17.7, end: 25.8, note: "1.1 · 1", pause: 0.4, sub: [
+          [17.7, "1"],
+          [19.45, "Astrid: Hello, I'm Astrid. I'm from Mexico."],
+          [22, "Astrid: I speak Spanish, English, French and a little German."]]}
+      - {track: "1.1", start: 27.65, end: 38.1, note: "1.1 · 2", pause: 0.4, sub: [
+          [27.65, "2"],
+          [29.5, "Andrew: Hello, my name's Andrew and I'm from Wales"],
+          [33.3, "Andrew: and I can speak some French, some Japanese and some Hungarian."]]}
+      - {track: "1.1", start: 40.7, end: 49.0, note: "1.1 · 3", pause: 0.4, sub: [
+          [40.7, "3"],
+          [42.35, "Anna: Hi, my name's Anna. I'm from the United States, from San Francisco,"],
+          [46.45, "Anna: and I speak French and Arabic."]]}
+      - {track: "1.1", start: 51.3, end: 60.3, note: "1.1 · 4", pause: 0.4, sub: [
+          [51.3, "4"],
+          [53.2, "Sameh: My name is Sameh and I am from Egypt."],
+          [56.4, "Sameh: My home town is Cairo and I speak Arabic and English."]]}
+      - {track: "1.1", start: 62.95, end: 69.8, note: "1.1 · 5", pause: 0.4, sub: [
+          [62.95, "5"],
+          [64.95, "Anri: Hi, my name is Anri. I'm from Japan."],
+          [67.5, "Anri: I speak English and Japanese."]]}
+      - {track: "1.1", start: 71.05, end: 86.1, note: "1.1 · 6", sub: [
+          [71.05, "6"],
+          [72.9, "Claudia: Hi, my name is Claudia. I'm from Austria."],
+          [76.15, "Claudia: My home town is Graz. It's quite small."],
+          [79.85, "Claudia: I speak German of course, erm, a bit of French, erm, Russian and English."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Astrid is number 1.", say: "Astrid is number one.", focus: 1, vi: "Astrid là số 1."}
+      - {mai: "Andrew is number 2.", say: "Andrew is number two.", focus: 2}
+      - {tom: "Anna is number 3.", say: "Anna is number three.", focus: 0}
+      - {mai: "Sameh is number 4.", say: "Sah-meh is number four.", focus: 4}
+      - {tom: "Anri is number 5.", say: "Anri is number five.", focus: 5}
+      - {mai: "And Claudia is number 6.", say: "And Claudia is number six.", focus: 3}
 
-  - kind: vocab
-    chapter: "Tên nước"
-    heading: "Exercise 1b · Six countries"
-    heading_vi: "Nghe giọng đọc gốc (1.2) rồi nhắc lại"
+  - kind: figure
+    chapter: "Vừa nghe vừa đọc — 1.1"
+    heading: "Vocabulary 1 · Listen again and read: Astrid and Anna"
+    heading_vi: "Lời giới thiệu tr. 7 — a little = một chút"
+    image: {pdf: course-book, page: 8, clip: [0, 145, 556, 332]}
     items:
-      - {w: "the United States", pos: "country", vi: "nước Mỹ (Hoa Kỳ)", ex: "Anna is from the United States."}
-      - {w: "Mexico", pos: "country", vi: "Mê-hi-cô", ex: "Astrid is from Mexico."}
-      - {w: "Wales", pos: "country", vi: "xứ Wales (thuộc Vương quốc Anh)", ex: "Andrew is from Wales."}
-      - {w: "Austria", pos: "country", vi: "nước Áo", ex: "Claudia is from Austria."}
-      - {w: "Egypt", pos: "country", vi: "Ai Cập — nhấn âm đầu: E-gypt", ex: "Sameh is from Egypt."}
-      - {w: "Japan", pos: "country", vi: "Nhật Bản — nhấn âm sau: ja-PAN", ex: "Anri is from Japan."}
-      - {w: "Vietnam", pos: "country", vi: "Việt Nam", ex: "Mai is from Vietnam."}
+      - {box: [380, 165, 530, 210]}
+      - {box: [115, 181, 270, 226]}
     lines:
-      - emma: "Now the countries. Listen to the recording, and say each word."
-        vi: "Giờ đến tên các nước. Nghe audio của sách và nói theo từng từ."
-      - {track: "1.2", start: 4.55, end: 6.4, note: "1.2 · the United States", focus: 0}
-      - {emma: "Anna is from the United States.", vi: "Anna đến từ nước Mỹ. Nhớ có 'the'."}
-      - {track: "1.2", start: 8.5, end: 9.6, note: "1.2 · Mexico", focus: 1}
-      - {emma: "Astrid is from Mexico."}
-      - {track: "1.2", start: 11.5, end: 12.75, note: "1.2 · Wales", focus: 2}
-      - {emma: "Andrew is from Wales."}
-      - {track: "1.2", start: 14.3, end: 15.35, note: "1.2 · Austria", focus: 3}
-      - {emma: "Claudia is from Austria.", vi: "Austria (nước Áo) — đừng nhầm với Australia (nước Úc)."}
-      - {track: "1.2", start: 17.0, end: 18.1, note: "1.2 · Egypt", focus: 4}
-      - {emma: "Egypt. The stress is at the start: E-gypt.", say: "Egypt. The stress is at the start. Egypt.", vi: "Egypt: nhấn âm đầu (E-gypt)."}
-      - {track: "1.2", start: 19.55, end: 20.65, note: "1.2 · Japan", focus: 5}
-      - {emma: "Japan. The stress is at the end: ja-PAN.", say: "Japan. The stress is at the end. Japan.", vi: "Japan: nhấn âm sau (ja-PAN)."}
-      - {tom: "And one more country: Vietnam.", focus: 6, vi: "Thêm một nước nữa: Việt Nam."}
-      - {mai: "I'm from Vietnam!", vi: "Mình đến từ Việt Nam!"}
+      - {emma: "Now read and listen. First, Astrid. Then Anna.", vi: "Giờ vừa đọc vừa nghe: Astrid, rồi Anna."}
+      - {track: "1.1", start: 19.45, end: 25.8, note: "1.1 · Astrid", focus: 0, pause: 0.5, sub: [
+          [19.45, "Astrid: Hello, I'm Astrid. I'm from Mexico."],
+          [22, "Astrid: I speak Spanish, English, French and a little German."]]}
+      - {track: "1.1", start: 42.35, end: 49.0, note: "1.1 · Anna", focus: 1, pause: 0.5, sub: [
+          [42.35, "Anna: Hi, my name's Anna. I'm from the United States, from San Francisco,"],
+          [46.45, "Anna: and I speak French and Arabic."]]}
 
-  - kind: vocab
-    chapter: "Ngôn ngữ"
-    heading: "Exercise 1b · Eight languages"
-    heading_vi: "Ngôn ngữ — nghe (1.2) và nhắc lại"
+  - kind: figure
+    heading: "Vocabulary 1 · Listen again and read: Andrew and Claudia"
+    heading_vi: "Lời giới thiệu tr. 7 — home town = quê; quite small = khá nhỏ; a bit of = một chút; of course = tất nhiên"
+    image: {pdf: course-book, page: 8, clip: [30, 240, 556, 464]}
     items:
-      - {w: "French", pos: "language", vi: "tiếng Pháp", ex: "In Switzerland, they speak French and German."}
-      - {w: "Arabic", pos: "language", vi: "tiếng Ả Rập", ex: "Sameh speaks Arabic and English."}
-      - {w: "Spanish", pos: "language", vi: "tiếng Tây Ban Nha", ex: "People in Mexico speak Spanish."}
-      - {w: "English", pos: "language", vi: "tiếng Anh", ex: "I speak a little English."}
-      - {w: "German", pos: "language", vi: "tiếng Đức", ex: "Claudia speaks German, of course."}
-      - {w: "Japanese", pos: "language", vi: "tiếng Nhật", ex: "Anri speaks English and Japanese."}
-      - {w: "Hungarian", pos: "language", vi: "tiếng Hung-ga-ri", ex: "Andrew speaks some Hungarian."}
-      - {w: "Russian", pos: "language", vi: "tiếng Nga", ex: "Claudia speaks a bit of Russian."}
-      - {w: "Vietnamese", pos: "language", vi: "tiếng Việt", ex: "Mai speaks Vietnamese and English."}
+      - {box: [40, 315, 183, 370]}
+      - {box: [307, 338, 432, 420]}
     lines:
-      - emma: "And now the languages."
-        vi: "Và bây giờ là các ngôn ngữ."
-      - {track: "1.2", start: 24.8, end: 25.9, note: "1.2 · French", focus: 0}
-      - {emma: "In Switzerland, they speak French and German.", vi: "Ở Thụy Sĩ, người ta nói tiếng Pháp và tiếng Đức."}
-      - {track: "1.2", start: 27.4, end: 28.4, note: "1.2 · Arabic", focus: 1}
-      - {emma: "Sameh speaks Arabic and English.", say: "Sah-meh speaks Arabic and English."}
-      - {track: "1.2", start: 29.6, end: 30.8, note: "1.2 · Spanish", focus: 2}
-      - {emma: "People in Mexico speak Spanish."}
-      - {track: "1.2", start: 32.35, end: 33.45, note: "1.2 · English", focus: 3}
-      - {track: "1.2", start: 34.8, end: 35.85, note: "1.2 · German", focus: 4}
-      - {track: "1.2", start: 37.05, end: 38.35, note: "1.2 · Japanese", focus: 5}
-      - {emma: "Japan is the country. Japanese is the language.", vi: "Japan là tên nước, Japanese là tiếng Nhật (và người Nhật)."}
-      - {track: "1.2", start: 39.6, end: 40.9, note: "1.2 · Hungarian", focus: 6}
-      - {track: "1.2", start: 41.95, end: 43.05, note: "1.2 · Russian", focus: 7}
-      - {tom: "Vietnamese.", focus: 8, vi: "Tiếng Việt: Vietnamese."}
-      - {mai: "Vietnam is my country, and Vietnamese is my language.", vi: "Việt Nam là đất nước của mình, tiếng Việt là ngôn ngữ của mình."}
-      - emma: "Remember: country and language names always start with a capital letter."
-        vi: "Nhớ: tên nước và tên ngôn ngữ luôn viết hoa chữ cái đầu."
+      - {track: "1.1", start: 29.5, end: 38.1, note: "1.1 · Andrew", focus: 0, pause: 0.5, sub: [
+          [29.5, "Andrew: Hello, my name's Andrew and I'm from Wales"],
+          [33.3, "Andrew: and I can speak some French, some Japanese and some Hungarian."]]}
+      - {track: "1.1", start: 72.9, end: 86.1, note: "1.1 · Claudia", focus: 1, pause: 0.5, sub: [
+          [72.9, "Claudia: Hi, my name is Claudia. I'm from Austria."],
+          [76.15, "Claudia: My home town is Graz. It's quite small."],
+          [79.85, "Claudia: I speak German of course, erm, a bit of French, erm, Russian and English."]]}
+
+  - kind: figure
+    heading: "Vocabulary 1 · Listen again and read: Sameh and Anri"
+    heading_vi: "Lời giới thiệu tr. 7"
+    image: {pdf: course-book, page: 8, clip: [20, 396, 500, 580]}
+    items:
+      - {box: [123, 399, 241, 454]}
+      - {box: [368, 501, 478, 543]}
+    lines:
+      - {track: "1.1", start: 53.2, end: 60.3, note: "1.1 · Sameh", focus: 0, pause: 0.5, sub: [
+          [53.2, "Sameh: My name is Sameh and I am from Egypt."],
+          [56.4, "Sameh: My home town is Cairo and I speak Arabic and English."]]}
+      - {track: "1.1", start: 64.95, end: 69.8, note: "1.1 · Anri", focus: 1, pause: 0.5, sub: [
+          [64.95, "Anri: Hi, my name is Anri. I'm from Japan."],
+          [67.5, "Anri: I speak English and Japanese."]]}
+      - {emma: "My name's Anri. I'm Anri. They mean the same. I'm from Japan. I speak Japanese.", vi: "My name's … = I'm …; I'm from + nước; I speak + ngôn ngữ."}
+
+  - kind: blanks
+    chapter: "Bài 1b: nước và ngôn ngữ — 1.2"
+    heading: "Vocabulary 1b · Find six countries and eight languages in the texts"
+    heading_vi: "Tạm dừng video, đọc lại trang 7 và viết, rồi nghe để kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Six countries: The United States, ___", answer: "Mexico, Wales, Austria, Egypt, Japan"}
+      - {n: 2, q: "Eight languages: French, ___", answer: "Arabic, Spanish, English, German, Japanese, Hungarian, Russian"}
+    lines:
+      - {emma: "Exercise 1b. Look at the six texts on page 7. Find six countries, and eight languages. Pause the video and write.", say: "Exercise one bee. Look at the six texts on page seven. Find six countries, and eight languages. Pause the video and write.", vi: "Tìm sáu nước và tám ngôn ngữ trong sáu bài. country = đất nước; language = ngôn ngữ. Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Exercise 1c. Listen and check.", say: "Exercise one see. Listen and check.", vi: "Bài 1c: nghe để kiểm tra."}
+      - {track: "1.2", start: 2.55, end: 20.7, note: "1.2 · Countries", pause: 0.4, sub: [
+          [2.55, "Countries"],
+          [4.55, "The United States"],
+          [8.55, "Mexico"],
+          [11.65, "Wales"],
+          [14.25, "Austria"],
+          [17.15, "Egypt"],
+          [19.65, "Japan"]]}
+      - {track: "1.2", start: 23.15, end: 43.0, note: "1.2 · Languages", sub: [
+          [23.15, "Languages"],
+          [24.95, "French"],
+          [27.55, "Arabic"],
+          [29.85, "Spanish"],
+          [32.55, "English"],
+          [34.95, "German"],
+          [37.25, "Japanese"],
+          [39.65, "Hungarian"],
+          [42.05, "Russian"]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Mexico, Wales, Austria, Egypt and Japan are countries.", focus: 0, vi: "country = đất nước"}
+      - {mai: "And Arabic, Spanish and German are languages.", focus: 1, vi: "language = ngôn ngữ"}
 
   - kind: compare
-    chapter: "Mẫu câu"
-    heading: "Exercise 2a · Introduce yourself"
-    heading_vi: "Mẫu câu tự giới thiệu"
+    chapter: "Bài 1c: nhắc lại — 1.2"
+    heading: "Vocabulary 1c · Repeat the words"
+    heading_vi: "Nghe và nhắc lại từng từ"
     items:
-      - {title: "Name and place", title_vi: "Tên, nơi đến, quê", lines: ["I'm … / My name's …", "I'm from …", "My home town is …"]}
-      - {title: "Languages", title_vi: "Ngôn ngữ bạn nói", lines: ["I speak … and …", "I speak some …", "I speak a little … / a bit of …"]}
+      - {title: "Countries", title_vi: "đất nước", lines: ["The United States", "Mexico", "Wales", "Austria", "Egypt", "Japan"]}
+      - {title: "Languages 1–4", title_vi: "ngôn ngữ", lines: ["French", "Arabic", "Spanish", "English"]}
+      - {title: "Languages 5–8", title_vi: "ngôn ngữ", lines: ["German", "Japanese", "Hungarian", "Russian"]}
     lines:
-      - emma: "Now, how do we introduce ourselves? Look at these sentences."
-        vi: "Tự giới thiệu thế nào? Xem các mẫu câu này."
-      - emma: "Say I'm, or My name's, and then your name."
-        focus: 0
-        vi: "Nói I'm hoặc My name's rồi tới tên bạn. (My name's = My name is.)"
-      - emma: "Say I'm from, and then your country. And My home town is, and then your town or city."
-        focus: 0
-        vi: "I'm from + đất nước. My home town is + quê của bạn (thị trấn, thành phố)."
-      - emma: "For languages: I speak French and English. I speak some Japanese. I speak a little German, or a bit of German."
-        focus: 1
-        vi: "Ngôn ngữ: I speak … and …; some = một ít; a little / a bit of = một chút."
-      - tom: "So a little and a bit of mean the same?"
-        vi: "Vậy a little và a bit of nghĩa giống nhau à?"
-      - emma: "Yes, the same. You can speak the language, but not very well."
-        vi: "Đúng, như nhau: bạn nói được, nhưng chưa giỏi."
-
-  - kind: shadow
-    chapter: "Nghe và nói theo"
-    heading: "Two introductions"
-    heading_vi: "Nghe Mai và Tom rồi nói theo — tạm dừng video nếu cần"
-    items:
-      - {text: "Hi, I'm Mai. I'm from Vietnam.", by: mai, vi: "Chào bạn, mình là Mai. Mình đến từ Việt Nam."}
-      - {text: "My home town is Hue. It's in the centre of Vietnam.", by: mai, vi: "Quê mình là Huế, ở miền Trung Việt Nam."}
-      - {text: "I speak Vietnamese, English and a little French.", by: mai, vi: "Mình nói tiếng Việt, tiếng Anh và một chút tiếng Pháp."}
-      - {text: "Hello, my name's Tom. I'm from the United States.", by: tom, vi: "Xin chào, mình tên là Tom. Mình đến từ nước Mỹ."}
-      - {text: "My home town is Boston. I speak English and some Spanish.", by: tom, vi: "Quê mình là Boston. Mình nói tiếng Anh và một ít tiếng Tây Ban Nha."}
-    lines:
-      - emma: "Listen to Mai and Tom. After each sentence, say it with them."
-        vi: "Nghe Mai và Tom. Sau mỗi câu, nói theo họ."
-      - {mai: "Hi, I'm Mai. I'm from Vietnam.", say: "Hi, I'm My. I'm from Vietnam.", focus: 0}
-      - {mai: "My home town is Hue. It's in the centre of Vietnam.", say: "My home town is Whey. It's in the centre of Vietnam.", focus: 1}
-      - {mai: "I speak Vietnamese, English and a little French.", focus: 2}
-      - {tom: "Hello, my name's Tom. I'm from the United States.", focus: 3}
-      - {tom: "My home town is Boston. I speak English and some Spanish.", focus: 4}
-      - emma: "Notice: we say the United States, with the. But we say Vietnam, Japan and Mexico, with no the."
-        vi: "Lưu ý: the United States có 'the'; còn Vietnam, Japan, Mexico thì không có 'the'."
+      - {emma: "Now listen and repeat. First, the countries.", vi: "Nghe và nhắc lại. Trước tiên là tên nước."}
+      - {track: "1.2", start: 4.55, end: 6.25, note: "1.2 · 1", focus: 0, pause: 1.2, sub: [
+          [4.55, "The United States"]]}
+      - {track: "1.2", start: 8.55, end: 9.5, note: "1.2 · 2", focus: 0, pause: 1.2, sub: [
+          [8.55, "Mexico"]]}
+      - {track: "1.2", start: 11.65, end: 12.6, note: "1.2 · 3", focus: 0, pause: 1.2, sub: [
+          [11.65, "Wales"]]}
+      - {track: "1.2", start: 14.25, end: 15.25, note: "1.2 · 4", focus: 0, pause: 1.2, sub: [
+          [14.25, "Austria"]]}
+      - {track: "1.2", start: 17.15, end: 18, note: "1.2 · 5", focus: 0, pause: 1.2, sub: [
+          [17.15, "Egypt"]]}
+      - {track: "1.2", start: 19.65, end: 20.6, note: "1.2 · 6", focus: 0, pause: 1.2, sub: [
+          [19.65, "Japan"]]}
+      - {emma: "And the languages.", focus: 1, vi: "Và tên ngôn ngữ."}
+      - {track: "1.2", start: 24.95, end: 25.9, note: "1.2 · 7", focus: 1, pause: 1.2, sub: [
+          [24.95, "French"]]}
+      - {track: "1.2", start: 27.55, end: 28.3, note: "1.2 · 8", focus: 1, pause: 1.2, sub: [
+          [27.55, "Arabic"]]}
+      - {track: "1.2", start: 29.85, end: 30.7, note: "1.2 · 9", focus: 1, pause: 1.2, sub: [
+          [29.85, "Spanish"]]}
+      - {track: "1.2", start: 32.55, end: 33.35, note: "1.2 · 10", focus: 1, pause: 1.2, sub: [
+          [32.55, "English"]]}
+      - {track: "1.2", start: 34.95, end: 35.75, note: "1.2 · 11", focus: 2, pause: 1.2, sub: [
+          [34.95, "German"]]}
+      - {track: "1.2", start: 37.25, end: 38.25, note: "1.2 · 12", focus: 2, pause: 1.2, sub: [
+          [37.25, "Japanese"]]}
+      - {track: "1.2", start: 39.65, end: 40.8, note: "1.2 · 13", focus: 2, pause: 1.2, sub: [
+          [39.65, "Hungarian"]]}
+      - {track: "1.2", start: 42.05, end: 42.95, note: "1.2 · 14", focus: 2, pause: 1.2, sub: [
+          [42.05, "Russian"]]}
 
   - kind: qa
+    chapter: "Bài 1d: năm nước nữa"
+    heading: "Vocabulary 1d · Think of five more countries. What languages do people speak there?"
+    heading_vi: "Mẫu trong sách: In Switzerland, they speak French and German. Tạm dừng video và nói trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Exercise 1d. Think of five more countries. What languages do people speak there?", a: "In Vietnam, we speak Vietnamese. And in China, they speak Chinese.", ask: emma, by: mai}
+      - {q: "And you, Tom?", a: "In Italy, they speak Italian. In Brazil, they speak Portuguese.", ask: emma, by: tom}
+      - {q: "And in Switzerland?", a: "In Switzerland, they speak French and German.", ask: emma, by: mai}
+    lines:
+      - {emma: "Exercise 1d. Think of five more countries. What languages do people speak there?", say: "Exercise one dee. Think of five more countries. What languages do people speak there?", focus: 0, vi: "Nghĩ thêm năm nước. Ở đó người ta nói tiếng gì? Tạm dừng video và nói.", pause: 1.5}
+      - {mai: "In Vietnam, we speak Vietnamese. And in China, they speak Chinese.", reveal: 0, vi: "Vietnamese = tiếng Việt"}
+      - {emma: "And you, Tom?", focus: 1, vi: "Còn Tom?", pause: 1.5}
+      - {tom: "In Italy, they speak Italian. In Brazil, they speak Portuguese.", reveal: 1, vi: "Portuguese = tiếng Bồ Đào Nha"}
+      - {emma: "And in Switzerland?", focus: 2, vi: "Còn ở Thụy Sĩ?", pause: 1.5}
+      - {mai: "In Switzerland, they speak French and German.", reveal: 2, vi: "Switzerland = Thụy Sĩ"}
+
+  - kind: figure
+    chapter: "Bài 2a: viết về bạn"
+    heading: "Vocabulary 2a · Write sentences to introduce yourself"
+    heading_vi: "Khung tr. 7 — tạm dừng video và viết sáu câu về bạn"
+    image: {pdf: course-book, page: 8, clip: [138, 702, 424, 764]}
+    items:
+      - {box: [[164, 721.5, 260, 736], [164, 735.5, 260, 748], [164, 747.5, 260, 761]]}
+      - {box: [[294, 721.5, 410, 735], [294, 735, 410, 747], [294, 747, 410, 761]]}
+    lines:
+      - {emma: "Exercise 2a. Write sentences about you. Use these beginnings.", say: "Exercise two eigh. Write sentences about you. Yooz these beginnings.", vi: "Viết câu về bạn, dùng các phần mở đầu này."}
+      - {tom: "I'm …, or, my name's … I'm from … My home town is …", say: "I'm, or, my name's. I'm from. My home town is.", focus: 0, vi: "home town = quê"}
+      - {mai: "I speak … and … I speak some … I speak a little, or, a bit of …", say: "I speak. I speak some. I speak a little, or, a bit of.", focus: 1, vi: "some = một ít; a little = a bit of = một chút"}
+      - {emma: "Pause the video and write your sentences.", vi: "Tạm dừng video và viết câu của bạn.", pause: 1.5}
+
+  - kind: letter
+    heading: "Vocabulary 2a · Mai's sentences"
+    heading_vi: "So với câu của bạn"
+    roles: {emma: teacher}
+    items:
+      - {text: "I'm Mai.", note: "I'm … / My name's …"}
+      - {text: "I'm from Vietnam.", note: "I'm from + nước"}
+      - {text: "My home town is Hue. It's quite small.", note: "quê"}
+      - {text: "I speak Vietnamese and English.", note: "I speak … and …"}
+      - {text: "And I speak a bit of French.", note: "a bit of = một chút"}
+    lines:
+      - {emma: "Here are Mai's sentences. Listen and repeat.", say: "Here are My's sentences. Listen and repeat.", vi: "Đây là câu của Mai. Nghe và nhắc lại."}
+      - {read: mai, focus: 0}
+      - {read: mai, focus: 1}
+      - {read: mai, focus: 2, say: "My home town is Whey. It's quite small."}
+      - {read: mai, focus: 3}
+      - {read: mai, focus: 4}
+
+  - kind: qa
+    chapter: "Bài 2b: làm quen"
+    heading: "Vocabulary 2b · Talk in groups. Introduce yourselves"
+    heading_vi: "Mẫu trong sách: Hello, I'm Martin. – Hi, I'm Eba. I'm from … Tạm dừng sau mỗi câu và trả lời về bạn trước"
+    items:
+      - {q: "Hello, I'm Tom.", a: "Hi, I'm Mai. Nice to meet you.", ask: tom, by: mai}
+      - {q: "Nice to meet you, too. Where are you from?", a: "I'm from Vietnam. My home town is Hue. And you?", ask: tom, by: mai}
+      - {q: "What's your home town?", a: "My home town is Da Lat. I love it!", ask: mai, by: tom}
+      - {q: "What languages do you speak?", a: "I speak Vietnamese, and I speak some English.", ask: mai, by: tom}
+    lines:
+      - {tom: "Hello, I'm Tom.", focus: 0, vi: "Xin chào, mình là Tom.", pause: 1.5}
+      - {mai: "Hi, I'm Mai. Nice to meet you.", say: "Hi, I'm My. Nice to meet you.", reveal: 0, vi: "Nice to meet you = rất vui được gặp bạn"}
+      - {tom: "Nice to meet you, too. Where are you from?", focus: 1, vi: "Bạn đến từ đâu?", pause: 1.5}
+      - {mai: "I'm from Vietnam. My home town is Hue. And you?", say: "I'm from Vietnam. My home town is Whey. And you?", reveal: 1, vi: "And you? = Còn bạn?"}
+      - {mai: "What's your home town?", focus: 2, vi: "Quê bạn ở đâu?", pause: 1.5}
+      - {tom: "My home town is Da Lat. I love it!", say: "My home town is Dah Lot. I love it!", reveal: 2, vi: "Quê mình là Đà Lạt."}
+      - {mai: "What languages do you speak?", focus: 3, vi: "Bạn nói những ngôn ngữ nào?", pause: 1.5}
+      - {tom: "I speak Vietnamese, and I speak some English.", reveal: 3, vi: "some English = một ít tiếng Anh"}
+
+  - kind: practice
     chapter: "Đến lượt bạn"
     heading: "Your turn · Introduce yourself"
-    heading_vi: "Nghe câu hỏi, tạm dừng video và trả lời thành tiếng"
+    heading_vi: "Bốn người hỏi bạn; tạm dừng video sau mỗi câu và trả lời thành tiếng"
     items:
-      - {q: "What's your name?", a: "My name's Mai.", phrases: ["My name's …", "I'm …"]}
-      - {q: "Where are you from?", a: "I'm from Vietnam.", phrases: ["I'm from …"]}
-      - {q: "What's your home town?", a: "My home town is Hue.", phrases: ["My home town is …"]}
-      - {q: "What languages do you speak?", a: "I speak Vietnamese, English and a little French.", phrases: ["I speak … and …", "some", "a little", "a bit of"]}
+      - {q: "Hello! What's your name?", hint: "Hello, I'm … / My name's … Nice to meet you."}
+      - {q: "Where are you from?", hint: "I'm from …"}
+      - {q: "What's your home town?", hint: "My home town is … It's quite big / small."}
+      - {q: "What languages do you speak?", hint: "I speak … and a bit of …"}
     lines:
-      - emma: "Now it's your turn. I ask a question. Pause the video and answer. Then listen to Mai."
-        vi: "Đến lượt bạn: nghe câu hỏi, tạm dừng video và trả lời; sau đó nghe Mai trả lời."
-      - {emma: "What's your name?", focus: 0, pause: 1.5}
-      - {mai: "My name's Mai.", say: "My name's My.", reveal: 0}
-      - {emma: "Where are you from?", focus: 1, pause: 1.5}
-      - {mai: "I'm from Vietnam.", reveal: 1}
-      - {emma: "What's your home town?", focus: 2, pause: 1.5}
-      - {mai: "My home town is Hue.", say: "My home town is Whey.", reveal: 2}
-      - {emma: "What languages do you speak?", focus: 3, pause: 1.5}
-      - {mai: "I speak Vietnamese, English and a little French.", reveal: 3}
-      - emma: "Great. Now write four sentences about you, like exercise 2a, and say them out loud."
-        vi: "Tốt lắm. Giờ viết bốn câu về bạn như bài 2a, rồi đọc to."
+      - {emma: "Now it's your turn. Listen to the questions. Pause after each question, and answer.", vi: "Đến lượt bạn. Nghe câu hỏi, tạm dừng sau mỗi câu và trả lời."}
+      - {tom: "Hello! What's your name?", focus: 0, vi: "Bạn tên là gì?", pause: 1}
+      - {mai: "Where are you from?", focus: 1, vi: "Bạn đến từ đâu?", pause: 1}
+      - {tom: "What's your home town?", focus: 2, vi: "Quê bạn ở đâu?", pause: 1}
+      - {mai: "What languages do you speak?", focus: 3, vi: "Bạn nói những ngôn ngữ nào?", pause: 1}
 
-  - kind: bullets
-    chapter: "Ghi nhớ"
-    heading: "Remember"
-    heading_vi: "Ghi nhớ"
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
     items:
-      - {en: "I'm Mai. / My name's Mai.", vi: "Nói tên"}
-      - {en: "I'm from Vietnam. My home town is Hue.", vi: "Nơi đến và quê"}
-      - {en: "I speak Vietnamese and a little English.", vi: "Ngôn ngữ — some, a little, a bit of"}
-      - {en: "He's from Wales. She's from Japan. His / Her home town is …", vi: "Nói về người khác: he, she, his, her"}
-      - {en: "Next video: letters, numbers and addresses (page 8)", vi: "Video sau: chữ cái, số, địa chỉ (trang 8)"}
+      - {w: "a bit", pos: "phr", vi: "một chút — I speak a bit of French."}
+      - {w: "country", pos: "n", vi: "đất nước — Japan is a country."}
     lines:
-      - {emma: "Let's remember. To say your name: I'm Mai, or My name's Mai.", say: "Let's remember. To say your name: I'm My, or My name's My.", focus: 0}
-      - {emma: "To say where you're from: I'm from Vietnam. My home town is Hue.", say: "To say where you're from: I'm from Vietnam. My home town is Whey.", focus: 1}
-      - {emma: "For languages: I speak Vietnamese and a little English.", focus: 2}
-      - {emma: "For other people: he's from, she's from, his home town, her home town.", focus: 3}
-      - {emma: "In the next video, we learn letters, numbers and addresses. See you soon!", focus: 4, vi: "Video sau: chữ cái, số và địa chỉ. Hẹn gặp lại!"}
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "a bit", focus: 0}
+      - {emma: "country", focus: 1}
+      - {emma: "Well done! In the next video, we practise letters, numbers and addresses.", vi: "Giỏi lắm! Video sau: luyện chữ cái, số và địa chỉ."}

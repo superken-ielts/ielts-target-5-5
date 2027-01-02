@@ -411,7 +411,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - E2E: thẻ A2 có 55 video; Unit 13 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
   - *Đợt 69:* **Unit 14 — 4 video (50:50)** (P2-106): `U14-lesson-1` (Reading · Exercising your brain), `U14-lesson-2` (Listening · Barry Cox), `U14-target` (Speaking · Plan a weekend break), `U14-explore` (Explore Writing · really, ways to learn languages, an email to an old friend); phát audio gốc 3.50–3.57 có phụ đề từng câu.
     - E2E: thẻ A2 có 59 video; Unit 14 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
-  - **Đủ sách (đợt 69):** Intro và Unit 1–14, 59 video, 10 giờ 51 phút; riêng đợt 62–69 (Unit 7–14) 32 video, 6 giờ 33 phút. Trang Look again không có video riêng (file 08 mục 6.1). Intro và Unit 1–2 (11 video) còn theo khuôn cũ: chưa có bảng từ A2, rất ít hình trong sách, chưa có phụ đề audio; Unit 3 (4 video) chỉ thiếu phụ đề audio. Làm lại khi người học muốn.
+  - **Đủ sách (đợt 69):** Intro và Unit 1–14, 59 video, 10 giờ 51 phút; riêng đợt 62–69 (Unit 7–14) 32 video, 6 giờ 33 phút. Trang Look again không có video riêng (file 08 mục 6.1). Intro và Unit 1–2 (11 video) còn theo khuôn cũ: chưa có bảng từ A2, rất ít hình trong sách, chưa có phụ đề audio; Unit 3 (4 video) chỉ thiếu phụ đề audio. Làm lại từ đợt 71 (P2-109 trở đi).
 - [x] **P2-54** **GENKI Unit 0 làm lại: 19 video ngắn, chữ sáng theo chỗ đang đọc** (19 video, 1:10:43), theo góp ý của người học: chữ trên màn hình không khớp lời Emma, giọng Nhật đọc mà không có lời dịch, học quá nhanh, cả đoạn hiện một lúc nên không biết đang đọc tới đâu, không nói bài học để làm gì. Chi tiết: file 07 mục 4.
   - 19 video 2–5 phút thay 5 video 6–8 phút: Start here (Unit 0 học gì, để làm gì, cách xem video), Hiragana 1–9 (nguyên âm, từng cặp hàng, luyện tập, ゛゜, âm ghép, っ và trường âm), Katakana 1–4 (hàng ア–ホ, hàng マ–ン và cả bảng, dấu và ー, từ mượn và chữ Hán), Greetings 1–3 (câu chào, tạm biệt – ở nhà – bữa ăn – gặp lần đầu, luyện 10 tình huống), Numbers 1–2. Mỗi video mở đầu bằng "học gì, để làm gì".
   - Cảnh `jp`: tầng 2–3 hiện đúng câu đang nói (lời Emma + bản dịch tiếng Việt; câu tiếng Nhật và audio sách + nghĩa tiếng Anh, tiếng Việt); chữ đang đọc nền cam, chữ vừa đọc nền xanh nhạt, romaji sáng theo; `wait` / `echo` có nhãn YOUR TURN và vòng đếm ngược.
@@ -765,6 +765,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Lệnh `subs` báo ⚠ khi đoạn nghe cắt giữa một câu phụ đề (`subs.unheard`, `subs.cut_lines`); test của A2 chặn từ Unit 4.
   - Soát lại số bài trên trang với video Unit 7–14: `U13-explore` còn thiếu Explore Speaking 4b (nói câu 1–10 và trả lời), đã thêm (16:01).
 - [ ] **P2-108** Ba đoạn nghe của IELTS Target 5.0 cũng hiện thừa vài chữ phụ đề lúc bắt đầu hoặc kết thúc đoạn: `U04-listening-1` (cảnh 6), `U12-listening-2` (cảnh 13), `U12-listening-4` (cảnh 5). Tách câu trong `work/subs.json` của sách rồi dựng lại ba video. Xong thì đưa cảnh báo `subs.cut_lines` vào lệnh `check` cho mọi sách.
+- [x] **P2-109** **Giai đoạn 0 (English Unlimited A2) Intro: làm lại 3 video theo khuôn mới** (đợt 71), theo yêu cầu người học: "làm lại luôn rồi tiếp tục unit khác". Chi tiết: [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.8.
+  - `U00-introductions` 6:59; `U00-letters-numbers` 10:43; `U00-personal-info` 7:08; tổng 24:50 (bản cũ 19:24).
+  - Đủ mọi bài trên trang 7–9 và phiếu tr. 122, hình trong sách ở mọi video, đáp án hiện sau, phụ đề audio 1.1–1.6, 7 từ A2; không có khoảng lặng từ 3 giây.
+  - Test: thêm `U00` vào `A2_ANSWERS_AFTER` (ba video, `A2_PARTS`); phụ đề audio, `check`, `subs` và khoảng lặng kiểm cả Intro (`A2_NOT_REDONE` giữ các unit chưa làm lại)
+  - Không làm được hoặc làm khác sách: lời ghi tr. 148 (bài Listening 1b nghe lại từng ô thay cho đọc lời ghi), Grammar reference tr. 131 (cách dùng can tự soạn).
 
 ### Cổng G2
 

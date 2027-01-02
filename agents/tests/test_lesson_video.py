@@ -975,7 +975,10 @@ def _check_answers_after(lesson):
 
 # Giai đoạn 0, unit làm theo khuôn "đáp án hiện sau" → (audio của bốn bài học, số từ A2 của unit trong bảng từ của sách).
 # Bộ CD thiếu 1.33, 1.36, 1.39, 1.51 (book.json › missing); 1.43–1.44, 1.54–1.56, 2.11–2.14 thuộc Look again.
+A2_PARTS = {"U00": ("introductions", "letters-numbers", "personal-info")}   # Intro có ba video
+A2_NOT_REDONE = {"U01", "U02", "U03"}   # video dựng trước đợt 48: chưa có phụ đề audio, còn khoảng lặng (làm lại dần từ đợt 71)
 A2_ANSWERS_AFTER = {
+    "U00": ({"1.1", "1.2", "1.3", "1.4", "1.5", "1.6"}, 7),   # Intro: ba video, đợt 71
     "U03": ({"1.31", "1.32", "1.34", "1.35", "1.37", "1.38", "1.40", "1.41", "1.42"}, 11),
     "U04": ({"1.45", "1.46", "1.47", "1.48", "1.49", "1.50", "1.52", "1.53"}, 31),
     "U05": ({f"2.{n}" for n in range(1, 11)}, 59),
@@ -1004,7 +1007,7 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit, capsys):
     from lesson_video import subs, wordlist
     built = {x["id"]: x for x in json.loads((EU_A2 / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
     paths = sorted((EU_A2 / "lessons").glob(f"{unit}-*.yaml"))
-    assert [p.stem for p in paths] == [f"{unit}-{part}" for part in ("explore", "lesson-1", "lesson-2", "target")]
+    assert [p.stem for p in paths] == [f"{unit}-{part}" for part in A2_PARTS.get(unit, ("explore", "lesson-1", "lesson-2", "target"))]
     tracks = set()
     for path in paths:
         lesson = sc.load(path)
@@ -1015,7 +1018,7 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit, capsys):
         assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
         assert built[lesson.id]["duration"] >= 5 * 60, lesson.id   # không giới hạn trên (đợt 33)
         assert built[lesson.id]["engine"] == "kokoro", lesson.id   # file giọng hỏng thì công cụ đọc bằng Flite (đợt 61)
-        assert subs.cut_lines(lesson, EU_A2) == [], lesson.id      # phụ đề không hiện câu mà đoạn nghe đã cắt (đợt 70)
+        assert unit in A2_NOT_REDONE or subs.cut_lines(lesson, EU_A2) == [], lesson.id   # phụ đề không hiện câu mà đoạn nghe đã cắt (đợt 70)
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
     want_tracks, n_words = A2_ANSWERS_AFTER[unit]
     assert tracks == want_tracks                                          # đủ audio của bốn bài học
@@ -1023,7 +1026,7 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit, capsys):
     assert wordlist.missing(EU_A2, unit) == []
     if unit == "U05":
         assert built["U05-lesson-2"]["duration"] > 10 * 60                 # bài 5.2 không bị cắt cho vừa 10 phút
-    if unit >= "U06":   # đợt 61: như video sách IELTS từ Unit 6 — lệnh check không báo ⚠, không có khoảng lặng từ 3 giây
+    if unit not in A2_NOT_REDONE | {"U04", "U05"}:   # đợt 61: như video sách IELTS từ Unit 6 — lệnh check không báo ⚠, không có khoảng lặng từ 3 giây
         assert cli.main(["check", *map(str, paths)]) == 0 and "⚠" not in capsys.readouterr().out
         assert _long_silences({p.stem: p.with_suffix(".mp4") for p in paths}) == {}
 
@@ -1539,8 +1542,8 @@ def test_unit4_on_book_audio_always_shows_the_words():
     for bdir in sorted(p for p in (ROOT / "books").iterdir() if (p / "lessons").is_dir()):
         reviewed = subs.load_reviewed(bdir)
         for path in sorted((bdir / "lessons").glob("U*.yaml")):
-            if int(re.match(r"U(\d+)", path.stem).group(1)) < 4:
-                continue
+            if int(re.match(r"U(\d+)", path.stem).group(1)) < 4 and (bdir != EU_A2 or path.stem[:3] in A2_NOT_REDONE):
+                continue   # English Unlimited A2: Intro và Unit 1–3 làm lại dần từ đợt 71
             for scene in sc.load(path).scenes:
                 for ln in scene.lines:
                     if not ln.track or scene.kind == "jp":
