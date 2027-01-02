@@ -302,6 +302,9 @@ trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.1–1.6, 7 t
 **Đợt 72 (02/01/2027):** làm lại 4 video Unit 1 của English Unlimited A2 theo khuôn mới (người học: "làm lại luôn rồi tiếp tục unit khác"): 45:09, đủ bài
 trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.7–1.19, 27 từ A2. File 08 mục 6.8.
 
+**Đợt 73 (02/01/2027):** làm lại 4 video Unit 2 của English Unlimited A2 theo khuôn mới (người học: "làm lại luôn rồi tiếp tục unit khác"): 44:43, đủ bài
+trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.21–1.26, 31 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và

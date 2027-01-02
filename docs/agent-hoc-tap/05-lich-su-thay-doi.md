@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 73 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 2 — làm lại video theo khuôn mới
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 72 (đã lên `main`). Checklist P2-111; chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.8.
+
+### Yêu cầu
+
+Người học: "làm lại luôn rồi tiếp tục unit khác" — dựng lại Intro và Unit 1–3 của English Unlimited A2 Elementary cho giống các unit sau, xong phần nào đẩy
+`main` phần đó. Đợt này: Unit 2 (sách in tr. 18–24).
+
+### Đã làm
+
+- **`U02-lesson-1`** (8:17 → 15:40): bốn ảnh A–D, bốn người kể nhớ gì khi xa nhà (1.21: đoán, nghe kiểm tra, rồi vừa nghe vừa đọc từng người), bạn nhớ gì; email của Scott; cuộc gọi của Carly và Scott (1.22: họ nói về gì, Scott vui lòng mang gì, đọc trọn lời thoại theo audio), heavy – light, full – empty, old – new; khung lời mời, lời nhờ và câu trả lời, tám lời mời, lời nhờ nữa; a / an / some (1.23) và ba quy tắc; âm tiết, trọng âm (1.24); hai tình huống đóng vai.
+- **`U02-lesson-2`** (6:50 → 10:46): bạn ngủ ở đâu khi đi xa; lời giới thiệu Sofasurfing.com và hai hồ sơ của Melek, Fiona đọc trọn (khung đỏ theo câu), điểm chung của hai người; hiện tại đơn khẳng định (1.25), email của Fiona (tám động từ, rồi đọc cả thư); năm câu đúng – sai về Tom; interested in / would like to / want to; tính từ trái nghĩa; viết hồ sơ, hồ sơ mẫu của Tom và Mai, kể về hai người.
+- **`U02-target`** (6:06 → 7:21): ảnh Istanbul, email của Akira (đọc theo câu) và hai câu hỏi; Koji tới nhà Erkan (1.26): Erkan hỏi về gì, năm câu hỏi – câu trả lời; đổi câu nói về mình thành câu hỏi khách; chuẩn bị và hai hội thoại (Mai tiếp Emma ở Huế, Tom tiếp Mai ở Đà Lạt), người học làm chủ nhà.
+- **`U02-explore`** (6:37 → 10:56): in với nơi chốn, thời gian, ngôn ngữ (bảy câu, sáu cụm từ, tám câu thiếu in, câu của người học); câu đố tìm trang trong sách; năm từ loại trong đoạn văn của Fiona, chữ viết tắt trong từ điển; ba email của Ju-Yung và Erkan đọc theo câu, lời chào và lời kết, ba câu hỏi cho chủ nhà, chữ viết hoa; email của Tom và thư trả lời của chủ nhà.
+- **Khác bản cũ**: bản đợt 21 mở đáp án theo từng câu, không có phụ đề audio, bảng từ A2, không có hình trong sách; bỏ Listening 4c (tr. 18), Grammar 6 và Writing 3 (tr. 21), câu đố Independent learning 1 (tr. 23).
+- **Phụ đề audio**: soát 1.21–1.26 (95 câu) vào `work/subs.json`; **từ A2**: 31 từ ở cảnh `words` (15, 7, 5, 4), cũng là thẻ từ của tab Sách.
+- Không làm được hoặc làm khác sách: lời ghi tr. 149 (bài Listening 4c đọc theo lời chép từ audio), track 1.27 (bài 3b nghe lại đúng năm đoạn đó của 1.26), các trang 131–160 mà câu đố tr. 23 hỏi tới, Grammar reference tr. 133–134.
+- Mỗi video dựng xong được đo khoảng lặng, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U02-lesson-1`, `U02-lesson-2`, `U02-target`, `U02-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video dựng lại, thẻ từ |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề 1.21–1.26 |
+| `agents/tests/test_lesson_video.py` | `U02` vào `A2_ANSWERS_AFTER` (6 track, 31 từ A2), bỏ khỏi `A2_NOT_REDONE` |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 73 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 203 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check`, `subs` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 72 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 1 — làm lại video theo khuôn mới
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 71 (đã lên `main`). Checklist P2-110; chi tiết ở

@@ -976,10 +976,11 @@ def _check_answers_after(lesson):
 # Giai đoạn 0, unit làm theo khuôn "đáp án hiện sau" → (audio của bốn bài học, số từ A2 của unit trong bảng từ của sách).
 # Bộ CD thiếu 1.33, 1.36, 1.39, 1.51 (book.json › missing); 1.43–1.44, 1.54–1.56, 2.11–2.14 thuộc Look again.
 A2_PARTS = {"U00": ("introductions", "letters-numbers", "personal-info")}   # Intro có ba video
-A2_NOT_REDONE = {"U02", "U03"}   # video dựng trước đợt 48: chưa có phụ đề audio, còn khoảng lặng (làm lại dần từ đợt 71)
+A2_NOT_REDONE = {"U03"}   # video dựng trước đợt 48: chưa có phụ đề audio, còn khoảng lặng (làm lại dần từ đợt 71)
 A2_ANSWERS_AFTER = {
     "U00": ({"1.1", "1.2", "1.3", "1.4", "1.5", "1.6"}, 7),   # Intro: ba video, đợt 71
     "U01": ({"1.7", "1.8", "1.9", "1.10", "1.11", "1.12", "1.13", "1.14", "1.15", "1.16", "1.17", "1.18", "1.19"}, 27),   # làm lại ở đợt 72
+    "U02": ({"1.21", "1.22", "1.23", "1.24", "1.25", "1.26"}, 31),   # CD thiếu 1.27; làm lại ở đợt 73
     "U03": ({"1.31", "1.32", "1.34", "1.35", "1.37", "1.38", "1.40", "1.41", "1.42"}, 11),
     "U04": ({"1.45", "1.46", "1.47", "1.48", "1.49", "1.50", "1.52", "1.53"}, 31),
     "U05": ({f"2.{n}" for n in range(1, 11)}, 59),

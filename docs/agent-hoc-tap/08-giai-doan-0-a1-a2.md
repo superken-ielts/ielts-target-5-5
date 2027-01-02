@@ -162,9 +162,9 @@ chép vào `books/` rồi làm như A2:
   - đợt 61: Unit 6 · What would you like? (4 video), đủ mọi bài tập có trang trong bản quét, theo khuôn của Unit 5;
   - đợt 62–69: Unit 7–14 (32 video, 6 giờ 33 phút), xong cả sách: 59 video;
   - đợt 71: làm lại Intro (3 video) theo khuôn mới, người học: "làm lại luôn rồi tiếp tục unit khác";
-  - đợt 72: làm lại Unit 1 · People in your life (4 video), cả sách nay 11 giờ 15 phút;
-  - Unit 2 (4 video) chưa có bảng từ, vẫn mở đáp án theo từng câu, bỏ vài bài để giữ dưới 10 phút; Unit 3 chưa có phụ đề
-    audio: làm lại tiếp từ đợt 73.
+  - đợt 72: làm lại Unit 1 · People in your life (4 video);
+  - đợt 73: làm lại Unit 2 · Away from home (4 video), cả sách nay 11 giờ 31 phút;
+  - Unit 3 (đợt 34) đã theo khuôn mới nhưng chưa có phụ đề audio, còn khoảng lặng dài: sửa ở đợt 74.
 - **A1 Starter** (P2-52): repo chưa có sách (đã gỡ ngày 26/10).
 - Đề Achievement test và đề mẫu A2 Key: nếu người học đặt file vào thư mục sách, khai thêm vào `files` và `refs` của
   bốn mục test.
@@ -353,6 +353,10 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 | bow, bows (cúi chào) | `bough`, `boughs` | Viết `bouzz` bị đọc như "booze" — soát bằng `phonemes` trước khi dựng |
 | Junko · Akio · Rumi · Huy | `Joon-ko` · `Ah-kee-oh` · `Roomi` · `Hwee` | Sơ đồ bạn bè tr. 11, em trai của Mai |
 | Seung-wan · Uppsala · Agata | `Sung-wahn` · `Oop-sah-la` · `Ah-gah-ta` | Explore Unit 1 |
+| Ireland · Galway · the USA | `Eye-er-land` · `Gall-way` · `the you ess eigh` | Unit 2 (đợt 73) |
+| Sofasurfing.com | `sofa surfing dot com` | Trang web trong sách |
+| he / she says | `sez` | `says` bị đọc dài |
+| Angharad · Eid-al-Fitr | `Ang-harrad` · `Eed al Fitter` | Tên người tr. 18, ngày lễ tr. 24 |
 
 ### 6.7 Lỗi đã gặp
 
@@ -481,6 +485,10 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Cách đọc tự viết (`say`) cũng phải qua lệnh `phonemes`: `bouzz` (bows) ra /buːz/; phát hiện sau khi dựng, sửa thành `boughs` và dựng lại.
   - Lời hội thoại dài in một cột (1.19) để nguyên một hình thì chữ nhỏ: chia hai cảnh `figure`, mỗi cảnh nửa lời.
   - Ảnh người có khung chữ chồng lên (hồ sơ Roberto, Adam): cắt ảnh bên trong mép khung chữ để ảnh sạch.
+- Đợt 73 (Unit 2):
+  - Email in nghiêng (tr. 24): `image.rotate` −1,7 và 1,3 độ rồi đo `clip`, `box` trên trang đã xoay — khung đỏ theo câu mới thẳng dòng.
+  - Bài "thêm in vào câu" (Keyword 2a): câu của sách hiện ở cảnh `figure` để làm; cảnh `blanks` có sẵn chỗ trống thì lộ vị trí, nên chỉ dùng để hiện đáp án.
+  - Thiếu track nghe kiểm tra (1.27): cắt đúng năm cặp hỏi – đáp từ 1.26, kiểm tra bằng các đoạn đó trước khi hiện đáp án.
 
 ### 6.8 Độ phủ video
 
@@ -518,15 +526,22 @@ Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.7–1.1
 - `U01-explore` (11 cảnh có hình, 5 từ A2): từ OK: bốn ảnh, bốn hội thoại, bốn nghĩa, luyện và trả lời sáu câu; sáu cách chào, Hàn Quốc (1.17) và nước Anh (1.18), năm tình huống ở Việt Nam, các nền văn hóa khác; Maite và Krishnan (1.19: nghe, đọc lời theo audio), câu xin nhắc lại và câu kiểm tra, Sorry, which …?, who / where / when, hai hội thoại, năm câu của người học và hỏi lại.
 - Không làm được hoặc làm khác sách: bảng nghề tr. 145 (Vocabulary 6: bảy nghề tự chọn, có ba nghề trong bảng từ A2), Grammar reference tr. 132–133.
 
-#### U02 · Away from home — 4/5 phần có video, 4 video, 27:51 (đợt 21)
+#### U02 · Away from home — 4/5 phần có video, 4 video, 44:43 (đợt 73: làm lại, bản cũ 27:51)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 18–19 | `U02-lesson-1` — Listening · I miss my friends: offers, requests, a / an / some | 8:17 | 14 |
-| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 20–21 | `U02-lesson-2` — Reading · Sofasurfing: present simple, interests and wants | 6:50 | 13 |
-| Target activity · nhiệm vụ nói | sách tr. 22 | `U02-target` — Speaking · Take care of a guest | 6:06 | 9 |
-| Explore Writing · từ khoá và viết | sách tr. 23–24 | `U02-explore` — Explore Writing · in, an email to ask for something | 6:37 | 13 |
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 18–19 | `U02-lesson-1` — Listening · I miss my friends; Would you like …? offers, requests, a / an / some | 15:40 | 18 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 20–21 | `U02-lesson-2` — Reading · Sofasurfing: two profiles, present simple, interests and wants | 10:46 | 15 |
+| Target activity · nhiệm vụ nói | sách tr. 22 | `U02-target` — Speaking · Take care of a guest: offers, interests, What would you like to do? | 7:21 | 10 |
+| Explore Writing · từ khoá và viết | sách tr. 23–24 | `U02-explore` — Explore Writing · in, finding information, an email to a host | 10:56 | 15 |
 | Look again · ôn tập và tự đánh giá | sách tr. 25 | không làm video riêng (mục 6.1) | — | — |
+
+Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.21–1.26 phát đủ, có phụ đề từng câu:
+- `U02-lesson-1` (9 cảnh có hình, 15 từ A2): bốn ảnh A–D, bốn người kể nhớ gì khi xa nhà (1.21: đoán, nghe kiểm tra, rồi vừa nghe vừa đọc từng người), bạn nhớ gì; email của Scott; cuộc gọi của Carly và Scott (1.22: họ nói về gì, Scott vui lòng mang gì, đọc trọn lời thoại theo audio), heavy – light, full – empty, old – new; khung lời mời, lời nhờ và câu trả lời, tám lời mời, lời nhờ nữa; a / an / some (1.23) và ba quy tắc; âm tiết, trọng âm (1.24); hai tình huống đóng vai.
+- `U02-lesson-2` (9 cảnh có hình, 7 từ A2): bạn ngủ ở đâu khi đi xa; lời giới thiệu Sofasurfing.com và hai hồ sơ của Melek, Fiona đọc trọn (khung đỏ theo câu), điểm chung của hai người; hiện tại đơn khẳng định (1.25), email của Fiona (tám động từ, rồi đọc cả thư); năm câu đúng – sai về Tom; interested in / would like to / want to; tính từ trái nghĩa; viết hồ sơ, hồ sơ mẫu của Tom và Mai, kể về hai người.
+- `U02-target` (3 cảnh có hình, 5 từ A2): ảnh Istanbul, email của Akira (đọc theo câu) và hai câu hỏi; Koji tới nhà Erkan (1.26): Erkan hỏi về gì, năm câu hỏi – câu trả lời; đổi câu nói về mình thành câu hỏi khách; chuẩn bị và hai hội thoại (Mai tiếp Emma ở Huế, Tom tiếp Mai ở Đà Lạt), người học làm chủ nhà.
+- `U02-explore` (12 cảnh có hình, 4 từ A2): in với nơi chốn, thời gian, ngôn ngữ (bảy câu, sáu cụm từ, tám câu thiếu in, câu của người học); câu đố tìm trang trong sách; năm từ loại trong đoạn văn của Fiona, chữ viết tắt trong từ điển; ba email của Ju-Yung và Erkan đọc theo câu, lời chào và lời kết, ba câu hỏi cho chủ nhà, chữ viết hoa; email của Tom và thư trả lời của chủ nhà.
+- Không làm được hoặc làm khác sách: lời ghi tr. 149 (bài Listening 4c đọc theo lời chép từ audio), track 1.27 (bài 3b nghe lại đúng năm đoạn đó của 1.26), các trang 131–160 mà câu đố tr. 23 hỏi tới, Grammar reference tr. 133–134.
 
 #### U03 · Your time — 4/5 phần có video, 4 video, 43:22 (đợt 22; đợt 34: đủ mọi bài, đáp án hiện sau, bảng từ A2)
 
@@ -774,7 +789,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.50–3.57 phát đủ, 
 Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án tất cả sau khi đọc xong bài nếu có, hiện tại đa số hiển thị đáp
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
-`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (Intro, U01, U03–U14:
+`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (Intro, U01–U14:
 audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
 ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
@@ -796,7 +811,7 @@ ngay sau hiện lại đủ đáp án (`compare`, hội thoại `letter`, hình 
 
 **Bảng từ A2 cuối video.** Nguồn là bảng từ đi kèm sách, "Elementary Wordlist with English Profile"
 (`English Unlimited A2_Bilingual Wordlists/…Wordlist.xls`, trang "Unit order": từ, từ loại, cấp độ A1–B2, nghĩa, ví dụ,
-unit). Intro có 7 từ A2 (2, 3, 2), Unit 1 có 27, Unit 3 có 11, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
+unit). Intro có 7 từ A2 (2, 3, 2), Unit 1 có 27, Unit 2 có 31, Unit 3 có 11, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
 
 1. `cd agents && python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05`: in mỗi từ một
    dòng YAML `{w, pos, vi: ""}` kèm định nghĩa tiếng Anh và video đã có từ đó. Lần đầu cần `pip install -e '.[wordlist]'`
@@ -838,4 +853,4 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 2–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro. Đợt 72: 1.7–1.19 (153 câu), Unit 1.
+Video Unit 3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro. Đợt 72: 1.7–1.19 (153 câu), Unit 1. Đợt 73: 1.21–1.26 (95 câu), Unit 2.
