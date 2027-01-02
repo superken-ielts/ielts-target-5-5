@@ -1270,6 +1270,57 @@ def test_genki_unit0_videos_are_7_to_10_minutes_without_countdown():
         assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
 
 
+# Bài GENKI làm theo khuôn đợt 75 → (video của bài, bài tập trên trang sách phải có trong tiêu đề cảnh, track không dùng)
+GENKI_UNITS = {
+    "U04": (["listening", "speaking-1", "speaking-2", "speaking-3", "writing", "reading"],
+            "Dialogue I, Dialogue II, Dialogue III, I-A, I-B, I-C, I-D, II-A, II-B, II-C, III-A, III-B, III-C, IV-A, IV-B, IV-C, IV-D, "
+            "IV-E, V-A, V-B, VI-A, VI-B, VII-A, VII-B, VII-C, Grammar 1, Grammar 2, Grammar 3, Grammar 4, Grammar 5, Grammar 6, "
+            "Grammar 7, Grammar 8, Expression Notes, Culture Notes, Useful Expressions, Let's Find Out",
+            {"K04-08"}),          # bảng từ đọc ngược (Anh → Nhật): cùng 67 từ với K04-07, để người học tự đố bằng nút audio
+}
+
+
+@pytest.mark.skipif(not ja.available(), reason="chưa cài misaki[ja]")
+@pytest.mark.parametrize("unit", GENKI_UNITS)
+def test_genki_lesson_has_every_exercise_with_pictures_and_translations(unit, capsys):
+    """Đợt 75: từ bài 4, video GENKI đủ mọi bài tập của phiên (đợt 33, người học: "không đủ cover bài trong sách thì tăng thêm cho
+    đủ"), phát đủ audio của sách, tranh trong sách có khung đỏ, câu nào cũng có lời dịch, không đếm ngược, không có khoảng lặng từ
+    3 giây; kịch bản .yaml khớp bản nguồn `work/scripts/<id>.txt` — docs/agent-hoc-tap/07 mục 4.5, 4.7."""
+    import importlib.util
+    from lesson_video import cli, jpcard
+    names, exercises, unused = GENKI_UNITS[unit]
+    paths = [GENKI / "lessons" / f"{unit}-{n}.yaml" for n in names]
+    assert sorted((GENKI / "lessons").glob(f"{unit}-*.yaml")) == sorted(paths) and not list((GENKI / "lessons").glob(f"EP_{unit[1:]}_*"))
+    lessons = [sc.load(p) for p in paths]
+    book = json.loads((GENKI / "book.json").read_text(encoding="utf-8"))
+    acts = {a["id"]: a for s in book["sections"] for it in s["items"] for a in it["activities"]}
+    steps = {f"{unit}-{s}" for s in ("words", "part-b", "part-c", "read-write")}
+    assert {x.activity for x in lessons} == steps
+    assert {ln.track for x in lessons for s in x.scenes for ln in s.lines if ln.track} == {t for a in steps for t in acts[a]["tracks"]} - unused
+    headings = " | ".join(s.heading for x in lessons for s in x.scenes)
+    for name in exercises.split(", "):
+        assert re.search(rf"(?<![IV-]){re.escape(name)}(?![\w-])", headings), name
+    for x in lessons:
+        assert jpcard.overflow(x) == [], x.id
+        pictures = [s for s in x.scenes if s.image]                                                         # tranh trong sách ở mọi video
+        assert pictures and (x.id.endswith("listening") or any(it.get("box") or it.get("clip") for s in pictures for it in s.items)), x.id
+        for s in x.scenes:
+            k = 0
+            for ln in s.lines:
+                k = k if ln.focus is None else ln.focus
+                it = s.items[k]
+                assert not ln.wait and not ln.echo, x.id
+                assert ln.vi or it.get("vi"), (x.id, s.heading, ln.text or ln.track)
+                assert ln.en or it.get("en") or x.speakers.get(ln.speaker or "yuki").lang == "en", (x.id, s.heading, ln.text or ln.track)
+    assert cli.main(["check", *map(str, paths)]) == 0 and "⚠" not in capsys.readouterr().out
+    assert _long_silences({p.stem: p.with_suffix(".mp4") for p in paths}) == {}
+    spec = importlib.util.spec_from_file_location("gen_jp", GENKI / "work" / "scripts" / "gen_jp.py")
+    gen = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(gen)
+    for p in paths:
+        assert gen.generate(gen.HERE / f"{p.stem}.txt") == p.read_text(encoding="utf-8"), p.name   # sửa .txt rồi sinh lại, không sửa tay .yaml
+
+
 SELF_PACED = {
     "id": "T-6", "activity": "U01-speaking-vocab", "title": "Unit 2", "subtitle": "Speaking 1", "tag": "UNIT 2",
     "speakers": LESSON["speakers"],

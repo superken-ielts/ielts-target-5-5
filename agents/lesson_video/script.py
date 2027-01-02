@@ -22,9 +22,9 @@ from . import ja
 Kind = Literal["title", "bullets", "vocab", "match", "pairs", "qa", "compare", "errors", "practice",
                "order", "timing", "letter", "blanks", "mcq", "passage", "shadow", "jp", "figure", "words", "dictation"]
 
-# Cảnh có hình cắt từ trang sách (`image`): match (hình + cột đáp án), figure (hình lớn), bullets và blanks câu điền từ
-# (hình bên trái, nội dung bên phải)
-IMAGE_KINDS = ("match", "figure", "bullets", "blanks")
+# Cảnh có hình cắt từ trang sách (`image`): match (hình + cột đáp án), figure (hình lớn), bullets, blanks câu điền từ và
+# jp (hình bên trái, nội dung bên phải)
+IMAGE_KINDS = ("match", "figure", "bullets", "blanks", "jp")
 WORDS_MAX = 18   # cảnh words: 3 cột × 6 hàng
 DICT_MAX = 6     # cảnh dictation: 6 dòng
 
@@ -59,7 +59,9 @@ ITEM_KEYS: dict[str, tuple[str, ...]] = {
     "jp": ("jp",),                      # thẻ ba tầng (video N5): `jp` chữ Nhật có furigana, `romaji`, `en` giải thích, `vi` nghĩa;
                                         # "\n" trong `jp` / `romaji` là xuống dòng bắt buộc (bảng chữ: mỗi hàng một dòng);
                                         # nhiều thẻ thì dòng thoại chọn thẻ đang hiện bằng `focus`; `quiz: true` = thẻ đố
-                                        # nghe / đọc (câu Nhật đọc lên nhưng chưa hiện chữ, hoặc chữ Hán chưa có furigana; không đối chiếu)
+                                        # nghe / đọc (câu Nhật đọc lên nhưng chưa hiện chữ, hoặc chữ Hán chưa có furigana; không đối chiếu);
+                                        # cảnh có `image` thì hình sách ở nửa trái thẻ trắng (đợt 75): `box` / `label` như figure, `clip`
+                                        # = vùng trang hiện riêng cho thẻ đó (mỗi câu một tranh), thiếu thì cả hình của cảnh
 }
 # `read: <người nói>` (chỉ trong cảnh letter): người đó đọc nguyên đoạn `focus` của thư
 # `echo: true` (câu thoại): sau câu là khoảng lặng đếm ngược dài theo câu để người học nhắc lại (shadowing)
@@ -241,6 +243,13 @@ class Scene(_M):
         if self.kind == "blanks" and self.image and not any(it.get("q") for it in self.items):
             raise ValueError("cảnh blanks có `image` phải là câu điền từ (mục có `q`)")
         for it in self.items:
+            if "clip" in it:   # cảnh jp: mỗi thẻ một vùng riêng của trang
+                c = it["clip"]
+                if self.kind != "jp" or not self.image or self.image.grid > 1:
+                    raise ValueError("`clip` của mục chỉ dùng trong cảnh jp có `image` một tranh (grid 1)")
+                if not (isinstance(c, (list, tuple)) and len(c) == 4 and all(isinstance(v, (int, float)) for v in c)
+                        and c[0] < c[2] and c[1] < c[3]):
+                    raise ValueError(f"`clip` phải là [x0, y0, x1, y1] (điểm PDF): {c}")
             if "box" not in it:
                 continue
             if not self.image or self.image.grid > 1:

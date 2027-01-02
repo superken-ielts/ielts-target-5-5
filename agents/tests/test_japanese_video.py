@@ -443,3 +443,112 @@ def test_contracted_sounds_said_alone():
     if ja.available():
         assert ja.check_line("みょ", "みょ。", "myo") == []
         assert ja.phonemes("みょうじ。") != "mʲo."                       # chỉ khi cả câu là một âm ghép
+
+
+# ---------- hình trong sách ở nửa trái thẻ (đợt 75) ----------
+def _book_with_page(tmp_path):
+    """Sách giả một trang: nền trắng, ô vuông xanh ở (100, 100)–(200, 200), ô vàng ở (300, 300)–(400, 400)."""
+    import pymupdf
+    bdir = tmp_path / "book"
+    (bdir / "lessons").mkdir(parents=True)
+    doc = pymupdf.open()
+    page = doc.new_page(width=600, height=800)
+    page.draw_rect((100, 100, 200, 200), color=(0, 0, 1), fill=(0, 0, 1))
+    page.draw_rect((300, 300, 400, 400), color=(1, 1, 0), fill=(1, 1, 0))
+    doc.save(bdir / "book.pdf")
+    (bdir / "book.json").write_text(json.dumps({"title": "GENKI", "files": {"course-book": {"kind": "pdf", "path": "book.pdf", "pages": 1}},
+                                                "sections": []}), encoding="utf-8")
+    return bdir
+
+
+def _with_picture(**scene):
+    def patch(d):
+        d["scenes"] = [{"kind": "jp", "heading": "Practice I-A · What can you see?",
+                        "image": {"pdf": "course-book", "page": 1, "clip": [50, 50, 450, 450]},
+                        "items": [{"jp": "{銀行|ぎんこう}が あります。", "romaji": "Ginkoo ga arimasu.", "box": [100, 100, 200, 200]},
+                                  {"jp": "{病院|びょういん}が あります。", "romaji": "Byooin ga arimasu.", "clip": [290, 290, 410, 410]}],
+                        "lines": [{"emma": "Look at the town.", "vi": "Nhìn thành phố."},
+                                  {"yuki": "病院があります。", "focus": 1, "en": "There is a hospital.", "vi": "Có bệnh viện."}], **scene}]
+    return patch
+
+
+def test_jp_card_shows_a_book_picture_beside_the_words(tmp_path):
+    """Bài luyện của GENKI dựa vào tranh (khu phố, bản đồ, lịch): hình ở nửa trái thẻ trắng, khung đỏ theo `box` của thẻ, chữ
+    Nhật ở nửa phải; thẻ có `clip` thì hiện riêng vùng đó của trang."""
+    les = lesson(_with_picture())
+    slides = Slides(les, _book_with_page(tmp_path))
+    assert set(slides.images) == {0} and set(slides.card_images) == {(0, 1)}
+
+    def frame(focus, speaker, text, **kw):
+        return slides.render(timeline.Frame(0, focus, frozenset(), speaker, text, "Nhìn.", **kw), 0.2).convert("RGB")
+    half = jpcard.X0 + jpcard.PIC_W - 20
+    first, second = frame(None, "emma", "Look at the town."), frame(1, "yuki", "病院があります。", en="There is a hospital.", hl=(0, 1))
+
+    def count(img, ok, x0=0, x1=W):
+        return sum(n for n, p in img.crop((x0, 90, x1, 470)).getcolors(1 << 20) if ok(p))
+    blue, yellow = (lambda p: p[2] > 200 and p[0] < 60 and p[1] < 60), (lambda p: p[0] > 200 and p[1] > 200 and p[2] < 60)
+    red = lambda p: p[0] > 180 and p[1] < 60 and p[2] < 80
+    ink = lambda p: p == (0x0F, 0x25, 0x37)
+    assert count(first, blue, 0, half) > 2000 and count(first, yellow, 0, half) > 2000          # cả hình của cảnh
+    assert count(first, red, 0, half) > 200 and count(first, red, half) == 0                    # khung đỏ quanh ngân hàng, thẻ đầu chưa cần focus
+    assert count(second, blue) == 0 and count(second, yellow, 0, half) > 20000                  # thẻ 2: riêng vùng `clip`, to hơn
+    assert count(first, ink, half + 20) > 300 and count(second, ink, half + 20) > 300           # chữ Nhật ở nửa phải
+    it = les.scenes[0].items[0]
+    t1, t2, t3, jb, rb = jpcard.tiers(_draw(), it, pic=True)
+    assert t1[3] > jpcard.TIER1[3] and t1[3] < t2[1] < t2[3] < t3[1] < t3[3] <= H               # thẻ trắng cao hơn để hình to
+    assert all(sum(u.w for u in line) <= jpcard.TEXT_W - jpcard.PIC_W for line in jb.lines)
+
+
+def _draw():
+    from PIL import Image, ImageDraw
+    return ImageDraw.Draw(Image.new("RGB", (8, 8)))
+
+
+@pytest.mark.parametrize("patch", [
+    {"image": None},                                                                            # clip / box mà cảnh không có hình
+    {"items": [{"jp": "あ", "clip": [10, 10, 5, 20]}], "lines": [{"emma": "A."}]},              # vùng ngược
+    {"items": [{"jp": "あ", "clip": "trái"}], "lines": [{"emma": "A."}]},
+])
+def test_jp_picture_regions_are_checked(patch):
+    with pytest.raises(ValueError):
+        lesson(_with_picture(**patch))
+
+
+def test_card_clip_is_only_for_japanese_cards():
+    def patch(d):
+        d["scenes"] = [{"kind": "figure", "image": {"pdf": "course-book", "page": 1, "clip": [0, 0, 9, 9]},
+                        "items": [{"clip": [0, 0, 5, 5]}], "lines": [{"emma": "A."}]}]
+    with pytest.raises(ValueError, match="`clip` của mục"):
+        lesson(patch)
+
+
+def test_answer_dash_stays_with_its_sentence_and_tall_cards_are_reported():
+    """"— " đầu dòng trả lời không đứng riêng một dòng khi câu dài; thẻ quá nhiều dòng thì `overflow` báo (lệnh `check` in ⚠)."""
+    long = "5. {水曜日|すいようび}に {何|なに}が ありますか。\n— {中国語|ちゅうごくご}の クラスと {英語|えいご}の クラスと コンピューターの クラスが あります。"
+    lines = jpcard.layout(_draw(), long, 30, jpcard.TEXT_W - jpcard.PIC_W).lines
+    texts = ["".join(u.base for u in line) for line in lines]
+    assert not any(t.strip() in ("", "—") for t in texts) and any(t.startswith("— ") for t in texts)
+
+    def cards(n, **kw):
+        def patch(d):
+            q = "\n".join(f"{k + 1}. {{土曜日|どようび}}に どこに {{行|い}}きましたか。" for k in range(n))
+            d["scenes"] = [{"kind": "jp", "items": [{"jp": q, **kw}], "lines": [{"emma": "Read the questions."}]}]
+        return lesson(patch)
+    assert jpcard.overflow(cards(3, romaji="a\nb\nc")) == []
+    assert jpcard.overflow(cards(5)) == []                                  # bỏ romaji thì năm câu vừa thẻ
+    assert "cảnh 0, thẻ 0" in jpcard.overflow(cards(8))[0]
+
+
+@needs_misaki
+def test_check_hears_what_the_voice_will_really_say():
+    """Từ điển của misaki đọc ハツカ là "hatsuka" nhưng âm vị gửi cho Kokoro là "hakka": so cả âm vị, không chỉ cách đọc (đợt 75)."""
+    assert ja.phoneme_romaji("haʦɨka") == "hatsuka" and ja.phoneme_romaji("iʔpaiɕa") == "ippaisha" and ja.phoneme_romaji("ɲoː") == "nyoo"
+    assert ja.check_line("{二十日|はつか}", "二十日", "Hatsuka") == []
+    assert any("phát âm 'hakka'" in m for m in ja.check_line("{二十日|はつか}", "ハツカ", "Hatsuka"))
+    for text in ("はい、します。たいてい一時間ぐらいします。", "ミン、アン、ドゥック、ラン、フオン。", "きのう日本人の友だちに会いました。"):
+        assert ja._skeleton(ja.phoneme_romaji(ja.phonemes(text))) == ja._skeleton(ja.spoken_romaji(text)), text
+
+
+def test_words_read_alone_have_no_full_stop():
+    """Chữ cái đứng riêng cần 。 (は không bị đọc "wa"); từ dài hơn thì không: có 。 giọng đọc kéo thêm một hơi ở cuối (đợt 75)."""
+    assert [ja.as_said(x) for x in ("は", "へ", "にほん", "水曜日", "行きますか？", "か。")] == ["は。", "へ。", "にほん", "水曜日", "行きますか？", "か。"]

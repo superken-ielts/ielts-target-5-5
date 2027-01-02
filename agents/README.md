@@ -119,7 +119,8 @@ thêm hai thứ:
 - Phông Noto Sans CJK: `sudo apt install fonts-noto-cjk`; trên macOS dùng Hiragino.
 
 Chữ Nhật viết furigana `{漢字|かな}`. Lệnh `check` so cách đọc của misaki với furigana, so `romaji`, chặn chữ Latin
-trong câu Nhật. Chỗ bộ đọc sai (九時 → きゅうじ) thì viết `say` bằng kana. Tốc độ đặt riêng được: `speed` của người
+trong câu Nhật, in ⚠ khi chữ cao hơn thẻ (đợt 75). Cảnh `jp` có `image` thì hình cắt từ trang sách nằm ở nửa trái thẻ; từng thẻ có
+`box` (khung đỏ) hoặc `clip` (riêng một vùng của trang). Chỗ bộ đọc sai (九時 → きゅうじ) thì viết `say` bằng kana. Tốc độ đặt riêng được: `speed` của người
 nói hoặc của từng dòng.
 
 `--engine auto` (mặc định) dùng Kokoro khi tìm thấy model và giọng, không thì Flite. Dựng video thật thì ghi rõ

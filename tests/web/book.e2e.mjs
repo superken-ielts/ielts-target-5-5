@@ -1016,7 +1016,7 @@ try{
     const text = await card.textContent();
     assert.match(text, /JLPT N5 · CEFR A1/);
     assert.match(text, /286 track audio/);
-    assert.match(text, /25 video bài giảng/);                    // Unit 0: 7 video 7–10 phút, bài 1–3: 4 video kỹ năng, bài 4–5: 3 clip
+    assert.match(text, /28 video bài giảng/);                    // Unit 0: 7 video 7–10 phút, bài 1–3: 4 video kỹ năng, bài 4: 6 video (đợt 75), bài 5: 3 clip
     await card.locator(".btn-primary").click();
     await page.waitForSelector("#p-book .bk-next");
     const u0 = page.locator("#p-book .bk-unit", { hasText: "Unit 0" });             // học hệ chữ, chào hỏi, số đếm không cần mở sách
@@ -1030,6 +1030,10 @@ try{
     const mins = t => { const m = t.match(/· (\d+):\d\d$/); return m ? +m[1] : -1; };
     assert.ok(v0.every(t => mins(t) >= 7 && mins(t) <= 10), "video Unit 0 dài 7–10 phút: " + v0);     // đợt 27: gom 19 video ngắn thành 7
     assert.ok(vids.every(t => mins(t) >= 5), "video bài 1 dài 5–10 phút: " + vids);
+    const u4 = await page.locator("#p-book .bk-unit", { hasText: "Unit 4 · The First Date" }).locator(".bk-vids button").allTextContents();
+    assert.deepEqual(u4.map(t => t.replace(/^▶ ([A-Za-z]+(?: \d)?).*/, "$1")),      // đủ mọi bài tập của bài 4 (đợt 75), đúng thứ tự phiên
+      ["Listening", "Speaking 1", "Speaking 2", "Speaking 3", "Writing", "Reading"]);
+    assert.ok(u4.every(t => mins(t) >= 5), "video bài 4 từ 5 phút: " + u4);
     await u1.locator(".bk-vids button", { hasText: "Speaking" }).click();            // video Speaking → phiên Part B
     await page.waitForSelector("#p-book .bk-video");
     const act = page.locator("#p-book .bk-act").first();

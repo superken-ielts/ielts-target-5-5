@@ -222,12 +222,16 @@ class Slides:
         bj = self.bdir / "book.json"   # tên sách ở góc phải thanh đầu (IELTS Target 5.0, English Unlimited A2 …)
         self.book_title = str(json.loads(bj.read_text(encoding="utf-8")).get("title") or "") if bj.exists() else ""
         self.images: dict[int, Image.Image] = {}
+        self.card_images: dict[tuple[int, int], Image.Image] = {}   # cảnh jp: thẻ có `clip` riêng
         for i, sc in enumerate(lesson.scenes):
             if sc.image:
                 self.images[i] = self._crop(sc)
+                for k, it in enumerate(sc.items):
+                    if sc.kind == "jp" and it.get("clip"):
+                        self.card_images[i, k] = self._crop(sc, tuple(it["clip"]))
 
     # ---------- ảnh cắt từ trang sách ----------
-    def _crop(self, sc: Scene) -> Image.Image:
+    def _crop(self, sc: Scene, clip: Optional[tuple] = None) -> Image.Image:
         import pymupdf
 
         book = json.loads((self.bdir / "book.json").read_text(encoding="utf-8"))
@@ -238,7 +242,7 @@ class Slides:
             if not ch:
                 raise FileNotFoundError(f"không thấy {path} hay đoạn PDF chứa trang {page}")
             path, page = self.bdir / ch["path"], page - ch["from"] + 1
-        clip, turn = sc.image.clip, sc.image.rotate
+        clip, turn = clip or sc.image.clip, sc.image.rotate
         with pymupdf.open(path) as doc:
             pix = doc[page - 1].get_pixmap(dpi=200, **({} if turn else {"clip": pymupdf.Rect(*clip)}))
             pic = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
@@ -260,7 +264,9 @@ class Slides:
     def _picture(self, img, d, sc, fr, area, align="center") -> int:
         """Hình cắt từ trang sách, vừa khung `area` (x0, y0, x1, y1), canh giữa hoặc sát trái. Mục đang nói có `box` (điểm
         PDF như `clip`) thì đóng khung đỏ đúng vùng đó trên hình, kèm `label` nếu có. Trả về mép phải của hình."""
-        pic = self.images[fr.scene]
+        pic, clip = self.images[fr.scene], sc.image.clip
+        if (fr.scene, fr.focus or 0) in self.card_images:
+            pic, clip = self.card_images[fr.scene, fr.focus or 0], sc.items[fr.focus or 0]["clip"]
         x0, y0, x1, y1 = area
         s = min((x1 - x0) / pic.width, (y1 - y0) / pic.height)
         w, h = max(1, int(pic.width * s)), max(1, int(pic.height * s))
@@ -268,10 +274,11 @@ class Slides:
         py = int(y0 + (y1 - y0 - h) / 2)
         img.paste(pic.resize((w, h), Image.LANCZOS), (px, py))
         d.rectangle((px - 1, py - 1, px + w, py + h), outline=C["line"], width=1)
-        it = sc.items[fr.focus] if fr.focus is not None and fr.focus < len(sc.items) else None
+        at = fr.focus if fr.focus is not None or sc.kind != "jp" else 0   # cảnh jp: chưa `focus` là thẻ đầu
+        it = sc.items[at] if at is not None and at < len(sc.items) else None
         if it and it.get("box"):
             k = 200 / 72 * s           # pixmap 200 dpi (px / điểm PDF) × tỉ lệ thu phóng
-            cx, cy = sc.image.clip[0], sc.image.clip[1]
+            cx, cy = clip[0], clip[1]
             rects = [(max(px, px + (b[0] - cx) * k), max(py, py + (b[1] - cy) * k),
                       min(px + w, px + (b[2] - cx) * k), min(py + h, py + (b[3] - cy) * k)) for b in box_rects(it["box"])]
             for r in rects:     # từ rẽ góc trong ô chữ: nhiều đoạn khung, nhãn ở đoạn đầu

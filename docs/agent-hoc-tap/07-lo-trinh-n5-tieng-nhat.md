@@ -9,12 +9,13 @@ Tài liệu này gồm bốn phần:
 - cách làm video tiếng Nhật, độ phủ hiện tại và kế hoạch các bài sau:
   - Unit 0 có bảy video 7–10 phút, không đếm ngược, để học không cần mở sách (đợt 27; đợt 23 là 19 video ngắn,
     đợt 17 là năm video);
-  - bài 1–3 có bốn video kỹ năng 5–10 phút mỗi bài (đợt 16).
+  - bài 1–3 có bốn video kỹ năng 5–10 phút mỗi bài (đợt 16);
+  - bài 4 có sáu video, đủ mọi bài tập của bài, có tranh trong sách (đợt 75) — khuôn cho các bài sau.
 
 | Thành phần | Ở đâu |
 |---|---|
 | Sách, audio, hồ sơ lộ trình | `books/Genki/` — `book.yaml` (mẫu `lessons-v1`), `book.json`, `plan.json`, `report.md`, `web/` (đoạn PDF) |
-| Kịch bản và video | `books/Genki/lessons/U00-<nn>-<phần>.yaml` (Unit 0), `U0u-<kỹ năng>.yaml` (bài 1–3), `EP_0u_0p.yaml` (bài 4–5) + `.mp4`, `lessons.json` |
+| Kịch bản và video | `books/Genki/lessons/U00-<nn>-<phần>.yaml` (Unit 0), `U0u-<kỹ năng>.yaml` (bài 1–4), `EP_0u_0p.yaml` (bài 5) + `.mp4`, `lessons.json`; bản nguồn của bài 4 và bộ sinh ở `books/Genki/work/scripts/` (mục 4.7) |
 | Mẫu lộ trình khai hết trong `book.yaml` | `agents/book_ingest/lessons.py` |
 | Tiếng Nhật trong công cụ dựng video | `agents/lesson_video/ja.py` (furigana, cách đọc, romaji), `jpcard.py` (cảnh `jp`) |
 | Nhóm lộ trình trong tab Sách | `books/catalog.json › courses` (`ielts`, `ja-n5`) |
@@ -120,7 +121,7 @@ như bản thiết kế viết thì chưa đủ để học tới N5: tập quá
 - dựng lại cả 15 tập bằng `lesson_video`, sửa những chỗ ở mục 2.2–2.3;
 - đặt các tập vào một lộ trình lấy GENKI I làm trục (mục 3);
 - đợt 16: với bài 1–3, thay 9 tập 27–43 giây bằng 12 video 5–10 phút, mỗi bài bốn video Speaking, Writing,
-  Listening (phát audio gốc của sách) và Reading (mục 4.1). Bài 4–5 vẫn là tập ngắn của bản thiết kế.
+  Listening (phát audio gốc của sách) và Reading (mục 4.1). Bài 4–5 vẫn là tập ngắn của bản thiết kế (bài 4 làm lại ở đợt 75).
 
 ## 3. Lộ trình N5 trong tab Sách
 
@@ -235,14 +236,27 @@ Bài 1–3 có bốn video mỗi bài, mỗi video gắn vào phiên luyện đ�
   hơn một nhịp: Emma 0.9, Yuki và Takeshi 0.78, nghỉ 0.8 giây giữa hai câu, 1.5 giây giữa hai cảnh.
 - Part A và Workbook không có video riêng. Ngữ pháp của Part A được giảng trong Speaking và Writing.
 
-Bài 4–5 vẫn là 6 tập ngắn của bản thiết kế (đợt 15):
+Bài 4 (đợt 75) có sáu video, đủ mọi bài tập trên trang của bốn phiên:
+
+| Phiên | Video | Nội dung | Dài |
+|---|---|---|---|
+| Hội thoại & từ vựng | `U04-listening` | 67 từ của bảng 単語 với K04-07 (nghe tiếng Nhật, nghỉ, nghe nghĩa); ba hội thoại K04-01 / 03 / 05: câu hỏi → nghe từng câu có lời → đáp án → nhắc lại theo bản đọc chậm K04-02 / 04 / 06; えっ / あっ, không dùng あなた; nghe Takeshi kể cuối tuần, năm câu hỏi | 11:15 |
+| Part B (1/3) | `U04-speaking-1` | Ngữ pháp 1–2; I-A tranh khu phố, I-B chín câu hỏi, các thứ trong tuần, I-C lịch của Takeshi (K04-09), I-D; từ chỉ vị trí (tranh tr. 106), II-A bản đồ (K04-10), II-B căn phòng bừa bộn, II-C hai bản đồ A / B | 11:48 |
+| Part B (2/3) | `U04-speaking-2` | Ngữ pháp 3–4; III-A thầy Yamashita 25 năm trước (K04-11), III-B đoán giá, III-C đoán món ăn; IV-A mười lăm động từ (K04-12, 13), IV-B tuần của Mary (K04-14), IV-C, IV-D (K04-15, 16), IV-E | 12:27 |
+| Part B (3/3) | `U04-speaking-3` | Ngữ pháp 5–8; V-A đổi câu với も (K04-17), V-B chín tranh (K04-18), VI-A mấy tiếng (K04-19), VI-B; たくさん, と; nói liền bốn điểm | 8:36 |
+| Part C | `U04-writing` | まとめの練習 VII-A, B, C (hai lịch tr. 125–126), 調べてみよう, ngày tháng và từ chỉ thời gian tr. 127, ba ngày lễ tr. 114, đoạn văn tả khu phố, chính tả, lỗi hay gặp | 7:51 |
+| Đọc – viết | `U04-reading` | 14 chữ Hán (cách đọc, thứ tự nét trên hình), I-A, I-B, lời nhắn II, bài đọc III với Y04 (lần đầu không furigana, sắp xếp việc, rồi từng câu có nghĩa), IV-A, IV-B | 6:27 |
+
+Sáu video, **58:24**, 52 MB. K04-08 là cùng 67 từ đọc ngược Anh → Nhật: để người học tự đố bằng nút audio của phiên. Workbook
+(tr. 41–49, W04) không có video, như bài 1–3.
+
+Bài 5 vẫn là ba tập ngắn của bản thiết kế (đợt 15):
 
 | Bài | Part A | Part B | Part C | Tổng |
 |---|---|---|---|---|
-| 4 The First Date | `EP_04_01` あります / います, vị trí (0:38) | `EP_04_02` でした / ～ました, 時間, と (0:46) | `EP_04_03` khu nhà ở, cuối tuần (0:31) | 1:55 |
 | 5 A Trip to Okinawa | `EP_05_01` tính từ hiện tại, bổ nghĩa (0:46) | `EP_05_02` tính từ quá khứ, 好き, ましょう (0:45) | `EP_05_03` chuyến đi Đà Nẵng (0:36) | 2:07 |
 
-GENKI có 25 video. Bài 6–12 chưa có video.
+GENKI có 28 video. Bài 6–12 chưa có video.
 
 ### 4.2 Làm một video N5
 
@@ -259,6 +273,13 @@ GENKI có 25 video. Bài 6–12 chưa có video.
      câu, hoặc thêm `say`.
    - `track: K01-01` phát file nghe của sách (mã trong `book.json › files`). `start` / `end` cắt một đoạn; `note` hiện
      cạnh nhãn "BOOK AUDIO · K01-01".
+   - **Hình trong sách** (đợt 75): cảnh có `image: {pdf: course-book, page: <trang PDF>, clip: [x0, y0, x1, y1]}` thì hình nằm ở nửa
+     trái thẻ trắng, chữ Nhật ở nửa phải, hai tầng dưới thu lại cho hình to. Thẻ có `box` thì chỗ đó trên hình có khung đỏ
+     (`box` là danh sách khung thì vẽ hết), thẻ có `clip` riêng thì chỉ hiện vùng đó của trang (mỗi câu một tranh). Trang PDF = trang
+     in + 8; đo tọa độ bằng cách cắt vùng đó ra ảnh có kẻ lưới 20 điểm.
+   - **Câu luyện tập có audio** (đợt 75): track 練習 của sách đọc số câu, câu hỏi, tiếng "bíp", nghỉ khoảng 2 giây rồi đáp án. Mỗi câu
+     hai thẻ: thẻ câu hỏi (đoạn từ câu hỏi tới trước đáp án, người học trả lời trong lúc nghỉ), thẻ có thêm đáp án (đoạn đáp án, tô
+     sáng đáp án). Bài không có audio thì Yuki và Takeshi hỏi đáp như vậy, nghỉ 1,8 giây sau câu hỏi.
    - `quiz: true` là thẻ đề: câu hỏi nghe, giá tiền viết bằng chữ Hán để tự đọc… Thẻ đề không bị kiểm cách đọc và được
      để chữ Hán không furigana. Thẻ đáp án đặt ngay sau.
    - Thẻ `× …` là câu sai: không ai đọc, không có romaji. Thẻ `○ …` ngay sau là câu đúng.
@@ -293,6 +314,8 @@ GENKI có 25 video. Bài 6–12 chưa có video.
    - chữ Latin trong câu Nhật, trừ chữ có cách đọc như `{DC|ディーシー}`;
    - `focus` ngoài số thẻ;
    - giọng không phải `jf_*` / `jm_*`.
+
+   Lệnh in ⚠ khi chữ cao hơn thẻ (đợt 75: năm câu hỏi có furigana trên một thẻ bị mất câu cuối): chia thẻ, hoặc bỏ romaji của thẻ đó.
 4. Lời Emma có từ Nhật hoặc tên riêng thì viết lại trong `say` cho giọng Anh (mục 2.3). Kiểm bằng
    `k.tokenizer.phonemize(text, "en-gb")`.
 5. Xem trước không tiếng: `--engine silent --out /tmp/x --work /tmp/x/w`, mở `f*.png`.
@@ -440,23 +463,38 @@ GENKI có 25 video. Bài 6–12 chưa có video.
   được. Sửa: mỗi câu chào một dòng `start` / `end`, `step: 0`; câu chào cả hai lời đều sáng, tầng 2 hiện lời dịch.
 - **Romaji nhiều dòng không sáng** (`a i u e o\nka ki …`): xuống dòng bị tính là vạch ngăn kiểu `·`, nên cả dòng là một
   chữ. Sửa: chỉ `· / | — ,` mới đổi cách chia; xuống dòng luôn ngăn hai chữ.
+- **Đợt 75 (bài 4):**
+  - **Số đếm + 半 viết kana bị đọc "wa"**: しちじかんはん đọc thành "shichi jikan wa n". `check` không bắt được khi câu chỉ tô một phần
+    thẻ (không so romaji). Chỉ viết kana phần số: `しちじかん半`. Bộ sinh kịch bản so romaji cho mọi câu (mục 4.7).
+  - **はつか**: viết hiragana bị đọc "wa tsuka" (は thành trợ từ); viết katakana ハツカ thì từ điển ghi đúng mà âm vị gửi cho Kokoro
+    là "hakka". Viết chữ Hán 二十日. Lệnh `check` nay so cả chuỗi âm vị (`ja.phoneme_romaji`), không chỉ cách đọc trong từ điển;
+    1 060 câu của các video cũ không có lỗi này.
+  - **Từ đọc riêng có 。 ở cuối** nghe như có trợ từ theo sau (nghe lại bằng ASR: にほん。 thành "日本は", 六時間。 thành "6時間へ"). Chỉ một
+    chữ cái mới cần 。 (`ja.as_said`); từ dài hơn để nguyên. Video Unit 0 dựng trước đợt này còn cách đọc cũ (P2-114).
+  - **えっ、…, あっ、…** (っ trước dấu phẩy) đọc sai: dùng đoạn audio gốc của hội thoại.
+  - **Emma đọc でした**: `deshita` đọc ra "dess-tah", viết `desch-tah`; ました viết `mahsh-tah`; それから viết `soh-ray-kah-rah`.
+  - **Gạch đầu dòng "— " đứng một mình**: câu trả lời dài bị đẩy xuống dòng, để lại một dòng chỉ có gạch. `jpcard` nay giữ gạch
+    đi liền câu sau.
+  - **Lời Emma khác chữ trên hình**: viết `~~` cho cả câu rồi quên một vế. Lời đọc phải đủ mọi chữ của câu đang hiện.
 
-### 4.5 Kế hoạch bài 4–12
+### 4.5 Kế hoạch bài 5–12
 
-Từ bài 4, dùng khung bốn video của bài 1–3, mỗi video 5–10 phút:
+Từ bài 4 (đợt 75), mỗi bài có video cho **mọi bài tập** trên trang của bốn phiên, như IELTS và English Unlimited (đợt 33, người học:
+"không đủ cover bài trong sách thì tăng thêm cho đủ"); bài nhiều bài tập thì Part B chia nhiều video, mỗi video 7–13 phút:
 
-| Video | Phiên | Cách làm (theo bài 1–3) |
+| Video | Phiên | Cách làm (mẫu: bài 4) |
 |---|---|---|
-| Speaking | Part B | Điểm ngữ pháp của bài (bảng dưới) qua câu mẫu: Emma giảng, Yuki / Takeshi đọc; hội thoại của sách; câu hỏi về bản thân |
-| Writing | Part C | Chữ (kana, chữ Hán của bài 読み書き), ghép câu, đoạn văn mẫu theo chủ đề IELTS, chính tả (かきとり, thẻ `quiz`), lỗi hay gặp (thẻ × / ○), bài tập |
-| Listening | Hội thoại & từ vựng | Track K0u-01…04: nghe hai lần tìm đáp án, đáp án, đọc theo, bản có khoảng lặng; đố nghe. Hội thoại dài thì bỏ bớt một lần phát |
-| Reading | Đọc – viết | Bài tập 読み書き của sách theo thứ tự (I-A, I-B, II…) với track Y; mẹo đọc; đố đúng / sai |
+| Listening | Hội thoại & từ vựng | Từ mới bằng track J–E của sách (K0u-07), mỗi thẻ 4–7 từ; mỗi hội thoại: câu hỏi trước, nghe từng câu có lời, đáp án, nhắc lại theo bản đọc chậm; 表現ノート; đố nghe (câu hỏi trước, đáp án hiện sau cùng một lúc) |
+| Speaking 1–3 | Part B | Mỗi điểm ngữ pháp bằng câu mẫu của sách ngay trước bài luyện của nó; đủ mọi bài 練習 với tranh trong sách và audio K0u-09…; bài theo cặp thì Yuki và Takeshi làm mẫu, rồi hỏi người học |
+| Writing | Part C | まとめの練習, 調べてみよう, 役に立つ表現 của bài; đoạn văn theo chủ đề ở bảng dưới (tự viết trước, bài mẫu sau); chính tả; lỗi hay gặp (thẻ × / ○); bài tập |
+| Reading | Đọc – viết | Chữ Hán của bài (hình bảng chữ Hán, thứ tự nét), rồi bài tập 読み書き theo thứ tự với track Y; bài đọc lần đầu không furigana, rồi từng câu có nghĩa |
 
-Bài 4–5 thay ba tập ngắn hiện có. Ngữ pháp ở cột Part A, B đi vào video Speaking và Writing; chủ đề IELTS ở cột Part C
-đi vào đoạn văn mẫu của Writing.
+Bài 5 thay ba tập ngắn hiện có. Trước khi dựng, đối chiếu danh sách bài tập của trang sách với tiêu đề cảnh; test
+`test_genki_lesson_has_every_exercise_with_pictures_and_translations` kiểm bằng bảng `GENKI_UNITS`.
 
 | Bài | Part A (điểm ngữ pháp) | Part B | Part C — chủ đề IELTS |
 |---|---|---|---|
+| 5 | tính từ い / な: hiện tại, quá khứ, bổ nghĩa danh từ (1–3) | 好き / きらい, ～ましょう / ～ましょうか, đếm đồ vật ～まい (4–6) | Kể một chuyến đi (Part 2: a trip) |
 | 6 | thể て, ～てください, nối hai hành động (1–3) | ～てもいいです, ～てはいけません, ～から, ～ましょうか (4–7) | Một ngày của bạn; nội quy nơi làm việc / trường (Part 1: work & study) |
 | 7 | ～ている: đang làm, kết quả (1–2) | mô tả người, thể て nối câu, ～に行く, ～人 (3–6) | Tả một người trong gia đình (Part 2: describe a person) |
 | 8 | thể ngắn, văn nói thân mật (1–2) | ～と思います, ～と言っていました, ～ないでください, のが好き, が, 何か/何も (3–8) | Nêu ý kiến về đồ ăn, nấu ăn (Part 3: opinions) |
@@ -488,9 +526,26 @@ từng đoạn có tiếng). Dùng khi đặt `start` / `end` cho dòng `track`:
 | K00-01 | あいさつ 0.4; 19 câu chào, mỗi câu tiếng Nhật rồi tiếng Anh (すみません có hai lời dịch); câu thứ 18 là ほんだあいです | mỗi câu một dòng, `step: 0` |
 | K00-02 | すうじ 0.5; 0–10 kèm cách đọc thứ hai (ゼロ れい … よん し よ … きゅう く じゅう, 2.2–33.2), 11–19 (12 cách đọc, 33.6–58.2), hàng chục và 100 (từ 58.4) | ba dòng, mỗi số một chữ trên thẻ |
 
+### 4.7 Sinh kịch bản từ bản viết gọn (đợt 75)
+
+Kịch bản bài 4 dài 300–1100 dòng YAML mỗi video, phần lớn lặp lại (furigana, romaji, mốc giây, thẻ câu hỏi / đáp án). Bản nguồn là
+file `.txt` viết gọn ở `books/Genki/work/scripts/`, mỗi dòng một thẻ hoặc một câu:
+
+```bash
+python3 books/Genki/work/scripts/gen_jp.py U04-speaking-1        # <id>.txt → lessons/<id>.yaml
+python3 books/Genki/work/scripts/asr_ja.py K04-09 K04-10          # chép lời audio tiếng Nhật, mốc giây từng đoạn có tiếng → spans/<track>.json
+```
+
+- Bộ sinh tự ghép **romaji** kiểu GENKI từ furigana, tự chọn **cách viết câu cho giọng Nhật** (giữ chữ Hán khi misaki đọc đúng, chỗ sai
+  đổi sang kana, rồi so lại), tự đặt `focus`, `hl`. Cú pháp ghi ở đầu `gen_jp.py`.
+- Dòng `? K04-09#3 | hỏi | đáp | …` lấy **mốc giây** của câu luyện tập thứ ba từ `spans/`: câu hỏi, tiếng "bíp" (đoạn 0,2 giây), đáp án.
+- Lời chép của `asr_ja.py` (Parakeet tiếng Nhật qua sherpa-onnx) đúng gần hết với audio của sách; dùng để đối chiếu với trang sách.
+- Bộ sinh giữ khoảng nghỉ dưới mức cho phép (tối đa 1,9 giây sau một câu, 0,9 giây ở cuối cảnh) để không có khoảng lặng từ 3 giây.
+- Kịch bản `.yaml` là bản sinh ra: **sửa `.txt` rồi chạy lại**, không sửa tay `.yaml` (test so hai bản).
+
 ## 5. Việc còn treo
 
-- Video bài 4–12 theo khung bốn kỹ năng ở mục 4.5 (bài 4–5 thay ba tập ngắn hiện có).
+- Video bài 5–12 theo mục 4.5 (bài 5 thay ba tập ngắn hiện có).
 - Đáp án Workbook: cần sách GENKI Answer Key. Khi có thì khai thêm `files` và trỏ `answer` cho phiên Workbook.
 - Đề mẫu JLPT N5 và file nghe để vào thư mục sách thì khối Ôn thi có trang và track như các bài.
 - Thẻ Anki từ vựng GENKI: chưa có. App có kế hoạch thẻ từ FSRS (P3-04).
