@@ -411,7 +411,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - E2E: thẻ A2 có 55 video; Unit 13 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
   - *Đợt 69:* **Unit 14 — 4 video (50:50)** (P2-106): `U14-lesson-1` (Reading · Exercising your brain), `U14-lesson-2` (Listening · Barry Cox), `U14-target` (Speaking · Plan a weekend break), `U14-explore` (Explore Writing · really, ways to learn languages, an email to an old friend); phát audio gốc 3.50–3.57 có phụ đề từng câu.
     - E2E: thẻ A2 có 59 video; Unit 14 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
-  - **Đủ sách (đợt 69):** Intro và Unit 1–14, 59 video, 10 giờ 50 phút; riêng đợt 62–69 (Unit 7–14) 32 video, 6 giờ 32 phút. Trang Look again không có video riêng (file 08 mục 6.1). Intro và Unit 1–2 (11 video) còn theo khuôn cũ: chưa có bảng từ A2, rất ít hình trong sách, chưa có phụ đề audio; Unit 3 (4 video) chỉ thiếu phụ đề audio. Làm lại khi người học muốn.
+  - **Đủ sách (đợt 69):** Intro và Unit 1–14, 59 video, 10 giờ 51 phút; riêng đợt 62–69 (Unit 7–14) 32 video, 6 giờ 33 phút. Trang Look again không có video riêng (file 08 mục 6.1). Intro và Unit 1–2 (11 video) còn theo khuôn cũ: chưa có bảng từ A2, rất ít hình trong sách, chưa có phụ đề audio; Unit 3 (4 video) chỉ thiếu phụ đề audio. Làm lại khi người học muốn.
 - [x] **P2-54** **GENKI Unit 0 làm lại: 19 video ngắn, chữ sáng theo chỗ đang đọc** (19 video, 1:10:43), theo góp ý của người học: chữ trên màn hình không khớp lời Emma, giọng Nhật đọc mà không có lời dịch, học quá nhanh, cả đoạn hiện một lúc nên không biết đang đọc tới đâu, không nói bài học để làm gì. Chi tiết: file 07 mục 4.
   - 19 video 2–5 phút thay 5 video 6–8 phút: Start here (Unit 0 học gì, để làm gì, cách xem video), Hiragana 1–9 (nguyên âm, từng cặp hàng, luyện tập, ゛゜, âm ghép, っ và trường âm), Katakana 1–4 (hàng ア–ホ, hàng マ–ン và cả bảng, dấu và ー, từ mượn và chữ Hán), Greetings 1–3 (câu chào, tạm biệt – ở nhà – bữa ăn – gặp lần đầu, luyện 10 tình huống), Numbers 1–2. Mỗi video mở đầu bằng "học gì, để làm gì".
   - Cảnh `jp`: tầng 2–3 hiện đúng câu đang nói (lời Emma + bản dịch tiếng Việt; câu tiếng Nhật và audio sách + nghĩa tiếng Anh, tiếng Việt); chữ đang đọc nền cam, chữ vừa đọc nền xanh nhạt, romaji sáng theo; `wait` / `echo` có nhãn YOUR TURN và vòng đếm ngược.
@@ -760,6 +760,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Phát audio gốc 3.50–3.57 có phụ đề từng câu (`work/subs.json`, 131 câu); 13 từ A2 của unit chia cho bốn video.
   - Test: thêm `U14` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 59 video, Unit 14 bốn nút.
   - Không làm được hoặc làm khác sách: trang web bản đầy đủ tr. 130 cho bài 4–6 của Target activity (dùng tám mục ngắn ở tr. 118); Grammar reference tr. 142, lời ghi tr. 159; Teacher's Book không in đáp án trọng âm – nối âm của Pronunciation 4 (đánh dấu theo audio 3.51); câu 2 của 3.51 không có "No," như sách in.
+- [x] **P2-107** **Phụ đề khớp tiếng ở mọi đoạn nghe của English Unlimited A2** (đợt 70; người học, đợt 48: "ko được ẩn transcript luôn show transcript của người nói"). Nghe lại video cuối của sách thấy phụ đề hiện một câu mà đoạn nghe đã cắt; quét 812 đoạn nghe có phụ đề: còn 10 đoạn ở 8 video.
+  - Tách câu trong `work/subs.json` (2.5, 2.6, 2.17, 2.26, 2.30, 2.36, 2.40, 3.6, 3.40), dựng lại `U05-lesson-2`, `U06-lesson-1`, `U07-explore`, `U07-lesson-2`, `U08-lesson-1`, `U08-target`, `U10-target`, `U13-lesson-2`.
+  - Lệnh `subs` báo ⚠ khi đoạn nghe cắt giữa một câu phụ đề (`subs.unheard`, `subs.cut_lines`); test của A2 chặn từ Unit 4.
+  - Soát lại số bài trên trang với video Unit 7–14: `U13-explore` còn thiếu Explore Speaking 4b (nói câu 1–10 và trả lời), đã thêm (16:01).
+- [ ] **P2-108** Ba đoạn nghe của IELTS Target 5.0 cũng hiện thừa vài chữ phụ đề lúc bắt đầu hoặc kết thúc đoạn: `U04-listening-1` (cảnh 6), `U12-listening-2` (cảnh 13), `U12-listening-4` (cảnh 5). Tách câu trong `work/subs.json` của sách rồi dựng lại ba video. Xong thì đưa cảnh báo `subs.cut_lines` vào lệnh `check` cho mọi sách.
 
 ### Cổng G2
 

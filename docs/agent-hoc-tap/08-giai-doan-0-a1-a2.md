@@ -160,7 +160,7 @@ chép vào `books/` rồi làm như A2:
     lại theo khuôn của Unit 5: đủ mọi bài tập của trang sách, làm trước rồi mới hiện tất cả đáp án một lần, bảng từ A2 cuối
     mỗi video, hình trong sách ở mọi video (bảng 6.8, mục 6.9);
   - đợt 61: Unit 6 · What would you like? (4 video), đủ mọi bài tập có trang trong bản quét, theo khuôn của Unit 5;
-  - đợt 62–69: Unit 7–14 (32 video, 6 giờ 32 phút), xong cả sách: 59 video, 10 giờ 50 phút;
+  - đợt 62–69: Unit 7–14 (32 video, 6 giờ 33 phút), xong cả sách: 59 video, 10 giờ 51 phút;
   - Intro và Unit 1–2 (11 video) chưa có bảng từ, vẫn mở đáp án theo từng câu và chưa soát bài nào bị bỏ để giữ dưới 10
     phút: làm lại theo mục 6.1, 6.9 nếu người học muốn.
 - **A1 Starter** (P2-52): repo chưa có sách (đã gỡ ngày 26/10).
@@ -547,12 +547,12 @@ bài còn thiếu; bản đợt 31 dài 32:45. Đợt 48 dựng lại `U04-lesso
   hai email của Judy và Mari (mỗi email hai dải, không nhãn start / news / finish), rồi mới hiện đáp án; 2c, 3c thành câu
   hỏi; bài 4a dấu câu làm trên hình trang sách rồi mới hiện câu đúng (bản cũ hiện sẵn).
 
-#### U05 · Your space — 4/5 phần có video, 4 video, 45:41 (đợt 32–33: đáp án sau khi đọc, bảng từ A2, đủ mọi bài)
+#### U05 · Your space — 4/5 phần có video, 4 video, 45:39 (đợt 32–33: đáp án sau khi đọc, bảng từ A2, đủ mọi bài)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 42–43 | `U05-lesson-1` — Reading · I live here but I work 800 km away: places, describing places, in / on | 9:35 | 18 |
-| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 44–45 | `U05-lesson-2` — Listening · House-sitting: things in the home, there is / there are | 16:35 | 22 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 44–45 | `U05-lesson-2` — Listening · House-sitting: things in the home, there is / there are | 16:33 | 22 |
 | Target activity · nhiệm vụ nói | sách tr. 46 | `U05-target` — Speaking · Rent a room: adverts, questions about a room | 7:33 | 10 |
 | Explore Speaking · từ khoá và giao tiếp | sách tr. 47–48 | `U05-explore` — Explore Speaking · on, personal space, showing interest | 11:59 | 22 |
 | Look again · ôn tập và tự đánh giá | sách tr. 49 | không làm video riêng (mục 6.1) | — | — |
@@ -599,7 +599,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.15–2.20 phát đủ, 
   câu; mục từ match ở tr. 146 (Independent learning 3a): người học tra từ điển của mình, video cho câu trả lời mẫu. Keyword 1
   (nối câu với tranh) Teacher's Book không in đáp án: suy ra từ tranh.
 
-#### U07 · Work-life balance — 4/5 phần có video, 4 (đợt 62)
+#### U07 · Work-life balance — 4/5 phần có video, 4 video, 51:12 (đợt 62)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -616,7 +616,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.23–2.32 phát đủ, 
 - `U07-explore` (7 cảnh có hình, 10 từ A2): Keyword of (số lượng, nơi chốn, thời gian); hai kiểu nơi làm việc (2.30: ai nói câu nào), nơi bạn làm việc; nói khi không chắc (2.31, lời thoại tr. 64, 2.32): I don't know exactly, maybe, about, probably; hỏi – đáp với con số.
 - Không làm được hoặc làm khác sách: bài báo về Dagmara ở tr. 125 (Mai kể lại theo Teacher's Book và mục Notice so tr. 65); tranh bài Grammar 3 ở tr. 125, 129 (thay bằng hai ảnh Dean tr. 60); người gọi thứ tư trong 2.26 là "his daughter" theo trang sách, Teacher's Book ghi "his son".
 
-#### U08 · What's she like? — 4/5 phần có video, 4 (đợt 63)
+#### U08 · What's she like? — 4/5 phần có video, 4 video, 47:55 (đợt 63)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -633,7 +633,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.35–2.44 phát đủ, 
 - `U08-explore` (10 cảnh có hình, 3 từ A2): Keyword like (bốn nghĩa); ký hiệu phiên âm phụ âm (2.42–2.44), viết và đọc phiên âm; bài "First borns are more ambitious" và bốn ý kiến trên trang web đọc trọn; so, cụm nêu ý kiến, hai bài đăng mẫu, bạn có đồng ý không.
 - Không làm được hoặc làm khác sách: bài của Ed Smith ở tr. 126 (Mai kể lại theo Teacher's Book); lời ghi tr. 153–154 (nghe lại từng đoạn để kiểm tra); bảng âm tr. 160 và từ điển tr. 146 (dùng từ điển của người học); câu b của bài 3a tr. 70 xếp nhóm 2 theo audio 2.41, Teacher's Book in nhóm 3.
 
-#### U09 · Getting around — 4/5 phần có video, 4 (đợt 64)
+#### U09 · Getting around — 4/5 phần có video, 4 video, 53:54 (đợt 64)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -650,7 +650,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.47–2.55 phát đủ, 
 - `U09-explore` (5 cảnh có hình, 7 từ A2): Keyword get (nhận, mua; đến, đi bằng); giao thông ở Amsterdam và Dubai (2.52: thành phố nào, nói gì về sáu thứ, nối câu), nơi bạn sống; Vijay và Sara hẹn gặp (2.53–2.54), cụm để kiểm tra, tự sửa, sửa người khác, tóm tắt; từ được nhấn (2.55), tập sửa và kiểm tra thông tin.
 - Không làm được hoặc làm khác sách: lời ghi tr. 154–155 (trọng âm và /ə/ của hội thoại 1, hai từ nhấn mạnh trong 2.55 suy ra từ audio); thẻ đóng vai tr. 127, 129 (thay bằng hội thoại mới giữa Mai và Tom); Grammar reference tr. 138; bài nghe 2a tr. 74 in nhầm số audio 2.49, đúng là 2.48.
 
-#### U10 · Getting together — 4/5 phần có video, 4 (đợt 65)
+#### U10 · Getting together — 4/5 phần có video, 4 video, 46:51 (đợt 65)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -667,7 +667,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.1–3.10 phát đủ, c
 - `U10-explore` (9 cảnh có hình, 4 từ A2): Keyword about với chủ đề và con số (3.7, tám câu đố 3.8); 12 ký hiệu nguyên âm (3.9), đọc phiên âm (3.10), từ cùng nguyên âm; ba email và năm tin nhắn xếp thứ tự, lời mời – trả lời – cảm ơn, viết ngắn trong tin nhắn, ba thư mẫu của Mai và Tom.
 - Không làm được hoặc làm khác sách: lời ghi tr. 155 (nghe lại để kiểm tra); đáp án bài từ cùng nguyên âm tr. 127 (suy ra từ phiên âm từ điển); Grammar reference tr. 139; một câu nói nhanh trong đoạn phim hài của 3.1 nghe không rõ (phụ đề ghi dấu …).
 
-#### U11 · Journeys — 4/5 phần có video, 4 (đợt 66)
+#### U11 · Journeys — 4/5 phần có video, 4 video, 46:31 (đợt 66)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -684,7 +684,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.14–3.23 phát đủ, 
 - `U11-explore` (8 cảnh có hình, 2 từ A2): Keyword at (thời gian, nơi chốn, sự kiện, good at), tám câu thiếu at; năm cách dùng sorry với tranh A–E, bốn ý kiến về xin lỗi ở các nước; Nina và Ben (3.23), cụm bắt đầu – phát triển – đổi chủ đề, hoàn thành và luyện hội thoại.
 - Không làm được hoặc làm khác sách: thẻ vai B, C tr. 128, 130 (thay bằng hội thoại giữa Mai, Emma và Tom); truyện của Jack tr. 128 (nghe audio 3.20); Grammar reference tr. 140; câu 5 bài nghe 1b theo audio là 11.55 (Teacher's Book ghi 12.15).
 
-#### U12 · Are you OK? — 4/5 phần có video, 4 (đợt 67)
+#### U12 · Are you OK? — 4/5 phần có video, 4 video, 43:47 (đợt 67)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -701,14 +701,14 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.27–3.35 phát đủ, 
 - `U12-explore` (9 cảnh có hình, 2 từ A2): Keyword take (danh từ, thời gian), câu đúng với bạn; Yukio nói về collocation (3.35), cách ghi từ, ba đoạn A–C tìm cụm take / spend / have; ba thư xin lỗi của Abby đọc trọn, nối câu, lý do, câu mở đầu; hai email mẫu của Mai và Tom.
 - Không làm được hoặc làm khác sách: Vocabulary reference tr. 147 và Grammar reference tr. 140 (bảng từ cơ thể tự soạn); lời ghi tr. 157 (ba đoạn 3.34 ghi Speaker 1–4 vì không biết tên ứng với giọng nào); câu đố 5 theo audio là "more than half a kilo" (Teacher's Book ghi "half a kilo").
 
-#### U13 · Experiences — 4/5 phần có video, 4 (đợt 68)
+#### U13 · Experiences — 4/5 phần có video, 4 video, 52:19 (đợt 68)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
 | Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 106–107 | `U13-lesson-1` — Reading · I've never …: web postings, present perfect, I've always wanted to … | 12:10 | 18 |
 | Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 108–109 | `U13-lesson-2` — Listening · Great places: sights, the people behind the places, have you ever …? | 15:22 | 18 |
 | Target activity · nhiệm vụ nói | sách tr. 110 | `U13-target` — Speaking · Get information and recommendations: restaurants, books, sports, places | 8:46 | 11 |
-| Explore Speaking · từ khoá và giao tiếp | sách tr. 111–112 | `U13-explore` — Explore Speaking · thing, your experiences, starting and finishing conversations | 15:27 | 20 |
+| Explore Speaking · từ khoá và giao tiếp | sách tr. 111–112 | `U13-explore` — Explore Speaking · thing, your experiences, starting and finishing conversations | 16:01 | 20 |
 | Look again · ôn tập và tự đánh giá | sách tr. 113 | không làm video riêng (mục 6.1) | — | — |
 
 Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.38–3.46 phát đủ, có phụ đề từng câu:
@@ -718,7 +718,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.38–3.46 phát đủ, 
 - `U13-explore` (9 cảnh có hình, 5 từ A2): Keyword thing (đồ vật, hoạt động, sáu cụm); Jessica, David và Hyun kể trải nghiệm ở nước khác (3.44), bảy câu nối; ba hội thoại mở đầu – kết thúc cuộc trò chuyện (3.45, lời in sẵn có khung đỏ), mười hai cụm (3.46), mười câu tự đặt, hai tình huống đóng vai.
 - Không làm được hoặc làm khác sách: bài về Taj Mahal tr. 127 (Mai kể ngắn hai con số 1631 và 20,000; bỏ "25 million" vì không rõ sách nói về gì); Vocabulary reference tr. 147, Grammar reference tr. 141, bảng động từ tr. 160 (nghĩa từ và phân từ tự soạn); lời ghi tr. 157–158.
 
-#### U14 · Choices — 4/5 phần có video, 4 (đợt 69)
+#### U14 · Choices — 4/5 phần có video, 4 video, 50:50 (đợt 69)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
@@ -797,6 +797,9 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
    đoạn). Sửa `work/subs.json` sau đó thì chạy thêm `--refresh` để viết lại `sub` đã có. Không sửa tay `sub` trong kịch
    bản: test `test_unit4_on_book_audio_always_shows_the_words` đòi `sub` khớp `work/subs.json`.
 4. Xem trước khung hình lúc phát audio (`build --engine silent --out … --work …`): đúng câu, không tràn ba dòng.
+5. Đoạn nghe cắt giữa một câu phụ đề thì chữ hiện mà không có tiếng (đợt 70: 10 trên 812 đoạn của sách này). Lệnh `subs` so
+   mốc từng từ của lời chép và báo ⚠ "phụ đề hiện … mà đoạn nghe không có": kéo dài `end`, hoặc tách câu đó thành hai mốc trong
+   `work/subs.json` rồi `--write --refresh`. Test của A2 chặn từ Unit 4 (`subs.cut_lines`).
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).

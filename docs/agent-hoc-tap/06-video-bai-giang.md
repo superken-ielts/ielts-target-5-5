@@ -982,7 +982,8 @@ Những lỗi đã gặp và cách tránh:
 - **Phát audio của sách mà thanh phụ đề chỉ có nhãn track (đợt 48)**: người học không thấy lời của audio ("kể cả audio nói
   cũng phải show transcript ra luôn"). Mọi dòng `track` có `sub`: soát lời ở `work/subs.json` rồi
   `python -m lesson_video subs <kịch bản> --write` (sửa phụ đề đã soát thì thêm `--refresh` để viết lại `sub` trong kịch
-  bản). `check` in ⚠ cho đoạn nghe chưa có `sub`; test chặn từ Unit 4. Soát phụ đề:
+  bản). `check` in ⚠ cho đoạn nghe chưa có `sub`; test chặn từ Unit 4. Lệnh
+  `subs` báo ⚠ khi đoạn nghe cắt giữa một câu phụ đề — chữ hiện mà không có tiếng (đợt 70): kéo dài đoạn hoặc tách câu. Soát phụ đề:
   - chữ theo Tapescript / trang sách, mốc giây theo lời chép tự động (`work/transcripts/<track>.json`, mốc từng từ); lời chép
     hay sai tên riêng, số, chữ hoa đầu đoạn (đã sửa ví dụ: Kafé Kontakt, Cesária Évora, hypothalamus, 1956);
   - mỗi câu ≤ khoảng 110 ký tự (thanh phụ đề 3 dòng); câu dài chia ở dấu phẩy, câu rất ngắn sát nhau gộp một;

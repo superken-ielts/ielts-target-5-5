@@ -61,7 +61,8 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - Lời luôn hiện (đợt 48, người học: "ko được ẩn transcript … kể cả audio nói cũng phải show transcript", "chỉ tạo lại video
   của unit 4 và về sau thôi"): bỏ `hide_text` ("Listen carefully…"; kịch bản còn dòng này thì báo lỗi); mọi dòng `track` có
   `sub` = phụ đề từng câu, soát ở `books/<sách>/work/subs.json` rồi `python -m lesson_video subs <kịch bản> --write`
-  (`--refresh` sau khi sửa `subs.json`; không sửa tay `sub`). Test chặn từ Unit 4; video Unit 1–3 chưa dựng lại — file 06
+  (`--refresh` sau khi sửa `subs.json`; không sửa tay `sub`). Lệnh `subs` báo ⚠ khi đoạn nghe cắt giữa một câu phụ đề — chữ
+  hiện mà không có tiếng (đợt 70): kéo dài đoạn hoặc tách câu. Test chặn từ Unit 4; video Unit 1–3 chưa dựng lại — file 06
   mục 7, file 08 mục 6.10.
 - Khung lời dưới video chỉ có 3 dòng (2 nếu có `vi`): câu dài hơn bị cắt "…" — `check` báo ⚠ "dài quá khung lời" (đợt 51),
   tách câu trước khi dựng; test chặn từ Unit 6 — file 06 mục 7. `check` cũng báo ⚠ ký tự phông của slide không có (✓ ✗ ▶ hiện

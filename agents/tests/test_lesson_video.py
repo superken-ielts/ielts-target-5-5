@@ -1001,7 +1001,7 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit, capsys):
     Đợt 33: không bỏ bài để giữ dưới 10 phút — video dài hơn khi bài cần (bài 5.2 hơn 15 phút), mọi audio có trong bộ CD
     của bốn bài học đều được phát. Đợt 34 (người học: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị
     ra sau nhé"): Unit 3–4 làm lại theo cùng khuôn; đáp án không chỉ lướt qua vài giây ở cuối cảnh."""
-    from lesson_video import wordlist
+    from lesson_video import subs, wordlist
     built = {x["id"]: x for x in json.loads((EU_A2 / "lessons" / "lessons.json").read_text(encoding="utf-8"))["lessons"]}
     paths = sorted((EU_A2 / "lessons").glob(f"{unit}-*.yaml"))
     assert [p.stem for p in paths] == [f"{unit}-{part}" for part in ("explore", "lesson-1", "lesson-2", "target")]
@@ -1015,6 +1015,7 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit, capsys):
         assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
         assert built[lesson.id]["duration"] >= 5 * 60, lesson.id   # không giới hạn trên (đợt 33)
         assert built[lesson.id]["engine"] == "kokoro", lesson.id   # file giọng hỏng thì công cụ đọc bằng Flite (đợt 61)
+        assert subs.cut_lines(lesson, EU_A2) == [], lesson.id      # phụ đề không hiện câu mà đoạn nghe đã cắt (đợt 70)
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
     want_tracks, n_words = A2_ANSWERS_AFTER[unit]
     assert tracks == want_tracks                                          # đủ audio của bốn bài học
@@ -1498,6 +1499,13 @@ def test_subs_tool_drafts_selects_and_fills(tmp_path):
     assert subs.select(cues, 3.0, 8.0) == [[3.0, "B."], [5.0, "C."]]   # câu đang nói dở lúc đoạn bắt đầu
     assert subs.select(cues, 6.0, 9.2) == [[6.0, "C."]]                # D sát cuối đoạn (chỉ lóe lên): bỏ
     assert subs.select(cues, 9.5, None) == [[9.5, "D."]]
+    # đoạn cắt giữa một câu phụ đề (đợt 70): chữ hiện mà không có tiếng; tách câu thì hết, mẩu một từ thì bỏ qua
+    said = [(1.0, 1.4, "They're"), (1.4, 1.8, "simple."), (3.0, 3.3, "So"), (3.3, 3.6, "they"), (3.6, 4.0, "help.")]
+    whole = [[0.9, "Greg: They're simple. So they help."], [5.0, "Paula: OK."]]
+    assert subs.unheard(whole, said, 0.9, 2.5) == ["So they help."] and subs.unheard(whole, said, 0.9, 4.6) == []
+    assert subs.unheard(whole, said, 2.9, 4.6) == ["They're simple."]
+    assert subs.unheard([[0.9, "Greg: They're simple."], [2.9, "Greg: So they help."]], said, 0.9, 2.5) == []
+    assert subs.unheard(whole, said, 1.4, 4.6) == []                    # chỉ thiếu một từ đầu câu
 
     bdir = mini_book(tmp_path)
     (bdir / "work" / "transcripts").mkdir(parents=True)
