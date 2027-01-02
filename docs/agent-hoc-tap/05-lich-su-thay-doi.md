@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 63 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 8 · What's she like? — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 62 (đã lên `main`). Checklist P2-100 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 8 (sách in tr. 66–72).
+
+### Đã làm
+
+- **`U08-lesson-1`** (14:21): từ về gia đình chia ba nhóm nam, nữ, cả hai (2.35), Onyinye kể về gia đình (2.36: nối câu hỏi, điền bảy câu), kể về nhà bạn; âm /ə/ trong bốn cụm từ (2.37); bài "How we met" của Vikram Seth đọc trọn (khung đỏ theo câu), phần của Ed Smith (Mai kể lại); tính từ tính cách (2.38), năm người trong đời bạn.
+- **`U08-lesson-2`** (11:12): ba ảnh A–C (tóc giả, đá quý, nốt ruồi trang điểm …), bài "Changing image" đọc trọn, thời trang và bạn; từ tả ngoại hình, tả một người nổi tiếng; have got (2.39: nghe, điền, nhắc theo), đoán người trong ảnh ở đâu, thời nào.
+- **`U08-target`** (10:28): năm người trong ảnh tr. 70; Lesley kể về bà Sybil (2.40, hai lượt, rồi sáu đoạn có đáp án); chín câu về quan hệ chia ba nhóm (2.41); Tom kể về ông, Mai kể về bà, rồi người học kể về người mình ngưỡng mộ.
+- **`U08-explore`** (11:55): Keyword like (bốn nghĩa); ký hiệu phiên âm phụ âm (2.42–2.44), viết và đọc phiên âm; bài "First borns are more ambitious" và bốn ý kiến trên trang web đọc trọn; so, cụm nêu ý kiến, hai bài đăng mẫu, bạn có đồng ý không.
+- **Phụ đề audio**: soát 2.35–2.44 (108 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 18 từ của unit ở cảnh `words`
+  của bốn video (6, 5, 4, 3), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: bài của Ed Smith ở tr. 126 (Mai kể lại theo Teacher's Book); lời ghi tr. 153–154 (nghe lại từng đoạn để kiểm tra); bảng âm tr. 160 và từ điển tr. 146 (dùng từ điển của người học); câu b của bài 3a tr. 70 xếp nhóm 2 theo audio 2.41, Teacher's Book in nhóm 3.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U08-lesson-1`, `U08-lesson-2`, `U08-target`, `U08-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 8, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U08` trong `A2_ANSWERS_AFTER`; thẻ A2 35 video, Unit 8 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 63 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 193 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 62 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 7 · Work-life balance — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 61 (đã lên `main`). Checklist P2-99 (và P2-53); chi tiết ở
