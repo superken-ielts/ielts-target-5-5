@@ -269,6 +269,9 @@ theo sách unlimited"): 4 video, 52:05 — 6.1 mua sắm (18:18), 6.2 rau quả 
 Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài trên trang, hình trong sách, đáp án hiện sau, phụ đề audio
 2.15–2.20, 44 từ A2. File 08 mục 6.8.
 
+**Đợt 62 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 7 · Work-life balance** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
+51:12 — Reading · So what do you do all day? jobs, study subjects, how you spend your time (15:28); Listening · I'm just watching the news (13:09); Speaking · Explain what you do (8:50); Explore Speaking · of, different workplaces, saying you're not sure about facts and numbers (13:46). Phụ đề audio 2.23–2.32, 32 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và
