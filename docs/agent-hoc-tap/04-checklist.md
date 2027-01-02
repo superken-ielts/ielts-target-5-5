@@ -393,6 +393,8 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - E2E: nhãn video từ 10 phút trở lên; Unit 5 có video 16:35.
   - *Đợt 34:* **Unit 3–4 làm lại — 8 video (1:26:13), đủ mọi bài, đáp án hiện sau, bảng từ A2** (P2-68): Unit 3 43:22 (`U03-lesson-1` 10:57, `U03-lesson-2` 11:42, `U03-target` 5:47, `U03-explore` 14:57), Unit 4 42:50 (`U04-lesson-1` 13:18, `U04-lesson-2` 13:56, `U04-target` 6:32, `U04-explore` 9:04); phát mọi audio có trong bộ CD của bốn bài (1.33, 1.36, 1.39, 1.51 không có file).
     - E2E: thẻ A2 vẫn có 23 video; Unit 3, Unit 4 mỗi unit bốn nút video theo thứ tự phiên, nhãn từ 5 phút trở lên.
+  - *Đợt 61:* **Unit 6 — 4 video (52:05)** (P2-98): `U06-lesson-1` (Listening · Shopping), `U06-lesson-2` (Reading · Weird fruit and veg), `U06-target` (Speaking · Order a meal), `U06-explore` (Explore Writing · this / that / these / those, a dictionary, short messages); phát audio gốc 2.15–2.20 có phụ đề từng câu (CD2 chép lời tới 2.22).
+    - E2E: thẻ A2 có 27 video; Unit 6 có bốn nút video theo thứ tự phiên (Listening, Reading, Speaking, Explore).
 - [x] **P2-54** **GENKI Unit 0 làm lại: 19 video ngắn, chữ sáng theo chỗ đang đọc** (19 video, 1:10:43), theo góp ý của người học: chữ trên màn hình không khớp lời Emma, giọng Nhật đọc mà không có lời dịch, học quá nhanh, cả đoạn hiện một lúc nên không biết đang đọc tới đâu, không nói bài học để làm gì. Chi tiết: file 07 mục 4.
   - 19 video 2–5 phút thay 5 video 6–8 phút: Start here (Unit 0 học gì, để làm gì, cách xem video), Hiragana 1–9 (nguyên âm, từng cặp hàng, luyện tập, ゛゜, âm ghép, っ và trường âm), Katakana 1–4 (hàng ア–ホ, hàng マ–ン và cả bảng, dấu và ー, từ mượn và chữ Hán), Greetings 1–3 (câu chào, tạm biệt – ở nhà – bữa ăn – gặp lần đầu, luyện 10 tình huống), Numbers 1–2. Mỗi video mở đầu bằng "học gì, để làm gì".
   - Cảnh `jp`: tầng 2–3 hiện đúng câu đang nói (lời Emma + bản dịch tiếng Việt; câu tiếng Nhật và audio sách + nghĩa tiếng Anh, tiếng Việt); chữ đang đọc nền cam, chữ vừa đọc nền xanh nhạt, romaji sáng theo; `wait` / `echo` có nhãn YOUR TURN và vòng đếm ngược.
@@ -696,6 +698,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Test: `test_ielts_unit15_videos_book_pictures_and_answers_after` dùng hàm soát chung của Unit 7–14 (cả đo khoảng lặng bằng ffmpeg, phụ đề so với bản chép lời); e2e — thẻ Unit 15.
   - Answer key có Listening 3A, Reading 3A, Writing 3B và bài mẫu Exam practice Writing — phần còn lại suy ra, ghi ở đầu kịch bản.
   - Mười lăm unit phần General Training của IELTS Target 5.0 đều đã có video theo trang sách. Còn: ba phiên Review (sách in tr. 70–73, 134–137, 200–203) và video luyện nói thêm Unit 4–15 (P2-57).
+- [x] **P2-98** **Giai đoạn 0 (English Unlimited A2) Unit 6 · What would you like?: 4 video, đủ mọi bài, hình trong sách, đáp án hiện sau, bảng từ A2** (đợt 61), theo yêu cầu người học: "làm video tiếp theo sách unlimited". Chi tiết: [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.6–6.10.
+  - `U06-lesson-1` 18:18; `U06-lesson-2` 12:50; `U06-target` 8:38; `U06-explore` 12:18; tổng 52:05.
+  - Phát audio gốc 2.15–2.20 có phụ đề từng câu (`work/subs.json`, 104 câu); 44 từ A2 của unit chia cho bốn video.
+  - Test: thêm `U06` vào `A2_ANSWERS_AFTER` (đáp án mở một lần sau khi nghe / đọc, đủ audio của bốn bài, đủ 44 từ), đòi giọng Kokoro, `check` không ⚠, không khoảng lặng từ 3 giây; e2e — thẻ A2 27 video, Unit 6 bốn nút.
+  - Không làm được vì bản quét thiếu trang: lời bài nghe tr. 152–153, mục từ match tr. 146. Còn: Unit 7–14 chưa có video; Intro và Unit 1–2 còn theo khuôn cũ.
 
 ### Cổng G2
 

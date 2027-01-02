@@ -34,7 +34,8 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - Kịch bản `books/<sách>/lessons/<id>.yaml`; dựng: `cd agents && python -m lesson_video build ../books/<sách>/lessons/<id>.yaml`
   rồi chạy `python3 web/build.py`; nhiều kịch bản thì đưa vào một lệnh kèm `--jobs 4` (đọc lời nhanh gấp đôi, đợt 53). Cần
   ffmpeg và giọng Kokoro (model q8 + file giọng ở `~/.cache/lesson_video/kokoro/`, xem `agents/README.md`); không có model
-  thì công cụ dùng Flite (`libflite1`) — đừng commit video Flite đè video Kokoro.
+  thì công cụ dùng Flite (`libflite1`) — đừng commit video Flite đè video Kokoro. Dựng bản thật luôn thêm `--engine kokoro`
+  (đợt 61: một file giọng tải hỏng cũng làm công cụ lặng lẽ đọc bằng Flite; giọng đủ 522 240 byte, lấy từ npm `kokoro-js`).
 - Không sửa tay `lessons.json` / `.mp4`. Chữ trên màn hình ở dòng thoại, cách đọc khác (chữ cái, số, tên riêng) ở `say`.
   Bỏ một video: xóa `.yaml` rồi `python -m lesson_video prune ../books/<sách>`.
 - Slide mở đầu chỉ ghi tên và vai người nói, không ghi bộ đọc / giọng (đợt 47, người học: "video bỏ những từ Kokoro
@@ -68,7 +69,7 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
 - Từ Unit 4 (đợt 31), video sách IELTS Target 5.0 và Giai đoạn 0 có hình trong sách ở mọi video, như Oxford Word Skills
   Basic: cảnh `figure` / `image` kèm `box` (khung đỏ), trang nhiều chữ cắt thành dải — file 06 mục 8, file 09 mục 5.3a.
   Thẻ đề, quảng cáo in nghiêng: `image.rotate` (độ, theo chiều kim đồng hồ; `clip`, `box` tính trên trang đã xoay; đợt 56).
-- Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp
+- Giai đoạn 0 từ Unit 3 (Unit 5 đợt 32; Unit 6 đợt 61; Unit 3–4 làm lại đợt 34, người học: "ko bỏ bài và đáp án hiển thị ra sau"): đáp
   án hiện tất cả một lần sau khi làm / đọc / nghe xong (dòng `reveal` đầu tiên mở mọi đáp án, đứng sau `track` để làm hay
   kiểm tra; sau đó chỉ nghe lại từng câu để nhắc, `track` có `focus`), rồi đọc lại đáp án — không để đáp án chỉ lướt qua
   vài giây; không dán nhãn đáp án lên hình lúc đang đọc; cuối mỗi video là cảnh `words` — từ A2 của bài theo bảng từ

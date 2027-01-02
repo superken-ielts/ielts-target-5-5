@@ -979,12 +979,13 @@ A2_ANSWERS_AFTER = {
     "U03": ({"1.31", "1.32", "1.34", "1.35", "1.37", "1.38", "1.40", "1.41", "1.42"}, 11),
     "U04": ({"1.45", "1.46", "1.47", "1.48", "1.49", "1.50", "1.52", "1.53"}, 31),
     "U05": ({f"2.{n}" for n in range(1, 11)}, 59),
+    "U06": ({f"2.{n}" for n in range(15, 21)}, 44),   # 2.21–2.22 thuộc trang Look again, không có video
 }
 
 
 @pytest.mark.skipif(not (EU_A2 / "lessons" / "lessons.json").exists(), reason="chưa có video Giai đoạn 0")
 @pytest.mark.parametrize("unit", sorted(A2_ANSWERS_AFTER))
-def test_a2_answers_after_reading_and_a2_words_at_end(unit):
+def test_a2_answers_after_reading_and_a2_words_at_end(unit, capsys):
     """Người học yêu cầu (đợt 32), Giai đoạn 0 từ Unit 5: đáp án hiện tất cả một lần sau khi đọc / nghe xong (dòng `reveal`
     đầu tiên của cảnh bài tập mở mọi đáp án; mọi bài nghe để làm / kiểm tra đứng trước nó — sau đó audio chỉ phát lại từng
     câu để nhắc lại, tức dòng `track` có `focus`), cuối mỗi video là cảnh `words` — bốn video của unit cùng nhau hiện hết
@@ -1005,6 +1006,7 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit):
         assert any(it.get("box") for s in lesson.scenes if s.image for it in s.items), lesson.id
         assert not any(ln.wait or ln.echo for s in lesson.scenes for ln in s.lines), lesson.id
         assert built[lesson.id]["duration"] >= 5 * 60, lesson.id   # không giới hạn trên (đợt 33)
+        assert built[lesson.id]["engine"] == "kokoro", lesson.id   # file giọng hỏng thì công cụ đọc bằng Flite (đợt 61)
         tracks |= {ln.track for s in lesson.scenes for ln in s.lines if ln.track}
     want_tracks, n_words = A2_ANSWERS_AFTER[unit]
     assert tracks == want_tracks                                          # đủ audio của bốn bài học
@@ -1012,6 +1014,9 @@ def test_a2_answers_after_reading_and_a2_words_at_end(unit):
     assert wordlist.missing(EU_A2, unit) == []
     if unit == "U05":
         assert built["U05-lesson-2"]["duration"] > 10 * 60                 # bài 5.2 không bị cắt cho vừa 10 phút
+    if unit >= "U06":   # đợt 61: như video sách IELTS từ Unit 6 — lệnh check không báo ⚠, không có khoảng lặng từ 3 giây
+        assert cli.main(["check", *map(str, paths)]) == 0 and "⚠" not in capsys.readouterr().out
+        assert _long_silences({p.stem: p.with_suffix(".mp4") for p in paths}) == {}
 
 
 def test_words_scene_and_wordlist(tmp_path):

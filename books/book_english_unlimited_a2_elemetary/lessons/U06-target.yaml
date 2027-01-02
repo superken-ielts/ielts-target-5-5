@@ -1,0 +1,332 @@
+# Unit 6 · What would you like? — Target activity: Order a meal (Coursebook tr. 54), phiên U06-target.
+# Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U06-target.yaml
+# Nguồn: trang 54 (thực đơn chép nguyên văn); đáp án theo Teacher's Book tr. 62–63 (2a: mọi món trừ steak và chicken · 2b: fish
+# with potatoes, vegetables (carrots), tea · 3a: 1 that one 2 have the fish 3 come with 4 those carrots 5 have a tea 6 much is that).
+# Audio gốc 2.20 (Indra gọi món ở quán ăn sân bay): phát nguyên bài cho bài 2b (trên hình thực đơn) và bài 3a, rồi phát lại sáu
+# câu của Indra để nhắc theo. Bài 3b "Read the script on p153" không làm được (bản quét không có tr. 153): thay bằng nghe lại.
+# Bài 4–5 (đóng vai, đoán vai): vai và giá tiền lấy đúng theo thực đơn trong sách; bánh mì ăn kèm súp là chi tiết thêm.
+# Nhân vật: Tom làm thêm ở quán cà phê (hồ sơ: file 06 mục 9.4).
+# Hình trong sách: quán ăn sân bay và ảnh Indra, thực đơn (khung đỏ theo món), năm vai của bài 4a.
+id: U06-target
+activity: U06-target
+title: "Unit 6 · What would you like?"
+subtitle: "Speaking · Order a meal: a menu, asking for food in a café"
+title_vi: "Đọc thực đơn ở quán ăn sân bay, nghe Indra gọi món, học câu gọi món rồi đóng vai khách và người bán (trang 54, audio 2.20)"
+tag: "EU A2 · UNIT 6"
+speakers:
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: learner from Vietnam, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome back to Unit 6. This is the Target activity: order a meal. We read a menu, listen to Indra in an airport café, and then you order a meal.", say: "Welcome back to Unit six. This is the Target activity: order a meal. We read a menu, listen to Indra in an airport café, and then you order a meal.", vi: "Target activity: gọi món. Đọc thực đơn, nghe Indra gọi món ở sân bay, rồi đến lượt bạn."}
+      - {tom: "I work part-time in a café, so I hear a lot of orders!", vi: "Mình làm thêm ở quán cà phê nên nghe gọi món suốt!"}
+
+  - kind: qa
+    chapter: "Bài 1: bạn hay ăn ở đâu?"
+    heading: "Task listening 1 · Answer the questions"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Do you like eating out in cafés or restaurants?", a: "Yes, I do. I like small cafés, and I love seafood restaurants near the sea.", ask: emma, by: mai}
+      - {q: "Where do you usually eat when you're travelling?", a: "I usually take a sandwich with me. Food at airports is expensive!", ask: emma, by: tom}
+    lines:
+      - {emma: "Exercise 1. Answer the questions. Do you like eating out in cafés or restaurants?", say: "Exercise one. Answer the questions. Do you like eating out in cafés or restaurants?", focus: 0, vi: "eating out = đi ăn ngoài. Tạm dừng video và trả lời.", pause: 1.5}
+      - {mai: "Yes, I do. I like small cafés, and I love seafood restaurants near the sea.", reveal: 0, vi: "seafood = hải sản."}
+      - {emma: "Where do you usually eat when you're travelling?", focus: 1, vi: "Khi đi xa, bạn thường ăn ở đâu?", pause: 1.5}
+      - {tom: "I usually take a sandwich with me. Food at airports is expensive!", reveal: 1}
+
+  - kind: figure
+    chapter: "Indra ở sân bay"
+    heading: "Indra is travelling in Europe"
+    heading_vi: "Ảnh tr. 54 — quán ăn ở sân bay"
+    image: {pdf: course-book-u6, page: 56, clip: [0, 284, 383, 406]}
+    items:
+      - {box: [26.8, 295.4, 128.6, 404.6]}
+    lines:
+      - {emma: "This is Indra. She's travelling in Europe, and she's ordering food in an airport café.", focus: 0, vi: "Đây là Indra. Cô ấy đang đi châu Âu và đang gọi món ở quán ăn sân bay. order = gọi món."}
+
+  - kind: figure
+    chapter: "Đọc thực đơn"
+    heading: "The menu · Hot meals, light meals and drinks"
+    heading_vi: "Thực đơn tr. 54 — khung đỏ là món đang đọc"
+    image: {pdf: course-book-u6, page: 56, clip: [187, 132, 539, 286]}
+    items:
+      - {box: [203.4, 192.6, 302, 202.4]}
+      - {box: [[203.4, 202, 302, 211.2], [203.4, 211, 302, 220]]}
+      - {box: [203.4, 220.2, 302, 238.6]}
+      - {box: [203.4, 237.6, 302, 255]}
+      - {box: [203.4, 255.2, 301, 273]}
+      - {box: [[314.2, 192.6, 413, 203.4], [314.2, 203, 413, 221]]}
+      - {box: [[314.2, 220.6, 413, 230], [314.2, 229.6, 413, 239.4]]}
+      - {box: [425.6, 193.6, 523, 212.8]}
+      - {box: [425.6, 248.6, 523, 266.4]}
+    lines:
+      - {emma: "Let's read the menu. Hot meals. Steak and chips: €8.50.", say: "Let's read the menu. Hot meals. Steak and chips: eight euros fifty.", focus: 0, vi: "menu = thực đơn; steak and chips = bít tết và khoai tây chiên."}
+      - {tom: "Fish with potatoes, €7.50. Chicken with rice, €6.50.", say: "Fish with potatoes, seven euros fifty. Chicken with rice, six euros fifty.", focus: 1}
+      - {mai: "Pasta with seafood sauce. Seafood is fish, prawns and other things from the sea.", focus: 2, vi: "pasta = mì Ý; seafood sauce = xốt hải sản; prawns = tôm."}
+      - {tom: "Tomato and cheese pizza and salad, €6.", say: "Tomato and cheese pizza and salad, six euros.", focus: 3}
+      - {emma: "All hot meals are served with side salad or vegetables. So you can have salad or vegetables with your meal.", focus: 4, vi: "be served with = ăn kèm với; side salad = đĩa rau trộn nhỏ ăn kèm."}
+      - {mai: "Light meals. Vegetable soup, mixed salad, and green salad.", focus: 5, vi: "light meals = món nhẹ; soup = súp; mixed salad = rau trộn nhiều loại."}
+      - {tom: "Hot and cold sandwiches, and cakes.", focus: 6}
+      - {mai: "Hot drinks: tea and coffee.", focus: 7}
+      - {tom: "Cold drinks: fruit juice and mineral water.", focus: 8, vi: "fruit juice = nước ép trái cây; mineral water = nước khoáng."}
+
+  - kind: figure
+    chapter: "Bài 2a: Indra ăn được gì?"
+    heading: "Task listening 2a · What can Indra order from the menu?"
+    heading_vi: "Indra đang đói nhưng không ăn thịt — tạm dừng video, nhìn thực đơn và chọn"
+    image: {pdf: course-book-u6, page: 56, clip: [187, 132, 539, 286]}
+    lines:
+      - {emma: "Exercise 2a. Indra is hungry, but she doesn't eat meat. What can she order from the menu? Pause the video and look at the menu.", say: "Exercise two eigh. Indra is hungry, but she doesn't eat meat. What can she order from the menu? Pause the video and look at the menu.", vi: "Indra đói nhưng không ăn thịt. Cô ấy gọi được món nào? Tạm dừng video và nhìn thực đơn.", pause: 1.5}
+
+  - kind: compare
+    chapter: "Bài 2a: đáp án"
+    heading: "Task listening 2a · Answers"
+    heading_vi: "Mọi món trừ steak và chicken"
+    items:
+      - {title: "No, she can't", title_vi: "có thịt", lines: ["steak and chips", "chicken with rice"]}
+      - {title: "Yes, she can", title_vi: "không có thịt", lines: ["fish with potatoes", "pasta with seafood sauce", "tomato and cheese pizza", "soup, salads, cakes, drinks"]}
+    lines:
+      - {emma: "Here are the answers. She can't have the steak or the chicken. They're meat.", focus: 0, vi: "Cô ấy không ăn được bít tết và gà vì là thịt."}
+      - {tom: "But she can have the fish, the pasta or the pizza.", focus: 1}
+      - {mai: "And the soup, the salads and the cakes. But she has to ask about the sandwiches. Some of them have meat.", focus: 1, vi: "Bánh mì kẹp thì phải hỏi, vì có loại có thịt."}
+
+  - kind: figure
+    chapter: "Bài 2b: nghe Indra — 2.20"
+    heading: "Task listening 2b · Listen and tick the things Indra orders"
+    heading_vi: "Nghe cả bài và đánh dấu món trên thực đơn; đáp án hiện sau khi nghe xong"
+    image: {pdf: course-book-u6, page: 56, clip: [187, 132, 539, 286]}
+    lines:
+      - {emma: "Exercise 2b. Listen, and tick the things Indra orders on the menu.", say: "Exercise two bee. Listen, and tick the things Indra orders on the menu.", vi: "tick = đánh dấu. Nghe và đánh dấu món Indra gọi.", pause: 1}
+      - {track: "2.20", start: 3.4, end: 68.2, note: "2.20 · At an airport café", sub: [
+          [3.5, "Indra: Excuse me, er, do you speak English?"],
+          [7.7, "Waitress: Yes, of course. What would you like?"],
+          [11, "Indra: Mm, I'm not sure. What's that one?"],
+          [15.5, "Waitress: It's fish with potatoes. Or this chicken with rice."],
+          [20.2, "Indra: I'll have the fish, thanks."],
+          [25.6, "Waitress: Here you are."],
+          [27.2, "Indra: Thanks. Does it come with anything?"],
+          [30.7, "Waitress: You can have vegetables or salad, over there."],
+          [34, "Indra: Vegetables? Yes. Er …"],
+          [36.75, "Indra: Could I have some of those carrots, please?"],
+          [40.5, "Indra: Thank you. Sorry, where are the drinks?"],
+          [45.2, "Waitress: You can order hot drinks here, or there are cold drinks in the fridge."],
+          [50.1, "Indra: Oh, right."],
+          [51.35, "Indra: Can I have a tea, please?"],
+          [53.2, "Waitress: Yes, of course."],
+          [60, "Waitress: Here you are."],
+          [61.8, "Indra: Thanks."],
+          [63.1, "Indra: How much is that?"],
+          [64.6, "Waitress: Nine euros, please."],
+          [66.7, "Indra: Thanks."]]}
+
+  - kind: blanks
+    chapter: "Bài 2b: đáp án"
+    heading: "Task listening 2b · What does Indra order?"
+    heading_vi: "Tạm dừng video và điền; đáp án hiện cùng lúc"
+    image: {pdf: course-book-u6, page: 56, clip: [187, 132, 539, 286]}
+    items:
+      - {n: 1, q: "a hot meal: ___", answer: "fish with potatoes"}
+      - {n: 2, q: "with the meal: ___", answer: "vegetables (carrots)"}
+      - {n: 3, q: "a drink: ___", answer: "tea"}
+    lines:
+      - {emma: "What does Indra order? Pause the video and write three things.", vi: "Indra gọi gì? Tạm dừng video và viết ba thứ.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "She orders the fish with potatoes, some carrots, and a tea.", focus: 0}
+      - {mai: "€7.50 and €1.50. That's nine euros, and the carrots come with the meal.", say: "seven euros fifty and one euro fifty. That's nine euros, and the carrots come with the meal.", focus: 2, vi: "7,50 + 1,50 = 9 euro; cà rốt ăn kèm, không tính thêm tiền."}
+
+  - kind: blanks
+    chapter: "Bài 3: câu của Indra"
+    heading: "Task vocabulary 3a · Listen again and complete Indra's sentences"
+    heading_vi: "Nhớ lại trước, rồi nghe cả bài; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Mm, I'm not sure. What's ___?", answer: "that one"}
+      - {n: 2, q: "I'll ___, thanks.", answer: "have the fish"}
+      - {n: 3, q: "Thanks. Does it ___ anything?", answer: "come with"}
+      - {n: 4, q: "Could I have some of ___, please?", answer: "those carrots"}
+      - {n: 5, q: "Can I ___, please?", answer: "have a tea"}
+      - {n: 6, q: "How ___?", answer: "much is that"}
+    lines:
+      - {emma: "Exercise 3a. Complete Indra's sentences. Pause the video and try to remember them. Then listen again.", say: "Exercise three eigh. Complete Indra's sentences. Pause the video and try to remember them. Then listen again.", vi: "Bài 3a: hoàn thành câu của Indra. Tạm dừng, thử nhớ lại, rồi nghe lại.", pause: 1.5}
+      - {track: "2.20", start: 3.4, end: 68.2, note: "2.20 · Listen again", sub: [
+          [3.5, "Indra: Excuse me, er, do you speak English?"],
+          [7.7, "Waitress: Yes, of course. What would you like?"],
+          [11, "Indra: Mm, I'm not sure. What's that one?"],
+          [15.5, "Waitress: It's fish with potatoes. Or this chicken with rice."],
+          [20.2, "Indra: I'll have the fish, thanks."],
+          [25.6, "Waitress: Here you are."],
+          [27.2, "Indra: Thanks. Does it come with anything?"],
+          [30.7, "Waitress: You can have vegetables or salad, over there."],
+          [34, "Indra: Vegetables? Yes. Er …"],
+          [36.75, "Indra: Could I have some of those carrots, please?"],
+          [40.5, "Indra: Thank you. Sorry, where are the drinks?"],
+          [45.2, "Waitress: You can order hot drinks here, or there are cold drinks in the fridge."],
+          [50.1, "Indra: Oh, right."],
+          [51.35, "Indra: Can I have a tea, please?"],
+          [53.2, "Waitress: Yes, of course."],
+          [60, "Waitress: Here you are."],
+          [61.8, "Indra: Thanks."],
+          [63.1, "Indra: How much is that?"],
+          [64.6, "Waitress: Nine euros, please."],
+          [66.7, "Indra: Thanks."]]}
+      - {emma: "Here are all the answers. Now listen to Indra and repeat.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án. Giờ nghe Indra và nhắc theo."}
+      - {track: "2.20", start: 11.0, end: 15.2, note: "2.20 · 1", focus: 0, pause: 1.2, sub: [
+          [11, "Indra: Mm, I'm not sure. What's that one?"]]}
+      - {track: "2.20", start: 20.15, end: 22.3, note: "2.20 · 2", focus: 1, pause: 1.2, sub: [
+          [20.2, "Indra: I'll have the fish, thanks."]]}
+      - {track: "2.20", start: 27.15, end: 30.5, note: "2.20 · 3", focus: 2, pause: 1.2, sub: [
+          [27.2, "Indra: Thanks. Does it come with anything?"]]}
+      - {track: "2.20", start: 36.75, end: 39.7, note: "2.20 · 4", focus: 3, pause: 1.2, sub: [
+          [36.75, "Indra: Could I have some of those carrots, please?"]]}
+      - {track: "2.20", start: 51.35, end: 53.15, note: "2.20 · 5", focus: 4, pause: 1.2, sub: [
+          [51.35, "Indra: Can I have a tea, please?"]]}
+      - {track: "2.20", start: 63.1, end: 64.55, note: "2.20 · 6", focus: 5, pause: 1.2, sub: [
+          [63.1, "Indra: How much is that?"]]}
+
+  - kind: bullets
+    chapter: "Cách gọi món"
+    heading: "Ordering food · Useful sentences"
+    heading_vi: "Ba cách gọi món và ba câu hỏi nên nhớ"
+    items:
+      - {en: "I'll have the fish, please.", vi: "Cho tôi món cá. (đã chọn xong)"}
+      - {en: "Can I have a tea, please?", vi: "Cho tôi một trà nhé. (thân thiện)"}
+      - {en: "Could I have some of those carrots, please?", vi: "Cho tôi xin ít cà rốt kia được không? (lịch sự hơn)"}
+      - {en: "What's that one?", vi: "Món kia là món gì?"}
+      - {en: "Does it come with anything?", vi: "Món này có ăn kèm gì không?"}
+      - {en: "How much is that?", vi: "Hết bao nhiêu tiền?"}
+    lines:
+      - {emma: "There are three ways to ask for food. I'll have, can I have, and could I have.", focus: 0, vi: "Ba cách gọi món: I'll have, Can I have, Could I have."}
+      - {emma: "We say I'll have when we choose something.", focus: 0, vi: "I'll have: khi vừa chọn xong món."}
+      - {emma: "Can I have is friendly. Could I have is very polite. And always say please!", focus: 2, vi: "Can I have: thân thiện; Could I have: rất lịch sự. Nhớ nói please!"}
+      - {emma: "You don't know the food? Ask: what's that one? Does it come with anything?", focus: 4, vi: "Không biết món đó là gì thì hỏi: What's that one? Does it come with anything?"}
+
+  - kind: figure
+    chapter: "Bài 4a: chọn vai"
+    heading: "Task 4a · You're in the airport restaurant. Choose one of these roles"
+    heading_vi: "Năm vai tr. 54 — đọc rồi chọn một vai cho mình"
+    image: {pdf: course-book-u6, page: 56, clip: [148, 572, 452, 658]}
+    items:
+      - {box: [172, 593.4, 390, 606.4]}
+      - {box: [172, 605.6, 382.6, 618.6]}
+      - {box: [172, 617.8, 446, 631]}
+      - {box: [172, 630.2, 370, 642]}
+      - {box: [172, 641.8, 408, 655]}
+    lines:
+      - {emma: "The task. You're in the airport restaurant. Choose one of these roles.", vi: "Bài 4a: bạn ở quán ăn sân bay. Chọn một trong các vai sau."}
+      - {tom: "You don't like vegetables, and you're very hungry.", focus: 0, vi: "Không thích rau và rất đói."}
+      - {mai: "You're hungry, but you don't have much money.", focus: 1, vi: "Đói nhưng không có nhiều tiền."}
+      - {tom: "You're not very hungry, but you don't want to eat on the plane.", focus: 2, vi: "Không đói lắm nhưng không muốn ăn trên máy bay."}
+      - {mai: "You're thirsty, and you want a healthy snack.", focus: 3, vi: "thirsty = khát; a healthy snack = món ăn nhẹ tốt cho sức khỏe."}
+      - {tom: "You're hungry, but you're on a low-carbohydrate diet.", focus: 4, vi: "Đói nhưng đang ăn kiêng ít tinh bột."}
+      - {emma: "Pause the video and choose your role. Don't tell anyone!", vi: "Tạm dừng video và chọn vai của bạn. Giữ bí mật nhé!", pause: 1.5}
+
+  - kind: qa
+    chapter: "Bài 4b: Mai gọi món"
+    heading: "Task 4b · A, you're the customer. B, you work in the restaurant"
+    heading_vi: "Tom bán hàng — tạm dừng video sau mỗi câu của Tom, gọi món theo vai của bạn, rồi nghe Mai"
+    roles: {tom: restaurant, mai: customer}
+    items:
+      - {q: "Hello. What would you like?", a: "Hi. Can I have a fruit juice, please?", ask: tom, by: mai}
+      - {q: "Of course. And something to eat?", a: "Yes, please. What's that one?", ask: tom, by: mai}
+      - {q: "It's a green salad.", a: "It looks good. I'll have the green salad, thanks.", ask: tom, by: mai}
+      - {q: "Is that everything?", a: "Yes, I think so. How much is that?", ask: tom, by: mai}
+      - {q: "That's five euros, please.", a: "Here you are. Thank you.", ask: tom, by: mai}
+    lines:
+      - {emma: "Exercise 4b. You're the customer. Look at the menu, and order your food from Tom. Pause after each question and answer. Then listen to Mai. She has a role, too.", say: "Exercise four bee. You're the customer. Look at the menu, and order your food from Tom. Pause after each question and answer. Then listen to My. She has a role, too.", vi: "Bạn là khách: nhìn thực đơn, gọi món với Tom. Tạm dừng sau mỗi câu và trả lời, rồi nghe Mai. Mai cũng có một vai."}
+      - {tom: "Hello. What would you like?", focus: 0, pause: 1.5}
+      - {mai: "Hi. Can I have a fruit juice, please?", reveal: 0}
+      - {tom: "Of course. And something to eat?", focus: 1, pause: 1.5}
+      - {mai: "Yes, please. What's that one?", reveal: 1}
+      - {tom: "It's a green salad.", focus: 2, pause: 1.5}
+      - {mai: "It looks good. I'll have the green salad, thanks.", reveal: 2}
+      - {tom: "Is that everything?", focus: 3, pause: 1.5}
+      - {mai: "Yes, I think so. How much is that?", reveal: 3}
+      - {tom: "That's five euros, please.", focus: 4, pause: 1.5}
+      - {mai: "Here you are. Thank you.", reveal: 4}
+
+  - kind: qa
+    chapter: "Bài 4c: đổi vai"
+    heading: "Task 4c · Change roles and have another conversation"
+    heading_vi: "Tom là khách, bạn bán hàng — tạm dừng video sau mỗi câu của Tom và trả lời theo thực đơn, rồi nghe Mai"
+    roles: {tom: customer, mai: restaurant}
+    items:
+      - {q: "Hello. How much is the vegetable soup?", a: "It's €4.50.", ask: tom, by: mai}
+      - {q: "Does it come with anything?", a: "Yes, it comes with some bread.", ask: tom, by: mai}
+      - {q: "Great. And how much is a tea?", a: "It's €1.50.", ask: tom, by: mai}
+      - {q: "OK. I'll have the soup and a tea, please.", a: "Here you are. That's six euros, please.", ask: tom, by: mai}
+      - {q: "Thanks. Could I have some more bread, please?", a: "Yes, of course. Here you are.", ask: tom, by: mai}
+    lines:
+      - {emma: "Exercise 4c. Change roles. Now you work in the restaurant, and Tom is the customer. Pause, look at the menu, and answer Tom.", say: "Exercise four see. Change roles. Now you work in the restaurant, and Tom is the customer. Pause, look at the menu, and answer Tom.", vi: "Đổi vai: giờ bạn bán hàng, Tom là khách. Tạm dừng, nhìn thực đơn và trả lời Tom."}
+      - {tom: "Hello. How much is the vegetable soup?", focus: 0, pause: 1.5}
+      - {mai: "It's €4.50.", say: "It's four euros fifty.", reveal: 0}
+      - {tom: "Does it come with anything?", focus: 1, pause: 1.5}
+      - {mai: "Yes, it comes with some bread.", reveal: 1}
+      - {tom: "Great. And how much is a tea?", focus: 2, pause: 1.5}
+      - {mai: "It's €1.50.", say: "It's one euro fifty.", reveal: 2}
+      - {tom: "OK. I'll have the soup and a tea, please.", focus: 3, pause: 1.5}
+      - {mai: "Here you are. That's six euros, please.", reveal: 3}
+      - {tom: "Thanks. Could I have some more bread, please?", focus: 4, pause: 1.5}
+      - {mai: "Yes, of course. Here you are.", reveal: 4}
+
+  - kind: pairs
+    chapter: "Bài 5: đoán vai"
+    heading: "Task 5 · Guess the customers' roles in 4a"
+    heading_vi: "Mai và Tom đóng vai nào? Tạm dừng video và chọn a–e; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Mai: a fruit juice, a green salad", answer: d}
+      - {n: 2, q: "Tom: soup, a tea, some more bread", answer: b}
+    options:
+      - {k: a, text: "doesn't like vegetables, very hungry"}
+      - {k: b, text: "hungry, but not much money"}
+      - {k: c, text: "not very hungry, no food on the plane"}
+      - {k: d, text: "thirsty, wants a healthy snack"}
+      - {k: e, text: "hungry, on a low-carbohydrate diet"}
+    lines:
+      - {emma: "Exercise 5. Guess the customers' roles. Which role did Mai have? And Tom? Pause the video and choose.", say: "Exercise five. Guess the customers' roles. Which role did My have? And Tom? Pause the video and choose.", vi: "Bài 5: đoán xem Mai và Tom đóng vai nào. Tạm dừng video và chọn.", pause: 1.5}
+      - {emma: "Here are the answers.", reveal: ["1", "2"], vi: "Đây là đáp án."}
+      - {mai: "I was thirsty, and I wanted a healthy snack. So I had a juice and a salad.", focus: 0}
+      - {tom: "And I was hungry, but I didn't have much money. Soup and bread were perfect!", focus: 1}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Order your meal"
+    heading_vi: "Giữ vai của bạn ở bài 4a; tạm dừng video sau mỗi câu, nhìn thực đơn và gọi món thành tiếng"
+    items:
+      - {q: "Hello. What would you like?", hint: "I'll have the …, please. / Can I have …?"}
+      - {q: "It comes with salad or vegetables.", hint: "Could I have some …, please?"}
+      - {q: "Would you like a drink?", hint: "Yes, please. Can I have …?"}
+      - {q: "Is that everything?", hint: "Yes, I think so. How much is that?"}
+    lines:
+      - {emma: "Now order your meal again, and remember your role. Pause after each question and speak.", vi: "Giờ gọi món lại theo vai của bạn. Tạm dừng sau mỗi câu và nói."}
+      - {tom: "Hello. What would you like?", focus: 0, pause: 1}
+      - {tom: "It comes with salad or vegetables.", focus: 1, pause: 1}
+      - {tom: "Would you like a drink?", focus: 2, pause: 1}
+      - {tom: "Is that everything?", focus: 3, pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của Target activity — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "come with", pos: "phr v", vi: "đi kèm — Does it come with anything?"}
+      - {w: "healthy", pos: "adj", vi: "khỏe mạnh, tốt cho sức khỏe — a healthy snack"}
+      - {w: "menu", pos: "n", vi: "thực đơn"}
+      - {w: "order", pos: "v", vi: "gọi món, đặt hàng — order a meal"}
+      - {w: "pasta", pos: "n", vi: "mì Ý, mì ống"}
+      - {w: "snack", pos: "n", vi: "món ăn nhẹ"}
+      - {w: "sure", pos: "adj", vi: "chắc chắn — I'm not sure."}
+      - {w: "thirsty", pos: "adj", vi: "khát nước"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "come with", focus: 0}
+      - {emma: "healthy", focus: 1}
+      - {emma: "menu", focus: 2}
+      - {emma: "order", focus: 3}
+      - {emma: "pasta", focus: 4}
+      - {emma: "snack", focus: 5}
+      - {emma: "sure", focus: 6}
+      - {emma: "thirsty", focus: 7}
+      - {emma: "Well done! In the next video: this, that, these and those, using a dictionary, and short messages.", vi: "Giỏi lắm! Video sau: this, that, these, those, dùng từ điển và viết lời nhắn ngắn."}
