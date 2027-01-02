@@ -161,9 +161,10 @@ chép vào `books/` rồi làm như A2:
     mỗi video, hình trong sách ở mọi video (bảng 6.8, mục 6.9);
   - đợt 61: Unit 6 · What would you like? (4 video), đủ mọi bài tập có trang trong bản quét, theo khuôn của Unit 5;
   - đợt 62–69: Unit 7–14 (32 video, 6 giờ 33 phút), xong cả sách: 59 video;
-  - đợt 71: làm lại Intro (3 video) theo khuôn mới, người học: "làm lại luôn rồi tiếp tục unit khác"; cả sách nay 10 giờ 56 phút;
-  - Unit 1–2 (8 video) chưa có bảng từ, vẫn mở đáp án theo từng câu, bỏ vài bài để giữ dưới 10 phút; Unit 3 chưa có phụ đề
-    audio: làm lại tiếp từ đợt 72.
+  - đợt 71: làm lại Intro (3 video) theo khuôn mới, người học: "làm lại luôn rồi tiếp tục unit khác";
+  - đợt 72: làm lại Unit 1 · People in your life (4 video), cả sách nay 11 giờ 15 phút;
+  - Unit 2 (4 video) chưa có bảng từ, vẫn mở đáp án theo từng câu, bỏ vài bài để giữ dưới 10 phút; Unit 3 chưa có phụ đề
+    audio: làm lại tiếp từ đợt 73.
 - **A1 Starter** (P2-52): repo chưa có sách (đã gỡ ngày 26/10).
 - Đề Achievement test và đề mẫu A2 Key: nếu người học đặt file vào thư mục sách, khai thêm vào `files` và `refs` của
   bốn mục test.
@@ -348,6 +349,10 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 | Ms · Sameh | `Miz` · `Sah-meh` | Intro (đợt 71); "Ms" bị đánh vần M-S |
 | 0161 228 3434 · 1111 · 0 | `oh one six one, double two eight, …` · `double one double one` · `oh` | Số điện thoại kiểu Anh |
 | Tran (họ của Tom) | `Chan`, đánh vần T-R-A-N | Intro |
+| Maite · Michel · Roberto | `My-tay` · `Mee-shell` · `Ro-bear-toe` | Unit 1 (đợt 72) |
+| bow, bows (cúi chào) | `bough`, `boughs` | Viết `bouzz` bị đọc như "booze" — soát bằng `phonemes` trước khi dựng |
+| Junko · Akio · Rumi · Huy | `Joon-ko` · `Ah-kee-oh` · `Roomi` · `Hwee` | Sơ đồ bạn bè tr. 11, em trai của Mai |
+| Seung-wan · Uppsala · Agata | `Sung-wahn` · `Oop-sah-la` · `Ah-gah-ta` | Explore Unit 1 |
 
 ### 6.7 Lỗi đã gặp
 
@@ -470,6 +475,12 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Cột của cảnh `compare` chỉ hiện 7 dòng: tám ngôn ngữ phải chia hai cột (4 + 4), dòng thứ tám bị cắt mất.
   - Nhân vật trong audio trùng tên nhân vật của video (Tom ở trường Allendale): nói rõ "His name is Tom, too" ngay lúc giới thiệu ảnh.
   - Ảnh người trong vòng tròn nằm chồng lên lời của người khác: lúc hỏi tên khoanh ảnh, lúc đọc khoanh lời.
+- Đợt 72 (Unit 1):
+  - Mốc `end` của đoạn nghe phải sau khi từ cuối nói xong: mốc hết câu trong lời chép có thể sớm hơn tiếng thật vài phần mười giây (1.17, 1.18, 1.19). Lệnh `subs` báo ⚠; đoạn cuối file thì để dư 0,1–0,2 giây.
+  - Bài nói mẫu phải khớp hồ sơ nhân vật (file 06 mục 9.4): bản đầu cho đồng nghiệp của Tom làm quản lý quán cà phê, trong khi quản lý là nữ; đổi thành đầu bếp.
+  - Cách đọc tự viết (`say`) cũng phải qua lệnh `phonemes`: `bouzz` (bows) ra /buːz/; phát hiện sau khi dựng, sửa thành `boughs` và dựng lại.
+  - Lời hội thoại dài in một cột (1.19) để nguyên một hình thì chữ nhỏ: chia hai cảnh `figure`, mỗi cảnh nửa lời.
+  - Ảnh người có khung chữ chồng lên (hồ sơ Roberto, Adam): cắt ảnh bên trong mép khung chữ để ảnh sạch.
 
 ### 6.8 Độ phủ video
 
@@ -490,15 +501,22 @@ Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.1–1.6
 - `U00-personal-info` (4 cảnh có hình, 2 từ A2): bảy câu hỏi và câu trả lời của Agata (nối, rồi nhìn câu trả lời nói câu hỏi); bảng I – my … they – their và ba câu điền; phiếu tr. 122: Mai hỏi Tom, người học ghi rồi kiểm tra; can / can't (1.6), tám câu Can you …?, bảng tự đánh giá.
 - Không làm được hoặc làm khác sách: lời ghi tr. 148 (bài Listening 1b nghe lại từng ô thay cho đọc lời ghi), Grammar reference tr. 131 (cách dùng can tự soạn).
 
-#### U01 · People in your life — 4/5 phần có video, 4 video, 26:33 (đợt 20)
+#### U01 · People in your life — 4/5 phần có video, 4 video, 45:09 (đợt 72: làm lại, bản cũ 26:33)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 10–11 | `U01-lesson-1` — Listening · Nice to meet you: people you know, 's, am / is / are | 6:59 | 10 |
-| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 12–13 | `U01-lesson-2` — Reading · Life's work: jobs, was / were | 6:12 | 10 |
-| Target activity · nhiệm vụ nói | sách tr. 14 | `U01-target` — Speaking · Talk about someone you know well | 5:56 | 10 |
-| Explore Speaking · từ khoá và giao tiếp | sách tr. 15–16 | `U01-explore` — Explore Speaking · OK, greetings, Sorry, can you say that again? | 7:26 | 12 |
-| Look again · ôn tập và tự đánh giá | sách tr. 17 | không làm video riêng (mục 6.1); bài viết hồ sơ ngắn nằm trong `U01-target` | — | — |
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 10–11 | `U01-lesson-1` — Listening · Nice to meet you: people you know, 's, am / is / are | 11:34 | 16 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 12–13 | `U01-lesson-2` — Reading · Life's work: Rob's jobs, talking about jobs, was / were | 10:41 | 16 |
+| Target activity · nhiệm vụ nói | sách tr. 14 | `U01-target` — Speaking · Talk about someone you know well: how you know people, past and present | 9:03 | 12 |
+| Explore Speaking · từ khoá và giao tiếp | sách tr. 15–16 | `U01-explore` — Explore Speaking · OK, greetings, Sorry, can you say that again? | 13:51 | 24 |
+| Look again · ôn tập và tự đánh giá | sách tr. 17 | không làm video riêng (mục 6.1); bài viết hồ sơ ngắn (1b) nằm trong `U01-target` | — | — |
+
+Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.7–1.19 phát đủ, có phụ đề từng câu:
+- `U01-lesson-1` (7 cảnh có hình, 4 từ A2): hai ảnh bữa tiệc của Rob (từng người), 15 từ chỉ người, đoán họ là ai rồi nghe kiểm tra (1.7); từ một và hai âm tiết (1.8: làm, kiểm tra, nhắc lại); sở hữu 's; kể lại những người ở bữa tiệc; hội thoại của James, Isobel và Maite (1.9) với năm cụm từ; làm quen ở bữa tiệc; am / is / are (1.10), câu hỏi với Are, Is (1.11), sơ đồ năm người quen và năm câu hỏi.
+- `U01-lesson-2` (8 cảnh có hình, 13 từ A2): bốn ảnh nghề; đoán việc đầu tiên, tốt nhất, tệ nhất của Rob rồi đọc trọn bài phỏng vấn "Life's work" (khung đỏ theo câu), xếp năm việc theo thứ tự; năm cặp từ trái nghĩa nói về công việc (1.12), ý kiến về việc của Rob và bảy nghề khác; was / were (1.13), Sally kể việc đầu tiên (1.14); hỏi đáp về việc làm, việc làm cả đời có tốt không.
+- `U01-target` (7 cảnh có hình, 5 từ A2): ảnh và lời của Michel, Donna (1.15): quen nhau thế nào, hai hồ sơ Roberto và Adam; năm câu nói cách quen nhau và thay từ (1.16); ghi ý, bài nói mẫu của Mai (bạn Lan) và Tom (anh Minh ở quán cà phê), hỏi đáp, bài nói của người học; viết hồ sơ ngắn (Look again 1b, tr. 17).
+- `U01-explore` (11 cảnh có hình, 5 từ A2): từ OK: bốn ảnh, bốn hội thoại, bốn nghĩa, luyện và trả lời sáu câu; sáu cách chào, Hàn Quốc (1.17) và nước Anh (1.18), năm tình huống ở Việt Nam, các nền văn hóa khác; Maite và Krishnan (1.19: nghe, đọc lời theo audio), câu xin nhắc lại và câu kiểm tra, Sorry, which …?, who / where / when, hai hội thoại, năm câu của người học và hỏi lại.
+- Không làm được hoặc làm khác sách: bảng nghề tr. 145 (Vocabulary 6: bảy nghề tự chọn, có ba nghề trong bảng từ A2), Grammar reference tr. 132–133.
 
 #### U02 · Away from home — 4/5 phần có video, 4 video, 27:51 (đợt 21)
 
@@ -756,7 +774,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.50–3.57 phát đủ, 
 Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án tất cả sau khi đọc xong bài nếu có, hiện tại đa số hiển thị đáp
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
-`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (Intro, U03–U14:
+`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (Intro, U01, U03–U14:
 audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
 ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
@@ -778,7 +796,7 @@ ngay sau hiện lại đủ đáp án (`compare`, hội thoại `letter`, hình 
 
 **Bảng từ A2 cuối video.** Nguồn là bảng từ đi kèm sách, "Elementary Wordlist with English Profile"
 (`English Unlimited A2_Bilingual Wordlists/…Wordlist.xls`, trang "Unit order": từ, từ loại, cấp độ A1–B2, nghĩa, ví dụ,
-unit). Intro có 7 từ A2 (2, 3, 2), Unit 3 có 11, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
+unit). Intro có 7 từ A2 (2, 3, 2), Unit 1 có 27, Unit 3 có 11, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
 
 1. `cd agents && python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05`: in mỗi từ một
    dòng YAML `{w, pos, vi: ""}` kèm định nghĩa tiếng Anh và video đã có từ đó. Lần đầu cần `pip install -e '.[wordlist]'`
@@ -813,8 +831,11 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
 4. Xem trước khung hình lúc phát audio (`build --engine silent --out … --work …`): đúng câu, không tràn ba dòng.
 5. Đoạn nghe cắt giữa một câu phụ đề thì chữ hiện mà không có tiếng (đợt 70: 10 trên 812 đoạn của sách này). Lệnh `subs` so
    mốc từng từ của lời chép và báo ⚠ "phụ đề hiện … mà đoạn nghe không có": kéo dài `end`, hoặc tách câu đó thành hai mốc trong
-   `work/subs.json` rồi `--write --refresh`. Test của A2 chặn từ Unit 4 (`subs.cut_lines`).
+   `work/subs.json` rồi `--write --refresh`. Test của A2 chặn mọi unit đã làm theo khuôn mới (`subs.cut_lines`).
+6. Đoạn nghe hết giữa từ cuối (đợt 72: cuối 1.17, 1.18, 1.19): mốc `end` đặt theo lời chép sớm hơn tiếng thật vài phần mười
+   giây. Lệnh `subs` báo ⚠ khi mất đúng từ cuối câu, hoặc khi `end` rơi vào giữa từ cuối mà ngay sau đó file nghe còn to
+   (`clipped_word`, `still_loud`): lùi `end` ra sau 0,1–0,2 giây. Track cuối file không có câu sau thì để dư ra chỗ lặng.
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 1–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro.
+Video Unit 2–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro. Đợt 72: 1.7–1.19 (153 câu), Unit 1.

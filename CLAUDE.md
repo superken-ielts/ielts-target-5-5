@@ -62,8 +62,8 @@ và agent nhập sách (`agents/`). Kế hoạch kỹ thuật và checklist: `do
   của unit 4 và về sau thôi"): bỏ `hide_text` ("Listen carefully…"; kịch bản còn dòng này thì báo lỗi); mọi dòng `track` có
   `sub` = phụ đề từng câu, soát ở `books/<sách>/work/subs.json` rồi `python -m lesson_video subs <kịch bản> --write`
   (`--refresh` sau khi sửa `subs.json`; không sửa tay `sub`). Lệnh `subs` báo ⚠ khi đoạn nghe cắt giữa một câu phụ đề — chữ
-  hiện mà không có tiếng (đợt 70): kéo dài đoạn hoặc tách câu. Test chặn từ Unit 4; video Unit 1–3 chưa dựng lại (English Unlimited A2:
-  làm lại dần từ đợt 71, Intro đã xong) — file 06 mục 7, file 08 mục 6.10.
+  hiện mà không có tiếng (đợt 70) — hoặc hết giữa từ cuối (đợt 72): kéo dài đoạn hoặc tách câu. Test chặn từ Unit 4; video Unit 1–3 chưa dựng lại (English Unlimited A2:
+  làm lại dần từ đợt 71, Intro và Unit 1 đã xong) — file 06 mục 7, file 08 mục 6.10.
 - Khung lời dưới video chỉ có 3 dòng (2 nếu có `vi`): câu dài hơn bị cắt "…" — `check` báo ⚠ "dài quá khung lời" (đợt 51),
   tách câu trước khi dựng; test chặn từ Unit 6 — file 06 mục 7. `check` cũng báo ⚠ ký tự phông của slide không có (✓ ✗ ▶ hiện
   thành ô vuông, đợt 53): viết bằng chữ; và câu trả lời của cảnh `qa` chưa mở (đợt 55): thêm `reveal` ở dòng trả lời.

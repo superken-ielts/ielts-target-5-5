@@ -1,13 +1,15 @@
-# Unit 1 · People in your life — Target activity: Talk about someone you know well (Coursebook tr. 14), phiên U01-target.
+# Unit 1 · People in your life — Target activity: Talk about someone you know well (Coursebook tr. 14). Phiên U01-target. Làm lại ở đợt 72.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U01-target.yaml
-# Nguồn: trang 14; đáp án 2a, 3a theo Teacher's Book tr. 26 (ô 7 của Adam: "married" — Donna nói "he's my husband").
-# Audio gốc: 1.15 (Michel nói về Roberto 3.2–40.3, Donna nói về Adam 42.1–75.7), 1.16 (năm câu Task vocabulary).
-# Phần viết: bài mẫu của Mai và đề "viết hồ sơ ngắn về một người bạn biết rõ" (Look again 1b, trang 17).
+# Nguồn: trang 14 (hai hồ sơ và năm câu chép nguyên văn); đáp án theo Teacher's Book tr. 26 (1a: colleagues; 1b: best friends at school, neighbours; 2a: 1 Brazilian,
+# 2 colleagues, 3 good friends, 4 teacher, 5 Canadian, 7 married, 8 media, 9 television; 3a: classmates, university, office, neighbours, teacher).
+# Audio gốc: 1.15 (Michel nói về Roberto, Donna nói về Adam), 1.16 (năm câu).
+# Hình trong sách: ảnh Michel, Donna, Roberto, Adam, hai hồ sơ (khung đỏ theo dòng), năm câu tr. 14, khung gợi ý bài 4.
+# Bài nói mẫu: Mai nói về Lan (như bản cũ: y tá ở Đà Nẵng, bạn học và hàng xóm), Tom nói về anh Minh ở quán cà phê (tự soạn). Phần viết: Look again 1b tr. 17.
 id: U01-target
 activity: U01-target
 title: "Unit 1 · People in your life"
-subtitle: "Speaking · Talk about someone you know well"
-title_vi: "Nói về một người bạn biết rõ — họ là ai, quen nhau thế nào, xưa và nay làm gì (trang 14, audio 1.15–1.16)"
+subtitle: "Speaking · Talk about someone you know well: how you know people, past and present"
+title_vi: "Nghe Michel và Donna nói về người quen, hai hồ sơ, cách nói quen nhau thế nào, bài nói của bạn (trang 14, audio 1.15–1.16)"
 tag: "EU A2 · UNIT 1"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -18,199 +20,336 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Welcome to Unit 1: People in your life. This is the Target activity: talk about someone you know well."
-        say: "Welcome to Unit one: People in your life. This is the Target activity: talk about someone you know well."
-        vi: "Chào mừng đến với Unit 1: People in your life. Đây là Target activity: nói về một người bạn biết rõ."
-      - emma: "You say who the person is, how you know them, and what their job was and is now."
-        vi: "Bạn sẽ nói người đó là ai, hai người quen nhau thế nào, trước đây và bây giờ họ làm nghề gì."
-      - tom: "So I can talk about my best friend?"
-        vi: "Vậy mình nói về bạn thân được không?"
-      - emma: "Yes! A friend, a colleague, a neighbour, your husband or your wife. Someone you know well."
-        vi: "Được! Một người bạn, đồng nghiệp, hàng xóm, chồng hoặc vợ — ai đó bạn biết rõ."
+      - {emma: "Welcome to the Target activity of Unit 1. Today you talk about someone you know well.", say: "Welcome to the Target activity of Unit one. Today you talk about someone you know well.", vi: "Target activity: nói về một người bạn biết rõ."}
+      - {mai: "A friend, a colleague, a neighbour … Who's your person?", vi: "Một người bạn, đồng nghiệp, hàng xóm … Bạn sẽ nói về ai?"}
 
-  - kind: bullets
-    chapter: "Hôm nay học gì"
-    heading: "1.3 Target activity · page 14"
-    heading_vi: "Hôm nay học gì"
+  - kind: figure
+    chapter: "Nghe 1: Michel và Donna"
+    heading: "Task listening 1 · Michel and Donna talk about people they know well"
+    heading_vi: "Ảnh tr. 14 — neighbour = hàng xóm; know someone well = biết rõ ai"
+    image: {pdf: course-book, page: 15, clip: [0, 106, 552, 486]}
     items:
-      - {en: "Listen: Michel and Donna talk about people they know (1.15)", vi: "Nghe Michel và Donna nói về người họ quen"}
-      - {en: "Complete two profiles", vi: "Điền hồ sơ của Roberto và Adam"}
-      - {en: "How you know people: We were classmates at school … (1.16)", vi: "Cụm từ nói hai người quen nhau thế nào"}
-      - {en: "Prepare, speak, then write a short profile", vi: "Chuẩn bị, nói, rồi viết một hồ sơ ngắn"}
+      - {box: [1, 111, 137.5, 219.5]}
+      - {box: [414, 180, 546, 347]}
+      - {box: [1, 221.5, 137.5, 334]}
+      - {box: [152, 333, 265.5, 483]}
     lines:
-      - {emma: "First, we listen to two people. Michel talks about Roberto, and Donna talks about Adam.", focus: 0, say: "First, we listen to two people. Mee-shell talks about Roberto, and Donna talks about Adam."}
-      - {emma: "We complete their profiles.", focus: 1}
-      - {emma: "Then we learn phrases to say how you know someone.", focus: 2}
-      - {emma: "And then you prepare, and talk about your person. At the end, you write a short profile.", focus: 3}
+      - {emma: "Look at the photos. Michel and Donna talk about people they know well.", say: "Look at the photos. Mee-shell and Donna talk about people they know well.", vi: "Michel và Donna nói về người họ biết rõ."}
+      - {tom: "This is Michel.", say: "This is Mee-shell.", focus: 0}
+      - {tom: "He talks about his friend Roberto.", say: "He talks about his friend Ro-bear-toe.", focus: 1}
+      - {mai: "And this is Donna.", focus: 2}
+      - {mai: "She talks about Adam.", focus: 3}
+
+  - kind: mcq
+    chapter: "Bài 1: họ quen nhau thế nào? — 1.15"
+    heading: "Task listening 1a and b · How do they know each other?"
+    heading_vi: "Đọc câu hỏi, rồi nghe hai người; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Michel and Roberto were …", options: ["classmates", "colleagues", "neighbours"], answer: b}
+      - {n: 2, q: "Donna and Adam were …", options: ["colleagues in an office", "brother and sister", "best friends at school, and neighbours"], answer: c}
+    lines:
+      - {emma: "Exercise 1. How do they know each other? Read the answers, and then listen to Michel and to Donna.", say: "Exercise one. How do they know each other? Read the answers, and then listen to Mee-shell and to Donna.", vi: "Họ quen nhau thế nào? Đọc các lựa chọn rồi nghe Michel và Donna."}
+      - {track: "1.15", start: 3.15, end: 40.3, note: "1.15 · Michel", pause: 0.6, sub: [
+          [3.15, "Michel"],
+          [5.75, "Michel: OK. This is about my friend Roberto."],
+          [10.05, "Michel: He's Brazilian and is about 55 years old and he's very friendly."],
+          [16.35, "Michel: I think he knows everybody."],
+          [18.85, "Michel: We were colleagues, but not in the same office."],
+          [22.65, "Michel: He was in Rio, in Brazil, and I was in Brussels."],
+          [27.45, "Michel: He was director of a shipping company."],
+          [30.95, "Michel: Now he's a mathematics teacher and he teaches children in Rio."],
+          [36.35, "Michel: We're still good friends. By email, of course."]]}
+      - {track: "1.15", start: 42.05, end: 75.7, note: "1.15 · Donna", sub: [
+          [42.05, "Donna"],
+          [44.25, "Donna: OK, this is about Adam."],
+          [46.75, "Donna: He's 26, like me, and he's Canadian."],
+          [51.35, "Donna: We were best friends at school, and we were also neighbours."],
+          [56.35, "Donna: In fact, we were always together."],
+          [59.35, "Donna: Later we were at college together, but I was a business student and he was in the media department."],
+          [67.15, "Donna: Now he's a TV presenter and I'm an assistant office manager."],
+          [72.85, "Donna: And … he's my husband."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Michel and Roberto were colleagues. Roberto was in Brazil, and Michel was in Belgium.", say: "Mee-shell and Ro-bear-toe were colleagues. Ro-bear-toe was in Brazil, and Mee-shell was in Belgium.", focus: 0, vi: "Brussels là thủ đô nước Bỉ (Belgium)."}
+      - {mai: "Donna and Adam were best friends at school, and they were neighbours, too.", focus: 1, vi: "neighbour = hàng xóm"}
+
+  - kind: figure
+    chapter: "Bài 2: hồ sơ của Roberto"
+    heading: "Task listening 2 · Look at the profile of Roberto"
+    heading_vi: "Hồ sơ tr. 14 — nationality = quốc tịch; relationship = quan hệ; occupation = nghề nghiệp"
+    image: {pdf: course-book, page: 15, clip: [166, 181.5, 549, 331]}
+    items:
+      - {box: [180, 227.5, 280, 241.5]}
+      - {box: [180, 255, 395, 269]}
+      - {box: [180, 270, 308, 283]}
+      - {box: [180, 284, 417, 297]}
+      - {box: [180, 298, 381, 311.5]}
+    lines:
+      - {emma: "This is a profile. It has information about Roberto.", say: "This is a profile. It has information about Ro-bear-toe.", vi: "profile = hồ sơ, giới thiệu ngắn về một người"}
+      - {tom: "Nationality: Brazilian, Canadian, Vietnamese.", focus: 0, vi: "nationality = quốc tịch"}
+      - {mai: "How you know the person: for example, we were classmates.", focus: 1, vi: "Quen nhau thế nào"}
+      - {tom: "Relationship now: good friends? Married?", focus: 2, vi: "relationship = quan hệ; married = đã kết hôn"}
+      - {mai: "Past occupation: his job before.", focus: 3, vi: "past = quá khứ; occupation = nghề nghiệp"}
+      - {tom: "And present occupation: his job now.", focus: 4, vi: "present = hiện tại"}
 
   - kind: blanks
-    chapter: "Nghe 1.15: Roberto"
-    heading: "Exercise 2a · Michel talks about Roberto"
-    heading_vi: "Audio 1.15 (phần 1) — nghe và điền hồ sơ của Roberto"
+    heading: "Task listening 2a · Complete the profile of Roberto with these words"
+    heading_vi: "Canadian · teacher · Brazilian · good friends · married · media · colleagues · television. Tạm dừng video và điền"
+    image: {pdf: course-book, page: 15, clip: [433, 181, 547, 347]}
     items:
-      - {n: 1, q: "Nationality: ___", answer: "Brazilian", tip: "Brazil (nước) → Brazilian (quốc tịch)"}
-      - {n: 2, q: "How you know the person: We were ___.", answer: "colleagues", tip: "colleagues = đồng nghiệp"}
+      - {n: 1, q: "Nationality: ___", answer: "Brazilian"}
+      - {n: 2, q: "How you know the person: We were ___.", answer: "colleagues"}
       - {n: 3, q: "Relationship now: ___", answer: "good friends"}
-      - {n: 4, q: "Present occupation: mathematics ___", answer: "teacher", tip: "occupation = nghề nghiệp"}
+      - {n: 4, q: "Present occupation: mathematics ___", answer: "teacher"}
     lines:
-      - emma: "Exercise 1. Michel talks about his friend Roberto. How do they know each other? Listen, and complete the profile."
-        say: "Exercise one. Mee-shell talks about his friend Roberto. How do they know each other? Listen, and complete the profile."
-        vi: "Michel nói về bạn mình là Roberto. Họ quen nhau thế nào? Nghe và điền hồ sơ."
-      - {track: "1.15", start: 3.2, end: 40.3, note: "1.15 · Michel"}
-      - {tom: "Roberto is Brazilian. He's about fifty-five.", focus: 0, reveal: 1, vi: "Roberto là người Brazil, khoảng 55 tuổi."}
-      - {tom: "They were colleagues, but not in the same office.", focus: 1, reveal: 2, vi: "Họ từng là đồng nghiệp, nhưng không cùng văn phòng."}
-      - {tom: "Now they're good friends. They write emails.", focus: 2, reveal: 3, vi: "Bây giờ họ là bạn tốt, liên lạc qua email."}
-      - {tom: "He was director of a shipping company. Now he's a mathematics teacher.", focus: 3, reveal: 4, vi: "Trước kia ông ấy là giám đốc một công ty vận tải biển; nay là giáo viên toán."}
-      - emma: "Listen to the words was and is. He was a director. That's the past. Now he's a teacher. That's now."
-        vi: "Để ý was và is: He was a director (quá khứ). Now he's a teacher (bây giờ)."
+      - {emma: "Exercise 2a. Complete the profile with the words at the top. Pause the video and try.", say: "Exercise two eigh. Complete the profile with the words at the top. Pause the video and try.", vi: "Bài 2a: điền hồ sơ bằng các từ ở trên. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 2b. Listen to Michel again, and check.", say: "Exercise two bee. Listen to Mee-shell again, and check.", vi: "Bài 2b: nghe lại Michel để kiểm tra."}
+      - {track: "1.15", start: 5.75, end: 40.3, note: "1.15 · Michel", sub: [
+          [5.75, "Michel: OK. This is about my friend Roberto."],
+          [10.05, "Michel: He's Brazilian and is about 55 years old and he's very friendly."],
+          [16.35, "Michel: I think he knows everybody."],
+          [18.85, "Michel: We were colleagues, but not in the same office."],
+          [22.65, "Michel: He was in Rio, in Brazil, and I was in Brussels."],
+          [27.45, "Michel: He was director of a shipping company."],
+          [30.95, "Michel: Now he's a mathematics teacher and he teaches children in Rio."],
+          [36.35, "Michel: We're still good friends. By email, of course."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {track: "1.15", start: 10.05, end: 16.3, note: "1.15 · 1", focus: 0, pause: 0.4, sub: [
+          [10.05, "Michel: He's Brazilian and is about 55 years old and he's very friendly."]]}
+      - {track: "1.15", start: 18.85, end: 22.6, note: "1.15 · 2", focus: 1, pause: 0.4, sub: [
+          [18.85, "Michel: We were colleagues, but not in the same office."]]}
+      - {track: "1.15", start: 30.95, end: 36.3, note: "1.15 · 4", focus: 3, pause: 0.4, sub: [
+          [30.95, "Michel: Now he's a mathematics teacher and he teaches children in Rio."]]}
+      - {track: "1.15", start: 36.35, end: 40.3, note: "1.15 · 3", focus: 2, pause: 0.4, sub: [
+          [36.35, "Michel: We're still good friends. By email, of course."]]}
+      - {tom: "In the past, he was the director of a shipping company.", focus: 3, vi: "director = giám đốc; shipping company = công ty vận tải biển"}
 
   - kind: blanks
-    chapter: "Nghe 1.15: Adam"
-    heading: "Exercise 2a · Donna talks about Adam"
-    heading_vi: "Audio 1.15 (phần 2) — nghe và điền hồ sơ của Adam"
+    chapter: "Bài 2: hồ sơ của Adam"
+    heading: "Task listening 2a · Complete the profile of Adam"
+    heading_vi: "Canadian · married · media · television (6 best friends at school: sách làm mẫu). Tạm dừng video và điền"
+    image: {pdf: course-book, page: 15, clip: [151.5, 332.5, 243.5, 483.5]}
     items:
-      - {n: 5, q: "Nationality: ___", answer: "Canadian", tip: "Canada → Canadian"}
-      - {n: 6, q: "How you know the person: We were ___.", answer: "best friends at school"}
-      - {n: 7, q: "Relationship now: ___", answer: "married", tip: "married = đã kết hôn — he's my husband"}
-      - {n: 8, q: "Past occupation: ___ student", answer: "media", tip: "media = truyền thông"}
-      - {n: 9, q: "Present occupation: ___ presenter", answer: "television", tip: "TV presenter = người dẫn chương trình truyền hình"}
+      - {n: 5, q: "Nationality: ___", answer: "Canadian"}
+      - {n: 7, q: "Relationship now: ___", answer: "married"}
+      - {n: 8, q: "Past occupation: ___ student", answer: "media"}
+      - {n: 9, q: "Present occupation: ___ presenter", answer: "television"}
     lines:
-      - emma: "Now Donna talks about Adam. Listen for the end. It's a surprise!"
-        vi: "Giờ Donna nói về Adam. Nghe đến cuối nhé — có bất ngờ!"
-      - {track: "1.15", start: 42.1, end: 75.7, note: "1.15 · Donna"}
-      - {tom: "Adam is Canadian, and he's twenty-six.", focus: 0, reveal: 5}
-      - {tom: "They were best friends at school, and neighbours too.", focus: 1, reveal: 6, vi: "Họ là bạn thân hồi đi học, lại còn là hàng xóm."}
-      - {tom: "And now they're married. He's her husband!", focus: 2, reveal: 7, vi: "Và bây giờ họ đã cưới nhau — anh ấy là chồng cô ấy!"}
-      - {tom: "He was a media student. Now he's a TV presenter.", say: "He was a media student. Now he's a tee vee presenter.", focus: 3, reveal: 8}
-      - {emma: "A TV presenter, or a television presenter. That's someone who speaks on TV.", say: "A tee vee presenter, or a television presenter. That's someone who speaks on tee vee.", focus: 4, reveal: 9, vi: "TV presenter: người dẫn chương trình trên truyền hình."}
+      - {emma: "Now complete the profile of Adam. Adam is 26. Pause the video and try.", vi: "Giờ điền hồ sơ của Adam. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Listen to Donna again, and check.", vi: "Nghe lại Donna để kiểm tra."}
+      - {track: "1.15", start: 44.25, end: 75.7, note: "1.15 · Donna", sub: [
+          [44.25, "Donna: OK, this is about Adam."],
+          [46.75, "Donna: He's 26, like me, and he's Canadian."],
+          [51.35, "Donna: We were best friends at school, and we were also neighbours."],
+          [56.35, "Donna: In fact, we were always together."],
+          [59.35, "Donna: Later we were at college together, but I was a business student and he was in the media department."],
+          [67.15, "Donna: Now he's a TV presenter and I'm an assistant office manager."],
+          [72.85, "Donna: And … he's my husband."]]}
+      - {emma: "Here are all the answers.", reveal: ["5", "7", "8", "9"], vi: "Đây là toàn bộ đáp án."}
+      - {track: "1.15", start: 46.75, end: 51.3, note: "1.15 · 5", focus: 0, pause: 0.4, sub: [
+          [46.75, "Donna: He's 26, like me, and he's Canadian."]]}
+      - {track: "1.15", start: 59.35, end: 67.1, note: "1.15 · 8", focus: 2, pause: 0.4, sub: [
+          [59.35, "Donna: Later we were at college together, but I was a business student and he was in the media department."]]}
+      - {track: "1.15", start: 67.15, end: 72.8, note: "1.15 · 9", focus: 3, pause: 0.4, sub: [
+          [67.15, "Donna: Now he's a TV presenter and I'm an assistant office manager."]]}
+      - {track: "1.15", start: 72.85, end: 75.7, note: "1.15 · 7", focus: 1, pause: 0.4, sub: [
+          [72.85, "Donna: And … he's my husband."]]}
+      - {mai: "He's my husband: so, Donna and Adam are married.", focus: 1, vi: "married = đã kết hôn"}
+      - {tom: "TV is short for television. A TV presenter talks to people in a TV programme.", focus: 3, vi: "presenter = người dẫn chương trình"}
 
-  - kind: shadow
-    chapter: "Cụm từ: quen nhau thế nào"
-    heading: "Task vocabulary · How you know people"
-    heading_vi: "Bài 3 — nghe giọng đọc gốc (1.16), rồi nói theo"
+  - kind: figure
+    heading: "Task listening 2 · Read the profile of Adam"
+    heading_vi: "Hồ sơ tr. 14 — đọc hồ sơ và nói thành câu"
+    image: {pdf: course-book, page: 15, clip: [150, 349, 550, 486]}
     items:
-      - {text: "We were classmates at school.", vi: "Chúng tôi là bạn cùng lớp hồi đi học."}
-      - {text: "We were at university together.", vi: "Chúng tôi học cùng trường đại học."}
-      - {text: "We were in the same office.", vi: "Chúng tôi làm cùng một văn phòng."}
-      - {text: "We were neighbours in Melbourne.", vi: "Chúng tôi là hàng xóm ở Melbourne."}
-      - {text: "She was my teacher.", vi: "Cô ấy từng là cô giáo của tôi."}
+      - {box: [[255, 371.5, 322, 384], [255, 385, 352, 398]]}
+      - {box: [255, 412.5, 535, 425.5]}
+      - {box: [255, 427.5, 381, 440]}
+      - {box: [255, 441.5, 413, 454]}
+      - {box: [255, 455.5, 440, 468]}
     lines:
-      - emma: "Exercise 3. Here are five ways to say how you know someone. Listen to the recording, and say each sentence."
-        say: "Exercise three. Here are five ways to say how you know someone. Listen to the recording, and say each sentence."
-        vi: "Bài 3: năm cách nói hai người quen nhau thế nào. Nghe audio và nói theo từng câu."
-      - {track: "1.16", start: 4.75, end: 7.15, note: "1.16 · sentence 1", focus: 0}
-      - {track: "1.16", start: 10.1, end: 13.7, note: "1.16 · sentence 2", focus: 1}
-      - {track: "1.16", start: 16.8, end: 20.4, note: "1.16 · sentence 3", focus: 2}
-      - {track: "1.16", start: 23.5, end: 26.5, note: "1.16 · sentence 4", focus: 3}
-      - {track: "1.16", start: 29.5, end: 32.6, note: "1.16 · sentence 5", focus: 4}
-      - emma: "Notice: we were, for two people. She was, or he was, for one person. You can change the words: we were neighbours in Hanoi, she was my boss."
-        say: "Notice: we were, for two people. She was, or he was, for one person. You can change the words: we were neighbours in Ha Noi, she was my boss."
-        vi: "We were (hai người) — she / he was (một người). Thay từ được: we were neighbours in Hanoi, she was my boss…"
+      - {emma: "Use the profile, and talk about Adam.", say: "Yooz the profile, and talk about Adam.", vi: "Nhìn hồ sơ và nói về Adam."}
+      - {mai: "This is Adam. He's Canadian.", focus: 0}
+      - {tom: "Donna and Adam were best friends at school.", focus: 1}
+      - {mai: "Now they're married.", focus: 2}
+      - {tom: "At college, he was a media student.", focus: 3, vi: "college = trường cao đẳng, đại học"}
+      - {mai: "And now he's a television presenter.", focus: 4}
 
-  - kind: compare
-    chapter: "Chuẩn bị"
-    heading: "Exercise 4a · Prepare to talk about a person you know well"
-    heading_vi: "Viết ghi chú ngắn (không viết cả câu) cho ba phần"
+  - kind: figure
+    chapter: "Từ vựng 3: quen nhau thế nào"
+    heading: "Task vocabulary 3 · How you know people"
+    heading_vi: "Năm câu tr. 14 — nghe và nhắc lại. college = trường cao đẳng, đại học; class = lớp"
+    image: {pdf: course-book, page: 15, clip: [168, 534, 450, 620]}
     items:
-      - {title: "The person", title_vi: "Người đó", lines: ["name, nationality, age", "Mai: Lan · Vietnamese · 28"]}
-      - {title: "Past", title_vi: "Quá khứ", lines: ["how you know him or her", "past occupations", "Mai: classmates, neighbours · nursing student"]}
-      - {title: "Present", title_vi: "Bây giờ", lines: ["occupation now", "relationship now", "Mai: nurse in Da Nang · good friends"]}
+      - {box: [191, 556.5, 310, 569]}
+      - {box: [191, 569.5, 321, 581.5]}
+      - {box: [191, 581.5, 316, 593.5]}
+      - {box: [191, 593.5, 349, 605.5]}
+      - {box: [191, 606, 275, 617.5]}
     lines:
-      - emma: "Exercise 4. Think of a person you know well. Write short notes for three parts."
-        say: "Exercise four. Think of a person you know well. Write short notes for three parts."
-        vi: "Bài 4: nghĩ về một người bạn biết rõ, ghi chú ngắn cho ba phần."
-      - {emma: "The person: name, nationality and age.", focus: 0, vi: "Người đó: tên, quốc tịch, tuổi."}
-      - {emma: "The past: how you know him or her, and his or her old jobs.", focus: 1, vi: "Quá khứ: quen nhau thế nào, trước đây làm nghề gì."}
-      - {emma: "The present: his or her job now, and your relationship now.", focus: 2, vi: "Bây giờ: làm nghề gì, quan hệ hiện tại."}
-      - mai: "These are my notes. My person is my friend Lan."
-        say: "These are my notes. My person is my friend Lahn."
-        vi: "Đây là ghi chú của mình. Người mình nói là bạn Lan."
+      - {emma: "How do you know someone? Here are five sentences. Listen and repeat.", vi: "Bạn quen ai đó thế nào? Nghe năm câu và nhắc lại."}
+      - {tom: "We were friends at school.", focus: 0, pause: 1.3}
+      - {mai: "We were at college together.", focus: 1, vi: "together = cùng nhau", pause: 1.3}
+      - {tom: "We were in the same class.", focus: 2, vi: "the same class = cùng lớp", pause: 1.3}
+      - {mai: "We were colleagues in Melbourne.", focus: 3, vi: "colleague = đồng nghiệp", pause: 1.3}
+      - {tom: "She was my boss.", focus: 4, vi: "boss = sếp", pause: 1.3}
+
+  - kind: blanks
+    chapter: "Từ vựng 3: thay từ — 1.16"
+    heading: "Task vocabulary 3a · Replace the highlighted words with these words to make new sentences"
+    heading_vi: "neighbours · office · teacher · university (classmates: sách làm mẫu). Tạm dừng video và thay từ; đáp án hiện sau"
+    items:
+      - {n: 2, q: "We were at ___ together. (college)", answer: "university"}
+      - {n: 3, q: "We were in the same ___. (class)", answer: "office"}
+      - {n: 4, q: "We were ___ in Melbourne. (colleagues)", answer: "neighbours"}
+      - {n: 5, q: "She was my ___. (boss)", answer: "teacher"}
+    lines:
+      - {emma: "Exercise 3a. Make new sentences. For example: we were friends at school; we were classmates at school. Pause the video and change the words in brackets.", say: "Exercise three eigh. Make new sentences. For example: we were friends at school; we were classmates at school. Pause the video and change the words in brackets.", vi: "Thay từ trong ngoặc bằng từ cho sẵn để có câu mới. classmate = bạn cùng lớp. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 3b. Listen and check.", say: "Exercise three bee. Listen and check.", vi: "Bài 3b: nghe để kiểm tra."}
+      - {track: "1.16", start: 2.95, end: 7.1, note: "1.16 · 1", pause: 0.3, sub: [
+          [2.95, "1"],
+          [4.75, "We were classmates at school."]]}
+      - {track: "1.16", start: 10.25, end: 13.6, note: "1.16 · 2", pause: 0.3, sub: [
+          [10.25, "2"],
+          [11.65, "We were at university together."]]}
+      - {track: "1.16", start: 16.95, end: 20.2, note: "1.16 · 3", pause: 0.3, sub: [
+          [16.95, "3"],
+          [18.35, "We were in the same office."]]}
+      - {track: "1.16", start: 23.65, end: 26.8, note: "1.16 · 4", pause: 0.3, sub: [
+          [23.65, "4"],
+          [24.75, "We were neighbours in Melbourne."]]}
+      - {track: "1.16", start: 29.75, end: 32.3, note: "1.16 · 5", sub: [
+          [29.75, "5"],
+          [30.95, "She was my teacher."]]}
+      - {emma: "Here are all the answers. Listen and repeat.", reveal: ["2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "1.16", start: 11.65, end: 13.6, note: "1.16 · 2", focus: 0, pause: 1.3, sub: [
+          [11.65, "We were at university together."]]}
+      - {track: "1.16", start: 18.35, end: 20.2, note: "1.16 · 3", focus: 1, pause: 1.3, sub: [
+          [18.35, "We were in the same office."]]}
+      - {track: "1.16", start: 24.75, end: 26.8, note: "1.16 · 4", focus: 2, pause: 1.3, sub: [
+          [24.75, "We were neighbours in Melbourne."]]}
+      - {track: "1.16", start: 30.95, end: 32.3, note: "1.16 · 5", focus: 3, pause: 1.3, sub: [
+          [30.95, "She was my teacher."]]}
+
+  - kind: figure
+    chapter: "Bài 4a: chuẩn bị"
+    heading: "Task 4a · Prepare to talk about a person you know well. Think about what to say"
+    heading_vi: "Gợi ý tr. 14 — tạm dừng video và ghi ý cho từng dòng"
+    image: {pdf: course-book, page: 15, clip: [145, 645, 500, 721]}
+    items:
+      - {box: [176, 664.5, 333, 678]}
+      - {box: [176, 677.5, 396, 690.5]}
+      - {box: [176, 690, 369, 702.5]}
+    lines:
+      - {emma: "Exercise 4a. Now it's your turn. Choose a person you know well. Write notes.", say: "Exercise four eigh. Now it's your turn. Choose a person you know well. Write notes.", vi: "Chọn một người bạn biết rõ và ghi ý."}
+      - {mai: "The person: name, nationality, age.", focus: 0, vi: "tên, quốc tịch, tuổi"}
+      - {tom: "Past: how you know him or her, and his or her past occupations.", focus: 1, vi: "Quá khứ: quen nhau thế nào, việc làm trước đây"}
+      - {mai: "Present: occupation now, and your relationship now.", focus: 2, vi: "Hiện tại: nghề bây giờ, quan hệ bây giờ"}
+      - {emma: "Pause the video and write your notes.", vi: "Tạm dừng video và ghi ý.", pause: 1.5}
 
   - kind: letter
-    chapter: "Bài nói mẫu của Mai"
-    heading: "Mai talks about her friend Lan"
+    chapter: "Bài 4b: Mai nói về Lan"
+    heading: "Task 4b · Mai talks about her friend Lan"
     heading_vi: "Nghe bài nói mẫu — để ý was / were và is / are"
     roles: {mai: speaker}
     items:
-      - {text: "OK, this is about my friend Lan.", say: "OK, this is about my friend Lahn.", note: "the person"}
-      - {text: "She's Vietnamese, and she's twenty-eight.", note: "nationality, age"}
-      - {text: "We were classmates at school in Hue, and we were also neighbours.", say: "We were classmates at school in Whey, and we were also neighbours.", note: "how you know her"}
-      - {text: "Later we were at university together, but she was a nursing student and I was an English student.", note: "past"}
-      - {text: "Now she's a nurse in Da Nang, and I'm an English teacher.", say: "Now she's a nurse in Dah Nahng, and I'm an English teacher.", note: "present"}
-      - {text: "We're still good friends.", note: "relationship now"}
+      - {text: "OK, this is about my friend Lan.", note: "người đó là ai"}
+      - {text: "She's Vietnamese, and she's twenty-eight.", note: "quốc tịch, tuổi"}
+      - {text: "We were classmates at school in Hue, and we were also neighbours.", note: "quen nhau thế nào"}
+      - {text: "Later, we were at university together, but she was a nursing student, and I was an English student.", note: "quá khứ"}
+      - {text: "Now she's a nurse in Da Nang, and I'm a teacher.", note: "hiện tại"}
+      - {text: "We're still good friends.", note: "quan hệ bây giờ"}
     lines:
-      - emma: "Now listen to Mai. She talks about Lan for about one minute."
-        say: "Now listen to Mai. She talks about Lahn for about one minute."
-        vi: "Nghe Mai nói về Lan khoảng một phút."
-      - {read: mai, focus: 0}
-      - {read: mai, focus: 1}
-      - {read: mai, focus: 2}
-      - {read: mai, focus: 3}
-      - {read: mai, focus: 4}
+      - {emma: "Exercise 4b. Tell each other about the people. First, listen to Mai.", say: "Exercise four bee. Tell each other about the people. First, listen to My.", vi: "Bài 4b: kể cho nhau nghe. Đầu tiên nghe Mai."}
+      - {read: mai, focus: 0, say: "OK, this is about my friend Lahn.", pause: 0.3}
+      - {read: mai, focus: 1, pause: 0.3}
+      - {read: mai, focus: 2, say: "We were classmates at school in Whey, and we were also neighbours.", pause: 0.3}
+      - {read: mai, focus: 3, pause: 0.3}
+      - {read: mai, focus: 4, say: "Now she's a nurse in Dah Nahng, and I'm a teacher.", pause: 0.3}
       - {read: mai, focus: 5}
-      - emma: "Very good, Mai. Notice how she starts: OK, this is about my friend Lan. That's a good way to start."
-        say: "Very good, Mai. Notice how she starts: OK, this is about my friend Lahn. That's a good way to start."
-        vi: "Để ý cách mở đầu: OK, this is about my friend Lan — một cách bắt đầu hay."
+      - {emma: "Good. She starts: OK, this is about my friend. That's how Michel and Donna start, too.", say: "Good. She starts: OK, this is about my friend. That's how Mee-shell and Donna start, too.", vi: "Mở đầu: OK, this is about … như Michel và Donna."}
+
+  - kind: letter
+    heading: "Task 4b · Tom talks about his colleague, Minh"
+    heading_vi: "Nghe Tom nói về một đồng nghiệp ở quán cà phê"
+    roles: {tom: speaker}
+    items:
+      - {text: "OK, this is about my colleague, Minh.", note: "người đó là ai"}
+      - {text: "He's Vietnamese, and he's about forty.", note: "about = khoảng"}
+      - {text: "He was a taxi driver for ten years.", note: "việc trước đây"}
+      - {text: "Now he's the cook in our café, and his food is great!", note: "việc bây giờ"}
+      - {text: "We're colleagues, and we're good friends, too.", note: "quan hệ bây giờ"}
+    lines:
+      - {emma: "Now listen to Tom.", vi: "Giờ nghe Tom."}
+      - {read: tom, focus: 0, pause: 0.3}
+      - {read: tom, focus: 1, pause: 0.3}
+      - {read: tom, focus: 2, pause: 0.3}
+      - {read: tom, focus: 3, pause: 0.3}
+      - {read: tom, focus: 4}
 
   - kind: qa
-    chapter: "Đến lượt bạn"
-    heading: "Exercise 4b · Tell someone about your person"
-    heading_vi: "Trả lời từng câu về người bạn chọn — tạm dừng video nếu cần"
+    heading: "Task 4b · Ask about the people"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời về người của bạn trước, rồi nghe câu trả lời"
     items:
-      - {q: "Who is your person?", a: "This is about my friend Ben.", by: tom}
-      - {q: "Where is he from? How old is he?", a: "He's American, and he's about thirty.", by: tom}
-      - {q: "How do you know him?", a: "We were neighbours in Boston, and we were at college together.", by: tom}
-      - {q: "What was his job?", a: "He was a waiter in a café.", by: tom}
-      - {q: "What's his job now? And what's your relationship now?", a: "Now he's a cook in a restaurant. We're good friends.", by: tom}
+      - {q: "Who's your person, Tom?", a: "My colleague, Minh.", ask: emma, by: tom}
+      - {q: "How do you know him?", a: "We work together in the café.", ask: emma, by: tom}
+      - {q: "And what was Lan's occupation in the past, Mai?", a: "She was a nursing student.", ask: tom, by: mai}
+      - {q: "Are you still good friends?", a: "Yes, we are!", ask: tom, by: mai}
     lines:
-      - emma: "Your turn. I ask questions about your person. Pause the video and answer. Then listen to Tom. He talks about his friend Ben."
-        vi: "Đến lượt bạn: nghe câu hỏi về người bạn chọn, tạm dừng và trả lời; rồi nghe Tom nói về bạn Ben."
-      - {emma: "Who is your person?", focus: 0, pause: 1.5}
-      - {tom: "This is about my friend Ben.", reveal: 0}
-      - {emma: "Where is he from? How old is he?", focus: 1, pause: 1.5}
-      - {tom: "He's American, and he's about thirty.", reveal: 1}
-      - {emma: "How do you know him?", focus: 2, pause: 1.5}
-      - {tom: "We were neighbours in Boston, and we were at college together.", reveal: 2}
-      - {emma: "What was his job?", focus: 3, pause: 1.5}
-      - {tom: "He was a waiter in a café.", reveal: 3}
-      - {emma: "What's his job now? And what's your relationship now?", focus: 4, pause: 1.5}
-      - {tom: "Now he's a cook in a restaurant. We're good friends.", reveal: 4}
-      - emma: "Now say it all together, for one or two minutes. Record yourself on your phone, listen, and try again."
-        vi: "Giờ nói liền cả bài 1–2 phút. Ghi âm bằng điện thoại, nghe lại rồi nói lần hai tốt hơn."
+      - {emma: "Who's your person, Tom?", focus: 0, vi: "Tom nói về ai?", pause: 1.5}
+      - {tom: "My colleague, Minh.", reveal: 0}
+      - {emma: "How do you know him?", focus: 1, vi: "Bạn quen anh ấy thế nào?", pause: 1.5}
+      - {tom: "We work together in the café.", reveal: 1}
+      - {tom: "And what was Lan's occupation in the past, Mai?", say: "And what was Lahn's occupation in the past, Mai?", focus: 2, vi: "occupation = nghề nghiệp", pause: 1.5}
+      - {mai: "She was a nursing student.", reveal: 2, vi: "nursing student = sinh viên điều dưỡng"}
+      - {tom: "Are you still good friends?", focus: 3, vi: "still = vẫn", pause: 1.5}
+      - {mai: "Yes, we are!", reveal: 3}
 
-  - kind: errors
-    chapter: "Lỗi hay gặp"
-    heading: "Common mistakes"
-    heading_vi: "Lỗi người Việt hay mắc khi nói về người khác"
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Task 4b · Talk about your person for one minute"
+    heading_vi: "Nhìn ghi chú, tạm dừng video sau mỗi câu và nói thành tiếng"
     items:
-      - {wrong: "She is teacher.", right: "She's a teacher.", note: "nghề nghiệp có a / an"}
-      - {wrong: "We was neighbours.", right: "We were neighbours.", note: "we / they / you → were"}
-      - {wrong: "He is my friend since school.", right: "We were friends at school.", note: "nói chuyện quá khứ: was / were"}
-      - {wrong: "Her name is Lan. He is a nurse.", right: "Her name is Lan. She's a nurse.", note: "nữ → she / her; nam → he / his"}
+      - {q: "Who is the person?", hint: "OK, this is about my …, …"}
+      - {q: "What nationality? How old?", hint: "He's / She's … and he's / she's …"}
+      - {q: "How do you know each other?", hint: "We were … at school / in the same … / neighbours in …"}
+      - {q: "What was his or her job in the past?", hint: "He / She was a …"}
+      - {q: "And now?", hint: "Now he's / she's a … We're still …"}
     lines:
-      - emma: "Before you write, here are some common mistakes."
-        vi: "Trước khi viết, xem vài lỗi hay gặp."
-      - {emma: "Say: she's a teacher. With a. Jobs need a or an.", focus: 0}
-      - {emma: "We were, not we was.", focus: 1}
-      - {emma: "For the past, use was and were: we were friends at school.", say: "For the past, yooz was and were: we were friends at school.", focus: 2}
-      - {emma: "And be careful with he and she. Lan is a woman, so she's a nurse.", say: "And be careful with he and she. Lahn is a woman, so she's a nurse.", focus: 3}
+      - {emma: "Now you. Tell me about your person. Pause after each question and speak.", vi: "Đến lượt bạn. Kể về người của bạn. Tạm dừng sau mỗi câu và nói."}
+      - {mai: "Who is the person?", focus: 0, vi: "Người đó là ai?", pause: 1}
+      - {tom: "What nationality is he or she? How old?", focus: 1, vi: "Quốc tịch gì? Bao nhiêu tuổi?", pause: 1}
+      - {mai: "How do you know each other?", focus: 2, vi: "Quen nhau thế nào?", pause: 1}
+      - {tom: "What was his or her job in the past?", focus: 3, vi: "Trước đây làm nghề gì?", pause: 1}
+      - {mai: "And now?", focus: 4, vi: "Còn bây giờ?", pause: 1}
 
   - kind: bullets
-    chapter: "Viết và ghi nhớ"
-    heading: "Write a short profile"
-    heading_vi: "Bài viết: 5–6 câu về người bạn chọn (Look again 1b, trang 17)"
+    chapter: "Viết: hồ sơ ngắn"
+    heading: "Look again 1b · Write a short profile about someone you know well"
+    heading_vi: "Bài viết thêm ở trang 17 — tạm dừng video và viết 4–5 câu"
     items:
-      - {en: "This is about my friend … · He's / She's …", vi: "Người đó là ai, quốc tịch, tuổi"}
-      - {en: "We were classmates / neighbours / colleagues …", vi: "Quen nhau thế nào (was / were)"}
-      - {en: "He was a … · Now he's a …", vi: "Nghề nghiệp xưa và nay"}
-      - {en: "We're still good friends. / We're married.", vi: "Quan hệ bây giờ"}
-      - {en: "Check: a / an before jobs · was or were · he or she", vi: "Tự soát lỗi trước khi chép sạch"}
+      - {en: "He's / She's my …", vi: "người đó là ai: my friend, my neighbour …"}
+      - {en: "He's … and … years old.", vi: "quốc tịch, tuổi"}
+      - {en: "We were …", vi: "quen nhau thế nào"}
+      - {en: "He / She was a …", vi: "việc trước đây"}
+      - {en: "Now he / she is a …", vi: "việc bây giờ"}
     lines:
-      - emma: "Now write a short profile of your person, five or six sentences, like Mai's talk. Use these sentences to help you."
-        say: "Now write a short profile of your person, five or six sentences, like Mai's talk. Yooz these sentences to help you."
-        vi: "Giờ viết một hồ sơ ngắn 5–6 câu về người bạn chọn, giống bài nói của Mai."
-      - {emma: "Say who the person is.", focus: 0}
-      - {emma: "Say how you know them.", focus: 1}
-      - {emma: "Say their old job and their job now.", focus: 2}
-      - {emma: "And your relationship now.", focus: 3}
-      - {emma: "Then check your writing. Well done! In the next video, we explore the word OK, greetings, and how to ask people to repeat.", focus: 4, vi: "Soát lỗi rồi chép sạch. Video sau: từ OK, cách chào hỏi, cách nhờ người khác nhắc lại."}
+      - {emma: "And now write it. Write four or five sentences about your person. Pause the video and write.", vi: "Giờ viết lại thành 4–5 câu về người đó. Tạm dừng video và viết.", pause: 1.5}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "classmate", pos: "n", vi: "bạn cùng lớp — We were classmates at school."}
+      - {w: "college", pos: "n", vi: "trường cao đẳng, đại học — We were at college together."}
+      - {w: "married", pos: "adj", vi: "đã kết hôn"}
+      - {w: "neighbour", pos: "n", vi: "hàng xóm — We were neighbours."}
+      - {w: "occupation", pos: "n", vi: "nghề nghiệp — present occupation"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "classmate", focus: 0}
+      - {emma: "college", focus: 1}
+      - {emma: "married", focus: 2}
+      - {emma: "neighbour", focus: 3}
+      - {emma: "occupation", focus: 4}
+      - {emma: "Well done! In the next video: the word OK, greetings, and how to say sorry, can you say that again?", vi: "Giỏi lắm! Video sau: từ OK, cách chào hỏi, và cách xin nhắc lại."}

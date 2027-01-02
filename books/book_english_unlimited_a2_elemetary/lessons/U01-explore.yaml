@@ -1,10 +1,12 @@
-# Unit 1 · People in your life — Explore (Coursebook tr. 15–16): Keyword OK, Across cultures: Greetings, Explore Speaking
-# (xin nhắc lại, hỏi lại để kiểm tra thông tin). Phiên U01-explore.
+# Unit 1 · People in your life — Explore (Coursebook tr. 15–16): Keyword OK, Across cultures: Greetings, Explore Speaking (xin nhắc lại, hỏi để kiểm tra thông tin).
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U01-explore.yaml
-# Nguồn: trang 15–16; đáp án theo Teacher's Book tr. 27–28 (1a: A3 B1 C2 D4; tranh chào hỏi: 1 bow, 2 shake hands,
-# 3 say hello, 4 kiss, 5 hug, 6 exchange cards; 3a: page, train, exercise, room; 4: 1e 2a 3d 4c 5b).
-# Audio gốc: 1.17 (Seung-wan, Hàn Quốc), 1.18 (Paul, Anh), 1.19 (Maite và Krishnan — lời in sẵn ở trang 16).
-# Ảnh cắt từ trang 15 (PDF trang 16 của course-book): tranh A–D và sáu tranh chào hỏi.
+# Phiên U01-explore. Làm lại ở đợt 72.
+# Nguồn: trang 15–16 (bốn hội thoại, lời Maite và Krishnan, các câu hỏi chép nguyên văn); đáp án theo Teacher's Book tr. 27–28 (1a: A3 B1 C2 D4; 1b: yes, you can / no problem /
+# I understand / all right, good; chào hỏi: bow, shake hands, say hello, kiss, hug, exchange cards; Explore Speaking 1a: name – name, job; 2: nhắc lại / kiểm tra;
+# 3a: page, train, exercise, room; 4: 1e 2a 3d 4c 5b; 5a: who, where, Is that).
+# Audio gốc: 1.17 (Seung-wan nói về Hàn Quốc), 1.18 (Paul nói về nước Anh), 1.19 (Maite và Krishnan ở bữa tiệc).
+# Hình trong sách: bốn ảnh A–D, bốn hội thoại, sáu tranh chào hỏi, ảnh và lời Maite – Krishnan, hai hội thoại bài 5, bong bóng bài 3b và 6b.
+# Bài 3, 4 (Across cultures) là câu trả lời mở: Mai và Tom nói về Việt Nam, Emma về Nhật, Pháp, Thái Lan (tự soạn).
 id: U01-explore
 activity: U01-explore
 title: "Unit 1 · People in your life"
@@ -20,209 +22,437 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Welcome to the Explore section of Unit 1."
-        say: "Welcome to the Explore section of Unit one."
-        vi: "Chào mừng đến với phần Explore của Unit 1."
-      - emma: "Today: the word OK, how people say hello around the world, and how to ask people to repeat."
-        vi: "Hôm nay: từ OK, cách chào hỏi ở các nước, và cách nhờ người khác nói lại."
-      - tom: "Sorry, can you say that again?"
-        vi: "Xin lỗi, cô nói lại được không?"
-      - emma: "Ha ha. Yes, Tom! That's exactly what we learn today."
-        vi: "Đúng rồi Tom! Đó chính là câu chúng ta học hôm nay."
+      - {emma: "Welcome to the Explore section of Unit 1. Three parts: the word OK, greetings around the world, and what to say when you don't understand.", say: "Welcome to the Explore section of Unit one. Three parts: the word OK, greetings around the world, and what to say when you don't understand.", vi: "Ba phần: từ OK, cách chào ở các nước, và nói gì khi chưa hiểu."}
+      - {tom: "OK! Let's start.", vi: "OK! Bắt đầu thôi."}
 
-  - kind: match
-    chapter: "Keyword: OK"
-    heading: "Keyword OK · Match the conversations to pictures A–D"
-    heading_vi: "Nối hội thoại với tranh A–D — OK nghĩa là gì trong mỗi câu?"
-    image: {pdf: course-book, page: 16, clip: [248, 42, 530, 256]}
+  - kind: figure
+    chapter: "Từ khóa OK 1: bốn ảnh"
+    heading: "Keyword OK 1 · Look at pictures A–D. Where are the people?"
+    heading_vi: "Ảnh tr. 15 — khung đỏ: ảnh đang được nói tới"
+    image: {pdf: course-book, page: 16, clip: [244, 40, 532, 258]}
     items:
-      - {n: 1, q: "Can I use your mobile phone? — OK. Here it is.", answer: B}
-      - {n: 2, q: "I'm sorry I'm late. — That's OK. Take a seat.", answer: C}
-      - {n: 3, q: "My name's Lesley, with a y. — L-E-S-L-E-Y. OK.", answer: A}
-      - {n: 4, q: "Hi. How are you? — I'm OK, thanks. And you?", answer: D}
+      - {box: [249, 48, 381, 145]}
+      - {box: [394, 48, 526, 145]}
+      - {box: [249, 155.5, 382, 253.5]}
+      - {box: [394, 155.5, 526, 253.5]}
     lines:
-      - emma: "Look at the four pictures. Listen to Tom and Mai. Which picture is it? And what does OK mean?"
-        vi: "Nhìn bốn bức tranh. Nghe Tom và Mai: đó là tranh nào? OK nghĩa là gì?"
-      - {tom: "Can I use your mobile phone?", focus: 0}
-      - {mai: "OK. Here it is."}
-      - {emma: "That's picture B. Here, OK means yes, you can.", say: "That's picture B. Here, OK means yes, you can.", reveal: 1, vi: "Tranh B. OK ở đây = được, bạn cứ dùng."}
-      - {mai: "I'm sorry I'm late.", focus: 1}
-      - {tom: "That's OK. Take a seat."}
-      - {emma: "Picture C. That's OK means no problem.", reveal: 2, vi: "Tranh C. That's OK = không sao đâu."}
-      - {mai: "My name's Lesley, with a y.", say: "My name's Lesley, with a why.", focus: 2}
-      - {tom: "L, E, S, L, E, Y. OK.", say: "el. ee. ess. el. ee. why. OK."}
-      - {emma: "Picture A, at the hotel reception. OK means I understand.", say: "Picture eigh, at the hotel reception. OK means I understand.", reveal: 3, vi: "Tranh A, quầy lễ tân khách sạn. OK = tôi hiểu rồi."}
-      - {tom: "Hi. How are you?", focus: 3}
-      - {mai: "I'm OK, thanks. And you?"}
-      - {emma: "Picture D. I'm OK means I'm all right, I'm good.", reveal: 4, vi: "Tranh D. I'm OK = tôi ổn, khỏe."}
-
-  - kind: qa
-    chapter: "Trả lời bằng OK"
-    heading: "Exercise 3a · Answer with OK"
-    heading_vi: "Nghe câu của Tom, tạm dừng video, trả lời có dùng OK — rồi nghe Mai"
-    items:
-      - {q: "How was your weekend?", a: "It was OK, thanks. What about you?", ask: tom, by: mai}
-      - {q: "Can I use your computer?", a: "Yes, OK.", ask: tom, by: mai}
-      - {q: "Sorry, I can't remember your name.", a: "That's OK. It's Mai.", ask: tom, by: mai}
-      - {q: "Can I open the window, please?", a: "Yes, OK.", ask: tom, by: mai}
-    lines:
-      - emma: "Now you. Tom says something. Pause the video, and answer with OK. Then listen to Mai."
-        vi: "Đến lượt bạn: Tom nói một câu, bạn tạm dừng và trả lời có OK; rồi nghe Mai."
-      - {tom: "How was your weekend?", focus: 0, pause: 1.5}
-      - {mai: "It was OK, thanks. What about you?", reveal: 0, vi: "Cũng ổn, cảm ơn. Còn bạn?"}
-      - {tom: "Can I use your computer?", focus: 1, pause: 1.5}
-      - {mai: "Yes, OK.", reveal: 1}
-      - {tom: "Sorry, I can't remember your name.", focus: 2, pause: 1.5}
-      - {mai: "That's OK. It's Mai.", say: "That's OK. It's My.", reveal: 2}
-      - {tom: "Can I open the window, please?", focus: 3, pause: 1.5}
-      - {mai: "Yes, OK.", reveal: 3}
-
-  - kind: match
-    chapter: "Chào hỏi: từ vựng"
-    heading: "Across cultures · Greetings"
-    heading_vi: "Nối từ với tranh 1–6"
-    image: {pdf: course-book, page: 16, clip: [14, 466, 550, 612]}
-    items:
-      - {n: a, q: "bow — cúi chào", answer: 1}
-      - {n: b, q: "shake hands — bắt tay", answer: 2}
-      - {n: c, q: "say hello / hi — chào", answer: 3}
-      - {n: d, q: "kiss — hôn (má)", answer: 4}
-      - {n: e, q: "hug — ôm", answer: 5}
-      - {n: f, q: "exchange cards — trao danh thiếp", answer: 6}
-    lines:
-      - emma: "Across cultures. How do people say hello in different countries? First, the words. Look at pictures 1 to 6."
-        say: "Across cultures. How do people say hello in different countries? First, the words. Look at pictures one to six."
-        vi: "Across cultures: người các nước chào nhau thế nào? Trước hết là từ vựng — nhìn tranh 1 đến 6."
-      - {emma: "Picture 1. They bow.", say: "Picture one. They bow.", focus: 0, reveal: a}
-      - {emma: "Picture 2. They shake hands.", say: "Picture two. They shake hands.", focus: 1, reveal: b}
-      - {emma: "Picture 3. They say hello, or hi.", say: "Picture three. They say hello, or hi.", focus: 2, reveal: c}
-      - {emma: "Picture 4. They kiss.", say: "Picture four. They kiss.", focus: 3, reveal: d}
-      - {emma: "Picture 5. They hug.", say: "Picture five. They hug.", focus: 4, reveal: e}
-      - {emma: "And picture 6. They exchange cards. Business people often do this.", say: "And picture six. They exchange cards. Business people often do this.", focus: 5, reveal: f, vi: "Tranh 6: trao danh thiếp — người làm kinh doanh hay làm vậy."}
+      - {emma: "Look at the four pictures. Where are the people?", vi: "Nhìn bốn ảnh. Họ đang ở đâu?"}
+      - {tom: "Picture A. At the reception of a hotel.", say: "Picture {{A}}. At the reception of a hotel.", focus: 0, vi: "reception = quầy lễ tân"}
+      - {mai: "Picture B. Two people in a café. They have a mobile phone.", say: "Picture {{B}}. Two people in a café. They have a mobile phone.", focus: 1, vi: "mobile phone = điện thoại di động"}
+      - {tom: "Picture C. A teacher and her students. One student is late.", say: "Picture {{C}}. A teacher and her students. One student is late.", focus: 2, vi: "late = đến muộn"}
+      - {mai: "Picture D. Two friends. They shake hands.", say: "Picture {{D}}. Two friends. They shake hands.", focus: 3, vi: "shake hands = bắt tay"}
 
   - kind: blanks
-    chapter: "Nghe 1.17–1.18: Hàn Quốc và Anh"
-    heading: "Exercise 2 · Seung-wan (South Korea) and Paul (England)"
-    heading_vi: "Audio 1.17 và 1.18 — khi gặp nhau, người ta thường (usually) làm gì?"
+    chapter: "Từ khóa OK 1a"
+    heading: "Keyword OK 1a · Match the conversations to pictures A–D"
+    heading_vi: "Tạm dừng video và viết A, B, C hoặc D; đáp án hiện cùng lúc"
+    image: {pdf: course-book, page: 16, clip: [244, 40, 532, 258]}
     items:
-      - {n: 1, q: "Korea · two male friends usually ___.", answer: "shake hands or say hello"}
-      - {n: 2, q: "Korea · two female friends usually ___.", answer: "hug, but they don't kiss"}
-      - {n: 3, q: "Korea · male and female friends usually ___.", answer: "say hello"}
-      - {n: 4, q: "England · two male friends usually ___.", answer: "say Hi, how are you?"}
-      - {n: 5, q: "England · two female friends usually ___.", answer: "kiss"}
-      - {n: 6, q: "England · male and female friends usually ___.", answer: "kiss"}
+      - {n: 1, q: "Can I use your mobile phone? – OK. Here it is. ___", answer: "B"}
+      - {n: 2, q: "I'm sorry I'm late. – That's OK. Take a seat. ___", answer: "C"}
+      - {n: 3, q: "My name's Lesley – with a ‘y’. – L-E-S-L-E-Y. OK. ___", answer: "A"}
+      - {n: 4, q: "Hi. How are you? – I'm OK, thanks. And you? ___", answer: "D"}
     lines:
-      - emma: "Listen to Seung-wan. He's from South Korea. What do people usually do when they meet?"
-        say: "Listen to Sung-wan. He's from South Korea. What do people usually do when they meet?"
-        vi: "Nghe Seung-wan, người Hàn Quốc: khi gặp nhau, người ta thường làm gì?"
-      - {track: "1.17", start: 2.8, end: 24.7, note: "1.17 · Seung-wan", focus: 0}
-      - {tom: "Two male friends usually shake hands, or just say hello.", reveal: 1}
-      - {tom: "Two female friends usually hug, but they don't kiss.", focus: 1, reveal: 2}
-      - {tom: "And male and female friends just say hello.", focus: 2, reveal: 3}
-      - emma: "Now Paul, from England. How is it different?"
-        vi: "Giờ nghe Paul, người Anh. Có gì khác?"
-      - {track: "1.18", start: 3.2, end: 22.4, note: "1.18 · Paul", focus: 3}
-      - {tom: "Two male friends usually just say: Hi, how are you?", reveal: 4}
-      - {tom: "Two female friends usually kiss.", focus: 4, reveal: 5}
-      - {tom: "And male and female friends usually kiss too.", focus: 5, reveal: 6}
-      - emma: "Notice the word usually. We use it with the present simple: they usually shake hands."
-        vi: "Để ý usually (thường thường), dùng với thì hiện tại đơn: they usually shake hands."
-
-  - kind: qa
-    chapter: "Ở Việt Nam thì sao?"
-    heading: "Exercise 3 · What do people usually do in your country?"
-    heading_vi: "Mai kể về Việt Nam — bạn tạm dừng video và nói về nước bạn"
-    items:
-      - {q: "Two friends at a party?", a: "Friends usually just say hello. Young people sometimes hug."}
-      - {q: "Two colleagues at work?", a: "Colleagues usually say hello, or they shake hands."}
-      - {q: "Two business people meeting?", a: "They usually shake hands and exchange cards."}
-      - {q: "A young and an old person at a friend's home?", a: "The young person says hello first, and sometimes bows a little."}
-    lines:
-      - emma: "Mai, what do people usually do in Vietnam?"
-        vi: "Mai, ở Việt Nam người ta thường làm gì?"
-      - {emma: "Two friends at a party?", focus: 0, pause: 1.0}
-      - {mai: "Friends usually just say hello. Young people sometimes hug.", reveal: 0}
-      - {emma: "Two colleagues at work?", focus: 1, pause: 1.0}
-      - {mai: "Colleagues usually say hello, or they shake hands.", reveal: 1}
-      - {emma: "Two business people meeting?", focus: 2, pause: 1.0}
-      - {mai: "They usually shake hands and exchange cards.", reveal: 2}
-      - {emma: "A young and an old person at a friend's home?", focus: 3, pause: 1.0}
-      - {mai: "The young person says hello first, and sometimes bows a little.", say: "The young person says hello first, and sometimes boughs a little.", reveal: 3}
-      - emma: "Thank you, Mai. Now you: what do you usually do when you meet people?"
-        vi: "Cảm ơn Mai. Còn bạn: bạn thường làm gì khi gặp người khác?"
-
-  - kind: letter
-    chapter: "Nghe 1.19: Maite và Krishnan"
-    heading: "Explore Speaking · Maite and Krishnan at Rob's party"
-    heading_vi: "Audio 1.19 — họ không hiểu điều gì lúc đầu?"
-    roles: {emma: teacher}
-    items:
-      - {text: "MAITE: Hello, I'm Maria Teresa."}
-      - {text: "KRISHNAN: Hi, nice to meet you. I'm Krishnan."}
-      - {text: "MAITE: Sorry, can you say that again?", note: "ask to repeat"}
-      - {text: "KRISHNAN: Krishnan."}
-      - {text: "MAITE: Krishnan?", note: "check"}
-      - {text: "KRISHNAN: Yes, that's right. And what's your name again? Maria …?", note: "ask to repeat"}
-      - {text: "MAITE: Maria Teresa, but you can call me Maite. It's short for Maria Teresa."}
-      - {text: "KRISHNAN: Maite, OK. So, what do you do?"}
-      - {text: "MAITE: I'm a Spanish teacher here in the summer … but in Spain, I'm a historical linguist."}
-      - {text: "KRISHNAN: Sorry, what's that again?", note: "ask to repeat"}
-      - {text: "MAITE: A historical linguist."}
-      - {text: "KRISHNAN: Oh, right. Is that about the history of language?", note: "check information"}
-      - {text: "MAITE: Yes, that's right. And what do you do?"}
-    lines:
-      - emma: "Explore Speaking. Maite and Krishnan meet at Rob's party. Listen. What don't they understand at first?"
-        say: "Explore Speaking. My-tay and Krishnan meet at Rob's party. Listen. What don't they understand at first?"
-        vi: "Maite và Krishnan gặp nhau ở tiệc của Rob. Nghe: lúc đầu họ không hiểu điều gì?"
-      - {track: "1.19", start: 2.9, end: 49.6, note: "1.19 · Maite and Krishnan"}
-      - {emma: "Maite doesn't understand Krishnan's name. So she says: Sorry, can you say that again?", say: "My-tay doesn't understand Krishnan's name. So she says: Sorry, can you say that again?", focus: 2, vi: "Maite không nghe rõ tên Krishnan nên hỏi: Sorry, can you say that again? (Xin lỗi, bạn nói lại được không?)"}
-      - {emma: "Then she checks: Krishnan? With a question in her voice.", focus: 4, vi: "Rồi cô ấy kiểm tra lại: Krishnan? — lên giọng như câu hỏi."}
-      - {emma: "Krishnan doesn't understand her name. He says: What's your name again?", focus: 5, vi: "Krishnan quên tên cô ấy: What's your name again? (Bạn tên gì nhỉ?)"}
-      - {emma: "And he doesn't understand her job: Sorry, what's that again?", focus: 9, vi: "Anh ấy không hiểu nghề của cô: Sorry, what's that again?"}
-      - {emma: "Then he checks the meaning: Is that about the history of language?", focus: 11, vi: "Rồi kiểm tra nghĩa: Is that about the history of language? (Có phải về lịch sử ngôn ngữ không?)"}
-
-  - kind: compare
-    chapter: "Mẫu câu"
-    heading: "Exercise 2 · Ask to repeat, check information"
-    heading_vi: "Hai nhóm câu hỏi"
-    items:
-      - {title: "Ask people to repeat", title_vi: "Nhờ nói lại", lines: ["Sorry, can you say that again?", "What's your name again?", "Sorry, what's that again?", "Sorry?"]}
-      - {title: "Check information", title_vi: "Hỏi lại để kiểm tra", lines: ["Krishnan?", "Is that … ?", "Sorry, which hotel?", "Sorry, what time? where? who? when? how much?"]}
-    lines:
-      - emma: "So we have two groups of questions."
-        vi: "Vậy có hai nhóm câu hỏi."
-      - {emma: "To ask someone to repeat: Sorry, can you say that again? What's your name again? Sorry, what's that again?", focus: 0, vi: "Nhờ nói lại: Sorry, can you say that again? / What's your name again? / Sorry, what's that again?"}
-      - {emma: "To check information: say the word again, like a question. Or ask: Is that …? Sorry, which hotel? Sorry, what time?", focus: 1, vi: "Kiểm tra: nhắc lại từ với giọng hỏi, hoặc Is that…?, Sorry, which hotel?, Sorry, what time?…"}
-
-  - kind: blanks
-    chapter: "Bài 3: Sorry, which …?"
-    heading: "Exercise 3a · Complete the questions"
-    heading_vi: "Tom nói, Mai hỏi lại bằng Sorry, which …?"
-    items:
-      - {n: 1, q: "I'm at the Ellersley House Hotel. — Sorry, which ___?", answer: "hotel"}
-      - {n: 2, q: "OK, page one hundred and three, please. — Sorry, which ___?", answer: "page"}
-      - {n: 3, q: "He's on the 9.47 train. — Sorry, which ___?", answer: "train"}
-      - {n: 4, q: "Look at exercise 3b. — Sorry, which ___?", answer: "exercise"}
-      - {n: 5, q: "We're in room 382. — Sorry, which ___?", answer: "room"}
-    lines:
-      - emma: "Exercise 3. When you don't hear a name or a number, ask: Sorry, which, and then the word."
-        say: "Exercise three. When you don't hear a name or a number, ask: Sorry, which, and then the word."
-        vi: "Bài 3: không nghe rõ tên hay số thì hỏi: Sorry, which + danh từ?"
-      - {tom: "I'm at the Ellersley House Hotel.", focus: 0}
-      - {mai: "Sorry, which hotel?", reveal: 1}
-      - {tom: "OK, page one hundred and three, please.", focus: 1}
-      - {mai: "Sorry, which page?", reveal: 2}
-      - {tom: "He's on the 9.47 train.", say: "He's on the nine forty-seven train.", focus: 2}
-      - {mai: "Sorry, which train?", reveal: 3}
-      - {tom: "Look at exercise 3b.", say: "Look at exercise three bee.", focus: 3}
-      - {mai: "Sorry, which exercise?", reveal: 4}
-      - {tom: "We're in room 382.", say: "We're in room three eight two.", focus: 4}
-      - {mai: "Sorry, which room?", reveal: 5}
+      - {emma: "Exercise 1a. Match the four conversations to the pictures. Pause the video and try.", say: "Exercise one eigh. Match the four conversations to the pictures. Pause the video and try.", vi: "Nối bốn hội thoại với ảnh. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Number 1 is picture B: here it is, the mobile phone.", say: "Number one is picture {{B}}: here it is, the mobile phone.", focus: 0, vi: "Here it is = đây này"}
+      - {mai: "Number 2 is picture C. Take a seat: sit down, please.", say: "Number two is picture {{C}}. Take a seat: sit down, please.", focus: 1, vi: "Take a seat = mời ngồi"}
+      - {tom: "Number 3 is picture A. She says her name.", say: "Number three is picture {{A}}. She says her name.", focus: 2}
+      - {mai: "And number 4 is picture D.", say: "And number four is picture {{D}}.", focus: 3}
 
   - kind: pairs
-    chapter: "Bài 4: who, where, when …"
-    heading: "Exercise 4 · Match 1–5 with a–e"
-    heading_vi: "Hỏi lại đúng loại thông tin: ai, ở đâu, khi nào, mấy giờ, bao nhiêu tiền"
+    chapter: "Từ khóa OK 1b"
+    heading: "Keyword OK 1b · What does OK mean in each conversation?"
+    heading_vi: "Tạm dừng video và nối; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Can I use your mobile phone? – OK. Here it is.", answer: d}
+      - {n: 2, q: "I'm sorry I'm late. – That's OK. Take a seat.", answer: c}
+      - {n: 3, q: "My name's Lesley – with a ‘y’. – L-E-S-L-E-Y. OK.", answer: a}
+      - {n: 4, q: "Hi. How are you? – I'm OK, thanks. And you?", answer: b}
+    options:
+      - {k: a, text: "OK = I understand"}
+      - {k: b, text: "OK = all right / good"}
+      - {k: c, text: "OK = no problem"}
+      - {k: d, text: "OK = yes, you can"}
+    lines:
+      - {emma: "Exercise 1b. OK is a small word with many meanings. What does it mean here? Pause the video and match.", say: "Exercise one bee. OK is a small word with many meanings. What does it mean here? Pause the video and match.", vi: "OK có nhiều nghĩa. Ở đây nghĩa là gì? Tạm dừng video và nối.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "Can I? OK: yes, you can.", focus: 0, vi: "được, bạn cứ dùng"}
+      - {tom: "Sorry. That's OK: no problem.", focus: 1, vi: "không sao"}
+      - {mai: "L, E, S, L, E, Y. OK: I understand.", say: "{{L}}, {{E}}, {{S}}, {{L}}, {{E}}, {{Y}}. OK: I understand.", focus: 2, vi: "tôi hiểu rồi"}
+      - {tom: "I'm OK: all right, good.", focus: 3, vi: "ổn, khỏe"}
+
+  - kind: figure
+    chapter: "Từ khóa OK 2: luyện hội thoại"
+    heading: "Keyword OK 2a · Practise the conversations"
+    heading_vi: "Bốn hội thoại tr. 15 — nghe và nhắc lại cả hai vai"
+    image: {pdf: course-book, page: 16, clip: [34, 91, 214, 193]}
+    items:
+      - {box: [42, 94, 206, 118.3]}
+      - {box: [42, 118.9, 206, 142.2]}
+      - {box: [42, 142.8, 206, 166.2]}
+      - {box: [42, 166.8, 206, 190.8]}
+    lines:
+      - {emma: "Exercise 2a. Listen to Tom and Mai, and repeat.", say: "Exercise two eigh. Listen to Tom and My, and repeat.", vi: "Bài 2a: nghe Tom và Mai, nhắc lại."}
+      - {tom: "Can I use your mobile phone?", say: "Can I yooz your mobile phone?", focus: 0, pause: 0.9}
+      - {mai: "OK. Here it is.", focus: 0, pause: 0.9}
+      - {tom: "I'm sorry I'm late.", focus: 1, pause: 0.9}
+      - {mai: "That's OK. Take a seat.", focus: 1, pause: 0.9}
+      - {tom: "My name's Lesley, with a Y.", say: "My name's Lesley, with a {{Y}}.", focus: 2, pause: 0.9}
+      - {mai: "L-E-S-L-E-Y. OK.", say: "{{L}}, {{E}}, {{S}}, {{L}}, {{E}}, {{Y}}. OK.", focus: 2, pause: 0.9}
+      - {tom: "Hi. How are you?", focus: 3, pause: 0.9}
+      - {mai: "I'm OK, thanks. And you?", focus: 3, pause: 0.9}
+
+  - kind: qa
+    heading: "Keyword OK 2b · Test each other: remember the responses"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời trước, không nhìn sách"
+    items:
+      - {q: "Can I use your mobile phone?", a: "OK. Here it is.", ask: tom, by: mai}
+      - {q: "I'm sorry I'm late.", a: "That's OK. Take a seat.", ask: tom, by: mai}
+      - {q: "My name's Lesley, with a Y.", a: "L-E-S-L-E-Y. OK.", ask: mai, by: tom}
+      - {q: "Hi. How are you?", a: "I'm OK, thanks. And you?", ask: mai, by: tom}
+    lines:
+      - {tom: "Can I use your mobile phone?", say: "Can I yooz your mobile phone?", focus: 0, vi: "Mình dùng điện thoại của bạn được không?", pause: 1.5}
+      - {mai: "OK. Here it is.", reveal: 0}
+      - {tom: "I'm sorry I'm late.", focus: 1, vi: "Xin lỗi, mình đến muộn.", pause: 1.5}
+      - {mai: "That's OK. Take a seat.", reveal: 1}
+      - {mai: "My name's Lesley, with a Y.", say: "My name's Lesley, with a {{Y}}.", focus: 2, vi: "Tôi tên Lesley, có chữ y.", pause: 1.5}
+      - {tom: "L-E-S-L-E-Y. OK.", say: "{{L}}, {{E}}, {{S}}, {{L}}, {{E}}, {{Y}}. OK.", reveal: 2}
+      - {mai: "Hi. How are you?", focus: 3, vi: "Chào bạn. Bạn khỏe không?", pause: 1.5}
+      - {tom: "I'm OK, thanks. And you?", reveal: 3}
+
+  - kind: qa
+    chapter: "Từ khóa OK 3: trả lời bằng OK"
+    heading: "Keyword OK 3a and b · Think of answers to 1–6 using OK"
+    heading_vi: "Mẫu trong sách: How was your weekend? – It was OK, thanks. What about you? Tạm dừng và trả lời trước"
+    items:
+      - {q: "Exercise 3. Answer with OK. Number 1: how was your weekend?", a: "It was OK, thanks. What about you?", ask: emma, by: tom}
+      - {q: "Can I use your computer?", a: "Yes, OK.", ask: tom, by: mai}
+      - {q: "How's Michael?", a: "He's OK, thanks.", ask: mai, by: tom}
+      - {q: "Sorry, I can't remember your name.", a: "That's OK. It's Tom.", ask: mai, by: tom}
+      - {q: "My address is 143, not 134!", a: "143. OK.", ask: tom, by: mai}
+      - {q: "Can I open the window, please?", a: "Yes, OK. It's hot in here.", ask: mai, by: tom}
+    lines:
+      - {emma: "Exercise 3. Answer with OK. Number 1: how was your weekend?", say: "Exercise three. Answer with OK. Number one: how was your weekend?", focus: 0, vi: "Trả lời bằng OK. Câu 1: Cuối tuần của bạn thế nào?", pause: 1.5}
+      - {tom: "It was OK, thanks. What about you?", reveal: 0}
+      - {tom: "Can I use your computer?", say: "Can I yooz your computer?", focus: 1, vi: "Mình dùng máy tính của bạn được không?", pause: 1.5}
+      - {mai: "Yes, OK.", reveal: 1}
+      - {mai: "How's Michael?", focus: 2, vi: "Michael thế nào rồi?", pause: 1.5}
+      - {tom: "He's OK, thanks.", reveal: 2}
+      - {mai: "Sorry, I can't remember your name.", focus: 3, vi: "Xin lỗi, tôi không nhớ tên bạn.", pause: 1.5}
+      - {tom: "That's OK. It's Tom.", reveal: 3}
+      - {tom: "My address is 143, not 134!", say: "My address is one four three, not one three four!", focus: 4, vi: "Địa chỉ của mình là 143, không phải 134!", pause: 1.5}
+      - {mai: "143. OK.", say: "One, four, three. OK.", reveal: 4}
+      - {mai: "Can I open the window, please?", focus: 5, vi: "Mình mở cửa sổ được không?", pause: 1.5}
+      - {tom: "Yes, OK. It's hot in here.", reveal: 5}
+
+  - kind: figure
+    chapter: "Chào hỏi 1: sáu tranh"
+    heading: "Across cultures 1 · Match the words and expressions with the pictures"
+    heading_vi: "Tranh và khung từ tr. 15 — tạm dừng video và nối từ với tranh 1–6"
+    image: {pdf: course-book, page: 16, clip: [14, 465, 550, 611]}
+    lines:
+      - {emma: "Greetings! How do people say hello in different countries? Look at the six pictures and the words in the box. Pause the video and match them.", vi: "greeting = lời chào, cách chào. Nhìn sáu tranh và khung từ. Tạm dừng video và nối.", pause: 1.5}
+
+  - kind: blanks
+    heading: "Across cultures 1 · The words and the pictures"
+    heading_vi: "Đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Picture 1: ___", answer: "bow"}
+      - {n: 2, q: "Picture 2: ___", answer: "shake hands"}
+      - {n: 3, q: "Picture 3: ___", answer: "say hello / say hi"}
+      - {n: 4, q: "Picture 4: ___", answer: "kiss"}
+      - {n: 5, q: "Picture 5: ___", answer: "hug"}
+      - {n: 6, q: "Picture 6: ___", answer: "exchange cards"}
+    lines:
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Picture 1. They bow.", say: "Picture one. They bough.", focus: 0, vi: "bow = cúi chào (đọc như \"bau\")"}
+      - {mai: "Picture 2. They shake hands.", say: "Picture two. They shake hands.", focus: 1, vi: "bắt tay"}
+      - {tom: "Picture 3. They say hello.", say: "Picture three. They say hello.", focus: 2, vi: "chào bằng lời"}
+      - {mai: "Picture 4. They kiss.", say: "Picture four. They kiss.", focus: 3, vi: "kiss = hôn (má)"}
+      - {tom: "Picture 5. They hug.", say: "Picture five. They hug.", focus: 4, vi: "hug = ôm"}
+      - {mai: "Picture 6. They exchange cards.", say: "Picture six. They exchange cards.", focus: 5, vi: "exchange cards = trao danh thiếp"}
+
+  - kind: figure
+    heading: "Across cultures 1 · Listen and repeat"
+    heading_vi: "Tranh tr. 15 — khung đỏ: cách chào đang đọc"
+    image: {pdf: course-book, page: 16, clip: [14, 465, 550, 611]}
+    items:
+      - {box: [20, 469, 104, 562]}
+      - {box: [102, 470, 202, 533]}
+      - {box: [205, 468, 313, 562]}
+      - {box: [324, 466, 440, 538]}
+      - {box: [443, 466, 545, 569]}
+      - {box: [337, 543, 449, 609.5]}
+    lines:
+      - {emma: "Now listen and repeat.", vi: "Giờ nghe và nhắc lại."}
+      - {mai: "bow", say: "bough", focus: 0, pause: 1.2}
+      - {tom: "shake hands", focus: 1, pause: 1.2}
+      - {mai: "say hello", focus: 2, pause: 1.2}
+      - {tom: "kiss", focus: 3, pause: 1.2}
+      - {mai: "hug", focus: 4, pause: 1.2}
+      - {tom: "exchange cards", focus: 5, pause: 1.2}
+
+  - kind: blanks
+    chapter: "Chào hỏi 2a: Hàn Quốc — 1.17"
+    heading: "Across cultures 2a · How do people greet each other in South Korea? What does Seung-wan say?"
+    heading_vi: "usually = thường; male = nam; female = nữ. Nghe rồi viết; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Two male friends usually ___.", answer: "shake hands or say hello"}
+      - {n: 2, q: "Two female friends usually ___.", answer: "hug"}
+      - {n: 3, q: "Male and female friends usually ___.", answer: "say hello"}
+    lines:
+      - {emma: "Exercise 2a. Seung-wan is from South Korea. What do friends usually do there? Listen and write.", say: "Exercise two eigh. Sung-wahn is from South Korea. What do friends yoo-zhoo-uh-lee do there? Listen and write.", vi: "Seung-wan là người Hàn Quốc. Bạn bè ở đó thường chào thế nào? Nghe và viết."}
+      - {track: "1.17", start: 2.85, end: 24.6, note: "1.17 · Seung-wan", sub: [
+          [2.85, "Seung-wan"],
+          [5.15, "Seung-wan: In Korea, when two male friends meet, they usually just shake hands or just say hello."],
+          [13.45, "Seung-wan: When two female friends meet, they hug, but they don't kiss, usually."],
+          [19.65, "Seung-wan: Erm, when male and female friends meet, they also just say hello."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {track: "1.17", start: 5.15, end: 13.4, note: "1.17 · 1", focus: 0, pause: 0.4, sub: [
+          [5.15, "Seung-wan: In Korea, when two male friends meet, they usually just shake hands or just say hello."]]}
+      - {track: "1.17", start: 13.45, end: 19.3, note: "1.17 · 2", focus: 1, pause: 0.4, sub: [
+          [13.45, "Seung-wan: When two female friends meet, they hug, but they don't kiss, usually."]]}
+      - {track: "1.17", start: 19.65, end: 24.6, note: "1.17 · 3", focus: 2, pause: 0.4, sub: [
+          [19.65, "Seung-wan: Erm, when male and female friends meet, they also just say hello."]]}
+      - {mai: "Female friends hug, but they don't usually kiss.", focus: 1, vi: "Bạn nữ ôm nhau nhưng thường không hôn."}
+
+  - kind: blanks
+    chapter: "Chào hỏi 2b: nước Anh — 1.18"
+    heading: "Across cultures 2b · Paul talks about greetings in England. How does he say they're different?"
+    heading_vi: "Nghe rồi viết; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Two male friends usually ___.", answer: "just say “Hi, how are you?”"}
+      - {n: 2, q: "Two female friends usually ___.", answer: "kiss"}
+      - {n: 3, q: "Male and female friends usually ___.", answer: "kiss"}
+    lines:
+      - {emma: "Exercise 2b. Now listen to Paul. He's from England. What's different?", say: "Exercise two bee. Now listen to Paul. He's from England. What's different?", vi: "Bài 2b: nghe Paul, người Anh. Có gì khác?"}
+      - {track: "1.18", start: 3.25, end: 22.3, note: "1.18 · Paul", sub: [
+          [3.25, "Paul"],
+          [5.25, "Paul: In England, er, when two male friends meet, they usually just say “Hi, how are you?”."],
+          [13.25, "Paul: When two female friends meet, they usually kiss."],
+          [18.05, "Paul: When male and female friends meet, they usually kiss."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {track: "1.18", start: 5.25, end: 13.0, note: "1.18 · 1", focus: 0, pause: 0.4, sub: [
+          [5.25, "Paul: In England, er, when two male friends meet, they usually just say “Hi, how are you?”."]]}
+      - {track: "1.18", start: 13.25, end: 17.7, note: "1.18 · 2", focus: 1, pause: 0.4, sub: [
+          [13.25, "Paul: When two female friends meet, they usually kiss."]]}
+      - {track: "1.18", start: 18.05, end: 22.3, note: "1.18 · 3", focus: 2, pause: 0.4, sub: [
+          [18.05, "Paul: When male and female friends meet, they usually kiss."]]}
+      - {tom: "So in England, friends often kiss. In South Korea, they don't.", vi: "Ở Anh bạn bè hay hôn má; ở Hàn Quốc thì không."}
+
+  - kind: bullets
+    chapter: "Chào hỏi 3: ở nước bạn"
+    heading: "Across cultures 3 · What do you do when you meet people? What do people usually do in your country?"
+    heading_vi: "Mẫu trong sách: At a party, friends usually hug. Colleagues at work usually say hello. Tạm dừng video và nói về năm tình huống"
+    items:
+      - {en: "two friends at a party", vi: "hai người bạn ở bữa tiệc"}
+      - {en: "two colleagues at work", vi: "hai đồng nghiệp ở chỗ làm"}
+      - {en: "two strangers at a friend's home", vi: "hai người lạ ở nhà một người bạn"}
+      - {en: "a young and an old person at a friend's home", vi: "một người trẻ và một người lớn tuổi"}
+      - {en: "two business people meeting", vi: "hai doanh nhân gặp nhau"}
+    lines:
+      - {emma: "Exercise 3. What do people usually do in your country? Talk about these five situations. Pause the video and speak.", say: "Exercise three. What do people usually do in your country? Talk about these five situations. Pause the video and speak.", vi: "Ở nước bạn người ta thường làm gì? Nói về năm tình huống này. Tạm dừng video và nói.", pause: 1.5}
+
+  - kind: qa
+    heading: "Across cultures 3 · Mai and Tom talk about Vietnam"
+    heading_vi: "So với câu trả lời của bạn"
+    items:
+      - {q: "Two friends at a party?", a: "At a party, friends usually say hi and smile. Some friends hug.", ask: emma, by: tom}
+      - {q: "Two colleagues at work?", a: "Colleagues at work usually say hello.", ask: emma, by: mai}
+      - {q: "Two strangers at a friend's home?", a: "They say hello, and they say their names. Men usually shake hands.", ask: emma, by: tom}
+      - {q: "A young person and an old person?", a: "The young person says hello first, and usually bows a little.", ask: emma, by: mai}
+      - {q: "And two business people?", a: "They usually shake hands and exchange cards, with two hands.", ask: emma, by: tom}
+    lines:
+      - {emma: "Two friends at a party?", focus: 0, vi: "Hai người bạn ở bữa tiệc?", pause: 1.5}
+      - {tom: "At a party, friends usually say hi and smile. Some friends hug.", reveal: 0}
+      - {emma: "Two colleagues at work?", focus: 1, vi: "Hai đồng nghiệp ở chỗ làm?", pause: 1.5}
+      - {mai: "Colleagues at work usually say hello.", reveal: 1}
+      - {emma: "Two strangers at a friend's home?", focus: 2, vi: "Hai người lạ ở nhà bạn?", pause: 1.5}
+      - {tom: "They say hello, and they say their names. Men usually shake hands.", reveal: 2}
+      - {emma: "A young person and an old person?", focus: 3, vi: "Một người trẻ và một người lớn tuổi?", pause: 1.5}
+      - {mai: "The young person says hello first, and usually bows a little.", say: "The young person says hello first, and usually boughs a little.", reveal: 3}
+      - {emma: "And two business people?", focus: 4, vi: "Còn hai doanh nhân?", pause: 1.5}
+      - {tom: "They usually shake hands and exchange cards, with two hands.", reveal: 4}
+
+  - kind: qa
+    chapter: "Chào hỏi 4: nền văn hóa khác"
+    heading: "Across cultures 4 · Do you know anything about greetings in other cultures?"
+    heading_vi: "Mẫu trong sách: In Japan, I think friends usually … Tạm dừng và trả lời trước"
+    items:
+      - {q: "Emma, do you know anything about greetings in other cultures?", a: "In Japan, I think people usually bow. And in France, friends usually kiss.", ask: mai, by: emma}
+      - {q: "And in Thailand?", a: "They put their hands together, and they bow a little.", ask: tom, by: emma}
+    lines:
+      - {mai: "Emma, do you know anything about greetings in other cultures?", focus: 0, vi: "Emma biết gì về cách chào ở các nước khác?", pause: 1.5}
+      - {emma: "In Japan, I think people usually bow. And in France, friends usually kiss.", say: "In Japan, I think people usually bough. And in France, friends usually kiss.", reveal: 0, vi: "Ở Nhật người ta thường cúi chào. Ở Pháp bạn bè thường hôn má."}
+      - {tom: "And in Thailand?", focus: 1, vi: "Còn ở Thái Lan?", pause: 1.5}
+      - {emma: "They put their hands together, and they bow a little.", say: "They put their hands together, and they bough a little.", reveal: 1, vi: "Họ chắp tay và hơi cúi đầu."}
+
+  - kind: figure
+    chapter: "Nói 1: ở tiệc của Rob"
+    heading: "Explore Speaking 1 · Look at the photo. Maite and Krishnan are at Rob's party"
+    heading_vi: "Ảnh tr. 16 — khung đỏ: người đang được nói tới"
+    image: {pdf: course-book, page: 17, clip: [258, 71, 557, 321]}
+    items:
+      - {box: [308, 95, 402, 320]}
+      - {box: [446, 86, 544, 320]}
+    lines:
+      - {emma: "Explore Speaking. We're at Rob's party again. Two people meet for the first time.", vi: "Lại ở bữa tiệc của Rob. Hai người gặp nhau lần đầu."}
+      - {mai: "This is Maria Teresa.", focus: 0}
+      - {tom: "And this is Krishnan.", focus: 1}
+      - {emma: "They don't understand everything. That's OK!", vi: "Họ chưa hiểu hết lời nhau. Không sao cả!"}
+
+  - kind: blanks
+    chapter: "Nói 1a: chưa hiểu gì? — 1.19"
+    heading: "Explore Speaking 1a · Listen to Maite and Krishnan. What don't they understand at first?"
+    heading_vi: "name / nationality / job — chọn một hoặc hai từ cho mỗi câu. Nghe rồi viết; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Maite doesn't understand Krishnan's ___.", answer: "name"}
+      - {n: 2, q: "Krishnan doesn't understand Maite's ___.", answer: "name and job"}
+    lines:
+      - {emma: "Exercise 1a. What don't they understand at first: name, nationality or job? Listen.", say: "Exercise one eigh. What don't they understand at first: name, nationality or job? Listen.", vi: "Lúc đầu họ chưa hiểu điều gì: tên, quốc tịch hay nghề nghiệp? Nghe."}
+      - {track: "1.19", start: 3.85, end: 49.1, note: "1.19 · Maite và Krishnan", sub: [
+          [3.85, "Maite: Hello, I'm Maria Teresa."],
+          [6.45, "Krishnan: Hi, nice to meet you. I'm Krishnan."],
+          [9.95, "Maite: Sorry, can you say that again?"],
+          [12.45, "Krishnan: Krishnan."],
+          [13.9, "Maite: Krishnan?"],
+          [15.3, "Krishnan: Yes, that's right. And what's your name again? Maria …?"],
+          [20.35, "Maite: Maria Teresa, but you can call me Maite. It's short for Maria Teresa."],
+          [26.75, "Krishnan: Maite. OK. So, what do you do?"],
+          [30.85, "Maite: I'm a Spanish teacher here in the summer, but in Spain, I'm a historical linguist."],
+          [37.25, "Krishnan: Sorry? What's that again?"],
+          [39.65, "Maite: A historical linguist."],
+          [42.05, "Krishnan: Oh, right. Is that about the history of language?"],
+          [46.05, "Maite: Yes, that's right. And what do you do?"]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Maite doesn't understand Krishnan's name.", say: "My-tay doesn't understand Krishnan's name.", focus: 0}
+      - {mai: "And Krishnan doesn't understand Maite's name and her job.", say: "And Krishnan doesn't understand My-tay's name and her job.", focus: 1, vi: "job: historical linguist = nhà ngôn ngữ học lịch sử"}
+
+  - kind: figure
+    chapter: "Nói 1b: đọc lời hội thoại"
+    heading: "Explore Speaking 1b · Read the script to check (1)"
+    heading_vi: "Lời tr. 16 — vừa nghe vừa đọc; chữ xanh: câu hỏi lại. short for = tên gọi tắt của"
+    image: {pdf: course-book, page: 17, clip: [286, 325, 533, 438]}
+    items:
+      - {box: [[291, 329.5, 430, 341.3], [291, 341.8, 473, 353.3]]}
+      - {box: [[291, 353.8, 455, 365.5], [291, 366, 378, 377]]}
+      - {box: [[291, 377.8, 380, 389], [291, 389.6, 511, 412.6]]}
+      - {box: [291, 413.6, 510, 437]}
+    lines:
+      - {emma: "Exercise 1b. Listen again, and read.", say: "Exercise one bee. Listen again, and read.", vi: "Bài 1b: nghe lại và đọc."}
+      - {track: "1.19", start: 3.85, end: 9.6, note: "1.19", focus: 0, pause: 0.3, sub: [
+          [3.85, "Maite: Hello, I'm Maria Teresa."],
+          [6.45, "Krishnan: Hi, nice to meet you. I'm Krishnan."]]}
+      - {track: "1.19", start: 9.95, end: 13.5, note: "1.19", focus: 1, pause: 0.3, sub: [
+          [9.95, "Maite: Sorry, can you say that again?"],
+          [12.45, "Krishnan: Krishnan."]]}
+      - {track: "1.19", start: 13.9, end: 20.2, note: "1.19", focus: 2, pause: 0.3, sub: [
+          [13.9, "Maite: Krishnan?"],
+          [15.3, "Krishnan: Yes, that's right. And what's your name again? Maria …?"]]}
+      - {track: "1.19", start: 20.35, end: 26.4, note: "1.19", focus: 3, sub: [
+          [20.35, "Maite: Maria Teresa, but you can call me Maite. It's short for Maria Teresa."]]}
+
+  - kind: figure
+    heading: "Explore Speaking 1b · Read the script to check (2)"
+    heading_vi: "Lời tr. 16 — What do you do? = Bạn làm nghề gì?; linguist = nhà ngôn ngữ học; history = lịch sử"
+    image: {pdf: course-book, page: 17, clip: [286, 436.5, 533, 530]}
+    items:
+      - {box: [291, 437.6, 461, 449.4]}
+      - {box: [291, 450, 513, 473]}
+      - {box: [[291, 473.8, 436, 485.6], [291, 486, 418, 497.6]]}
+      - {box: [[291, 498.2, 523, 509.8], [291, 510, 488, 521.8]]}
+    lines:
+      - {track: "1.19", start: 26.75, end: 30.5, note: "1.19", focus: 0, pause: 0.3, sub: [
+          [26.75, "Krishnan: Maite. OK. So, what do you do?"]]}
+      - {track: "1.19", start: 30.85, end: 37.0, note: "1.19", focus: 1, pause: 0.3, sub: [
+          [30.85, "Maite: I'm a Spanish teacher here in the summer, but in Spain, I'm a historical linguist."]]}
+      - {track: "1.19", start: 37.25, end: 41.8, note: "1.19", focus: 2, pause: 0.3, sub: [
+          [37.25, "Krishnan: Sorry? What's that again?"],
+          [39.65, "Maite: A historical linguist."]]}
+      - {track: "1.19", start: 42.05, end: 49.1, note: "1.19", focus: 3, sub: [
+          [42.05, "Krishnan: Oh, right. Is that about the history of language?"],
+          [46.05, "Maite: Yes, that's right. And what do you do?"]]}
+
+  - kind: blanks
+    chapter: "Nói 2: hai loại câu hỏi"
+    heading: "Explore Speaking 2 · Which questions ask someone to repeat (R)? Which questions check information (C)?"
+    heading_vi: "repeat = nhắc lại; check = kiểm tra. Tạm dừng video và viết R hoặc C; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Sorry, can you say that again? ___", answer: "R"}
+      - {n: 2, q: "Krishnan? ___", answer: "C"}
+      - {n: 3, q: "What's your name again? ___", answer: "R"}
+      - {n: 4, q: "Sorry, what's that again? ___", answer: "R"}
+      - {n: 5, q: "Is that about the history of language? ___", answer: "C"}
+    lines:
+      - {emma: "Exercise 2. Look at the questions in the script. Some questions ask someone to repeat: to say it again. Some questions check information. Pause the video and write R or C.", say: "Exercise two. Look at the questions in the script. Some questions ask someone to repeat: to say it again. Some questions check information. Pause the video and write {{R}} or {{C}}.", vi: "Có câu xin người kia nói lại (R), có câu kiểm tra thông tin (C). Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "These questions ask someone to repeat: Sorry, can you say that again?", focus: 0, pause: 1.0}
+      - {tom: "What's your name again?", focus: 2, pause: 1.0}
+      - {tom: "Sorry, what's that again?", focus: 3, pause: 1.0}
+      - {mai: "And these questions check information: Krishnan?", focus: 1, pause: 1.0}
+      - {mai: "Is that about the history of language?", focus: 4, vi: "history = lịch sử", pause: 1.0}
+
+  - kind: blanks
+    chapter: "Nói 3a: Sorry, which …?"
+    heading: "Explore Speaking 3a · Complete the questions"
+    heading_vi: "Mẫu trong sách: I'm at the Ellersley House Hotel. – Sorry, which hotel? Tạm dừng video và điền; đáp án hiện cùng lúc"
+    items:
+      - {n: 2, q: "OK, page one hundred and three, please. – Sorry, which ___?", answer: "page"}
+      - {n: 3, q: "He's on the 9.47 train. – Sorry, which ___?", answer: "train"}
+      - {n: 4, q: "Look at exercise 3b. – Sorry, which ___?", answer: "exercise"}
+      - {n: 5, q: "We're in room 382. – Sorry, which ___?", answer: "room"}
+    lines:
+      - {emma: "Exercise 3a. Use the word which, and one word from the first sentence. I'm at the Ellersley House Hotel. Sorry, which hotel? Pause the video and complete the questions.", say: "Exercise three eigh. Yooz the word which, and one word from the first sentence. I'm at the Ellersley House Hotel. Sorry, which hotel? Pause the video and complete the questions.", vi: "Dùng which + một từ trong câu trước. Tạm dừng video và điền.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "OK, page one hundred and three, please.", focus: 0}
+      - {mai: "Sorry, which page?", focus: 0}
+      - {tom: "He's on the 9.47 train.", say: "He's on the nine forty-seven train.", focus: 1}
+      - {mai: "Sorry, which train?", focus: 1}
+      - {tom: "Look at exercise 3b.", say: "Look at exercise three bee.", focus: 2}
+      - {mai: "Sorry, which exercise?", focus: 2}
+      - {tom: "We're in room 382.", say: "We're in room three eight two.", focus: 3}
+      - {mai: "Sorry, which room?", focus: 3}
+
+  - kind: figure
+    chapter: "Nói 3b: thử nhau"
+    heading: "Explore Speaking 3b · Test each other in pairs"
+    heading_vi: "Ví dụ tr. 16 — nghe hai người, rồi làm năm câu ở cảnh sau"
+    image: {pdf: course-book, page: 17, clip: [46, 373, 277, 439]}
+    items:
+      - {box: [50.5, 374.5, 205.5, 394]}
+      - {box: [176.5, 393, 274, 412.5]}
+      - {box: [88, 411.5, 217.5, 431]}
+    lines:
+      - {tom: "I'm at the Ellersley House Hotel.", focus: 0}
+      - {mai: "Sorry, which hotel?", focus: 1}
+      - {tom: "The Ellersley House Hotel.", focus: 2}
+
+  - kind: qa
+    heading: "Explore Speaking 3b · Ask with Sorry, which …?"
+    heading_vi: "Tạm dừng sau mỗi câu và hỏi lại trước, rồi nghe câu hỏi"
+    items:
+      - {q: "Now you. Listen, and ask: sorry, which? I'm at the Ellersley House Hotel.", a: "Sorry, which hotel?", ask: emma, by: mai}
+      - {q: "OK, page one hundred and three, please.", a: "Sorry, which page?", ask: emma, by: tom}
+      - {q: "He's on the 9.47 train.", a: "Sorry, which train?", ask: emma, by: mai}
+      - {q: "Look at exercise 3b.", a: "Sorry, which exercise?", ask: emma, by: tom}
+      - {q: "We're in room 382.", a: "Sorry, which room?", ask: emma, by: mai}
+    lines:
+      - {emma: "Now you. Listen, and ask: sorry, which? I'm at the Ellersley House Hotel.", focus: 0, vi: "Giờ tới bạn. Nghe rồi hỏi lại bằng Sorry, which …?", pause: 1.5}
+      - {mai: "Sorry, which hotel?", reveal: 0}
+      - {emma: "OK, page one hundred and three, please.", focus: 1, vi: "Trang 103 nhé.", pause: 1.5}
+      - {tom: "Sorry, which page?", reveal: 1}
+      - {emma: "He's on the 9.47 train.", say: "He's on the nine forty-seven train.", focus: 2, vi: "Anh ấy đi chuyến tàu 9 giờ 47.", pause: 1.5}
+      - {mai: "Sorry, which train?", reveal: 2}
+      - {emma: "Look at exercise 3b.", say: "Look at exercise three bee.", focus: 3, vi: "Xem bài 3b.", pause: 1.5}
+      - {tom: "Sorry, which exercise?", reveal: 3}
+      - {emma: "We're in room 382.", say: "We're in room three eight two.", focus: 4, vi: "Chúng tôi ở phòng 382.", pause: 1.5}
+      - {mai: "Sorry, which room?", reveal: 4}
+
+  - kind: pairs
+    chapter: "Nói 4: who, where, when …"
+    heading: "Explore Speaking 4 · Match 1–5 with a–e"
+    heading_vi: "Tạm dừng video và nối; đáp án hiện cùng lúc. appointment = cuộc hẹn"
     items:
       - {n: 1, q: "Agata's on the phone.", answer: e}
       - {n: 2, q: "The bus is at 10.53.", answer: a}
@@ -236,54 +466,142 @@ scenes:
       - {k: d, text: "Sorry, where?"}
       - {k: e, text: "Sorry, who?"}
     lines:
-      - emma: "Exercise 4. Match the sentences with the questions."
-        say: "Exercise four. Match the sentences with the questions."
-        vi: "Bài 4: nối câu với câu hỏi lại phù hợp."
-      - {tom: "Agata's on the phone.", focus: 0}
-      - {mai: "Sorry, who?", reveal: 1, vi: "Xin lỗi, ai cơ?"}
+      - {emma: "Exercise 4. You don't hear one thing. What's your question? Pause the video and match.", say: "Exercise four. You don't hear one thing. What's your question? Pause the video and match.", vi: "Bạn nghe không rõ một chi tiết. Hỏi lại thế nào? Tạm dừng video và nối.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Agata's on the phone.", say: "Ah-gah-ta's on the phone.", focus: 0}
+      - {mai: "Sorry, who?", focus: 0, vi: "who = ai"}
       - {tom: "The bus is at 10.53.", say: "The bus is at ten fifty-three.", focus: 1}
-      - {mai: "Sorry, what time?", reveal: 2, vi: "Xin lỗi, mấy giờ?"}
-      - {tom: "Kevin's in Uppsala.", say: "Kevin's in Oop-sah-lah.", focus: 2}
-      - {mai: "Sorry, where?", reveal: 3, vi: "Xin lỗi, ở đâu?"}
-      - {tom: "Your appointment's on Friday, March 17.", say: "Your appointment's on Friday, March the seventeenth.", focus: 3}
-      - {mai: "Sorry, when?", reveal: 4, vi: "Xin lỗi, khi nào?"}
-      - {tom: "That's $45.23, please.", say: "That's forty-five dollars twenty-three, please.", focus: 4}
-      - {mai: "Sorry, how much?", reveal: 5, vi: "Xin lỗi, bao nhiêu tiền?"}
+      - {mai: "Sorry, what time?", focus: 1, vi: "what time = mấy giờ"}
+      - {tom: "Kevin's in Uppsala.", say: "Kevin's in Oop-sah-la.", focus: 2}
+      - {mai: "Sorry, where?", focus: 2, vi: "where = ở đâu"}
+      - {tom: "Your appointment's on Friday, March 17.", say: "Your appointment's on Friday, March the seventeenth.", focus: 3, vi: "appointment = cuộc hẹn"}
+      - {mai: "Sorry, when?", focus: 3, vi: "when = khi nào"}
+      - {tom: "That's 45 dollars 23, please.", say: "That's forty-five dollars twenty-three, please.", focus: 4, vi: "price = giá"}
+      - {mai: "Sorry, how much?", focus: 4, vi: "how much = bao nhiêu tiền"}
 
-  - kind: qa
-    chapter: "Đến lượt bạn"
-    heading: "Exercise 6 · Check the information"
-    heading_vi: "Tom nói một câu — bạn tạm dừng video và hỏi lại; rồi nghe Mai"
+  - kind: blanks
+    chapter: "Nói 5a: hai hội thoại"
+    heading: "Explore Speaking 5a · Complete the conversations with expressions from 2, 3 and 4"
+    heading_vi: "Mẫu trong sách: (1) Sorry, what time? Tạm dừng video và điền; đáp án hiện cùng lúc. Scandinavia = vùng Bắc Âu"
     items:
-      - {q: "My favourite restaurant is Lemongrass.", a: "Sorry, which restaurant?", ask: tom, by: mai}
-      - {q: "My new shoes were $45.95.", a: "Sorry, how much?", ask: tom, by: mai}
-      - {q: "My sister is in Melbourne now.", a: "Sorry, where?", ask: tom, by: mai}
-      - {q: "The film is at 7.30.", a: "Sorry, what time?", ask: tom, by: mai}
+      - {n: 2, q: "3 pm, with Doctor Fenman. – Sorry, ___? – Doctor Fenman.", answer: "who"}
+      - {n: 3, q: "My brother's in Uppsala. – Sorry, ___? – Uppsala.", answer: "where"}
+      - {n: 4, q: "Oh, OK. ___ in Scandinavia? – Yes, it's in Sweden.", answer: "Is that"}
     lines:
-      - emma: "Your turn. Tom says a sentence. Pause the video and check the information. Then listen to Mai."
-        vi: "Đến lượt bạn: Tom nói, bạn tạm dừng và hỏi lại để kiểm tra; rồi nghe Mai."
-      - {tom: "My favourite restaurant is Lemongrass.", focus: 0, pause: 1.5}
-      - {mai: "Sorry, which restaurant?", reveal: 0}
-      - {tom: "My new shoes were $45.95.", say: "My new shoes were forty-five dollars ninety-five.", focus: 1, pause: 1.5}
-      - {mai: "Sorry, how much?", reveal: 1}
-      - {tom: "My sister is in Melbourne now.", focus: 2, pause: 1.5}
-      - {mai: "Sorry, where?", reveal: 2}
-      - {tom: "The film is at 7.30.", say: "The film is at seven thirty.", focus: 3, pause: 1.5}
-      - {mai: "Sorry, what time?", reveal: 3}
-      - emma: "Great. Now write five sentences with a name, a place or a number. Say them to a friend, and your friend checks them."
-        vi: "Viết năm câu có tên, nơi chốn hoặc con số; đọc cho một người bạn nghe, bạn ấy hỏi lại để kiểm tra."
+      - {emma: "Exercise 5a. Complete the two conversations. Pause the video and try.", say: "Exercise five eigh. Complete the two conversations. Pause the video and try.", vi: "Hoàn thành hai hội thoại. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "Sorry, who?", focus: 0}
+      - {tom: "Sorry, where?", focus: 1}
+      - {mai: "Is that in Scandinavia?", focus: 2, vi: "Câu hỏi kiểm tra thông tin."}
+
+  - kind: figure
+    chapter: "Nói 5b: luyện hội thoại"
+    heading: "Explore Speaking 5b · Practise the conversations"
+    heading_vi: "Hai hội thoại tr. 16 — nghe và nhắc lại cả hai vai"
+    image: {pdf: course-book, page: 17, clip: [22, 636, 264, 735]}
+    items:
+      - {box: [48, 638.5, 143, 661.5]}
+      - {box: [48, 661.5, 136, 673.5]}
+      - {box: [48, 674, 132, 697]}
+      - {box: [48, 697, 123, 710]}
+      - {box: [48, 710.5, 124, 722]}
+      - {box: [172, 638.5, 246, 661.5]}
+      - {box: [172, 661.5, 247, 674.5]}
+      - {box: [172, 675, 221, 686]}
+      - {box: [172, 686, 251, 722]}
+      - {box: [172, 722.5, 260, 734]}
+    lines:
+      - {emma: "Exercise 5b. Listen to conversation 1, and repeat.", say: "Exercise five bee. Listen to conversation one, and repeat.", vi: "Bài 5b: nghe hội thoại 1 và nhắc lại."}
+      - {tom: "Your appointment's on May 21st at 3 pm.", say: "Your appointment's on May the twenty-first at three pee em.", focus: 0, pause: 0.9}
+      - {mai: "Sorry, what time?", focus: 1, pause: 0.9}
+      - {tom: "3 pm, with Doctor Fenman.", say: "Three pee em, with Doctor Fenman.", focus: 2, pause: 0.9}
+      - {mai: "Sorry, who?", focus: 3, pause: 0.9}
+      - {tom: "Doctor Fenman.", focus: 4, pause: 0.9}
+      - {emma: "And conversation 2.", say: "And conversation two.", vi: "Và hội thoại 2."}
+      - {mai: "My brother's in Uppsala.", say: "My brother's in Oop-sah-la.", focus: 5, pause: 0.9}
+      - {tom: "Sorry, where?", focus: 6, pause: 0.9}
+      - {mai: "Uppsala.", say: "Oop-sah-la.", focus: 7, pause: 0.9}
+      - {tom: "Oh, OK. Is that in Scandinavia?", focus: 8, pause: 0.9}
+      - {mai: "Yes, it's in Sweden.", focus: 9, pause: 0.9}
 
   - kind: bullets
-    chapter: "Ghi nhớ"
-    heading: "Remember"
-    heading_vi: "Ghi nhớ"
+    chapter: "Nói 6a: năm câu của bạn"
+    heading: "Explore Speaking 6a · Write five sentences with a name, place or number in them"
+    heading_vi: "Tạm dừng video và viết năm câu. favourite = yêu thích; price = giá"
     items:
-      - {en: "OK = yes, you can · no problem · I understand · all right", vi: "Bốn nghĩa của OK"}
-      - {en: "bow · shake hands · say hello · kiss · hug · exchange cards", vi: "Chào hỏi — they usually …"}
-      - {en: "Sorry, can you say that again? · What's your name again?", vi: "Nhờ nói lại"}
-      - {en: "Sorry, which hotel? · Sorry, what time? · Is that …?", vi: "Hỏi lại để kiểm tra thông tin"}
+      - {en: "your favourite café, park or hotel", vi: "My favourite restaurant is Lemongrass."}
+      - {en: "the price of something", vi: "My new shoes were $45.95."}
+      - {en: "where a friend is now", vi: "My friend's in Uppsala."}
     lines:
-      - {emma: "Let's remember. OK has four meanings: yes, you can. No problem. I understand. And all right.", focus: 0}
-      - {emma: "Greetings: bow, shake hands, say hello, kiss, hug and exchange cards.", focus: 1}
-      - {emma: "To ask people to repeat: Sorry, can you say that again?", focus: 2}
-      - {emma: "And to check: Sorry, which hotel? Sorry, what time? See you in the next video!", focus: 3, vi: "Hẹn gặp lại ở video sau!"}
+      - {emma: "Exercise 6a. Write five sentences with a name, a place or a number. For example:", say: "Exercise six eigh. Write five sentences with a name, a place or a number. For example:", vi: "Viết năm câu có tên, địa điểm hoặc con số. Ví dụ:"}
+      - {mai: "My new shoes were $45.95.", say: "My new shoes were forty-five dollars ninety-five.", focus: 1, vi: "price = giá"}
+      - {emma: "Pause the video and write.", vi: "Tạm dừng video và viết.", pause: 1.5}
+
+  - kind: figure
+    chapter: "Nói 6b: hỏi để kiểm tra"
+    heading: "Explore Speaking 6b · Say your sentences. Your partner asks questions to check the information"
+    heading_vi: "Ví dụ tr. 16 — favourite restaurant = nhà hàng yêu thích"
+    image: {pdf: course-book, page: 17, clip: [306, 650.5, 528, 755]}
+    items:
+      - {box: [310.5, 655.5, 425.5, 687]}
+      - {box: [420, 680.5, 488.5, 712]}
+      - {box: [356.5, 707.5, 425.5, 726]}
+      - {box: [402, 725.5, 523.5, 745]}
+    lines:
+      - {emma: "Exercise 6b. Listen to the example.", say: "Exercise six bee. Listen to the example.", vi: "Bài 6b: nghe ví dụ."}
+      - {mai: "My favourite restaurant is Lemongrass.", focus: 0}
+      - {tom: "Sorry, which restaurant?", focus: 1}
+      - {mai: "Lemongrass.", focus: 2}
+      - {tom: "Is that in Ditchling Road?", focus: 3}
+
+  - kind: qa
+    heading: "Explore Speaking 6b · Check the information"
+    heading_vi: "Tạm dừng sau mỗi câu và hỏi lại trước, rồi nghe câu hỏi"
+    items:
+      - {q: "My friend Lan is in Da Nang now.", a: "Sorry, where? Oh, Da Nang. Is that near Hue?", ask: mai, by: tom}
+      - {q: "My new phone was 210 dollars.", a: "Sorry, how much? Two hundred and ten? OK.", ask: tom, by: mai}
+      - {q: "The party is on Saturday at half past seven.", a: "Sorry, what time? Half past seven. OK!", ask: emma, by: tom}
+    lines:
+      - {mai: "My friend Lan is in Da Nang now.", say: "My friend Lahn is in Dah Nahng now.", focus: 0, vi: "Bạn Lan của mình đang ở Đà Nẵng.", pause: 1.5}
+      - {tom: "Sorry, where? Oh, Da Nang. Is that near Hue?", say: "Sorry, where? Oh, Dah Nahng. Is that near Whey?", reveal: 0}
+      - {tom: "My new phone was 210 dollars.", say: "My new phone was two hundred and ten dollars.", focus: 1, vi: "Điện thoại mới của mình giá 210 đô la.", pause: 1.5}
+      - {mai: "Sorry, how much? Two hundred and ten? OK.", reveal: 1}
+      - {emma: "The party is on Saturday at half past seven.", focus: 2, vi: "Bữa tiệc vào thứ Bảy, lúc bảy rưỡi.", pause: 1.5}
+      - {tom: "Sorry, what time? Half past seven. OK!", reveal: 2}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · You don't understand. Ask!"
+    heading_vi: "Tạm dừng video sau mỗi câu và hỏi lại thành tiếng"
+    items:
+      - {q: "My boss is Mr Karolak.", hint: "Sorry, who? / Sorry, can you say that again?"}
+      - {q: "Your appointment is on Tuesday, 21st June.", hint: "Sorry, when?"}
+      - {q: "That's 38 dollars 50, please.", hint: "Sorry, how much?"}
+      - {q: "We're in room 217.", hint: "Sorry, which room?"}
+      - {q: "My sister is in Cardiff now.", hint: "Sorry, where? / Is that in Wales?"}
+    lines:
+      - {emma: "Now you. Listen, and ask a question after each sentence.", vi: "Đến lượt bạn. Nghe rồi hỏi lại sau mỗi câu."}
+      - {tom: "My boss is Mr Karolak.", focus: 0, vi: "Sếp của mình là ông Karolak.", pause: 1}
+      - {mai: "Your appointment is on Tuesday, 21st June.", say: "Your appointment is on Tuesday, the twenty-first of June.", focus: 1, vi: "Cuộc hẹn của bạn vào thứ Ba, 21 tháng 6.", pause: 1}
+      - {tom: "That's 38 dollars 50, please.", say: "That's thirty-eight dollars fifty, please.", focus: 2, vi: "Hết 38 đô 50.", pause: 1}
+      - {mai: "We're in room 217.", say: "We're in room two one seven.", focus: 3, vi: "Chúng tôi ở phòng 217.", pause: 1}
+      - {tom: "My sister is in Cardiff now.", focus: 4, vi: "Chị mình đang ở Cardiff.", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "appointment", pos: "n", vi: "cuộc hẹn — Your appointment's on Friday."}
+      - {w: "kiss", pos: "v", vi: "hôn (chào hỏi)"}
+      - {w: "OK", pos: "adj, interj", vi: "được, ổn, không sao — That's OK."}
+      - {w: "price", pos: "n", vi: "giá — the price of something"}
+      - {w: "usually", pos: "adv", vi: "thường — Friends usually say hi."}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "appointment", focus: 0}
+      - {emma: "kiss", focus: 1}
+      - {emma: "OK", focus: 2}
+      - {emma: "price", focus: 3}
+      - {emma: "usually", focus: 4}
+      - {emma: "Well done! That's the end of Unit 1. In Unit 2, we go away from home!", say: "Well done! That's the end of Unit one. In Unit two, we go away from home!", vi: "Giỏi lắm! Hết Unit 1. Ở Unit 2, ta đi xa nhà!"}
