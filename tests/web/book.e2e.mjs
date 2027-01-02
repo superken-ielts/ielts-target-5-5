@@ -723,7 +723,7 @@ try{
     await page.click(".bk-vbar button:last-child");
   });
 
-  await step("Giai đoạn 0 (English Unlimited A2): video Intro, Unit 1–12; phiên Unit 6 mở đúng trang in sau chỗ quét trùng, track theo nhãn CD", async () => {
+  await step("Giai đoạn 0 (English Unlimited A2): video Intro, Unit 1–13; phiên Unit 6 mở đúng trang in sau chỗ quét trùng, track theo nhãn CD", async () => {
     await page.click('nav button[data-go="book"]');
     await page.waitForSelector("#p-book .bk-lib");
     const card = page.locator("#p-book .bk-lib", { hasText: "English Unlimited A2 Elementary" });
@@ -731,7 +731,7 @@ try{
     assert.match(text, /Elementary · CEFR A1 → A2/);
     assert.match(text, /15 unit · 4 test · 171 track audio/);
     assert.match(text, /79 phiên × 60 phút/);
-    assert.match(text, /(^|\D)51 video bài giảng/);                    // file 08 mục 6.8: Intro 3 video, Unit 1–12 mỗi unit 4 video
+    assert.match(text, /(^|\D)55 video bài giảng/);                    // file 08 mục 6.8: Intro 3 video, Unit 1–13 mỗi unit 4 video
     await card.locator(".btn-primary").click();
     await page.waitForSelector("#p-book .bk-next");
     assert.equal(await page.locator("#p-book .bk-unit").count(), 19);   // Intro + 14 unit + 3 Achievement test + mốc A2 Key
@@ -751,6 +751,7 @@ try{
       "Unit 10 · Getting together": ["Reading", "Listening", "Speaking", "Explore"],   // đợt 65
       "Unit 11 · Journeys": ["Listening", "Reading", "Speaking", "Explore"],   // đợt 66
       "Unit 12 · Are you OK?": ["Listening", "Reading", "Speaking", "Explore"],   // đợt 67
+      "Unit 13 · Experiences": ["Reading", "Listening", "Speaking", "Explore"],   // đợt 68
     };
     const labels = [];
     for(const [unit, want] of Object.entries(skills)){
