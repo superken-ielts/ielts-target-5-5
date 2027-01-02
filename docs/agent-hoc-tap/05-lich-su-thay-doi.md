@@ -5,6 +5,49 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 62 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 7 · Work-life balance — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 61 (đã lên `main`). Checklist P2-99 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 7 (sách in tr. 58–64).
+
+### Đã làm
+
+- **`U07-lesson-1`** (15:28): năm ảnh nghề và môn học, hợp nghề gì, full-time / part-time, thay từ (2.23), năm câu về việc làm và việc học; tiếng động trong đời Pete và Dagmara (2.24), bài báo "So what do you do all day?" đọc trọn (khung đỏ theo câu), ai cân bằng tốt hơn; spend + thời gian; tuần của Dorien (2.25) và tuần của bạn.
+- **`U07-lesson-2`** (13:09): điện thoại của bạn; năm cuộc gọi của Dean (2.26: xếp thứ tự, nói với ai); ba cách nói mình đang bận; âm /ə/ trong hội thoại (2.27); bốn cuộc gọi phải từ chối; hiện tại tiếp diễn (2.28), tả hai ảnh Dean, dạo này bạn làm gì, kể về bạn mình.
+- **`U07-target`** (8:50): tìm trong ba ảnh, Dmitri và Liam ở bữa tiệc (2.29, hai lượt, rồi năm câu có đáp án), hiện tại đơn hay tiếp diễn, cụm từ design / work on / have meetings with / go to / read, write; bài mẫu của Tom và Mai, đổi việc với ai.
+- **`U07-explore`** (13:46): Keyword of (số lượng, nơi chốn, thời gian); hai kiểu nơi làm việc (2.30: ai nói câu nào), nơi bạn làm việc; nói khi không chắc (2.31, lời thoại tr. 64, 2.32): I don't know exactly, maybe, about, probably; hỏi – đáp với con số.
+- **Phụ đề audio**: soát 2.23–2.32 (120 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 32 từ của unit ở cảnh `words`
+  của bốn video (14, 5, 3, 10), cũng là thẻ từ của unit trong tab Sách.
+- **Chép lời** các track còn lại của CD2 (2.23–2.57) và CD3 (3.1–3.62) bằng `transcribe` cho các unit sau.
+- **Dựng nhanh hơn**: đổi sang model Kokoro bản đầy đủ, đọc nhanh hơn bản q8 2,3 lần (file 08 mục 6.7).
+- Không làm được hoặc làm khác sách: bài báo về Dagmara ở tr. 125 (Mai kể lại theo Teacher's Book và mục Notice so tr. 65); tranh bài Grammar 3 ở tr. 125, 129 (thay bằng hai ảnh Dean tr. 60); người gọi thứ tư trong 2.26 là "his daughter" theo trang sách, Teacher's Book ghi "his son".
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U07-lesson-1`, `U07-lesson-2`, `U07-target`, `U07-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 7, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json`, `work/transcripts/` 2.23–2.57, 3.1–3.62 | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U07` trong `A2_ANSWERS_AFTER`; thẻ A2 31 video, Unit 7 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 62; model Kokoro bản đầy đủ |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 192 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 61 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 6 · What would you like? — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 60 (đã lên `main`). Checklist P2-98 (và P2-53); chi tiết ở

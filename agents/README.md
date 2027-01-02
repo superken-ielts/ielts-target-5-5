@@ -105,6 +105,10 @@ Máy nào chặn Hugging Face thì lấy cùng các file đó từ npm:
 - **Model:** gói `kokoro-q8-shards@1.0.0`, ghép 6 mảnh thành `model_quantized.onnx`.
 - **Giọng:** thư mục `voices/` của gói `kokoro-js@1.2.1` (54 giọng, có `bf_emma`, `jf_alpha`).
 
+**Dựng nhanh hơn:** file `onnx/model.onnx` cùng kho (bản đầy đủ, 326 MB) đọc nhanh hơn bản q8 khoảng 2,3 lần trên CPU có
+AVX-512, giọng như nhau (đo ở đợt 62: 9,6 giây so với 21,7 giây cho 16 giây tiếng). Có cả hai file trong thư mục thì chỉ rõ bằng
+`--model ~/.cache/lesson_video/kokoro/model.onnx`. Bộ nhớ đệm lời đọc tách theo model, đổi model thì mọi câu đọc lại từ đầu.
+
 **Video tiếng Nhật (lộ trình N5).** Người nói khai `lang: ja` với giọng Kokoro `jf_*` / `jm_*` (Yuki `jf_alpha`), cần
 thêm hai thứ:
 - `misaki[ja]` — bộ tách âm tiếng Nhật Kokoro dùng khi huấn luyện:
