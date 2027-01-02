@@ -278,6 +278,9 @@ Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài
 **Đợt 64 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 9 · Getting around** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
 53:54 — Listening · How do you get there? transport, getting information, sentence stress (16:06); Reading · King of the road (11:28); Speaking · Buy a ticket (8:45); Explore Speaking · get, transport culture, checking and correcting information (17:34). Phụ đề audio 2.47–2.55, 32 từ A2. File 08 mục 6.8.
 
+**Đợt 65 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 10 · Getting together** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
+46:51 — Reading · World cinema (13:24); Listening · What are you doing tonight? texts, a phone call, future arrangements (11:20); Speaking · Arrange a film night (7:08); Explore Writing · about, vowel symbols, invitations, replies and thank-you notes (15:00). Phụ đề audio 3.1–3.10, 14 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và

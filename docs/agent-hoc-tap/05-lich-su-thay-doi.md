@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 65 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 10 · Getting together — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 64 (đã lên `main`). Checklist P2-102 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 10 (sách in tr. 82–88, 123).
+
+### Đã làm
+
+- **`U10-lesson-1`** (13:24): tám đoạn phim (3.1), trọng âm tám loại phim, phim bạn thích; chương trình The Picture House đọc trọn (mỗi phim một cảnh, khung đỏ theo câu), phim của từng ngày, phim nào cho bạn; Jon và Mia rủ nhau đi xem phim (3.2), ba nhóm câu rủ – đồng ý – từ chối, cùng chọn phim, bốn câu hỏi về phim.
+- **`U10-lesson-2`** (11:20): email và sáu tin nhắn của Jon và Kimiko (xếp thứ tự), ai làm gì; cuộc gọi sau phim (3.3, hai lượt, rồi bốn đoạn có đáp án); hiện tại tiếp diễn nói về việc đã hẹn, at / on / in / this / next, ghi chú của Jon và sổ hẹn của Kimiko (tr. 123); danh từ ghép (3.4–3.5); hẹn nhau đi uống cà phê.
+- **`U10-target`** (7:08): xem phim ở nhà; Reeta, Jane và Matthew hẹn một buổi xem phim (3.6), bốn cặp câu hỏi – trả lời về phim; Mai, Tom và Emma chọn ngày, chỗ, phim; người học tự hẹn.
+- **`U10-explore`** (15:00): Keyword about với chủ đề và con số (3.7, tám câu đố 3.8); 12 ký hiệu nguyên âm (3.9), đọc phiên âm (3.10), từ cùng nguyên âm; ba email và năm tin nhắn xếp thứ tự, lời mời – trả lời – cảm ơn, viết ngắn trong tin nhắn, ba thư mẫu của Mai và Tom.
+- **Phụ đề audio**: soát 3.1–3.10 (152 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 14 từ của unit ở cảnh `words`
+  của bốn video (3, 4, 3, 4), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: lời ghi tr. 155 (nghe lại để kiểm tra); đáp án bài từ cùng nguyên âm tr. 127 (suy ra từ phiên âm từ điển); Grammar reference tr. 139; một câu nói nhanh trong đoạn phim hài của 3.1 nghe không rõ (phụ đề ghi dấu …).
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U10-lesson-1`, `U10-lesson-2`, `U10-target`, `U10-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 10, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U10` trong `A2_ANSWERS_AFTER`; thẻ A2 43 video, Unit 10 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 65 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 195 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 64 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 9 · Getting around — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 63 (đã lên `main`). Checklist P2-101 (và P2-53); chi tiết ở
