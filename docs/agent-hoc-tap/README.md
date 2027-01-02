@@ -275,6 +275,9 @@ Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài
 **Đợt 63 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 8 · What's she like?** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
 47:55 — Listening · Family and friends (14:21); Reading · Fashion sense (11:12); Speaking · Describe someone you admire (10:28); Explore Writing · like, reading phonemic script, a web posting giving your opinion (11:55). Phụ đề audio 2.35–2.44, 18 từ A2. File 08 mục 6.8.
 
+**Đợt 64 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 9 · Getting around** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
+53:54 — Listening · How do you get there? transport, getting information, sentence stress (16:06); Reading · King of the road (11:28); Speaking · Buy a ticket (8:45); Explore Speaking · get, transport culture, checking and correcting information (17:34). Phụ đề audio 2.47–2.55, 32 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và
