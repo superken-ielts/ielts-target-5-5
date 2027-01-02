@@ -1,14 +1,15 @@
-# Unit 2 · Away from home — Target activity: Take care of a guest (Coursebook tr. 22), phiên U02-target.
+# Unit 2 · Away from home — Target activity: Take care of a guest (Coursebook tr. 22). Phiên U02-target. Làm lại ở đợt 73.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U02-target.yaml
-# Nguồn: trang 22 (thư của Akira chép nguyên văn); đáp án theo Teacher's Book tr. 33–34 (1: Erkan ở Istanbul, Akira và
-# Koji ở Tokyo; 2: a drink, food, things to do, places to go; 3a: 1e 2b 3a 4d 5c). Audio gốc 1.26 (Koji tới nhà Erkan):
-# phát nguyên bài, rồi phát lại năm cặp hỏi – đáp của bài 3 (cắt theo mốc từng từ). Track 1.27 (nghe lại bài 3) THIẾU
-# trong bộ CD1 nên dùng chính các đoạn đó của 1.26. Hội thoại mẫu: Mai làm chủ nhà ở Huế, Tom là khách.
+# Nguồn: trang 22 (email của Akira, năm câu hỏi và câu trả lời chép nguyên văn); đáp án theo Teacher's Book tr. 33–34 (1: Erkan – Istanbul, Akira và Koji – Tokyo;
+# Erkan và Akira là đồng nghiệp cũ ở Istanbul, Koji và Akira là đồng nghiệp ở Tokyo; 2: a drink, food, things to do, places to go; 3: 1e 2b 3a 4d 5c).
+# Audio gốc: 1.26 (Koji tới nhà Erkan). Track 1.27 (bài 3b) không có trong bộ CD: kiểm tra bằng đúng năm đoạn đó của 1.26. Ai nói câu nào: xác định bằng giọng nói.
+# Hình trong sách: ảnh Istanbul, ảnh Erkan, Akira, Koji, email của Akira (khung đỏ theo câu), khung bài 4a.
+# Bài 4b: hai hội thoại tự soạn (Mai tiếp Emma ở Huế, Tom tiếp Mai ở Đà Lạt), theo hồ sơ ở file 06 mục 9.4; có special, map, How long theo bảng từ A2.
 id: U02-target
 activity: U02-target
 title: "Unit 2 · Away from home"
-subtitle: "Speaking · Take care of a guest"
-title_vi: "Tiếp đón một người khách — mời đồ ăn uống, hỏi sở thích, hỏi khách muốn làm gì (trang 22, audio 1.26)"
+subtitle: "Speaking · Take care of a guest: offers, interests, What would you like to do?"
+title_vi: "Email của Akira, Koji tới nhà Erkan ở Istanbul, hỏi khách muốn ăn uống gì, thích gì, muốn làm gì, hai hội thoại đóng vai (trang 22, audio 1.26)"
 tag: "EU A2 · UNIT 2"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -19,62 +20,116 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Welcome to Unit 2: Away from home. This is the Target activity: take care of a guest."
-        say: "Welcome to Unit two: Away from home. This is the Target activity: take care of a guest."
-        vi: "Chào mừng đến với Unit 2: Away from home (Xa nhà). Target activity: tiếp đón một người khách."
-      - emma: "A friend visits your town. You offer food and drink, you ask what they are interested in, and what they would like to do."
-        vi: "Một người bạn đến thăm thành phố của bạn: bạn mời đồ ăn uống, hỏi họ thích gì và muốn làm gì."
-      - mai: "That's easy for me. I love guests!"
-        vi: "Dễ thôi. Mình rất thích có khách!"
+      - {emma: "Welcome to the Target activity of Unit 2. Today, you have a guest in your home!", say: "Welcome to the Target activity of Unit two. Today, you have a guest in your home!", vi: "guest = khách. Hôm nay nhà bạn có khách!"}
+      - {mai: "In Vietnam, we love guests. We give them tea and fruit.", vi: "fruit = trái cây"}
 
-  - kind: letter
-    chapter: "Đọc thư của Akira"
-    heading: "Task reading · Akira's email to Erkan"
-    heading_vi: "Đọc thư: Erkan, Akira và Koji sống ở đâu? Họ quen nhau thế nào?"
-    roles: {emma: teacher, tom: Akira}
-    items:
-      - {text: "Hi Erkan"}
-      - {text: "Hope you're OK. I'm fine but I miss Istanbul and everyone in the office.", note: "Akira was in Istanbul"}
-      - {text: "Tokyo is hot and the new job is hard work, but it's interesting.", note: "Akira lives in Tokyo now"}
-      - {text: "One of my colleagues, Koji, is going to Istanbul next month. He doesn't know anyone.", note: "Koji: Akira's colleague"}
-      - {text: "Could you meet him and show him the city one day? He's very nice!", note: "a request"}
-      - {text: "Akira"}
+  - kind: figure
+    chapter: "Đọc 1: Istanbul"
+    heading: "Task reading · A city with a lot of visitors"
+    heading_vi: "Ảnh tr. 22 — Istanbul, Thổ Nhĩ Kỳ (Turkey)"
+    image: {pdf: course-book, page: 23, clip: [0, 102, 530, 256]}
     lines:
-      - emma: "First, read Akira's email. Where do Erkan, Akira and Koji live? How do they know each other?"
-        say: "First, read Akira's email. Where do Erkan, Akira and Koji liv? How do they know each other?"
-        vi: "Đọc thư của Akira: Erkan, Akira, Koji sống ở đâu? Họ quen nhau thế nào?"
-      - {read: tom, focus: 0}
-      - {read: tom, focus: 1}
-      - {read: tom, focus: 2}
-      - {read: tom, focus: 3}
-      - {read: tom, focus: 4}
-      - {read: tom, focus: 5, say: "Akira."}
-      - {emma: "So Erkan lives in Istanbul. Akira and Koji live in Tokyo.", say: "So Erkan livz in Istanbul. Akira and Koji live in Tokyo.", focus: 2, vi: "Erkan sống ở Istanbul; Akira và Koji sống ở Tokyo."}
-      - {emma: "Akira and Erkan were colleagues in Istanbul. Now Akira and Koji are colleagues in Tokyo.", focus: 3, vi: "Akira và Erkan từng là đồng nghiệp ở Istanbul; nay Akira và Koji là đồng nghiệp ở Tokyo."}
-      - {emma: "And look: Could you meet him? That's a request.", focus: 4, vi: "Could you meet him? — đó là một lời nhờ (request)."}
+      - {emma: "Look at this city. It's Istanbul, in Turkey. Melek and her brother Erkan live here.", say: "Look at this city. It's Istanbul, in Turkey. Melek and her brother Erkan liv here.", vi: "Đây là Istanbul, Thổ Nhĩ Kỳ, nơi Melek và Erkan sống."}
+      - {tom: "It's beautiful! It's very old, and it has lots of things to see.", vi: "lots of = nhiều"}
+
+  - kind: figure
+    heading: "Task reading 1 · Three people: Erkan, Akira and Koji"
+    heading_vi: "Ảnh tr. 22 — khung đỏ: người đang được nói tới"
+    image: {pdf: course-book, page: 23, clip: [18, 288, 533, 521]}
+    items:
+      - {box: [22.5, 293, 122.5, 360]}
+      - {box: [22.5, 372, 122.5, 439.5]}
+      - {box: [22.5, 451, 122.5, 518.5]}
+    lines:
+      - {emma: "This is Erkan, in Istanbul.", focus: 0, vi: "Đây là Erkan, ở Istanbul."}
+      - {tom: "This is Akira. He writes the email.", focus: 1, vi: "Akira viết email."}
+      - {mai: "And this is Koji. He's the guest.", focus: 2, vi: "guest = khách"}
+
+  - kind: figure
+    chapter: "Đọc 1: email của Akira"
+    heading: "Task reading 1 · Read the email and answer the questions"
+    heading_vi: "Email tr. 22 — miss = nhớ; hard work = việc vất vả; anyone = ai đó, bất cứ ai"
+    image: {pdf: course-book, page: 23, clip: [188, 349, 535, 449]}
+    items:
+      - {box: [195, 376, 232.5, 386]}
+      - {box: [195, 387.5, 263.4, 399]}
+      - {box: [263.6, 387.5, 486.5, 399]}
+      - {box: [195, 399.6, 447.4, 411.2]}
+      - {box: [[447.6, 399.6, 493.5, 411.2], [195, 411.8, 395.5, 423.4]]}
+      - {box: [395.7, 411.8, 500.5, 423.4]}
+      - {box: [195, 424, 409.4, 435.2]}
+      - {box: [409.6, 424, 471.5, 435.2]}
+      - {box: [195, 436, 219.5, 446]}
+    lines:
+      - {emma: "Exercise 1. Read the email. Question 1: where do Erkan, Akira and Koji live? Question 2: how do they know each other?", say: "Exercise one. Read the email. Question one: where do Erkan, Akira and Koji liv? Question two: how do they know each other?", vi: "Câu 1: Erkan, Akira, Koji sống ở đâu? Câu 2: Họ quen nhau thế nào?"}
+      - {tom: "Hi Erkan,", focus: 0}
+      - {tom: "Hope you're OK.", focus: 1, vi: "Hy vọng bạn khỏe."}
+      - {tom: "I'm fine but I miss Istanbul and everyone in the office.", focus: 2, vi: "everyone = mọi người"}
+      - {tom: "Tokyo is hot and the new job is hard work, but it's interesting.", focus: 3, vi: "hard work = vất vả"}
+      - {tom: "One of my colleagues, Koji, is going to Istanbul next month.", focus: 4, vi: "next month = tháng sau"}
+      - {tom: "He doesn't know anyone.", focus: 5, vi: "Anh ấy không quen ai."}
+      - {tom: "Could you meet him and show him the city one day?", focus: 6, vi: "show him the city = đưa anh ấy đi xem thành phố"}
+      - {tom: "He's very nice!", focus: 7}
+      - {tom: "Akira", focus: 8}
 
   - kind: blanks
-    chapter: "Nghe 1.26: Koji tới Istanbul"
-    heading: "Task listening 2 · Which things does Erkan ask Koji about?"
-    heading_vi: "Audio 1.26 — Koji tới nhà Erkan; Erkan hỏi Koji về những điều nào?"
+    heading: "Task reading 1 · Answer the questions"
+    heading_vi: "Tạm dừng video và điền; đáp án hiện cùng lúc"
     items:
-      - {n: 1, q: "his family: ___", answer: "no"}
-      - {n: 2, q: "a drink: ___", answer: "yes"}
-      - {n: 3, q: "food: ___", answer: "yes"}
-      - {n: 4, q: "things to do: ___", answer: "yes"}
-      - {n: 5, q: "sports: ___", answer: "no"}
-      - {n: 6, q: "places to go: ___", answer: "yes"}
+      - {n: 1, q: "Erkan lives in ___.", answer: "Istanbul"}
+      - {n: 2, q: "Akira and Koji live in ___.", answer: "Tokyo"}
+      - {n: 3, q: "Erkan and Akira were ___ in Istanbul.", answer: "colleagues"}
+      - {n: 4, q: "Koji and Akira are colleagues in ___.", answer: "Tokyo"}
     lines:
-      - emma: "Now Koji arrives at Erkan's home in Istanbul. Listen. Which things does Erkan ask him about?"
-        vi: "Koji tới nhà Erkan ở Istanbul. Nghe: Erkan hỏi Koji về những điều gì?"
-      - {track: "1.26", start: 11.6, end: 80.6, note: "1.26 · Koji and Erkan"}
-      - {tom: "He asks about a drink, food, things to do and places to go.", reveal: [2, 3, 4, 6], vi: "Anh ấy hỏi về đồ uống, đồ ăn, việc muốn làm và nơi muốn đến."}
-      - {emma: "Right. He doesn't ask about Koji's family, or sports.", reveal: [1, 5], vi: "Đúng. Anh ấy không hỏi về gia đình hay thể thao."}
+      - {emma: "Now answer the questions. Pause the video and complete the sentences.", vi: "Giờ trả lời câu hỏi. Tạm dừng video và điền.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "Erkan lives in Istanbul.", say: "Erkan livz in Istanbul.", focus: 0}
+      - {tom: "Akira and Koji live in Tokyo.", say: "Akira and Koji liv in Tokyo.", focus: 1}
+      - {mai: "Akira misses everyone in the office in Istanbul. So he and Erkan were colleagues.", focus: 2, vi: "were: trước đây là đồng nghiệp"}
+      - {tom: "And now Akira and Koji work together in Tokyo.", focus: 3}
+
+  - kind: blanks
+    chapter: "Nghe 2: Koji tới nhà Erkan — 1.26"
+    heading: "Task listening 2 · Koji arrives at Erkan's home. Listen and tick the things Erkan asks him about"
+    heading_vi: "arrive = đến nơi. Viết yes hoặc no; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "his family ___", answer: "no"}
+      - {n: 2, q: "a drink ___", answer: "yes"}
+      - {n: 3, q: "food ___", answer: "yes"}
+      - {n: 4, q: "things to do ___", answer: "yes"}
+      - {n: 5, q: "sports ___", answer: "no"}
+      - {n: 6, q: "places to go ___", answer: "yes"}
+    lines:
+      - {emma: "Exercise 2. Koji arrives at Erkan's home. Which things does Erkan ask him about? Listen and write yes or no.", say: "Exercise two. Koji arrives at Erkan's home. Which things does Erkan ask him about? Listen and write yes or no.", vi: "Koji tới nhà Erkan. Erkan hỏi về những gì? Nghe và viết yes hoặc no."}
+      - {track: "1.26", start: 11.65, end: 80.6, note: "1.26 · Erkan và Koji", sub: [
+          [11.65, "Erkan: Hello, you must be Koji. Nice to meet you."],
+          [14.7, "Koji: Hi, Erkan. Nice to meet you, too."],
+          [17.05, "Erkan: Yeah, come in."],
+          [19.75, "Koji: Thanks for meeting me."],
+          [21.25, "Erkan: It's a pleasure. Would you like something to drink? A cup of coffee?"],
+          [26.35, "Koji: Er, just a glass of water, please."],
+          [30.25, "Erkan: Are you hungry? Do you want something to eat?"],
+          [33.05, "Koji: No, I'm fine, thank you. Mmm. The hotel food is very good."],
+          [37.85, "Erkan: Great. So, tell me, what would you like to do?"],
+          [42.35, "Erkan: Are you interested in seeing some sights?"],
+          [44.85, "Koji: Yes, I am. I'm really interested in architecture."],
+          [48.75, "Koji: I'd love to see the Blue Mosque, actually."],
+          [51.85, "Erkan: Yeah, no problem. And would you like to take a boat trip on the Bosphorus?"],
+          [57.05, "Koji: Oh yeah, please. I like boat trips."],
+          [60.25, "Erkan: OK. You can see most of the important buildings in Istanbul from the boat."],
+          [65.75, "Koji: That sounds great."],
+          [67.15, "Erkan: What else would you like to do?"],
+          [68.8, "Koji: Well, I'd like to eat some real Turkish food later."],
+          [72.65, "Erkan: No problem. We can go to a restaurant this evening. You can try some Turkish meze."],
+          [78.75, "Koji: Great. Thank you."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Erkan asks about a drink, food, things to do and places to go.", vi: "things to do = việc để làm"}
+      - {mai: "He doesn't ask about Koji's family or sports."}
 
   - kind: pairs
-    chapter: "Cụm từ: tiếp khách"
-    heading: "Task vocabulary 3 · Taking care of a guest"
-    heading_vi: "Nối câu hỏi với câu trả lời — nghe lại từng cặp trong 1.26"
+    chapter: "Từ vựng 3: hỏi khách — 1.26"
+    heading: "Task vocabulary 3a · Match the questions and answers"
+    heading_vi: "Tạm dừng video và nối, rồi nghe lại năm đoạn; đáp án hiện sau khi nghe xong"
     items:
       - {n: 1, q: "Would you like something to drink?", answer: e}
       - {n: 2, q: "Do you want something to eat?", answer: b}
@@ -88,125 +143,143 @@ scenes:
       - {k: d, text: "Oh yeah, please. I like boat trips."}
       - {k: e, text: "Er, just a glass of water, please."}
     lines:
-      - emma: "Exercise 3. Match the questions and answers. Then listen to each part of the conversation again."
-        say: "Exercise three. Match the questions and answers. Then listen to each part of the conversation again."
-        vi: "Bài 3: nối câu hỏi với câu trả lời, rồi nghe lại từng đoạn hội thoại."
-      - {track: "1.26", start: 22.7, end: 29.0, note: "1.26 · question 1", focus: 0, reveal: 1}
-      - {track: "1.26", start: 30.2, end: 37.6, note: "1.26 · question 2", focus: 1, reveal: 2}
-      - {track: "1.26", start: 42.3, end: 51.6, note: "1.26 · question 3", focus: 2, reveal: 3}
-      - {emma: "Architecture means beautiful old buildings, like the Blue Mosque.", vi: "architecture = kiến trúc, những công trình đẹp như Nhà thờ Xanh (Blue Mosque)."}
-      - {track: "1.26", start: 53.6, end: 60.1, note: "1.26 · question 4", focus: 3, reveal: 4}
-      - {track: "1.26", start: 67.1, end: 72.6, note: "1.26 · question 5", focus: 4, reveal: 5}
+      - {emma: "Exercise 3a. Match Erkan's questions with Koji's answers. Pause the video and try.", say: "Exercise three eigh. Match Erkan's questions with Koji's answers. Pause the video and try.", vi: "Nối câu hỏi của Erkan với câu trả lời của Koji. sights = cảnh đẹp; architecture = kiến trúc; real = thật sự. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 3b. Listen to the five questions again, and check.", say: "Exercise three bee. Listen to the five questions again, and check.", vi: "Bài 3b: nghe lại năm câu hỏi để kiểm tra."}
+      - {track: "1.26", start: 21.25, end: 29.8, note: "1.26 · 1", pause: 0.5, sub: [
+          [21.25, "Erkan: It's a pleasure. Would you like something to drink? A cup of coffee?"],
+          [26.35, "Koji: Er, just a glass of water, please."]]}
+      - {track: "1.26", start: 30.25, end: 37.7, note: "1.26 · 2", pause: 0.5, sub: [
+          [30.25, "Erkan: Are you hungry? Do you want something to eat?"],
+          [33.05, "Koji: No, I'm fine, thank you. Mmm. The hotel food is very good."]]}
+      - {track: "1.26", start: 42.35, end: 51.75, note: "1.26 · 3", pause: 0.5, sub: [
+          [42.35, "Erkan: Are you interested in seeing some sights?"],
+          [44.85, "Koji: Yes, I am. I'm really interested in architecture."],
+          [48.75, "Koji: I'd love to see the Blue Mosque, actually."]]}
+      - {track: "1.26", start: 51.85, end: 60.1, note: "1.26 · 4", pause: 0.5, sub: [
+          [51.85, "Erkan: Yeah, no problem. And would you like to take a boat trip on the Bosphorus?"],
+          [57.05, "Koji: Oh yeah, please. I like boat trips."]]}
+      - {track: "1.26", start: 67.15, end: 72.5, note: "1.26 · 5", sub: [
+          [67.15, "Erkan: What else would you like to do?"],
+          [68.8, "Koji: Well, I'd like to eat some real Turkish food later."]]}
+      - {emma: "Here are all the answers. Listen to Tom and Mai, and repeat the questions.", say: "Here are all the answers. Listen to Tom and My, and repeat the questions.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án. Nghe Tom và Mai, nhắc lại câu hỏi."}
+      - {tom: "Would you like something to drink?", focus: 0, pause: 1.2}
+      - {mai: "Er, just a glass of water, please.", focus: 0, vi: "just = chỉ … thôi"}
+      - {tom: "Do you want something to eat?", focus: 1, pause: 1.2}
+      - {mai: "No, I'm fine, thank you. The hotel food is very good.", focus: 1}
+      - {tom: "Are you interested in seeing some sights?", focus: 2, vi: "see the sights = ngắm cảnh, tham quan", pause: 1.2}
+      - {mai: "Yes, I am. I'm really interested in architecture.", focus: 2, vi: "architecture = kiến trúc"}
+      - {tom: "And would you like to take a boat trip on the Bosphorus?", focus: 3, vi: "boat trip = chuyến đi thuyền", pause: 1.2}
+      - {mai: "Oh yeah, please. I like boat trips.", focus: 3}
+      - {tom: "What else would you like to do?", focus: 4, vi: "what else = còn gì nữa", pause: 1.2}
+      - {mai: "Well, I'd like to eat some real Turkish food later.", focus: 4}
 
   - kind: compare
-    chapter: "Mẫu câu"
-    heading: "The host and the guest"
-    heading_vi: "Chủ nhà hỏi gì, khách trả lời thế nào"
+    heading: "Task vocabulary 3 · From sentences about you to questions for a guest"
+    heading_vi: "Ở bài trước bạn nói về mình; giờ đổi thành câu hỏi cho khách"
     items:
-      - {title: "Host: offer", title_vi: "Mời đồ ăn uống", lines: ["Would you like something to drink?", "Do you want something to eat?", "Would you like a cup of tea?"]}
-      - {title: "Host: ask", title_vi: "Hỏi sở thích, mong muốn", lines: ["Are you interested in …?", "Would you like to …?", "What else would you like to do?"]}
-      - {title: "Guest: answer", title_vi: "Trả lời", lines: ["Yes, please. · No, thanks. I'm fine.", "I'm (really) interested in …", "I'd like to … · I'd love to …"]}
+      - {title: "About me", title_vi: "nói về mình", lines: ["I want …", "I'd like to …", "I'm interested in …"]}
+      - {title: "Questions", title_vi: "hỏi khách", lines: ["Do you want …?", "Would you like to …?", "Are you interested in …?", "What else would you like to do?"]}
     lines:
-      - emma: "Let's look at the language. The host offers food and drink: Would you like something to drink? Do you want something to eat?"
-        focus: 0
-        vi: "Chủ nhà mời: Would you like something to drink? / Do you want something to eat?"
-      - emma: "Then the host asks: Are you interested in seeing some sights? Would you like to take a boat trip? What else would you like to do?"
-        focus: 1
-        vi: "Rồi hỏi sở thích: Are you interested in…? / Would you like to…? / What else would you like to do?"
-      - emma: "And the guest answers: Yes, please. No, thanks, I'm fine. I'm interested in architecture. I'd like to eat some real food."
-        focus: 2
-        vi: "Khách đáp: Yes, please / No, thanks, I'm fine / I'm interested in… / I'd like to…"
-      - tom: "I'd like is I would like, right?"
-        vi: "I'd like = I would like, đúng không?"
-      - emma: "Yes. It's a polite way to say I want."
-        vi: "Đúng, đó là cách nói lịch sự của I want (tôi muốn)."
-
-  - kind: letter
-    chapter: "Hội thoại mẫu ở Huế"
-    heading: "Mai takes care of Tom in Hue"
-    heading_vi: "Mai là chủ nhà, Tom là khách — nghe rồi đóng vai cùng họ"
-    roles: {emma: teacher, mai: host, tom: guest}
-    items:
-      - {text: "MAI: Hi Tom, welcome to Hue! Come in. Would you like something to drink?", say: "Hi Tom, welcome to Whey! Come in. Would you like something to drink?", note: "offer a drink"}
-      - {text: "TOM: Yes, please. Can I have a glass of water?", say: "Yes, please. Can I have a glass of water?"}
-      - {text: "MAI: Of course. Are you hungry? Do you want something to eat?", say: "Of course. Are you hungry? Do you want something to eat?", note: "offer food"}
-      - {text: "TOM: No, I'm fine, thanks.", say: "No, I'm fine, thanks."}
-      - {text: "MAI: So, what would you like to do in Hue? Are you interested in history?", say: "So, what would you like to do in Whey? Are you interested in history?", note: "ask about interests"}
-      - {text: "TOM: Yes, I am. I'd love to see the old Citadel.", say: "Yes, I am. I'd love to see the old Citadel."}
-      - {text: "MAI: No problem. And would you like to take a boat trip on the Perfume River?", say: "No problem. And would you like to take a boat trip on the Perfume River?", note: "ask what he'd like to do"}
-      - {text: "TOM: Oh yes, please. I like boat trips.", say: "Oh yes, please. I like boat trips."}
-      - {text: "MAI: What else would you like to do?", say: "What else would you like to do?"}
-      - {text: "TOM: I'd like to eat some real Hue food. Bun bo Hue!", say: "I'd like to eat some real Whey food. Boon baw Whey!"}
-      - {text: "MAI: Great. We can go to a restaurant this evening.", say: "Great. We can go to a restaurant this evening."}
-    lines:
-      - emma: "Now a model conversation. Mai lives in Hue, and Tom is her guest. Listen."
-        say: "Now a model conversation. Mai livz in Whey, and Tom is her guest. Listen."
-        vi: "Hội thoại mẫu: Mai sống ở Huế, Tom là khách của cô ấy. Nghe nhé."
-      - {read: mai, focus: 0}
-      - {read: tom, focus: 1}
-      - {read: mai, focus: 2}
-      - {read: tom, focus: 3}
-      - {read: mai, focus: 4}
-      - {read: tom, focus: 5}
-      - {read: mai, focus: 6}
-      - {read: tom, focus: 7}
-      - {read: mai, focus: 8}
-      - {read: tom, focus: 9}
-      - {read: mai, focus: 10}
-      - emma: "Great! Notice that Mai asks about drink, food, interests and things to do. That's the task."
-        vi: "Mai hỏi đủ: đồ uống, đồ ăn, sở thích, việc muốn làm — đúng yêu cầu của bài."
-
-  - kind: qa
-    chapter: "Đến lượt bạn: làm khách"
-    heading: "Task 4 · You are the guest"
-    heading_vi: "Mai hỏi — bạn tạm dừng video và trả lời như một người khách; rồi nghe Tom"
-    items:
-      - {q: "Would you like something to drink?", a: "Yes, please. A cup of tea, please.", ask: mai, by: tom}
-      - {q: "Are you hungry? Do you want something to eat?", a: "No, I'm fine, thank you.", ask: mai, by: tom}
-      - {q: "What are you interested in?", a: "I'm interested in food and old buildings.", ask: mai, by: tom}
-      - {q: "What would you like to do here?", a: "I'd like to see the market, and I'd love to try some street food.", ask: mai, by: tom}
-    lines:
-      - emma: "Your turn. First, you are the guest. Mai asks, you answer. Pause the video if you need time."
-        vi: "Đến lượt bạn: bạn là khách. Mai hỏi, bạn trả lời; cần thì tạm dừng video."
-      - {mai: "Would you like something to drink?", focus: 0, pause: 1.5}
-      - {tom: "Yes, please. A cup of tea, please.", reveal: 0}
-      - {mai: "Are you hungry? Do you want something to eat?", focus: 1, pause: 1.5}
-      - {tom: "No, I'm fine, thank you.", reveal: 1}
-      - {mai: "What are you interested in?", focus: 2, pause: 1.5}
-      - {tom: "I'm interested in food and old buildings.", reveal: 2}
-      - {mai: "What would you like to do here?", focus: 3, pause: 1.5}
-      - {tom: "I'd like to see the market, and I'd love to try some street food.", reveal: 3}
-      - emma: "Now change roles. You are the host. Ask your guest four questions: a drink, food, interests, and things to do."
-        vi: "Đổi vai: bạn là chủ nhà, hỏi khách bốn điều — đồ uống, đồ ăn, sở thích, việc muốn làm."
-
-  - kind: errors
-    chapter: "Lỗi hay gặp"
-    heading: "Common mistakes"
-    heading_vi: "Lỗi người Việt hay mắc khi mời và hỏi"
-    items:
-      - {wrong: "Do you like something to drink?", right: "Would you like something to drink?", note: "mời: would you like; do you like = bạn có thích … (nói chung)"}
-      - {wrong: "I'm interesting in history.", right: "I'm interested in history.", note: "người → interested in; vật → interesting"}
-      - {wrong: "I'd like see the Citadel.", right: "I'd like to see the Citadel.", note: "would like + to + động từ"}
-      - {wrong: "Yes, I like.", right: "Yes, please.", note: "nhận lời mời: Yes, please / No, thanks"}
-    lines:
-      - emma: "Here are some common mistakes."
-        vi: "Vài lỗi hay gặp."
-      - {emma: "To offer, say: Would you like something to drink? Do you like means you like it in general.", focus: 0}
-      - {emma: "Say I'm interested in history. History is interesting, but I am interested.", focus: 1}
-      - {emma: "I'd like to see. Don't forget to.", focus: 2}
-      - {emma: "And to say yes to an offer: Yes, please.", focus: 3}
+      - {emma: "You know these sentences: I want, I'd like to, I'm interested in.", focus: 0, vi: "Bạn đã biết ba mẫu câu này."}
+      - {tom: "Do you want something to eat?", focus: 1, pause: 1.1}
+      - {mai: "Would you like to see some sights?", focus: 1, pause: 1.1}
+      - {tom: "Are you interested in music?", focus: 1, pause: 1.1}
+      - {mai: "What else would you like to do?", focus: 1, pause: 1.1}
 
   - kind: bullets
-    chapter: "Ghi nhớ"
-    heading: "Remember"
-    heading_vi: "Ghi nhớ"
+    chapter: "Bài 4a: chuẩn bị"
+    heading: "Task 4a · You have a guest in your home. Think about how to:"
+    heading_vi: "Tạm dừng video và viết câu hỏi của bạn cho từng ý"
     items:
-      - {en: "Would you like something to drink? · Do you want something to eat?", vi: "Mời đồ uống, đồ ăn"}
-      - {en: "Are you interested in …? · Would you like to …?", vi: "Hỏi sở thích, mong muốn"}
-      - {en: "Yes, please. · No, thanks. I'm fine.", vi: "Nhận / từ chối lời mời"}
-      - {en: "I'm interested in … · I'd like to … · I'd love to …", vi: "Nói điều mình thích, muốn làm"}
+      - {en: "offer your guest something to eat and drink", vi: "Would you like …? Do you want …?"}
+      - {en: "find out what your guest is interested in", vi: "Are you interested in …?"}
+      - {en: "find out what your guest would like to do and see", vi: "Would you like to …? What else would you like to do?"}
     lines:
-      - {emma: "Let's remember. To offer: Would you like something to drink?", focus: 0}
-      - {emma: "To ask about interests: Are you interested in …? Would you like to …?", focus: 1}
-      - {emma: "To answer: Yes, please, or No, thanks, I'm fine.", focus: 2}
-      - {emma: "And: I'm interested in, I'd like to, I'd love to. In the next video, we explore the word in, and we write an email.", focus: 3, vi: "Video sau: từ in và viết email nhờ việc."}
+      - {emma: "Exercise 4a. You have a guest in your home. What do you say? Think about your town: food, sights, things to do.", say: "Exercise four eigh. You have a guest in your home. What do you say? Think about your town: food, sights, things to do.", vi: "Nhà bạn có khách. Bạn nói gì? Nghĩ về nơi bạn sống: món ăn, cảnh đẹp, việc để làm."}
+      - {tom: "Offer: give something to eat or drink.", focus: 0, vi: "offer = mời"}
+      - {mai: "Find out: ask questions.", focus: 1, vi: "find out = hỏi cho biết"}
+      - {emma: "Pause the video and write your questions.", vi: "Tạm dừng video và viết câu hỏi.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Bài 4b: hội thoại 1"
+    heading: "Task 4b · Conversation 1: Emma is Mai's guest in Hue"
+    heading_vi: "Mai là chủ nhà, Emma là khách. Tạm dừng sau mỗi câu và trả lời như khách trước"
+    items:
+      - {q: "Hello, Emma! Come in. Would you like something to drink?", a: "Yes, please. Just a glass of water.", ask: mai, by: emma}
+      - {q: "Do you want something to eat?", a: "No, thanks. I'm fine.", ask: mai, by: emma}
+      - {q: "Are you interested in seeing some sights?", a: "Yes, I am. I'm really interested in old buildings.", ask: mai, by: emma}
+      - {q: "Would you like to take a boat trip on the river?", a: "Oh yes, please! That sounds great.", ask: mai, by: emma}
+      - {q: "How long can you stay?", a: "Three days.", ask: mai, by: emma}
+      - {q: "And what else would you like to do?", a: "I'd like to eat something special. Real Hue food!", ask: mai, by: emma}
+    lines:
+      - {mai: "Hello, Emma! Come in. Would you like something to drink?", focus: 0, vi: "Chào Emma! Mời vào. Cô muốn uống gì không?", pause: 1.5}
+      - {emma: "Yes, please. Just a glass of water.", reveal: 0, vi: "Vâng. Cho mình cốc nước thôi."}
+      - {mai: "Do you want something to eat?", focus: 1, vi: "Cô có muốn ăn gì không?", pause: 1.5}
+      - {emma: "No, thanks. I'm fine.", reveal: 1, vi: "Không, cảm ơn. Mình ổn."}
+      - {mai: "Are you interested in seeing some sights?", focus: 2, vi: "Cô có thích đi tham quan không?", pause: 1.5}
+      - {emma: "Yes, I am. I'm really interested in old buildings.", reveal: 2, vi: "Có. Mình rất thích các tòa nhà cổ."}
+      - {mai: "Would you like to take a boat trip on the river?", focus: 3, vi: "Cô có muốn đi thuyền trên sông không?", pause: 1.5}
+      - {emma: "Oh yes, please! That sounds great.", reveal: 3, vi: "Ồ có chứ! Nghe tuyệt quá."}
+      - {mai: "How long can you stay?", focus: 4, vi: "Cô ở được bao lâu?", pause: 1.5}
+      - {emma: "Three days.", reveal: 4, vi: "Ba ngày."}
+      - {mai: "And what else would you like to do?", focus: 5, vi: "Cô còn muốn làm gì nữa?", pause: 1.5}
+      - {emma: "I'd like to eat something special. Real Hue food!", say: "I'd like to eat something special. Real Whey food!", reveal: 5, vi: "special = đặc biệt. Mình muốn ăn món gì đặc biệt. Món Huế chính gốc!"}
+
+  - kind: qa
+    chapter: "Bài 4b: hội thoại 2"
+    heading: "Task 4b · Conversation 2: Mai is Tom's guest in Da Lat"
+    heading_vi: "Đổi vai: Tom là chủ nhà, Mai là khách. Tạm dừng sau mỗi câu và trả lời như khách trước"
+    items:
+      - {q: "Hi, Mai! It's cold here in Da Lat. Would you like some tea?", a: "Yes, please. Tea is great.", ask: tom, by: mai}
+      - {q: "Are you hungry? Do you want something to eat?", a: "Yes, please. Could I have a sandwich?", ask: tom, by: mai}
+      - {q: "No problem. What are you interested in?", a: "I'm interested in flowers and food.", ask: tom, by: mai}
+      - {q: "Would you like to see the flower gardens? Here's a map.", a: "Oh yes, please. Thanks!", ask: tom, by: mai}
+      - {q: "What else would you like to do?", a: "I'd like to drink some real Da Lat coffee!", ask: tom, by: mai}
+    lines:
+      - {tom: "Hi, Mai! It's cold here in Da Lat. Would you like some tea?", say: "Hi, My! It's cold here in Dah Lot. Would you like some tea?", focus: 0, vi: "Ở Đà Lạt trời lạnh. Bạn uống trà nhé?", pause: 1.5}
+      - {mai: "Yes, please. Tea is great.", reveal: 0}
+      - {tom: "Are you hungry? Do you want something to eat?", focus: 1, vi: "Bạn có đói không? Muốn ăn gì không?", pause: 1.5}
+      - {mai: "Yes, please. Could I have a sandwich?", reveal: 1}
+      - {tom: "No problem. What are you interested in?", focus: 2, vi: "Được chứ. Bạn thích gì?", pause: 1.5}
+      - {mai: "I'm interested in flowers and food.", reveal: 2}
+      - {tom: "Would you like to see the flower gardens? Here's a map.", focus: 3, vi: "Bạn muốn xem vườn hoa không? Bản đồ đây. map = bản đồ", pause: 1.5}
+      - {mai: "Oh yes, please. Thanks!", reveal: 3}
+      - {tom: "What else would you like to do?", focus: 4, vi: "Bạn còn muốn làm gì nữa?", pause: 1.5}
+      - {mai: "I'd like to drink some real Da Lat coffee!", say: "I'd like to drink some real Dah Lot coffee!", reveal: 4}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Your guest is here!"
+    heading_vi: "Bạn là chủ nhà, khách nói gì thì bạn đáp lại. Tạm dừng video sau mỗi câu và nói thành tiếng"
+    items:
+      - {q: "Hello! Thanks for meeting me.", hint: "It's a pleasure. Come in. Would you like …?"}
+      - {q: "Just a glass of water, please. I'm hungry, too.", hint: "No problem. Do you want …?"}
+      - {q: "I'm interested in music.", hint: "Would you like to go to …?"}
+      - {q: "I can stay for three days. What can we do?", hint: "Would you like to see …? We can …"}
+      - {q: "That sounds great!", hint: "And what else would you like to do?"}
+    lines:
+      - {emma: "Now you. I'm your guest. Listen to me, and take care of me!", vi: "Đến lượt bạn. Mình là khách của bạn. Nghe và tiếp mình nhé!"}
+      - {emma: "Hello! Thanks for meeting me.", focus: 0, vi: "Chào bạn! Cảm ơn đã đón mình.", pause: 1}
+      - {emma: "Just a glass of water, please. I'm hungry, too.", focus: 1, vi: "Cho mình cốc nước thôi. Mình cũng đói nữa.", pause: 1}
+      - {emma: "I'm interested in music.", focus: 2, vi: "Mình thích âm nhạc.", pause: 1}
+      - {emma: "I can stay for three days. What can we do?", focus: 3, vi: "Mình ở được ba ngày. Ta có thể làm gì?", pause: 1}
+      - {emma: "That sounds great!", focus: 4, vi: "Nghe tuyệt quá!", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "guest", pos: "n", vi: "khách — We have a guest."}
+      - {w: "How long", pos: "phr", vi: "bao lâu — How long can you stay?"}
+      - {w: "map", pos: "n", vi: "bản đồ"}
+      - {w: "special", pos: "adj", vi: "đặc biệt — something special"}
+      - {w: "What else …?", pos: "phr", vi: "còn gì nữa …? — What else would you like to do?"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "guest", focus: 0}
+      - {emma: "How long", say: "how long", focus: 1}
+      - {emma: "map", focus: 2}
+      - {emma: "special", focus: 3}
+      - {emma: "What else …?", say: "what else", focus: 4}
+      - {emma: "Well done! In the next video: the word in, your English book, and emails to a host.", vi: "Giỏi lắm! Video sau: từ in, cuốn sách của bạn, và email gửi chủ nhà."}

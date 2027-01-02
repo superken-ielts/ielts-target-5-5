@@ -1,17 +1,17 @@
-# Unit 2 · Away from home — Bài 2.2 (Coursebook tr. 20–21): Sofasurfing, I'm interested in … Phiên U02-lesson-2.
+# Unit 2 · Away from home — Bài 2.2 (Coursebook tr. 20–21): Sofasurfing, I'm interested in … Phiên U02-lesson-2. Làm lại ở đợt 73.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U02-lesson-2.yaml
-# Nguồn: trang 20–21 (lời giới thiệu trang web và hai hồ sơ chép nguyên văn); đáp án theo Teacher's Book tr. 32–33
-# (2: for people who want to travel, don't have a lot of money, want to make new friends; 3: cả hai là nữ, nói tiếng Anh,
-# thích âm nhạc, Fiona người Ireland — Melek muốn tới Ireland, Melek muốn đi Cuba — Fiona muốn học salsa; Grammar 4a:
-# 3 live, 4 lives, 5 have, 6 has, 7 stay, 8 stays; 5: 2 visit, 3 has, 4 enjoy, 5 stay, 6 like, 7 lives, 8 works, 9 says;
-# Vocabulary 1: interested in music M F, cinema M, dance F, football M; would like to go to Cuba M, China F, Sweden F,
-# Ireland M, the USA F; wants to learn salsa F, get a good job F, learn languages M).
-# Audio gốc: 1.25 (tám câu của bài 4a, phát từng câu). Melek là em gái của Erkan trong Target activity của unit.
+# Nguồn: trang 20–21 (lời giới thiệu trang web, hồ sơ của Melek và Fiona, email của Fiona chép nguyên văn); đáp án theo Teacher's Book tr. 32–33 (Reading 2: travel,
+# don't have, make new friends; 3a: cả hai là nữ, nói tiếng Anh, thích âm nhạc; Melek muốn đi Ireland, quê của Fiona; Grammar 4: live, lives, have, has, stay, stays;
+# 5: visit, has, enjoy, stay, like, lives, works, says; Vocabulary 1: theo hồ sơ).
+# Audio gốc: 1.25 (tám câu hiện tại đơn; khoảng lặng dài nên phát từng câu).
+# Hình trong sách: ảnh người ngủ trên sofa, lời giới thiệu Sofasurfing.com, hai hồ sơ (khung đỏ theo câu, mỗi hồ sơ hai cảnh), hai bảng tr. 21.
+# Grammar reference tr. 134 không có trong bản quét. Hồ sơ Sofasurfing của Tom, Mai theo file 06 mục 9.4 và các unit sau (Mai thích âm nhạc, nấu ăn, muốn đi Nhật).
+# Tính từ trái nghĩa: Look again 5 (tr. 25), các tính từ lấy từ trang 20.
 id: U02-lesson-2
 activity: U02-lesson-2
 title: "Unit 2 · Away from home"
-subtitle: "Reading · Sofasurfing: present simple, interests and wants"
-title_vi: "Đọc Sofasurfing.com, hồ sơ Melek và Fiona; hiện tại đơn; sở thích, mong muốn; viết hồ sơ (trang 20–21, audio 1.25)"
+subtitle: "Reading · Sofasurfing: two profiles, present simple, interests and wants"
+title_vi: "Trang web Sofasurfing, hồ sơ của Melek và Fiona, hiện tại đơn, nói sở thích và điều muốn làm, viết hồ sơ của bạn (trang 20–21, audio 1.25)"
 tag: "EU A2 · UNIT 2"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -22,269 +22,514 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Welcome back to Unit 2. When you travel, where do you stay? In hotels? With friends? On campsites?"
-        say: "Welcome back to Unit two. When you travel, where do you stay? In hotels? With friends? On campsites?"
-        vi: "Khi đi du lịch, bạn ở đâu? Khách sạn? Nhà bạn bè? Khu cắm trại?"
-      - tom: "I usually stay in cheap hotels."
-        vi: "Mình thường ở khách sạn rẻ."
-      - mai: "I stay with friends. It's free!"
-        vi: "Mình ở nhà bạn bè. Miễn phí mà!"
-      - emma: "Free? Then you'll like this website. Today we read about Sofasurfing, and we learn the present simple."
-        say: "Free? Then you'll like this website. Today we read about Sofa surfing, and we learn the present simple."
-        vi: "Miễn phí à? Vậy bạn sẽ thích trang web này. Hôm nay đọc về Sofasurfing và học thì hiện tại đơn."
+      - {emma: "Welcome back to Unit 2. Where do you sleep when you travel? Today we read about a website called Sofasurfing.", say: "Welcome back to Unit two. Where do you sleep when you travel? Today we read about a website called Sofasurfing.", vi: "Khi đi xa bạn ngủ ở đâu? Hôm nay ta đọc về trang web Sofasurfing."}
+      - {mai: "And at the end, you write your profile!", vi: "Cuối bài, bạn viết hồ sơ của mình!", pause: 0.4}
 
-  - kind: passage
-    chapter: "Đọc: Sofasurfing.com"
-    heading: "Reading 2 · Sofasurfing.com"
-    heading_vi: "Đọc lời giới thiệu của trang web: trang này dành cho ai?"
-    items:
-      - {text: "Would you like to meet people from different cultures? Do you want to see different parts of the world?"}
-      - {text: "On Sofasurfing.com you can read people's profiles, email them and go and stay in their homes."}
-      - {text: "You can stay on a sofa or spare bed for one or two nights or weeks and it's free."}
-      - {text: "Join Sofasurfing.com, make friends around the world and start your adventure today!"}
+  - kind: figure
+    chapter: "Đọc 1: bạn ngủ ở đâu?"
+    heading: "Reading 1 · Look at the picture: where is this man?"
+    heading_vi: "Ảnh tr. 20 — sofa = ghế sofa; guest = khách; campsite = bãi cắm trại"
+    image: {pdf: course-book, page: 21, clip: [0, 0, 346, 146]}
     lines:
-      - {emma: "Would you like to meet people from different cultures?", focus: 0}
-      - {emma: "Do you want to see different parts of the world?", focus: 0}
-      - {emma: "On Sofasurfing.com you can read people's profiles, email them and go and stay in their homes.", say: "On Sofa surfing dot com you can read people's profiles, email them and go and stay in their homes.", focus: 1}
-      - {emma: "You can stay on a sofa or spare bed for one or two nights or weeks, and it's free.", focus: 2}
-      - {emma: "Join Sofasurfing.com, make friends around the world and start your adventure today!", say: "Join Sofa surfing dot com, make friends around the world and start your adventure today!", focus: 3}
-      - {emma: "A spare bed is a bed that nobody uses. And free means you don't pay.", say: "A spare bed is a bed that nobody yoozes. And free means you don't pay.", focus: 2, mark: ["spare bed", "free"], vi: "spare bed = giường trống, không ai dùng; free = miễn phí."}
+      - {tom: "He's on a sofa. He isn't at home. He's a guest!", vi: "sofa = ghế sofa; guest = khách"}
+      - {emma: "Some people stay in hotels. Some people stay with friends. And you?", vi: "stay = ở lại, ở trọ. Có người ở khách sạn, có người ở nhà bạn. Còn bạn?"}
+
+  - kind: qa
+    heading: "Reading 1 · When you travel, do you stay in hotels? With friends? On campsites? Somewhere else?"
+    heading_vi: "Tạm dừng sau mỗi câu và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Exercise 1. When you travel, do you stay in hotels?", a: "Yes, sometimes. But hotels aren't cheap!", ask: emma, by: mai}
+      - {q: "Do you stay with friends?", a: "Yes, I often stay with friends. It's fun, and it's free.", ask: emma, by: tom}
+      - {q: "Do you stay on campsites?", a: "No, I don't. I like a comfortable bed!", ask: emma, by: mai}
+      - {q: "Or somewhere else?", a: "In Hanoi, I stay with my sister.", ask: emma, by: tom}
+    lines:
+      - {emma: "Exercise 1. When you travel, do you stay in hotels?", say: "Exercise one. When you travel, do you stay in hotels?", focus: 0, vi: "Khi đi xa, bạn có ở khách sạn không?", pause: 1.5}
+      - {mai: "Yes, sometimes. But hotels aren't cheap!", reveal: 0}
+      - {emma: "Do you stay with friends?", focus: 1, vi: "Bạn có ở nhà bạn bè không?", pause: 1.5}
+      - {tom: "Yes, I often stay with friends. It's fun, and it's free.", reveal: 1}
+      - {emma: "Do you stay on campsites?", focus: 2, vi: "Bạn có ở bãi cắm trại không?", pause: 1.5}
+      - {mai: "No, I don't. I like a comfortable bed!", reveal: 2, vi: "comfortable = thoải mái, êm"}
+      - {emma: "Or somewhere else?", focus: 3, vi: "Hay ở chỗ khác?", pause: 1.5}
+      - {tom: "In Hanoi, I stay with my sister.", say: "In Ha Noi, I stay with my sister.", reveal: 3}
+
+  - kind: figure
+    chapter: "Đọc 2: Sofasurfing.com"
+    heading: "Reading 2 · Read the introduction to the website Sofasurfing.com"
+    heading_vi: "Lời giới thiệu tr. 20 — culture = nền văn hóa; a spare bed = giường trống; free = miễn phí; join = tham gia; adventure = chuyến phiêu lưu"
+    image: {pdf: course-book, page: 21, clip: [34, 300, 533, 426]}
+    items:
+      - {box: [107.5, 367.5, 344.6, 380.2]}
+      - {box: [[344.8, 367.5, 506, 380.2], [107.5, 380.6, 156.4, 393]]}
+      - {box: [[156.6, 380.6, 509, 393], [107.5, 393.6, 171.2, 406.4]]}
+      - {box: [[171.6, 393.6, 502, 406.4], [107.5, 406.8, 129.4, 419.6]]}
+      - {box: [129.4, 406.8, 502, 419.6]}
+    lines:
+      - {emma: "Exercise 2. Read the introduction. Who is this website for?", say: "Exercise two. Read the introduction. Who is this website for?", vi: "Trang web này dành cho ai?"}
+      - {tom: "Would you like to meet people from different cultures?", focus: 0, vi: "culture = nền văn hóa"}
+      - {tom: "Do you want to see different parts of the world?", focus: 1, vi: "các nơi khác nhau trên thế giới"}
+      - {tom: "On Sofasurfing.com you can read people's profiles, email them and go and stay in their homes.", say: "On sofa surfing dot com you can reed people's profiles, email them and go and stay in their homes.", focus: 2, vi: "stay = ở lại vài ngày"}
+      - {tom: "You can stay on a sofa or spare bed for one or two nights or weeks and it's free.", focus: 3, vi: "spare bed = giường trống; free = miễn phí"}
+      - {tom: "Join Sofasurfing.com, make friends around the world and start your adventure today!", say: "Join sofa surfing dot com, make friends around the world and start your adventure today!", focus: 4, vi: "make friends = kết bạn"}
 
   - kind: mcq
-    chapter: "Bài 2: trang web cho ai?"
     heading: "Reading 2 · Is it for people who …?"
-    heading_vi: "Sofasurfing.com dành cho người …?"
+    heading_vi: "Tạm dừng video và chọn; đáp án hiện cùng lúc"
     items:
-      - {n: 1, q: "It's for people who …", options: ["want to travel", "want to stay at home"], answer: a}
-      - {n: 2, q: "It's for people who …", options: ["have a lot of money", "don't have a lot of money"], answer: b}
-      - {n: 3, q: "It's for people who want to …", options: ["stay with old friends", "make new friends"], answer: b}
+      - {n: 1, q: "They want to …", options: ["travel", "stay at home"], answer: a}
+      - {n: 2, q: "They …", options: ["have a lot of money", "don't have a lot of money"], answer: b}
+      - {n: 3, q: "They want to …", options: ["stay with old friends", "make new friends"], answer: b}
     lines:
-      - emma: "Exercise 2. Is the website for people who want to travel, or stay at home?"
-        say: "Exercise two. Is the website for people who want to travel, or stay at home?"
-        vi: "Bài 2: trang web dành cho người muốn đi du lịch hay ở nhà?"
-        focus: 0
-        pause: 1.0
-      - {tom: "People who want to travel. You can see different parts of the world.", focus: 0, reveal: 1}
-      - {tom: "And people who don't have a lot of money, because it's free.", focus: 1, reveal: 2}
-      - {tom: "And people who want to make new friends around the world.", focus: 2, reveal: 3}
+      - {emma: "Is the website for people who travel, or stay at home? Pause the video and choose.", vi: "Trang web dành cho ai? Tạm dừng video và chọn.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "It's for people who want to travel.", focus: 0}
+      - {tom: "You stay in people's homes, and it's free. So you don't need a lot of money.", focus: 1, vi: "need = cần"}
+      - {mai: "And it's for people who want to make new friends.", focus: 2}
 
-  - kind: passage
-    chapter: "Hồ sơ của Melek"
-    heading: "Reading 3 · Melek's profile"
-    heading_vi: "Melek, 31 tuổi — để ý công việc, ngôn ngữ, sở thích, dự định đi đâu"
+  - kind: figure
+    chapter: "Đọc 3: hồ sơ của Melek"
+    heading: "Reading 3a · Read the profiles of Melek and Fiona. What do they have in common?"
+    heading_vi: "Hồ sơ tr. 20 — have in common = có điểm chung. Nghĩ về: work, languages, interests, travel plans"
+    image: {pdf: course-book, page: 21, clip: [36, 548, 516, 768]}
     items:
-      - {label: "Melek, 31", text: "I'm an architect. I'm from Turkey. I speak Turkish, English and a bit of German.", note: "work · from · languages"}
-      - {text: "I'm interested in music, football and cinema. I'd like to go to Cuba and Ireland. I want to learn languages.", note: "interests · travel plans"}
-      - {text: "I live in a small house with my brother, Erkan. We have a nice living room with a big, comfortable sofa.", note: "home"}
-      - {text: "My home town is Istanbul. It's beautiful and it has lots of things to see and do. We live near the centre.", note: "home town"}
-      - {text: "My family is very friendly. Erkan speaks English, too. My mother lives in the same street. She cooks dinner for us at the weekend.", note: "family"}
-      - {text: "No smokers, please. Email me.", note: "rules"}
+      - {box: [188.5, 555.5, 262.5, 623.5]}
+      - {box: [431, 555.5, 505.5, 623.5]}
     lines:
-      - emma: "Exercise 3. Read the profiles of Melek and Fiona. What do they have in common?"
-        say: "Exercise three. Read the profiles of Melek and Fiona. What do they have in common?"
-        vi: "Bài 3: đọc hồ sơ của Melek và Fiona — họ có gì giống nhau?"
-      - emma: "Think about work, languages, interests and travel plans. First, Melek. Mai reads."
-        vi: "Để ý công việc, ngôn ngữ, sở thích, dự định đi đâu. Trước hết là Melek, Mai đọc."
-      - {mai: "I'm an architect. I'm from Turkey. I speak Turkish, English and a bit of German.", focus: 0}
-      - {mai: "I'm interested in music, football and cinema.", focus: 1}
-      - {mai: "I'd like to go to Cuba and Ireland. I want to learn languages.", focus: 1}
-      - {mai: "I live in a small house with my brother, Erkan. We have a nice living room with a big, comfortable sofa.", focus: 2}
-      - {mai: "My home town is Istanbul. It's beautiful and it has lots of things to see and do.", focus: 3}
-      - {mai: "We live near the centre.", focus: 3}
-      - {mai: "My family is very friendly. Erkan speaks English, too.", focus: 4}
-      - {mai: "My mother lives in the same street. She cooks dinner for us at the weekend.", say: "My mother livz in the same street. She cooks dinner for us at the weekend.", focus: 4}
-      - {mai: "No smokers, please. Email me.", focus: 5}
-      - {emma: "Melek's brother is Erkan. You meet him again in the Target activity of this unit.", focus: 2, mark: ["my brother, Erkan"], vi: "Anh trai của Melek là Erkan — bạn sẽ gặp lại ở Target activity của unit này."}
+      - {emma: "Exercise 3a. Here are two profiles. This is Melek.", say: "Exercise three eigh. Here are two profiles. This is Melek.", focus: 0, vi: "Đây là hồ sơ của hai người. Đây là Melek."}
+      - {emma: "And this is Fiona. What do they have in common? Think about work, languages, interests and travel plans.", focus: 1, vi: "Và đây là Fiona. Họ có gì chung? Nghĩ về công việc, ngôn ngữ, sở thích, dự định đi lại."}
 
-  - kind: passage
-    chapter: "Hồ sơ của Fiona"
-    heading: "Reading 3 · Fiona's profile"
-    heading_vi: "Fiona, 21 tuổi — so với Melek: giống nhau ở điểm nào?"
+  - kind: figure
+    heading: "Reading 3a · Melek (1)"
+    heading_vi: "Hồ sơ tr. 20 — architect = kiến trúc sư; cinema = phim ảnh"
+    image: {pdf: course-book, page: 21, clip: [38, 551, 268, 662]}
     items:
-      - {label: "Fiona, 21", text: "I'm a music student. I'm from Ireland. I speak English and French.", note: "work · from · languages"}
-      - {text: "I'm interested in music, dance and meeting people from other cultures. I'd like to go to China, Sweden and the USA. I want to get a good job and learn salsa.", note: "interests · travel plans"}
-      - {text: "I live in a flat on my own. It has a spare room with a spare bed, so friends often stay with me.", note: "home"}
-      - {text: "My home town is Dublin. It's a great place and it has lots of nice cafés and clubs.", note: "home town"}
-      - {text: "My family lives in Galway, but my father often comes here for work. He stays with me and takes me to nice restaurants.", note: "family"}
-      - {text: "Phone or email first.", note: "rules"}
+      - {box: [[45, 555.5, 79, 566], [45, 567.5, 90, 577.5]]}
+      - {box: [45, 584.5, 112.5, 595]}
+      - {box: [45, 595.5, 108, 606]}
+      - {box: [[45, 606.6, 183.5, 617.2], [45, 617.6, 83.5, 628]]}
+      - {box: [45, 628.8, 223, 639]}
+      - {box: [45, 640, 181, 650]}
+      - {box: [45, 651, 152, 661.5]}
     lines:
-      - {emma: "Now Fiona. She is twenty-one, and she lives in Dublin."}
-      - {emma: "I'm a music student. I'm from Ireland. I speak English and French.", focus: 0}
-      - {emma: "I'm interested in music, dance and meeting people from other cultures.", focus: 1}
-      - {emma: "I'd like to go to China, Sweden and the USA. I want to get a good job and learn salsa.", focus: 1}
-      - {emma: "I live in a flat on my own. It has a spare room with a spare bed, so friends often stay with me.", focus: 2}
-      - {emma: "My home town is Dublin. It's a great place and it has lots of nice cafés and clubs.", focus: 3}
-      - {emma: "My family lives in Galway, but my father often comes here for work.", say: "My family livz in Galway, but my father often comes here for work.", focus: 4}
-      - {emma: "He stays with me and takes me to nice restaurants.", focus: 4}
-      - {emma: "Phone or email first.", focus: 5}
+      - {mai: "I'm Melek. I'm thirty-one.", focus: 0, vi: "female = nữ"}
+      - {mai: "I'm an architect.", focus: 1, vi: "architect = kiến trúc sư"}
+      - {mai: "I'm from Turkey.", focus: 2, vi: "Thổ Nhĩ Kỳ"}
+      - {mai: "I speak Turkish, English and a bit of German.", focus: 3}
+      - {mai: "I'm interested in music, football and cinema.", focus: 4, vi: "interested in = quan tâm, thích"}
+      - {mai: "I'd like to go to Cuba and Ireland.", say: "I'd like to go to Cuba and Eye-er-land.", focus: 5, vi: "I'd like to = tôi muốn"}
+      - {mai: "I want to learn languages.", focus: 6}
 
-  - kind: bullets
-    chapter: "Họ giống nhau ở đâu?"
-    heading: "Reading 3 · What do Melek and Fiona have in common?"
-    heading_vi: "Điểm chung của Melek và Fiona"
+  - kind: figure
+    heading: "Reading 3a · Melek (2)"
+    heading_vi: "Hồ sơ tr. 20 — living room = phòng khách; near the centre = gần trung tâm; smoker = người hút thuốc"
+    image: {pdf: course-book, page: 21, clip: [38, 660.5, 268, 764]}
     items:
-      - {en: "They're both women, and they both speak English.", vi: "Cả hai là nữ, đều nói tiếng Anh"}
-      - {en: "They're both interested in music.", vi: "Đều quan tâm đến âm nhạc"}
-      - {en: "Fiona is from Ireland, and Melek would like to go there.", vi: "Fiona là người Ireland; Melek muốn tới Ireland"}
-      - {en: "Melek would like to go to Cuba, and Fiona wants to learn salsa.", vi: "Cùng thích Mỹ Latinh: Cuba và điệu salsa"}
+      - {box: [45, 662, 219, 672.6]}
+      - {box: [[218.5, 662, 256, 672.6], [45, 673, 230.5, 683.6]]}
+      - {box: [45, 684, 149, 694.4]}
+      - {box: [[148.5, 684, 254.5, 694.4], [45, 695, 139, 705.4]]}
+      - {box: [138.5, 695, 233, 705.4]}
+      - {box: [45, 706, 142.6, 716.6]}
+      - {box: [142.4, 706, 242, 716.6]}
+      - {box: [[242, 706, 257.5, 716.6], [45, 717, 166.4, 727.4]]}
+      - {box: [[166.4, 717, 260, 727.4], [45, 728, 112, 738.2]]}
+      - {box: [45, 739, 125.5, 749.8]}
+      - {box: [45, 750, 87.5, 760.8]}
     lines:
-      - {emma: "So, what do they have in common?", vi: "Vậy họ có điểm gì chung?"}
-      - {tom: "They're both women, and they both speak English.", focus: 0}
+      - {mai: "I live in a small house with my brother, Erkan.", say: "I liv in a small house with my brother, Erkan.", focus: 0}
+      - {mai: "We have a nice living room with a big, comfortable sofa.", focus: 1, vi: "comfortable = êm, thoải mái"}
+      - {mai: "My home town is Istanbul.", focus: 2}
+      - {mai: "It's beautiful and it has lots of things to see and do.", focus: 3, vi: "lots of = nhiều"}
+      - {mai: "We live near the centre.", say: "We liv near the centre.", focus: 4}
+      - {mai: "My family is very friendly.", focus: 5, vi: "friendly = thân thiện"}
+      - {mai: "Erkan speaks English, too.", focus: 6}
+      - {mai: "My mother lives in the same street.", say: "My mother livz in the same street.", focus: 7, vi: "the same street = cùng phố"}
+      - {mai: "She cooks dinner for us at the weekend.", focus: 8, vi: "at the weekend = vào cuối tuần"}
+      - {mai: "No smokers, please.", focus: 9, vi: "smoker = người hút thuốc"}
+      - {mai: "Email me.", focus: 10}
+
+  - kind: figure
+    chapter: "Đọc 3: hồ sơ của Fiona"
+    heading: "Reading 3a · Fiona (1)"
+    heading_vi: "Hồ sơ tr. 20 — dance = nhảy múa; meet people from other cultures = gặp người từ nền văn hóa khác; salsa = điệu nhảy salsa"
+    image: {pdf: course-book, page: 21, clip: [281, 551, 512, 663]}
+    items:
+      - {box: [[287.5, 555.5, 320, 566], [287.5, 567.5, 333, 577.5]]}
+      - {box: [287.5, 584.5, 370.5, 595]}
+      - {box: [287.5, 595.5, 355.5, 606]}
+      - {box: [287.5, 606.8, 399, 617]}
+      - {box: [[287.5, 617.8, 428.5, 628.2], [287.5, 628.8, 431, 639]]}
+      - {box: [287.5, 640, 463, 650.2]}
+      - {box: [287.5, 650.8, 452, 661.8]}
+    lines:
+      - {emma: "I'm Fiona. I'm twenty-one.", focus: 0, vi: "Mình là Fiona, 21 tuổi."}
+      - {emma: "I'm a music student.", focus: 1, vi: "sinh viên âm nhạc"}
+      - {emma: "I'm from Ireland.", say: "I'm from Eye-er-land.", focus: 2, vi: "Mình đến từ Ireland."}
+      - {emma: "I speak English and French.", focus: 3, vi: "Mình nói tiếng Anh và tiếng Pháp."}
+      - {emma: "I'm interested in music, dance and meeting people from other cultures.", focus: 4, vi: "interested in + danh từ hoặc động từ thêm -ing"}
+      - {emma: "I'd like to go to China, Sweden and the USA.", say: "I'd like to go to China, Sweden and the you ess eigh.", focus: 5, vi: "Mình muốn đi Trung Quốc, Thụy Điển và Mỹ."}
+      - {emma: "I want to get a good job and learn salsa.", focus: 6, vi: "want to = muốn; salsa = một điệu nhảy Mỹ Latinh"}
+
+  - kind: figure
+    heading: "Reading 3a · Fiona (2)"
+    heading_vi: "Hồ sơ tr. 20 — on my own = một mình; a spare room = phòng trống; club = câu lạc bộ"
+    image: {pdf: course-book, page: 21, clip: [281, 661, 512, 753]}
+    items:
+      - {box: [287.5, 662, 386.2, 672.8]}
+      - {box: [[386, 662, 490, 672.8], [287.5, 673, 446.5, 683.6]]}
+      - {box: [287.5, 684, 386, 694.6]}
+      - {box: [[385.6, 684, 495, 694.6], [287.5, 695, 400.5, 705.4]]}
+      - {box: [[287.5, 706, 495, 716.2], [287.5, 716.8, 342, 727.4]]}
+      - {box: [[341.8, 716.8, 494, 727.4], [287.5, 728, 336.5, 738.2]]}
+      - {box: [287.5, 739, 367.5, 749.6]}
+    lines:
+      - {emma: "I live in a flat on my own.", say: "I liv in a flat on my own.", focus: 0, vi: "on my own = một mình"}
+      - {emma: "It has a spare room with a spare bed, so friends often stay with me.", focus: 1, vi: "Nhà có phòng trống, nên bạn bè hay đến ở."}
+      - {emma: "My home town is Dublin.", focus: 2, vi: "Quê mình là Dublin."}
+      - {emma: "It's a great place and it has lots of nice cafés and clubs.", focus: 3, vi: "Chỗ tuyệt vời, nhiều quán cà phê và câu lạc bộ đẹp."}
+      - {emma: "My family lives in Galway, but my father often comes here for work.", say: "My family livz in Gall-way, but my father often comes here for work.", focus: 4, vi: "for work = vì công việc"}
+      - {emma: "He stays with me and takes me to nice restaurants.", focus: 5, vi: "Bố ở cùng mình và đưa mình đi ăn nhà hàng ngon."}
+      - {emma: "Phone or email first.", focus: 6, vi: "Gọi điện hoặc gửi email trước nhé."}
+
+  - kind: blanks
+    heading: "Reading 3a and b · What do Melek and Fiona have in common?"
+    heading_vi: "Tạm dừng video, đọc lại hai hồ sơ và điền; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "They both speak ___.", answer: "English"}
+      - {n: 2, q: "They're both interested in ___.", answer: "music"}
+      - {n: 3, q: "Melek would like to go to ___, and Fiona is from there!", answer: "Ireland"}
+      - {n: 4, q: "Friends can ___ with Melek and with Fiona: they have a sofa or a spare bed.", answer: "stay"}
+    lines:
+      - {emma: "What do they have in common? Pause the video and complete the sentences. Then compare your ideas with Tom and Mai.", say: "What do they have in common? Pause the video and complete the sentences. Then compare your ideas with Tom and My.", vi: "Họ có gì chung? Tạm dừng video và điền, rồi so với Tom và Mai.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "They both speak English.", focus: 0, vi: "both = cả hai"}
       - {mai: "They're both interested in music.", focus: 1}
-      - {tom: "Fiona is from Ireland, and Melek would like to go there.", focus: 2}
-      - {emma: "And Melek would like to go to Cuba, and Fiona wants to learn salsa. They both like Latin America.", focus: 3, vi: "Melek muốn đi Cuba, Fiona muốn học salsa — cả hai đều thích Mỹ Latinh."}
+      - {tom: "Melek would like to go to Ireland, and Fiona is from Ireland!", say: "Melek would like to go to Eye-er-land, and Fiona is from Eye-er-land!", focus: 2}
+      - {mai: "And friends can stay with them.", focus: 3, vi: "stay with = ở nhờ nhà"}
 
-  - kind: blanks
-    chapter: "Hiện tại đơn — nghe 1.25"
+  - kind: figure
+    chapter: "Ngữ pháp 4: hiện tại đơn"
     heading: "Grammar 4 · Present simple: positive sentences"
-    heading_vi: "Điền speak / speaks, live / lives, have / has, stay / stays — tạm dừng làm trước, rồi nghe 1.25"
+    heading_vi: "Bảng tr. 21 — I, you, we, they: speak; he, she, it: speaks"
+    image: {pdf: course-book, page: 22, clip: [165, 85, 541, 160]}
     items:
-      - {n: 1, q: "I ___ English and French.", answer: "speak", hint: "I, you, we, they"}
-      - {n: 2, q: "Erkan ___ English, too.", answer: "speaks", hint: "he, she, it"}
-      - {n: 3, q: "I ___ in a small house.", answer: "live", hint: "I, you, we, they"}
-      - {n: 4, q: "My mother ___ in the same street.", answer: "lives", hint: "he, she, it"}
-      - {n: 5, q: "We ___ a nice living room.", answer: "have", hint: "I, you, we, they"}
-      - {n: 6, q: "It ___ lots of nice cafés and clubs.", answer: "has", hint: "he, she, it"}
-      - {n: 7, q: "Friends often ___ with me.", answer: "stay", hint: "I, you, we, they"}
-      - {n: 8, q: "He ___ with me.", answer: "stays", hint: "he, she, it"}
+      - {box: [169.5, 88, 335, 155]}
+      - {box: [335.5, 89, 537.5, 157]}
     lines:
-      - emma: "Grammar. Complete the sentences with these verbs: speak, speaks, live, lives, have, has, stay, stays. Pause the video and try, then listen."
-        say: "Grammar. Complete the sentences with these verbs: speak, speaks, liv, livz, have, has, stay, stays. Pause the video and try, then listen."
-        vi: "Ngữ pháp: điền động từ cho đúng. Tạm dừng video làm thử rồi nghe."
-        pause: 1.5
-      - {track: "1.25", start: 3.5, end: 7.6, note: "1.25 · 1", focus: 0, reveal: 1}
-      - {track: "1.25", start: 10.6, end: 14.5, note: "1.25 · 2", focus: 1, reveal: 2}
-      - {track: "1.25", start: 18.0, end: 21.4, note: "1.25 · 3", focus: 2, reveal: 3}
-      - {track: "1.25", start: 24.9, end: 28.4, note: "1.25 · 4", focus: 3, reveal: 4}
-      - {track: "1.25", start: 31.6, end: 35.0, note: "1.25 · 5", focus: 4, reveal: 5}
-      - {track: "1.25", start: 38.4, end: 43.0, note: "1.25 · 6", focus: 5, reveal: 6}
-      - {track: "1.25", start: 45.9, end: 49.3, note: "1.25 · 7", focus: 6, reveal: 7}
-      - {track: "1.25", start: 52.6, end: 55.4, note: "1.25 · 8", focus: 7, reveal: 8}
-
-  - kind: compare
-    chapter: "Quy tắc: thêm s"
-    heading: "Grammar 4 · he, she, it + s"
-    heading_vi: "Sau he, she, it (và một người, một vật) động từ thêm s; have → has"
-    items:
-      - {title: "I, you, we, they", title_vi: "tôi, bạn, chúng tôi, họ", lines: ["I speak English.", "We live near the centre.", "We have a nice living room.", "Friends often stay with me."]}
-      - {title: "he, she, it", title_vi: "anh ấy, cô ấy, nó", lines: ["Erkan speaks English, too.", "My mother lives in the same street.", "It has lots of nice cafés.", "He stays with me."]}
-    lines:
-      - emma: "After I, you, we and they, the verb doesn't change: I speak, we live, they stay."
-        focus: 0
-        vi: "Sau I, you, we, they: động từ giữ nguyên."
-      - emma: "After he, she and it, add s: he speaks, she lives, it stays. And have becomes has."
-        focus: 1
-        vi: "Sau he, she, it: thêm s. have đổi thành has."
-      - tom: "So my mother lives, not my mother live?"
-        say: "So my mother livz, not my mother liv?"
-        focus: 1
-        vi: "Vậy là my mother lives chứ không phải my mother live?"
-      - emma: "Yes. My mother is she, so lives. Listen to the s: speaks has an s sound. Lives, has and stays have a z sound."
-        say: "Yes. My mother is she, so livz. Listen to the s: speaks has an s sound. Livz, has and stays have a z sound."
-        focus: 1
-        vi: "Đúng, my mother = she nên dùng lives. Đuôi s đọc /s/ trong speaks, đọc /z/ trong lives, has, stays."
+      - {emma: "Present simple. I speak, you speak, we speak, they speak.", focus: 0, vi: "Hiện tại đơn: I, you, we, they + động từ nguyên mẫu."}
+      - {emma: "But he speaks, she speaks, it speaks: add s. And have changes: he has, she has, it has.", focus: 1, vi: "he, she, it: động từ thêm -s; have → has."}
 
   - kind: blanks
-    chapter: "Bài 5: thư của Fiona"
-    heading: "Grammar 5 · Fiona's reply to Melek"
-    heading_vi: "Chia động từ trong ngoặc cho đúng — Mai đọc thư của Fiona"
+    heading: "Grammar 4a and b · Complete the sentences with these verbs"
+    heading_vi: "stay · stays · have · has · live · lives — tạm dừng video và điền, rồi nghe; đáp án hiện sau khi nghe xong"
     items:
-      - {n: 1, q: "Yes, Dublin ___ great museums and parks.", answer: "has", hint: "have"}
-      - {n: 2, q: "A lot of tourists ___ the National Museum of Ireland.", answer: "visit", hint: "visit"}
-      - {n: 3, q: "The city also ___ lots of good musicians and bands.", answer: "has", hint: "have"}
-      - {n: 4, q: "Visitors really ___ the music here.", answer: "enjoy", hint: "enjoy"}
-      - {n: 5, q: "My spare room's small, but friends often ___ with me.", answer: "stay", hint: "stay"}
-      - {n: 6, q: "Friends often stay with me and they ___ it.", answer: "like", hint: "like"}
-      - {n: 7, q: "My sister Kathy ___ in Kildare, a city near Dublin.", answer: "lives", hint: "live"}
-      - {n: 8, q: "She lives and ___ in Kildare.", answer: "works", hint: "work"}
-      - {n: 9, q: "She ___ you can stay with her for a few days.", answer: "says", hint: "say"}
+      - {n: 3, q: "I ___ in a small house.", answer: "live"}
+      - {n: 4, q: "My mother ___ in the same street.", answer: "lives"}
+      - {n: 5, q: "We ___ a nice living room.", answer: "have"}
+      - {n: 6, q: "It ___ lots of nice cafés and clubs.", answer: "has"}
+      - {n: 7, q: "Friends often ___ with me.", answer: "stay"}
+      - {n: 8, q: "He ___ with me.", answer: "stays"}
     lines:
-      - emma: "Exercise 5. Melek emails Fiona with some questions. Read Fiona's reply and complete it with the verbs in brackets."
-        say: "Exercise five. Melek emails Fiona with some questions. Read Fiona's reply and complete it with the verbs in brackets."
-        vi: "Bài 5: Melek gửi email hỏi Fiona. Đọc thư trả lời của Fiona, chia động từ trong ngoặc."
-        pause: 1.5
-      - {mai: "Yes, Dublin has great museums and parks.", focus: 0, reveal: 1}
-      - {mai: "A lot of tourists visit the National Museum of Ireland.", focus: 1, reveal: 2}
-      - {mai: "The city also has lots of good musicians and bands.", focus: 2, reveal: 3}
-      - {mai: "Visitors really enjoy the music here.", focus: 3, reveal: 4}
-      - {mai: "My spare room's small, but friends often stay with me and they like it.", focus: 4, reveal: [5, 6]}
-      - {mai: "My sister Kathy lives and works in Kildare, a city near Dublin.", say: "My sister Kathy livz and works in Kill-dare, a city near Dublin.", focus: 6, reveal: [7, 8]}
-      - {mai: "She says you can stay with her for a few days.", focus: 8, reveal: 9}
-      - {emma: "Tourists is they, so visit. Kathy is she, so lives, works and says.", say: "Tourists is they, so visit. Kathy is she, so livz, works and says.", focus: 8, vi: "tourists = they → visit; Kathy = she → lives, works, says."}
+      - {emma: "Exercise 4a. Complete the sentences. Pause the video and try.", say: "Exercise four eigh. Complete the sentences. Pause the video and try.", vi: "Hoàn thành câu. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 4b. Listen and check.", say: "Exercise four bee. Listen and check.", vi: "Bài 4b: nghe để kiểm tra."}
+      - {track: "1.25", start: 18.0, end: 21.5, note: "1.25 · 3", pause: 0.3, sub: [
+          [18, "3"],
+          [19.5, "I live in a small house."]]}
+      - {track: "1.25", start: 24.9, end: 28.5, note: "1.25 · 4", pause: 0.3, sub: [
+          [24.9, "4"],
+          [26.3, "My mother lives in the same street."]]}
+      - {track: "1.25", start: 31.6, end: 35.0, note: "1.25 · 5", pause: 0.3, sub: [
+          [31.6, "5"],
+          [33, "We have a nice living room."]]}
+      - {track: "1.25", start: 38.4, end: 42.9, note: "1.25 · 6", pause: 0.3, sub: [
+          [38.4, "6"],
+          [40.5, "It has lots of nice cafés and clubs."]]}
+      - {track: "1.25", start: 45.95, end: 49.3, note: "1.25 · 7", pause: 0.3, sub: [
+          [45.95, "7"],
+          [47.3, "Friends often stay with me."]]}
+      - {track: "1.25", start: 52.7, end: 55.3, note: "1.25 · 8", sub: [
+          [52.7, "8"],
+          [53.9, "He stays with me."]]}
+      - {emma: "Here are all the answers. Listen and repeat.", reveal: ["3", "4", "5", "6", "7", "8"], vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "1.25", start: 19.5, end: 21.5, note: "1.25 · 3", focus: 0, pause: 1.3, sub: [
+          [19.5, "I live in a small house."]]}
+      - {track: "1.25", start: 26.3, end: 28.5, note: "1.25 · 4", focus: 1, pause: 1.3, sub: [
+          [26.3, "My mother lives in the same street."]]}
+      - {track: "1.25", start: 33.0, end: 35.0, note: "1.25 · 5", focus: 2, pause: 1.3, sub: [
+          [33, "We have a nice living room."]]}
+      - {track: "1.25", start: 40.5, end: 42.9, note: "1.25 · 6", focus: 3, pause: 1.3, sub: [
+          [40.5, "It has lots of nice cafés and clubs."]]}
+      - {track: "1.25", start: 47.3, end: 49.3, note: "1.25 · 7", focus: 4, pause: 1.3, sub: [
+          [47.3, "Friends often stay with me."]]}
+      - {track: "1.25", start: 53.9, end: 55.3, note: "1.25 · 8", focus: 5, pause: 1.3, sub: [
+          [53.9, "He stays with me."]]}
 
-  - kind: compare
-    chapter: "Sở thích và mong muốn"
-    heading: "Vocabulary 1 · Interests and wants"
-    heading_vi: "Che hồ sơ lại: Melek và Fiona thích gì, muốn đi đâu, muốn làm gì?"
+  - kind: blanks
+    chapter: "Ngữ pháp 5: email của Fiona"
+    heading: "Grammar 5 · Read Fiona's reply to an email from Melek. Complete the email with the verbs in brackets"
+    heading_vi: "Mẫu trong sách: Dublin has (have) great museums and parks. Tạm dừng video và điền; đáp án hiện cùng lúc"
     items:
-      - {title: "is interested in", title_vi: "quan tâm, thích", lines: ["Melek: music, cinema, football", "Fiona: music, dance"]}
-      - {title: "would like to go to", title_vi: "muốn đi (một ngày nào đó)", lines: ["Melek: Cuba, Ireland", "Fiona: China, Sweden, the USA"]}
-      - {title: "wants to", title_vi: "muốn, định làm", lines: ["Melek: learn languages", "Fiona: learn salsa, get a good job"]}
+      - {n: 2, q: "A lot of tourists ___ the National Museum of Ireland. (visit)", answer: "visit"}
+      - {n: 3, q: "The city also ___ lots of good musicians and bands. (have)", answer: "has"}
+      - {n: 4, q: "Visitors really ___ the music here. (enjoy)", answer: "enjoy"}
+      - {n: 5, q: "My spare room's small, but friends often ___ with me … (stay)", answer: "stay"}
+      - {n: 6, q: "… and they ___ it. (like)", answer: "like"}
+      - {n: 7, q: "My sister Kathy ___ … (live)", answer: "lives"}
+      - {n: 8, q: "… and ___ in Kildare, a city near Dublin. (work)", answer: "works"}
+      - {n: 9, q: "She ___ you can stay with her for a few days. (say)", answer: "says"}
     lines:
-      - emma: "Cover the profiles. What can you remember? Melek is interested in …"
-        focus: 0
-        vi: "Che hồ sơ lại: bạn nhớ được gì?"
-      - {tom: "Melek is interested in music, cinema and football. Fiona is interested in music and dance.", focus: 0}
-      - {mai: "Melek would like to go to Cuba and Ireland. Fiona would like to go to China, Sweden and the USA.", focus: 1}
-      - {tom: "Melek wants to learn languages. Fiona wants to learn salsa and get a good job.", focus: 2}
-      - emma: "I want to means I plan to do it. I'd like to is softer: maybe one day. I'd like to go to Mexico, maybe one day!"
-        focus: 1
-        vi: "I want to = định làm; I'd like to = muốn (có thể một ngày nào đó)."
+      - {emma: "Exercise 5. Melek would like to visit Dublin, so she emails Fiona. Complete Fiona's reply. Pause the video and try.", say: "Exercise five. Melek would like to visit Dublin, so she emails Fiona. Complete Fiona's reply. Pause the video and try.", vi: "Melek muốn tới Dublin nên viết email cho Fiona. Hoàn thành thư trả lời của Fiona. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["2", "3", "4", "5", "6", "7", "8", "9"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Tourists: they. They visit.", focus: 0, vi: "tourist = khách du lịch"}
+      - {mai: "The city: it. It has.", focus: 1, vi: "musician = nhạc sĩ; band = ban nhạc"}
+      - {tom: "Visitors: they enjoy.", focus: 2, vi: "visitor = khách tới thăm; enjoy = thích thú"}
+      - {mai: "Friends stay, and they like it.", focus: 3}
+      - {tom: "My sister: she. She lives, she works, and she says.", say: "My sister: she. She livz, she works, and she sez.", focus: 5, vi: "say → says, đọc là \"sez\""}
 
   - kind: letter
-    chapter: "Hồ sơ mẫu của Mai"
-    heading: "Writing 2 · Mai's profile for Sofasurfing.com"
-    heading_vi: "Hồ sơ mẫu: công việc, quê, ngôn ngữ, sở thích, muốn đi đâu, nhà ở"
+    heading: "Grammar 5 · The complete email"
+    heading_vi: "Email của Fiona, tr. 21 — nghe và đọc theo"
     roles: {emma: teacher}
     items:
-      - {text: "I'm an English teacher. I'm from Vietnam.", note: "work · from"}
-      - {text: "I speak Vietnamese, English and a bit of French.", note: "languages"}
-      - {text: "I'm interested in music, cooking and old buildings.", note: "interests"}
-      - {text: "I'd like to go to Ireland and Japan. I want to learn the guitar.", note: "travel plans · wants"}
-      - {text: "I live in a flat in Hue with my sister. We have a small spare room.", note: "home"}
-      - {text: "My home town is Hue. It's quiet and beautiful, and it has great food.", note: "home town"}
-      - {text: "Email me!", note: "rules"}
+      - {text: "Hi Melek. Thanks for your email. Here are the answers to your questions.", note: "lời mở đầu"}
+      - {text: "Yes, Dublin has great museums and parks – a lot of tourists visit the National Museum of Ireland on Kildare Street.", note: "has · visit"}
+      - {text: "The city also has lots of good musicians and bands. Visitors really enjoy the music here.", note: "has · enjoy"}
+      - {text: "My spare room's small, but friends often stay with me and they like it.", note: "stay · like"}
+      - {text: "You say you want to go out of Dublin and see more of Ireland.", note: "go out of = ra khỏi"}
+      - {text: "Well, my sister Kathy lives and works in Kildare, a city near Dublin.", note: "lives · works"}
+      - {text: "She says you can stay with her for a few days.", note: "says; a few days = vài ngày"}
+      - {text: "Anyway, see you soon, Fiona", note: "hẹn sớm gặp"}
     lines:
-      - emma: "Writing. Mai writes a profile like Melek's and Fiona's. Listen."
-        vi: "Viết: Mai viết hồ sơ giống của Melek và Fiona. Nghe nhé."
-      - {read: mai, focus: 0}
-      - {read: mai, focus: 1}
-      - {read: mai, focus: 2}
-      - {read: mai, focus: 3}
-      - {read: mai, focus: 4, say: "I live in a flat in Whey with my sister. We have a small spare room."}
-      - {read: mai, focus: 5, say: "My home town is Whey. It's quiet and beautiful, and it has great food."}
-      - {read: mai, focus: 6}
-      - emma: "Now you. Think about the things you're interested in, and the things you want to do or would like to do. Then write your profile."
-        vi: "Đến lượt bạn: nghĩ về điều bạn quan tâm, điều bạn muốn làm / muốn đi, rồi viết hồ sơ của mình."
-
-  - kind: errors
-    chapter: "Lỗi hay gặp"
-    heading: "Common mistakes"
-    heading_vi: "Lỗi người Việt hay mắc với hiện tại đơn và sở thích"
-    items:
-      - {wrong: "My sister live in Hanoi.", right: "My sister lives in Hanoi.", note: "he, she, it (my sister = she) + s"}
-      - {wrong: "He haves a big flat.", right: "He has a big flat.", note: "have → has"}
-      - {wrong: "I'd like go to Cuba.", right: "I'd like to go to Cuba.", note: "would like + to + động từ"}
-      - {wrong: "I want learn salsa.", right: "I want to learn salsa.", note: "want + to + động từ"}
-    lines:
-      - emma: "Here are some common mistakes."
-        vi: "Vài lỗi hay gặp."
-      - {emma: "My sister lives. My sister is she, so add s.", say: "My sister livz. My sister is she, so add s.", focus: 0}
-      - {emma: "He has, not he haves.", focus: 1}
-      - {emma: "I'd like to go, and I want to learn. Don't forget to.", focus: 2}
-      - {emma: "I want to learn salsa.", focus: 3}
+      - {read: emma, focus: 0, pause: 0.2}
+      - {read: emma, focus: 1, say: "Yes, Dublin has great museums and parks. A lot of tourists visit the National Museum of Eye-er-land on Kildare Street.", pause: 0.2}
+      - {read: emma, focus: 2, pause: 0.2}
+      - {read: emma, focus: 3, pause: 0.2}
+      - {read: emma, focus: 4, say: "You say you want to go out of Dublin and see more of Eye-er-land.", pause: 0.2}
+      - {read: emma, focus: 5, say: "Well, my sister Kathy livz and works in Kildare, a city near Dublin.", pause: 0.2}
+      - {read: emma, focus: 6, say: "She sez you can stay with her for a few days.", pause: 0.2}
+      - {read: emma, focus: 7}
 
   - kind: bullets
-    chapter: "Ghi nhớ"
-    heading: "Remember"
-    heading_vi: "Ghi nhớ"
+    chapter: "Ngữ pháp 6a: năm câu về bạn"
+    heading: "Grammar 6a · Write five sentences about you and your family, three true and two false"
+    heading_vi: "Use have, live, speak and stay — tạm dừng video và viết ba câu đúng, hai câu sai"
     items:
-      - {en: "I / you / we / they live · he / she / it lives", vi: "he, she, it: động từ thêm s"}
-      - {en: "have → has", vi: "He has, she has, it has"}
-      - {en: "I'm interested in … · I'd like to go to … · I want to …", vi: "Nói sở thích và mong muốn"}
-      - {en: "I'm a … · I'm from … · I speak … · My home town is …", vi: "Viết hồ sơ giới thiệu bản thân"}
+      - {en: "I live in a big house with my parents.", vi: "mẫu trong sách"}
+      - {en: "My sister lives with her husband.", vi: "mẫu trong sách"}
+      - {en: "I have … / My brother has …", vi: "have → has"}
+      - {en: "I speak … / My mother speaks …", vi: "speak → speaks"}
+      - {en: "Friends often stay with …", vi: "stay → stays"}
     lines:
-      - {emma: "Let's remember. I live, you live, but he lives, she lives.", focus: 0}
-      - {emma: "Have becomes has: it has lots of nice cafés.", focus: 1}
-      - {emma: "Say your interests and wants: I'm interested in music. I'd like to go to Ireland. I want to learn languages.", focus: 2}
-      - {emma: "And write a profile about you. In the next video, the Target activity: take care of a guest.", focus: 3, vi: "Video sau: Target activity — tiếp đón khách."}
+      - {emma: "Exercise 6a. Write five sentences about you and your family. Three are true, and two are false. Pause the video and write.", say: "Exercise six eigh. Write five sentences about you and your family. Three are true, and two are false. Pause the video and write.", vi: "Viết năm câu về bạn và gia đình: ba câu đúng, hai câu sai. Tạm dừng video và viết.", pause: 1.5}
+
+  - kind: blanks
+    heading: "Grammar 6b · Listen to Tom's sentences. Guess which are false"
+    heading_vi: "T = true (đúng), F = false (sai). Nghe, tạm dừng video và đoán hai câu sai; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "I live in a flat with two friends. ___", answer: "T"}
+      - {n: 2, q: "My sister lives in Hanoi. ___", answer: "T"}
+      - {n: 3, q: "My brother has four dogs. ___", answer: "F"}
+      - {n: 4, q: "I speak French and German. ___", answer: "F"}
+      - {n: 5, q: "My grandfather lives with my parents. ___", answer: "T"}
+    lines:
+      - {emma: "Exercise 6b. Listen to Tom. Which two sentences are false?", say: "Exercise six bee. Listen to Tom. Which two sentences are false?", vi: "Nghe Tom. Hai câu nào sai?"}
+      - {tom: "I live in a flat with two friends.", say: "I liv in a flat with two friends.", focus: 0}
+      - {tom: "My sister lives in Hanoi.", say: "My sister livz in Ha Noi.", focus: 1}
+      - {tom: "My brother has four dogs.", focus: 2}
+      - {tom: "I speak French and German.", focus: 3}
+      - {tom: "My grandfather lives with my parents.", say: "My grandfather livz with my parents.", focus: 4}
+      - {emma: "Pause the video and guess.", vi: "Tạm dừng video và đoán.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "My brother doesn't have four dogs. He has one small dog!", focus: 2}
+      - {tom: "And I don't speak French or German. I speak Vietnamese and English.", focus: 3}
+
+  - kind: figure
+    chapter: "Từ vựng 1: sở thích và mong muốn"
+    heading: "Vocabulary 1a · What can you remember about Melek and Fiona? Make sentences"
+    heading_vi: "Bảng tr. 21 — tạm dừng video và nói sáu câu, không xem lại hồ sơ"
+    image: {pdf: course-book, page: 22, clip: [165, 527, 538, 583]}
+    items:
+      - {box: [212, 531, 535, 547]}
+      - {box: [212, 547.5, 535, 564]}
+      - {box: [212, 564.5, 535, 580.5]}
+    lines:
+      - {emma: "Exercise 1a. Look at the table.", say: "Exercise one eigh. Look at the table.", vi: "Nhìn bảng."}
+      - {tom: "Melek is interested in … Fiona is interested in …", focus: 0, vi: "thích, quan tâm tới …"}
+      - {mai: "Melek would like to go to … Fiona would like to go to …", focus: 1, vi: "muốn đi tới …"}
+      - {tom: "Melek wants to … Fiona wants to …", focus: 2, vi: "muốn làm gì"}
+      - {emma: "Pause the video and make six sentences.", vi: "Tạm dừng video và nói sáu câu.", pause: 1.5}
+
+  - kind: blanks
+    heading: "Vocabulary 1a and b · Check your sentences"
+    heading_vi: "Viết câu trả lời rồi so với hồ sơ; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Melek is interested in ___.", answer: "music, cinema and football"}
+      - {n: 2, q: "Fiona is interested in ___.", answer: "music and dance"}
+      - {n: 3, q: "Melek would like to go to ___.", answer: "Cuba and Ireland"}
+      - {n: 4, q: "Fiona would like to go to ___.", answer: "China, Sweden and the USA"}
+      - {n: 5, q: "Melek wants to ___.", answer: "learn languages"}
+      - {n: 6, q: "Fiona wants to ___.", answer: "learn salsa and get a good job"}
+    lines:
+      - {emma: "Exercise 1b. Check with the profiles. Pause the video and write the answers.", say: "Exercise one bee. Check with the profiles. Pause the video and write the answers.", vi: "Kiểm tra với hồ sơ. Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "Melek is interested in music, cinema and football.", focus: 0}
+      - {tom: "Fiona is interested in music and dance.", focus: 1, vi: "dance = nhảy múa"}
+      - {mai: "Melek would like to go to Cuba and Ireland.", say: "Melek would like to go to Cuba and Eye-er-land.", focus: 2}
+      - {tom: "Fiona would like to go to China, Sweden and the USA.", say: "Fiona would like to go to China, Sweden and the you ess eigh.", focus: 3}
+      - {mai: "Melek wants to learn languages.", focus: 4}
+      - {tom: "And Fiona wants to learn salsa and get a good job.", focus: 5}
+
+  - kind: compare
+    heading: "Vocabulary 1 · Three ways to talk about you"
+    heading_vi: "Nghe và nhắc lại. I'd like = I would like"
+    items:
+      - {title: "I'm interested in …", title_vi: "+ danh từ / -ing", lines: ["music", "football", "meeting people"]}
+      - {title: "I'd like to …", title_vi: "+ động từ", lines: ["go to Cuba", "go to Ireland", "see China"]}
+      - {title: "I want to …", title_vi: "+ động từ", lines: ["learn languages", "get a good job", "learn salsa"]}
+    lines:
+      - {emma: "I'm interested in music. I'm interested in meeting people.", focus: 0, vi: "Tôi thích âm nhạc. Tôi thích gặp gỡ mọi người.", pause: 1.2}
+      - {emma: "I'd like to go to Cuba.", focus: 1, vi: "Tôi muốn đi Cuba (lịch sự, mong ước).", pause: 1.2}
+      - {emma: "I want to learn languages.", focus: 2, vi: "Tôi muốn học ngoại ngữ.", pause: 1.2}
+
+  - kind: pairs
+    chapter: "Tính từ trái nghĩa"
+    heading: "Notice · Adjectives on page 20: what are the opposites?"
+    heading_vi: "Look again 5, trang 25. Tạm dừng video và nối; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "a comfortable sofa", answer: c}
+      - {n: 2, q: "a friendly family", answer: a}
+      - {n: 3, q: "a beautiful city", answer: d}
+      - {n: 4, q: "in the same street", answer: b}
+    options:
+      - {k: a, text: "unfriendly"}
+      - {k: b, text: "different"}
+      - {k: c, text: "uncomfortable"}
+      - {k: d, text: "ugly"}
+    lines:
+      - {emma: "Four adjectives from the profiles: comfortable, friendly, beautiful, the same. Match them with their opposites. Pause the video and try.", vi: "Bốn tính từ trong hồ sơ. Nối với từ trái nghĩa. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Comfortable, uncomfortable.", focus: 0, vi: "thoải mái – không thoải mái"}
+      - {mai: "Friendly, unfriendly.", focus: 1, vi: "thân thiện – không thân thiện"}
+      - {tom: "Beautiful, ugly.", focus: 2, vi: "đẹp – xấu"}
+      - {mai: "The same, different.", focus: 3, vi: "giống nhau – khác nhau"}
+
+  - kind: bullets
+    chapter: "Viết 2: hồ sơ của bạn"
+    heading: "Writing 2a · Think about:"
+    heading_vi: "Tạm dừng video và ghi ý bằng tiếng Anh"
+    items:
+      - {en: "things you are interested in", vi: "music, football, cinema, dance …"}
+      - {en: "things you want to do / would like to do", vi: "learn to cook, go to Japan …"}
+    lines:
+      - {emma: "Writing, exercise 2a. Think about two things. Pause the video and make notes.", say: "Writing, exercise two eigh. Think about two things. Pause the video and make notes.", vi: "Nghĩ về hai điều: bạn thích gì, bạn muốn làm gì. Tạm dừng video và ghi ý.", pause: 1.5}
+
+  - kind: bullets
+    heading: "Writing 2b · Write a profile like Melek's or Fiona's for the Sofasurfing website"
+    heading_vi: "Tạm dừng video và viết hồ sơ của bạn theo các ý này"
+    items:
+      - {en: "I'm a … I'm from …", vi: "việc làm, nước"}
+      - {en: "I speak …", vi: "ngôn ngữ"}
+      - {en: "I'm interested in …", vi: "sở thích"}
+      - {en: "I'd like to go to … I want to …", vi: "mong muốn"}
+      - {en: "I live in … My home town is … It's …", vi: "nơi ở, quê"}
+      - {en: "My family is …", vi: "gia đình"}
+    lines:
+      - {emma: "Exercise 2b. Now write your profile for the website. Use Melek's and Fiona's profiles. Pause the video and write.", say: "Exercise two bee. Now write your profile for the website. Yooz Melek's and Fiona's profiles. Pause the video and write.", vi: "Viết hồ sơ của bạn cho trang web, theo mẫu của Melek và Fiona. Tạm dừng video và viết.", pause: 1.5}
+
+  - kind: letter
+    chapter: "Viết 3a: đọc hồ sơ của người khác"
+    heading: "Writing 3a · Read other students' profiles: Tom"
+    heading_vi: "So với hồ sơ của bạn"
+    roles: {tom: speaker}
+    items:
+      - {text: "I'm a business student. I'm from Vietnam, and I speak Vietnamese and English.", note: "việc học, ngôn ngữ"}
+      - {text: "I'm interested in food, films and basketball.", note: "sở thích"}
+      - {text: "I'd like to go to Australia, and I want to learn to cook.", note: "mong muốn"}
+      - {text: "I live in a small flat with two friends. We have a comfortable sofa!", note: "nơi ở"}
+      - {text: "My home town is Da Lat. It's beautiful, and it isn't very hot.", note: "quê"}
+      - {text: "My family is very friendly. My mother has a flower shop.", note: "gia đình"}
+    lines:
+      - {read: tom, focus: 0, pause: 0.3}
+      - {read: tom, focus: 1, pause: 0.3}
+      - {read: tom, focus: 2, pause: 0.3}
+      - {read: tom, focus: 3, say: "I liv in a small flat with two friends. We have a comfortable sofa!", pause: 0.3}
+      - {read: tom, focus: 4, pause: 0.3}
+      - {read: tom, focus: 5}
+
+  - kind: letter
+    heading: "Writing 3a · Read other students' profiles: Mai"
+    heading_vi: "So với hồ sơ của bạn"
+    roles: {mai: speaker}
+    items:
+      - {text: "I'm a teacher. I'm from Vietnam. I speak Vietnamese, English and a bit of French.", note: "việc làm, ngôn ngữ"}
+      - {text: "I'm interested in food, music and old films.", note: "sở thích"}
+      - {text: "I'd like to go to Japan, and I want to write a book for my students.", note: "mong muốn"}
+      - {text: "I live in a small house in Hue, next door to my grandmother.", note: "next door to = sát nhà"}
+      - {text: "My home town is quiet and friendly. It has lots of good food.", note: "quê"}
+      - {text: "No smokers, please.", note: "không hút thuốc"}
+    lines:
+      - {read: mai, focus: 0, pause: 0.3}
+      - {read: mai, focus: 1, pause: 0.3}
+      - {read: mai, focus: 2, pause: 0.3}
+      - {read: mai, focus: 3, say: "I liv in a small house in Whey, next door to my grandmother.", pause: 0.3}
+      - {read: mai, focus: 4, pause: 0.3}
+      - {read: mai, focus: 5}
+
+  - kind: qa
+    chapter: "Viết 3b: kể về hai người"
+    heading: "Writing 3b · Tell a partner about the two people"
+    heading_vi: "Mẫu trong sách: Magda and Kuba are interested in languages and Kuba's also interested in … Tạm dừng và trả lời trước"
+    items:
+      - {q: "What are Tom and Mai interested in?", a: "Tom and I are interested in food, and I'm also interested in music.", ask: emma, by: mai}
+      - {q: "Where would they like to go?", a: "I'd like to go to Australia, and Mai would like to go to Japan.", ask: emma, by: tom}
+      - {q: "What does Tom want to do?", a: "He wants to learn to cook.", ask: emma, by: mai}
+      - {q: "And where does Mai live?", a: "She lives in Hue, next door to her grandmother.", ask: emma, by: tom}
+    lines:
+      - {emma: "What are Tom and Mai interested in?", say: "What are Tom and My interested in?", focus: 0, vi: "Tom và Mai thích gì?", pause: 1.5}
+      - {mai: "Tom and I are interested in food, and I'm also interested in music.", reveal: 0}
+      - {emma: "Where would they like to go?", focus: 1, vi: "Họ muốn đi đâu?", pause: 1.5}
+      - {tom: "I'd like to go to Australia, and Mai would like to go to Japan.", say: "I'd like to go to Australia, and My would like to go to Japan.", reveal: 1}
+      - {emma: "What does Tom want to do?", focus: 2, vi: "Tom muốn làm gì?", pause: 1.5}
+      - {mai: "He wants to learn to cook.", reveal: 2}
+      - {emma: "And where does Mai live?", say: "And where does Mai liv?", focus: 3, vi: "Còn Mai sống ở đâu?", pause: 1.5}
+      - {tom: "She lives in Hue, next door to her grandmother.", say: "She livz in Whey, next door to her grandmother.", reveal: 3}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Interests and wants"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời thành tiếng"
+    items:
+      - {q: "What are you interested in?", hint: "I'm interested in … and …"}
+      - {q: "Where would you like to go?", hint: "I'd like to go to …"}
+      - {q: "What do you want to learn?", hint: "I want to learn …"}
+      - {q: "Where do you live?", hint: "I live in … with …"}
+      - {q: "Tell me about your family.", hint: "My … lives in … He / She has …"}
+    lines:
+      - {emma: "Now you. Tell us about you. Pause after each question and speak.", vi: "Đến lượt bạn. Kể về bạn. Tạm dừng sau mỗi câu và nói."}
+      - {tom: "What are you interested in?", focus: 0, vi: "Bạn thích gì?", pause: 1}
+      - {mai: "Where would you like to go?", focus: 1, vi: "Bạn muốn đi đâu?", pause: 1}
+      - {tom: "What do you want to learn?", focus: 2, vi: "Bạn muốn học gì?", pause: 1}
+      - {mai: "Where do you live?", say: "Where do you liv?", focus: 3, vi: "Bạn sống ở đâu?", pause: 1}
+      - {emma: "Tell me about your family.", focus: 4, vi: "Kể về gia đình bạn.", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "comfortable", pos: "adj", vi: "thoải mái, êm — a comfortable sofa"}
+      - {w: "dance", pos: "n", vi: "nhảy múa — Fiona is interested in dance."}
+      - {w: "for", pos: "prep", vi: "vì, cho (mục đích) — He comes here for work."}
+      - {w: "friendly", pos: "adj", vi: "thân thiện"}
+      - {w: "interested in", pos: "adj", vi: "quan tâm, thích — I'm interested in music."}
+      - {w: "sofa", pos: "n", vi: "ghế sofa"}
+      - {w: "stay", pos: "v", vi: "ở lại, ở trọ — Friends often stay with me."}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "comfortable", focus: 0}
+      - {emma: "dance", focus: 1}
+      - {emma: "for", focus: 2}
+      - {emma: "friendly", focus: 3}
+      - {emma: "interested in", focus: 4}
+      - {emma: "sofa", focus: 5}
+      - {emma: "stay", focus: 6}
+      - {emma: "Well done! In the next video, you take care of a guest.", vi: "Giỏi lắm! Video sau: bạn tiếp một vị khách."}

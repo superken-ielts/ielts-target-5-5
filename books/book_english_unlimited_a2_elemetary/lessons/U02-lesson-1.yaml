@@ -1,18 +1,16 @@
-# Unit 2 · Away from home — Bài 2.1 (Coursebook tr. 18–19): I miss my friends, Would you like …? Phiên U02-lesson-1.
+# Unit 2 · Away from home — Bài 2.1 (Coursebook tr. 18–19): I miss my friends, Would you like …? Phiên U02-lesson-1. Làm lại ở đợt 73 theo khuôn của Unit 5–14.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U02-lesson-1.yaml
-# Nguồn: trang 18–19; đáp án theo Teacher's Book tr. 31–32 (1a: A snow, B sun, C food, D rabbits; 1b: Carly snow, Paula
-# sun, Khalid food, Angharad rabbits; 3: Carly ở Nhật, Scott ở Canada; 4a: newspapers, magazines, boots, a winter coat,
-# a rucksack; 4b: vui vẻ mang newspapers, (magazines), a rucksack — không muốn mang boots (mua ở Nhật được), winter coat
-# (nặng, vali đầy); Vocabulary 1: offers → Yes, please / No, thanks, requests → OK, All right, No, sorry, Yes, of course,
-# No problem, No, I'm afraid not; Grammar 3a: 3 a, 4 an, 5 some, 6 a, 7 a, 8 an, 9 some, 10 some).
-# Audio gốc: 1.21 (bốn người, phát từng người), 1.22 (Carly và Scott, phát nguyên bài rồi phát lại hai câu), 1.23 (từng
-# cụm a / an / some), 1.24 (từng từ, trọng âm). Mốc lấy từ work/transcripts/*.json.
-# Ảnh: tranh A–D trang 18 (PDF trang 19), dải 4 tranh xếp thành lưới 2×2.
+# Nguồn: trang 18–19 (bốn lời kể, email của Scott, khung lời mời – lời nhờ, hai tình huống chép nguyên văn); đáp án theo Teacher's Book tr. 31–32 (1a: A snow, B sun, C food,
+# D rabbits; 1b: snow, food, sun, rabbits; 3: Carly ở Nhật, Scott ở Canada; 4a: newspapers, magazines, boots, a winter coat, a rucksack; 4b: vui lòng mang newspapers,
+# (magazines), a rucksack, không muốn mang boots, winter coat; Vocabulary 1: offers – No, thanks. Yes, please.; requests – các câu còn lại; Grammar 3: a, an, some, a, a, an, some, some).
+# Audio gốc: 1.21 (bốn người nhớ nhà), 1.22 (Carly và Scott nói chuyện điện thoại), 1.23 (mười cụm từ), 1.24 (âm tiết). Ai nói câu nào trong 1.22: xác định bằng giọng nói.
+# Hình trong sách: bốn ảnh A–D, ảnh và lời của bốn người, email của Scott, khung Offers / Requests / Answers, mười ảnh a – an – some, hai tình huống tr. 19.
+# Lời ghi tr. 149 và Grammar reference tr. 133 không có trong bản quét: bài 4c đọc theo lời chép từ audio. Tính từ trái nghĩa: Look again 5 (tr. 25), lấy từ 1.22.
 id: U02-lesson-1
 activity: U02-lesson-1
 title: "Unit 2 · Away from home"
-subtitle: "Listening · I miss my friends: offers, requests, a / an / some"
-title_vi: "Nhớ nhà; nghe Carly và Scott gọi điện; mời và nhờ; a / an / some; trọng âm từ (trang 18–19, audio 1.21–1.24)"
+subtitle: "Listening · I miss my friends; Would you like …? offers, requests, a / an / some"
+title_vi: "Nhớ gì khi xa nhà, cuộc gọi của Carly và Scott, mời và nhờ, a / an / some, âm tiết (trang 18–19, audio 1.21–1.24)"
 tag: "EU A2 · UNIT 2"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -23,163 +21,413 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Welcome to Unit 2: Away from home. In this lesson, we listen to people who miss things from home, and to a phone call."
-        say: "Welcome to Unit two: Away from home. In this lesson, we listen to people who miss things from home, and to a phone call."
-        vi: "Unit 2: Away from home — Xa nhà. Bài này nghe những người nhớ nhà và một cuộc gọi điện thoại."
-      - emma: "Then we learn to make offers and requests, and a, an and some."
-        vi: "Rồi học cách mời, cách nhờ, và a / an / some."
-      - mai: "Away from home? I know that feeling!"
-        vi: "Xa nhà à? Mình hiểu cảm giác đó!"
+      - {emma: "Welcome to Unit 2: Away from home. Today: what people miss when they're away from home, and how to offer things and ask for things.", say: "Welcome to Unit two: Away from home. Today: what people miss when they're away from home, and how to offer things and ask for things.", vi: "Unit 2: xa nhà. Hôm nay: người ta nhớ gì khi xa nhà, cách mời và cách nhờ."}
+      - {tom: "I live in Ho Chi Minh City, but my home is Da Lat. I miss it!", say: "I live in Ho Chee Min City, but my home is Dah Lot. I miss it!", vi: "miss = nhớ"}
 
-  - kind: match
-    chapter: "Bài 1a: tìm trong tranh"
+  - kind: figure
+    chapter: "Nghe 1a: bốn ảnh"
     heading: "Listening 1a · Find these things in pictures A–D"
-    heading_vi: "Tìm trong tranh A–D: sun (mặt trời), snow (tuyết), rabbits (thỏ), food (đồ ăn)"
-    image: {pdf: course-book, page: 19, clip: [13.2, 226.8, 533.4, 348.6], grid: 4}
-    items:
-      - {n: 1, q: "sun", answer: B}
-      - {n: 2, q: "snow", answer: A}
-      - {n: 3, q: "rabbits", answer: D}
-      - {n: 4, q: "food", answer: C}
+    heading_vi: "sun = mặt trời, nắng · snow = tuyết · rabbits = thỏ · food = đồ ăn. Tạm dừng video và tìm trong ảnh tr. 18"
+    image: {pdf: course-book, page: 19, clip: [12, 226, 533, 350]}
     lines:
-      - emma: "Look at pictures A to D. Find these things: sun, snow, rabbits, food."
-        say: "Look at pictures eigh to dee. Find these things: sun, snow, rabbits, food."
-        vi: "Nhìn tranh A–D và tìm: mặt trời, tuyết, thỏ, đồ ăn."
-      - {tom: "Picture A is snow. Picture B is the sun.", say: "Picture eigh is snow. Picture bee is the sun.", reveal: [2, 1], vi: "Tranh A là tuyết, tranh B là mặt trời."}
-      - {tom: "C is food, and D is rabbits.", say: "See is food, and dee is rabbits.", reveal: [4, 3], vi: "C là đồ ăn, D là thỏ."}
+      - {emma: "Exercise 1a. Find these four things in the pictures: sun, snow, rabbits, food. Pause the video and look.", say: "Exercise one eigh. Find these four things in the pictures: sun, snow, rabbits, food. Pause the video and look.", vi: "Tìm bốn thứ này trong ảnh. Tạm dừng video và nhìn.", pause: 1.5}
 
   - kind: blanks
-    chapter: "Nghe 1.21: ai nhớ gì?"
-    heading: "Listening 1b–c · Who misses each thing?"
-    heading_vi: "Đoán chữ còn thiếu (sun, snow, rabbits, food), rồi nghe 1.21 để kiểm tra"
+    heading: "Listening 1a · Pictures A–D"
+    heading_vi: "Đáp án hiện cùng lúc"
     items:
-      - {n: 1, q: "When I'm in Japan, away from home, I really miss the ___ in winter.", answer: "snow", hint: "Carly, Canada"}
-      - {n: 2, q: "When I'm not at home, I really miss the ___, I miss my friends.", answer: "sun", hint: "Paula, Argentina"}
-      - {n: 3, q: "I also miss the ___. Sudanese food is really nice.", answer: "food", hint: "Khalid, Sudan"}
-      - {n: 4, q: "When I'm away from home, I really miss my family, my ___ and the food.", answer: "rabbits", hint: "Angharad, Switzerland"}
+      - {n: A, q: "___", answer: "snow"}
+      - {n: B, q: "___", answer: "sun"}
+      - {n: C, q: "___", answer: "food"}
+      - {n: D, q: "___", answer: "rabbits"}
     lines:
-      - emma: "Now read the quotes. Who misses each thing? Guess first, then listen to check."
-        vi: "Đọc các câu trích: ai nhớ điều gì? Đoán trước rồi nghe để kiểm tra."
-        pause: 1.5
-      - {track: "1.21", start: 3.3, end: 17.9, note: "1.21 · Carly, from Canada", focus: 0, reveal: 1}
-      - {track: "1.21", start: 20.0, end: 28.2, note: "1.21 · Paula, from Argentina", focus: 1, reveal: 2}
-      - {track: "1.21", start: 30.2, end: 39.9, note: "1.21 · Khalid, from Sudan", focus: 2, reveal: 3}
-      - {track: "1.21", start: 42.1, end: 49.3, note: "1.21 · Angharad, from Switzerland", focus: 3, reveal: 4}
-      - emma: "Miss means you are sad because something is not with you. What do you miss when you're away from home, Mai?"
-        vi: "miss = nhớ (vì không có bên mình). Mai, khi xa nhà bạn nhớ gì?"
-      - mai: "When I'm away from home, I really miss my mum's cooking, and the rain in Hue!"
-        say: "When I'm away from home, I really miss my mum's cooking, and the rain in Whey!"
-        vi: "Khi xa nhà, mình rất nhớ cơm mẹ nấu, và cả mưa Huế!"
-      - emma: "Now you. Say two or three things you miss."
-        vi: "Đến lượt bạn: nói hai, ba điều bạn nhớ khi xa nhà."
-
-  - kind: letter
-    chapter: "Email của Scott"
-    heading: "Reading 3 · Scott's email"
-    heading_vi: "Carly ở đâu? Scott ở đâu?"
-    roles: {emma: teacher, tom: Scott}
-    items:
-      - {text: "Hi Carly,"}
-      - {text: "My flight arrives at Tokyo Narita airport at 9am on Friday.", note: "Scott flies to Japan"}
-      - {text: "Would you like anything from Canada? Phone me!", note: "an offer"}
-      - {text: "Scott"}
-    lines:
-      - emma: "Carly has a brother, Scott. Read his email. Where's Carly? Where's Scott?"
-        vi: "Carly có anh trai là Scott. Đọc email của anh ấy: Carly ở đâu? Scott ở đâu?"
-      - {read: tom, focus: 0}
-      - {read: tom, focus: 1, say: "My flight arrives at Tokyo Narita airport at nine eigh em on Friday."}
-      - {read: tom, focus: 2}
-      - {read: tom, focus: 3}
-      - {emma: "So Carly is in Japan, and Scott is in Canada. He's going to visit her.", focus: 1, vi: "Carly ở Nhật, Scott ở Canada — anh ấy sắp sang thăm em gái."}
+      - {emma: "Here are all the answers.", reveal: ["A", "B", "C", "D"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Picture A: snow. They're cold!", say: "Picture {{A}}: snow. They're cold!", focus: 0, vi: "snow = tuyết"}
+      - {mai: "Picture B: sun.", say: "Picture {{B}}: sun.", focus: 1, vi: "sun = mặt trời, nắng"}
+      - {tom: "Picture C: food.", say: "Picture {{C}}: food.", focus: 2, vi: "food = đồ ăn"}
+      - {mai: "And picture D: rabbits. I like rabbits!", say: "And picture {{D}}: rabbits. I like rabbits!", focus: 3, vi: "rabbit = con thỏ"}
 
   - kind: blanks
-    chapter: "Nghe 1.22: Carly và Scott"
-    heading: "Listening 4a · Tick the things they talk about"
-    heading_vi: "Audio 1.22 — Carly và Scott nói chuyện điện thoại về những thứ nào?"
+    chapter: "Nghe 1b: họ nhớ gì? — 1.21"
+    heading: "Listening 1b · Can you guess who misses each thing? Complete the sentences"
+    heading_vi: "sun · snow · rabbits · food. Tạm dừng video và đoán, rồi nghe; đáp án hiện sau khi nghe xong"
     items:
-      - {n: 1, q: "newspapers: ___", answer: "yes"}
-      - {n: 2, q: "magazines: ___", answer: "yes"}
-      - {n: 3, q: "a camera: ___", answer: "no"}
-      - {n: 4, q: "boots: ___", answer: "yes"}
-      - {n: 5, q: "a winter coat: ___", answer: "yes"}
-      - {n: 6, q: "two books: ___", answer: "no"}
-      - {n: 7, q: "a rucksack: ___", answer: "yes"}
+      - {n: 1, q: "Carly, from Canada: I really miss the ___ in winter and my brother, Scott.", answer: "snow"}
+      - {n: 2, q: "Paula, from Argentina: When I'm not at home, I really miss the ___.", answer: "sun"}
+      - {n: 3, q: "Khalid, from Sudan: I also miss the ___. Sudanese food is really nice.", answer: "food"}
+      - {n: 4, q: "Angharad, from Switzerland: I really miss my family, my ___ and the food.", answer: "rabbits"}
     lines:
-      - emma: "Now listen to Carly and Scott on the phone. Tick the things they talk about. Boots are big shoes for winter. A rucksack is a big bag for your back."
-        vi: "Nghe Carly và Scott gọi điện, đánh dấu những thứ họ nói tới. boots = giày cao cổ; rucksack = ba lô."
-      - {track: "1.22", start: 3.0, end: 80.9, note: "1.22 · Carly and Scott"}
-      - {tom: "They talk about newspapers, magazines, boots, a winter coat and a rucksack.", reveal: [1, 2, 4, 5, 7], vi: "Họ nói về báo, tạp chí, giày cao cổ, áo khoác mùa đông và ba lô."}
-      - {emma: "Right. Not a camera, and not books.", reveal: [3, 6], vi: "Đúng. Không có máy ảnh, không có sách."}
+      - {emma: "Exercise 1b. These four people are away from home. Who misses each thing? Pause the video and guess.", say: "Exercise one bee. These four people are away from home. Who misses each thing? Pause the video and guess.", vi: "Bốn người này đang xa nhà. Ai nhớ thứ gì? Tạm dừng video và đoán.", pause: 1.5}
+      - {emma: "Exercise 1c. Listen and check.", say: "Exercise one see. Listen and check.", vi: "Bài 1c: nghe để kiểm tra."}
+      - {track: "1.21", start: 3.35, end: 28.0, note: "1.21 · Carly, Paula", pause: 0.4, sub: [
+          [3.35, "Carly"],
+          [5.25, "Carly: I'm from Canada, but I live and work in Japan."],
+          [9.05, "Carly: When I'm in Japan, away from home, I really miss the snow in winter."],
+          [15.05, "Carly: Erm, and my brother, Scott."],
+          [20.15, "Paula"],
+          [22.45, "Paula: When I'm not at home, erm, I really miss the sun, I miss my friends, and especially I miss my dog."]]}
+      - {track: "1.21", start: 30.35, end: 49.1, note: "1.21 · Khalid, Angharad", sub: [
+          [30.35, "Khalid"],
+          [32.45, "Khalid: When I'm away from home, I really miss my mother and my sister."],
+          [36.55, "Khalid: I also miss the food, Sudanese food is really nice."],
+          [42.25, "Angharad"],
+          [44.45, "Angharad: When I'm away from home, I really miss my family, my rabbits and the food."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Carly misses the snow.", say: "Carly misses the snow.", focus: 0, vi: "misses: she + miss + es"}
+      - {mai: "Paula misses the sun.", focus: 1}
+      - {tom: "Khalid misses the food.", focus: 2}
+      - {mai: "And Angharad misses her rabbits.", say: "And Ang-harrad misses her rabbits.", focus: 3}
 
-  - kind: compare
-    chapter: "Bài 4b: Scott có vui không?"
-    heading: "Listening 4b · What's Scott happy to bring?"
-    heading_vi: "Scott vui vẻ mang gì? Không muốn mang gì, vì sao?"
+  - kind: figure
+    chapter: "Nghe và đọc: Carly"
+    heading: "Listening 1 · Read and listen again: Carly"
+    heading_vi: "Lời tr. 18 — away from home = xa nhà; really miss = rất nhớ; in winter = vào mùa đông"
+    image: {pdf: course-book, page: 19, clip: [138, 356, 524, 434]}
     items:
-      - {title: "Happy to bring", title_vi: "Vui vẻ mang", lines: ["newspapers: Yeah, OK.", "magazines: Would you like some magazines? — No, thanks.", "Carly's old rucksack"]}
-      - {title: "Not happy to bring", title_vi: "Không muốn mang", lines: ["boots: you can buy boots in Japan", "a winter coat: it's really heavy, and his suitcase is full"]}
+      - {box: [229, 367, 512, 416.5]}
     lines:
-      - emma: "What's Scott happy to bring? What's he not happy to bring?"
-        vi: "Scott vui vẻ mang gì, không muốn mang gì?"
-      - {tom: "He's happy to bring newspapers. He offers magazines too, but Carly says no, thanks.", focus: 0, vi: "Anh ấy vui vẻ mang báo, còn mời mang thêm tạp chí nhưng Carly không cần."}
-      - {tom: "He isn't happy to bring the boots, because you can buy boots in Japan.", focus: 1, vi: "Anh ấy không muốn mang giày vì ở Nhật cũng mua được."}
-      - {tom: "And the winter coat is really heavy, and his suitcase is full.", focus: 1, vi: "Áo khoác thì nặng, vali lại đầy."}
-      - {emma: "But in the end he says all right. He brings the coat in Carly's old rucksack.", focus: 0, vi: "Nhưng cuối cùng anh ấy đồng ý, mang áo khoác trong chiếc ba lô cũ của Carly."}
+      - {track: "1.21", start: 5.25, end: 17.7, note: "1.21 · Carly", focus: 0, pause: 0.4, sub: [
+          [5.25, "Carly: I'm from Canada, but I live and work in Japan."],
+          [9.05, "Carly: When I'm in Japan, away from home, I really miss the snow in winter."],
+          [15.05, "Carly: Erm, and my brother, Scott."]]}
+      - {emma: "I miss: I want to see it again. Say it with me: I miss the snow. I miss my brother.", focus: 0, vi: "miss = nhớ (muốn gặp lại). Đọc theo: I miss the snow. I miss my brother.", pause: 1.2}
 
-  - kind: compare
-    chapter: "Mời và nhờ"
-    heading: "Vocabulary 1 · Offers and requests"
-    heading_vi: "Mời (offer) và nhờ / xin (request) — trả lời thế nào?"
+  - kind: figure
+    heading: "Listening 1 · Read and listen again: Paula"
+    heading_vi: "Lời tr. 18 — especially = đặc biệt là"
+    image: {pdf: course-book, page: 19, clip: [30, 414, 196, 561]}
     items:
-      - {title: "Offers", title_vi: "Mời", lines: ["Would you like some magazines?", "Would you like anything from home?"]}
-      - {title: "Requests", title_vi: "Nhờ, xin", lines: ["Can I / Could I use your old rucksack?", "Can you / Could you bring my winter coat?"]}
-      - {title: "Answers", title_vi: "Trả lời", lines: ["offer: Yes, please. · No, thanks.", "request: OK. · All right. · Yes, of course. · No problem.", "No, sorry. · No, I'm afraid not."]}
+      - {box: [34, 503.5, 190, 553]}
     lines:
-      - emma: "Let's look at the language. Scott makes an offer: Would you like some magazines? Listen to Carly's answer."
-        focus: 0
-        vi: "Scott mời: Would you like some magazines? Nghe Carly trả lời."
-      - {track: "1.22", start: 16.2, end: 19.6, note: "1.22 · an offer", focus: 0}
-      - emma: "Now a request: Can I use your old rucksack? Listen."
-        focus: 1
-        vi: "Còn đây là lời xin: Can I use your old rucksack?"
-      - {track: "1.22", start: 74.4, end: 78.3, note: "1.22 · a request", focus: 1}
-      - emma: "To answer an offer, say Yes, please, or No, thanks. To answer a request: OK, All right, Yes, of course, No problem. Or No, sorry, or No, I'm afraid not."
-        focus: 2
-        vi: "Đáp lời mời: Yes, please / No, thanks. Đáp lời nhờ: OK, All right, Yes, of course, No problem — hoặc No, sorry / No, I'm afraid not."
-      - tom: "So I don't say Yes, please to a request?"
-        vi: "Vậy với lời nhờ thì không nói Yes, please à?"
-      - emma: "That's right. Can I use your phone? Yes, of course. Not Yes, please."
-        vi: "Đúng. Can I use your phone? — Yes, of course, không phải Yes, please."
+      - {track: "1.21", start: 22.45, end: 28.0, note: "1.21 · Paula", focus: 0, pause: 0.4, sub: [
+          [22.45, "Paula: When I'm not at home, erm, I really miss the sun, I miss my friends, and especially I miss my dog."]]}
+      - {tom: "Say it with me: especially, I miss my dog.", focus: 0, vi: "especially = nhất là", pause: 1.2}
+
+  - kind: figure
+    heading: "Listening 1 · Read and listen again: Khalid"
+    heading_vi: "Lời tr. 18 — also = cũng; Sudanese = của Sudan"
+    image: {pdf: course-book, page: 19, clip: [204, 430, 424, 572]}
+    items:
+      - {box: [279, 438.5, 416, 500]}
+    lines:
+      - {track: "1.21", start: 32.45, end: 39.8, note: "1.21 · Khalid", focus: 0, pause: 0.4, sub: [
+          [32.45, "Khalid: When I'm away from home, I really miss my mother and my sister."],
+          [36.55, "Khalid: I also miss the food, Sudanese food is really nice."]]}
+      - {mai: "Say it with me: I also miss the food.", focus: 0, vi: "also = cũng", pause: 1.2}
+
+  - kind: figure
+    heading: "Listening 1 · Read and listen again: Angharad"
+    heading_vi: "Lời tr. 18 — family = gia đình"
+    image: {pdf: course-book, page: 19, clip: [340, 434, 537, 580]}
+    items:
+      - {box: [358, 524, 491, 573]}
+    lines:
+      - {track: "1.21", start: 44.45, end: 49.1, note: "1.21 · Angharad", focus: 0, sub: [
+          [44.45, "Angharad: When I'm away from home, I really miss my family, my rabbits and the food."]]}
 
   - kind: qa
-    chapter: "Bài 2: mời và nhờ thêm"
-    heading: "Vocabulary 2 · Make more offers and requests"
-    heading_vi: "Nghe câu mời / nhờ, tạm dừng video để trả lời, rồi nghe câu trả lời mẫu"
+    chapter: "Nói 2: bạn nhớ gì?"
+    heading: "Speaking 2 · What do you miss when you're away from home?"
+    heading_vi: "Mẫu trong sách: When I'm away from home, I really miss the seafood. Tạm dừng và trả lời trước"
     items:
-      - {q: "Would you like something to eat?", a: "Yes, please. I'm really hungry!", ask: tom, by: mai}
-      - {q: "Can I use your dictionary?", a: "Yes, of course. Here you are.", ask: mai, by: tom}
-      - {q: "Could you spell your name, please?", a: "Yes, of course. M-A-I, Mai.", ask: tom, by: mai}
-      - {q: "Could you open the window?", a: "No, I'm afraid not. It's very cold today!", ask: mai, by: tom}
+      - {q: "Exercise 2. Tom, what do you miss when you're away from home?", a: "I miss my family, and I miss the cool weather in Da Lat.", ask: emma, by: tom}
+      - {q: "And you, Mai?", a: "When I'm away from home, I really miss the food in Hue.", ask: emma, by: mai}
+      - {q: "What about you, Emma? You're a long way from home!", a: "I miss my family, and English tea. And sometimes I miss the rain!", ask: tom, by: emma}
     lines:
-      - emma: "Exercise 2. Tom and Mai make more offers and requests. Answer first, then listen."
-        say: "Exercise two. Tom and Mai make more offers and requests. Answer first, then listen."
-        vi: "Bài 2: Tom và Mai mời, nhờ nhau. Bạn trả lời trước rồi nghe."
-      - {tom: "Would you like something to eat?", focus: 0, pause: 1.5}
-      - {mai: "Yes, please. I'm really hungry!", reveal: 0}
-      - {mai: "Can I use your dictionary?", focus: 1, pause: 1.5}
-      - {tom: "Yes, of course. Here you are.", reveal: 1}
-      - {tom: "Could you spell your name, please?", focus: 2, pause: 1.5}
-      - {mai: "Yes, of course. M-A-I, Mai.", say: "Yes, of course. em. eigh. eye. My.", reveal: 2}
-      - {mai: "Could you open the window?", focus: 3, pause: 1.5}
-      - {tom: "No, I'm afraid not. It's very cold today!", reveal: 3}
+      - {emma: "Exercise 2. Tom, what do you miss when you're away from home?", say: "Exercise two. Tom, what do you miss when you're away from home?", focus: 0, vi: "Bài 2: Tom nhớ gì khi xa nhà?", pause: 1.5}
+      - {tom: "I miss my family, and I miss the cool weather in Da Lat.", say: "I miss my family, and I miss the cool weather in Dah Lot.", reveal: 0}
+      - {emma: "And you, Mai?", say: "And you, My?", focus: 1, vi: "Còn Mai?", pause: 1.5}
+      - {mai: "When I'm away from home, I really miss the food in Hue.", say: "When I'm away from home, I really miss the food in Whey.", reveal: 1}
+      - {tom: "What about you, Emma? You're a long way from home!", focus: 2, vi: "Còn Emma? Cô ở rất xa nhà!", pause: 1.5}
+      - {emma: "I miss my family, and English tea. And sometimes I miss the rain!", reveal: 2, vi: "Mình nhớ gia đình và trà Anh. Thỉnh thoảng nhớ cả mưa nữa!"}
+
+  - kind: figure
+    chapter: "Đọc 3: email của Scott"
+    heading: "Reading 3 · Read the email. Where's Carly? Where's Scott?"
+    heading_vi: "Email tr. 18 — flight = chuyến bay; arrive = đến nơi; airport = sân bay"
+    image: {pdf: course-book, page: 19, clip: [243, 627, 530, 700]}
+    items:
+      - {box: [248, 643.5, 289, 655.5]}
+      - {box: [248, 656.5, 498, 668]}
+      - {box: [248, 669, 417, 679.5]}
+      - {box: [417, 669, 466, 679.5]}
+      - {box: [248, 681, 276, 691]}
+    lines:
+      - {emma: "Exercise 3. Read the email. Where's Carly? Where's Scott?", say: "Exercise three. Read the email. Where's Carly? Where's Scott?", vi: "Đọc email. Carly ở đâu? Scott ở đâu?"}
+      - {tom: "Hi Carly,", focus: 0}
+      - {tom: "My flight arrives at Tokyo Narita airport at 9am on Friday.", say: "My flight arrives at Tokyo Narita airport at nine eigh em on Friday.", focus: 1, vi: "arrive = đến nơi"}
+      - {tom: "Would you like anything from Canada?", focus: 2, vi: "Chị có muốn mang gì từ Canada không?"}
+      - {tom: "Phone me!", focus: 3, vi: "Gọi cho em nhé!"}
+      - {tom: "Scott", focus: 4}
 
   - kind: blanks
-    chapter: "a, an, some — nghe 1.23"
-    heading: "Grammar 3a · Write a, an or some"
-    heading_vi: "Điền a, an hay some — tạm dừng video làm trước, rồi nghe 1.23"
+    heading: "Reading 3 · Where are they?"
+    heading_vi: "Tạm dừng video và trả lời; đáp án hiện cùng lúc"
     items:
-      - {n: 1, q: "___ cup of coffee", answer: "a"}
-      - {n: 2, q: "___ books", answer: "some"}
+      - {n: 1, q: "Where's Carly? She's in ___.", answer: "Japan"}
+      - {n: 2, q: "Where's Scott? He's in ___.", answer: "Canada"}
+    lines:
+      - {emma: "Where are they now? Pause the video and answer.", vi: "Bây giờ họ ở đâu? Tạm dừng video và trả lời.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "Carly is in Japan. She lives and works there.", focus: 0}
+      - {tom: "Scott is in Canada. He visits Carly on Friday.", focus: 1, vi: "Thứ Sáu Scott bay sang thăm Carly."}
+
+  - kind: blanks
+    chapter: "Nghe 4a: họ nói về gì? — 1.22"
+    heading: "Listening 4a · Listen to Carly and Scott on the phone. Tick the things they talk about"
+    heading_vi: "Viết yes hoặc no (newspapers: sách làm mẫu). boots = giày bốt; a winter coat = áo khoác mùa đông; a rucksack = ba lô"
+    items:
+      - {n: 1, q: "magazines ___", answer: "yes"}
+      - {n: 2, q: "a camera ___", answer: "no"}
+      - {n: 3, q: "boots ___", answer: "yes"}
+      - {n: 4, q: "a winter coat ___", answer: "yes"}
+      - {n: 5, q: "two books ___", answer: "no"}
+      - {n: 6, q: "a rucksack ___", answer: "yes"}
+    lines:
+      - {emma: "Exercise 4a. Carly phones Scott. Which things do they talk about? Listen and write yes or no.", say: "Exercise four eigh. Carly phones Scott. Which things do they talk about? Listen and write yes or no.", vi: "Carly gọi cho Scott. Họ nói về những thứ nào? Nghe và viết yes hoặc no."}
+      - {track: "1.22", start: 3.05, end: 80.7, note: "1.22 · Carly và Scott", sub: [
+          [3.05, "Scott: OK. So, would you like anything from home?"],
+          [6.45, "Carly: Can you get some newspapers?"],
+          [9.45, "Carly: The Globe and Mail and The Financial Post are fine."],
+          [14.55, "Scott: Yeah, OK. Would you like some magazines as well?"],
+          [18.65, "Carly: No, thanks."],
+          [21.05, "Carly: And let's see … can you bring my boots? The black ones. They're in my room."],
+          [29.15, "Scott: But you can buy boots in Japan."],
+          [31.95, "Carly: Yeah, but I like those boots. Please?"],
+          [36.25, "Scott: Well, all right. Is that all?"],
+          [39.65, "Carly: Yeah, that's all. Thanks."],
+          [42.15, "Carly: Oh, wait a minute. Could you bring my winter coat, the long brown one?"],
+          [48.55, "Scott: Carly, no. It's really heavy."],
+          [51.65, "Carly: But I really want that coat. It's cold here."],
+          [56.45, "Scott: Yeah, but my suitcase is full."],
+          [59.25, "Carly: You can bring another suitcase."],
+          [62.05, "Scott: I don't have one. And my flight's this afternoon."],
+          [65.95, "Carly: Well, put it in a box or a rucksack."],
+          [69.85, "Scott: A rucksack? Well, OK then. Can I use your old rucksack? It's here."],
+          [77.45, "Carly: Of course. Thanks a lot, Scott."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "They talk about newspapers, magazines, boots, a winter coat and a rucksack.", vi: "rucksack = ba lô"}
+      - {mai: "They don't talk about a camera or books."}
+
+  - kind: blanks
+    chapter: "Nghe 4b: Scott vui lòng mang gì?"
+    heading: "Listening 4b · What's Scott happy to bring? What's he not happy to bring?"
+    heading_vi: "bring = mang đến. Nghe lại và viết happy hoặc not happy; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "newspapers ___", answer: "happy"}
+      - {n: 2, q: "boots ___", answer: "not happy: you can buy boots in Japan"}
+      - {n: 3, q: "a winter coat ___", answer: "not happy: it's heavy, and his suitcase is full"}
+      - {n: 4, q: "a rucksack ___", answer: "happy: he can use it"}
+    lines:
+      - {emma: "Exercise 4b. Listen again. What is Scott happy to bring? What is he not happy to bring? Why not?", say: "Exercise four bee. Listen again. What is Scott happy to bring? What is he not happy to bring? Why not?", vi: "Nghe lại. Scott vui lòng mang gì, không muốn mang gì? Vì sao?"}
+      - {track: "1.22", start: 3.05, end: 80.7, note: "1.22 · Carly và Scott", sub: [
+          [3.05, "Scott: OK. So, would you like anything from home?"],
+          [6.45, "Carly: Can you get some newspapers?"],
+          [9.45, "Carly: The Globe and Mail and The Financial Post are fine."],
+          [14.55, "Scott: Yeah, OK. Would you like some magazines as well?"],
+          [18.65, "Carly: No, thanks."],
+          [21.05, "Carly: And let's see … can you bring my boots? The black ones. They're in my room."],
+          [29.15, "Scott: But you can buy boots in Japan."],
+          [31.95, "Carly: Yeah, but I like those boots. Please?"],
+          [36.25, "Scott: Well, all right. Is that all?"],
+          [39.65, "Carly: Yeah, that's all. Thanks."],
+          [42.15, "Carly: Oh, wait a minute. Could you bring my winter coat, the long brown one?"],
+          [48.55, "Scott: Carly, no. It's really heavy."],
+          [51.65, "Carly: But I really want that coat. It's cold here."],
+          [56.45, "Scott: Yeah, but my suitcase is full."],
+          [59.25, "Carly: You can bring another suitcase."],
+          [62.05, "Scott: I don't have one. And my flight's this afternoon."],
+          [65.95, "Carly: Well, put it in a box or a rucksack."],
+          [69.85, "Scott: A rucksack? Well, OK then. Can I use your old rucksack? It's here."],
+          [77.45, "Carly: Of course. Thanks a lot, Scott."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "He's happy to bring newspapers.", focus: 0}
+      - {mai: "He isn't happy to bring the boots. She can buy boots in Japan!", focus: 1}
+      - {tom: "He isn't happy to bring the winter coat. It's heavy, and his suitcase is full.", focus: 2, vi: "heavy = nặng; full = đầy"}
+      - {mai: "And he's happy to use the old rucksack.", say: "And he's happy to yooz the old rucksack.", focus: 3, vi: "old = cũ"}
+
+  - kind: letter
+    chapter: "Nghe 4c: đọc lời thoại"
+    heading: "Listening 4c · Read the script to check (1)"
+    heading_vi: "Lời thoại 1.22 — vừa nghe vừa đọc"
+    roles: {emma: teacher}
+    items:
+      - {text: "Scott: OK. So, would you like anything from home?", note: "lời mời"}
+      - {text: "Carly: Can you get some newspapers? The Globe and Mail and The Financial Post are fine.", note: "lời nhờ"}
+      - {text: "Scott: Yeah, OK. Would you like some magazines as well?", note: "as well = nữa"}
+      - {text: "Carly: No, thanks. And let's see … can you bring my boots? The black ones. They're in my room.", note: "bring = mang"}
+      - {text: "Scott: But you can buy boots in Japan.", note: "buy = mua"}
+      - {text: "Carly: Yeah, but I like those boots. Please?"}
+      - {text: "Scott: Well, all right. Is that all?", note: "Hết chưa?"}
+      - {text: "Carly: Yeah, that's all. Thanks."}
+    lines:
+      - {emma: "Exercise 4c. Read and listen.", say: "Exercise four see. Read and listen.", vi: "Bài 4c: đọc và nghe."}
+      - {track: "1.22", start: 3.05, end: 6.4, note: "1.22 · Scott", focus: 0, pause: 0.2, sub: [
+          [3.05, "Scott: OK. So, would you like anything from home?"]]}
+      - {track: "1.22", start: 6.45, end: 14.5, note: "1.22 · Carly", focus: 1, pause: 0.2, sub: [
+          [6.45, "Carly: Can you get some newspapers?"],
+          [9.45, "Carly: The Globe and Mail and The Financial Post are fine."]]}
+      - {track: "1.22", start: 14.55, end: 18.6, note: "1.22 · Scott", focus: 2, pause: 0.2, sub: [
+          [14.55, "Scott: Yeah, OK. Would you like some magazines as well?"]]}
+      - {track: "1.22", start: 18.65, end: 29.1, note: "1.22 · Carly", focus: 3, pause: 0.2, sub: [
+          [18.65, "Carly: No, thanks."],
+          [21.05, "Carly: And let's see … can you bring my boots? The black ones. They're in my room."]]}
+      - {track: "1.22", start: 29.15, end: 31.9, note: "1.22 · Scott", focus: 4, pause: 0.2, sub: [
+          [29.15, "Scott: But you can buy boots in Japan."]]}
+      - {track: "1.22", start: 31.95, end: 36.2, note: "1.22 · Carly", focus: 5, pause: 0.2, sub: [
+          [31.95, "Carly: Yeah, but I like those boots. Please?"]]}
+      - {track: "1.22", start: 36.25, end: 39.6, note: "1.22 · Scott", focus: 6, pause: 0.2, sub: [
+          [36.25, "Scott: Well, all right. Is that all?"]]}
+      - {track: "1.22", start: 39.65, end: 42.1, note: "1.22 · Carly", focus: 7, sub: [
+          [39.65, "Carly: Yeah, that's all. Thanks."]]}
+
+  - kind: letter
+    heading: "Listening 4c · Read the script to check (2)"
+    heading_vi: "Lời thoại 1.22 — suitcase = va li; box = hộp; another = một cái khác"
+    roles: {emma: teacher}
+    items:
+      - {text: "Carly: Oh, wait a minute. Could you bring my winter coat, the long brown one?", note: "lời nhờ"}
+      - {text: "Scott: Carly, no. It's really heavy.", note: "heavy = nặng"}
+      - {text: "Carly: But I really want that coat. It's cold here.", note: "it's cold = trời lạnh"}
+      - {text: "Scott: Yeah, but my suitcase is full.", note: "full = đầy"}
+      - {text: "Carly: You can bring another suitcase."}
+      - {text: "Scott: I don't have one. And my flight's this afternoon.", note: "chiều nay bay"}
+      - {text: "Carly: Well, put it in a box or a rucksack."}
+      - {text: "Scott: A rucksack? Well, OK then. Can I use your old rucksack? It's here.", note: "old = cũ"}
+      - {text: "Carly: Of course. Thanks a lot, Scott."}
+    lines:
+      - {track: "1.22", start: 42.15, end: 48.5, note: "1.22 · Carly", focus: 0, pause: 0.2, sub: [
+          [42.15, "Carly: Oh, wait a minute. Could you bring my winter coat, the long brown one?"]]}
+      - {track: "1.22", start: 48.55, end: 51.6, note: "1.22 · Scott", focus: 1, pause: 0.2, sub: [
+          [48.55, "Scott: Carly, no. It's really heavy."]]}
+      - {track: "1.22", start: 51.65, end: 56.4, note: "1.22 · Carly", focus: 2, pause: 0.2, sub: [
+          [51.65, "Carly: But I really want that coat. It's cold here."]]}
+      - {track: "1.22", start: 56.45, end: 59.2, note: "1.22 · Scott", focus: 3, pause: 0.2, sub: [
+          [56.45, "Scott: Yeah, but my suitcase is full."]]}
+      - {track: "1.22", start: 59.25, end: 62.0, note: "1.22 · Carly", focus: 4, pause: 0.2, sub: [
+          [59.25, "Carly: You can bring another suitcase."]]}
+      - {track: "1.22", start: 62.05, end: 65.9, note: "1.22 · Scott", focus: 5, pause: 0.2, sub: [
+          [62.05, "Scott: I don't have one. And my flight's this afternoon."]]}
+      - {track: "1.22", start: 65.95, end: 69.8, note: "1.22 · Carly", focus: 6, pause: 0.2, sub: [
+          [65.95, "Carly: Well, put it in a box or a rucksack."]]}
+      - {track: "1.22", start: 69.85, end: 77.4, note: "1.22 · Scott", focus: 7, pause: 0.2, sub: [
+          [69.85, "Scott: A rucksack? Well, OK then. Can I use your old rucksack? It's here."]]}
+      - {track: "1.22", start: 77.45, end: 80.7, note: "1.22 · Carly", focus: 8, sub: [
+          [77.45, "Carly: Of course. Thanks a lot, Scott."]]}
+
+  - kind: blanks
+    chapter: "Tính từ trái nghĩa"
+    heading: "Notice · Adjectives in the conversation: what are the opposites?"
+    heading_vi: "Look again 5, trang 25. opposite = từ trái nghĩa: new · light · empty. Tạm dừng video và viết"
+    items:
+      - {n: 1, q: "The coat is heavy. Opposite: ___", answer: "light"}
+      - {n: 2, q: "My suitcase is full. Opposite: ___", answer: "empty"}
+      - {n: 3, q: "your old rucksack. Opposite: a ___ rucksack", answer: "new"}
+    lines:
+      - {emma: "Look at three adjectives in the conversation: heavy, full, old. What are the opposites: new, light or empty? Pause the video and write.", vi: "Ba tính từ trong hội thoại: heavy, full, old. Trái nghĩa là gì: new, light hay empty? Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Heavy, light. My phone is light.", focus: 0, vi: "heavy = nặng; light = nhẹ"}
+      - {mai: "Full, empty. His suitcase is full. My bag is empty.", focus: 1, vi: "full = đầy; empty = trống"}
+      - {tom: "Old, new. An old rucksack, a new rucksack.", focus: 2, vi: "old = cũ; new = mới"}
+
+  - kind: figure
+    chapter: "Từ vựng 1: mời và nhờ"
+    heading: "Vocabulary 1 · Offers and requests: look at the boxes"
+    heading_vi: "Khung tr. 19 — offer = lời mời; request = lời nhờ; answer = câu trả lời"
+    image: {pdf: course-book, page: 20, clip: [156, 104, 478, 232]}
+    items:
+      - {box: [159.5, 107.5, 361, 153.5]}
+      - {box: [160, 160.5, 361.5, 229.5]}
+      - {box: [380.5, 107.5, 473, 221.5]}
+    lines:
+      - {emma: "An offer: you want to give something. Would you like some magazines? Would you like anything from home?", focus: 0, vi: "Lời mời (offer): bạn muốn đưa gì đó. Would you like …?"}
+      - {emma: "A request: you want something. Can I use your old rucksack? Could you bring my winter coat?", say: "A request: you want something. Can I yooz your old rucksack? Could you bring my winter coat?", focus: 1, vi: "Lời nhờ (request): Can / Could I …? (tôi làm), Can / Could you …? (bạn làm)"}
+      - {tom: "Could is a bit more polite than can.", focus: 1, vi: "could lịch sự hơn can một chút"}
+      - {emma: "And here are the answers.", focus: 2, vi: "Và đây là các câu trả lời."}
+
+  - kind: blanks
+    heading: "Vocabulary 1 · Which answers can you use with offers (O)? Which with requests (R)?"
+    heading_vi: "Tạm dừng video và viết O hoặc R; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "OK. ___", answer: "R"}
+      - {n: 2, q: "All right. ___", answer: "R"}
+      - {n: 3, q: "No, sorry. ___", answer: "R"}
+      - {n: 4, q: "No, thanks. ___", answer: "O"}
+      - {n: 5, q: "Yes, of course. ___", answer: "R"}
+      - {n: 6, q: "Yes, please. ___", answer: "O"}
+      - {n: 7, q: "No problem. ___", answer: "R"}
+      - {n: 8, q: "No, I'm afraid not. ___", answer: "R"}
+    lines:
+      - {emma: "Exercise 1. Which answers are for offers? Which are for requests? Pause the video and write O or R.", say: "Exercise one. Which answers are for offers? Which are for requests? Pause the video and write {{O}} or {{R}}.", vi: "Câu nào trả lời lời mời (O), câu nào trả lời lời nhờ (R)? Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6", "7", "8"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "Offers: yes, please. Or no, thanks.", vi: "trả lời lời mời"}
+      - {tom: "Requests. Yes: OK, all right, yes, of course, no problem.", vi: "No problem = không thành vấn đề"}
+      - {mai: "Requests. No: no, sorry. Or no, I'm afraid not.", vi: "I'm afraid not = rất tiếc là không"}
+
+  - kind: qa
+    heading: "Vocabulary 1 · Make short conversations"
+    heading_vi: "Ghép lời mời, lời nhờ với câu trả lời. Tạm dừng sau mỗi câu và trả lời trước"
+    items:
+      - {q: "Would you like some magazines?", a: "No, thanks.", ask: tom, by: mai}
+      - {q: "Would you like anything from home?", a: "Yes, please. Some coffee!", ask: tom, by: mai}
+      - {q: "Can I use your old rucksack?", a: "Yes, of course.", ask: mai, by: tom}
+      - {q: "Could you bring my winter coat?", a: "No, I'm afraid not. My suitcase is full.", ask: mai, by: tom}
+    lines:
+      - {tom: "Would you like some magazines?", focus: 0, vi: "Bạn có muốn vài tờ tạp chí không?", pause: 1.5}
+      - {mai: "No, thanks.", reveal: 0}
+      - {tom: "Would you like anything from home?", focus: 1, vi: "Bạn có muốn gì ở nhà không?", pause: 1.5}
+      - {mai: "Yes, please. Some coffee!", reveal: 1}
+      - {mai: "Can I use your old rucksack?", say: "Can I yooz your old rucksack?", focus: 2, vi: "Mình dùng ba lô cũ của bạn được không?", pause: 1.5}
+      - {tom: "Yes, of course.", reveal: 2}
+      - {mai: "Could you bring my winter coat?", focus: 3, vi: "Bạn mang áo khoác mùa đông cho mình được không?", pause: 1.5}
+      - {tom: "No, I'm afraid not. My suitcase is full.", reveal: 3}
+
+  - kind: blanks
+    chapter: "Từ vựng 2: mời và nhờ thêm"
+    heading: "Vocabulary 2 · Make more offers and requests"
+    heading_vi: "1–4: lời mời (offers); 5–8: lời nhờ (requests). Tạm dừng video và nói cả câu; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "some books: ___", answer: "Would you like some books?"}
+      - {n: 2, q: "a newspaper: ___", answer: "Would you like a newspaper?"}
+      - {n: 3, q: "something to eat: ___", answer: "Would you like something to eat?"}
+      - {n: 4, q: "a drink: ___", answer: "Would you like a drink?"}
+      - {n: 5, q: "use your dictionary: ___", answer: "Can I use your dictionary?"}
+      - {n: 6, q: "have your email address: ___", answer: "Could I have your email address?"}
+      - {n: 7, q: "spell your name: ___", answer: "Can you spell your name?"}
+      - {n: 8, q: "open the window: ___", answer: "Could you open the window?"}
+    lines:
+      - {emma: "Exercise 2. Make offers with 1 to 4, and requests with 5 to 8. Pause the video and say the sentences.", say: "Exercise two. Make offers with one to four, and requests with five to eight. Pause the video and say the sentences.", vi: "1–4: nói lời mời; 5–8: nói lời nhờ. Tạm dừng video và nói cả câu.", pause: 1.5}
+      - {emma: "Here are all the answers. Listen to Tom and Mai.", say: "Here are all the answers. Listen to Tom and My.", reveal: ["1", "2", "3", "4", "5", "6", "7", "8"], vi: "Đây là toàn bộ đáp án. Nghe Tom và Mai."}
+      - {tom: "Would you like some books?", focus: 0}
+      - {mai: "Yes, please.", focus: 0}
+      - {mai: "Would you like a newspaper?", focus: 1}
+      - {tom: "No, thanks.", focus: 1}
+      - {tom: "Would you like something to eat?", focus: 2, vi: "something to eat = gì đó để ăn"}
+      - {mai: "Yes, please. I'm hungry!", focus: 2}
+      - {mai: "Would you like a drink?", focus: 3}
+      - {tom: "No, thanks. I'm fine.", focus: 3}
+      - {tom: "Can I use your dictionary?", say: "Can I yooz your dictionary?", focus: 4}
+      - {mai: "Yes, of course.", focus: 4}
+      - {mai: "Could I have your email address?", focus: 5}
+      - {tom: "OK. It's tom at gomail dot com.", focus: 5}
+      - {tom: "Can you spell your name?", focus: 6}
+      - {mai: "No problem. M-A-I.", say: "No problem. {{M}}, {{A}}, {{I}}.", focus: 6}
+      - {mai: "Could you open the window?", focus: 7}
+      - {tom: "No, sorry. It's cold!", focus: 7}
+
+  - kind: figure
+    chapter: "Ngữ pháp 3: a, an, some"
+    heading: "Grammar 3a · Write a, an or some"
+    heading_vi: "Ảnh tr. 19 — mẫu trong sách: a cup of coffee, some books. Tạm dừng video và viết a, an hoặc some cho 3–10"
+    image: {pdf: course-book, page: 20, clip: [18, 336, 533, 519]}
+    lines:
+      - {emma: "Grammar. Look at the ten pictures. 1: a cup of coffee. 2: some books. Write a, an or some for 3 to 10. Pause the video and try.", say: "Grammar. Look at the ten pictures. One: a cup of coffee. Two: some books. Write eigh, an or some for three to ten. Pause the video and try.", vi: "Viết a, an hoặc some cho 3–10. Tạm dừng video và làm.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Ngữ pháp 3: kiểm tra — 1.23"
+    heading: "Grammar 3a and b · Listen to check"
+    heading_vi: "Nghe để kiểm tra; đáp án hiện sau khi nghe xong, rồi nghe và nhắc lại"
+    items:
       - {n: 3, q: "___ glass of apple juice", answer: "a"}
       - {n: 4, q: "___ apple", answer: "an"}
       - {n: 5, q: "___ magazines", answer: "some"}
@@ -189,124 +437,206 @@ scenes:
       - {n: 9, q: "___ oranges", answer: "some"}
       - {n: 10, q: "___ clothes", answer: "some"}
     lines:
-      - emma: "Grammar. Write a, an or some. Numbers 1 and 2 are examples. Pause the video and try, then listen."
-        say: "Grammar. Write a, an or some. Numbers one and two are examples. Pause the video and try, then listen."
-        vi: "Ngữ pháp: điền a, an hay some (câu 1, 2 là ví dụ). Tạm dừng video làm thử rồi nghe."
-        pause: 1.5
-      - {track: "1.23", start: 3.5, end: 6.9, note: "1.23 · 1", focus: 0, reveal: 1}
-      - {track: "1.23", start: 9.0, end: 11.8, note: "1.23 · 2", focus: 1, reveal: 2}
-      - {track: "1.23", start: 14.4, end: 18.0, note: "1.23 · 3", focus: 2, reveal: 3}
-      - {track: "1.23", start: 20.9, end: 23.2, note: "1.23 · 4", focus: 3, reveal: 4}
-      - {track: "1.23", start: 25.9, end: 28.9, note: "1.23 · 5", focus: 4, reveal: 5}
-      - {track: "1.23", start: 31.6, end: 34.1, note: "1.23 · 6", focus: 5, reveal: 6}
-      - {track: "1.23", start: 37.3, end: 40.0, note: "1.23 · 7", focus: 6, reveal: 7}
-      - {track: "1.23", start: 43.4, end: 45.7, note: "1.23 · 8", focus: 7, reveal: 8}
-      - {track: "1.23", start: 48.5, end: 51.5, note: "1.23 · 9", focus: 8, reveal: 9}
-      - {track: "1.23", start: 54.2, end: 56.6, note: "1.23 · 10", focus: 9, reveal: 10}
+      - {emma: "Exercise 3b. Listen and check.", say: "Exercise three bee. Listen and check.", vi: "Bài 3b: nghe để kiểm tra."}
+      - {track: "1.23", start: 14.45, end: 17.8, note: "1.23 · 3", pause: 0.3, sub: [
+          [14.45, "3"],
+          [15.85, "a glass of apple juice"]]}
+      - {track: "1.23", start: 21.05, end: 23.2, note: "1.23 · 4", pause: 0.3, sub: [
+          [21.05, "4"],
+          [22.15, "an apple"]]}
+      - {track: "1.23", start: 25.95, end: 28.8, note: "1.23 · 5", pause: 0.3, sub: [
+          [25.95, "5"],
+          [27.15, "some magazines"]]}
+      - {track: "1.23", start: 31.6, end: 34.0, note: "1.23 · 6", pause: 0.3, sub: [
+          [31.6, "6"],
+          [32.75, "a sandwich"]]}
+      - {track: "1.23", start: 37.35, end: 40.0, note: "1.23 · 7", pause: 0.3, sub: [
+          [37.35, "7"],
+          [38.65, "a newspaper"]]}
+      - {track: "1.23", start: 43.55, end: 45.6, note: "1.23 · 8", pause: 0.3, sub: [
+          [43.55, "8"],
+          [44.55, "an orange"]]}
+      - {track: "1.23", start: 48.55, end: 51.5, note: "1.23 · 9", pause: 0.3, sub: [
+          [48.55, "9"],
+          [49.95, "some oranges"]]}
+      - {track: "1.23", start: 54.15, end: 56.6, note: "1.23 · 10", sub: [
+          [54.15, "10"],
+          [55.35, "some clothes"]]}
+      - {emma: "Here are all the answers. Listen and repeat.", reveal: ["3", "4", "5", "6", "7", "8", "9", "10"], vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "1.23", start: 15.85, end: 17.8, note: "1.23 · 3", focus: 0, pause: 1.3, sub: [
+          [15.85, "a glass of apple juice"]]}
+      - {track: "1.23", start: 22.15, end: 23.2, note: "1.23 · 4", focus: 1, pause: 1.3, sub: [
+          [22.15, "an apple"]]}
+      - {track: "1.23", start: 27.15, end: 28.8, note: "1.23 · 5", focus: 2, pause: 1.3, sub: [
+          [27.15, "some magazines"]]}
+      - {track: "1.23", start: 32.75, end: 34.0, note: "1.23 · 6", focus: 3, pause: 1.3, sub: [
+          [32.75, "a sandwich"]]}
+      - {track: "1.23", start: 38.65, end: 40.0, note: "1.23 · 7", focus: 4, pause: 1.3, sub: [
+          [38.65, "a newspaper"]]}
+      - {track: "1.23", start: 44.55, end: 45.6, note: "1.23 · 8", focus: 5, pause: 1.3, sub: [
+          [44.55, "an orange"]]}
+      - {track: "1.23", start: 49.95, end: 51.5, note: "1.23 · 9", focus: 6, pause: 1.3, sub: [
+          [49.95, "some oranges"]]}
+      - {track: "1.23", start: 55.35, end: 56.6, note: "1.23 · 10", focus: 7, pause: 1.3, sub: [
+          [55.35, "some clothes"]]}
+
+  - kind: blanks
+    heading: "Grammar 3b · Complete the rules in the box"
+    heading_vi: "Mẫu trong sách: a or an = 1. Tạm dừng video và điền a, an, some; vowel = nguyên âm; consonant = phụ âm"
+    items:
+      - {n: 1, q: "___ = 2, 3, 4 …", answer: "some"}
+      - {n: 2, q: "Use ___ before a vowel (a, e, i, o, u).", answer: "an"}
+      - {n: 3, q: "Use ___ before a consonant (b, c, d …).", answer: "a"}
+    lines:
+      - {emma: "Now complete the three rules. Pause the video and write.", vi: "Giờ hoàn thành ba quy tắc. Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Some: two or more. Some oranges.", focus: 0, vi: "some: từ hai trở lên"}
+      - {mai: "An before a vowel: an apple, an orange.", focus: 1, vi: "vowel = nguyên âm"}
+      - {tom: "And a before a consonant: a cup, a sandwich.", say: "And eigh before a consonant: a cup, a sandwich.", focus: 2, vi: "consonant = phụ âm"}
+
+  - kind: blanks
+    chapter: "Phát âm 4: âm tiết — 1.24"
+    heading: "Pronunciation 4a · Which words have two syllables (coff-ee)? Which have three syllables (news-pa-per)?"
+    heading_vi: "apple · orange · oranges · sandwich · magazines — tạm dừng video và xếp, rồi nghe; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Two syllables: coff-ee, ___", answer: "app-le, sand-wich, or-ange"}
+      - {n: 2, q: "Three syllables: news-pa-per, ___", answer: "mag-a-zines, or-an-ges"}
+    lines:
+      - {emma: "Pronunciation. Coff-ee has two syllables. News-pa-per has three. What about apple, orange, oranges, sandwich and magazines? Where's the stress? Pause the video and write.", say: "Pronunciation. Coffee has two syllables. Newspaper has three. What about apple, orange, oranges, sandwich and magazines? Where's the stress? Pause the video and write.", vi: "syllable = âm tiết; stress = trọng âm. Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Exercise 4b. Listen and check.", say: "Exercise four bee. Listen and check.", vi: "Bài 4b: nghe để kiểm tra."}
+      - {track: "1.24", start: 3.15, end: 16.1, note: "1.24 · Two syllables", pause: 0.4, sub: [
+          [3.15, "Two syllables"],
+          [5.65, "coffee"],
+          [8.7, "apple"],
+          [11.75, "sandwich"],
+          [15.1, "orange"]]}
+      - {track: "1.24", start: 18.65, end: 29.9, note: "1.24 · Three syllables", sub: [
+          [18.65, "Three syllables"],
+          [21.1, "magazines"],
+          [24.95, "newspaper"],
+          [28.7, "oranges"]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "The stress is on the first syllable: COFF-ee, APP-le, NEWS-pa-per. In magazines, it can be the first or the last.", say: "The stress is on the first syllable: coffee, apple, newspaper. In magazines, it can be the first or the last.", vi: "Trọng âm ở âm tiết đầu; riêng magazines: đầu hoặc cuối đều được."}
 
   - kind: compare
-    chapter: "Quy tắc a, an, some"
-    heading: "Grammar 3b · a, an and some"
-    heading_vi: "a / an = một; some = hai, ba, bốn …"
+    heading: "Pronunciation 4b · Practise saying the words"
+    heading_vi: "Nghe và nhắc lại; chữ in hoa: âm tiết được nhấn"
     items:
-      - {title: "a / an = 1", title_vi: "một thứ (số ít)", lines: ["a + consonant: a cup, a sandwich, a newspaper", "an + vowel (a, e, i, o, u): an apple, an orange"]}
-      - {title: "some = 2, 3, 4 …", title_vi: "nhiều thứ (số nhiều)", lines: ["some books · some magazines", "some oranges · some clothes"]}
+      - {title: "Two syllables", title_vi: "hai âm tiết", lines: ["COFF-ee", "APP-le", "SAND-wich", "OR-ange"]}
+      - {title: "Three syllables", title_vi: "ba âm tiết", lines: ["mag-a-ZINES", "NEWS-pa-per", "OR-an-ges"]}
     lines:
-      - emma: "The rules. A or an means one. We use an before a vowel: a, e, i, o, u. An apple, an orange."
-        say: "The rules. A or an means one. We use an before a vowel: eigh, ee, eye, oh, you. An apple, an orange."
-        focus: 0
-        vi: "a / an = một. Dùng an trước nguyên âm a, e, i, o, u: an apple, an orange."
-      - {emma: "And a before a consonant, like b, c or d: a cup, a sandwich, a newspaper.", say: "And a before a consonant, like bee, see or dee: a cup, a sandwich, a newspaper.", focus: 0, vi: "Dùng a trước phụ âm: a cup, a sandwich, a newspaper."}
-      - {emma: "Some is for two, three, four or more: some books, some oranges, some clothes.", focus: 1, vi: "some dùng cho số nhiều: some books, some oranges."}
-      - mai: "In Vietnamese, the word doesn't change: one apple, two apple. In English, I must say two apples!"
-        focus: 1
-        vi: "Tiếng Việt không đổi hình thức số nhiều; tiếng Anh thì phải thêm s: two apples!"
+      - {emma: "Listen and repeat.", vi: "Nghe và nhắc lại."}
+      - {track: "1.24", start: 5.65, end: 6.5, note: "1.24", focus: 0, pause: 1.3, sub: [
+          [5.65, "coffee"]]}
+      - {track: "1.24", start: 8.7, end: 9.6, note: "1.24", focus: 0, pause: 1.3, sub: [
+          [8.7, "apple"]]}
+      - {track: "1.24", start: 11.75, end: 12.8, note: "1.24", focus: 0, pause: 1.3, sub: [
+          [11.75, "sandwich"]]}
+      - {track: "1.24", start: 15.1, end: 16.1, note: "1.24", focus: 0, pause: 1.3, sub: [
+          [15.1, "orange"]]}
+      - {track: "1.24", start: 21.1, end: 22.5, note: "1.24", focus: 1, pause: 1.3, sub: [
+          [21.1, "magazines"]]}
+      - {track: "1.24", start: 24.95, end: 26.1, note: "1.24", focus: 1, pause: 1.3, sub: [
+          [24.95, "newspaper"]]}
+      - {track: "1.24", start: 28.7, end: 29.9, note: "1.24", focus: 1, pause: 1.3, sub: [
+          [28.7, "oranges"]]}
 
-  - kind: vocab
-    chapter: "Trọng âm — nghe 1.24"
-    heading: "Pronunciation 4 · Word stress"
-    heading_vi: "Từ có hai hay ba âm tiết? Trọng âm ở đâu? Nghe 1.24, tạm dừng để nhắc lại"
+  - kind: figure
+    chapter: "Nói 5: hai tình huống"
+    heading: "Speaking 5a · Read the situations"
+    heading_vi: "Khung tr. 19 — abroad = ở nước ngoài; lunchtime = giờ ăn trưa. Tạm dừng video và chuẩn bị cả hai vai A, B"
+    image: {pdf: course-book, page: 20, clip: [20, 721, 535, 780]}
     items:
-      - {w: "coffee", pos: "COF·fee — 2 syllables", vi: "cà phê", ex: "a cup of coffee"}
-      - {w: "apple", pos: "AP·ple — 2 syllables", vi: "quả táo", ex: "an apple"}
-      - {w: "sandwich", pos: "SAND·wich — 2 syllables", vi: "bánh mì kẹp", ex: "a sandwich"}
-      - {w: "orange", pos: "OR·ange — 2 syllables", vi: "quả cam", ex: "an orange"}
-      - {w: "magazines", pos: "MAG·a·zines — 3 syllables", vi: "tạp chí", ex: "some magazines"}
-      - {w: "newspaper", pos: "NEWS·pa·per — 3 syllables", vi: "tờ báo", ex: "a newspaper"}
-      - {w: "oranges", pos: "OR·an·ges — 3 syllables", vi: "những quả cam", ex: "some oranges"}
+      - {box: [23.5, 724.5, 271.5, 777]}
+      - {box: [282.5, 724.5, 531.5, 777]}
     lines:
-      - emma: "Pronunciation. Coffee has two syllables, and the stress is on the first one. Newspaper has three syllables. Listen and repeat."
-        focus: 0
-        vi: "Phát âm: coffee có hai âm tiết, nhấn âm đầu; newspaper có ba âm tiết. Nghe và nhắc lại."
-      - {track: "1.24", start: 5.5, end: 6.6, note: "1.24 · coffee", focus: 0, pause: 1.2}
-      - {track: "1.24", start: 8.6, end: 9.7, note: "1.24 · apple", focus: 1, pause: 1.2}
-      - {track: "1.24", start: 11.7, end: 12.9, note: "1.24 · sandwich", focus: 2, pause: 1.2}
-      - {track: "1.24", start: 15.1, end: 16.1, note: "1.24 · orange", focus: 3, pause: 1.2}
-      - {track: "1.24", start: 21.0, end: 22.6, note: "1.24 · magazines", focus: 4, pause: 1.2}
-      - {track: "1.24", start: 24.8, end: 26.2, note: "1.24 · newspaper", focus: 5, pause: 1.2}
-      - {track: "1.24", start: 28.6, end: 30.0, note: "1.24 · oranges", focus: 6, pause: 1.2}
-      - emma: "Two more things. In magazines, the stress can also be at the end. And clothes has only one syllable."
-        focus: 4
-        vi: "magazines còn có thể nhấn âm cuối (maga-ZINES). clothes chỉ có một âm tiết, đừng đọc thành hai."
+      - {emma: "Situation 1. You're friends. A lives abroad. B visits A next week. B, ask: would you like anything from here?", say: "Situation one. You're friends. {{A}} livz abroad. {{B}} visits {{A}} next week. {{B}}, ask: would you like anything from here?", focus: 0, vi: "abroad = ở nước ngoài. B hỏi A muốn mang gì từ nhà sang."}
+      - {emma: "Situation 2. You're colleagues. It's lunchtime. A goes to a shop to get lunch. A, ask B: would you like something?", say: "Situation two. You're colleagues. It's lunchtime. {{A}} goes to a shop to get lunch. {{A}}, ask {{B}}: would you like something?", focus: 1, vi: "Giờ ăn trưa. A đi mua đồ ăn và hỏi B muốn gì."}
+      - {emma: "Pause the video and think: what do you say?", vi: "Tạm dừng video và nghĩ xem bạn sẽ nói gì.", pause: 1.5}
 
-  - kind: letter
-    chapter: "Hội thoại mẫu"
-    heading: "Speaking 5 · Situation 1: a friend visits"
-    heading_vi: "Mai sống ở London; Tom ở Huế, tuần sau sang thăm Mai — Tom hỏi Mai muốn gì từ quê nhà"
-    roles: {emma: teacher, mai: lives in London, tom: visits}
+  - kind: qa
+    heading: "Speaking 5b · Situation 1: Tom visits Mai next week"
+    heading_vi: "Mai (A) sống ở nước ngoài, Tom (B) sang thăm. Tạm dừng sau mỗi câu và trả lời như A hoặc B"
     items:
-      - {text: "TOM: Hi Mai! I'm coming to London next week. Would you like anything from Hue?", say: "Hi Mai! I'm coming to London next week. Would you like anything from Whey?", note: "an offer"}
-      - {text: "MAI: Oh yes, please! Could you bring some Vietnamese coffee?", say: "Oh yes, please! Could you bring some Vietnamese coffee?", note: "a request"}
-      - {text: "TOM: Of course. Anything else?", say: "Of course. Anything else?"}
-      - {text: "MAI: Can you get some rice paper? I want to make spring rolls.", say: "Can you get some rice paper? I want to make spring rolls.", note: "a request"}
-      - {text: "TOM: No problem.", say: "No problem."}
-      - {text: "MAI: And could you bring my winter coat? It's cold here!", say: "And could you bring my winter coat? It's cold here!", note: "a request"}
-      - {text: "TOM: Sorry, Mai. My suitcase is full!", say: "Sorry, Mai. My suitcase is full!", note: "no"}
-      - {text: "MAI: OK. Thanks a lot, Tom.", say: "OK. Thanks a lot, Tom."}
+      - {q: "Hi, Mai. Would you like anything from here?", a: "Yes, please. Could you bring some coffee and some magazines?", ask: tom, by: mai}
+      - {q: "Yes, of course. Is that all?", a: "And my winter coat, please. It's cold here!", ask: tom, by: mai}
+      - {q: "Is it heavy? My suitcase is full.", a: "No problem. You can use my old rucksack.", ask: tom, by: mai}
     lines:
-      - emma: "Speaking. Situation 1. You're friends. Mai lives in London now. Tom lives in Hue, and he visits Mai next week. Listen."
-        say: "Speaking. Situation one. You're friends. Mai livz in London now. Tom livz in Whey, and he visits Mai next week. Listen."
-        vi: "Tình huống 1: hai người bạn. Mai đang sống ở London, Tom ở Huế và tuần sau sang thăm Mai."
-      - {read: tom, focus: 0}
-      - {read: mai, focus: 1}
-      - {read: tom, focus: 2}
-      - {read: mai, focus: 3}
-      - {read: tom, focus: 4}
-      - {read: mai, focus: 5}
-      - {read: tom, focus: 6}
-      - {read: mai, focus: 7}
-      - emma: "Now you. Situation 2: you're colleagues, and it's lunchtime. You go to a shop. Ask your colleague what they want."
-        say: "Now you. Situation two: you're colleagues, and it's lunchtime. You go to a shop. Ask your colleague what they want."
-        vi: "Đến lượt bạn — tình huống 2: đồng nghiệp, giờ ăn trưa; bạn ra cửa hàng, hỏi đồng nghiệp muốn mua gì (Would you like …? Could you get me …?)."
+      - {tom: "Hi, Mai. Would you like anything from here?", say: "Hi, My. Would you like anything from here?", focus: 0, vi: "Chào Mai. Bạn có muốn mang gì từ đây không?", pause: 1.5}
+      - {mai: "Yes, please. Could you bring some coffee and some magazines?", reveal: 0}
+      - {tom: "Yes, of course. Is that all?", focus: 1, vi: "Được chứ. Hết chưa?", pause: 1.5}
+      - {mai: "And my winter coat, please. It's cold here!", reveal: 1}
+      - {tom: "Is it heavy? My suitcase is full.", focus: 2, vi: "Nó có nặng không? Va li của mình đầy rồi.", pause: 1.5}
+      - {mai: "No problem. You can use my old rucksack.", say: "No problem. You can yooz my old rucksack.", reveal: 2}
 
-  - kind: errors
-    chapter: "Lỗi hay gặp"
-    heading: "Common mistakes"
-    heading_vi: "Lỗi người Việt hay mắc với a / an / some và lời nhờ"
+  - kind: qa
+    heading: "Speaking 5b · Situation 2: lunchtime"
+    heading_vi: "Mai (A) đi mua đồ ăn trưa, Tom (B) là đồng nghiệp. Tạm dừng sau mỗi câu và trả lời trước"
     items:
-      - {wrong: "Would you like some magazine?", right: "Would you like some magazines?", note: "some + danh từ số nhiều"}
-      - {wrong: "I'd like a apple.", right: "I'd like an apple.", note: "an trước nguyên âm a, e, i, o, u"}
-      - {wrong: "Can I use your rucksack? — Yes, please.", right: "Can I use your rucksack? — Yes, of course.", note: "đáp lời nhờ: Yes, of course / No problem"}
-      - {wrong: "Could you to bring my coat?", right: "Could you bring my coat?", note: "can / could + động từ, không có to"}
+      - {q: "It's lunchtime. Would you like something to eat?", a: "Yes, please. Can you get me a sandwich and an orange?", ask: mai, by: tom}
+      - {q: "No problem. Would you like a drink?", a: "Yes, please. An apple juice.", ask: mai, by: tom}
+      - {q: "And a newspaper?", a: "No, thanks. That's all.", ask: mai, by: tom}
     lines:
-      - emma: "Here are some common mistakes."
-        vi: "Vài lỗi hay gặp."
-      - {emma: "Some magazines, with s. Some is for more than one.", focus: 0}
-      - {emma: "An apple. Use an before a vowel.", say: "An apple. Yooz an before a vowel.", focus: 1}
-      - {emma: "Can I use your rucksack? Yes, of course. Yes, please is for offers.", focus: 2}
-      - {emma: "Could you bring. No to after could.", focus: 3}
+      - {mai: "It's lunchtime. Would you like something to eat?", focus: 0, vi: "Đến giờ ăn trưa. Bạn muốn ăn gì không?", pause: 1.5}
+      - {tom: "Yes, please. Can you get me a sandwich and an orange?", reveal: 0}
+      - {mai: "No problem. Would you like a drink?", focus: 1, vi: "Không thành vấn đề. Bạn muốn uống gì không?", pause: 1.5}
+      - {tom: "Yes, please. An apple juice.", reveal: 1}
+      - {mai: "And a newspaper?", focus: 2, vi: "Còn báo?", pause: 1.5}
+      - {tom: "No, thanks. That's all.", reveal: 2}
 
-  - kind: bullets
-    chapter: "Ghi nhớ"
-    heading: "Remember"
-    heading_vi: "Ghi nhớ"
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Offers and requests"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời thành tiếng"
     items:
-      - {en: "When I'm away from home, I really miss …", vi: "Nói điều mình nhớ khi xa nhà"}
-      - {en: "Would you like …? — Yes, please. · No, thanks.", vi: "Mời và đáp lời mời"}
-      - {en: "Can I / Could I …? · Can you / Could you …? — Yes, of course. · No, sorry.", vi: "Nhờ, xin và đáp lời nhờ"}
-      - {en: "a cup · an apple · some books", vi: "a / an = một; some = nhiều"}
+      - {q: "What do you miss when you're away from home?", hint: "When I'm away from home, I miss my … and the …"}
+      - {q: "Would you like something to drink?", hint: "Yes, please. A … / No, thanks."}
+      - {q: "Can I use your phone?", hint: "Yes, of course. / No, I'm afraid not."}
+      - {q: "Could you open the door, please?", hint: "No problem. / OK."}
+      - {q: "I'm in England. You visit me next week. What do you ask me?", hint: "Would you like anything from …?"}
     lines:
-      - {emma: "Let's remember. When I'm away from home, I really miss my family.", focus: 0}
-      - {emma: "To offer: Would you like something to drink? Yes, please, or No, thanks.", focus: 1}
-      - {emma: "To ask: Can I use your phone? Could you bring my coat? Yes, of course, or No, sorry.", focus: 2}
-      - {emma: "And a cup, an apple, some books. In the next video, we read about Sofasurfing.", say: "And a cup, an apple, some books. In the next video, we read about Sofa surfing.", focus: 3, vi: "Video sau: đọc về Sofasurfing."}
+      - {emma: "Now you. Answer our questions. Pause after each one and speak.", vi: "Đến lượt bạn. Trả lời các câu hỏi. Tạm dừng sau mỗi câu và nói."}
+      - {mai: "What do you miss when you're away from home?", focus: 0, vi: "Bạn nhớ gì khi xa nhà?", pause: 1}
+      - {tom: "Would you like something to drink?", focus: 1, vi: "Bạn muốn uống gì không?", pause: 1}
+      - {mai: "Can I use your phone?", say: "Can I yooz your phone?", focus: 2, vi: "Mình dùng điện thoại của bạn được không?", pause: 1}
+      - {tom: "Could you open the door, please?", focus: 3, vi: "Bạn mở cửa giúp mình được không?", pause: 1}
+      - {emma: "I'm in England. You visit me next week. What do you ask me?", focus: 4, vi: "Mình đang ở Anh. Tuần sau bạn sang thăm mình. Bạn hỏi mình câu gì?", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "boot", pos: "n", vi: "giày bốt — Can you bring my boots?"}
+      - {w: "bring", pos: "v", vi: "mang đến"}
+      - {w: "Could you …?", pos: "phr", vi: "Bạn … giúp được không? — Could you open the window?"}
+      - {w: "empty", pos: "adj", vi: "trống, rỗng — an empty bag"}
+      - {w: "full", pos: "adj", vi: "đầy — My suitcase is full."}
+      - {w: "heavy", pos: "adj", vi: "nặng — It's really heavy."}
+      - {w: "it", pos: "pron", vi: "(trời, giờ, ngày) — It's cold here."}
+      - {w: "light", pos: "adj", vi: "nhẹ — My phone is light."}
+      - {w: "magazine", pos: "n", vi: "tạp chí"}
+      - {w: "miss", pos: "v", vi: "nhớ — I miss my friends."}
+      - {w: "No problem.", pos: "phr", vi: "không thành vấn đề"}
+      - {w: "offer", pos: "n", vi: "lời mời"}
+      - {w: "old", pos: "adj", vi: "cũ — an old rucksack"}
+      - {w: "rabbit", pos: "n", vi: "con thỏ"}
+      - {w: "something", pos: "pron", vi: "gì đó — something to eat"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "boot", focus: 0}
+      - {emma: "bring", focus: 1}
+      - {emma: "Could you …?", say: "could you", focus: 2}
+      - {emma: "empty", focus: 3}
+      - {emma: "full", focus: 4}
+      - {emma: "heavy", focus: 5}
+      - {emma: "it", focus: 6}
+      - {emma: "light", focus: 7}
+      - {emma: "magazine", focus: 8}
+      - {emma: "miss", focus: 9}
+      - {emma: "No problem.", say: "no problem", focus: 10}
+      - {emma: "offer", focus: 11}
+      - {emma: "old", focus: 12}
+      - {emma: "rabbit", focus: 13}
+      - {emma: "something", focus: 14}
+      - {emma: "Well done! In the next video: a website for people who travel, and two people who would like to meet you.", vi: "Giỏi lắm! Video sau: một trang web cho người đi du lịch, và hai người muốn làm quen với bạn."}
