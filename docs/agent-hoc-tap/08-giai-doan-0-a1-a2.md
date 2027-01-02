@@ -149,7 +149,7 @@ chép vào `books/` rồi làm như A2:
 
 ## 5. Việc tiếp theo
 
-- **Video bài giảng** (P2-53): đã xong Intro và Unit 1–13, 55 video (bảng 6.8). Unit 14 làm theo sổ tay ở mục 6:
+- **Video bài giảng** (P2-53): đã xong Intro và Unit 1–14, 59 video (bảng 6.8). Đủ sách; sổ tay ở mục 6:
   - Unit 4 (đợt 31) là unit đầu tiên có hình trong sách ở mọi video; track 1.51 thiếu, Emma đọc năm câu và người học xem
     chấm trọng âm trên hình trang sách;
   - Unit 5 (đợt 32) là unit đầu tiên hiện đáp án một lần sau khi đọc / nghe xong và có bảng từ A2 cuối mỗi video (mục 6.9);
@@ -160,6 +160,7 @@ chép vào `books/` rồi làm như A2:
     lại theo khuôn của Unit 5: đủ mọi bài tập của trang sách, làm trước rồi mới hiện tất cả đáp án một lần, bảng từ A2 cuối
     mỗi video, hình trong sách ở mọi video (bảng 6.8, mục 6.9);
   - đợt 61: Unit 6 · What would you like? (4 video), đủ mọi bài tập có trang trong bản quét, theo khuôn của Unit 5;
+  - đợt 62–69: Unit 7–14 (32 video, 6 giờ 32 phút), xong cả sách: 59 video, 10 giờ 50 phút;
   - Intro và Unit 1–2 (11 video) chưa có bảng từ, vẫn mở đáp án theo từng câu và chưa soát bài nào bị bỏ để giữ dưới 10
     phút: làm lại theo mục 6.1, 6.9 nếu người học muốn.
 - **A1 Starter** (P2-52): repo chưa có sách (đã gỡ ngày 26/10).
@@ -340,6 +341,9 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 | Salto Angel · Güell · Gaudí | `Salto Ahn-hel` · `Gwell` · `Gow-dee` | Unit 13 (đợt 68) |
 | Taj Mahal · Agra · Parekupa-Meru | `Tahj Mahal` · `Ahgra` · `Pah-reh-koo-pah Meh-roo` | Bài đọc Unit 13 |
 | read (quá khứ, phân từ) | `red` | Hiện tại hoàn thành: I've read → `I've red` |
+| Macau · Marek · Poznan | `Muh-cow` · `Mah-rek` · `Poz-nan` | Unit 14 (đợt 69) |
+| Au Joyeux Druide · Le Baluchon · Joel Migneault · Lake Chrétien · Saint-Georges · du Parc | `Oh Zhuh-wah-yuh Drew-eed` · `Luh Bah-loo-shon` · `Joel Meen-yo` · `Lake Kret-yen` · `San Zhorzh` · `doo Park` | Tên tiếng Pháp trên trang web Unit 14 |
+| Hoa (tên) | `Whah` | `Hwah` bị đánh vần chữ H |
 
 ### 6.7 Lỗi đã gặp
 
@@ -453,6 +457,11 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Bài đọc nằm ở trang thẻ cuối sách: tr. 123 có trong bản quét, tr. 127 không. Kiểm trang trước khi soạn; con số không rõ nghĩa thì bỏ, không đoán.
   - Ba ảnh nhỏ xếp dọc (tr. 111), hai khung tình huống xếp dọc (tr. 112): tách mỗi ảnh một cảnh, chữ mới đủ to.
   - 3.40 và 3.43 có nhiều người nói, bản nghe chép tự động gán nhầm: kiểm bằng mô hình giọng nói rồi mới ghi tên vào phụ đề.
+- Đợt 69 (Unit 14):
+  - Bài đọc nhiều cột, chữ nhỏ (tr. 114): mỗi cảnh hai ý, khung đỏ quanh cả ý.
+  - Trò chơi trên bàn cờ: `figure` có khung đỏ ở ô đang đứng; Mai và Tom đi vài lượt đúng luật (mặt ngửa 1 ô, mặt sấp 2 ô) rồi người học trả lời cùng câu hỏi ở `practice`.
+  - Email in hơi nghiêng: khung theo câu nới 1 pt mỗi phía là đủ, không cần `rotate`.
+  - Bài viết tự do (Explore Writing 6a): đề bài đứng ở cảnh `bullets` riêng, bài mẫu ở cảnh `letter` sau đó, để người học viết xong mới thấy mẫu. Unit 7–13 để đề và mẫu chung một cảnh `letter`.
 
 ### 6.8 Độ phủ video
 
@@ -709,6 +718,23 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.38–3.46 phát đủ, 
 - `U13-explore` (9 cảnh có hình, 5 từ A2): Keyword thing (đồ vật, hoạt động, sáu cụm); Jessica, David và Hyun kể trải nghiệm ở nước khác (3.44), bảy câu nối; ba hội thoại mở đầu – kết thúc cuộc trò chuyện (3.45, lời in sẵn có khung đỏ), mười hai cụm (3.46), mười câu tự đặt, hai tình huống đóng vai.
 - Không làm được hoặc làm khác sách: bài về Taj Mahal tr. 127 (Mai kể ngắn hai con số 1631 và 20,000; bỏ "25 million" vì không rõ sách nói về gì); Vocabulary reference tr. 147, Grammar reference tr. 141, bảng động từ tr. 160 (nghĩa từ và phân từ tự soạn); lời ghi tr. 157–158.
 
+#### U14 · Choices — 4/5 phần có video, 4 (đợt 69)
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 114–115 | `U14-lesson-1` — Reading · Exercising your brain: twelve ideas, too much, enough, not enough | 9:50 | 15 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 116–117 | `U14-lesson-2` — Listening · Barry Cox: life changes, hopes and plans for the future | 15:18 | 17 |
+| Target activity · nhiệm vụ nói | sách tr. 118 | `U14-target` — Speaking · Plan a weekend break: where to stay, what to do, making decisions | 10:27 | 13 |
+| Explore Writing · từ khoá và viết | sách tr. 119–120 | `U14-explore` — Explore Writing · really, ways to learn languages, an email to an old friend | 15:15 | 23 |
+| Look again · ôn tập và tự đánh giá | sách tr. 121 | không làm video riêng (mục 6.1) | — | — |
+
+Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.50–3.57 phát đủ, có phụ đề từng câu:
+- `U14-lesson-1` (11 cảnh có hình, 4 từ A2): bài "Keep your brain in top condition" đọc trọn mười hai ý (khung đỏ theo ý), tám lý do; too much / enough / not enough; Sue và Dan nói về giấc ngủ (3.50: nghe hiểu, điền); ôn trọng âm, dạng yếu, nối âm (3.51); bảy thói quen của người học.
+- `U14-lesson-2` (6 cảnh có hình, 4 từ A2): Barry Cox từ nhân viên siêu thị thành ca sĩ ở Trung Quốc (3.52: lựa chọn, năm chi tiết, thứ tự sáu việc), cụm từ chỉ thay đổi trong đời; dự định của Barry (3.53); be going to, be hoping to, would like to (3.54); trò chơi tr. 117: bảy câu hỏi, Mai và Tom chơi thử.
+- `U14-target` (6 cảnh có hình, 3 từ A2): trang web La Mauricie đọc trọn tám mục, nối bốn ảnh; Dan và Millie lên kế hoạch (3.55); nêu chuyện, nêu ý kiến, đồng ý – không đồng ý (3.56); Mai, Tom và Emma chọn chỗ ở, việc làm thứ Bảy – Chủ nhật, rồi người học lên kế hoạch.
+- `U14-explore` (7 cảnh có hình, 2 từ A2): Keyword really (= very, = thật ra); Greg và Paula nói về cách học ngôn ngữ (3.57: chín cách, cách nào hiệu quả); email của Tom và của Marek đọc trọn (khung đỏ theo câu), quá khứ – hiện tại – tương lai, cụm chỉ thời gian; hai email mẫu gửi bạn cũ của Mai và Tom.
+- Không làm được hoặc làm khác sách: trang web bản đầy đủ tr. 130 cho bài 4–6 của Target activity (dùng tám mục ngắn ở tr. 118); Grammar reference tr. 142, lời ghi tr. 159; Teacher's Book không in đáp án trọng âm – nối âm của Pronunciation 4 (đánh dấu theo audio 3.51); câu 2 của 3.51 không có "No," như sách in.
+
 <!-- bảng độ phủ: cập nhật sau mỗi unit -->
 
 ### 6.9 Đáp án sau khi đọc, bảng từ A2 cuối video (Unit 3 trở đi; đợt 32, 34)
@@ -716,7 +742,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.38–3.46 phát đủ, 
 Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án tất cả sau khi đọc xong bài nếu có, hiện tại đa số hiển thị đáp
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
-`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U13:
+`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U14:
 audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
 ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
@@ -738,13 +764,13 @@ ngay sau hiện lại đủ đáp án (`compare`, hội thoại `letter`, hình 
 
 **Bảng từ A2 cuối video.** Nguồn là bảng từ đi kèm sách, "Elementary Wordlist with English Profile"
 (`English Unlimited A2_Bilingual Wordlists/…Wordlist.xls`, trang "Unit order": từ, từ loại, cấp độ A1–B2, nghĩa, ví dụ,
-unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20.
+unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
 
 1. `cd agents && python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05`: in mỗi từ một
    dòng YAML `{w, pos, vi: ""}` kèm định nghĩa tiếng Anh và video đã có từ đó. Lần đầu cần `pip install -e '.[wordlist]'`
    (xlrd đọc file .xls) và lệnh ghi `work/wordlist.json`; từ đó lệnh và test chỉ đọc file JSON (đã commit).
 2. Chia từ cho bốn video theo bài có từ đó trong sách. Unit 3: bài 3.1 có 4 từ, 3.2 có 2, Target 3, Explore 2. Unit 4: 9, 9,
-   6, 7. Unit 5: 28, 16, 8, 7. Unit 6: 9, 19, 8, 8 (từ món ăn không có trên trang bài học như bean, cream, oil, toast để ở 6.2). Unit 7: 14, 5, 3, 10. Unit 8: 6, 5, 4, 3. Unit 9: 10, 12, 3, 7. Unit 10: 3, 4, 3, 4. Unit 11: 7, 6, 5, 2. Unit 12: 14, 12, 5, 2. Unit 13: 6, 6, 3, 5.
+   6, 7. Unit 5: 28, 16, 8, 7. Unit 6: 9, 19, 8, 8 (từ món ăn không có trên trang bài học như bean, cream, oil, toast để ở 6.2). Unit 7: 14, 5, 3, 10. Unit 8: 6, 5, 4, 3. Unit 9: 10, 12, 3, 7. Unit 10: 3, 4, 3, 4. Unit 11: 7, 6, 5, 2. Unit 12: 14, 12, 5, 2. Unit 13: 6, 6, 3, 5. Unit 14: 4, 4, 3, 2.
 3. Cảnh `words` cuối mỗi video: tối đa 18 ô (3 cột × 6 hàng), nhiều hơn thì hai cảnh liên tiếp. Mỗi ô `w`, `pos` (n, v, adj,
    adv, prep, phr, excl…), `vi` là nghĩa ngắn; từ đồng tự ghi thêm (close v "đóng" ≠ close /s/ "gần").
 4. Lời Emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to
@@ -774,4 +800,4 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13.
+Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14.

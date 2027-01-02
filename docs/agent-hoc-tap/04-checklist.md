@@ -367,7 +367,7 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - báo cáo ghi đúng dấu khi độ lệch trang âm.
   - Test: nhãn track theo đĩa, PDF khai hai lần, định dạng `track` sai; hồi quy gói A2 thật (hợp lệ, chạy lại ra y hệt); e2e: thứ tự thẻ Giai đoạn 0, phiên Unit 6 mở trang in 50 qua đoạn `course-book-u6`, track 2.15–2.18.
 - [ ] **P2-52** English Unlimited A1 Starter cho người bắt đầu từ con số 0: bộ tài liệu cũ (Teacher's Book, 2 CD, Teacher's Pack, Coursebook bản mẫu Unit 3 và 9) đã gỡ khỏi repo ngày 26/10; có đủ Coursebook, Teacher's Book và audio thì nhập như A2.
-- [ ] **P2-53** Video bài giảng Giai đoạn 0 (A2), làm như GENKI:
+- [x] **P2-53** Video bài giảng Giai đoạn 0 (A2), làm như GENKI:
   - giảng tiếng Anh, chữ tiếng Việt trên màn hình, phát audio gốc, mỗi video 5–10 phút;
   - Intro và Unit 1–3 trước; Speaking và Writing trước, rồi Listening và Reading;
   - lời bài nghe phải chép lại từ audio (Coursebook thiếu phần Scripts).
@@ -409,6 +409,9 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - E2E: thẻ A2 có 51 video; Unit 12 có bốn nút video theo thứ tự phiên (Listening, Reading, Speaking, Explore).
   - *Đợt 68:* **Unit 13 — 4 video (51:45)** (P2-105): `U13-lesson-1` (Reading · I've never …), `U13-lesson-2` (Listening · Great places), `U13-target` (Speaking · Get information and recommendations), `U13-explore` (Explore Speaking · thing, your experiences, starting and finishing conversations); phát audio gốc 3.38–3.46 có phụ đề từng câu.
     - E2E: thẻ A2 có 55 video; Unit 13 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
+  - *Đợt 69:* **Unit 14 — 4 video (50:50)** (P2-106): `U14-lesson-1` (Reading · Exercising your brain), `U14-lesson-2` (Listening · Barry Cox), `U14-target` (Speaking · Plan a weekend break), `U14-explore` (Explore Writing · really, ways to learn languages, an email to an old friend); phát audio gốc 3.50–3.57 có phụ đề từng câu.
+    - E2E: thẻ A2 có 59 video; Unit 14 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
+  - **Đủ sách (đợt 69):** Intro và Unit 1–14, 59 video, 10 giờ 50 phút; riêng đợt 62–69 (Unit 7–14) 32 video, 6 giờ 32 phút. Trang Look again không có video riêng (file 08 mục 6.1). Intro và Unit 1–2 (11 video) còn theo khuôn cũ: chưa có bảng từ A2, rất ít hình trong sách, chưa có phụ đề audio; Unit 3 (4 video) chỉ thiếu phụ đề audio. Làm lại khi người học muốn.
 - [x] **P2-54** **GENKI Unit 0 làm lại: 19 video ngắn, chữ sáng theo chỗ đang đọc** (19 video, 1:10:43), theo góp ý của người học: chữ trên màn hình không khớp lời Emma, giọng Nhật đọc mà không có lời dịch, học quá nhanh, cả đoạn hiện một lúc nên không biết đang đọc tới đâu, không nói bài học để làm gì. Chi tiết: file 07 mục 4.
   - 19 video 2–5 phút thay 5 video 6–8 phút: Start here (Unit 0 học gì, để làm gì, cách xem video), Hiragana 1–9 (nguyên âm, từng cặp hàng, luyện tập, ゛゜, âm ghép, っ và trường âm), Katakana 1–4 (hàng ア–ホ, hàng マ–ン và cả bảng, dấu và ー, từ mượn và chữ Hán), Greetings 1–3 (câu chào, tạm biệt – ở nhà – bữa ăn – gặp lần đầu, luyện 10 tình huống), Numbers 1–2. Mỗi video mở đầu bằng "học gì, để làm gì".
   - Cảnh `jp`: tầng 2–3 hiện đúng câu đang nói (lời Emma + bản dịch tiếng Việt; câu tiếng Nhật và audio sách + nghĩa tiếng Anh, tiếng Việt); chữ đang đọc nền cam, chữ vừa đọc nền xanh nhạt, romaji sáng theo; `wait` / `echo` có nhãn YOUR TURN và vòng đếm ngược.
@@ -752,6 +755,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Phát audio gốc 3.38–3.46 có phụ đề từng câu (`work/subs.json`, 199 câu); 20 từ A2 của unit chia cho bốn video.
   - Test: thêm `U13` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 55 video, Unit 13 bốn nút.
   - Không làm được hoặc làm khác sách: bài về Taj Mahal tr. 127 (Mai kể ngắn hai con số 1631 và 20,000; bỏ "25 million" vì không rõ sách nói về gì); Vocabulary reference tr. 147, Grammar reference tr. 141, bảng động từ tr. 160 (nghĩa từ và phân từ tự soạn); lời ghi tr. 157–158.
+- [x] **P2-106** **Giai đoạn 0 (English Unlimited A2) Unit 14 · Choices: 4 video, đủ mọi bài, hình trong sách, đáp án hiện sau, bảng từ A2** (đợt 69), theo yêu cầu người học: "tiếp tục cho đến hết cuốn sách". Chi tiết: [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.6–6.10.
+  - `U14-lesson-1` 9:50; `U14-lesson-2` 15:18; `U14-target` 10:27; `U14-explore` 15:15; tổng 50:50.
+  - Phát audio gốc 3.50–3.57 có phụ đề từng câu (`work/subs.json`, 131 câu); 13 từ A2 của unit chia cho bốn video.
+  - Test: thêm `U14` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 59 video, Unit 14 bốn nút.
+  - Không làm được hoặc làm khác sách: trang web bản đầy đủ tr. 130 cho bài 4–6 của Target activity (dùng tám mục ngắn ở tr. 118); Grammar reference tr. 142, lời ghi tr. 159; Teacher's Book không in đáp án trọng âm – nối âm của Pronunciation 4 (đánh dấu theo audio 3.51); câu 2 của 3.51 không có "No," như sách in.
 
 ### Cổng G2
 

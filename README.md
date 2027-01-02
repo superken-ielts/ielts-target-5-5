@@ -73,7 +73,8 @@ thường và đã nằm trong thiết kế.
 tính vào 40 tuần. Giáo trình là English Unlimited A2 Elementary (Cambridge), có trong tab
 **Sách** của bản web:
 - 79 phiên, khoảng 16 tuần ở nhịp 5 phiên/tuần;
-- mỗi phiên mở đúng trang sách, track audio và trang đáp án.
+- mỗi phiên mở đúng trang sách, track audio và trang đáp án;
+- có video bài giảng cho cả 14 unit (mỗi unit bốn video) và phần Intro (ba video).
 
 Mốc ra là đề mẫu A2 Key, miễn phí. Đang ở band 3.0 thì làm đề mẫu này trước: đạt thì bắt
 đầu thẳng tuần 1. Người chưa biết gì học English Unlimited A1 Starter trước; repo chưa có

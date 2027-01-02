@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 69 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 14 · Choices — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 68 (đã lên `main`). Checklist P2-106 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 14 (sách in tr. 114–120), unit cuối: cuốn sách có đủ 59 video (10 giờ 50 phút), đóng P2-53.
+
+### Đã làm
+
+- **`U14-lesson-1`** (9:50): bài "Keep your brain in top condition" đọc trọn mười hai ý (khung đỏ theo ý), tám lý do; too much / enough / not enough; Sue và Dan nói về giấc ngủ (3.50: nghe hiểu, điền); ôn trọng âm, dạng yếu, nối âm (3.51); bảy thói quen của người học.
+- **`U14-lesson-2`** (15:18): Barry Cox từ nhân viên siêu thị thành ca sĩ ở Trung Quốc (3.52: lựa chọn, năm chi tiết, thứ tự sáu việc), cụm từ chỉ thay đổi trong đời; dự định của Barry (3.53); be going to, be hoping to, would like to (3.54); trò chơi tr. 117: bảy câu hỏi, Mai và Tom chơi thử.
+- **`U14-target`** (10:27): trang web La Mauricie đọc trọn tám mục, nối bốn ảnh; Dan và Millie lên kế hoạch (3.55); nêu chuyện, nêu ý kiến, đồng ý – không đồng ý (3.56); Mai, Tom và Emma chọn chỗ ở, việc làm thứ Bảy – Chủ nhật, rồi người học lên kế hoạch.
+- **`U14-explore`** (15:15): Keyword really (= very, = thật ra); Greg và Paula nói về cách học ngôn ngữ (3.57: chín cách, cách nào hiệu quả); email của Tom và của Marek đọc trọn (khung đỏ theo câu), quá khứ – hiện tại – tương lai, cụm chỉ thời gian; hai email mẫu gửi bạn cũ của Mai và Tom.
+- **Phụ đề audio**: soát 3.50–3.57 (131 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 13 từ của unit ở cảnh `words`
+  của bốn video (4, 4, 3, 2), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: trang web bản đầy đủ tr. 130 cho bài 4–6 của Target activity (dùng tám mục ngắn ở tr. 118); Grammar reference tr. 142, lời ghi tr. 159; Teacher's Book không in đáp án trọng âm – nối âm của Pronunciation 4 (đánh dấu theo audio 3.51); câu 2 của 3.51 không có "No," như sách in.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U14-lesson-1`, `U14-lesson-2`, `U14-target`, `U14-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 14, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U14` trong `A2_ANSWERS_AFTER`; thẻ A2 59 video, Unit 14 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 69 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 199 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 68 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 13 · Experiences — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 67 (đã lên `main`). Checklist P2-105 (và P2-53); chi tiết ở
