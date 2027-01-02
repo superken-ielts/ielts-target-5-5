@@ -1,0 +1,310 @@
+# Unit 8 · What's she like? — Target activity: Describe someone you admire (Coursebook tr. 70), phiên U08-target.
+# Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U08-target.yaml
+# Nguồn: trang 70; đáp án theo Teacher's Book tr. 77–78 (1: ảnh 5; 2a: a neighbour, talking, alone, happy, uncle, cup; 3a theo audio 2.41:
+# 1 — a, e, g · 2 — b, d, h, i · 3 — c, f. Teacher's Book in "2 d, h, i · 3 b, c, f" nhưng audio đọc b "We get on really well" ở nhóm 2).
+# Audio gốc: 2.40 (Lesley kể về Sybil: nghe hai lượt, rồi nghe lại sáu đoạn có đáp án), 2.41 (chín câu về quan hệ: nghe kiểm tra rồi nhắc theo;
+# khoảng lặng giữa các câu nên phát từng câu). Bài 2b "Read the script on p154" không làm được (bản quét không có): thay bằng nghe lại từng đoạn.
+# `phonemes` báo ⚠ ở close (thân): tính từ, Kokoro đọc đúng /kloʊs/ — đừng đổi thành `cloze`.
+# Hình trong sách: năm ảnh 1–5 (khung đỏ theo ảnh), ảnh xe đua, chín câu a–i.
+# Ông nội Tom: thầy giáo Toán đã nghỉ hưu, sống cùng nhà ở Đà Lạt; bà của Mai 85 tuổi, ở gần nhà (hồ sơ: file 06 mục 9.4, file 08 mục 6.2).
+id: U08-target
+activity: U08-target
+title: "Unit 8 · What's she like?"
+subtitle: "Speaking · Describe someone you admire: personality, appearance, relationships"
+title_vi: "Nghe Lesley kể về người hàng xóm Sybil, cụm từ nói về quan hệ, rồi kể về người bạn ngưỡng mộ (trang 70, audio 2.40–2.41)"
+tag: "EU A2 · UNIT 8"
+speakers:
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: learner from Vietnam, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome back to Unit 8. This is the Target activity: describe someone you admire. We listen to Lesley, and then you talk about a person you admire.", say: "Welcome back to Unit eight. This is the Target activity: describe someone you admire. We listen to Lesley, and then you talk about a person you admire.", vi: "admire = ngưỡng mộ. Nghe Lesley kể, rồi đến lượt bạn kể về người bạn ngưỡng mộ."}
+      - {mai: "That's easy! I admire a lot of people."}
+
+  - kind: figure
+    chapter: "Bài 1: năm bức ảnh"
+    heading: "Task listening 1 · What do you think these people are like?"
+    heading_vi: "Ảnh 1–5 tr. 70 — nhìn ảnh và đoán trước khi nghe"
+    image: {pdf: course-book-2, page: 5, clip: [30, 93, 566, 333]}
+    items:
+      - {box: [32, 95, 150, 318]}
+      - {box: [151, 97, 320, 318]}
+      - {box: [312, 96, 441, 204]}
+      - {box: [313, 205, 414, 326]}
+      - {box: [420, 146, 560, 331]}
+    lines:
+      - {emma: "Exercise 1. Look at these five people. What do you think they're like? What are their jobs?", say: "Exercise one. Look at these five people. What do you think they're like? What are their jobs?", vi: "Nhìn năm người này. Bạn nghĩ họ là người thế nào, làm nghề gì?"}
+      - {tom: "I think number 1 is a musician. He looks serious.", say: "I think number one is a musician. He looks serious.", focus: 0}
+      - {mai: "Number 2 is a father with his son. They look funny!", say: "Number two is a father with his son. They look funny!", focus: 1}
+      - {tom: "Number 3 works in an office.", say: "Number three works in an office.", focus: 2}
+      - {mai: "Number 4 is a doctor or a nurse.", say: "Number four is a doctor or a nurse.", focus: 3}
+      - {tom: "And number 5 is an older woman with short grey hair. She looks happy.", say: "And number five is an older woman with short grey hair. She looks happy.", focus: 4, vi: "look + tính từ = trông …"}
+
+  - kind: blanks
+    chapter: "Bài 1: Lesley nói về ai? — 2.40"
+    heading: "Task listening 1 · Which person in photos 1–5 does Lesley talk about?"
+    heading_vi: "Nghe cả bài rồi viết số của ảnh; đáp án hiện sau khi nghe xong"
+    image: {pdf: course-book-2, page: 5, clip: [30, 93, 566, 333]}
+    items:
+      - {n: 1, q: "Lesley talks about person ___.", answer: "5"}
+    lines:
+      - {emma: "Listen to Lesley talking about someone she admires. Which person in the photos does she talk about?", vi: "Nghe Lesley kể về người cô ấy ngưỡng mộ. Đó là ai trong năm ảnh?", pause: 0.6}
+      - {track: "2.40", start: 4.2, end: 112.7, note: "2.40 · Lesley", sub: [
+          [4.25, "Lesley: Well, one person I really admire is my neighbour, Sybil."],
+          [8.35, "Lesley: She's Scottish and she's in her eighties, so she doesn't go out much now."],
+          [15.2, "Lesley: But she's very outgoing and loves talking. In fact, she sometimes talks too much, but that's OK."],
+          [24.7, "Lesley: We don't see each other a lot. We have coffee together maybe once or twice a month."],
+          [30.95, "Lesley: We get on really well, I guess because we're interested in the same things, like books and food."],
+          [39.2, "Lesley: She lives alone. Her husband died a few years ago."],
+          [43.85, "Lesley: She's got a daughter who lives in another city, and the daughter keeps asking her to go and live with her, …"],
+          [50.55, "Lesley: … but Sybil says no every time."],
+          [53.95, "Lesley: She's very independent, and I think she loves her own flat and her own, you know, quiet life."],
+          [61.15, "Lesley: Anyway, once when I was at her flat, I noticed a silver cup and a photo of her in an old-style sports car."],
+          [70.25, "Lesley: I found out that when she was younger she was very adventurous and even got into car racing."],
+          [77.05, "Lesley: Her uncle was a rally driver, and he trained her for the Ladies' Hill Climb Championship Race."],
+          [84.25, "Lesley: For this race, they had to drive their cars up a mountain road to the top as fast as possible, …"],
+          [90.25, "Lesley: … and she actually won the race."],
+          [93.05, "Lesley: She was beautiful then, and she still is now. Very slim, always in perfect clothes."],
+          [101.65, "Lesley: Her hair's silver, but she's got bright blue eyes."],
+          [106.55, "Lesley: It's hard to imagine she's over 80, but she is. I think she's great."]]}
+      - {emma: "Here's the answer.", reveal: ["1"], vi: "Đây là đáp án."}
+      - {tom: "It's person 5. Her name's Sybil, and she's over 80!", say: "It's person five. Her name's Sybil, and she's over eighty!", focus: 0}
+
+  - kind: blanks
+    chapter: "Bài 2a: nghe lại — 2.40"
+    heading: "Task listening 2a · What does Lesley say about Sybil? Circle the correct words"
+    heading_vi: "Tạm dừng video và chọn, rồi nghe lại để kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "She's ___.", answer: "a neighbour", hint: "a relative / a neighbour"}
+      - {n: 2, q: "She loves ___.", answer: "talking", hint: "going out / talking"}
+      - {n: 3, q: "She wants to live ___.", answer: "alone", hint: "alone / with her daughter"}
+      - {n: 4, q: "She's ___ with her home and her life.", answer: "happy", hint: "happy / not happy"}
+      - {n: 5, q: "Her ___ trained her for a car race.", answer: "uncle", hint: "father / uncle"}
+      - {n: 6, q: "She won the race and still has the silver ___.", answer: "cup", hint: "car / cup"}
+    lines:
+      - {emma: "Exercise 2a. What does Lesley say about Sybil? Pause the video and choose the correct words.", say: "Exercise two eigh. What does Lesley say about Sybil? Pause the video and choose the correct words.", vi: "Lesley nói gì về Sybil? Tạm dừng video và chọn từ đúng. relative = họ hàng; alone = một mình; cup = cúp.", pause: 1.5}
+      - {emma: "Now listen again and check.", vi: "Giờ nghe lại để kiểm tra."}
+      - {track: "2.40", start: 4.2, end: 112.7, note: "2.40 · Listen again", sub: [
+          [4.25, "Lesley: Well, one person I really admire is my neighbour, Sybil."],
+          [8.35, "Lesley: She's Scottish and she's in her eighties, so she doesn't go out much now."],
+          [15.2, "Lesley: But she's very outgoing and loves talking. In fact, she sometimes talks too much, but that's OK."],
+          [24.7, "Lesley: We don't see each other a lot. We have coffee together maybe once or twice a month."],
+          [30.95, "Lesley: We get on really well, I guess because we're interested in the same things, like books and food."],
+          [39.2, "Lesley: She lives alone. Her husband died a few years ago."],
+          [43.85, "Lesley: She's got a daughter who lives in another city, and the daughter keeps asking her to go and live with her, …"],
+          [50.55, "Lesley: … but Sybil says no every time."],
+          [53.95, "Lesley: She's very independent, and I think she loves her own flat and her own, you know, quiet life."],
+          [61.15, "Lesley: Anyway, once when I was at her flat, I noticed a silver cup and a photo of her in an old-style sports car."],
+          [70.25, "Lesley: I found out that when she was younger she was very adventurous and even got into car racing."],
+          [77.05, "Lesley: Her uncle was a rally driver, and he trained her for the Ladies' Hill Climb Championship Race."],
+          [84.25, "Lesley: For this race, they had to drive their cars up a mountain road to the top as fast as possible, …"],
+          [90.25, "Lesley: … and she actually won the race."],
+          [93.05, "Lesley: She was beautiful then, and she still is now. Very slim, always in perfect clothes."],
+          [101.65, "Lesley: Her hair's silver, but she's got bright blue eyes."],
+          [106.55, "Lesley: It's hard to imagine she's over 80, but she is. I think she's great."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {track: "2.40", start: 4.2, end: 8.25, note: "2.40 · 1", focus: 0, pause: 0.5, sub: [
+          [4.25, "Lesley: Well, one person I really admire is my neighbour, Sybil."]]}
+      - {track: "2.40", start: 15.15, end: 19.75, note: "2.40 · 2", focus: 1, pause: 0.5, sub: [
+          [15.2, "Lesley: But she's very outgoing and loves talking. In fact, she sometimes talks too much, but that's OK."]]}
+      - {track: "2.40", start: 43.8, end: 53.5, note: "2.40 · 3", focus: 2, pause: 0.5, sub: [
+          [43.85, "Lesley: She's got a daughter who lives in another city, and the daughter keeps asking her to go and live with her, …"],
+          [50.55, "Lesley: … but Sybil says no every time."]]}
+      - {track: "2.40", start: 53.9, end: 61.0, note: "2.40 · 4", focus: 3, pause: 0.5, sub: [
+          [53.95, "Lesley: She's very independent, and I think she loves her own flat and her own, you know, quiet life."]]}
+      - {track: "2.40", start: 77.0, end: 83.55, note: "2.40 · 5", focus: 4, pause: 0.5, sub: [
+          [77.05, "Lesley: Her uncle was a rally driver, and he trained her for the Ladies' Hill Climb Championship Race."]]}
+      - {track: "2.40", start: 62.0, end: 70.15, note: "2.40 · 6", focus: 5, pause: 0.5, sub: [
+          [62, "Lesley: Anyway, once when I was at her flat, I noticed a silver cup and a photo of her in an old-style sports car."]]}
+
+  - kind: figure
+    chapter: "Sybil hồi trẻ"
+    heading: "Sybil when she was younger"
+    heading_vi: "Ảnh xe đua tr. 70 — found out = biết được; adventurous = ưa mạo hiểm; race = cuộc đua"
+    image: {pdf: course-book-2, page: 5, clip: [0, 366, 136, 491]}
+    items:
+      - {box: [2, 368, 134, 489]}
+    lines:
+      - {emma: "When Sybil was younger, she was very adventurous. She drove a car like this in a race up a mountain.", focus: 0, vi: "Hồi trẻ Sybil rất ưa mạo hiểm: bà lái xe như thế này trong một cuộc đua lên núi."}
+      - {tom: "And she won! Now I admire her, too.", focus: 0}
+
+  - kind: figure
+    chapter: "Từ vựng 3a: nói về quan hệ"
+    heading: "Task vocabulary 3a · Relationships: which sentences are about 1, 2 and 3?"
+    heading_vi: "Ba câu hỏi và chín câu a–i tr. 70 — tạm dừng video và xếp nhóm; đáp án ở cảnh sau"
+    image: {pdf: course-book-2, page: 5, clip: [142, 500, 384, 670]}
+    items:
+      - {box: [166, 518, 370, 531.6]}
+      - {box: [166, 531.6, 326, 543.6]}
+      - {box: [166, 543.6, 328, 555.6]}
+    lines:
+      - {emma: "Exercise 3a. Look at sentences a to i.", say: "Exercise three eigh. Look at sentences eigh to eye.", vi: "Bài 3a: xem các câu a–i."}
+      - {emma: "Which are about how often you see or contact each other?", focus: 0, vi: "(1) Gặp, liên lạc với nhau thường xuyên đến mức nào. each other = nhau."}
+      - {emma: "Which are about how close your relationship is?", focus: 1, vi: "(2) Thân nhau đến mức nào. relationship = quan hệ."}
+      - {emma: "And which are about how similar your interests are? Pause the video and try.", focus: 2, vi: "(3) Sở thích giống nhau đến mức nào. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 3b. Listen and check.", say: "Exercise three bee. Listen and check.", vi: "Bài 3b: nghe để kiểm tra."}
+      - {track: "2.41", start: 4.45, end: 6.15, note: "2.41 · 1", sub: [
+          [4.5, "a. We don't see each other a lot."]]}
+      - {track: "2.41", start: 10.25, end: 13.0, note: "2.41 · 1", sub: [
+          [10.3, "e. We get in touch maybe twice a year."]]}
+      - {track: "2.41", start: 16.15, end: 17.85, note: "2.41 · 1", sub: [
+          [16.2, "g. We spend a lot of time together."]]}
+      - {track: "2.41", start: 21.85, end: 25.2, note: "2.41 · 2", sub: [
+          [21.9, "Two."],
+          [23.85, "b. We get on really well."]]}
+      - {track: "2.41", start: 27.85, end: 29.75, note: "2.41 · 2", sub: [
+          [27.9, "d. We can talk about everything together."]]}
+      - {track: "2.41", start: 32.8, end: 33.95, note: "2.41 · 2", sub: [
+          [32.85, "h. We're very close."]]}
+      - {track: "2.41", start: 37.95, end: 39.75, note: "2.41 · 2", sub: [
+          [38, "i. We don't know each other very well."]]}
+      - {track: "2.41", start: 43.8, end: 47.55, note: "2.41 · 3", sub: [
+          [43.85, "Three."],
+          [45.65, "c. We're interested in the same things."]]}
+      - {track: "2.41", start: 51.25, end: 52.75, note: "2.41 · 3", sub: [
+          [51.3, "f. We like different things."]]}
+
+  - kind: compare
+    chapter: "Từ vựng 3b: đáp án — 2.41"
+    heading: "Task vocabulary 3b · Relationships: listen and repeat"
+    heading_vi: "Ba nhóm theo audio 2.41; nghe và nhắc theo"
+    items:
+      - {title: "1 How often?", title_vi: "gặp, liên lạc", lines: ["We don't see each other a lot.", "We get in touch maybe twice a year.", "We spend a lot of time together."]}
+      - {title: "2 How close?", title_vi: "thân thế nào", lines: ["We get on really well.", "We can talk about everything together.", "We're very close.", "We don't know each other very well."]}
+      - {title: "3 How similar?", title_vi: "sở thích", lines: ["We're interested in the same things.", "We like different things."]}
+    lines:
+      - {emma: "Here are all the answers. Listen and repeat.", vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "2.41", start: 4.45, end: 6.15, note: "2.41 · 1", focus: 0, pause: 1.2, sub: [
+          [4.5, "a. We don't see each other a lot."]]}
+      - {track: "2.41", start: 10.25, end: 13.0, note: "2.41 · 1", focus: 0, pause: 1.2, sub: [
+          [10.3, "e. We get in touch maybe twice a year."]]}
+      - {track: "2.41", start: 16.15, end: 17.85, note: "2.41 · 1", focus: 0, pause: 1.2, sub: [
+          [16.2, "g. We spend a lot of time together."]]}
+      - {track: "2.41", start: 23.8, end: 25.2, note: "2.41 · 2", focus: 1, pause: 1.2, sub: [
+          [23.85, "b. We get on really well."]]}
+      - {track: "2.41", start: 27.85, end: 29.75, note: "2.41 · 2", focus: 1, pause: 1.2, sub: [
+          [27.9, "d. We can talk about everything together."]]}
+      - {track: "2.41", start: 32.8, end: 33.95, note: "2.41 · 2", focus: 1, pause: 1.2, sub: [
+          [32.85, "h. We're very close."]]}
+      - {track: "2.41", start: 37.95, end: 39.75, note: "2.41 · 2", focus: 1, pause: 1.2, sub: [
+          [38, "i. We don't know each other very well."]]}
+      - {track: "2.41", start: 45.6, end: 47.55, note: "2.41 · 3", focus: 2, pause: 1.2, sub: [
+          [45.65, "c. We're interested in the same things."]]}
+      - {track: "2.41", start: 51.25, end: 52.75, note: "2.41 · 3", focus: 2, pause: 1.2, sub: [
+          [51.3, "f. We like different things."]]}
+      - {emma: "Get in touch means, we call or write to each other.", focus: 0, vi: "get in touch = liên lạc với nhau."}
+      - {emma: "We get on well means, we're good friends. We like being together.", focus: 1, vi: "get on well = hợp nhau, hòa thuận."}
+
+  - kind: qa
+    chapter: "Từ vựng: thử dùng"
+    heading: "Task vocabulary · Try the new expressions"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời về bạn trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Do you get on well with your brothers and sisters?", a: "Yes, I do. My sister and I are very close. We can talk about everything together.", ask: emma, by: mai}
+      - {q: "Do you keep in touch with your friends from school?", a: "Yes. My best friend lives in Da Lat, so we don't see each other a lot. But we get in touch every week.", ask: emma, by: tom}
+      - {q: "What about your neighbours? Do you know each other well?", a: "No, we don't know each other very well. I'm always at university!", ask: emma, by: tom}
+    lines:
+      - {emma: "Do you get on well with your brothers and sisters?", focus: 0, vi: "Bạn có hợp với anh chị em không?", pause: 1.5}
+      - {mai: "Yes, I do. My sister and I are very close. We can talk about everything together.", reveal: 0}
+      - {emma: "Do you keep in touch with your friends from school?", focus: 1, vi: "keep in touch = giữ liên lạc. Bạn còn liên lạc với bạn học cũ không?", pause: 1.5}
+      - {tom: "Yes. My best friend lives in Da Lat, so we don't see each other a lot. But we get in touch every week.", say: "Yes. My best friend livz in Dah Lot, so we don't see each other a lot. But we get in touch every week.", reveal: 1}
+      - {emma: "What about your neighbours? Do you know each other well?", focus: 2, vi: "Còn hàng xóm? Các bạn có biết rõ nhau không?", pause: 1.5}
+      - {tom: "No, we don't know each other very well. I'm always at university!", reveal: 2}
+
+  - kind: bullets
+    chapter: "Bài 4a: chuẩn bị"
+    heading: "Task 4a · Plan a short description of someone you admire"
+    heading_vi: "Năm câu hỏi tr. 70 — tạm dừng video và ghi ý ngắn cho từng câu"
+    items:
+      - {en: "How did you meet?", vi: "Hai người gặp nhau thế nào?"}
+      - {en: "What kind of relationship do you have?", vi: "Quan hệ thế nào? (thân không, hay gặp không)"}
+      - {en: "What's he / she like?", vi: "Tính cách thế nào?"}
+      - {en: "What does he / she look like?", vi: "Ngoại hình thế nào?"}
+      - {en: "Why do you admire him / her?", vi: "Vì sao bạn ngưỡng mộ người đó?"}
+    lines:
+      - {emma: "The task. Exercise 4a. Think of a person you admire: a friend, someone in your family, a teacher or a neighbour.", say: "The task. Exercise four eigh. Think of a person you admire: a friend, someone in your family, a teacher or a neighbour.", vi: "Nghĩ về một người bạn ngưỡng mộ: bạn bè, người nhà, thầy cô, hàng xóm."}
+      - {emma: "Then think about these questions. How did you meet?", focus: 0, vi: "Rồi nghĩ theo năm câu hỏi này."}
+      - {emma: "What kind of relationship do you have?", focus: 1, vi: "Quan hệ của hai người thế nào?"}
+      - {emma: "What's he or she like? That's the personality.", focus: 2, vi: "… like? = tính cách."}
+      - {emma: "What does he or she look like? That's the appearance.", focus: 3, vi: "look like = ngoại hình."}
+      - {emma: "And why do you admire him or her? Pause the video and write some notes.", focus: 4, vi: "Vì sao ngưỡng mộ? Tạm dừng video và ghi vài ý.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Bài 4b: Tom kể về ông"
+    heading: "Task 4b · Tell each other about the people: Tom's person"
+    heading_vi: "Nghe Mai hỏi, Tom kể — tạm dừng sau mỗi câu hỏi và trả lời về người của bạn trước"
+    items:
+      - {q: "Tom, who do you really admire?", a: "OK, a person I really admire is my grandfather. His name's Long, and he lives with my parents in Da Lat.", ask: mai, by: tom}
+      - {q: "What kind of relationship do you have?", a: "We're very close. We don't see each other a lot now, but we talk on the phone every Sunday.", ask: mai, by: tom}
+      - {q: "What's he like?", a: "He's very intelligent and hard-working. He was a maths teacher. And he's funny, too!", ask: mai, by: tom}
+      - {q: "What does he look like?", a: "He's quite short, and he's got white hair and a small beard. He always wears a grey jacket.", ask: mai, by: tom}
+      - {q: "And why do you admire him?", a: "Because he had eight brothers and sisters and not much money, but he studied hard and became a teacher.", ask: mai, by: tom}
+    lines:
+      - {mai: "Tom, who do you really admire?", focus: 0, pause: 1.5}
+      - {tom: "OK, a person I really admire is my grandfather. His name's Long, and he lives with my parents in Da Lat.", say: "OK, a person I really admire is my grandfather. His name's Long, and he livz with my parents in Dah Lot.", reveal: 0}
+      - {mai: "What kind of relationship do you have?", focus: 1, pause: 1.5}
+      - {tom: "We're very close. We don't see each other a lot now, but we talk on the phone every Sunday.", reveal: 1}
+      - {mai: "What's he like?", focus: 2, pause: 1.5}
+      - {tom: "He's very intelligent and hard-working. He was a maths teacher. And he's funny, too!", reveal: 2}
+      - {mai: "What does he look like?", focus: 3, pause: 1.5}
+      - {tom: "He's quite short, and he's got white hair and a small beard. He always wears a grey jacket.", reveal: 3}
+      - {mai: "And why do you admire him?", focus: 4, pause: 1.5}
+      - {tom: "Because he had eight brothers and sisters and not much money, but he studied hard and became a teacher.", reveal: 4, vi: "became (become) = trở thành."}
+
+  - kind: qa
+    chapter: "Bài 4b: Mai kể về bà"
+    heading: "Task 4b · Tell each other about the people: Mai's person"
+    heading_vi: "Nghe Tom hỏi, Mai kể — bạn hỏi thêm được câu nào nữa?"
+    items:
+      - {q: "And you, Mai? Who do you admire?", a: "I really admire my grandmother. She's 85, and she lives alone in a small house next to ours.", ask: tom, by: mai}
+      - {q: "Does she want to live with your family?", a: "No! She's very independent, like Sybil. She loves her garden and her quiet life.", ask: tom, by: mai}
+      - {q: "What does she look like?", a: "She's very slim, and she's got long white hair. She never wears make-up, but she's beautiful.", ask: tom, by: mai}
+      - {q: "Do you get on well?", a: "Yes, really well! We like the same things: cooking, flowers and old songs.", ask: tom, by: mai}
+    lines:
+      - {tom: "And you, Mai? Who do you admire?", say: "And you, My? Who do you admire?", focus: 0, pause: 1.5}
+      - {mai: "I really admire my grandmother. She's 85, and she lives alone in a small house next to ours.", say: "I really admire my grandmother. She's eighty-five, and she livz alone in a small house next to ours.", reveal: 0, vi: "alone = một mình."}
+      - {tom: "Does she want to live with your family?", say: "Does she want to liv with your family?", focus: 1, pause: 1.5}
+      - {mai: "No! She's very independent, like Sybil. She loves her garden and her quiet life.", reveal: 1}
+      - {tom: "What does she look like?", focus: 2, pause: 1.5}
+      - {mai: "She's very slim, and she's got long white hair. She never wears make-up, but she's beautiful.", reveal: 2, vi: "slim = mảnh mai."}
+      - {tom: "Do you get on well?", focus: 3, pause: 1.5}
+      - {mai: "Yes, really well! We like the same things: cooking, flowers and old songs.", reveal: 3}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Someone you admire"
+    heading_vi: "Kể về người bạn đã chọn; tạm dừng video sau mỗi câu hỏi và nói thành tiếng, càng nhiều càng tốt"
+    items:
+      - {q: "Who do you really admire? How did you meet?", hint: "A person I really admire is my … We met …"}
+      - {q: "What kind of relationship do you have?", hint: "We're very close. / We see each other … / We get on really well."}
+      - {q: "What's he or she like?", hint: "He's / She's very … and …"}
+      - {q: "What does he or she look like?", hint: "He's / She's got … He / She usually wears …"}
+      - {q: "Why do you admire him or her?", hint: "Because he / she …"}
+    lines:
+      - {emma: "Now you. Talk about the person you admire. Pause after each question and speak.", vi: "Đến lượt bạn: kể về người bạn ngưỡng mộ. Tạm dừng sau mỗi câu và nói."}
+      - {tom: "Who do you really admire? How did you meet?", focus: 0, pause: 1}
+      - {tom: "What kind of relationship do you have?", focus: 1, pause: 1}
+      - {tom: "What's he or she like?", focus: 2, pause: 1}
+      - {tom: "What does he or she look like?", focus: 3, pause: 1}
+      - {tom: "And why do you admire him or her?", focus: 4, pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "alone", pos: "adv", vi: "một mình — She lives alone."}
+      - {w: "close", pos: "adj", vi: "thân thiết — We're very close."}
+      - {w: "each other", pos: "pron", vi: "nhau — We see each other a lot."}
+      - {w: "well", pos: "adv", vi: "tốt, rõ — We get on really well."}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "alone", focus: 0}
+      - {emma: "close", focus: 1}
+      - {emma: "each other", focus: 2}
+      - {emma: "well", focus: 3}
+      - {emma: "Well done! In the next video: four ways to say like, the sounds of English, and a web posting about first-born children.", vi: "Giỏi lắm! Video sau: bốn cách dùng like, ký hiệu phiên âm, và bài viết trên mạng về con đầu lòng."}

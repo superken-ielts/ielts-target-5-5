@@ -149,7 +149,7 @@ chép vào `books/` rồi làm như A2:
 
 ## 5. Việc tiếp theo
 
-- **Video bài giảng** (P2-53): đã xong Intro và Unit 1–7, 31 video (bảng 6.8). Unit 8–14 làm theo sổ tay ở mục 6:
+- **Video bài giảng** (P2-53): đã xong Intro và Unit 1–8, 35 video (bảng 6.8). Unit 9–14 làm theo sổ tay ở mục 6:
   - Unit 4 (đợt 31) là unit đầu tiên có hình trong sách ở mọi video; track 1.51 thiếu, Emma đọc năm câu và người học xem
     chấm trọng âm trên hình trang sách;
   - Unit 5 (đợt 32) là unit đầu tiên hiện đáp án một lần sau khi đọc / nghe xong và có bảng từ A2 cuối mỗi video (mục 6.9);
@@ -322,6 +322,9 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 | Dorien, Dagmara, Dmitri, Liam, Geoff, Annabel | để nguyên | Tên riêng Unit 7, Kokoro đọc được |
 | 50kg · -ing · St Petersburg · 5.30 | `fifty-kilo` · `eye en gee` · `Saint Petersburg` · `five thirty` | Unit 7 (đợt 62) |
 | áo dài | `ao zai` | Trang phục của Mai; không có `say` thì Kokoro đánh vần |
+| Vikram Seth · Onyinye · Coco Chanel | `Vikrum Sayt` · `Oh-neen-yeh` · để nguyên (viết `Shannel` là sai trọng âm) | Tên riêng Unit 8 |
+| sari · bindi · yunnori · José Luis | `sah-ree` · `bin-dee` · `yoon-norry` · `Ho-say Loo-ees` | Unit 8 (đợt 63) |
+| close (tính từ: thân) | để nguyên | `phonemes` báo ⚠ vì close động từ; tính từ /kloʊs/ là đúng, đừng đổi thành `cloze` |
 
 ### 6.7 Lỗi đã gặp
 
@@ -407,6 +410,11 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Track chỉ có tiếng động (2.24) vẫn phải có phụ đề: ghi tiếng động trong ngoặc, ví dụ "(Sounds: the sea)", không ghi lời giải của bài đoán. Nhận ra
     tiếng động bằng mô hình gắn nhãn âm thanh của sherpa-onnx (`sherpa-onnx-zipformer-small-audio-tagging-2024-04-15`).
   - Bài báo nhiều cột: cắt thành dải rộng 240–260 điểm để chữ đủ to (tỉ lệ từ 2,5 trở lên); trang web bốn ý kiến (Unit 8) mỗi ý kiến một cảnh.
+- Đợt 63 (Unit 8):
+  - Khung đỏ theo câu trong đoạn văn in phải đo bằng khoảng trắng giữa các từ trên ảnh phóng to, không ước theo mắt: ước lệch 5–10 điểm là khung cắt ngang
+    chữ. Hai khung của một câu không được chồng lên nhau: chia theo dòng.
+  - Cảnh nhiều ảnh nhỏ (ba ảnh A–C) chiếu chung thì mỗi ảnh chỉ bằng con tem: mỗi ảnh một cảnh `figure`. Trang web có bốn ý kiến: mỗi ý kiến một cảnh.
+  - Phiên âm trong câu điền viết cả hai dấu gạch chéo (/ˈlɪsən/); phông của slide có đủ ký hiệu IPA, `check` báo nếu thiếu.
 
 ### 6.8 Độ phủ video
 
@@ -561,6 +569,23 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.23–2.32 phát đủ, 
 - `U07-explore` (7 cảnh có hình, 10 từ A2): Keyword of (số lượng, nơi chốn, thời gian); hai kiểu nơi làm việc (2.30: ai nói câu nào), nơi bạn làm việc; nói khi không chắc (2.31, lời thoại tr. 64, 2.32): I don't know exactly, maybe, about, probably; hỏi – đáp với con số.
 - Không làm được hoặc làm khác sách: bài báo về Dagmara ở tr. 125 (Mai kể lại theo Teacher's Book và mục Notice so tr. 65); tranh bài Grammar 3 ở tr. 125, 129 (thay bằng hai ảnh Dean tr. 60); người gọi thứ tư trong 2.26 là "his daughter" theo trang sách, Teacher's Book ghi "his son".
 
+#### U08 · What's she like? — 4/5 phần có video, 4 (đợt 63)
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 66–67 | `U08-lesson-1` — Listening · Family and friends: family words, How we met, personality adjectives | 14:21 | 20 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 68–69 | `U08-lesson-2` — Reading · Fashion sense: a guide to an exhibition, describing appearance, have got | 11:12 | 19 |
+| Target activity · nhiệm vụ nói | sách tr. 70 | `U08-target` — Speaking · Describe someone you admire: personality, appearance, relationships | 10:28 | 13 |
+| Explore Writing · từ khoá và viết | sách tr. 71–72 | `U08-explore` — Explore Writing · like, reading phonemic script, a web posting giving your opinion | 11:55 | 22 |
+| Look again · ôn tập và tự đánh giá | sách tr. 73 | không làm video riêng (mục 6.1) | — | — |
+
+Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.35–2.44 phát đủ, có phụ đề từng câu:
+- `U08-lesson-1` (9 cảnh có hình, 6 từ A2): từ về gia đình chia ba nhóm nam, nữ, cả hai (2.35), Onyinye kể về gia đình (2.36: nối câu hỏi, điền bảy câu), kể về nhà bạn; âm /ə/ trong bốn cụm từ (2.37); bài "How we met" của Vikram Seth đọc trọn (khung đỏ theo câu), phần của Ed Smith (Mai kể lại); tính từ tính cách (2.38), năm người trong đời bạn.
+- `U08-lesson-2` (12 cảnh có hình, 5 từ A2): ba ảnh A–C (tóc giả, đá quý, nốt ruồi trang điểm …), bài "Changing image" đọc trọn, thời trang và bạn; từ tả ngoại hình, tả một người nổi tiếng; have got (2.39: nghe, điền, nhắc theo), đoán người trong ảnh ở đâu, thời nào.
+- `U08-target` (4 cảnh có hình, 4 từ A2): năm người trong ảnh tr. 70; Lesley kể về bà Sybil (2.40, hai lượt, rồi sáu đoạn có đáp án); chín câu về quan hệ chia ba nhóm (2.41); Tom kể về ông, Mai kể về bà, rồi người học kể về người mình ngưỡng mộ.
+- `U08-explore` (10 cảnh có hình, 3 từ A2): Keyword like (bốn nghĩa); ký hiệu phiên âm phụ âm (2.42–2.44), viết và đọc phiên âm; bài "First borns are more ambitious" và bốn ý kiến trên trang web đọc trọn; so, cụm nêu ý kiến, hai bài đăng mẫu, bạn có đồng ý không.
+- Không làm được hoặc làm khác sách: bài của Ed Smith ở tr. 126 (Mai kể lại theo Teacher's Book); lời ghi tr. 153–154 (nghe lại từng đoạn để kiểm tra); bảng âm tr. 160 và từ điển tr. 146 (dùng từ điển của người học); câu b của bài 3a tr. 70 xếp nhóm 2 theo audio 2.41, Teacher's Book in nhóm 3.
+
 <!-- bảng độ phủ: cập nhật sau mỗi unit -->
 
 ### 6.9 Đáp án sau khi đọc, bảng từ A2 cuối video (Unit 3 trở đi; đợt 32, 34)
@@ -568,7 +593,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 2.23–2.32 phát đủ, 
 Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án tất cả sau khi đọc xong bài nếu có, hiện tại đa số hiển thị đáp
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
-`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U07:
+`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U08:
 audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
 ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
@@ -590,13 +615,13 @@ ngay sau hiện lại đủ đáp án (`compare`, hội thoại `letter`, hình 
 
 **Bảng từ A2 cuối video.** Nguồn là bảng từ đi kèm sách, "Elementary Wordlist with English Profile"
 (`English Unlimited A2_Bilingual Wordlists/…Wordlist.xls`, trang "Unit order": từ, từ loại, cấp độ A1–B2, nghĩa, ví dụ,
-unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32.
+unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18.
 
 1. `cd agents && python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05`: in mỗi từ một
    dòng YAML `{w, pos, vi: ""}` kèm định nghĩa tiếng Anh và video đã có từ đó. Lần đầu cần `pip install -e '.[wordlist]'`
    (xlrd đọc file .xls) và lệnh ghi `work/wordlist.json`; từ đó lệnh và test chỉ đọc file JSON (đã commit).
 2. Chia từ cho bốn video theo bài có từ đó trong sách. Unit 3: bài 3.1 có 4 từ, 3.2 có 2, Target 3, Explore 2. Unit 4: 9, 9,
-   6, 7. Unit 5: 28, 16, 8, 7. Unit 6: 9, 19, 8, 8 (từ món ăn không có trên trang bài học như bean, cream, oil, toast để ở 6.2). Unit 7: 14, 5, 3, 10.
+   6, 7. Unit 5: 28, 16, 8, 7. Unit 6: 9, 19, 8, 8 (từ món ăn không có trên trang bài học như bean, cream, oil, toast để ở 6.2). Unit 7: 14, 5, 3, 10. Unit 8: 6, 5, 4, 3.
 3. Cảnh `words` cuối mỗi video: tối đa 18 ô (3 cột × 6 hàng), nhiều hơn thì hai cảnh liên tiếp. Mỗi ô `w`, `pos` (n, v, adj,
    adv, prep, phr, excl…), `vi` là nghĩa ngắn; từ đồng tự ghi thêm (close v "đóng" ≠ close /s/ "gần").
 4. Lời Emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to
@@ -626,4 +651,4 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7.
+Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8.

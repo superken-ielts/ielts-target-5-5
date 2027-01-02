@@ -397,6 +397,8 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
     - E2E: thẻ A2 có 27 video; Unit 6 có bốn nút video theo thứ tự phiên (Listening, Reading, Speaking, Explore).
   - *Đợt 62:* **Unit 7 — 4 video (51:12)** (P2-99): `U07-lesson-1` (Reading · So what do you do all day? jobs, study subjects, how you spend your time), `U07-lesson-2` (Listening · I'm just watching the news), `U07-target` (Speaking · Explain what you do), `U07-explore` (Explore Speaking · of, different workplaces, saying you're not sure about facts and numbers); phát audio gốc 2.23–2.32 có phụ đề từng câu.
     - E2E: thẻ A2 có 31 video; Unit 7 có bốn nút video theo thứ tự phiên (Reading, Listening, Speaking, Explore).
+  - *Đợt 63:* **Unit 8 — 4 video (47:55)** (P2-100): `U08-lesson-1` (Listening · Family and friends), `U08-lesson-2` (Reading · Fashion sense), `U08-target` (Speaking · Describe someone you admire), `U08-explore` (Explore Writing · like, reading phonemic script, a web posting giving your opinion); phát audio gốc 2.35–2.44 có phụ đề từng câu.
+    - E2E: thẻ A2 có 35 video; Unit 8 có bốn nút video theo thứ tự phiên (Listening, Reading, Speaking, Explore).
 - [x] **P2-54** **GENKI Unit 0 làm lại: 19 video ngắn, chữ sáng theo chỗ đang đọc** (19 video, 1:10:43), theo góp ý của người học: chữ trên màn hình không khớp lời Emma, giọng Nhật đọc mà không có lời dịch, học quá nhanh, cả đoạn hiện một lúc nên không biết đang đọc tới đâu, không nói bài học để làm gì. Chi tiết: file 07 mục 4.
   - 19 video 2–5 phút thay 5 video 6–8 phút: Start here (Unit 0 học gì, để làm gì, cách xem video), Hiragana 1–9 (nguyên âm, từng cặp hàng, luyện tập, ゛゜, âm ghép, っ và trường âm), Katakana 1–4 (hàng ア–ホ, hàng マ–ン và cả bảng, dấu và ー, từ mượn và chữ Hán), Greetings 1–3 (câu chào, tạm biệt – ở nhà – bữa ăn – gặp lần đầu, luyện 10 tình huống), Numbers 1–2. Mỗi video mở đầu bằng "học gì, để làm gì".
   - Cảnh `jp`: tầng 2–3 hiện đúng câu đang nói (lời Emma + bản dịch tiếng Việt; câu tiếng Nhật và audio sách + nghĩa tiếng Anh, tiếng Việt); chữ đang đọc nền cam, chữ vừa đọc nền xanh nhạt, romaji sáng theo; `wait` / `echo` có nhãn YOUR TURN và vòng đếm ngược.
@@ -710,6 +712,11 @@ Mã task dùng chung với [03-ke-hoach-trien-khai.md](03-ke-hoach-trien-khai.md
   - Phát audio gốc 2.23–2.32 có phụ đề từng câu (`work/subs.json`, 120 câu); 32 từ A2 của unit chia cho bốn video.
   - Test: thêm `U07` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 31 video, Unit 7 bốn nút.
   - Không làm được hoặc làm khác sách: bài báo về Dagmara ở tr. 125 (Mai kể lại theo Teacher's Book và mục Notice so tr. 65); tranh bài Grammar 3 ở tr. 125, 129 (thay bằng hai ảnh Dean tr. 60); người gọi thứ tư trong 2.26 là "his daughter" theo trang sách, Teacher's Book ghi "his son".
+- [x] **P2-100** **Giai đoạn 0 (English Unlimited A2) Unit 8 · What's she like?: 4 video, đủ mọi bài, hình trong sách, đáp án hiện sau, bảng từ A2** (đợt 63), theo yêu cầu người học: "tiếp tục cho đến hết cuốn sách". Chi tiết: [08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.6–6.10.
+  - `U08-lesson-1` 14:21; `U08-lesson-2` 11:12; `U08-target` 10:28; `U08-explore` 11:55; tổng 47:55.
+  - Phát audio gốc 2.35–2.44 có phụ đề từng câu (`work/subs.json`, 108 câu); 18 từ A2 của unit chia cho bốn video.
+  - Test: thêm `U08` vào `A2_ANSWERS_AFTER`; e2e — thẻ A2 35 video, Unit 8 bốn nút.
+  - Không làm được hoặc làm khác sách: bài của Ed Smith ở tr. 126 (Mai kể lại theo Teacher's Book); lời ghi tr. 153–154 (nghe lại từng đoạn để kiểm tra); bảng âm tr. 160 và từ điển tr. 146 (dùng từ điển của người học); câu b của bài 3a tr. 70 xếp nhóm 2 theo audio 2.41, Teacher's Book in nhóm 3.
 
 ### Cổng G2
 
