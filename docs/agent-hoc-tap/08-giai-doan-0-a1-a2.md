@@ -160,9 +160,10 @@ chép vào `books/` rồi làm như A2:
     lại theo khuôn của Unit 5: đủ mọi bài tập của trang sách, làm trước rồi mới hiện tất cả đáp án một lần, bảng từ A2 cuối
     mỗi video, hình trong sách ở mọi video (bảng 6.8, mục 6.9);
   - đợt 61: Unit 6 · What would you like? (4 video), đủ mọi bài tập có trang trong bản quét, theo khuôn của Unit 5;
-  - đợt 62–69: Unit 7–14 (32 video, 6 giờ 33 phút), xong cả sách: 59 video, 10 giờ 51 phút;
-  - Intro và Unit 1–2 (11 video) chưa có bảng từ, vẫn mở đáp án theo từng câu và chưa soát bài nào bị bỏ để giữ dưới 10
-    phút: làm lại theo mục 6.1, 6.9 nếu người học muốn.
+  - đợt 62–69: Unit 7–14 (32 video, 6 giờ 33 phút), xong cả sách: 59 video;
+  - đợt 71: làm lại Intro (3 video) theo khuôn mới, người học: "làm lại luôn rồi tiếp tục unit khác"; cả sách nay 10 giờ 56 phút;
+  - Unit 1–2 (8 video) chưa có bảng từ, vẫn mở đáp án theo từng câu, bỏ vài bài để giữ dưới 10 phút; Unit 3 chưa có phụ đề
+    audio: làm lại tiếp từ đợt 72.
 - **A1 Starter** (P2-52): repo chưa có sách (đã gỡ ngày 26/10).
 - Đề Achievement test và đề mẫu A2 Key: nếu người học đặt file vào thư mục sách, khai thêm vào `files` và `refs` của
   bốn mục test.
@@ -344,6 +345,9 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 | Macau · Marek · Poznan | `Muh-cow` · `Mah-rek` · `Poz-nan` | Unit 14 (đợt 69) |
 | Au Joyeux Druide · Le Baluchon · Joel Migneault · Lake Chrétien · Saint-Georges · du Parc | `Oh Zhuh-wah-yuh Drew-eed` · `Luh Bah-loo-shon` · `Joel Meen-yo` · `Lake Kret-yen` · `San Zhorzh` · `doo Park` | Tên tiếng Pháp trên trang web Unit 14 |
 | Hoa (tên) | `Whah` | `Hwah` bị đánh vần chữ H |
+| Ms · Sameh | `Miz` · `Sah-meh` | Intro (đợt 71); "Ms" bị đánh vần M-S |
+| 0161 228 3434 · 1111 · 0 | `oh one six one, double two eight, …` · `double one double one` · `oh` | Số điện thoại kiểu Anh |
+| Tran (họ của Tom) | `Chan`, đánh vần T-R-A-N | Intro |
 
 ### 6.7 Lỗi đã gặp
 
@@ -462,19 +466,29 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Trò chơi trên bàn cờ: `figure` có khung đỏ ở ô đang đứng; Mai và Tom đi vài lượt đúng luật (mặt ngửa 1 ô, mặt sấp 2 ô) rồi người học trả lời cùng câu hỏi ở `practice`.
   - Email in hơi nghiêng: khung theo câu nới 1 pt mỗi phía là đủ, không cần `rotate`.
   - Bài viết tự do (Explore Writing 6a): đề bài đứng ở cảnh `bullets` riêng, bài mẫu ở cảnh `letter` sau đó, để người học viết xong mới thấy mẫu. Unit 7–13 để đề và mẫu chung một cảnh `letter`.
+- Đợt 71 (Intro):
+  - Cột của cảnh `compare` chỉ hiện 7 dòng: tám ngôn ngữ phải chia hai cột (4 + 4), dòng thứ tám bị cắt mất.
+  - Nhân vật trong audio trùng tên nhân vật của video (Tom ở trường Allendale): nói rõ "His name is Tom, too" ngay lúc giới thiệu ảnh.
+  - Ảnh người trong vòng tròn nằm chồng lên lời của người khác: lúc hỏi tên khoanh ảnh, lúc đọc khoanh lời.
 
 ### 6.8 Độ phủ video
 
 In lại bằng: `cd agents && python -m lesson_video coverage ../books/book_english_unlimited_a2_elemetary --unit U03 --unit U04`
 (mỗi unit cần in một `--unit`; bỏ `--unit` thì in mọi unit).
 
-#### U00 · Intro · About you — 2/2 phần có video, 3 video, 19:24 (đợt 19)
+#### U00 · Intro · About you — 2/2 phần có video, 3 video, 24:50 (đợt 71: làm lại, bản cũ 19:24)
 
 | Phần | Trang | Video | Dài | Chương |
 |---|---|---|---|---|
-| Giới thiệu bản thân · quốc gia, ngôn ngữ, chữ cái và số | sách tr. 7–8 | `U00-introductions` — Speaking · Introduce yourself | 5:51 | 9 |
-| Giới thiệu bản thân · quốc gia, ngôn ngữ, chữ cái và số | sách tr. 7–8 | `U00-letters-numbers` — Listening · Letters, numbers and addresses | 7:14 | 9 |
-| Thông tin cá nhân và can · đăng ký khoá học | sách tr. 9 | `U00-personal-info` — Grammar · Personal information, my / your, can | 6:19 | 10 |
+| Giới thiệu bản thân · quốc gia, ngôn ngữ, chữ cái và số | sách tr. 7–8 | `U00-introductions` — Speaking · Introduce yourself: countries, languages, My name's … | 6:59 | 11 |
+| Giới thiệu bản thân · quốc gia, ngôn ngữ, chữ cái và số | sách tr. 7–8 | `U00-letters-numbers` — Listening · Letters, numbers and addresses: a phone call about a yoga course | 10:43 | 13 |
+| Thông tin cá nhân và can · đăng ký khoá học | sách tr. 9 | `U00-personal-info` — Grammar · Personal information, my / your, can: questions about you | 7:08 | 13 |
+
+Làm lại theo khuôn của Unit 5–14 (mục 6.1, 6.9, 6.10); audio 1.1–1.6 phát đủ, có phụ đề từng câu:
+- `U00-introductions` (7 cảnh có hình, 2 từ A2): sáu người tr. 7 (ảnh, rồi vừa nghe vừa đọc từng lời giới thiệu, 1.1), đánh số theo thứ tự nghe; sáu nước và tám ngôn ngữ (1.2: nghe kiểm tra, nhắc từng từ), năm nước nữa; sáu câu tự giới thiệu với câu mẫu của Mai; làm quen trong nhóm.
+- `U00-letters-numbers` (6 cảnh có hình, 3 từ A2): hai ảnh và phiếu đăng ký khóa yoga (giải thích từng dòng), cuộc gọi của Agata (1.3: nghe cả bài để điền, rồi nghe lại từng ô); bảng chữ cái; chín địa chỉ, mã bưu chính, số điện thoại (1.4) và năm địa chỉ email, trang web (1.5: cách đọc, nước nào); đọc và ghi lại thông tin của một người bạn.
+- `U00-personal-info` (4 cảnh có hình, 2 từ A2): bảy câu hỏi và câu trả lời của Agata (nối, rồi nhìn câu trả lời nói câu hỏi); bảng I – my … they – their và ba câu điền; phiếu tr. 122: Mai hỏi Tom, người học ghi rồi kiểm tra; can / can't (1.6), tám câu Can you …?, bảng tự đánh giá.
+- Không làm được hoặc làm khác sách: lời ghi tr. 148 (bài Listening 1b nghe lại từng ô thay cho đọc lời ghi), Grammar reference tr. 131 (cách dùng can tự soạn).
 
 #### U01 · People in your life — 4/5 phần có video, 4 video, 26:33 (đợt 20)
 
@@ -742,7 +756,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.50–3.57 phát đủ, 
 Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án tất cả sau khi đọc xong bài nếu có, hiện tại đa số hiển thị đáp
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
-`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U14:
+`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (Intro, U03–U14:
 audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
 ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
@@ -764,7 +778,7 @@ ngay sau hiện lại đủ đáp án (`compare`, hội thoại `letter`, hình 
 
 **Bảng từ A2 cuối video.** Nguồn là bảng từ đi kèm sách, "Elementary Wordlist with English Profile"
 (`English Unlimited A2_Bilingual Wordlists/…Wordlist.xls`, trang "Unit order": từ, từ loại, cấp độ A1–B2, nghĩa, ví dụ,
-unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
+unit). Intro có 7 từ A2 (2, 3, 2), Unit 3 có 11, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20, Unit 12 có 33, Unit 13 có 20, Unit 14 có 13.
 
 1. `cd agents && python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05`: in mỗi từ một
    dòng YAML `{w, pos, vi: ""}` kèm định nghĩa tiếng Anh và video đã có từ đó. Lần đầu cần `pip install -e '.[wordlist]'`
@@ -803,4 +817,4 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14.
+Video Unit 1–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11. Đợt 67: 3.27–3.35 (90 câu), Unit 12. Đợt 68: 3.38–3.46 (199 câu), Unit 13. Đợt 69: 3.50–3.57 (131 câu), Unit 14. Đợt 71: 1.1–1.6 (95 câu), Intro.

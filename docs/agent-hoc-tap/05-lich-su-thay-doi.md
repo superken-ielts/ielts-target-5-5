@@ -5,6 +5,46 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 71 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Intro — làm lại video theo khuôn mới
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 70 (đã lên `main`). Checklist P2-109; chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 6.8.
+
+### Yêu cầu
+
+Người học: "làm lại luôn rồi tiếp tục unit khác" — dựng lại Intro và Unit 1–3 của English Unlimited A2 Elementary cho giống các unit sau, xong phần nào đẩy
+`main` phần đó. Đợt này: Intro (sách in tr. 7–9, 122).
+
+### Đã làm
+
+- **`U00-introductions`** (5:51 → 6:59): sáu người tr. 7 (ảnh, rồi vừa nghe vừa đọc từng lời giới thiệu, 1.1), đánh số theo thứ tự nghe; sáu nước và tám ngôn ngữ (1.2: nghe kiểm tra, nhắc từng từ), năm nước nữa; sáu câu tự giới thiệu với câu mẫu của Mai; làm quen trong nhóm.
+- **`U00-letters-numbers`** (7:14 → 10:43): hai ảnh và phiếu đăng ký khóa yoga (giải thích từng dòng), cuộc gọi của Agata (1.3: nghe cả bài để điền, rồi nghe lại từng ô); bảng chữ cái; chín địa chỉ, mã bưu chính, số điện thoại (1.4) và năm địa chỉ email, trang web (1.5: cách đọc, nước nào); đọc và ghi lại thông tin của một người bạn.
+- **`U00-personal-info`** (6:19 → 7:08): bảy câu hỏi và câu trả lời của Agata (nối, rồi nhìn câu trả lời nói câu hỏi); bảng I – my … they – their và ba câu điền; phiếu tr. 122: Mai hỏi Tom, người học ghi rồi kiểm tra; can / can't (1.6), tám câu Can you …?, bảng tự đánh giá.
+- **Khác bản cũ**: bản đợt 19 mở đáp án theo từng câu lúc nghe, không có hình trong sách, phụ đề audio và bảng từ A2, còn dòng tên giọng đọc ở slide mở đầu; bỏ các bài 1d, 2b (tr. 7), 5a–c (tr. 8) và 8b (tr. 9).
+- **Phụ đề audio**: soát 1.1–1.6 (95 câu) vào `work/subs.json`; **từ A2**: 7 từ ở cảnh `words` (2, 3, 2), cũng là thẻ từ của tab Sách.
+- Không làm được hoặc làm khác sách: lời ghi tr. 148 (bài Listening 1b nghe lại từng ô thay cho đọc lời ghi), Grammar reference tr. 131 (cách dùng can tự soạn).
+- Mỗi video dựng xong được đo khoảng lặng, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U00-introductions`, `U00-letters-numbers`, `U00-personal-info` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 3 video dựng lại, thẻ từ |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề 1.1–1.6 |
+| `agents/tests/test_lesson_video.py` | thêm `U00` vào `A2_ANSWERS_AFTER` (ba video, `A2_PARTS`); phụ đề audio, `check`, `subs` và khoảng lặng kiểm cả Intro (`A2_NOT_REDONE` giữ các unit chưa làm lại) |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 71 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 200 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check`, `subs` (3 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 70 — 02/01/2027: Phụ đề khớp tiếng ở mọi đoạn nghe của English Unlimited A2, thêm một bài còn sót
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 69 (đã lên `main`). Checklist P2-107; chi tiết ở

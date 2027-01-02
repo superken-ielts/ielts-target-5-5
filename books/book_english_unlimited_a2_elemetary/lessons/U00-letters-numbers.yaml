@@ -1,13 +1,16 @@
-# Intro · About you — video 2/3: chữ cái, số, địa chỉ, email (Coursebook tr. 8, "What's your email address?"), phiên U00-intro-1.
+# Intro · About you — video 2/3: chữ cái, số, địa chỉ, email (Coursebook tr. 8, "What's your email address?"), phiên U00-intro-1. Làm lại ở đợt 71.
 # Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U00-letters-numbers.yaml
-# Nguồn: đề bài trang 8; đáp án 1a (phiếu đăng ký) và 4b theo Teacher's Book tr. 21–22. Audio gốc: 1.3 (Agata gọi điện,
-# phát từng đoạn theo ô cần điền), 1.4 (địa chỉ, mã bưu chính, số điện thoại), 1.5 (email, trang web). Mốc từ bản chép
-# lời có mốc từng từ (docs/agent-hoc-tap/08 mục 6). Giọng Mỹ đọc Z là "zee", tiếng Anh-Anh là "zed": nói rõ trong video.
+# Nguồn: trang 8 (phiếu đăng ký, chữ cái, địa chỉ, số điện thoại, email chép nguyên văn); đáp án theo Teacher's Book tr. 21–22 (1a: Karolak, 152, M20 6RU, 8 3434,
+# ak97, German; 4b: Anh, Brazil, Nhật, Ấn Độ, Anh).
+# Audio gốc: 1.3 (Agata gọi điện: nghe cả bài để điền, rồi nghe lại theo từng ô), 1.4 (chín địa chỉ, mã bưu chính, số điện thoại), 1.5 (năm địa chỉ email, trang
+# web; khoảng lặng dài nên phát từng mục). Lời ghi tr. 148 không có trong bản quét: bài 1b nghe lại thay cho đọc lời ghi.
+# Hình trong sách: hai ảnh tr. 8, phiếu đăng ký (khung đỏ theo dòng), bảng chữ cái, khung bài 3a.
+# Tom trong bài nghe là nhân viên trường Allendale, không phải Tom của video (Emma nói rõ). Số điện thoại, email của bạn Lan là tự đặt.
 id: U00-letters-numbers
 activity: U00-intro-1
 title: "Intro · About you"
-subtitle: "Listening · Letters, numbers and addresses"
-title_vi: "Chữ cái, số điện thoại, địa chỉ, email — nghe và điền phiếu (trang 8, audio 1.3–1.5)"
+subtitle: "Listening · Letters, numbers and addresses: a phone call about a yoga course"
+title_vi: "Nghe Agata gọi điện và điền phiếu; đọc chữ cái, địa chỉ, số điện thoại, email và trang web (trang 8, audio 1.3–1.5)"
 tag: "EU A2 · INTRO"
 speakers:
   emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
@@ -18,245 +21,360 @@ scenes:
   - kind: title
     chapter: "Giới thiệu"
     lines:
-      - emma: "Welcome back to the Intro unit. This is page 8: What's your email address?"
-        say: "Welcome back to the Intro unit. This is page eight: What's your email address?"
-        vi: "Chào mừng trở lại phần Intro. Đây là trang 8: What's your email address? (Email của bạn là gì?)"
-      - emma: "Today we listen to a phone call, and we practise letters, numbers, addresses and email addresses."
-        vi: "Hôm nay: nghe một cuộc gọi, luyện chữ cái, số, địa chỉ và email."
-      - tom: "Great. I always forget how to say phone numbers in English!"
-        vi: "Hay quá. Mình hay quên cách đọc số điện thoại bằng tiếng Anh!"
+      - {emma: "Welcome back to the Intro. Today we practise letters, numbers and addresses in English.", vi: "Chào mừng trở lại phần Intro. Hôm nay: chữ cái, số và địa chỉ bằng tiếng Anh."}
+      - {tom: "Good! Phone numbers in English are difficult for me.", vi: "Hay quá! Với mình, số điện thoại bằng tiếng Anh rất khó."}
+
+  - kind: figure
+    chapter: "Nghe 1: hai bức ảnh"
+    heading: "Listening 1 · Look at the pictures: who are these people?"
+    heading_vi: "Ảnh tr. 8 — on the phone = đang nói chuyện điện thoại"
+    image: {pdf: course-book, page: 9, clip: [0, 80, 138, 284]}
+    lines:
+      - {emma: "Listening. Look at the picture. This is Agata. She's on the phone to a college.", vi: "Đây là Agata. Cô ấy đang gọi điện tới một trường. college = trường"}
+      - {tom: "And the man is from the college. His name is Tom, too!", say: "And the man is from the college. His name is Tom, too!", vi: "Người đàn ông làm ở trường, cũng tên là Tom (không phải Tom của video)."}
+
+  - kind: figure
+    heading: "Listening 1 · A yoga class"
+    heading_vi: "Ảnh tr. 8 — course = khóa học; class = lớp học"
+    image: {pdf: course-book, page: 9, clip: [0, 304, 138, 470]}
+    lines:
+      - {mai: "These people are in a yoga class.", vi: "Những người này đang trong lớp yoga."}
+      - {emma: "Agata wants to join a yoga course. Join a course means: start a course.", vi: "Agata muốn đăng ký học yoga. join a course = tham gia khóa học"}
+
+  - kind: figure
+    chapter: "Nghe 1: phiếu đăng ký"
+    heading: "Listening 1a · Look at the form (1)"
+    heading_vi: "Phiếu đăng ký tr. 8 — khung đỏ: dòng đang đọc. Mr = ông; Mrs = bà (có chồng); Miss = cô; Ms = cô, bà"
+    image: {pdf: course-book, page: 9, clip: [148, 197, 546, 330]}
+    items:
+      - {box: [157, 215, 541, 232]}
+      - {box: [157, 234, 382, 248.5]}
+      - {box: [157, 252, 541, 269]}
+      - {box: [157, 271, 541, 287.5]}
+      - {box: [157, 290, 541, 306.5]}
+      - {box: [157, 309, 541, 325.5]}
+    lines:
+      - {emma: "This is the form. The course is yoga for beginners. Beginners are new students.", focus: 0, vi: "Phiếu đăng ký: khóa yoga cho người mới bắt đầu. beginner = người mới học"}
+      - {tom: "Title: Mr, Mrs, Miss or Ms.", say: "Title: mister, missis, miss, or miz.", focus: 1, vi: "Danh xưng. Ms dùng cho phụ nữ, không cần biết đã có chồng hay chưa."}
+      - {mai: "First name. My first name is Mai.", say: "First name. My first name is My.", focus: 2, vi: "first name = tên"}
+      - {tom: "Surname. That's your family name.", focus: 3, vi: "surname = họ"}
+      - {mai: "Address: where you live.", say: "Address: where you liv.", focus: 4, vi: "address = địa chỉ"}
+      - {tom: "And the postcode: letters and numbers for your street.", focus: 5, vi: "postcode = mã bưu chính"}
+
+  - kind: figure
+    heading: "Listening 1a · Look at the form (2)"
+    heading_vi: "Phiếu đăng ký tr. 8 — telephone = điện thoại; mobile = di động; nationality = quốc tịch"
+    image: {pdf: course-book, page: 9, clip: [148, 326, 546, 426]}
+    items:
+      - {box: [157, 328, 541, 344.5]}
+      - {box: [157, 347, 541, 363.5]}
+      - {box: [157, 366, 541, 382.5]}
+      - {box: [157, 385, 541, 401.5]}
+      - {box: [157, 404.5, 541, 421]}
+    lines:
+      - {mai: "Your telephone number at home.", focus: 0, vi: "telephone = điện thoại"}
+      - {tom: "And your mobile number.", focus: 1, vi: "mobile number = số di động"}
+      - {mai: "Email address.", focus: 2, vi: "địa chỉ email"}
+      - {tom: "Nationality: where you're from. Agata is Polish, from Poland.", focus: 3, vi: "nationality = quốc tịch; Polish = người Ba Lan"}
+      - {mai: "And your languages.", focus: 4, vi: "ngôn ngữ"}
+      - {emma: "Agata's form isn't complete. What's missing?", vi: "Phiếu của Agata chưa đủ. Còn thiếu gì?", pause: 1}
 
   - kind: blanks
-    chapter: "Nghe 1.3: điền phiếu"
-    heading: "Exercise 1a · Listen to Agata's phone call. Complete the form."
-    heading_vi: "Audio 1.3 — Agata gọi đăng ký lớp yoga; nghe từng đoạn và điền phiếu"
+    chapter: "Bài 1a: điền phiếu — 1.3"
+    heading: "Listening 1a · Listen to Agata's phone call about a yoga course. Complete the form"
+    heading_vi: "Nghe cả cuộc gọi rồi điền phiếu (câu 1 sách làm mẫu: Agata); đáp án hiện sau khi nghe xong"
     items:
-      - {n: 1, q: "First name: ___", answer: "Agata"}
-      - {n: 2, q: "Surname: ___", answer: "Karolak", tip: "surname = họ (tên gia đình), đánh vần K-A-R-O-L-A-K"}
-      - {n: 3, q: "Address: ___ Bentley Road, Manchester", answer: "152", tip: "152 = a hundred and fifty-two"}
-      - {n: 4, q: "Postcode: ___", answer: "M20 6RU", tip: "postcode = mã bưu chính: M twenty, six R U"}
-      - {n: 5, q: "Telephone (home): ___", answer: "0161 228 3434", tip: "oh one six one, double two eight, three four three four"}
-      - {n: 6, q: "Email: ___@kmail.com", answer: "ak97", tip: "ak97@kmail.com = A K ninety-seven at kmail dot com"}
+      - {n: 1, q: "First name(s): ___", answer: "Agata"}
+      - {n: 2, q: "Surname: ___", answer: "Karolak"}
+      - {n: 3, q: "Address: ___ Bentley Road, Manchester", answer: "152"}
+      - {n: 4, q: "Postcode: ___", answer: "M20 6RU"}
+      - {n: 5, q: "Telephone – home: 0161 22 ___", answer: "8 3434"}
+      - {n: 6, q: "Email: ___ @kmail.com", answer: "ak97"}
       - {n: 7, q: "Language(s): English, Polish, ___", answer: "German"}
     lines:
-      - emma: "Look at the pictures on page 8. Agata wants to join a yoga course. She phones a college."
-        say: "Look at the pictures on page eight. Agata wants to join a yoga course. She phones a college."
-        vi: "Xem tranh trang 8. Agata muốn học một lớp yoga. Cô ấy gọi điện cho một trường cao đẳng."
-      - emma: "Listen to each part of the call, and complete the form."
-        vi: "Nghe từng đoạn cuộc gọi và điền vào phiếu."
-      - {track: "1.3", start: 3.2, end: 20.3, note: "1.3 · part 1", focus: 0}
-      - tom: "Her first name is Agata. That's the example."
-        reveal: 1
-        vi: "Tên của cô ấy là Agata. Đây là câu mẫu."
-      - {track: "1.3", start: 20.4, end: 36.1, note: "1.3 · part 2", focus: 1}
-      - tom: "Her surname is Karolak. K, A, R, O, L, A, K."
-        say: "Her surname is Karolak. Kay, eigh, ar, oh, el, eigh, kay."
-        reveal: 2
-        vi: "Họ của cô ấy là Karolak: K-A-R-O-L-A-K."
-      - emma: "Your surname is your family name. Your first name is your own name."
-        vi: "Surname là họ (tên gia đình); first name là tên riêng của bạn."
-      - {track: "1.3", start: 36.1, end: 48.4, note: "1.3 · part 3", focus: 2}
-      - tom: "Her address is 152 Bentley Road."
-        say: "Her address is a hundred and fifty-two Bentley Road."
-        reveal: 3
-        vi: "Địa chỉ: số 152 đường Bentley."
-      - emma: "In British English, we say a hundred and fifty-two, with and."
-        vi: "Tiếng Anh-Anh đọc 152 là 'a hundred AND fifty-two' — có chữ and."
-      - {track: "1.3", start: 48.5, end: 59.5, note: "1.3 · part 4", focus: 3}
-      - tom: "The postcode is M20 6RU."
-        say: "The postcode is em twenty, six, ar, you."
-        reveal: 4
-        vi: "Mã bưu chính là M20 6RU."
-      - {track: "1.3", start: 59.6, end: 81.7, note: "1.3 · part 5", focus: 4}
-      - tom: "Her home number is 0161 228 3434."
-        say: "Her home number is oh one six one, double two eight, three four three four."
-        reveal: 5
-        vi: "Số điện thoại nhà: 0161 228 3434."
-      - emma: "Listen again: for zero, we often say oh. And for two twos, we say double two."
-        vi: "Chú ý: số 0 thường đọc là 'oh'; hai số 2 liền nhau đọc là 'double two'."
-      - {track: "1.3", start: 82.0, end: 101.0, note: "1.3 · part 6", focus: 5}
-      - tom: "She can't remember her mobile number. But her email address is ak97 at kmail dot com."
-        say: "She can't remember her mobile number. But her email address is eigh kay ninety-seven at kay-mail dot com."
-        reveal: 6
-        vi: "Cô ấy không nhớ số di động, nhưng email là ak97@kmail.com."
-      - {track: "1.3", start: 101.0, end: 114.9, note: "1.3 · part 7", focus: 6}
-      - tom: "She's from Poland, and she speaks English, Polish and a bit of German."
-        reveal: 7
-        vi: "Cô ấy đến từ Ba Lan, nói tiếng Anh, tiếng Ba Lan và một chút tiếng Đức."
-      - emma: "Well done. The answers are in the script on page 148 of the book, and in the Teacher's Book."
-        say: "Well done. The answers are in the script on page a hundred and forty-eight of the book, and in the Teacher's Book."
-        vi: "Giỏi lắm! Đáp án theo Teacher's Book (sách in lời bài nghe ở trang 148)."
+      - {emma: "Exercise 1a. Listen to the phone call, and complete the form. If it's fast, pause and listen again.", say: "Exercise one eigh. Listen to the phone call, and complete the form. If it's fast, pause and listen again.", vi: "Bài 1a: nghe cuộc gọi và điền phiếu. Nhanh quá thì tạm dừng, nghe lại.", pause: 0.6}
+      - {track: "1.3", start: 5.85, end: 118.0, note: "1.3 · Agata and Tom", sub: [
+          [5.85, "Tom: Hello, Allendale Community College."],
+          [8.85, "Agata: Er, hello. I'd like to join your yoga course."],
+          [12.55, "Tom: Er, the beginners' course?"],
+          [14.25, "Agata: Yes."],
+          [14.95, "Tom: Yes, that's fine. What's your name, please?"],
+          [18.05, "Agata: It's Agata Karolak."],
+          [20.65, "Tom: Agata … Karolak. How do you spell that?"],
+          [27.25, "Agata: It's K-A-R-O-L-A-K."],
+          [33.45, "Tom: L-A-K. OK, right."],
+          [37.05, "Tom: OK, what's your address?"],
+          [39.65, "Agata: 152 Bentley Road, Manchester."],
+          [43.85, "Tom: 152 …"],
+          [48.75, "Tom: And the postcode?"],
+          [50.95, "Agata: Yes. It's M20 6RU."],
+          [55.55, "Tom: M20 6RU."],
+          [59.65, "Tom: And what's your phone number?"],
+          [61.45, "Agata: My home number?"],
+          [63.55, "Agata: It's 0161 228 3434."],
+          [69.95, "Tom: 0161 228 3434. 3434."],
+          [79.15, "Tom: Thanks. And your mobile number?"],
+          [82.15, "Agata: Oh, er, sorry. I can't remember it at the moment."],
+          [86.65, "Tom: That's OK. Do you have an email address?"],
+          [89.95, "Agata: Yes. It's ak97@kmail.com."],
+          [97.35, "Tom: ak97."],
+          [99.95, "Agata: Yes."],
+          [100.95, "Tom: Right. Where are you from?"],
+          [104.05, "Agata: Er, Poland."],
+          [105.95, "Tom: And, er, what languages do you speak?"],
+          [109.15, "Agata: Well, English, erm, Polish, of course, and a bit of German."],
+          [115.25, "Tom: OK. How would you like to pay?"]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6", "7"], vi: "Đây là toàn bộ đáp án."}
+      - {emma: "Exercise 1b. Listen again and check, one line at a time.", say: "Exercise one bee. Listen again and check, one line at a time.", vi: "Bài 1b: nghe lại từng dòng để kiểm tra."}
+      - {track: "1.3", start: 18.05, end: 37.0, note: "1.3 · 2", focus: 1, pause: 0.5, sub: [
+          [18.05, "Agata: It's Agata Karolak."],
+          [20.65, "Tom: Agata … Karolak. How do you spell that?"],
+          [27.25, "Agata: It's K-A-R-O-L-A-K."],
+          [33.45, "Tom: L-A-K. OK, right."]]}
+      - {track: "1.3", start: 37.05, end: 47.9, note: "1.3 · 3", focus: 2, pause: 0.5, sub: [
+          [37.05, "Tom: OK, what's your address?"],
+          [39.65, "Agata: 152 Bentley Road, Manchester."],
+          [43.85, "Tom: 152 …"]]}
+      - {track: "1.3", start: 48.75, end: 59.3, note: "1.3 · 4", focus: 3, pause: 0.5, sub: [
+          [48.75, "Tom: And the postcode?"],
+          [50.95, "Agata: Yes. It's M20 6RU."],
+          [55.55, "Tom: M20 6RU."]]}
+      - {track: "1.3", start: 59.65, end: 79.1, note: "1.3 · 5", focus: 4, pause: 0.5, sub: [
+          [59.65, "Tom: And what's your phone number?"],
+          [61.45, "Agata: My home number?"],
+          [63.55, "Agata: It's 0161 228 3434."],
+          [69.95, "Tom: 0161 228 3434. 3434."]]}
+      - {track: "1.3", start: 86.65, end: 99.9, note: "1.3 · 6", focus: 5, pause: 0.5, sub: [
+          [86.65, "Tom: That's OK. Do you have an email address?"],
+          [89.95, "Agata: Yes. It's ak97@kmail.com."],
+          [97.35, "Tom: ak97."]]}
+      - {track: "1.3", start: 105.95, end: 115.0, note: "1.3 · 7", focus: 6, pause: 0.5, sub: [
+          [105.95, "Tom: And, er, what languages do you speak?"],
+          [109.15, "Agata: Well, English, erm, Polish, of course, and a bit of German."]]}
+      - {tom: "How do you spell that? I use that question a lot!", say: "How do you spell that? I yooz that question a lot!", vi: "How do you spell that? = Đánh vần thế nào?"}
 
-  - kind: compare
-    chapter: "Chữ cái"
-    heading: "Exercise 2 · How do you say these letters?"
-    heading_vi: "Bảng chữ cái — xếp theo âm đọc"
+  - kind: figure
+    chapter: "Bài 2: chữ cái"
+    heading: "Vocabulary 2 · How do you say these letters?"
+    heading_vi: "Bảng chữ cái tr. 8 — nghe và nhắc lại theo Tom và Mai"
+    image: {pdf: course-book, page: 9, clip: [170, 498, 522, 540]}
     items:
-      - {title: "A  H  J  K", title_vi: "đọc có âm 'ây' (như day)", lines: ["A = eɪ", "H = eɪtʃ", "J = dʒeɪ", "K = keɪ"]}
-      - {title: "B C D E G P T V", title_vi: "đọc có âm 'i' dài (như see)", lines: ["E = iː", "G = dʒiː", "B, C, D, P, T, V"]}
-      - {title: "F L M N S X Z", title_vi: "đọc có âm 'e' (như ten)", lines: ["F = ef, L = el", "M = em, N = en", "S = es, X = eks", "Z = zed (UK), zee (US)"]}
-      - {title: "I Y · O · Q U W · R", title_vi: "các chữ còn lại", lines: ["I = aɪ, Y = waɪ", "O = oʊ", "Q = kjuː, U = juː", "W = double-u", "R = ɑːr"]}
+      - {box: [174, 501.5, 367, 518.5]}
+      - {box: [368, 501.5, 517, 518.5]}
+      - {box: [174, 520, 355.5, 537.5]}
+      - {box: [357.5, 520, 517, 537.5]}
     lines:
-      - emma: "Now, the alphabet. Some letters are difficult. Let's group them by sound."
-        vi: "Giờ đến bảng chữ cái. Vài chữ khó đọc — ta xếp nhóm theo âm."
-      - emma: "A, H, J, K. They all have the same sound as day."
-        say: "eigh. aitch. jay. kay. They all have the same sound as day."
-        focus: 0
-        vi: "A, H, J, K có âm 'ây' như trong day. H đọc là 'ếch' — không phải 'hát'."
-      - emma: "B, C, D, E, G, P, T, V. They have a long ee sound, like in see."
-        say: "bee. see. dee. ee. gee. pee. tee. vee. They have a long ee sound, like in see."
-        focus: 1
-        vi: "B, C, D, E, G, P, T, V có âm 'i' dài như see. E đọc là 'i', G đọc là 'gi'."
-      - tom: "So E is ee, and G is gee. And J is jay."
-        say: "So E is ee, and G is gee. And J is jay."
-        focus: 1
-        vi: "Vậy E đọc 'i', G đọc 'gi', còn J đọc 'giây'."
-      - emma: "F, L, M, N, S, X, Z. They start with the same sound as ten."
-        say: "ef. el. em. en. ess. ex. zee. They start with the same sound as ten."
-        focus: 2
-        vi: "F, L, M, N, S, X, Z bắt đầu bằng âm 'e' ngắn như ten."
-      - emma: "In British English, Z is zed. In American English, Z is zee."
-        say: "In British English, Z is zed. In American English, Z is zee."
-        focus: 2
-        vi: "Tiếng Anh-Anh đọc Z là 'zed', tiếng Anh-Mỹ đọc là 'zi'."
-      - emma: "And the others: I, Y, O, Q, U, W, R."
-        say: "And the others: eye. why. oh. cue. you. double-you. ar."
-        focus: 3
-        vi: "Các chữ còn lại: I đọc 'ai', Y đọc 'quai', O, Q, U, W đọc 'đắp-bồ-diu', R đọc 'a'."
-      - tom: "I and E are difficult for me. I is eye, and E is ee."
-        say: "eye and ee are difficult for me. eye is eye, and ee is ee."
-        focus: 3
-        vi: "I và E dễ nhầm: I đọc 'ai', E đọc 'i'."
-
-  - kind: shadow
-    chapter: "Đánh vần tên"
-    heading: "Spell your name"
-    heading_vi: "Hỏi và đánh vần tên — nghe rồi nói theo"
-    items:
-      - {text: "What's your surname?", by: tom, vi: "Họ của bạn là gì?"}
-      - {text: "It's Nguyen.", by: mai, vi: "Là Nguyễn."}
-      - {text: "How do you spell that?", by: tom, vi: "Đánh vần thế nào?"}
-      - {text: "N - G - U - Y - E - N.", by: mai, vi: "N - G - U - Y - E - N", tip: "đọc từng chữ: en, gee, you, why, ee, en"}
-    lines:
-      - emma: "Now let's spell a Vietnamese name. Listen to Tom and Mai, and say it with them."
-        vi: "Giờ đánh vần một cái tên Việt Nam. Nghe Tom và Mai rồi nói theo."
-      - {tom: "What's your surname?", focus: 0}
-      - {mai: "It's Nguyen.", say: "It's Win.", focus: 1}
-      - {tom: "How do you spell that?", focus: 2}
-      - {mai: "N, G, U, Y, E, N.", say: "en. gee. you. why. ee. en.", focus: 3}
-      - emma: "Now spell your own name. Pause the video and say it out loud."
-        vi: "Giờ đánh vần tên của bạn. Tạm dừng video và đọc to."
-
-  - kind: shadow
-    chapter: "Số và địa chỉ"
-    heading: "Exercise 3 · Addresses, postcodes, phone numbers"
-    heading_vi: "Audio 1.4 — nghe giọng đọc gốc, rồi nói theo"
-    items:
-      - {text: "25 Gore Street", vi: "twenty-five Gore Street", tip: "số nhà đọc như số thường"}
-      - {text: "113 Station Road", vi: "a hundred and thirteen Station Road", tip: "113 = a hundred and thirteen"}
-      - {text: "84 First Avenue", vi: "eighty-four First Avenue"}
-      - {text: "M1 3AQ", vi: "M one, three A Q — mã bưu chính của Anh"}
-      - {text: "T5S 3X2", vi: "T five S, three X two — mã bưu chính của Canada"}
-      - {text: "CA 90501", vi: "C A, nine oh five oh one — mã bưu chính của Mỹ"}
-      - {text: "0161 264 4600", vi: "oh one six one, two six four, four six double oh", tip: "0 = oh; 00 = double oh"}
-      - {text: "780 452 1111", vi: "seven eight oh, four five two, double one double one", tip: "11 = double one"}
-      - {text: "022 258 6491", vi: "oh double two, two five eight, six four nine one", tip: "22 = double two"}
-    lines:
-      - emma: "Exercise 3. How do you say these addresses, postcodes and phone numbers? Listen to the recording, and say each one."
-        say: "Exercise three. How do you say these addresses, postcodes and phone numbers? Listen to the recording, and say each one."
-        vi: "Bài 3: đọc địa chỉ, mã bưu chính, số điện thoại thế nào? Nghe audio của sách và nói theo từng mục."
-      - {track: "1.4", start: 4.0, end: 6.7, note: "1.4 · address 1", focus: 0}
-      - {track: "1.4", start: 10.5, end: 13.85, note: "1.4 · address 2", focus: 1}
-      - {track: "1.4", start: 18.3, end: 21.0, note: "1.4 · address 3", focus: 2}
-      - {track: "1.4", start: 27.8, end: 30.5, note: "1.4 · postcode 1", focus: 3}
-      - {track: "1.4", start: 34.1, end: 37.8, note: "1.4 · postcode 2", focus: 4}
-      - {track: "1.4", start: 41.2, end: 45.6, note: "1.4 · postcode 3", focus: 5}
-      - emma: "Now the phone numbers. Listen for oh, and double."
-        vi: "Giờ đến số điện thoại. Để ý 'oh' và 'double'."
-      - {track: "1.4", start: 52.25, end: 59.2, note: "1.4 · phone 1", focus: 6}
-      - {track: "1.4", start: 63.55, end: 70.25, note: "1.4 · phone 2", focus: 7}
-      - {track: "1.4", start: 74.75, end: 81.6, note: "1.4 · phone 3", focus: 8}
-      - emma: "We say phone numbers in small groups, with a short stop between the groups."
-        vi: "Đọc số điện thoại theo từng cụm nhỏ, ngắt nhẹ giữa các cụm."
-
-  - kind: vocab
-    chapter: "Email và trang web"
-    heading: "Exercise 4 · Email and website addresses"
-    heading_vi: "Cách đọc các ký hiệu"
-    items:
-      - {w: "@", pos: "at", vi: "a còng — đọc là 'at'", ex: "ak97@kmail.com"}
-      - {w: ".", pos: "dot", vi: "dấu chấm — đọc là 'dot'", ex: "www.bbc.co.uk"}
-      - {w: "www", pos: "double-u double-u double-u", vi: "đọc ba lần 'double-u'", ex: "www.cambridge.org"}
-      - {w: "/", pos: "slash", vi: "dấu gạch chéo — đọc là 'slash'", ex: "www.bbc.co.uk/news"}
-    lines:
-      - emma: "Exercise 4 is about email and website addresses. First, the symbols."
-        say: "Exercise four is about email and website addresses. First, the symbols."
-        vi: "Bài 4: email và địa chỉ trang web. Trước tiên là các ký hiệu."
-      - {emma: "This symbol is at.", focus: 0, vi: "@ đọc là 'at'."}
-      - {emma: "This little point is dot.", focus: 1, vi: "Dấu chấm đọc là 'dot'."}
-      - {emma: "www is double-u, double-u, double-u.", say: "double-you, double-you, double-you, is double-you, double-you, double-you.", focus: 2, vi: "www đọc là 'double-u double-u double-u'."}
-      - {emma: "And this line is slash.", focus: 3, vi: "Dấu / đọc là 'slash'."}
-
-  - kind: blanks
-    chapter: "Nghe 1.5: nước nào?"
-    heading: "Exercise 4b · Listen. Can you guess the countries?"
-    heading_vi: "Audio 1.5 — nghe cách đọc, đoán nước từ phần đuôi địa chỉ"
-    items:
-      - {n: 1, q: "www.bbc.co.uk → ___", answer: "the UK (Britain)", tip: "double-u double-u double-u dot b b c dot co dot u k"}
-      - {n: 2, q: "robsilva@airnet.br → ___", answer: "Brazil", tip: "rob silva at airnet dot b r"}
-      - {n: 3, q: "msuzuki@spaceblue.jp → ___", answer: "Japan", tip: "m suzuki at spaceblue dot j p"}
-      - {n: 4, q: "sport.indiatimes.com → ___", answer: "India", tip: "sport dot indiatimes dot com"}
-      - {n: 5, q: "www.cambridge.org → ___", answer: "England (Britain)", tip: "double-u double-u double-u dot cambridge dot org"}
-    lines:
-      - emma: "Now listen to five addresses. How do you say them? And which country is each one from?"
-        vi: "Nghe năm địa chỉ: đọc thế nào? Mỗi địa chỉ đến từ nước nào?"
-      - {track: "1.5", start: 4.8, end: 10.6, note: "1.5 · address 1", focus: 0}
-      - {tom: "Co dot uk. That's the UK.", say: "Co dot you kay. That's the you kay.", reveal: 1, vi: ".co.uk là nước Anh."}
-      - {track: "1.5", start: 15.2, end: 19.5, note: "1.5 · address 2", focus: 1}
-      - {tom: "Dot br. That's Brazil.", say: "Dot bee ar. That's Brazil.", reveal: 2}
-      - {track: "1.5", start: 25.05, end: 30.15, note: "1.5 · address 3", focus: 2}
-      - {tom: "Dot jp is Japan.", say: "Dot jay pee is Japan.", reveal: 3}
-      - {track: "1.5", start: 35.95, end: 40.2, note: "1.5 · address 4", focus: 3}
-      - {tom: "India Times. That's India.", reveal: 4}
-      - {track: "1.5", start: 45.45, end: 49.95, note: "1.5 · address 5", focus: 4}
-      - {tom: "Cambridge is in England.", reveal: 5}
-      - emma: "Right! The end of an address often shows the country."
-        vi: "Đúng rồi! Phần đuôi địa chỉ thường cho biết nước: .uk, .br, .jp, .vn …"
+      - {emma: "Vocabulary, exercise 2. Letters. Listen and repeat.", say: "Vocabulary, exercise two. Letters. Listen and repeat.", vi: "Chữ cái: nghe và nhắc lại."}
+      - {tom: "A, B, C, D, E, F, G", say: "eigh, bee, see, dee, ee, ef, gee", focus: 0, pause: 1.5}
+      - {mai: "H, I, J, K, L, M", say: "aitch, eye, jay, kay, el, em", focus: 1, pause: 1.5}
+      - {tom: "N, O, P, Q, R, S, T", say: "en, oh, pea, cue, ar, ess, tea", focus: 2, pause: 1.5}
+      - {mai: "U, V, W, X, Y, Z", say: "you, vee, double-you, ex, why, zee", focus: 3, pause: 1.5}
+      - {emma: "Z is zee in American English, and zed in British English.", say: "The last letter is zee in American English, and zed in British English.", focus: 3, vi: "Z: người Mỹ đọc \"zee\", người Anh đọc \"zed\"."}
 
   - kind: qa
-    chapter: "Đến lượt bạn"
-    heading: "Your turn · Your phone number and email"
-    heading_vi: "Nghe câu hỏi, tạm dừng video và trả lời bằng thông tin của bạn"
+    heading: "Vocabulary 2 · Test each other: what's this?"
+    heading_vi: "Mẫu trong sách: What's this? – H. Nhìn chữ, tạm dừng video và đọc tên chữ cái trước"
     items:
-      - {q: "What's your phone number?", a: "It's 0905 123 456.", phrases: ["It's …", "oh", "double …"]}
-      - {q: "What's your email address?", a: "It's mai.nguyen@kmail.com.", phrases: ["at", "dot"]}
-      - {q: "How do you spell your surname?", a: "N - G - U - Y - E - N.", phrases: ["It's …"]}
+      - {q: "What's this? E", a: "E. And A, E, I are three different letters.", ask: tom, by: mai}
+      - {q: "What's this? J", a: "J. Not G.", ask: tom, by: mai}
+      - {q: "What's this? H", a: "H.", ask: mai, by: tom}
+      - {q: "What's this? W", a: "W.", ask: mai, by: tom}
+      - {q: "And this? R", a: "R.", ask: emma, by: mai}
     lines:
-      - emma: "Your turn. I ask, you answer with your own information. Then listen to Mai."
-        vi: "Đến lượt bạn: nghe câu hỏi, trả lời bằng thông tin của bạn; sau đó nghe Mai."
-      - {emma: "What's your phone number?", focus: 0, pause: 1.5}
-      - {mai: "It's 0905 123 456.", say: "It's oh nine oh five, one two three, four five six.", reveal: 0}
-      - {emma: "What's your email address?", focus: 1, pause: 1.5}
-      - {mai: "It's mai.nguyen@kmail.com.", say: "It's my dot win at kay-mail dot com.", reveal: 1}
-      - {emma: "How do you spell your surname?", focus: 2, pause: 1.5}
-      - {mai: "N, G, U, Y, E, N.", say: "en. gee. you. why. ee. en.", reveal: 2}
-      - emma: "Now work with a friend, like exercise 5: say a name, a number and an address. Your friend writes them down."
-        say: "Now work with a friend, like exercise five: say a name, a number and an address. Your friend writes them down."
-        vi: "Bài 5: làm với bạn — bạn đọc tên, số, địa chỉ; người kia chép lại rồi kiểm tra."
+      - {tom: "What's this? E", say: "What's this?", focus: 0, vi: "Chữ này đọc thế nào?", pause: 1.5}
+      - {mai: "E. And A, E, I are three different letters.", say: "ee. And eigh, ee, eye are three different letters.", reveal: 0, vi: "E đọc như \"i\" kéo dài; A đọc \"ây\"; I đọc \"ai\""}
+      - {tom: "What's this? J", say: "What's this?", focus: 1, pause: 1.5}
+      - {mai: "J. Not G.", say: "jay. Not gee.", reveal: 1, vi: "J đọc \"chây\"; G đọc \"chi\""}
+      - {mai: "What's this? H", say: "What's this?", focus: 2, pause: 1.5}
+      - {tom: "H.", say: "aitch.", reveal: 2, vi: "H đọc \"ếch-ch\""}
+      - {mai: "What's this? W", say: "What's this?", focus: 3, pause: 1.5}
+      - {tom: "W.", say: "double-you.", reveal: 3, vi: "W = \"double U\""}
+      - {emma: "And this? R", say: "And this?", focus: 4, vi: "Còn chữ này?", pause: 1.5}
+      - {mai: "R.", say: "ar.", reveal: 4}
+
+  - kind: figure
+    chapter: "Bài 3a: nói địa chỉ, số"
+    heading: "Vocabulary 3a · How do you say these addresses, postcodes and phone numbers?"
+    heading_vi: "Khung tr. 8 — tạm dừng video và đọc thành tiếng"
+    image: {pdf: course-book, page: 9, clip: [172, 567, 528, 608]}
+    items:
+      - {box: [184, 569, 525, 581.5]}
+      - {box: [184, 582, 428, 594]}
+      - {box: [184, 594.5, 520, 606]}
+    lines:
+      - {emma: "Exercise 3a. Look at these addresses.", say: "Exercise three eigh. Look at these addresses.", focus: 0, vi: "Nhìn ba địa chỉ."}
+      - {emma: "These postcodes.", focus: 1, vi: "Ba mã bưu chính."}
+      - {emma: "And these phone numbers. How do you say them? Pause the video and say them.", focus: 2, vi: "Và ba số điện thoại. Đọc thế nào? Tạm dừng video và đọc thành tiếng.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Bài 3b: nghe kiểm tra — 1.4"
+    heading: "Vocabulary 3b · Listen to check. Practise saying them"
+    heading_vi: "Nghe chín mục; cách đọc hiện sau khi nghe xong, rồi nghe và nhắc lại"
+    items:
+      - {n: 1, q: "25 Gore Street ___", answer: "twenty-five Gore Street"}
+      - {n: 2, q: "113 Station Road ___", answer: "a hundred and thirteen Station Road"}
+      - {n: 3, q: "84 First Avenue ___", answer: "eighty-four First Avenue"}
+      - {n: 4, q: "M1 3AQ ___", answer: "M one, three A Q"}
+      - {n: 5, q: "T5S 3X2 ___", answer: "T five S, three X two"}
+      - {n: 6, q: "CA 90501 ___", answer: "C A, nine oh five oh one"}
+      - {n: 7, q: "0161 264 4600 ___", answer: "oh one six one, two six four, four six double oh"}
+      - {n: 8, q: "780 452 1111 ___", answer: "seven eight oh, four five two, double one double one"}
+      - {n: 9, q: "022 258 6491 ___", answer: "oh double two, two five eight, six four nine one"}
+    lines:
+      - {emma: "Exercise 3b. Listen and check.", say: "Exercise three bee. Listen and check.", vi: "Bài 3b: nghe để kiểm tra."}
+      - {track: "1.4", start: 4.25, end: 6.6, note: "1.4 · 1", pause: 0.5, sub: [
+          [4.25, "25 Gore Street"]]}
+      - {track: "1.4", start: 10.75, end: 13.8, note: "1.4 · 1", pause: 0.5, sub: [
+          [10.75, "113 Station Road"]]}
+      - {track: "1.4", start: 18.55, end: 20.9, note: "1.4 · 1", pause: 0.5, sub: [
+          [18.55, "84 First Avenue"]]}
+      - {track: "1.4", start: 28.05, end: 30.4, note: "1.4 · 2", pause: 0.5, sub: [
+          [28.05, "M1 3AQ"]]}
+      - {track: "1.4", start: 34.35, end: 37.7, note: "1.4 · 2", pause: 0.5, sub: [
+          [34.35, "T5S 3X2"]]}
+      - {track: "1.4", start: 41.45, end: 45.5, note: "1.4 · 2", pause: 0.5, sub: [
+          [41.45, "CA 90501"]]}
+      - {track: "1.4", start: 52.45, end: 59.1, note: "1.4 · 3", pause: 0.5, sub: [
+          [52.45, "0161 264 4600"]]}
+      - {track: "1.4", start: 63.75, end: 70.1, note: "1.4 · 3", pause: 0.5, sub: [
+          [63.75, "780 452 1111"]]}
+      - {track: "1.4", start: 74.95, end: 81.5, note: "1.4 · 3", sub: [
+          [74.95, "022 258 6491"]]}
+      - {emma: "Here are all the answers. 0 is oh, and 11 is double one. Listen and repeat.", say: "Here are all the answers. Zero is oh, and one one is double one. Listen and repeat.", reveal: ["1", "2", "3", "4", "5", "6", "7", "8", "9"], vi: "Đây là toàn bộ đáp án. Số 0 đọc \"oh\"; 11 đọc \"double one\". Nghe và nhắc lại."}
+      - {track: "1.4", start: 4.25, end: 6.6, note: "1.4 · 1", focus: 0, pause: 1.3, sub: [
+          [4.25, "25 Gore Street"]]}
+      - {track: "1.4", start: 10.75, end: 13.8, note: "1.4 · 1", focus: 1, pause: 1.3, sub: [
+          [10.75, "113 Station Road"]]}
+      - {track: "1.4", start: 18.55, end: 20.9, note: "1.4 · 1", focus: 2, pause: 1.3, sub: [
+          [18.55, "84 First Avenue"]]}
+      - {track: "1.4", start: 28.05, end: 30.4, note: "1.4 · 2", focus: 3, pause: 1.3, sub: [
+          [28.05, "M1 3AQ"]]}
+      - {track: "1.4", start: 34.35, end: 37.7, note: "1.4 · 2", focus: 4, pause: 1.3, sub: [
+          [34.35, "T5S 3X2"]]}
+      - {track: "1.4", start: 41.45, end: 45.5, note: "1.4 · 2", focus: 5, pause: 1.3, sub: [
+          [41.45, "CA 90501"]]}
+      - {track: "1.4", start: 52.45, end: 59.1, note: "1.4 · 3", focus: 6, pause: 1.3, sub: [
+          [52.45, "0161 264 4600"]]}
+      - {track: "1.4", start: 63.75, end: 70.1, note: "1.4 · 3", focus: 7, pause: 1.3, sub: [
+          [63.75, "780 452 1111"]]}
+      - {track: "1.4", start: 74.95, end: 81.5, note: "1.4 · 3", focus: 8, pause: 1.3, sub: [
+          [74.95, "022 258 6491"]]}
+
+  - kind: blanks
+    chapter: "Bài 4: email, trang web — 1.5"
+    heading: "Vocabulary 4a and b · How do you say these email and website addresses? Listen to check"
+    heading_vi: "@ đọc là at, dấu chấm đọc là dot. Tạm dừng video và đọc, rồi nghe; cách đọc hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "www.bbc.co.uk ___", answer: "www dot bbc dot co dot uk"}
+      - {n: 2, q: "robsilva@airnet.br ___", answer: "robsilva at airnet dot br"}
+      - {n: 3, q: "msuzuki@spaceblue.jp ___", answer: "msuzuki at spaceblue dot jp"}
+      - {n: 4, q: "sport.indiatimes.com ___", answer: "sport dot indiatimes dot com"}
+      - {n: 5, q: "www.cambridge.org ___", answer: "www dot cambridge dot org"}
+    lines:
+      - {emma: "Exercise 4a. How do you say these email and website addresses? This is at, and a point is dot. Pause the video and say them.", say: "Exercise four eigh. How do you say these email and website addresses? This is at, and a point is dot. Pause the video and say them.", vi: "Đọc các địa chỉ email và trang web: @ = at, dấu chấm = dot. Tạm dừng video và đọc.", pause: 1.5}
+      - {emma: "Exercise 4b. Listen and check.", say: "Exercise four bee. Listen and check.", vi: "Bài 4b: nghe để kiểm tra."}
+      - {track: "1.5", start: 5.15, end: 10.5, note: "1.5 · 1", pause: 0.5, sub: [
+          [5.15, "www.bbc.co.uk"]]}
+      - {track: "1.5", start: 15.35, end: 19.4, note: "1.5 · 2", pause: 0.5, sub: [
+          [15.35, "robsilva@airnet.br"]]}
+      - {track: "1.5", start: 25.25, end: 30.1, note: "1.5 · 3", pause: 0.5, sub: [
+          [25.25, "msuzuki@spaceblue.jp"]]}
+      - {track: "1.5", start: 36.25, end: 40.1, note: "1.5 · 4", pause: 0.5, sub: [
+          [36.25, "sport.indiatimes.com"]]}
+      - {track: "1.5", start: 45.75, end: 49.9, note: "1.5 · 5", sub: [
+          [45.75, "www.cambridge.org"]]}
+      - {emma: "Here are all the answers. Listen and repeat.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "1.5", start: 5.15, end: 10.5, note: "1.5 · 1", focus: 0, pause: 1.3, sub: [
+          [5.15, "www.bbc.co.uk"]]}
+      - {track: "1.5", start: 15.35, end: 19.4, note: "1.5 · 2", focus: 1, pause: 1.3, sub: [
+          [15.35, "robsilva@airnet.br"]]}
+      - {track: "1.5", start: 25.25, end: 30.1, note: "1.5 · 3", focus: 2, pause: 1.3, sub: [
+          [25.25, "msuzuki@spaceblue.jp"]]}
+      - {track: "1.5", start: 36.25, end: 40.1, note: "1.5 · 4", focus: 3, pause: 1.3, sub: [
+          [36.25, "sport.indiatimes.com"]]}
+      - {track: "1.5", start: 45.75, end: 49.9, note: "1.5 · 5", focus: 4, pause: 1.3, sub: [
+          [45.75, "www.cambridge.org"]]}
+
+  - kind: blanks
+    chapter: "Bài 4b: nước nào?"
+    heading: "Vocabulary 4b · Can you guess the countries from the addresses?"
+    heading_vi: "Tạm dừng video và đoán; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "www.bbc.co.uk ___", answer: "the United Kingdom (the UK)"}
+      - {n: 2, q: "robsilva@airnet.br ___", answer: "Brazil"}
+      - {n: 3, q: "msuzuki@spaceblue.jp ___", answer: "Japan"}
+      - {n: 4, q: "sport.indiatimes.com ___", answer: "India"}
+      - {n: 5, q: "www.cambridge.org ___", answer: "England, in the UK"}
+    lines:
+      - {emma: "What countries are they from? Look at the letters at the end. Pause the video and guess.", vi: "Các địa chỉ này ở nước nào? Nhìn chữ ở cuối. Tạm dừng video và đoán.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "The letters BR are for Brazil.", say: "The letters bee ar are for Brazil.", focus: 1, vi: "br = Brazil"}
+      - {mai: "And JP is for Japan.", say: "And jay pea is for Japan.", focus: 2, vi: "jp = Nhật Bản"}
 
   - kind: bullets
-    chapter: "Ghi nhớ"
-    heading: "Remember"
-    heading_vi: "Ghi nhớ"
+    chapter: "Bài 5a: viết về đời bạn"
+    heading: "Vocabulary 5a · Think of people and places in your life. Write:"
+    heading_vi: "Tạm dừng video và viết năm mục thật của bạn"
     items:
-      - {en: "first name = tên · surname = họ", vi: "Agata (first name), Karolak (surname)"}
-      - {en: "E = ee · I = eye · G = gee · J = jay · H = aitch", vi: "Những chữ cái dễ nhầm"}
-      - {en: "0 = oh · 22 = double two · 152 = a hundred and fifty-two", vi: "Đọc số"}
-      - {en: "@ = at · . = dot · / = slash", vi: "Đọc email và trang web"}
-      - {en: "Next video: personal information and can (page 9)", vi: "Video sau: hỏi thông tin cá nhân, can (trang 9)"}
+      - {en: "a name", vi: "một cái tên"}
+      - {en: "a phone number", vi: "một số điện thoại"}
+      - {en: "an address", vi: "một địa chỉ"}
+      - {en: "an email address", vi: "một địa chỉ email"}
+      - {en: "a website address", vi: "một địa chỉ trang web"}
     lines:
-      - {emma: "Let's remember. First name is your own name. Surname is your family name.", focus: 0}
-      - {emma: "Be careful with E and I, G and J, and H.", say: "Be careful with ee and eye, gee and jay, and aitch.", focus: 1}
-      - {emma: "Zero is often oh. Two twos is double two.", focus: 2}
-      - {emma: "In emails, say at and dot.", focus: 3}
-      - {emma: "In the next video, we ask for personal information, and we learn can. See you soon!", focus: 4, vi: "Video sau: hỏi thông tin cá nhân và học can. Hẹn gặp lại!"}
+      - {emma: "Exercise 5a. Think of a friend or a place in your life. Write a name, a phone number, an address, an email address and a website. Pause the video and write.", say: "Exercise five eigh. Think of a friend or a place in your life. Write a name, a phone number, an address, an email address and a website. Pause the video and write.", vi: "Nghĩ về một người bạn hay một nơi. Viết năm mục này. Tạm dừng video và viết.", pause: 1.5}
+
+  - kind: qa
+    chapter: "Bài 5b–c: nghe và ghi"
+    heading: "Vocabulary 5b and c · Say the names, numbers and addresses. Write them down. Check together"
+    heading_vi: "Mẫu trong sách: Paul Arends. P-A-U- … Nghe Mai, ghi lại, rồi so với chữ trên màn hình"
+    items:
+      - {q: "Mai, tell me about a friend. What's her name?", a: "Lan. L-A-N.", ask: tom, by: mai}
+      - {q: "What's her phone number?", a: "It's 0234 555 0127.", ask: tom, by: mai}
+      - {q: "What's her address?", a: "24 Le Loi Street, Hue.", ask: tom, by: mai}
+      - {q: "And her email address?", a: "It's lan24@kmail.com.", ask: tom, by: mai}
+      - {q: "Can I check? L-A-N, 24, at kmail dot com?", a: "Yes, that's correct!", ask: tom, by: mai}
+    lines:
+      - {tom: "Mai, tell me about a friend. What's her name?", say: "My, tell me about a friend. What's her name?", focus: 0, vi: "Tên bạn ấy là gì?", pause: 1.5}
+      - {mai: "Lan. L-A-N.", say: "Lahn. El, eigh, en.", reveal: 0, vi: "Mai đánh vần tên bạn mình"}
+      - {tom: "What's her phone number?", focus: 1, vi: "Số điện thoại của bạn ấy?", pause: 1.5}
+      - {mai: "It's 0234 555 0127.", say: "It's oh two three four, triple five, oh one two seven.", reveal: 1, vi: "555 = triple five"}
+      - {tom: "What's her address?", focus: 2, vi: "Địa chỉ của bạn ấy?", pause: 1.5}
+      - {mai: "24 Le Loi Street, Hue.", say: "Twenty-four Lay Loy Street, Whey.", reveal: 2}
+      - {tom: "And her email address?", focus: 3, vi: "Còn email?", pause: 1.5}
+      - {mai: "It's lan24@kmail.com.", say: "It's Lahn twenty-four, at kmail dot com.", reveal: 3}
+      - {tom: "Can I check? L-A-N, 24, at kmail dot com?", say: "Can I check? El, eigh, en, twenty-four, at kmail dot com?", focus: 4, vi: "Can I check? = Mình kiểm tra lại nhé?", pause: 1.5}
+      - {mai: "Yes, that's correct!", reveal: 4, vi: "correct = đúng"}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Letters, numbers and addresses"
+    heading_vi: "Bạn gọi điện tới trường Allendale; tạm dừng video sau mỗi câu và trả lời thành tiếng"
+    items:
+      - {q: "What's your first name?", hint: "It's …"}
+      - {q: "And your surname? How do you spell that?", hint: "It's … That's …-…-…"}
+      - {q: "What's your address?", hint: "It's …"}
+      - {q: "What's your phone number?", hint: "It's oh …"}
+      - {q: "Do you have an email address?", hint: "Yes. It's … at … dot …"}
+    lines:
+      - {emma: "Now you. You want to join the yoga course. Answer Tom's questions. Pause after each question.", vi: "Đến lượt bạn: bạn muốn học yoga. Trả lời câu hỏi, tạm dừng sau mỗi câu."}
+      - {tom: "What's your first name?", focus: 0, vi: "Tên bạn là gì?", pause: 1}
+      - {tom: "And your surname? How do you spell that?", focus: 1, vi: "Còn họ? Đánh vần thế nào?", pause: 1}
+      - {tom: "What's your address?", focus: 2, vi: "Địa chỉ của bạn?", pause: 1}
+      - {tom: "What's your phone number?", focus: 3, vi: "Số điện thoại của bạn?", pause: 1}
+      - {tom: "Do you have an email address?", focus: 4, vi: "Bạn có email không?", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "Ms", pos: "n", vi: "cô, bà (trước họ của phụ nữ) — Ms Karolak"}
+      - {w: "surname", pos: "n", vi: "họ (tên gia đình) — My surname is Karolak."}
+      - {w: "telephone", pos: "n", vi: "điện thoại — your telephone number"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "Ms", say: "Miz", focus: 0}
+      - {emma: "surname", focus: 1}
+      - {emma: "telephone", focus: 2}
+      - {emma: "Well done! In the next video, we ask and answer questions about you: your name, your address, and what you can do.", vi: "Giỏi lắm! Video sau: hỏi và trả lời về bạn — tên, địa chỉ và những việc bạn làm được."}

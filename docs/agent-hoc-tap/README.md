@@ -296,6 +296,9 @@ Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài
 **Đợt 70 (02/01/2027):** soát lại cuốn English Unlimited A2 sau khi đủ 59 video: phụ đề khớp tiếng ở cả 812 đoạn nghe (tách câu,
 dựng lại 8 video), thêm bài Explore Speaking 4b còn sót ở Unit 13; lệnh `subs` cảnh báo đoạn nghe cắt giữa một câu. File 08 mục 6.10.
 
+**Đợt 71 (02/01/2027):** làm lại 3 video Intro của English Unlimited A2 theo khuôn mới (người học: "làm lại luôn rồi tiếp tục unit khác"): 24:50, đủ bài
+trên trang, hình trong sách, đáp án hiện sau, phụ đề 1.1–1.6, 7 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và
