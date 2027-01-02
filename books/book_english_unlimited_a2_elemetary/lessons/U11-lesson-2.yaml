@@ -1,0 +1,560 @@
+# Unit 11 · Journeys — Bài 11.2 (Coursebook tr. 92–93): A traveller's tale, Articles, Telling a story. Phiên U11-lesson-2.
+# Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U11-lesson-2.yaml
+# Nguồn: trang 92–93 (câu chuyện "Help!" của Belinda Ramos, khung ngữ pháp, ghi chú truyện của Holly chép nguyên văn); đáp án theo Teacher's Book tr.
+# 97–98 (1a theo tranh: A spider, B bear, C snake, D rat, E pigeon, F bat; 2: con nhện, con gấu; 3: Belinda, Belinda, receptionist, receptionist,
+# policeman, policeman và receptionist; 5: a, the, no article; 6: 1 nơi chốn 2 thời gian 3 trước tính từ; 7: the, –, an, the, a, the, –, the).
+# Audio gốc: 3.18 (tám câu hỏi: nghe kiểm tra, rồi nhắc theo), 3.19 (chín cụm kể chuyện, khoảng lặng dài nên phát từng cụm), 3.20 (truyện của Holly:
+# khung đỏ theo tranh; truyện của Jack: trả lời câu hỏi). Truyện của Jack tr. 128 không có trong bản quét: nghe audio. Grammar reference tr. 140 cũng
+# không có.
+# Hình trong sách: sáu con vật A–F, câu chuyện (khung đỏ theo câu), khung ngữ pháp, bảng cụm từ có the, năm tranh truyện của Holly.
+# Chuyện của Mai và phần kết của Mai là tự đặt; Tom lớn lên ở Đà Lạt (hồ sơ: file 06 mục 9.4).
+id: U11-lesson-2
+activity: U11-lesson-2
+title: "Unit 11 · Journeys"
+subtitle: "Reading · A traveller's tale: a story from Japan, a / an / the, telling a story"
+title_vi: "Từ về con vật, đọc câu chuyện của Belinda ở Nhật, mạo từ a / an / the, cụm từ để kể chuyện, kể chuyện theo tranh (trang 92–93, audio 3.18–3.20)"
+tag: "EU A2 · UNIT 11"
+speakers:
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: learner from Vietnam, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome back to Unit 11. Today we read a traveller's tale: a true story from a journey. Then you tell a story, too.", say: "Welcome back to Unit eleven. Today we read a traveller's tale: a true story from a journey. Then you tell a story, too.", vi: "tale = câu chuyện. Bài này: đọc một chuyện du lịch có thật, rồi tập kể chuyện."}
+      - {tom: "I love stories! Is it a scary one?", vi: "scary = đáng sợ."}
+
+  - kind: figure
+    chapter: "Đọc 1a: sáu con vật"
+    heading: "Reading 1a · Match the pictures and the words"
+    heading_vi: "a bear · a snake · a pigeon · a spider · a rat · a bat — tạm dừng video và viết; đáp án ở cảnh sau"
+    image: {pdf: course-book-2, page: 27, clip: [24, 101, 544, 204]}
+    items:
+      - {box: [26, 103, 542, 202]}
+    lines:
+      - {emma: "Reading, exercise 1a. Look at these six animals: a bear, a snake, a pigeon, a spider, a rat and a bat. Match the pictures and the words. Pause the video and try.", say: "Reading, exercise one eigh. Look at these six animals: a bear, a snake, a pigeon, a spider, a rat and a bat. Match the pictures and the words. Pause the video and try.", vi: "Nối tranh A–F với từ. Tạm dừng video và làm.", pause: 1.5}
+
+  - kind: figure
+    heading: "Reading 1a · The animals: answers"
+    heading_vi: "Nghe và nhắc theo"
+    image: {pdf: course-book-2, page: 27, clip: [24, 101, 544, 204]}
+    items:
+      - {box: [30, 109, 108, 197]}
+      - {box: [117, 111, 195, 198]}
+      - {box: [203, 111, 281, 198]}
+      - {box: [290, 112, 367, 199]}
+      - {box: [376, 113, 453.5, 200]}
+      - {box: [462.5, 113.5, 540, 201]}
+    lines:
+      - {emma: "Here are all the answers.", vi: "Đây là toàn bộ đáp án."}
+      - {tom: "A is a spider.", say: "eigh is a spider.", focus: 0, vi: "con nhện", pause: 0.8}
+      - {mai: "B is a bear.", say: "bee is a bear.", focus: 1, vi: "con gấu", pause: 0.8}
+      - {tom: "C is a snake.", say: "see is a snake.", focus: 2, vi: "con rắn", pause: 0.8}
+      - {mai: "D is a rat.", say: "dee is a rat.", focus: 3, vi: "con chuột (to)", pause: 0.8}
+      - {tom: "E is a pigeon.", say: "ee is a pigeon.", focus: 4, vi: "chim bồ câu", pause: 0.8}
+      - {mai: "And F is a bat.", say: "And ef is a bat.", focus: 5, vi: "con dơi", pause: 0.8}
+
+  - kind: qa
+    chapter: "Đọc 1b: bạn thấy thế nào?"
+    heading: "Reading 1b · Do you have these animals in your country? How do you feel about them?"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Exercise 1b. Do you have these animals in your country?", a: "Yes, we have all of them. There are bears in the forests, but not many now.", ask: emma, by: mai}
+      - {q: "How do you feel about them, Tom?", a: "I like bats, because they eat insects. But I hate rats and snakes!", ask: emma, by: tom}
+      - {q: "And you, Mai?", a: "I'm frightened of snakes, but I don't mind spiders.", ask: emma, by: mai}
+    lines:
+      - {emma: "Exercise 1b. Do you have these animals in your country?", say: "Exercise one bee. Do you have these animals in your country?", focus: 0, vi: "Nước bạn có các con vật này không?", pause: 1.5}
+      - {mai: "Yes, we have all of them. There are bears in the forests, but not many now.", reveal: 0, vi: "forest = rừng"}
+      - {emma: "How do you feel about them, Tom?", focus: 1, vi: "Tom thấy chúng thế nào?", pause: 1.5}
+      - {tom: "I like bats, because they eat insects. But I hate rats and snakes!", reveal: 1, vi: "insect = côn trùng"}
+      - {emma: "And you, Mai?", say: "And you, My?", focus: 2, vi: "Còn Mai?", pause: 1.5}
+      - {mai: "I'm frightened of snakes, but I don't mind spiders.", reveal: 2, vi: "frightened of = sợ"}
+
+  - kind: figure
+    chapter: "Đọc 2: Help!"
+    heading: "Reading 2 · Travellers' tales: Help!"
+    heading_vi: "Bài tr. 92 — Belinda sợ gì? Nhân viên lễ tân sợ gì? Đọc và tìm câu trả lời"
+    image: {pdf: course-book-2, page: 27, clip: [54, 302, 352, 373]}
+    items:
+      - {box: [[59, 334.6, 340, 347], [59, 347, 96.6, 358.8]]}
+      - {box: [[96.6, 347, 342.5, 358.8], [59, 358.8, 138.9, 370.8]]}
+      - {box: [138.9, 358.8, 282, 370.8]}
+    lines:
+      - {emma: "Exercise 2. Read the story. What was Belinda frightened of? What was the receptionist frightened of?", say: "Exercise two. Read the story. What was Belinda frightened of? What was the receptionist frightened of?", vi: "Belinda sợ gì? Nhân viên lễ tân sợ gì? receptionist = nhân viên lễ tân."}
+      - {tom: "Belinda Ramos works for a large IT company and travels whenever she can.", say: "Belinda Ramos works for a large eye tee company and travels whenever she can.", focus: 0, vi: "whenever she can = bất cứ khi nào có thể"}
+      - {tom: "She's visited Belgium, Lebanon, England, France, Germany, Japan and Mexico.", focus: 1}
+      - {tom: "She'd love to go to Africa one day.", focus: 2}
+
+  - kind: figure
+    heading: "Help! (1)"
+    heading_vi: "Bài tr. 92 — Mai đọc lời của Belinda; huge = rất to; shout for help = la lên kêu cứu"
+    image: {pdf: course-book-2, page: 27, clip: [55, 373, 264, 497]}
+    items:
+      - {box: [59, 375.5, 212, 387]}
+      - {box: [[212, 375.5, 231, 387], [59, 387.3, 248, 399], [59, 399.5, 190.8, 411.2]]}
+      - {box: [[190.8, 399.5, 252, 411.2], [59, 411.6, 195.4, 423.2]]}
+      - {box: [[195.4, 411.6, 260, 423.2], [59, 423.7, 137.7, 435.2]]}
+      - {box: [[137.7, 423.7, 256, 435.2], [59, 435.7, 250, 447.3]]}
+      - {box: [[59, 447.7, 259.5, 459.4], [59, 459.8, 170, 471]]}
+      - {box: [[59, 471.6, 182, 483], [59, 483.6, 217, 495.2]]}
+    lines:
+      - {mai: "I was in the south of Japan at the time.", focus: 0, vi: "at the time = lúc đó"}
+      - {mai: "One morning, I woke up in my hotel room, opened my eyes and looked around my room.", focus: 1, vi: "woke up (wake up) = thức dậy"}
+      - {mai: "The first thing I saw was a huge spider on the wall.", focus: 2}
+      - {mai: "It was about ten centimetres across.", focus: 3, vi: "rộng khoảng 10 cm"}
+      - {mai: "I hate spiders! I ran out of the room to the reception desk and shouted for help.", focus: 4, vi: "ran (run) = chạy; reception desk = quầy lễ tân"}
+      - {mai: "“Kuma!” I remembered from my Japanese lessons that ‘kuma’ means ‘spider’.", say: "Koo-mah! I remembered from my Japanese lessons that, koo-mah, means spider.", focus: 5}
+      - {mai: "“Kuma?” the receptionist said. “Kuma!” I shouted again. “In my room!”", say: "Koo-mah? the receptionist said. Koo-mah! I shouted again. In my room!", focus: 6}
+
+  - kind: figure
+    heading: "Help! (2)"
+    heading_vi: "Bài tr. 92 (tiếp) — silence = sự im lặng; laugh = tiếng cười"
+    image: {pdf: course-book-2, page: 27, clip: [268, 373, 480, 512]}
+    items:
+      - {box: [[273, 376.5, 311, 388], [273, 389, 315.5, 400]]}
+      - {box: [272.5, 401.2, 434.7, 413]}
+      - {box: [[434.7, 401.2, 453, 413], [273, 413.4, 465, 425.2], [273, 425.6, 324.6, 437.2]]}
+      - {box: [[324.6, 425.6, 463, 437.2], [272, 437.8, 468.5, 449.2], [272, 449.6, 366.6, 461.2]]}
+      - {box: [[366.6, 449.6, 460, 461.2], [272, 461.8, 468.5, 473.4]]}
+      - {box: [[272, 473.8, 468.5, 485.2], [272, 485.8, 373, 497]]}
+      - {box: [272, 497.8, 476, 509.4]}
+    lines:
+      - {mai: "“Kuma?” “KUMA!!!”", say: "Koo-mah? Koo-mah!", focus: 0}
+      - {mai: "The receptionist looked really frightened.", focus: 1}
+      - {mai: "She picked up the phone and said something quickly in Japanese.", focus: 2, vi: "pick up the phone = nhấc điện thoại"}
+      - {mai: "About a minute later – and I'm not joking – a policeman with a gun ran into the hotel and went into my room.", focus: 3, vi: "joke = nói đùa; policeman = cảnh sát; gun = súng"}
+      - {mai: "For a minute there was silence but then we heard a laugh, so we went in.", focus: 4}
+      - {mai: "When the receptionist saw the spider on the wall, she started laughing too.", focus: 5}
+      - {mai: "In Japanese, spider is ‘kumo’. ‘Kuma’ means ‘bear’.", say: "In Japanese, spider is, koo-moh. Koo-mah means bear.", focus: 6}
+
+  - kind: blanks
+    chapter: "Đọc 2: đáp án"
+    heading: "Reading 2 · What were they frightened of?"
+    heading_vi: "Tạm dừng video và trả lời; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "Belinda was frightened of ___.", answer: "a spider"}
+      - {n: 2, q: "The receptionist was frightened of ___.", answer: "a bear"}
+    lines:
+      - {emma: "So, what were they frightened of? Pause the video and answer.", vi: "Họ sợ gì? Tạm dừng video và trả lời.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Belinda was frightened of a spider.", focus: 0}
+      - {mai: "The receptionist was frightened of a bear, because Belinda said the wrong word!", focus: 1, vi: "wrong = sai"}
+
+  - kind: blanks
+    chapter: "Đọc 3: ai?"
+    heading: "Reading 3 · Read the story again. Who …?"
+    heading_vi: "Tạm dừng video, đọc lại bài (tr. 92) và viết; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "took Japanese lessons? ___", answer: "Belinda"}
+      - {n: 2, q: "shouted ‘Kuma’? ___", answer: "Belinda"}
+      - {n: 3, q: "made a phone call? ___", answer: "the receptionist"}
+      - {n: 4, q: "looked frightened? ___", answer: "the receptionist"}
+      - {n: 5, q: "went into Belinda's room first? ___", answer: "the policeman"}
+      - {n: 6, q: "laughed? ___", answer: "the policeman and the receptionist"}
+    lines:
+      - {emma: "Exercise 3. Who took Japanese lessons? Who shouted? Read the story again. Pause the video and answer.", say: "Exercise three. Who took Japanese lessons? Who shouted? Read the story again. Pause the video and answer.", vi: "Ai học tiếng Nhật, ai la lên …? Đọc lại bài, tạm dừng video và trả lời.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Belinda took Japanese lessons, and she shouted, kuma!", say: "Belinda took Japanese lessons, and she shouted, koo-mah!", focus: 0, vi: "shout = la, hét"}
+      - {mai: "The receptionist made a phone call, and she looked frightened.", focus: 2}
+      - {tom: "The policeman went into the room first.", focus: 4}
+      - {mai: "And then the policeman and the receptionist laughed.", focus: 5}
+
+  - kind: qa
+    chapter: "Đọc 4: từ dễ nhầm"
+    heading: "Reading 4 · What words in your language do learners sometimes mix up?"
+    heading_vi: "Tạm dừng video và trả lời trước, rồi nghe Mai và Emma — mix up = nhầm lẫn"
+    items:
+      - {q: "Exercise 4. What Vietnamese words do learners sometimes mix up, Mai?", a: "The words for salt and mosquito. They look almost the same, but they sound different.", ask: emma, by: mai}
+      - {q: "Do you mix them up, Emma?", a: "Yes! Once, in a restaurant, I asked for a bowl of mosquitoes!", ask: mai, by: emma}
+    lines:
+      - {emma: "Exercise 4. What Vietnamese words do learners sometimes mix up, Mai?", say: "Exercise four. What Vietnamese words do learners sometimes mix up, My?", focus: 0, vi: "Người học tiếng Việt hay nhầm từ nào?", pause: 1.5}
+      - {mai: "The words for salt and mosquito. They look almost the same, but they sound different.", reveal: 0, vi: "muối và muỗi: nhìn gần giống nhau nhưng đọc khác nhau"}
+      - {mai: "Do you mix them up, Emma?", focus: 1, pause: 1.5}
+      - {emma: "Yes! Once, in a restaurant, I asked for a bowl of mosquitoes!", reveal: 1, vi: "Có! Có lần ở nhà hàng, tôi đã gọi một bát muỗi!"}
+
+  - kind: figure
+    chapter: "Ngữ pháp 5: khung mạo từ"
+    heading: "Grammar 5 · Articles: look at the examples from Belinda's story"
+    heading_vi: "Khung tr. 92 — chọn a, the hay không dùng mạo từ (no article)"
+    image: {pdf: course-book-2, page: 27, clip: [161, 641, 539, 747]}
+    items:
+      - {box: [167, 648, 516, 676]}
+      - {box: [167, 680, 504, 708.5]}
+      - {box: [167, 712, 440, 739]}
+    lines:
+      - {emma: "Grammar: articles. The articles are a, an and the. Look at three examples from the story.", say: "Grammar: articles. The articles are uh, ann and the. Look at three examples from the story.", vi: "Mạo từ: a, an, the. Xem ba ví dụ trong câu chuyện."}
+      - {tom: "The first thing I saw was a huge spider on the wall.", focus: 0}
+      - {mai: "When the receptionist saw the spider on the wall, she started laughing too.", focus: 1}
+      - {tom: "I hate spiders!", focus: 2}
+
+  - kind: blanks
+    chapter: "Ngữ pháp 5: quy tắc"
+    heading: "Grammar 5 · Circle the correct form: a / the / no article"
+    heading_vi: "Tạm dừng video và chọn; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "You talk about a person or thing for the first time: ___", answer: "a"}
+      - {n: 2, q: "The reader or listener knows which thing: ___", answer: "the"}
+      - {n: 3, q: "You talk about things in general: ___", answer: "no article"}
+    lines:
+      - {emma: "Which one do we use? A, the, or no article? Pause the video and choose.", say: "Which one do we yooz? Uh, the, or no article? Pause the video and choose.", vi: "Dùng a, the hay không dùng mạo từ? Tạm dừng video và chọn. in general = nói chung.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "A huge spider: we don't know this spider. It's the first time.", say: "Uh, huge spider. We don't know this spider. It's the first time.", focus: 0, vi: "lần đầu nhắc tới → a / an"}
+      - {mai: "The spider: now we know which spider.", focus: 1, vi: "đã biết con nào → the"}
+      - {tom: "I hate spiders: all spiders.", focus: 2, vi: "nói chung → số nhiều, không mạo từ"}
+
+  - kind: figure
+    chapter: "Ngữ pháp 6: cụm có the"
+    heading: "Grammar 6 · You use the in a lot of fixed expressions and before some adjectives"
+    heading_vi: "Bảng tr. 93 — ba nhóm cụm từ luôn có the"
+    image: {pdf: course-book-2, page: 28, clip: [146, 46, 525, 111]}
+    items:
+      - {box: [152, 52, 261, 106]}
+      - {box: [263, 52, 373, 106]}
+      - {box: [376, 52, 519, 106]}
+    lines:
+      - {emma: "Exercise 6. We use the in many fixed expressions. Look at this table.", say: "Exercise six. We yooz the in many fixed expressions. Look at this table.", vi: "the có trong nhiều cụm cố định. Xem bảng."}
+      - {mai: "Time expressions: in the morning, at the weekend, at the moment.", focus: 0, vi: "at the moment = ngay lúc này"}
+      - {tom: "Place expressions: in the middle of, in the corner of, at the end of.", focus: 1, vi: "ở giữa, ở góc, ở cuối"}
+      - {mai: "And before some adjectives: the best, the worst, the most; the same; the last, the next.", focus: 2}
+
+  - kind: pairs
+    chapter: "Ngữ pháp 6: thêm ba cụm"
+    heading: "Grammar 6 · Add expressions 1–3 from Belinda's story to the table"
+    heading_vi: "I was in the south of Japan at the time. The first thing I saw … — tạm dừng video và nối; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "in the south of Japan", answer: b}
+      - {n: 2, q: "at the time", answer: a}
+      - {n: 3, q: "the first thing", answer: c}
+    options:
+      - {k: a, text: "Time expressions (thời gian)"}
+      - {k: b, text: "Place expressions (nơi chốn)"}
+      - {k: c, text: "Before some adjectives (trước một số tính từ)"}
+    lines:
+      - {emma: "Where do these three expressions go? Pause the video and try.", vi: "Ba cụm này thuộc nhóm nào? Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "In the south of Japan is a place expression.", focus: 0}
+      - {mai: "At the time is a time expression.", focus: 1}
+      - {tom: "And in the first thing, the comes before first.", focus: 2}
+
+  - kind: blanks
+    chapter: "Ngữ pháp 7a: a, an, the? — 3.18"
+    heading: "Grammar 7a · Complete the sentences with a, an, the, or no article"
+    heading_vi: "Viết a, an, the hoặc – (không có mạo từ). Tạm dừng video và điền, rồi nghe kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "When was ___ last time you saw a spider?", answer: "the"}
+      - {n: 2, q: "Do you like ___ pasta?", answer: "–"}
+      - {n: 3, q: "Is there ___ art gallery near here?", answer: "an"}
+      - {n: 4, q: "Can you open ___ door, please?", answer: "the"}
+      - {n: 5, q: "Have you got ___ pen I can use?", answer: "a"}
+      - {n: 6, q: "What's ___ name of the person next to you?", answer: "the"}
+      - {n: 7, q: "Do you like ___ cats?", answer: "–"}
+      - {n: 8, q: "What's ___ easiest language to learn?", answer: "the"}
+    lines:
+      - {emma: "Exercise 7a. Complete the questions. Pause the video and try.", say: "Exercise seven eigh. Complete the questions. Pause the video and try.", vi: "Hoàn thành câu hỏi. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 7b. Listen and check.", say: "Exercise seven bee. Listen and check.", vi: "Bài 7b: nghe để kiểm tra."}
+      - {track: "3.18", start: 2.35, end: 6.35, note: "3.18 · 1", sub: [
+          [2.4, "1"],
+          [3.8, "When was the last time you saw a spider?"]]}
+      - {track: "3.18", start: 10.15, end: 13.0, note: "3.18 · 2", sub: [
+          [10.2, "2"],
+          [11.8, "Do you like pasta?"]]}
+      - {track: "3.18", start: 16.75, end: 20.05, note: "3.18 · 3", sub: [
+          [16.8, "3"],
+          [18, "Is there an art gallery near here?"]]}
+      - {track: "3.18", start: 24.35, end: 27.5, note: "3.18 · 4", sub: [
+          [24.4, "4"],
+          [25.7, "Can you open the door, please?"]]}
+      - {track: "3.18", start: 31.25, end: 34.2, note: "3.18 · 5", sub: [
+          [31.3, "5"],
+          [32.3, "Have you got a pen I can use?"]]}
+      - {track: "3.18", start: 38.45, end: 42.5, note: "3.18 · 6", sub: [
+          [38.5, "6"],
+          [40.2, "What's the name of the person next to you?"]]}
+      - {track: "3.18", start: 45.85, end: 48.45, note: "3.18 · 7", sub: [
+          [45.9, "7"],
+          [47.1, "Do you like cats?"]]}
+      - {track: "3.18", start: 52.75, end: 56.75, note: "3.18 · 8", sub: [
+          [52.8, "8"],
+          [54.2, "What's the easiest language to learn?"]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6", "7", "8"], vi: "Đây là toàn bộ đáp án."}
+      - {emma: "How do we say a, an and the? They're short: /ə/, /ən/, /ðə/. But in question 8 we say /ðiː/, because easiest starts with a vowel. Listen and repeat.", say: "How do we say these small words? They're short: uh, un, thuh. But in question eight we say thee, because easiest starts with a vowel. Listen and repeat.", vi: "a, an, the đọc ngắn, nhẹ; trước nguyên âm, the đọc là /ðiː/. Nghe và nhắc lại."}
+      - {track: "3.18", start: 3.75, end: 6.35, note: "3.18 · 1", focus: 0, pause: 1.3, sub: [
+          [3.8, "When was the last time you saw a spider?"]]}
+      - {track: "3.18", start: 11.75, end: 13.0, note: "3.18 · 2", focus: 1, pause: 1.3, sub: [
+          [11.8, "Do you like pasta?"]]}
+      - {track: "3.18", start: 17.95, end: 20.05, note: "3.18 · 3", focus: 2, pause: 1.3, sub: [
+          [18, "Is there an art gallery near here?"]]}
+      - {track: "3.18", start: 25.65, end: 27.5, note: "3.18 · 4", focus: 3, pause: 1.3, sub: [
+          [25.7, "Can you open the door, please?"]]}
+      - {track: "3.18", start: 32.25, end: 34.2, note: "3.18 · 5", focus: 4, pause: 1.3, sub: [
+          [32.3, "Have you got a pen I can use?"]]}
+      - {track: "3.18", start: 40.15, end: 42.5, note: "3.18 · 6", focus: 5, pause: 1.3, sub: [
+          [40.2, "What's the name of the person next to you?"]]}
+      - {track: "3.18", start: 47.05, end: 48.45, note: "3.18 · 7", focus: 6, pause: 1.3, sub: [
+          [47.1, "Do you like cats?"]]}
+      - {track: "3.18", start: 54.15, end: 56.75, note: "3.18 · 8", focus: 7, pause: 1.3, sub: [
+          [54.2, "What's the easiest language to learn?"]]}
+
+  - kind: letter
+    chapter: "Ngữ pháp 7c: câu hỏi của bạn"
+    heading: "Grammar 7c · Write two or three more questions with expressions from the table in 6"
+    heading_vi: "in the morning · at the weekend · the best … — tạm dừng video và viết của bạn trước"
+    roles: {emma: teacher}
+    items:
+      - {text: "1  What do you usually do in the morning?", note: "thời gian"}
+      - {text: "2  Who lives at the end of your street?", note: "nơi chốn"}
+      - {text: "3  What's the best film you know?", note: "trước tính từ"}
+    lines:
+      - {emma: "Exercise 7c. Write two or three more questions. Use expressions from the table. Pause the video and write.", say: "Exercise seven see. Write two or three more questions. Yooz expressions from the table. Pause the video and write.", vi: "Viết thêm hai, ba câu hỏi dùng cụm trong bảng. Tạm dừng video và viết.", pause: 1.5}
+      - {emma: "Here are Mai's questions.", say: "Here are My's questions.", vi: "Đây là câu hỏi của Mai."}
+      - {read: mai, focus: 0, say: "What do you usually do in the morning?"}
+      - {read: mai, focus: 1, say: "Who livz at the end of your street?"}
+      - {read: mai, focus: 2, say: "What's the best film you know?"}
+
+  - kind: qa
+    chapter: "Ngữ pháp 7d: hỏi và đáp"
+    heading: "Grammar 7d · Ask and answer all the questions"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời về bạn trước, rồi nghe Tom và Mai"
+    items:
+      - {q: "When was the last time you saw a spider?", a: "This morning, in the corner of my room!", ask: emma, by: tom}
+      - {q: "Do you like pasta?", a: "Yes, but I like noodles more.", ask: emma, by: mai}
+      - {q: "Is there an art gallery near here?", a: "Yes, there's one in the middle of the town.", ask: emma, by: mai}
+      - {q: "What's the easiest language to learn?", a: "I think it's the language your friends speak.", ask: emma, by: tom}
+      - {q: "What's the best film you know?", a: "The Martian. I'm reading the book at the moment, too.", ask: mai, by: tom}
+    lines:
+      - {emma: "When was the last time you saw a spider?", focus: 0, vi: "Lần gần nhất bạn thấy nhện là khi nào?", pause: 1.5}
+      - {tom: "This morning, in the corner of my room!", reveal: 0}
+      - {emma: "Do you like pasta?", focus: 1, vi: "Bạn có thích mì Ý không?", pause: 1.5}
+      - {mai: "Yes, but I like noodles more.", reveal: 1}
+      - {emma: "Is there an art gallery near here?", focus: 2, vi: "Gần đây có phòng tranh nào không?", pause: 1.5}
+      - {mai: "Yes, there's one in the middle of the town.", reveal: 2}
+      - {emma: "What's the easiest language to learn?", focus: 3, vi: "Ngôn ngữ nào dễ học nhất?", pause: 1.5}
+      - {tom: "I think it's the language your friends speak.", reveal: 3}
+      - {mai: "What's the best film you know?", focus: 4, pause: 1.5}
+      - {tom: "The Martian. I'm reading the book at the moment, too.", reveal: 4, vi: "at the moment = ngay lúc này"}
+
+  - kind: pairs
+    chapter: "Kể chuyện 1a: ba nhóm"
+    heading: "Telling a story · Vocabulary 1a · Which expressions start, link or end a story?"
+    heading_vi: "Tạm dừng video và xếp nhóm, rồi nghe kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Later, …", answer: b}
+      - {n: 2, q: "It was two in the morning.", answer: a}
+      - {n: 3, q: "It was really strange.", answer: c}
+      - {n: 4, q: "… and then …", answer: b}
+      - {n: 5, q: "I was with some friends.", answer: a}
+      - {n: 6, q: "In the end, …", answer: c}
+      - {n: 7, q: "After that, …", answer: b}
+      - {n: 8, q: "I had a great time.", answer: c}
+      - {n: 9, q: "Well, this was a few weeks ago.", answer: a}
+    options:
+      - {k: a, text: "start a story (mở đầu)"}
+      - {k: b, text: "link a story (nối các sự việc)"}
+      - {k: c, text: "end a story (kết thúc)"}
+    lines:
+      - {emma: "Telling a story. Exercise 1a. Which expressions start a story? Which link a story, and which end a story? Pause the video and try.", say: "Telling a story. Exercise one eigh. Which expressions start a story? Which link a story, and which end a story? Pause the video and try.", vi: "Cụm nào mở đầu, nối hoặc kết thúc câu chuyện? Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 1b. Listen and check.", say: "Exercise one bee. Listen and check.", vi: "Bài 1b: nghe để kiểm tra."}
+      - {track: "3.19", start: 3.15, end: 5.45, note: "3.19 · 1", sub: [
+          [3.2, "1 To start a story"]]}
+      - {track: "3.19", start: 6.55, end: 8.45, note: "3.19 · 1", sub: [
+          [6.6, "It was two in the morning."]]}
+      - {track: "3.19", start: 12.55, end: 14.5, note: "3.19 · 1", sub: [
+          [12.6, "I was with some friends."]]}
+      - {track: "3.19", start: 17.95, end: 20.5, note: "3.19 · 1", sub: [
+          [18, "Well, this was a few weeks ago."]]}
+      - {track: "3.19", start: 24.1, end: 26.4, note: "3.19 · 2", sub: [
+          [24.2, "2 To link a story"]]}
+      - {track: "3.19", start: 27.65, end: 28.5, note: "3.19 · 2", sub: [
+          [27.7, "Later, …"]]}
+      - {track: "3.19", start: 31.4, end: 32.25, note: "3.19 · 2", sub: [
+          [31.5, "… and then …"]]}
+      - {track: "3.19", start: 35.3, end: 36.55, note: "3.19 · 2", sub: [
+          [35.4, "After that, …"]]}
+      - {track: "3.19", start: 39.9, end: 42.0, note: "3.19 · 3", sub: [
+          [40, "3 To end a story"]]}
+      - {track: "3.19", start: 42.95, end: 45.0, note: "3.19 · 3", sub: [
+          [43, "It was really strange."]]}
+      - {track: "3.19", start: 48.0, end: 49.75, note: "3.19 · 3", sub: [
+          [48.1, "I had a great time."]]}
+      - {track: "3.19", start: 52.9, end: 54.25, note: "3.19 · 3", sub: [
+          [53, "In the end, …"]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5", "6", "7", "8", "9"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "It was two in the morning, I was with some friends, and this was a few weeks ago, tell you when, and who.", focus: 1}
+      - {mai: "Later, and then, and after that, tell you what happened next.", focus: 0, vi: "next = tiếp theo"}
+      - {tom: "And in the end, it was really strange, and I had a great time, finish the story.", focus: 5}
+
+  - kind: compare
+    chapter: "Kể chuyện 1b: nghe và nhắc — 3.19"
+    heading: "Telling a story · Vocabulary 1b · Listen and repeat"
+    heading_vi: "Ba nhóm theo audio 3.19"
+    items:
+      - {title: "Start a story", title_vi: "mở đầu", lines: ["It was two in the morning.", "I was with some friends.", "Well, this was a few weeks ago."]}
+      - {title: "Link a story", title_vi: "nối các sự việc", lines: ["Later, …", "… and then …", "After that, …"]}
+      - {title: "End a story", title_vi: "kết thúc", lines: ["It was really strange.", "I had a great time.", "In the end, …"]}
+    lines:
+      - {emma: "Now listen and repeat.", vi: "Nghe và nhắc lại."}
+      - {track: "3.19", start: 6.55, end: 8.45, note: "3.19 · 1", focus: 0, pause: 1.3, sub: [
+          [6.6, "It was two in the morning."]]}
+      - {track: "3.19", start: 12.55, end: 14.5, note: "3.19 · 1", focus: 0, pause: 1.3, sub: [
+          [12.6, "I was with some friends."]]}
+      - {track: "3.19", start: 17.95, end: 20.5, note: "3.19 · 1", focus: 0, pause: 1.3, sub: [
+          [18, "Well, this was a few weeks ago."]]}
+      - {track: "3.19", start: 27.65, end: 28.5, note: "3.19 · 2", focus: 1, pause: 1.3, sub: [
+          [27.7, "Later, …"]]}
+      - {track: "3.19", start: 31.4, end: 32.25, note: "3.19 · 2", focus: 1, pause: 1.3, sub: [
+          [31.5, "… and then …"]]}
+      - {track: "3.19", start: 35.3, end: 36.55, note: "3.19 · 2", focus: 1, pause: 1.3, sub: [
+          [35.4, "After that, …"]]}
+      - {track: "3.19", start: 42.95, end: 45.0, note: "3.19 · 3", focus: 2, pause: 1.3, sub: [
+          [43, "It was really strange."]]}
+      - {track: "3.19", start: 48.0, end: 49.75, note: "3.19 · 3", focus: 2, pause: 1.3, sub: [
+          [48.1, "I had a great time."]]}
+      - {track: "3.19", start: 52.9, end: 54.25, note: "3.19 · 3", focus: 2, pause: 1.3, sub: [
+          [53, "In the end, …"]]}
+
+  - kind: figure
+    chapter: "Nói 2a: truyện của Holly"
+    heading: "Telling a story · Speaking 2a · Look at the pictures and read Holly's story"
+    heading_vi: "Ghi chú tr. 93 — cub = gấu con; towards me = về phía tôi"
+    image: {pdf: course-book-2, page: 28, clip: [122, 491, 523, 536]}
+    items:
+      - {box: [126, 494, 519, 533]}
+    lines:
+      - {emma: "Speaking, exercise 2a. This is Holly's story, in short notes.", say: "Speaking, exercise two eigh. This is Holly's story, in short notes.", vi: "Câu chuyện của Holly viết bằng ghi chú ngắn."}
+      - {tom: "In my car in the Rocky Mountains in Canada, lots of mountains and trees, see a family of bears, mother and two cubs, stop car, get out and take photos,", focus: 0}
+      - {tom: "cubs look frightened, mother gets angry, walks towards me, can't open car door …", focus: 0}
+
+  - kind: figure
+    chapter: "Nói 2b: nghĩ phần kết"
+    heading: "Telling a story · Speaking 2b · Think of a good ending for Holly's story"
+    heading_vi: "Năm tranh tr. 93 — dùng quá khứ đơn (see → saw), the (the car, the mother bear) và cụm kể chuyện (Later, …)"
+    image: {pdf: course-book-2, page: 28, clip: [8, 543, 524, 681]}
+    items:
+      - {box: [11, 545, 102, 679]}
+      - {box: [117, 545, 207, 679]}
+      - {box: [222, 545, 312, 679]}
+      - {box: [327, 545, 416, 679]}
+      - {box: [431.5, 545, 521, 679]}
+    lines:
+      - {emma: "Exercise 2b. Look at the five pictures. Imagine you are Holly. What happened in the end? Pause the video and plan your story.", say: "Exercise two bee. Look at the five pictures. Imagine you are Holly. What happened in the end? Pause the video and plan your story.", vi: "Nhìn năm tranh, tưởng tượng bạn là Holly. Cuối cùng chuyện gì xảy ra? Tạm dừng video và chuẩn bị câu chuyện.", pause: 1.5}
+      - {emma: "Exercise 3. Now listen to Mai's story, and then tell your story.", say: "Exercise three. Now listen to My's story, and then tell your story.", vi: "Bài 3: nghe Mai kể, rồi bạn kể."}
+      - {mai: "Well, this was a couple of years ago. I was in my car in the Rocky Mountains.", focus: 0, vi: "a couple of years ago = khoảng hai năm trước"}
+      - {mai: "It was a sunny day, and then I saw a family of bears.", focus: 1}
+      - {mai: "I stopped the car, got out and took some photos.", focus: 2, vi: "took (take)"}
+      - {mai: "After that, the mother bear looked angry, and she walked towards me!", focus: 3}
+      - {mai: "I ran to the car, but I couldn't open the door. In the end, I gave her my sandwiches, and she went away!", focus: 4, vi: "gave (give) = đưa, cho"}
+
+  - kind: figure
+    chapter: "Nói 4: nghe Holly kể — 3.20"
+    heading: "Telling a story · Speaking 4 · Listen to Holly's story. Is the ending like yours?"
+    heading_vi: "Khung đỏ theo tranh; highway = đường cao tốc; tour bus = xe khách du lịch"
+    image: {pdf: course-book-2, page: 28, clip: [8, 543, 524, 681]}
+    items:
+      - {box: [11, 545, 102, 679]}
+      - {box: [117, 545, 207, 679]}
+      - {box: [222, 545, 312, 679]}
+      - {box: [327, 545, 416, 679]}
+      - {box: [431.5, 545, 521, 679]}
+    lines:
+      - {emma: "Exercise 4. Now listen to Holly. Is her ending like yours?", say: "Exercise four. Now listen to Holly. Is her ending like yours?", vi: "Nghe Holly kể. Phần kết có giống của bạn không?", pause: 0.5}
+      - {track: "3.20", start: 5.15, end: 17.15, note: "3.20 · Holly", focus: 0, sub: [
+          [5.2, "Holly: Well, I was in my car in the Rocky Mountains in Canada,"],
+          [9.05, "Holly: and I was on a highway with lots of beautiful mountains and trees nearby."],
+          [13.7, "Holly: It was a sunny day, and everything was perfect."]]}
+      - {track: "3.20", start: 17.15, end: 23.95, note: "3.20 · Holly", focus: 1, sub: [
+          [17.2, "Holly: Suddenly I saw a family of bears, a mother bear and two cubs, near the side of the road."]]}
+      - {track: "3.20", start: 23.95, end: 36.85, note: "3.20 · Holly", focus: 2, sub: [
+          [24, "Holly: I love bears, so I stopped the car, got out, and started taking photos."],
+          [30.3, "Holly: I wasn't very close to the bears, but the cubs got frightened and the mother looked angry."]]}
+      - {track: "3.20", start: 36.85, end: 39.15, note: "3.20 · Holly", focus: 3, sub: [
+          [36.9, "Holly: She started walking towards me."]]}
+      - {track: "3.20", start: 39.15, end: 48.25, note: "3.20 · Holly", focus: 4, sub: [
+          [39.2, "Holly: I ran back to the car, but I couldn't open the door, and the keys were inside. I was really frightened."],
+          [46.2, "Holly: The mother bear came closer."]]}
+      - {track: "3.20", start: 48.25, end: 71.1, note: "3.20 · Holly's ending", sub: [
+          [48.3, "Holly: Suddenly a big tour bus drove up and stopped. The bears ran into the trees."],
+          [54.6, "Holly: The driver shouted at me: Never, never get out of your car when you see bears. They're not pets, they're dangerous!"],
+          [63, "Holly: He and a passenger opened the car door for me, and I thanked them and left."],
+          [68.7, "Holly: That was a real lesson for me."]]}
+      - {tom: "A bus came and helped her! They're not pets, they're dangerous!", vi: "pet = thú cưng"}
+
+  - kind: blanks
+    chapter: "Nói 4: nghe Jack kể — 3.20"
+    heading: "Telling a story · Speaking 4 · Listen to Jack's story"
+    heading_vi: "Truyện của Jack ở tr. 128 (không có trong bản quét). Tạm dừng video, đọc câu hỏi, rồi nghe; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "Where did Jack fall asleep? ___", answer: "in the ferry restaurant"}
+      - {n: 2, q: "Where were his friends? ___", answer: "on the bus"}
+      - {n: 3, q: "How did he get to Paris? ___", answer: "by train"}
+      - {n: 4, q: "Why was it OK in the end? ___", answer: "He met a really nice Frenchman."}
+    lines:
+      - {emma: "Now listen to Jack's story. He went to France by bus and ferry. Read the questions first. Pause the video and read.", vi: "Nghe Jack kể: đi Pháp bằng xe buýt và phà. Đọc câu hỏi trước. ferry = phà; fall asleep = ngủ quên.", pause: 1.5}
+      - {track: "3.20", start: 75.8, end: 129.7, note: "3.20 · Jack", sub: [
+          [75.9, "Jack: Well, this was a couple of years ago. I went on holiday to France with some friends."],
+          [82.3, "Jack: We got the bus and the ferry to France, and had something to eat in the ferry restaurant."],
+          [89.6, "Jack: Then I fell asleep."],
+          [91.6, "Jack: Later, I woke up in the ferry restaurant, but my friends weren't there. The ferry was empty."],
+          [97.9, "Jack: We were at Calais, in France. I ran to the bus, but I was too late."],
+          [103.2, "Jack: I saw the bus driving off the ferry."],
+          [106.7, "Jack: So I walked off the ferry and phoned my friends. They were all on the bus."],
+          [113, "Jack: We arranged to meet in Paris later that day, so I got a train to Paris."],
+          [118.6, "Jack: It was a terrible journey."],
+          [121.3, "Jack: But in the end it was OK, because I met a really nice Frenchman, Charles, on the train."],
+          [128.1, "Jack: We're still friends today."]]}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "He fell asleep in the ferry restaurant.", focus: 0}
+      - {mai: "His friends were on the bus.", focus: 1}
+      - {tom: "He got a train to Paris.", focus: 2}
+      - {mai: "And he met Charles, a really nice Frenchman. They're still friends today.", focus: 3}
+
+  - kind: qa
+    chapter: "Phần kết của bạn"
+    heading: "Telling a story · Are the endings like yours?"
+    heading_vi: "Tạm dừng video và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Mai, is Holly's ending like yours?", a: "No! In my story, the bear ate my sandwiches. I like my ending.", ask: emma, by: mai}
+      - {q: "Tom, did something like this happen to you?", a: "Yes, this was a few years ago. I fell asleep on the bus to school, and woke up at the end of the line!", ask: emma, by: tom}
+    lines:
+      - {emma: "Mai, is Holly's ending like yours?", say: "My, is Holly's ending like yours?", focus: 0, vi: "Phần kết của Holly có giống của Mai không?", pause: 1.5}
+      - {mai: "No! In my story, the bear ate my sandwiches. I like my ending.", reveal: 0, vi: "ate (eat)"}
+      - {emma: "Tom, did something like this happen to you?", focus: 1, vi: "Tom có gặp chuyện tương tự không?", pause: 1.5}
+      - {tom: "Yes, this was a few years ago. I fell asleep on the bus to school, and woke up at the end of the line!", reveal: 1, vi: "at the end of the line = ở bến cuối"}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Tell a story"
+    heading_vi: "Kể một chuyện ngắn của bạn hoặc truyện của Holly; tạm dừng video sau mỗi bước và nói"
+    items:
+      - {q: "Start: when was it, and where were you?", hint: "Well, this was … ago. I was in … with …"}
+      - {q: "What did you see or do first?", hint: "I saw a … The … was …"}
+      - {q: "What happened after that?", hint: "… and then … / Later, … / After that, …"}
+      - {q: "How did it end?", hint: "In the end, … It was really …"}
+    lines:
+      - {emma: "Now you. Tell a short story. Pause after each step and speak.", vi: "Đến lượt bạn kể một chuyện ngắn. Tạm dừng sau mỗi bước và nói."}
+      - {tom: "Start the story. When was it, and where were you?", focus: 0, pause: 1}
+      - {mai: "What did you see or do first?", focus: 1, pause: 1}
+      - {tom: "What happened after that?", focus: 2, pause: 1}
+      - {mai: "And how did it end?", focus: 3, pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 của bài — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "at the moment", pos: "phr", vi: "ngay lúc này — I'm reading at the moment."}
+      - {w: "bear", pos: "n", vi: "con gấu"}
+      - {w: "rat", pos: "n", vi: "con chuột (to)"}
+      - {w: "receptionist", pos: "n", vi: "nhân viên lễ tân"}
+      - {w: "shout", pos: "v", vi: "la, hét — shout for help"}
+      - {w: "snake", pos: "n", vi: "con rắn"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng video để chép."}
+      - {emma: "at the moment", focus: 0}
+      - {emma: "bear", focus: 1}
+      - {emma: "rat", focus: 2}
+      - {emma: "receptionist", focus: 3}
+      - {emma: "shout", focus: 4}
+      - {emma: "snake", focus: 5}
+      - {emma: "Well done! In the next video: Sam's terrible journey to Dublin, and then your journeys.", vi: "Giỏi lắm! Video sau: chuyến đi tệ hại của Sam tới Dublin, rồi các chuyến đi của bạn."}

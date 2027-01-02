@@ -149,7 +149,7 @@ chép vào `books/` rồi làm như A2:
 
 ## 5. Việc tiếp theo
 
-- **Video bài giảng** (P2-53): đã xong Intro và Unit 1–10, 43 video (bảng 6.8). Unit 11–14 làm theo sổ tay ở mục 6:
+- **Video bài giảng** (P2-53): đã xong Intro và Unit 1–11, 47 video (bảng 6.8). Unit 12–14 làm theo sổ tay ở mục 6:
   - Unit 4 (đợt 31) là unit đầu tiên có hình trong sách ở mọi video; track 1.51 thiếu, Emma đọc năm câu và người học xem
     chấm trọng âm trên hình trang sách;
   - Unit 5 (đợt 32) là unit đầu tiên hiện đáp án một lần sau khi đọc / nghe xong và có bảng từ A2 cuối mỗi video (mục 6.9);
@@ -331,6 +331,9 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
 | Annarth · Niankoro · Souleymane Cissé | `Ah-narth` · `Nee-an-koro` · `Soo-lay-mahn See-say` | Tên trong chương trình phim Unit 10 |
 | p.m. · a.m. · 30th | `pee em` · `eigh em` · `thirtieth` | Unit 10 (đợt 65) |
 | Khoa | `Kwah` | Bạn thân của Tom |
+| Kuma · kumo | `Koo-mah` · `koo-moh` | Từ tiếng Nhật trong truyện Unit 11 |
+| perdón · lo lamento · Entschuldigung | `pair-dohn` · `lo lah-men-toe` · `ent-shool-dee-goong` | Across cultures Unit 11 |
+| Kuala Lumpur | `Kwala Loompoor` | Unit 11 (đợt 66) |
 
 ### 6.7 Lỗi đã gặp
 
@@ -431,6 +434,11 @@ cd agents && python -m lesson_video transcribe ../books/book_english_unlimited_a
   - Đoạn audio chỉ có nhạc và tiếng động (tám đoạn phim 3.1): phụ đề tả tiếng động ("scary music, a scream"), không gọi tên loại phim vì đó là đáp án.
   - Cảnh `pairs` cũng phải có ít nhất một dòng đọc lại sau `reveal`; `qa` không nhận `image`: muốn có hình thì đặt một cảnh `figure` ngay trước.
   - Ghi chú dọc (giấy nhớ của Jon) ghép chung thì chữ quá nhỏ: tách thành ba cảnh, mỗi cảnh một, hai tờ.
+- Đợt 66 (Unit 11):
+  - Hội thoại hai người cùng giới, không có lời ghi trong sách: bản nghe chép tự động gán nhầm người nói (3.14 mở đầu bằng lời Belinda); kiểm bằng mô hình
+    giọng nói rồi mới ghi tên vào phụ đề.
+  - Nghe kể chuyện theo tranh: cảnh `figure` có `track` kèm `focus`, mỗi đoạn một khung đỏ quanh tranh đang được kể.
+  - Nhắc theo sau câu hỏi trong track (người học trả lời): `pause` 1,4 là tối đa, cộng khoảng cách giữa hai dòng vẫn dưới 3 giây.
 
 ### 6.8 Độ phủ video
 
@@ -636,6 +644,23 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.1–3.10 phát đủ, c
 - `U10-explore` (9 cảnh có hình, 4 từ A2): Keyword about với chủ đề và con số (3.7, tám câu đố 3.8); 12 ký hiệu nguyên âm (3.9), đọc phiên âm (3.10), từ cùng nguyên âm; ba email và năm tin nhắn xếp thứ tự, lời mời – trả lời – cảm ơn, viết ngắn trong tin nhắn, ba thư mẫu của Mai và Tom.
 - Không làm được hoặc làm khác sách: lời ghi tr. 155 (nghe lại để kiểm tra); đáp án bài từ cùng nguyên âm tr. 127 (suy ra từ phiên âm từ điển); Grammar reference tr. 139; một câu nói nhanh trong đoạn phim hài của 3.1 nghe không rõ (phụ đề ghi dấu …).
 
+#### U11 · Journeys — 4/5 phần có video, 4 (đợt 66)
+
+| Phần | Trang | Video | Dài | Chương |
+|---|---|---|---|---|
+| Bài 1 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 90–91 | `U11-lesson-1` — Listening · At the airport: places, a boarding pass, check-in and security | 13:50 | 23 |
+| Bài 2 · nghe – đọc, từ vựng, ngữ pháp | sách tr. 92–93 | `U11-lesson-2` — Reading · A traveller's tale: a story from Japan, a / an / the, telling a story | 13:29 | 23 |
+| Target activity · nhiệm vụ nói | sách tr. 94 | `U11-target` — Speaking · Describe a journey: what happened, how you felt, was it fun or difficult? | 9:01 | 11 |
+| Explore Speaking · từ khoá và giao tiếp | sách tr. 95–96 | `U11-explore` — Explore Speaking · at, saying sorry, keeping a conversation going | 10:11 | 17 |
+| Look again · ôn tập và tự đánh giá | sách tr. 97 | không làm video riêng (mục 6.1) | — | — |
+
+Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.14–3.23 phát đủ, có phụ đề từng câu:
+- `U11-lesson-1` (7 cảnh có hình, 7 từ A2): sáu nơi ở sân bay (tranh A–F, trọng âm, thứ tự), thẻ lên máy bay và bảng giờ bay của Belinda; quầy làm thủ tục (3.14: điền, nối câu trả lời; 3.15: người học trả lời), quầy an ninh (3.16: ba lượt, đếm từ, điền hội thoại); ngữ điệu lịch sự (3.17); đóng vai ở hai quầy.
+- `U11-lesson-2` (10 cảnh có hình, 6 từ A2): sáu con vật, câu chuyện "Help!" của Belinda ở Nhật đọc trọn (khung đỏ theo câu), ai làm gì, từ dễ nhầm; mạo từ a / an / the, cụm cố định có the, tám câu hỏi (3.18); chín cụm mở đầu – nối – kết thúc câu chuyện (3.19), truyện của Holly theo năm tranh và truyện của Jack (3.20).
+- `U11-target` (2 cảnh có hình, 5 từ A2): đoán theo bốn tranh, Sam kể chuyến đi tới Dublin (3.21, khung đỏ theo tranh), mười câu chọn từ (3.22: nghe, nhắc theo); Mai kể chuyến xe khách Huế – Hà Nội, Tom kể chuyến về Đà Lạt, rồi người học kể.
+- `U11-explore` (8 cảnh có hình, 2 từ A2): Keyword at (thời gian, nơi chốn, sự kiện, good at), tám câu thiếu at; năm cách dùng sorry với tranh A–E, bốn ý kiến về xin lỗi ở các nước; Nina và Ben (3.23), cụm bắt đầu – phát triển – đổi chủ đề, hoàn thành và luyện hội thoại.
+- Không làm được hoặc làm khác sách: thẻ vai B, C tr. 128, 130 (thay bằng hội thoại giữa Mai, Emma và Tom); truyện của Jack tr. 128 (nghe audio 3.20); Grammar reference tr. 140; câu 5 bài nghe 1b theo audio là 11.55 (Teacher's Book ghi 12.15).
+
 <!-- bảng độ phủ: cập nhật sau mỗi unit -->
 
 ### 6.9 Đáp án sau khi đọc, bảng từ A2 cuối video (Unit 3 trở đi; đợt 32, 34)
@@ -643,7 +668,7 @@ Theo khuôn của Unit 5 (mục 6.1, 6.9, 6.10); audio 3.1–3.10 phát đủ, c
 Người học yêu cầu ở đợt 32: "cần improve hiển thị đáp án tất cả sau khi đọc xong bài nếu có, hiện tại đa số hiển thị đáp
 án chung ngay lúc đọc" và "cuối mỗi video cần hiển thị hết từ vựng cho level A2 được sách sử dụng". Đợt 34 làm lại Unit 3–4
 theo cùng khuôn: "fix lại cho unit 3 và unit 4 luôn nhé ko bỏ bài và đáp án hiển thị ra sau nhé". Test
-`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U10:
+`test_a2_answers_after_reading_and_a2_words_at_end` chạy một lượt cho mỗi unit trong bảng `A2_ANSWERS_AFTER` (U03–U11:
 audio của bốn bài, số từ A2). Từ Unit 6 (đợt 61) test còn chạy lệnh `check` (không được có ⚠) và đo khoảng lặng bằng
 ffmpeg; mọi video trong bảng phải là giọng Kokoro. Làm xong unit mới thì thêm unit đó vào bảng.
 
@@ -665,13 +690,13 @@ ngay sau hiện lại đủ đáp án (`compare`, hội thoại `letter`, hình 
 
 **Bảng từ A2 cuối video.** Nguồn là bảng từ đi kèm sách, "Elementary Wordlist with English Profile"
 (`English Unlimited A2_Bilingual Wordlists/…Wordlist.xls`, trang "Unit order": từ, từ loại, cấp độ A1–B2, nghĩa, ví dụ,
-unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14.
+unit). Unit 3 có 11 từ A2, Unit 4 có 31, Unit 5 có 59 (63 mục: một từ nhiều nghĩa như on, quiet, rent gộp một ô), Unit 6 có 44, Unit 7 có 32, Unit 8 có 18, Unit 9 có 32, Unit 10 có 14, Unit 11 có 20.
 
 1. `cd agents && python -m lesson_video wordlist ../books/book_english_unlimited_a2_elemetary --unit U05`: in mỗi từ một
    dòng YAML `{w, pos, vi: ""}` kèm định nghĩa tiếng Anh và video đã có từ đó. Lần đầu cần `pip install -e '.[wordlist]'`
    (xlrd đọc file .xls) và lệnh ghi `work/wordlist.json`; từ đó lệnh và test chỉ đọc file JSON (đã commit).
 2. Chia từ cho bốn video theo bài có từ đó trong sách. Unit 3: bài 3.1 có 4 từ, 3.2 có 2, Target 3, Explore 2. Unit 4: 9, 9,
-   6, 7. Unit 5: 28, 16, 8, 7. Unit 6: 9, 19, 8, 8 (từ món ăn không có trên trang bài học như bean, cream, oil, toast để ở 6.2). Unit 7: 14, 5, 3, 10. Unit 8: 6, 5, 4, 3. Unit 9: 10, 12, 3, 7. Unit 10: 3, 4, 3, 4.
+   6, 7. Unit 5: 28, 16, 8, 7. Unit 6: 9, 19, 8, 8 (từ món ăn không có trên trang bài học như bean, cream, oil, toast để ở 6.2). Unit 7: 14, 5, 3, 10. Unit 8: 6, 5, 4, 3. Unit 9: 10, 12, 3, 7. Unit 10: 3, 4, 3, 4. Unit 11: 7, 6, 5, 2.
 3. Cảnh `words` cuối mỗi video: tối đa 18 ô (3 cột × 6 hàng), nhiều hơn thì hai cảnh liên tiếp. Mỗi ô `w`, `pos` (n, v, adj,
    adv, prep, phr, excl…), `vi` là nghĩa ngắn; từ đồng tự ghi thêm (close v "đóng" ≠ close /s/ "gần").
 4. Lời Emma: "Finally, the A2 words from this lesson, from the book's word list. Listen and repeat. Pause the video to
@@ -701,4 +726,4 @@ Người học: "ko được ẩn transcript luôn show transcript của ngườ
 
 Đã làm ở đợt 48: 18 track (1.45–1.50, 1.52, 1.53, 2.1–2.10), 236 câu; dựng lại 7 video Unit 4–5 có `track` (`U04-lesson-1`,
 `U04-lesson-2`, `U04-target`, `U05-lesson-1`, `U05-lesson-2`, `U05-target`, `U05-explore`; `U04-explore` không phát audio).
-Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10.
+Video Unit 0–3 chưa có phụ đề audio (chưa dựng lại). Đợt 61 thêm 2.15–2.20 (104 câu) cho bốn video Unit 6. Đợt 62: 2.23–2.32 (120 câu), Unit 7. Đợt 63: 2.35–2.44 (108 câu), Unit 8. Đợt 64: 2.47–2.55 (160 câu), Unit 9. Đợt 65: 3.1–3.10 (152 câu), Unit 10. Đợt 66: 3.14–3.23 (174 câu), Unit 11.

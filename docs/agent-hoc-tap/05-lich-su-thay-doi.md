@@ -5,6 +5,47 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 66 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 11 · Journeys — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 65 (đã lên `main`). Checklist P2-103 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "tiếp tục cho đến hết cuốn sách" — làm tiếp các unit còn lại của English Unlimited A2 Elementary, xong unit nào đẩy `main` unit đó. Đợt này:
+Unit 11 (sách in tr. 90–96, 123).
+
+### Đã làm
+
+- **`U11-lesson-1`** (13:50): sáu nơi ở sân bay (tranh A–F, trọng âm, thứ tự), thẻ lên máy bay và bảng giờ bay của Belinda; quầy làm thủ tục (3.14: điền, nối câu trả lời; 3.15: người học trả lời), quầy an ninh (3.16: ba lượt, đếm từ, điền hội thoại); ngữ điệu lịch sự (3.17); đóng vai ở hai quầy.
+- **`U11-lesson-2`** (13:29): sáu con vật, câu chuyện "Help!" của Belinda ở Nhật đọc trọn (khung đỏ theo câu), ai làm gì, từ dễ nhầm; mạo từ a / an / the, cụm cố định có the, tám câu hỏi (3.18); chín cụm mở đầu – nối – kết thúc câu chuyện (3.19), truyện của Holly theo năm tranh và truyện của Jack (3.20).
+- **`U11-target`** (9:01): đoán theo bốn tranh, Sam kể chuyến đi tới Dublin (3.21, khung đỏ theo tranh), mười câu chọn từ (3.22: nghe, nhắc theo); Mai kể chuyến xe khách Huế – Hà Nội, Tom kể chuyến về Đà Lạt, rồi người học kể.
+- **`U11-explore`** (10:11): Keyword at (thời gian, nơi chốn, sự kiện, good at), tám câu thiếu at; năm cách dùng sorry với tranh A–E, bốn ý kiến về xin lỗi ở các nước; Nina và Ben (3.23), cụm bắt đầu – phát triển – đổi chủ đề, hoàn thành và luyện hội thoại.
+- **Phụ đề audio**: soát 3.14–3.23 (174 câu) vào `work/subs.json`, ghi `sub` bằng `subs --write`; **từ A2**: 20 từ của unit ở cảnh `words`
+  của bốn video (7, 6, 5, 2), cũng là thẻ từ của unit trong tab Sách.
+- Không làm được hoặc làm khác sách: thẻ vai B, C tr. 128, 130 (thay bằng hội thoại giữa Mai, Emma và Tom); truyện của Jack tr. 128 (nghe audio 3.20); Grammar reference tr. 140; câu 5 bài nghe 1b theo audio là 11.55 (Teacher's Book ghi 12.15).
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U11-lesson-1`, `U11-lesson-2`, `U11-target`, `U11-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 11, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json` | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py`, `tests/web/book.e2e.mjs` | `U11` trong `A2_ANSWERS_AFTER`; thẻ A2 47 video, Unit 11 bốn nút |
+| `docs/agent-hoc-tap/` `08-giai-doan-0-a1-a2.md`, `04-checklist.md`, `README.md`; `CLAUDE.md` | Đợt 66 |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 196 passed, 5 skipped (chạy sáu phần song song) |
+| `node --test "tests/web/*.test.mjs"` | 27 pass |
+| `node tests/web/book.e2e.mjs` | E2E OK |
+| `python -m lesson_video check` (4 kịch bản) | Hợp lệ, không có ⚠ |
+
 ## Đợt 65 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 10 · Getting together — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 64 (đã lên `main`). Checklist P2-102 (và P2-53); chi tiết ở

@@ -281,6 +281,9 @@ Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài
 **Đợt 65 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 10 · Getting together** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
 46:51 — Reading · World cinema (13:24); Listening · What are you doing tonight? texts, a phone call, future arrangements (11:20); Speaking · Arrange a film night (7:08); Explore Writing · about, vowel symbols, invitations, replies and thank-you notes (15:00). Phụ đề audio 3.1–3.10, 14 từ A2. File 08 mục 6.8.
 
+**Đợt 66 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 11 · Journeys** (người học: "tiếp tục cho đến hết cuốn sách"): 4 video,
+46:31 — Listening · At the airport (13:50); Reading · A traveller's tale (13:29); Speaking · Describe a journey (9:01); Explore Speaking · at, saying sorry, keeping a conversation going (10:11). Phụ đề audio 3.14–3.23, 20 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và
