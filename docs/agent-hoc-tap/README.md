@@ -264,6 +264,11 @@ khoảng lặng từ 3 giây. Đã lên: Speaking & Vocabulary (6:26; 5:26; 5:31
 practice: Listening (5:58; 6:11), Exam practice: Reading (7:02; 5:10), Exam practice: Writing (5:22; 6:30) — đủ 28 video,
 xong mười lăm unit của sách. File 06 mục 3l, 8.11.
 
+**Đợt 61 (02/01/2027):** Giai đoạn 0 (English Unlimited A2) **Unit 6 · What would you like?** (người học: "làm video tiếp
+theo sách unlimited"): 4 video, 52:05 — 6.1 mua sắm (18:18), 6.2 rau quả lạ và danh từ đếm được (12:50), Target gọi món (8:38),
+Explore this / that, từ điển, lời nhắn ngắn (12:18). Đủ mọi bài trên trang, hình trong sách, đáp án hiện sau, phụ đề audio
+2.15–2.20, 44 từ A2. File 08 mục 6.8.
+
 ## Tóm tắt trong năm dòng
 
 1. **Sửa trước khi xây:** tầng đồng bộ hiện tại có lỗi trộn dữ liệu giữa người chưa đặt tên và

@@ -116,7 +116,9 @@ Chữ Nhật viết furigana `{漢字|かな}`. Lệnh `check` so cách đọc c
 trong câu Nhật. Chỗ bộ đọc sai (九時 → きゅうじ) thì viết `say` bằng kana. Tốc độ đặt riêng được: `speed` của người
 nói hoặc của từng dòng.
 
-`--engine auto` (mặc định) dùng Kokoro khi tìm thấy model và giọng, không thì Flite. Giọng khai theo bộ đọc:
+`--engine auto` (mặc định) dùng Kokoro khi tìm thấy model và giọng, không thì Flite. Dựng video thật thì ghi rõ
+`--engine kokoro`: một file giọng hỏng trong `voices/` (đợt 61: Hugging Face giới hạn lượt tải, file chỉ còn 191 byte báo lỗi)
+cũng khiến `auto` chuyển sang Flite; mỗi file giọng đúng là 522 240 byte. Giọng khai theo bộ đọc:
 `voice: {kokoro: af_heart, flite: slt}`. Giọng Kokoro tiếng Anh: `af_*`, `am_*` (Mỹ), `bf_*`, `bm_*` (Anh); giọng `b*`
 được tách âm kiểu Anh. `--speed 0.9` (mặc định) đọc chậm hơn bình thường 10%. Tiếng từng câu lưu ở
 `~/.cache/lesson_video/tts/` theo (bộ đọc, giọng, chữ), nên sửa vài câu rồi dựng lại chỉ đọc lại những câu đó.

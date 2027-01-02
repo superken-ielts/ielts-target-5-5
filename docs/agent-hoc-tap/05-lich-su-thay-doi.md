@@ -5,6 +5,64 @@ Ghi lại từng đợt triển khai: thêm, sửa, xóa file nào và vì sao. 
 
 ---
 
+## Đợt 61 — 02/01/2027: Giai đoạn 0 (English Unlimited A2) Unit 6 · What would you like? — video bài giảng
+
+Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 60 (đã lên `main`). Checklist P2-98 (và P2-53); chi tiết ở
+[08-giai-doan-0-a1-a2.md](08-giai-doan-0-a1-a2.md) mục 5, 6.6–6.10.
+
+### Yêu cầu
+
+Người học: "làm video tiếp theo sách unlimited" — cuốn English Unlimited A2 Elementary đã có video Intro và Unit 1–5, nên làm Unit 6
+(sách in tr. 50–56). Vẫn theo các yêu cầu cũ: xong unit nào đẩy `main` unit đó, đủ mọi bài tập trên trang, đáp án hiện tất cả một lần
+sau khi làm, cuối mỗi video hiện hết từ A2, lời luôn hiện cả khi phát audio của sách, không khoảng lặng từ 3 giây.
+
+### Đã làm
+
+- **`U06-lesson-1`** (tr. 50–51, 18:18): Andrew và Dorien nói về mua sắm (2.15), sơ đồ trung tâm mua sắm (2.16), đi đâu để mua gì, Jon đi ba
+  cửa hàng (2.17), bảy câu hỏi khi mua đồ, how much / how many, trọng âm câu hỏi (2.18), đóng vai khách và người bán, đoán cửa hàng.
+- **`U06-lesson-2`** (tr. 52–53, 12:50): danh sách mua sắm, nói về món ăn, bài báo "Weird fruit and veg" đọc trọn, prefer / I'd rather / because /
+  I think, danh từ đếm được và không đếm được, some / a lot of / much / many (2.19), năm câu về đồ ăn của mình.
+- **`U06-target`** (tr. 54, 8:38): thực đơn ở quán ăn sân bay, Indra gọi món (2.20), ba cách gọi món, năm vai của bài 4a, đóng vai khách rồi người bán,
+  đoán vai.
+- **`U06-explore`** (tr. 55–56, 12:18): this / that / these / those và cụm từ với that, dùng từ điển (mục từ live), năm lời nhắn của gia đình Tim,
+  lời nhờ và lời nhắc, and / but, viết ba lời nhắn.
+- **Phụ đề audio**: chép lời 2.15–2.22 bằng `transcribe` (`work/transcripts/`), nghe lại từng đoạn để soát (bản quét không có phần Scripts),
+  ghi 2.15–2.20 (104 câu) vào `work/subs.json`. Chỗ đoạn phát lại bắt đầu giữa câu thì tách câu, để phụ đề chỉ hiện lời đang nói.
+- **Từ A2**: 44 từ của Unit 6 theo bảng từ English Profile của sách chia cho bốn video (9, 19, 8, 8), `wordlist --unit U06` báo `chưa hiện: 0`;
+  các từ này cũng thành thẻ từ của unit trong tab Sách.
+- **Lỗi gặp khi dựng**: máy mới, hai file giọng tải từ Hugging Face bị hỏng (giới hạn lượt tải) nên lần dựng đầu đọc bằng Flite. Đã xóa
+  bản đó, lấy lại giọng từ gói npm `kokoro-js@1.2.1`, dựng bằng `--engine kokoro`. Ghi vào file 08 mục 6.7 và CLAUDE.md.
+- Trang trong sách nhưng thiếu ở bản quét: lời bài nghe tr. 152–153 (thay bằng nghe lại từng cặp câu), mục từ match tr. 146, Grammar
+  reference tr. 137 — ghi ở đầu từng kịch bản.
+- Mỗi video dựng xong được đo khoảng lặng bằng ffmpeg, xem khung hình và nghe lại bằng ASR để so với kịch bản.
+
+### File
+
+| File | Thay đổi |
+|---|---|
+| `books/book_english_unlimited_a2_elemetary/lessons/` `U06-lesson-1`, `U06-lesson-2`, `U06-target`, `U06-explore` (`.yaml`, `.mp4`), `lessons.json`, `vocab.json` | 4 video Unit 6, thẻ từ của unit |
+| `books/book_english_unlimited_a2_elemetary/work/subs.json`, `work/transcripts/2.15`–`2.22` (`.json`, `.txt`) | Phụ đề và lời chép |
+| `agents/tests/test_lesson_video.py` | `U06` trong bảng `A2_ANSWERS_AFTER`; video trong bảng phải là giọng Kokoro; từ Unit 6 lệnh `check` không được báo ⚠ và không có khoảng lặng từ 3 giây |
+| `tests/web/book.e2e.mjs` | Thẻ A2 27 video; Unit 6 bốn nút (Listening, Reading, Speaking, Explore) |
+| `docs/agent-hoc-tap/08-giai-doan-0-a1-a2.md` | Mục 5, 6.6 (cách đọc), 6.7 (lỗi đã gặp), 6.8 (độ phủ), 6.9, 6.10 |
+| `docs/agent-hoc-tap/04-checklist.md` | P2-98; đợt 61 ở P2-53 |
+| `docs/agent-hoc-tap/README.md`, `agents/README.md`, `CLAUDE.md` | Đợt 61; dựng bằng `--engine kokoro` |
+| `web/index.html`, `web/ielts-companion.html` | Dựng lại |
+
+### Kiểm thử
+
+| Lệnh | Kết quả |
+|---|---|
+| `python3 web/build.py && git diff --stat` | Bản dựng khớp nguồn |
+| `cd agents && python -m pytest -q` | 191 passed, 5 skipped (chạy sáu phần cùng lúc) |
+| `node --test "tests/web/*.test.mjs"` | 27 passed |
+| `node tests/web/book.e2e.mjs` | E2E OK (thẻ A2 27 video; Unit 6 bốn nút; phiên Unit 6 mở đúng trang in 50 và track 2.15–2.18) |
+| `python -m lesson_video check` / `phonemes` (4 kịch bản) | Hợp lệ, không câu nào cần sửa cách đọc |
+
+### Còn lại
+
+- Giai đoạn 0: Unit 7–14 chưa có video (Unit 7 · Work-life balance là unit kế tiếp); Intro và Unit 1–2 còn theo khuôn cũ.
+
 ## Đợt 60 — 31/12/2026: IELTS Target 5.0 Unit 15 · Society — video bài giảng
 
 Nhánh `claude/cool-archimedes-xalg78`, nối tiếp đợt 59 (đã lên `main`). Xong phần nào thì đưa lên `main`. Đã lên: Speaking & Vocabulary, Listening, Reading, Writing, Consolidation, Exam practice: Listening, Exam practice: Reading, Exam practice: Writing — đủ 28 video.

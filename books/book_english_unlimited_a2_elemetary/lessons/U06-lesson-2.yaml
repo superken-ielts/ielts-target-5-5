@@ -1,0 +1,560 @@
+# Unit 6 · What would you like? — Bài 6.2 (Coursebook tr. 52–53): Shopping list, Weird fruit and veg, Some carrots. Phiên U06-lesson-2.
+# Dựng: cd agents && python -m lesson_video build ../books/book_english_unlimited_a2_elemetary/lessons/U06-lesson-2.yaml
+# Nguồn: trang 52–53 (bài báo "Weird fruit and veg" chép nguyên văn); đáp án theo Teacher's Book tr. 60–61 (2a: nhiều đáp án · 3: A, C, D, E, F
+# — B kiwano, G dragon fruit, H passion fruit không có trong bài · 4: thích strawmatoes, red bananas; không thích purple carrots, low-carb
+# potatoes, square watermelons · 5a: 1 b 2 c 3 a 4 d · Grammar 1a: đếm được A, D, E; không đếm được B, C · 1b: 1 A 2 E 3 D 4 C 5 B · 1c: 1 b 2 c
+# 3 a · 2a: many, much, some, an, a lot of, bananas, lettuce, tomatoes). Câu trả lời mẫu của bài 1, 2b, 6, Grammar 3–4 do Mai và Tom nói.
+# Audio gốc: 2.19 (tám câu bài 2a: nghe để kiểm tra rồi nhắc theo; có khoảng lặng dài giữa các câu nên phát từng câu).
+# Hình trong sách: danh sách mua sắm viết tay, bài 2a, tám ảnh A–H, bài báo (chia phần, khung đỏ theo câu), năm ảnh A–E và bảng ngữ pháp.
+# Vocabulary reference "Food, p144" và Grammar reference p137 không có trong bản quét: 19 từ A2 về món ăn, tính từ ở hai cảnh cuối.
+# Mai: giáo viên tiếng Anh ở Huế; Tom: sinh viên ở TP. Hồ Chí Minh (hồ sơ: file 06 mục 9.4).
+id: U06-lesson-2
+activity: U06-lesson-2
+title: "Unit 6 · What would you like?"
+subtitle: "Reading · Weird fruit and veg: food, preferences, some / a lot of / much / many"
+title_vi: "Từ chỉ món ăn, đọc bài báo về rau quả kỳ lạ, nói mình thích gì hơn và vì sao, danh từ đếm được / không đếm được (trang 52–53, audio 2.19)"
+tag: "EU A2 · UNIT 6"
+speakers:
+  emma: {name: Emma, role: teacher, color: "#C8102E", voice: {kokoro: af_heart, flite: slt}}
+  tom: {name: Tom, role: student, color: "#1F5FAD", voice: {kokoro: am_michael, flite: rms}}
+  mai: {name: Mai, role: learner from Vietnam, color: "#2E7D32", voice: {kokoro: af_bella, flite: slt}}
+
+scenes:
+  - kind: title
+    chapter: "Giới thiệu"
+    lines:
+      - {emma: "Welcome back to Unit 6. In this lesson, we talk about food. We read about weird fruit and vegetables, and learn about some, a lot of, much and many.", say: "Welcome back to Unit six. In this lesson, we talk about food. We read about weird fruit and vegetables, and learn about some, a lot of, much and many.", vi: "Bài 6.2: nói về món ăn, đọc về rau quả kỳ lạ, học some, a lot of, much, many."}
+      - {tom: "Weird fruit? I'm hungry already!", vi: "weird = kỳ lạ."}
+      - {emma: "Remember: do each exercise first. All the answers come at the end of the exercise.", vi: "Nhớ nhé: làm từng bài trước; đáp án hiện cùng lúc ở cuối bài."}
+
+  - kind: figure
+    chapter: "Danh sách mua sắm"
+    heading: "Vocabulary · A shopping list"
+    heading_vi: "Danh sách tr. 52 — đọc theo; khung đỏ là nhóm từ đang đọc"
+    image: {pdf: course-book-u6, page: 54, clip: [352, 84, 510, 236]}
+    items:
+      - {box: [364, 101, 410, 163]}
+      - {box: [361, 163.4, 408, 224]}
+      - {box: [429, 104, 486, 165]}
+      - {box: [427, 165.2, 470, 226.6]}
+    lines:
+      - {emma: "Vocabulary: food. Here's a shopping list. Listen and repeat.", vi: "shopping list = danh sách mua sắm. Nghe và nhắc lại."}
+      - {mai: "bananas, prawns, chicken, potatoes, butter", focus: 0, vi: "chuối, tôm, thịt gà, khoai tây, bơ", pause: 1}
+      - {tom: "onions, bread, salmon, yoghurt, lamb", focus: 1, vi: "hành tây, bánh mì, cá hồi, sữa chua, thịt cừu", pause: 1}
+      - {mai: "apples, chocolate, carrots, cheese, watermelon", focus: 2, vi: "táo, sô-cô-la, cà rốt, phô mai, dưa hấu", pause: 1}
+      - {tom: "beef, lettuce, lemon, rice, broccoli", focus: 3, vi: "thịt bò, xà lách, chanh vàng, gạo / cơm, súp lơ xanh", pause: 1}
+
+  - kind: qa
+    chapter: "Bài 1: bạn thích món nào?"
+    heading: "Vocabulary 1 · Which of the foods on the shopping list do you like?"
+    heading_vi: "Tạm dừng video và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "Which of the foods on the shopping list do you like, Mai?", a: "I like prawns, chicken and rice. I eat rice every day! And I love watermelon.", ask: emma, by: mai}
+      - {q: "What about you, Tom?", a: "I like beef, bread and cheese. I don't like onions.", ask: emma, by: tom}
+    lines:
+      - {emma: "Exercise 1. Which of the foods on the shopping list do you like? Pause the video and say three or four.", say: "Exercise one. Which of the foods on the shopping list do you like? Pause the video and say three or four.", focus: 0, vi: "Bạn thích món nào trong danh sách? Tạm dừng và nói ba, bốn món.", pause: 1.5}
+      - {mai: "I like prawns, chicken and rice. I eat rice every day! And I love watermelon.", reveal: 0}
+      - {emma: "What about you, Tom?", focus: 1, vi: "Còn Tom thì sao?"}
+      - {tom: "I like beef, bread and cheese. I don't like onions.", reveal: 1}
+
+  - kind: figure
+    chapter: "Bài 2a: nói về món ăn"
+    heading: "Vocabulary 2a · Words to talk about food"
+    heading_vi: "Bài 2a tr. 52 — các cụm từ màu xanh"
+    image: {pdf: course-book-u6, page: 54, clip: [136, 106, 334, 216]}
+    items:
+      - {box: [165.2, 128.2, 259.3, 138.8]}
+      - {box: [165.2, 139.9, 282.1, 152.1]}
+      - {box: [165.2, 152.2, 259.6, 162.6]}
+      - {box: [164.9, 163.9, 273.8, 174.6]}
+      - {box: [165.1, 175.4, 328.2, 187.8]}
+      - {box: [165.1, 188.2, 330.5, 200.1]}
+      - {box: [164.9, 199.9, 318.8, 211.6]}
+    lines:
+      - {emma: "Exercise 2a. First, look at the green words. They help us talk about food.", say: "Exercise two eigh. First, look at the green words. They help us talk about food.", vi: "Bài 2a: trước hết xem các từ màu xanh, dùng để nói về món ăn."}
+      - {tom: "Bananas are sweet.", focus: 0, vi: "sweet = ngọt."}
+      - {mai: "Carrots are good for you. Chocolate is bad for you.", focus: 1, vi: "good for you = tốt cho sức khỏe; bad for you = không tốt cho sức khỏe."}
+      - {tom: "An onion has a skin.", focus: 2, vi: "skin = vỏ, da."}
+      - {mai: "A watermelon is round, like a ball.", focus: 3, vi: "round = tròn."}
+      - {tom: "Chicken is good if you're on a diet.", focus: 4, vi: "on a diet = đang ăn kiêng."}
+      - {mai: "Potatoes are high in carbohydrates, and lettuce is low in carbohydrates.", focus: 5, vi: "high / low in carbohydrates = nhiều / ít tinh bột."}
+
+  - kind: blanks
+    chapter: "Bài 2a: tìm thêm món"
+    heading: "Vocabulary 2a · Find one more food in the list that …"
+    heading_vi: "Tạm dừng video và viết thêm một món cho mỗi câu; đáp án hiện cùng lúc (có nhiều đáp án đúng)"
+    image: {pdf: course-book-u6, page: 54, clip: [352, 84, 510, 236]}
+    items:
+      - {n: 1, q: "is sweet: bananas, ___", answer: "apples, chocolate"}
+      - {n: 2, q: "is good for you: carrots, ___", answer: "broccoli, apples"}
+      - {n: 3, q: "has a skin: onions, ___", answer: "potatoes, lemon"}
+      - {n: 4, q: "is round: watermelon, ___", answer: "onions, apples"}
+      - {n: 5, q: "is good if you're on a diet: chicken, ___", answer: "salmon, lettuce"}
+      - {n: 6, q: "is high in carbohydrates: potatoes, ___", answer: "bread, rice"}
+      - {n: 7, q: "is low in carbohydrates: lettuce, ___", answer: "broccoli, beef"}
+    lines:
+      - {emma: "Now look at the list, and find one more food for 1 to 7. Pause the video and try.", say: "Now look at the list, and find one more food for one to seven. Pause the video and try.", vi: "Bài 2a: tìm thêm một món cho mỗi câu 1–7. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are some answers. You can have different answers, too.", reveal: ["1", "2", "3", "4", "5", "6", "7"], vi: "Đây là một số đáp án; bạn có thể có đáp án khác."}
+      - {tom: "Apples and chocolate are sweet.", focus: 0}
+      - {mai: "Broccoli and apples are good for you.", focus: 1}
+      - {tom: "Potatoes have a skin. A lemon has a skin, too.", focus: 2}
+      - {mai: "Onions and apples are round.", focus: 3}
+      - {tom: "Salmon and lettuce are good if you're on a diet.", focus: 4}
+      - {mai: "Bread and rice are high in carbohydrates.", focus: 5}
+      - {tom: "Broccoli and beef are low in carbohydrates.", focus: 6}
+
+  - kind: qa
+    chapter: "Bài 2b: bạn có đồng ý không?"
+    heading: "Vocabulary 2b · Compare your ideas. Do you agree?"
+    heading_vi: "Tom nói ý kiến — tạm dừng video, nói Yes, they are. / No, they're not. và vì sao, rồi nghe Mai"
+    items:
+      - {q: "Potatoes are good for you.", a: "Yes, I agree. But chips are bad for you!", ask: tom, by: mai}
+      - {q: "Chocolate is good for you.", a: "No, it's not. It's very sweet!", ask: tom, by: mai}
+      - {q: "Bread is good if you're on a diet.", a: "No, it's not. It's high in carbohydrates.", ask: tom, by: mai}
+    lines:
+      - {emma: "Exercise 2b. Compare your ideas. Do you agree with Tom?", say: "Exercise two bee. Compare your ideas. Do you agree with Tom?", vi: "Bài 2b: so sánh ý kiến. Bạn có đồng ý với Tom không? (agree = đồng ý)"}
+      - {tom: "Potatoes are good for you.", focus: 0, pause: 1.5}
+      - {mai: "Yes, I agree. But chips are bad for you!", reveal: 0, vi: "chips = khoai tây chiên."}
+      - {tom: "Chocolate is good for you.", focus: 1, pause: 1.5}
+      - {mai: "No, it's not. It's very sweet!", reveal: 1}
+      - {tom: "Bread is good if you're on a diet.", focus: 2, pause: 1.5}
+      - {mai: "No, it's not. It's high in carbohydrates.", reveal: 2}
+
+  - kind: figure
+    chapter: "Bài 3: tám bức ảnh A–H"
+    heading: "Reading 3 · Pictures A and B"
+    heading_vi: "Ảnh tr. 52 — nhìn ảnh trước khi đọc bài báo"
+    image: {pdf: course-book-u6, page: 54, clip: [20, 260, 160, 462]}
+    items:
+      - {box: [24, 262, 156, 358]}
+      - {box: [24, 361, 128, 460]}
+    lines:
+      - {emma: "Reading. Look at these pictures before you read. What can you see in picture A?", say: "Reading. Look at these pictures before you read. What can you see in picture eigh?", focus: 0, vi: "Nhìn ảnh trước khi đọc. Ảnh A là gì?"}
+      - {tom: "Carrots! But they're purple.", focus: 0, vi: "purple = màu tím."}
+      - {mai: "And picture B? I don't know this fruit. It's yellow, and green inside.", say: "And picture bee? I don't know this fruit. It's yellow, and green inside.", focus: 1, vi: "inside = bên trong."}
+
+  - kind: figure
+    heading: "Reading 3 · Pictures C and D"
+    heading_vi: "Ảnh tr. 52"
+    image: {pdf: course-book-u6, page: 54, clip: [20, 462, 160, 660]}
+    items:
+      - {box: [24, 463, 156, 559]}
+      - {box: [24, 562, 156, 656]}
+    lines:
+      - {tom: "Picture C. These watermelons are square!", say: "Picture see. These watermelons are square!", focus: 0, vi: "square = vuông."}
+      - {mai: "Picture D. These bananas aren't yellow. They're red.", say: "Picture dee. These bananas aren't yellow. They're red.", focus: 1}
+
+  - kind: figure
+    heading: "Reading 3 · Pictures E, F, G and H"
+    heading_vi: "Ảnh tr. 52"
+    image: {pdf: course-book-u6, page: 54, clip: [20, 660, 530, 764]}
+    items:
+      - {box: [24, 663, 156, 761]}
+      - {box: [185, 663, 264, 761]}
+      - {box: [287, 663, 428, 761]}
+      - {box: [438, 663, 522, 761]}
+    lines:
+      - {tom: "Picture E is easy. Potatoes. And F? Is it a tomato, or a strawberry?", say: "Picture ee is easy. Potatoes. And ef? Is it a tomato, or a strawberry?", focus: 0, vi: "strawberry = quả dâu tây."}
+      - {mai: "G is dragon fruit. We grow a lot of dragon fruit in Vietnam! And H is passion fruit.", say: "gee is dragon fruit. We grow a lot of dragon fruit in Vietnam! And aitch is passion fruit.", focus: 2, vi: "dragon fruit = thanh long; passion fruit = chanh dây; grow = trồng."}
+      - {emma: "Exercise 3. Read the article. Which of the pictures does Charlie talk about?", say: "Exercise three. Read the article. Which of the pictures does Charlie talk about?", vi: "Bài 3: đọc bài báo. Charlie nói về những ảnh nào trong tám ảnh?"}
+
+  - kind: figure
+    chapter: "Đọc bài báo: Weird fruit and veg"
+    heading: "Weird fruit and veg · Purple carrots"
+    heading_vi: "Bài báo tr. 52 (phần 1) — Tom đọc; khung đỏ theo câu"
+    image: {pdf: course-book-u6, page: 54, clip: [168, 322, 545, 490]}
+    items:
+      - {box: [[176, 325.6, 350, 349.6], [176, 349.6, 311, 361.8]]}
+      - {box: [[175.7, 368.2, 238.8, 379.1], [175.8, 379.9, 350.6, 391.1], [175.7, 391.9, 329.6, 403.6]]}
+      - {box: [[328.7, 391.9, 350.3, 403.6], [175.7, 404.2, 349.8, 415.4], [175.8, 416.2, 282.9, 427.6]]}
+      - {box: [[282.8, 416.2, 350.4, 427.6], [175.4, 427.6, 349.8, 439.8]]}
+      - {box: [[175.8, 440.6, 350.4, 450.8], [175.6, 453.2, 344.5, 462.6]]}
+      - {box: [[345.4, 453.2, 350.2, 462.6], [175.7, 464.4, 350.1, 475.1], [175.7, 476.6, 210.8, 486.4]]}
+    lines:
+      - {tom: "Weird fruit and veg. Greengrocer Charlie Hicks looks at some of the unusual fruit and vegetables you can buy in supermarkets today.", focus: 0, vi: "greengrocer = người bán rau quả; unusual = khác thường; veg = vegetables."}
+      - {tom: "Purple carrots. Did you know that people in the past didn't eat carrots because they didn't taste good?", focus: 1, vi: "in the past = ngày xưa; taste good = có vị ngon."}
+      - {tom: "They used them for medicine, and they were white, purple, red, yellow or black.", focus: 2, vi: "medicine = thuốc."}
+      - {tom: "People only grew the first orange carrots about 500 years ago.", focus: 3, say: "People only grew the first orange carrots about five hundred years ago.", vi: "grew (grow) = trồng; cà rốt màu cam mới có khoảng 500 năm."}
+      - {tom: "Now supermarkets sell carrots with purple or yellow skins, but they're still orange inside.", focus: 4, vi: "still = vẫn; inside = bên trong."}
+      - {tom: "I don't see the point. Close your eyes and it's a carrot.", focus: 5, say: "I don't see the point. Cloze your eyes and it's a carrot.", vi: "I don't see the point. = Tôi chẳng thấy có ích gì."}
+
+  - kind: figure
+    heading: "Weird fruit and veg · Strawmatoes, low-carb potatoes"
+    heading_vi: "Bài báo tr. 52 (phần 2, cột trái)"
+    image: {pdf: course-book-u6, page: 54, clip: [168, 480, 545, 648]}
+    items:
+      - {box: [[175.7, 494.2, 233.1, 504.6], [175.9, 506.6, 322.5, 516.8]]}
+      - {box: [[322.4, 506.6, 350.5, 516.8], [175.2, 518.9, 350.3, 541.1], [175.2, 542.4, 207.6, 553.1]]}
+      - {box: [[208.4, 542.4, 349.8, 553.1], [175.9, 554.4, 258.5, 564.6]]}
+      - {box: [[175.4, 572.2, 256.1, 583.1], [175.2, 583.9, 350.5, 606.8], [175.2, 608.2, 242.3, 619.1]]}
+      - {box: [[242.9, 608.2, 349.8, 619.1], [175.9, 620.2, 286.8, 630.8]]}
+      - {box: [[286.4, 620.2, 350.5, 630.8], [174.9, 632.6, 333.6, 642.6]]}
+    lines:
+      - {tom: "Strawmatoes. It's a silly name but I like strawmatoes.", say: "Straw-maytoes. It's a silly name but I like straw-maytoes.", focus: 0, vi: "silly = ngớ ngẩn, buồn cười."}
+      - {tom: "It's not a strawberry mixed with a tomato because you can't do that. It's just a different type of tomato.", focus: 1, vi: "mixed with = trộn với; type = loại."}
+      - {tom: "They're nice and sweet so you can put them in desserts.", focus: 2, vi: "desserts = món tráng miệng."}
+      - {tom: "Low-carb potatoes. These are special potatoes that are very low in carbohydrates, so they're good for you if you're on a diet.", focus: 3, vi: "low-carb = ít tinh bột; special = đặc biệt."}
+      - {tom: "Again, what's the point? I'd rather have normal potatoes.", focus: 4, vi: "I'd rather = tôi muốn … hơn; normal = bình thường."}
+      - {tom: "If you don't want to eat carbohydrates, have some lettuce.", focus: 5}
+
+  - kind: figure
+    heading: "Weird fruit and veg · Square watermelons, red bananas"
+    heading_vi: "Bài báo tr. 52 (phần 2, cột phải)"
+    image: {pdf: course-book-u6, page: 54, clip: [168, 480, 545, 648]}
+    items:
+      - {box: [[363.7, 482.2, 452.6, 492.4], [363.9, 494.2, 518.8, 504.8]]}
+      - {box: [[520.9, 494.2, 538.0, 504.8], [363.2, 506.6, 537.8, 529.4], [363.5, 530.4, 466.1, 541.1]]}
+      - {box: [[466.2, 530.4, 537.8, 541.1], [363.9, 542.4, 538.5, 552.8], [363.9, 554.6, 488.2, 564.4]]}
+      - {box: [[488.4, 554.6, 538.2, 564.4], [363.4, 567.2, 526.2, 576.6]]}
+      - {box: [[363.7, 584.4, 421.1, 594.6], [363.7, 596.4, 537.8, 606.6], [363.4, 608.6, 437.5, 618.8]]}
+      - {box: [[437.4, 608.6, 538.2, 618.8], [363.4, 620.4, 538.0, 631.1], [363.2, 631.6, 402.4, 643.8]]}
+    lines:
+      - {tom: "Square watermelons. I don't like these. I think they're silly.", focus: 0}
+      - {tom: "The Japanese first made square watermelons in about 2001, because round watermelons are difficult to keep in fridges.", focus: 1, say: "The Japanese first made square watermelons in about two thousand and one, because round watermelons are difficult to keep in fridges.", vi: "fridge = tủ lạnh; dưa tròn khó xếp vào tủ lạnh."}
+      - {tom: "You can buy them in a few supermarkets these days. No fruit or vegetable is naturally square.", focus: 2, vi: "these days = dạo này; naturally = tự nhiên."}
+      - {tom: "I eat a lot of watermelon and I prefer a nice, round one.", focus: 3, vi: "prefer = thích hơn."}
+      - {tom: "Red bananas. I eat a lot of these too. I like them because they're very sweet.", focus: 4}
+      - {tom: "Go and buy some, but eat them quickly because they're only good for a few days.", focus: 5, vi: "quickly = nhanh; chỉ ngon được vài ngày."}
+
+  - kind: blanks
+    chapter: "Bài 3: đáp án"
+    heading: "Reading 3 · Which of the pictures A–H does Charlie talk about?"
+    heading_vi: "Tạm dừng video và trả lời; đáp án hiện cùng lúc"
+    items:
+      - {n: A, q: "___", answer: "yes: purple carrots"}
+      - {n: B, q: "___", answer: "no"}
+      - {n: C, q: "___", answer: "yes: square watermelons"}
+      - {n: D, q: "___", answer: "yes: red bananas"}
+      - {n: E, q: "___", answer: "yes: low-carb potatoes"}
+      - {n: F, q: "___", answer: "yes: strawmatoes"}
+      - {n: G, q: "___", answer: "no"}
+      - {n: H, q: "___", answer: "no"}
+    lines:
+      - {emma: "So, which pictures does Charlie talk about? Pause the video, and write yes or no for A to H.", say: "So, which pictures does Charlie talk about? Pause the video, and write yes or no for eigh to aitch.", vi: "Vậy Charlie nói về những ảnh nào? Tạm dừng video, viết yes hoặc no cho A–H.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: [A, B, C, D, E, F, G, H], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "He talks about A, C, D, E and F.", say: "He talks about eigh, see, dee, ee and ef.", focus: 0}
+      - {mai: "He doesn't talk about B, G and H: a kiwano, dragon fruit, and passion fruit.", say: "He doesn't talk about bee, gee and aitch: a kiwano, dragon fruit, and passion fruit.", focus: 1, vi: "kiwano = dưa leo sừng (dưa gang châu Phi)."}
+
+  - kind: figure
+    chapter: "Bài 4: đọc lại"
+    heading: "Reading 4 · Which fruit and vegetables does Charlie like? Why?"
+    heading_vi: "Tạm dừng video và đọc lại phần 1"
+    image: {pdf: course-book-u6, page: 54, clip: [168, 322, 545, 490]}
+    lines:
+      - {emma: "Exercise 4. Read the article again. Which fruit and vegetables does Charlie like? Which ones doesn't he like? Why? Pause the video and read.", say: "Exercise four. Read the article again. Which fruit and vegetables does Charlie like? Which ones doesn't he like? Why? Pause the video and read.", vi: "Bài 4: đọc lại. Charlie thích loại nào, không thích loại nào, vì sao? Tạm dừng và đọc.", pause: 1.5}
+
+  - kind: figure
+    heading: "Reading 4 · Which fruit and vegetables does Charlie like? Why?"
+    heading_vi: "Tạm dừng video và đọc lại phần 2"
+    image: {pdf: course-book-u6, page: 54, clip: [168, 480, 545, 648]}
+    lines:
+      - {emma: "And here are the other four. Pause the video and read.", vi: "Và bốn loại còn lại. Tạm dừng video và đọc.", pause: 1.5}
+
+  - kind: blanks
+    chapter: "Bài 4: đáp án"
+    heading: "Reading 4 · Does Charlie like them? Why? / Why not?"
+    heading_vi: "Tạm dừng video và trả lời; đáp án hiện cùng lúc"
+    image: {pdf: course-book-u6, page: 54, clip: [365.5, 328, 536, 475]}
+    items:
+      - {n: 1, q: "purple carrots: ___", answer: "No. They're still orange inside."}
+      - {n: 2, q: "strawmatoes: ___", answer: "Yes. They're nice and sweet."}
+      - {n: 3, q: "low-carb potatoes: ___", answer: "No. He'd rather have normal potatoes."}
+      - {n: 4, q: "square watermelons: ___", answer: "No. He thinks they're silly."}
+      - {n: 5, q: "red bananas: ___", answer: "Yes. They're very sweet."}
+    lines:
+      - {emma: "Does he like them? Write yes or no, and why. Pause the video and try.", vi: "Anh ấy có thích không? Viết yes / no và lý do. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {mai: "He likes strawmatoes and red bananas, because they're sweet.", say: "He likes straw-maytoes and red bananas, because they're sweet.", focus: 1}
+      - {tom: "He doesn't like purple carrots. Close your eyes, and they're just carrots.", say: "He doesn't like purple carrots. Cloze your eyes, and they're just carrots.", focus: 0}
+      - {mai: "He doesn't like low-carb potatoes. He prefers normal ones, or lettuce.", focus: 2}
+      - {tom: "And he doesn't like square watermelons. Fruit isn't naturally square.", focus: 3}
+
+  - kind: pairs
+    chapter: "Bài 5a: thích hơn và vì sao"
+    heading: "Vocabulary 5a · Cover the article. Match 1–4 with a–d"
+    heading_vi: "Không nhìn bài báo — tạm dừng video và nối; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "I prefer", answer: b}
+      - {n: 2, q: "I'd rather", answer: c}
+      - {n: 3, q: "I like them", answer: a}
+      - {n: 4, q: "I don't like these.", answer: d}
+    options:
+      - {k: a, text: "because they're very sweet."}
+      - {k: b, text: "a nice, round one."}
+      - {k: c, text: "have normal potatoes."}
+      - {k: d, text: "I think they're silly."}
+    lines:
+      - {emma: "Vocabulary: saying what you prefer, and why. Exercise 5a. Match 1 to 4 with a to d. Pause the video and try.", say: "Vocabulary: saying what you prefer, and why. Exercise five eigh. Match one to four with eigh to dee. Pause the video and try.", vi: "Bài 5a: nối 1–4 với a–d. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "I prefer a nice, round one.", focus: 0}
+      - {mai: "I'd rather have normal potatoes.", focus: 1}
+      - {tom: "I like them because they're very sweet.", focus: 2}
+      - {mai: "I don't like these. I think they're silly.", focus: 3}
+
+  - kind: figure
+    chapter: "Bài 5b: kiểm tra trong bài báo"
+    heading: "Vocabulary 5b · Check your answers in the article"
+    heading_vi: "Khung đỏ là bốn câu trong bài báo tr. 52"
+    image: {pdf: course-book-u6, page: 54, clip: [168, 480, 545, 648]}
+    items:
+      - {box: [426.4, 567.2, 526.2, 576.6]}
+      - {box: [[338.4, 608.2, 349.8, 619.1], [175.9, 620.2, 286.8, 630.8]]}
+      - {box: [[459.2, 596.4, 537.8, 606.6], [363.4, 608.6, 437.5, 618.8]]}
+      - {box: [363.9, 494.2, 518.8, 504.8]}
+    lines:
+      - {emma: "Exercise 5b. Check in the article. I prefer, and then a noun: I prefer a nice, round one.", say: "Exercise five bee. Check in the article. I prefer, and then a noun: I prefer a nice, round one.", focus: 0, vi: "I prefer + danh từ: tôi thích … hơn."}
+      - {emma: "I'd rather is short for I would rather. Then a verb: I'd rather have normal potatoes.", focus: 1, vi: "I'd rather (= I would rather) + động từ, không có to."}
+      - {emma: "Because gives a reason: because they're very sweet.", focus: 2, vi: "because = bởi vì (nêu lý do)."}
+      - {emma: "And I think gives your opinion: I think they're silly.", focus: 3, vi: "I think = tôi nghĩ (nêu ý kiến)."}
+
+  - kind: qa
+    chapter: "Bài 6: nói ý kiến của bạn"
+    heading: "Speaking 6 · Give your opinions about these fruit and vegetables"
+    heading_vi: "Dùng I prefer … / I'd rather have … / because … / I think … — tạm dừng và nói trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "normal potatoes / low-carb potatoes", a: "I prefer normal potatoes. I think they're really good.", ask: emma, by: mai}
+      - {q: "yellow bananas / red bananas", a: "I'd rather have red bananas, because they're very sweet.", ask: emma, by: tom}
+      - {q: "tomatoes / strawmatoes", a: "I prefer tomatoes, because I don't like sweet things in a salad.", ask: emma, by: mai}
+      - {q: "round watermelons / square watermelons", a: "I prefer round ones. But square ones are good for my small fridge!", ask: emma, by: tom}
+      - {q: "orange carrots / purple carrots", a: "I'd rather have purple carrots. I think they're beautiful.", ask: emma, by: mai}
+    lines:
+      - {emma: "Exercise 6. Give your opinions. Which do you prefer, and why? Normal potatoes, or low-carb potatoes?", say: "Exercise six. Give your opinions. Which do you prefer, and why? Normal potatoes, or low-carb potatoes?", focus: 0, vi: "Bài 6: bạn thích loại nào hơn, vì sao? Khoai tây thường hay ít tinh bột?", pause: 1.5}
+      - {mai: "I prefer normal potatoes. I think they're really good.", reveal: 0}
+      - {emma: "Yellow bananas, or red bananas?", focus: 1, vi: "Chuối vàng hay chuối đỏ?", pause: 1.5}
+      - {tom: "I'd rather have red bananas, because they're very sweet.", reveal: 1}
+      - {emma: "Tomatoes, or strawmatoes?", say: "Tomatoes, or straw-maytoes?", focus: 2, vi: "Cà chua thường hay cà chua dâu?", pause: 1.5}
+      - {mai: "I prefer tomatoes, because I don't like sweet things in a salad.", reveal: 2}
+      - {emma: "Round watermelons, or square watermelons?", focus: 3, vi: "Dưa hấu tròn hay vuông?", pause: 1.5}
+      - {tom: "I prefer round ones. But square ones are good for my small fridge!", reveal: 3}
+      - {emma: "Orange carrots, or purple carrots?", focus: 4, vi: "Cà rốt cam hay tím?", pause: 1.5}
+      - {mai: "I'd rather have purple carrots. I think they're beautiful.", reveal: 4}
+
+  - kind: figure
+    chapter: "Ngữ pháp 1a: đếm được hay không?"
+    heading: "Grammar 1a · Which food in pictures A–E can you count? Which can't you count?"
+    heading_vi: "Năm ảnh tr. 53 — tạm dừng video và chia thành hai nhóm; đáp án ở cảnh sau"
+    image: {pdf: course-book-u6, page: 55, clip: [130, 296, 536, 376]}
+    lines:
+      - {emma: "Grammar: some carrots. Exercise 1a. Which food in pictures A to E can you count? Which can't you count? Pause the video and try.", say: "Grammar: some carrots. Exercise one eigh. Which food in pictures eigh to ee can you count? Which can't you count? Pause the video and try.", vi: "Món nào đếm được, món nào không đếm được? Tạm dừng video và làm.", pause: 1.5}
+
+  - kind: compare
+    chapter: "Ngữ pháp 1a: đáp án"
+    heading: "Grammar 1a · Countable and uncountable nouns"
+    heading_vi: "Danh từ đếm được và không đếm được"
+    items:
+      - {title: "Countable", title_vi: "đếm được: có số nhiều với s / es", lines: ["A: one watermelon, two watermelons", "D: one banana, two bananas", "E: one carrot, two carrots"]}
+      - {title: "Uncountable", title_vi: "không đếm được: không thêm s", lines: ["B: watermelon (in pieces)", "C: lettuce"]}
+    lines:
+      - {emma: "Here are all the answers. You can count pictures A, D and E: one banana, two bananas. These are countable nouns.", say: "Here are all the answers. You can count pictures eigh, dee and ee: one banana, two bananas. These are countable nouns.", focus: 0, vi: "A, D, E đếm được: danh từ đếm được (countable nouns)."}
+      - {emma: "You can't count B and C. These are uncountable nouns: watermelon, lettuce.", say: "You can't count bee and see. These are uncountable nouns: watermelon, lettuce.", focus: 1, vi: "B, C không đếm được: danh từ không đếm được (uncountable nouns)."}
+      - {tom: "Bread, butter, cheese, rice, beef and milk are uncountable, too.", focus: 1, vi: "Bánh mì, bơ, phô mai, gạo, thịt bò, sữa cũng không đếm được."}
+
+  - kind: match
+    chapter: "Ngữ pháp 1b: nối tranh với câu"
+    heading: "Grammar 1b · Match pictures A–E to sentences 1–5"
+    heading_vi: "Tạm dừng video và nối; đáp án hiện cùng lúc"
+    image: {pdf: course-book-u6, page: 55, clip: [130, 296, 536, 376], grid: 5}
+    items:
+      - {n: 1, q: "I prefer a nice, round watermelon.", answer: A}
+      - {n: 2, q: "I'd like some carrots, please.", answer: E}
+      - {n: 3, q: "I eat a lot of bananas.", answer: D}
+      - {n: 4, q: "Have some lettuce.", answer: C}
+      - {n: 5, q: "I eat a lot of watermelon.", answer: B}
+    lines:
+      - {emma: "Exercise 1b. Match pictures A to E to sentences 1 to 5. Pause the video and try.", say: "Exercise one bee. Match pictures eigh to ee to sentences one to five. Pause the video and try.", vi: "Bài 1b: nối tranh A–E với câu 1–5. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3", "4", "5"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "A. I prefer a nice, round watermelon.", say: "eigh. I prefer a nice, round watermelon.", focus: 0}
+      - {mai: "E. I'd like some carrots, please.", say: "ee. I'd like some carrots, please.", focus: 1}
+      - {tom: "D. I eat a lot of bananas.", say: "dee. I eat a lot of bananas.", focus: 2}
+      - {mai: "C. Have some lettuce.", say: "see. Have some lettuce.", focus: 3}
+      - {tom: "B. I eat a lot of watermelon.", say: "bee. I eat a lot of watermelon.", focus: 4}
+
+  - kind: figure
+    chapter: "Bảng ngữ pháp"
+    heading: "Grammar · How many, how much, a / an, some, a lot of"
+    heading_vi: "Bảng tr. 53 — khung đỏ là câu đang đọc"
+    image: {pdf: course-book-u6, page: 55, clip: [160, 401, 536, 481]}
+    items:
+      - {box: [166, 426.6, 317, 439.6]}
+      - {box: [375, 426.6, 529, 439.6]}
+      - {box: [166, 439.8, 324, 451.6]}
+      - {box: [[166, 451.8, 303, 475.6], [375, 451.8, 495, 475.6]]}
+    lines:
+      - {emma: "Look at the table. Bananas are countable. So we ask: how many bananas do you want?", focus: 0, vi: "Danh từ đếm được số nhiều: How many …?"}
+      - {emma: "Lettuce is uncountable. So we ask: how much lettuce would you like?", focus: 1, vi: "Danh từ không đếm được: How much …?"}
+      - {emma: "One thing: a watermelon, a carrot, an apple.", focus: 2, vi: "a / an: một thứ đếm được."}
+      - {emma: "And look at some and a lot of. They're on the left, and on the right!", focus: 3, vi: "some, a lot of có ở cả hai cột."}
+
+  - kind: pairs
+    chapter: "Ngữ pháp 1c: ba quy tắc"
+    heading: "Grammar 1c · Make three rules: you can use … with …"
+    heading_vi: "Tạm dừng video và nối; đáp án hiện cùng lúc"
+    items:
+      - {n: 1, q: "many, a / an and numbers with …", answer: b}
+      - {n: 2, q: "much with …", answer: c}
+      - {n: 3, q: "some and a lot of with …", answer: a}
+    options:
+      - {k: a, text: "countable and uncountable nouns"}
+      - {k: b, text: "countable nouns"}
+      - {k: c, text: "uncountable nouns"}
+    lines:
+      - {emma: "Exercise 1c. Make three rules. Pause the video and try.", say: "Exercise one see. Make three rules. Pause the video and try.", vi: "Bài 1c: ghép thành ba quy tắc. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Here are all the answers.", reveal: ["1", "2", "3"], vi: "Đây là toàn bộ đáp án."}
+      - {tom: "Many, a, an and numbers: with countable nouns. Many carrots, a carrot, six carrots.", say: "Many, eigh, an, and numbers: with countable nouns. Many carrots, a carrot, six carrots.", focus: 0, vi: "many, a / an, số đếm + danh từ đếm được."}
+      - {mai: "Much: with uncountable nouns. How much milk?", focus: 1, vi: "much + danh từ không đếm được."}
+      - {tom: "Some and a lot of: with countable and uncountable nouns. Some carrots, some lettuce.", focus: 2, vi: "some, a lot of + cả hai loại."}
+
+  - kind: blanks
+    chapter: "Ngữ pháp 2a–b: chọn từ đúng — 2.19"
+    heading: "Grammar 2a · Circle the correct words"
+    heading_vi: "Tạm dừng video và chọn, rồi nghe để kiểm tra; đáp án hiện sau khi nghe xong"
+    items:
+      - {n: 1, q: "How ___ tomatoes would you like?", answer: "many", hint: "many / much"}
+      - {n: 2, q: "How ___ milk do you have in your tea?", answer: "much", hint: "many / much"}
+      - {n: 3, q: "Would you like ___ rice?", answer: "some", hint: "a / some"}
+      - {n: 4, q: "I'd like ___ apple, please.", answer: "an", hint: "an / some"}
+      - {n: 5, q: "I buy ___ bread every week.", answer: "a lot of", hint: "a lot of / a"}
+      - {n: 6, q: "Can you buy some ___?", answer: "bananas", hint: "banana / bananas"}
+      - {n: 7, q: "I'd like some ___ in my sandwich.", answer: "lettuce", hint: "lettuce / lettuces"}
+      - {n: 8, q: "I need six ___.", answer: "tomatoes", hint: "tomato / tomatoes"}
+    lines:
+      - {emma: "Exercise 2a. Choose the correct words in sentences 1 to 8. Pause the video and try.", say: "Exercise two eigh. Choose the correct words in sentences one to eight. Pause the video and try.", vi: "Bài 2a: chọn từ đúng cho câu 1–8. Tạm dừng video và làm.", pause: 1.5}
+      - {emma: "Exercise 2b. Listen and check.", say: "Exercise two bee. Listen and check.", vi: "Bài 2b: nghe để kiểm tra."}
+      - {track: "2.19", start: 3.15, end: 6.5, note: "2.19 · 1", sub: [
+          [3.2, "1. How many tomatoes would you like?"]]}
+      - {track: "2.19", start: 9.65, end: 13.35, note: "2.19 · 2", sub: [
+          [9.7, "2. How much milk do you have in your tea?"]]}
+      - {track: "2.19", start: 16.15, end: 18.75, note: "2.19 · 3", sub: [
+          [16.2, "3. Would you like some rice?"]]}
+      - {track: "2.19", start: 22.35, end: 25.25, note: "2.19 · 4", sub: [
+          [22.4, "4. I'd like an apple, please."]]}
+      - {track: "2.19", start: 27.85, end: 31.25, note: "2.19 · 5", sub: [
+          [27.9, "5. I buy a lot of bread every week."]]}
+      - {track: "2.19", start: 34.25, end: 37.45, note: "2.19 · 6", sub: [
+          [34.3, "6. Can you buy some bananas?"]]}
+      - {track: "2.19", start: 39.95, end: 43.55, note: "2.19 · 7", sub: [
+          [40, "7. I'd like some lettuce in my sandwich."]]}
+      - {track: "2.19", start: 46.65, end: 49.95, note: "2.19 · 8", sub: [
+          [46.7, "8. I need six tomatoes."]]}
+      - {emma: "Here are all the answers. Listen and repeat.", reveal: ["1", "2", "3", "4", "5", "6", "7", "8"], vi: "Đây là toàn bộ đáp án. Nghe và nhắc lại."}
+      - {track: "2.19", start: 3.15, end: 6.5, note: "2.19 · 1", focus: 0, pause: 1.2, sub: [
+          [3.2, "1. How many tomatoes would you like?"]]}
+      - {track: "2.19", start: 9.65, end: 13.35, note: "2.19 · 2", focus: 1, pause: 1.2, sub: [
+          [9.7, "2. How much milk do you have in your tea?"]]}
+      - {track: "2.19", start: 16.15, end: 18.75, note: "2.19 · 3", focus: 2, pause: 1.2, sub: [
+          [16.2, "3. Would you like some rice?"]]}
+      - {track: "2.19", start: 22.35, end: 25.25, note: "2.19 · 4", focus: 3, pause: 1.2, sub: [
+          [22.4, "4. I'd like an apple, please."]]}
+      - {track: "2.19", start: 27.85, end: 31.25, note: "2.19 · 5", focus: 4, pause: 1.2, sub: [
+          [27.9, "5. I buy a lot of bread every week."]]}
+      - {track: "2.19", start: 34.25, end: 37.45, note: "2.19 · 6", focus: 5, pause: 1.2, sub: [
+          [34.3, "6. Can you buy some bananas?"]]}
+      - {track: "2.19", start: 39.95, end: 43.55, note: "2.19 · 7", focus: 6, pause: 1.2, sub: [
+          [40, "7. I'd like some lettuce in my sandwich."]]}
+      - {track: "2.19", start: 46.65, end: 49.95, note: "2.19 · 8", focus: 7, pause: 1.2, sub: [
+          [46.7, "8. I need six tomatoes."]]}
+
+  - kind: letter
+    chapter: "Ngữ pháp 3: năm câu của Mai"
+    heading: "Grammar 3 · What food do you buy every week? What do you eat a lot of?"
+    heading_vi: "Viết năm câu về bạn — tạm dừng video và viết trước, rồi xem bài của Mai"
+    roles: {emma: teacher}
+    items:
+      - {text: "1  I usually buy a chicken every week and a lot of vegetables.", note: "a + số ít · a lot of + số nhiều"}
+      - {text: "2  I buy some onions, some peppers and some mushrooms at the market.", note: "some + số nhiều"}
+      - {text: "3  I eat a lot of rice and a lot of fish.", note: "a lot of + không đếm được"}
+      - {text: "4  I have some toast and an egg for breakfast.", note: "some + không đếm được · an"}
+      - {text: "5  And I eat two bananas every day.", note: "số đếm + số nhiều"}
+    lines:
+      - {emma: "Exercise 3. What food do you buy every week? What do you eat a lot of? Pause the video and write five sentences.", say: "Exercise three. What food do you buy every week? What do you eat a lot of? Pause the video and write five sentences.", vi: "Bài 3: mỗi tuần bạn mua món gì? Bạn ăn nhiều món gì? Tạm dừng và viết năm câu.", pause: 1.5}
+      - {emma: "Here are Mai's sentences.", say: "Here are My's sentences.", vi: "Đây là năm câu của Mai."}
+      - {read: mai, focus: 0, say: "I usually buy a chicken every week and a lot of vegetables."}
+      - {read: mai, focus: 1, say: "I buy some onions, some peppers and some mushrooms at the market."}
+      - {read: mai, focus: 2, say: "I eat a lot of rice and a lot of fish."}
+      - {read: mai, focus: 3, say: "I have some toast and an egg for breakfast."}
+      - {read: mai, focus: 4, say: "And I eat two bananas every day."}
+
+  - kind: qa
+    chapter: "Nói 4: hỏi và đáp"
+    heading: "Speaking 4 · Ask and answer the questions"
+    heading_vi: "Tạm dừng video sau mỗi câu hỏi và trả lời trước, rồi nghe Mai và Tom"
+    items:
+      - {q: "What's your favourite food? What's your favourite drink? Why?", a: "I love seafood, because it's good for you. My favourite drink is lemon tea.", ask: emma, by: mai}
+      - {q: "Do you eat and do other things at the same time? What?", a: "Yes, I do. I eat my breakfast and read messages on my phone.", ask: emma, by: tom}
+      - {q: "Is there something you especially like eating in winter? In summer? What?", a: "In winter, I like hot soup. And in summer, I eat a lot of mangoes and melon.", ask: emma, by: mai}
+    lines:
+      - {emma: "Speaking, exercise 4. What's your favourite food? What's your favourite drink? Why?", say: "Speaking, exercise four. What's your favourite food? What's your favourite drink? Why?", focus: 0, vi: "Món ăn, đồ uống bạn thích nhất là gì? Vì sao?", pause: 1.5}
+      - {mai: "I love seafood, because it's good for you. My favourite drink is lemon tea.", reveal: 0}
+      - {emma: "Do you eat and do other things at the same time? What?", focus: 1, vi: "Bạn có vừa ăn vừa làm việc khác không? Việc gì?", pause: 1.5}
+      - {tom: "Yes, I do. I eat my breakfast and read messages on my phone.", say: "Yes, I do. I eat my breakfast and reed messages on my phone.", reveal: 1}
+      - {emma: "Is there something you especially like eating in winter? In summer? What?", focus: 2, vi: "especially = đặc biệt. Mùa đông, mùa hè bạn thích ăn gì?", pause: 1.5}
+      - {mai: "In winter, I like hot soup. And in summer, I eat a lot of mangoes and melon.", reveal: 2, vi: "mango = xoài; melon = dưa."}
+
+  - kind: practice
+    chapter: "Đến lượt bạn"
+    heading: "Your turn · Talk about food"
+    heading_vi: "Tạm dừng video sau mỗi câu và trả lời thành tiếng"
+    items:
+      - {q: "What food do you buy every week?", hint: "I buy some … and a lot of …"}
+      - {q: "What do you eat a lot of?", hint: "I eat a lot of …, because …"}
+      - {q: "Which do you prefer, fish or chicken? Why?", hint: "I prefer … / I'd rather have …, because …"}
+      - {q: "What food don't you like? Why not?", hint: "I don't like … I think …"}
+    lines:
+      - {emma: "Now you. Pause after each question and speak. What food do you buy every week?", focus: 0, vi: "Đến lượt bạn: tạm dừng sau mỗi câu và nói.", pause: 1}
+      - {emma: "What do you eat a lot of?", focus: 1, vi: "Bạn ăn nhiều món gì?", pause: 1}
+      - {emma: "Which do you prefer, fish or chicken? Why?", focus: 2, vi: "Bạn thích cá hay gà hơn? Vì sao?", pause: 1}
+      - {emma: "What food don't you like? Why not?", focus: 3, vi: "Bạn không thích món gì? Vì sao?", pause: 1}
+
+  - kind: words
+    chapter: "Từ vựng A2 của bài"
+    heading: "A2 words in this lesson · Food"
+    heading_vi: "Bảng từ của sách (English Profile): từ cấp độ A2 về món ăn — nghe, đọc theo, tạm dừng để chép"
+    items:
+      - {w: "bean", pos: "n", vi: "hạt đậu"}
+      - {w: "carrot", pos: "n", vi: "cà rốt"}
+      - {w: "chicken", pos: "n", vi: "thịt gà, con gà"}
+      - {w: "cream", pos: "n", vi: "kem (sữa béo)"}
+      - {w: "lemon", pos: "n", vi: "chanh vàng"}
+      - {w: "mango", pos: "n", vi: "xoài"}
+      - {w: "melon", pos: "n", vi: "dưa"}
+      - {w: "mushroom", pos: "n", vi: "nấm"}
+      - {w: "oil", pos: "n", vi: "dầu (ăn)"}
+      - {w: "onion", pos: "n", vi: "hành tây"}
+      - {w: "pepper", pos: "n", vi: "ớt chuông; tiêu"}
+      - {w: "sweet", pos: "n", vi: "kẹo"}
+      - {w: "toast", pos: "n", vi: "bánh mì nướng"}
+    lines:
+      - {emma: "Finally, the A2 words from this lesson, from the book's word list. First, food. Listen and repeat. Pause the video to copy them.", vi: "Cuối bài: các từ A2 của bài theo bảng từ của sách. Nghe, đọc theo; tạm dừng để chép."}
+      - {emma: "bean", focus: 0}
+      - {emma: "carrot", focus: 1}
+      - {emma: "chicken", focus: 2}
+      - {emma: "cream", focus: 3}
+      - {emma: "lemon", focus: 4}
+      - {emma: "mango", focus: 5}
+      - {emma: "melon", focus: 6}
+      - {emma: "mushroom", focus: 7}
+      - {emma: "oil", focus: 8}
+      - {emma: "onion", focus: 9}
+      - {emma: "pepper", focus: 10}
+      - {emma: "sweet", focus: 11}
+      - {emma: "toast", focus: 12}
+
+  - kind: words
+    heading: "A2 words in this lesson · Talking about food"
+    heading_vi: "Từ để tả và nói mình thích gì hơn"
+    items:
+      - {w: "bad for you", pos: "phr", vi: "không tốt cho sức khỏe — Chips are bad for you."}
+      - {w: "normal", pos: "adj", vi: "bình thường — normal potatoes"}
+      - {w: "prefer", pos: "v", vi: "thích hơn — I prefer a round one."}
+      - {w: "purple", pos: "adj", vi: "màu tím"}
+      - {w: "round", pos: "adj", vi: "tròn"}
+      - {w: "square", pos: "adj", vi: "vuông"}
+    lines:
+      - {emma: "And six more words to talk about food.", vi: "Và sáu từ nữa để nói về món ăn."}
+      - {emma: "bad for you", focus: 0}
+      - {emma: "normal", focus: 1}
+      - {emma: "prefer", focus: 2}
+      - {emma: "purple", focus: 3}
+      - {emma: "round", focus: 4}
+      - {emma: "square", focus: 5}
+      - {emma: "Well done! What's in your fridge today? Say it in English!", vi: "Giỏi lắm! Hôm nay trong tủ lạnh nhà bạn có gì? Nói bằng tiếng Anh nhé!"}
